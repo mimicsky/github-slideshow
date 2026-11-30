@@ -2028,3 +2028,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - **ROUND 2 (Corvane's initiative):** Corvane attacks: RAW 20 (unstoppable) vs Tamsin's defence 19 + 3 = 22: **LANDS: TOUCH CORVANE. 1-1.** (Tamsin's unused: 11, 19, 15, 4.)
   - **ROUND 3 (Tamsin's initiative):** the low slice 12 + 3 = 15 vs Corvane 6 + 3 = 9: **LANDS: TOUCH TAMSIN. 2-1.** (Unused: 19, 13, 13.)
   - **ROUND 4 (Corvane's initiative):** Corvane 9 + 3 = 12 vs Tamsin's defence 15 + 3 = 18: **PARRIED (6 higher): the initiative flips;** Tamsin's riposte RAW 17 (unstoppable): 17 + 3 = 20: **LANDS: TOUCH TAMSIN. 3-1.** (Unused: 19.)
+  - **ROUND 5 (Corvane's initiative):** Corvane 14 + 3 = 17 vs Tamsin 19 + 3 = 22: **PARRIED (5 higher): flips;** Tamsin's cut 12 + 3 = 15 vs Corvane 10 + 3 = 13: **LANDS: TOUCH TAMSIN. 4-1.** (Unused: 5, 3.)
