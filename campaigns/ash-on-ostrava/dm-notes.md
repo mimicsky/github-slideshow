@@ -2033,3 +2033,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - (round 6 cont.) Tamsin kneels and slices low 9 + 3 = 12 vs Corvane (guarding the low line since round 3) 14 + 3 = 17: **PARRIED (5 higher): flips to Corvane;** his attack 14 + 3 = 17 vs Tamsin's defence: asked of the player.
   - (round 6 cont.) Tamsin's block 15 + 3 = 18 vs 17: **BLOCKED (1 higher): Corvane keeps it;** his next 16 + 3 = 19 vs Tamsin's defence: asked.
   - (round 6 end) Tamsin's defence 13 + 3 = 16 vs 19: **LANDS: TOUCH CORVANE. 4-2.**
+  - **ROUND 7 (Tamsin's initiative): the lunge, feinted into a side slice: RAW 20 (unstoppable): LANDS: TOUCH TAMSIN. TAMSIN WINS THE BOUT 5-2** (touches: Tamsin rounds 1, 3, 4, 5, 7; Corvane rounds 2, 6). CORVANE (no roll): 'Five.' Salutes with the practice sword; 'Not almost, boss. Not even close.' A grin: 'But I made you kneel.' The watchers' noise; Kell back to his mug. (Tally: a mat bout won: STR reps at day's end.)
