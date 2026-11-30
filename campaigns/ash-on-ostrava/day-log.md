@@ -32,4 +32,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 50
 
 - ~0002: Tamsin went forward to the astropaths' cabin. Seraphine lay awake with a damp cloth over her blind eyes, and knew him before he spoke: "Interrogator. Come in. Quietly, please; the others sleep badly."
+- ~0005: "What would you like to happen after we get back to my rest point? I bet my Inquisitor would like to talk to you, but that's another thing. Plans when you get there?" Her four first, into the Telepathica's healers' hands. As for herself: "I notice your ship has no voice of its own... I would rather be useful than warm." "I see you read my mind already." "I did not read you; that would be very rude. Your mind is loud; I hear its shape, not its words. And the shape was rather obvious. Ask your Inquisitor. If she says yes, I will be your voice."
 
