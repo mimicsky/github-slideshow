@@ -29,4 +29,7 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2350: Tamsin on the vox: "Corv, come to my office." Corvane was at the door inside a minute.
 - ~2354: Tamsin squared up in his chair like an officer and talked to Corvane: his role, gun and sword both. "Calm down, I am not here to scold you... You are one who people look up to, believe it or not... All I ask is you be more mindful of your surroundings, take your time with your shots even... Your sword work is very impressive... I feel as if the sabre you want will be a hindrance to your combat ability due to its less powerful hits, but your choice is your choice." Corvane: one good shot over three hopeful ones, from now on; and he would keep the sword he had, and earn its name.
 - ~2358: "Here to make my team better, not worse. Last time we had this talk it was a little different." Corvane checked the room's corners for the trap, found none, and almost laughed: last time Tamsin had told him his footwork was terrible and then called him the most gullible man on the ship. "I vowed it would not happen twice. So I will ask: this one is real?" Then: "Thank you. This one I will keep."
+## Day 50
+
+- ~0002: Tamsin went forward to the astropaths' cabin. Seraphine lay awake with a damp cloth over her blind eyes, and knew him before he spoke: "Interrogator. Come in. Quietly, please; the others sleep badly."
 
