@@ -205,7 +205,7 @@ People, places, the ship, Kesh's targets and mission briefs. **Not read on resum
 | **Sergeant Bram Okonjo** | PDF sergeant, the horn relay's section (~35, steady) | Stood aside on Fell's word (day 49); his section back to barracks |
 | **Corporal Hesse** | PDF vox-tech at the Lamplighters' Tower (~25, nervous, honest) | Shut the relay down and pulled the three master valves for Tamsin (day 49) |
 | **Lord Steward Emeric Vance** | Corrow's steward of thirty years; presides over the Council of Hearthgate until a new governor | Not met; the Council meets at dawn, day 50; Kesh writes to him under seal |
-| **Hanne Sallis** | The widow of Sallis & Daughters, No. 7 the Quay of Weights: the Silo's purse | Not met; sent the cart for Hemmet (day 49); Kesh: take her quietly before the Lamps |
+| **Hanne Sallis** | The widow of Sallis & Daughters, No. 7 the Quay of Weights: the Silo's purse. **Look (day 51):** ~45, thin and sharp-featured, dark hair in a braid shot with grey, a plain wedding band. Daughter Ilse (~17). Doses herself to sleep with a draught since the Light's raids began. | Sent the cart for Hemmet (day 49); Kesh: take her quietly before the Lamps. **Day 51 ~0316: found asleep in her bolted room at No. 7, her six armed men down.** |
 | **Abner Coyle, Rudd Kemp** | Sallis house men: Coyle the cart's driver and medic (older, short-sighted, coughs), Kemp the plate man (an heirloom chest plate; cool) | Taken day 49; in the east vault at Fourteen |
 
 ### New crew, Season Two (session 8, rolled openly)
