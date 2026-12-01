@@ -71,4 +71,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0308: Tamsin closed his fist; Nessa's dart took Brannoch in the neck and he went stiff with the blade still at his throat. Tamsin took the old man's heavy pistol out of his lap. All six of the widow's armed men are down without one shout: three dead, three darted. Only the widow's door left on this floor, lamplight under it.
 - ~0309: Tamsin looked over Brannoch's pistol (old, well kept, a grip he'd cut for his own hand) and belted it, then searched him: 300 Thrones, two spare magazines, his long knife, an old Guard disc (31st Ostravan Rifles, Brannoch, T.), a creased pict of a little girl on a pony, lho-sticks. No key to her door.
 - ~0310: Tamsin took Brannoch's two spare magazines and looked the widow's door over: heavy oak, opening inward, light clean through the keyhole (no key in it), so she's bolted it from her side. No sound.
+- ~0311: Tamsin felt the door and listened: two bolts on her side, top and bottom, plus the latch; one woman's slow breathing, asleep; a clock ticking; and under the door the sweet smell of a sleeping draught.
 
