@@ -73,4 +73,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0310: Tamsin took Brannoch's two spare magazines and looked the widow's door over: heavy oak, opening inward, light clean through the keyhole (no key in it), so she's bolted it from her side. No sound.
 - ~0311: Tamsin felt the door and listened: two bolts on her side, top and bottom, plus the latch; one woman's slow breathing, asleep; a clock ticking; and under the door the sweet smell of a sleeping draught.
 - ~0313: Tamsin borrowed one of Nessa's plain throwing knives and worked it through the gaps, easing back first the top bolt, then the bottom, without a sound. She slept on. Only the latch and the lock left.
+- ~0314: 'Your turn.' Nessa found the lock set and picked it without a click. The widow's door is unbolted and unlocked, on the latch, and she still sleeps.
 
