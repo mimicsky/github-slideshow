@@ -2034,3 +2034,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - (round 6 cont.) Tamsin's block 15 + 3 = 18 vs 17: **BLOCKED (1 higher): Corvane keeps it;** his next 16 + 3 = 19 vs Tamsin's defence: asked.
   - (round 6 end) Tamsin's defence 13 + 3 = 16 vs 19: **LANDS: TOUCH CORVANE. 4-2.**
   - **ROUND 7 (Tamsin's initiative): the lunge, feinted into a side slice: RAW 20 (unstoppable): LANDS: TOUCH TAMSIN. TAMSIN WINS THE BOUT 5-2** (touches: Tamsin rounds 1, 3, 4, 5, 7; Corvane rounds 2, 6). CORVANE (no roll): 'Five.' Salutes with the practice sword; 'Not almost, boss. Not even close.' A grin: 'But I made you kneel.' The watchers' noise; Kell back to his mug. (Tally: a mat bout won: STR reps at day's end.)
+- **~0950 Tamsin racks the practice sword and goes to the WEIGHTS corner: MORCANT there (his habit, day 48), off the vault water round, curling the iron bar, sweat-soaked vest, watched the bout from across the mat.**
