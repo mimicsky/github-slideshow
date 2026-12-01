@@ -80,4 +80,6 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0318-0322: Tamsin searched her room and found everything: a loaded lady's derringer and a ribbon key in the nightstand; a jewel case behind the cloaks (pearls, gold rings, a mourning brooch; about 400 Thrones); and in the writing box her purse book, six years of payments ending 'Lamps: paid in full' on day 48, and a bundle of letters in the same cipher as Corlis's.
 - ~0323: Tamsin bagged all of it in a pillowcase off her bed: derringer, key, jewels, the writing box, the trade ledgers.
 - ~0324: Tamsin asked over the vox if everyone was ready to go. All ready. Kell raised the steward and the strongroom once (take Price for the combination, or leave it). Brenner: the cook was up before six yesterday. Isk: street empty. Mira: holding off the landing.
+- (Fix: the widow is about sixty, not forty-five; her daughter Ilse is about thirty-five. Brannoch's pict is an old one of Ilse as a child.)
+- ~0325: 'Grab him, I'll carry her out.' Tamsin put the widow over his shoulder. Nessa woke the steward, Ammon Price, with a hand over his mouth and a blade under his jaw; he did exactly as told and she took his keys. Kell brought the roof team down into the yard to come in by the chute; Varga's pack coughed loudly on both landings, but nobody woke.
 
