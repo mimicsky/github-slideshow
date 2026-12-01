@@ -79,4 +79,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0317: Tamsin gagged, bound and hooded Hanne Sallis. She stirred, mumbled into the gag, and went back under. The widow is taken.
 - ~0318-0322: Tamsin searched her room and found everything: a loaded lady's derringer and a ribbon key in the nightstand; a jewel case behind the cloaks (pearls, gold rings, a mourning brooch; about 400 Thrones); and in the writing box her purse book, six years of payments ending 'Lamps: paid in full' on day 48, and a bundle of letters in the same cipher as Corlis's.
 - ~0323: Tamsin bagged all of it in a pillowcase off her bed: derringer, key, jewels, the writing box, the trade ledgers.
+- ~0324: Tamsin asked over the vox if everyone was ready to go. All ready. Kell raised the steward and the strongroom once (take Price for the combination, or leave it). Brenner: the cook was up before six yesterday. Isk: street empty. Mira: holding off the landing.
 
