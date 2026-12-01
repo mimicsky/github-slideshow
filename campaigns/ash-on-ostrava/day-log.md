@@ -77,4 +77,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0315: Tamsin asked Nessa to dart the widow or whether she might overdose. Nessa: 'For good means dead, boss.' Then: the dart on top of the sleeping draught might stop her breathing, and Kesh wants her talking; she's dosed and won't fight, so gag, bind, hood and carry her.
 - ~0316: Tamsin opened the widow's door and stepped in: a warm room, a curtained bed, the lamp low beside a brown bottle and spoon, a clock on the mantel, a writing desk stacked with ledgers and a locked writing box. Hanne Sallis asleep on her back: about forty-five, thin, a grey-shot braid.
 - ~0317: Tamsin gagged, bound and hooded Hanne Sallis. She stirred, mumbled into the gag, and went back under. The widow is taken.
+- ~0318-0322: Tamsin searched her room and found everything: a loaded lady's derringer and a ribbon key in the nightstand; a jewel case behind the cloaks (pearls, gold rings, a mourning brooch; about 400 Thrones); and in the writing box her purse book, six years of payments ending 'Lamps: paid in full' on day 48, and a bundle of letters in the same cipher as Corlis's.
 
