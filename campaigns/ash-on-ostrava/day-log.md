@@ -117,4 +117,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1002: Tamsin chose safe: the ship hides in Teo's dry canyons forty kilometres past the ridge; his ship's worth a lot to him, and if the fight's over in fifteen minutes, that's his team ending it. Teo nearly cheered; Mira groaned: fine, but she'll say it was her idea when it works.
 - ~1004: Tamsin set the move for the day before the Lamps (day 54); the Light stays the night at Fourteen in case the Tender comes early. Teo: the canyons by dark on day 54, and Aldwyn's due that same day. Mira: the Valk stays with the Light, lights out on the ridge.
 - ~1005: 'I've got a question for both of you.' Teo and Mira stopped arguing and waited.
+- ~1006: Why does Teo fight? The guns, obviously, he joked. Then the real answer: on the Tallow Run nobody would have come for him; here Mira would fly into a gunship for him and yell at him all the way home. And the ship is the first thing he ever had that was his to look after. 'Her, and you lot.' Mira looked away, nearly smiling.
 
