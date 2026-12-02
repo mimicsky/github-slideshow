@@ -138,4 +138,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1026: Tamsin decided the test matters to the mission. Ferro: then it's his order. Ferro's plan: at noon when Sallow wakes, out on the plateau two hundred metres off the yard and downwind; one drop under a glass bell; Hollis with the flamer and a drum; masks on everyone; Seraphine listening from the ramp; the word spoken from the far side of the yard.
 - ~1027: Tamsin wondered aloud whether Kesh would scold him, and whether to ask her or the Magos first. Ferro: he doesn't know her mind, only that she wrote 'opens nothing'. Kesh could answer by tonight; the Magos not before day 54, too late if it matters for the Tender. And Seraphine already sent once this morning; a second sending costs her.
 - ~1028: Tamsin's excuse for Kesh: a world with a ticking bomb, an unknown answer under a lock, and he had the key but was told not to open it. Ferro: a good excuse, with the advantage of being true; he'll log it exactly so. The test will be ready at noon.
+- ~1029: 'One last thing.' Ferro stopped and turned back.
 
