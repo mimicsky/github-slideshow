@@ -139,4 +139,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1027: Tamsin wondered aloud whether Kesh would scold him, and whether to ask her or the Magos first. Ferro: he doesn't know her mind, only that she wrote 'opens nothing'. Kesh could answer by tonight; the Magos not before day 54, too late if it matters for the Tender. And Seraphine already sent once this morning; a second sending costs her.
 - ~1028: Tamsin's excuse for Kesh: a world with a ticking bomb, an unknown answer under a lock, and he had the key but was told not to open it. Ferro: a good excuse, with the advantage of being true; he'll log it exactly so. The test will be ready at noon.
 - ~1029: 'One last thing.' Ferro stopped and turned back.
+- ~1030: Why does Ferro fight? The Mechanicus cast him out for asking how when he was told only to recite why; Kesh took him because he asks how. On this ship the machines are listened to: Tamsin named Vigil's last bearer and promised it he wouldn't let it overheat; no magos he served ever made a promise to a machine. The crew bring him broken things and say thank you. 'Here, I am a part that fits.'
 
