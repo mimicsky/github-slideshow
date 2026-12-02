@@ -80,4 +80,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0631: Tamsin got in the preacher's face: he'd get it back in blood; let the Tender come; a certain woman was meant to leave on it, and she's in a cell on his ship now. It's over. At 'a certain woman' the preacher's fists loosened and his shoulders came down; the amusement crept back into his eyes, and he stopped asking to speak.
 - ~0632: Tamsin stepped back, puzzling over why the preacher looked relieved. The preacher watched him think, amused, and said nothing.
 - ~0633: Tamsin, thinking aloud: the widow isn't the passenger; someone else in that house is, someone important. The preacher closed his eyes, let out half a laugh through his nose, and shook his head once, barely.
+- ~0634: Tamsin: unless they're coming for a passenger who isn't here, someone who's supposed to be here but isn't. The amusement drained out of the preacher; he went very still and watched Tamsin hard, and swallowed. He didn't shake his head this time.
 
