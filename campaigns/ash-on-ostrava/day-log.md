@@ -51,3 +51,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0505: 'Are you a sheep? Do you follow orders blindly, or do you serve for a reason?' Price: Master Edric took him off the quay at fourteen, barefoot, and taught him his letters; he serves the house for Edric, a promise kept since he died. Then, ashamed: a steward doesn't ask what's in Madam's boxes, or why Halloran came alone. 'Perhaps that makes me a sheep. I'd not thought of it till now.'
 - ~0506: Tamsin told Price he was trapped by a promise and helping someone who hurts others: a blind man. Price went grey and finally asked what Madam has done, and begged that it not be Miss Ilse.
 - ~0507: Tamsin to Corlis through the bars: the Grandfather has followers who don't know they're followers; through holy fire it'll be burned out; ready to see it burn?
+- ~0509: Tamsin told Corlis the answer to plague is a cure, eaten in place of the seeded bread; the Grandfather outmatched by a man. Corlis smiled for the first time: who'll bake it, with all the bakers locked up? The Grandfather has outlived every physic; he'll still be at the table when Tamsin's man is dust.
+

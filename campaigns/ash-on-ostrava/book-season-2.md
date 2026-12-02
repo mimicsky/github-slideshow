@@ -53617,7 +53617,7 @@ Dag and Corvane walked Kemp and Coyle back to the east vault, and Morcant locked
 them. Tamsin gathered the receipts up off the table and put them back in his satchel.
 
 
-## Chapter 161: Silent Kits
+## Chapter 161: A Smarter Approach
 
 At about 2310 Tamsin went back to the ship, to Kell on the ramp watch, and gave him
 everything Kemp had given: every door, every man, every key and every hour. Then he left
@@ -53989,7 +53989,7 @@ By about 0045 all three were under, in a deep sleep that would hold till about n
 Sallow had three doses of morphia left.
 
 
-## Chapter 163: Affirmative
+## Chapter 163: Misunderstandings
 
 At about 0050 Tamsin went back to the medicae with Sallow.
 
@@ -54103,7 +54103,7 @@ It was a quiet night. Corrow and Corlis slept in the cells under Sallow's morphi
 Aske on the rings, and forward in their cabin the astropaths slept too.
 
 
-## Chapter 164: Born Unimportant
+## Chapter 164: Blending In
 
 At about 0412 Tamsin woke. Kell was in the galley with the recaf, waking Isk, Sorel, Nessa
 and Brenner for the five o'clock brief. Ollin was laying out the kits: Sorel's spare
@@ -54254,7 +54254,7 @@ plateau, and it was a rough ride and twenty minutes late, and at about 0905 Mira
 Valk down at Fourteen.
 
 
-## Chapter 165: I Made You Kneel
+## Chapter 165: One More Ride
 
 While they were gone the choir had sung at dawn. Five voices had sung the hymn at the
 shrine, by Tamsin's candles, and Kell had kept the mat quiet until they were done.
