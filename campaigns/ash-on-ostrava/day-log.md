@@ -85,4 +85,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0636: Tamsin just grinned and watched. The preacher clawed the gag down with his bound hands: she was never Tamsin's, she's His, born and kept for Him, and He'll come for what's His. Then it cracked out of him: where is she? Where has Tamsin taken her? Joren stayed in the doorway, lasgun low, waiting.
 - ~0637: Tamsin: hush, he'll be with his god soon; Maren is part of the Inquisition now, and part of Tamsin's family. The preacher stared, then laughed, bitter: 'Family.' He sat back down: you can't keep a seed in a box; it grows toward the light; and He'll come for Tamsin's family too.
 - ~0638: Tamsin leaned in: He can try, but He'll fail, like the preacher did. The preacher held his eyes, then closed his own and began to pray under his breath. Done talking.
+- ~0639: 'Start wishing, because only a miracle can save you.' Then to Joren: done with this joke, put him back. Joren re-gagged him and chained him back on his ring, still praying behind the cloth. Tamsin walked out into the first grey light.
 
