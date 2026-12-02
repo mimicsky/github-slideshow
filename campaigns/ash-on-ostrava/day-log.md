@@ -88,4 +88,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0639: 'Start wishing, because only a miracle can save you.' Then to Joren: done with this joke, put him back. Joren re-gagged him and chained him back on his ring, still praying behind the cloth. Tamsin walked out into the first grey light.
 - ~0641: In the vault yard at first light, Tamsin, to himself: so they walk into a trap, a ship that comes for nothing.
 - ~0642: Up the ramp, out loud: they want his Maren, they'll have to get her in blood; he doesn't go out without a fight; hope they bring an army. Hollis, on the ramp watch with Six Bells on his knees: 'Then we'd best be ready, boss. I'll count the frags.'
+- ~0644: Tamsin called everyone to the brief table and sat at the head grinning like a man who'd won the lottery. They all came (Dag took the cells so Morcant could come up; Pim got his first ramp watch alone). Varga: he's got the face. Nessa: someone's about to have a very bad day. Teo: boss won something.
 
