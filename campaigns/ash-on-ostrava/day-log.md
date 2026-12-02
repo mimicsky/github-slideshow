@@ -52,4 +52,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0506: Tamsin told Price he was trapped by a promise and helping someone who hurts others: a blind man. Price went grey and finally asked what Madam has done, and begged that it not be Miss Ilse.
 - ~0507: Tamsin to Corlis through the bars: the Grandfather has followers who don't know they're followers; through holy fire it'll be burned out; ready to see it burn?
 - ~0509: Tamsin told Corlis the answer to plague is a cure, eaten in place of the seeded bread; the Grandfather outmatched by a man. Corlis smiled for the first time: who'll bake it, with all the bakers locked up? The Grandfather has outlived every physic; he'll still be at the table when Tamsin's man is dust.
+- ~0510: Tamsin told Corlis the plague had stopped dead (the widow there to prove it), that they'd give back something better, and that his bakers had been very cooperative. Corlis's smile went; he looked at Halloran, who wouldn't meet his eyes, and said only his name. 'He always did like the side with the bread.' Then he sat down with his back to the wall and went quiet.
 
