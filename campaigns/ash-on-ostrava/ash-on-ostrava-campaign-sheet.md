@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 51, ~0500, the *Bright Light* at Fourteen, CELL 2: Tamsin with AMMON PRICE (unhooded, talking freely: the widow's own boxes are in No. 7's strongroom; he knows the combination). HANNE SALLIS (asleep) and MISS ILSE (hooded) in the cell with him; the bakers (Halloran, Corlis, Hemmet) in Cell 1; GOVERNOR CORROW in Fourteen's vault, hooded, apart. THE OP AT No. 7 DONE (~0230-0445): the widow, Ilse and Price taken, no alarm raised; 3 of her men dead, 3 darted and left alive (Brannoch saw Tamsin's face); the strongroom unopened; the house vox-caster, Brannoch's pistol, her papers (purse book, letters in Corlis's cipher) and jewels taken. CORVANE owes the kitchen (cook, pushups, guns with Ollin). END OF DAY 50 UNDER WAY: build rolled (Sallow's carbine and Dace's shield done); the tally and chapters being written. ON THE BOARD: Aldwyn day 54 (hold everything; the Magos takes the cure); the *Hesk Tender* at the Lamps, day 55 (nothing leaves); the two cipher bundles (Brenner); Lowmere and Saltbend (Aldwyn's people).** (History of earlier stops: dm-notes.md and the day log.)
+**Where we stopped:** **DAY 51, ~0500, the *Bright Light* at Fourteen, CELL 2: Tamsin with AMMON PRICE (unhooded, talking freely: the widow's own boxes are in No. 7's strongroom; he knows the combination). HANNE SALLIS (asleep) and MISS ILSE (hooded) in the cell with him; the bakers (Halloran, Corlis, Hemmet) in Cell 1; GOVERNOR CORROW in Fourteen's vault, hooded, apart. THE OP AT No. 7 DONE (~0230-0445): the widow, Ilse and Price taken, no alarm raised; 3 of her men dead, 3 darted and left alive (Brannoch saw Tamsin's face); the strongroom unopened; the house vox-caster, Brannoch's pistol, her papers (purse book, letters in Corlis's cipher) and jewels taken. CORVANE owes the kitchen (cook, pushups, guns with Ollin). END OF DAY 50: build rolled (Sallow's carbine and Dace's shield done); TALLY DONE (archive.md); chapters being written. ON THE BOARD: Aldwyn day 54 (hold everything; the Magos takes the cure); the *Hesk Tender* at the Lamps, day 55 (nothing leaves); the two cipher bundles (Brenner); Lowmere and Saltbend (Aldwyn's people).** (History of earlier stops: dm-notes.md and the day log.)
 
 ### Current state (day 47; older lines below keep their own dates)
 
@@ -72,7 +72,7 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Rank | **Interrogator** of Inquisitor Kesh's Ordo (rosette, warp day 20, session 7). Leads the Light; takes his orders from Kesh (Varsaine stayed with the Lantern). (Interrogator-designate from session 5.) |
 | Class | Fighter 11, **Champion** (crits on 19-20). Action Surge, **Extra Attack (2)**, **Remarkable Athlete** (half proficiency on untrained STR/DEX/CON checks) |
 | Health | **5.0 (Fine)** (healed day 20; numbers from day 48: 5.0 Fine, 4.0 Grazed, 3.0 Hurt, 2.0 Badly hurt, 1.0 Down; codex house rule 4) |
-| Stats (levels 1-100) | STR **36.0** (**+3**), DEX **95.1** (**+9**, crossed 90 day 47), CON **25.0** (+2), INT **14.3** (+1), WIS **61.5** (**+6**, crossed 60 day 49), CHA **34.2** (**+3**, crossed 30 day 47) (tally day 49). **WIS +6 from day 50: Perception d20 + 10, Insight d20 + 6, WIS saves + 6.** **STEALTH d20 + 11** (DEX 9 + Remarkable Athlete 2: not proficient; fixed day 51: the night at No. 7 was rolled at +10 and Perception at +9, one low each; no result changed). **CHA +3 from day 48: Persuasion/Deception +3 off will checks, +4 on will checks (CHA 3 + manual 1); Intimidation +8 on will checks (CHA 3 + proficiency 4 + manual 1).** **DEX +9 from day 48** (knife bouts +13). |
+| Stats (levels 1-100) | STR **36.3** (**+3**), DEX **95.1** (**+9**, crossed 90 day 47), CON **25.0** (+2), INT **14.3** (+1), WIS **62.0** (**+6**, crossed 60 day 49), CHA **35.2** (**+3**, crossed 30 day 47) (tally day 50). **WIS +6 from day 50: Perception d20 + 10, Insight d20 + 6, WIS saves + 6.** **STEALTH d20 + 11** (DEX 9 + Remarkable Athlete 2: not proficient; fixed day 51: the night at No. 7 was rolled at +10 and Perception at +9, one low each; no result changed). **CHA +3 from day 48: Persuasion/Deception +3 off will checks, +4 on will checks (CHA 3 + manual 1); Intimidation +8 on will checks (CHA 3 + proficiency 4 + manual 1).** **DEX +9 from day 48** (knife bouts +13). |
 | Renown | **Regional (+6)** (raised day 48, the DM's call; overdue since the Gardener, day 33: then the Mart taken from the 6th, and the 6th broken on Gallowmere) (codex, Renown). **+5 more where a deed happened:** **Ustrennos** (the Spindle, the Kestrel, the pirate ship: the station knows his face), **the Mart** (taken days 31-36; Voke and the berths know his face), **Gallowmere** (Kettle Ford, Fourteen, the vaults). **Thask's network knows exactly who he is.** **Walking into the Mart: d20 + 6 + 5 = d20 + 11 vs 15: recognised on a 4 or better.** Next step (Sector, +10): something sector-wide and public. |
 | Proficiency | **+4** (levels 9-12). Skills: Perception, Athletics, Survival, Intimidation. **+1 on will checks** (house rule 8; the provost's manual, finished day 19) |
 | Flaw | Doesn't trust officers, and says so |
@@ -273,22 +273,22 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 
 | | STR | DEX | CON | INT | WIS | CHA | Health (number and state; codex house rule 4) and notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Kell** | 45.2 | 43.4 | 30.4 | 10 | 31.1 | 10 | 5.0 (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
+| **Kell** | 45.2 | 43.4 | 30.4 | 10 | 31.7 | 10 | 5.0 (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
 | **Varga** | 26.2 | 55.1 | 25.4 | 10 | 28.5 | 5.2 | 5.0 (Fine). |
-| **Dace** | 28.7 | 23.5 | 20.1 | 34.4 | 6.3 | 5.2 | 5.0 (Fine) (hip healed by day 33). |
-| **Sorel** | 41.7 | 37.2 | 29.1 | 18 | 33.4 | 14.1 | 5.0 (Fine). Tracker; hive clearance +2. |
+| **Dace** | 28.7 | 23.5 | 20.1 | 35.0 | 6.3 | 5.2 | 5.0 (Fine) (hip healed by day 33). |
+| **Sorel** | 41.7 | 37.3 | 29.1 | 18 | 33.5 | 14.1 | 5.0 (Fine). Tracker; hive clearance +2. |
 | **Tey** | 18.7 | 55.7 | 28.6 | 14.1 | 10.3 | 14.1 | 5.0 (Fine). **Pistol focus (gunslinger) +3** (day 45 = drill day 30: up from +2, nightly drill confirmed by the player; next +1 at drill day 40; day 36 = drill day 21; +1 per 10 drill days to +5). Pistol drill nightly; 5 for 5 under Varga at dawn on day 32. His flinch came from a long trigger pull (a hair trigger would beat it; not fitted). **At Tamsin's side from day 16: goes everywhere with him, into the action.** |
 | **Hollis** | 29.4 | 53.3 | 32.5 | 17 | 26.7 | 12 | 5.0 (Fine). |
-| **Brenner** | 21.2 | 32.1 | 26.4 | 48.0 | 19.5 | 10 | 4.0 (Grazed): three SMG crits through his carapace's gaps, day 49 (left shoulder, left hip x2); Sallow, then Tamsin; healing d4 1 - Sallow's care day: **Fine on waking, day 50**. |
-| **Isk** | 20.1 | 59.7 | 28.2 | 13.5 | 34.8 | 10 | 5.0 (Fine). |
+| **Brenner** | 21.2 | 32.1 | 26.4 | 48.1 | 19.8 | 10 | 4.0 (Grazed): three SMG crits through his carapace's gaps, day 49 (left shoulder, left hip x2); Sallow, then Tamsin; healing d4 1 - Sallow's care day: **Fine on waking, day 50**. |
+| **Isk** | 20.1 | 59.7 | 28.2 | 13.5 | 36.5 | 10 | 5.0 (Fine). |
 | **Tavi** | 20.6 | 44.8 | 23.2 | 36.3 | 18.0 | 17.1 | 5.0 (Fine) (a hand-cannon crit at Crane Yard 6's gate ~0435; Dace patched him). |
 | **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 51.4 | 35.3 | 33.7 | 15 | 20.1 | 17 | 5.0 (Fine). |
-| **Sallow** | 20 | 34.4 | 22 | 25 | 49.6 | 20 | 5.0 (Fine). |
-| **Corvane** | 32.7 | 50.7 | 31.8 | 21.5 | 21.0 | 22.2 | **5.0 (Fine) from ~2118 day 49.** Was 4.0 (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
-| **Nessa** | 18.9 | 60.1 | 18.2 | 21.2 | 30.1 | 27.5 | 5.0 (Fine). |
-| **Mira** | 14.8 | 51.8 | 20 | 35.0 | 32.6 | 15 | 5.0 (Fine). |
+| **Sallow** | 20 | 34.4 | 22 | 25 | 49.7 | 20 | 5.0 (Fine). |
+| **Corvane** | 32.8 | 50.8 | 31.8 | 21.5 | 21.0 | 22.2 | **5.0 (Fine) from ~2118 day 49.** Was 4.0 (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
+| **Nessa** | 18.9 | 60.2 | 18.2 | 21.2 | 30.3 | 27.9 | 5.0 (Fine). |
+| **Mira** | 14.8 | 51.9 | 20 | 35.0 | 32.6 | 15 | 5.0 (Fine). |
 | **Teo** | 18.1 | 47.1 | 18 | 29.1 | 20.0 | 28.2 | 5.0 (Fine). |
-| **Ferro-Ashe** | 19 | 27.2 | 20 | 50.0 | 19.7 | 12 | 5.0 (Fine). |
+| **Ferro-Ashe** | 19 | 27.2 | 20 | 50.6 | 19.7 | 12 | 5.0 (Fine). |
 | **Ollin Brake** | 18 | 17.5 | 25 | 24.6 | 18 | 17.7 | 5.0 (Fine). Haggles d20 + CHA bonus (+1); cleans handed-in guns. |
 | **Pim** (Light Trainee, grunt; day 48) | 22 | 21 | 20 | 12 | 18 | 14 | **4.0 (Grazed) from ~2000 day 49** (Nessa's dart in the reeds, day 47; healing 2d4 5 days - Sallow's care day - **Fast healer** (a day less; missed at first, fixed) = 3: **Fine ~2000 day 50**). Age 17. STR/DEX rolled with Kettle Ford's cell (commoner #1); CON-CHA set by the DM from his past. Grunt: no role, no specialty yet. |
 | **Dag Holloway** (penitent, grunt; day 48; joined day 49, collared) | 10 | 13 | 28 | 14 | 22 | 16 | 4.0 (Grazed) (Tamsin's patch ~0445 day 49; healing d4 3 - Sallow's care day = 2: **Fine ~day 51**). STR d21 1 + 9, DEX d16 4 + 9 (civilian); CON-CHA set by the DM (a hard man; reads men; menace). Grunt: no role, no specialty yet. |
