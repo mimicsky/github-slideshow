@@ -60,4 +60,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0516: Tamsin: a knife thrower who can't sling a dart, a 'lovely' skillset. Nessa held out her hand for the throwing knife he borrowed to open the widow's door 'because you couldn't', and reminded him whose dart put Brannoch down with his blade at the man's neck. 'You're welcome.'
 - ~0517: Tamsin laughed, gave Nessa her knife back ('You're welcome... Interrogator') and thanked her properly: what would they do without her? Nessa: 'Be dead in a ditch, mostly.' Then, quieter: get her more of the strong darts and she'll keep him out of it.
 - ~0518: In the galley: Corvane in an apron, the oats on the floor, the grox burning; Varga heckling with her boots up; Sorel quietly peeling tubers at the sink to help (he voted himself).
+- ~0519: Tamsin laughed harder than anyone had ever seen him laugh: someone needs help, aye? Varga cracked and laughed into her recaf; Corvane: he doesn't need help, he needs a second pot; Sorel: already helping; Nessa in the doorway: 'Lovely'; Ollin horrified at the floor; Kell's door opened at the noise.
 
