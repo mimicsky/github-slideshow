@@ -61,4 +61,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0517: Tamsin laughed, gave Nessa her knife back ('You're welcome... Interrogator') and thanked her properly: what would they do without her? Nessa: 'Be dead in a ditch, mostly.' Then, quieter: get her more of the strong darts and she'll keep him out of it.
 - ~0518: In the galley: Corvane in an apron, the oats on the floor, the grox burning; Varga heckling with her boots up; Sorel quietly peeling tubers at the sink to help (he voted himself).
 - ~0519: Tamsin laughed harder than anyone had ever seen him laugh: someone needs help, aye? Varga cracked and laughed into her recaf; Corvane: he doesn't need help, he needs a second pot; Sorel: already helping; Nessa in the doorway: 'Lovely'; Ollin horrified at the floor; Kell's door opened at the noise.
+- ~0520: 'What are you trying to make?' Corvane: a Ninth's breakfast, oats, grox and fried tubers, the way the Steadfast Ninth's galley made it before a boarding; he'd eaten it a thousand times and assumed that was enough. Kell in the doorway: 'We under attack, brother?' Varga: 'Yes. By oats.'
 
