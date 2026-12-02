@@ -1445,13 +1445,23 @@ How far the player character's name has spread. **When he walks into a new place
 recognises him.** Then the DM rolls who: friend, admirer, rival, or enemy (a cultist, a
 bounty hunter, someone he wronged). Where a deed happened, add **+5 there**.
 
-| Renown | Who knows him | Bonus |
-| --- | --- | --- |
-| Unknown | Nobody | **only a natural 20** (not 15+: settled by the player, day 48) |
-| Local | One station or fleet | +3 |
-| Regional | A few systems | +6 |
-| Sector | The whole sector | +10 |
-| Legend | Worlds away | +15 (rarely needs a roll) |
+**The scale (rewritten by the player, Ash on Ostrava day 51: eleven tiers; it replaces the old five).**
+
+| # | Renown | Who knows him | The roll |
+| --- | --- | --- | --- |
+| 0 | Unknown | Nobody | **only a natural 20** |
+| 1 | Crew | His own ship and the people around it | d20 **-5** |
+| 2 | Team | His unit's name: allied units, his masters' people | d20 **-1** |
+| 3 | Local | One station, town or hive level | d20 **+1** |
+| 4 | Regional | One whole world or system | d20 **+3** |
+| 5 | Multiple planets | Several worlds; a subsector | d20 **+5** |
+| 6 | Sector | The whole sector | d20 **+7** |
+| 7 | Multiple sectors | Neighbouring sectors too | d20 **+10** |
+| 8 | Important | The high powers: conclaves, Lord Militants, cardinals | d20 **+13** |
+| 9 | High value | His name is on lists and has a price; the enemy hunts him by name | **no roll: always known**; **+2 on CHA rolls and will checks, permanently** |
+| 10 | Legend | Worlds away, in songs and sermons | **no roll: always known**; **+4 on CHA rolls and will checks, permanently** |
+
+(Recognised on **15+**, as above; **+5 where a deed happened** still applies.)
 
 Renown rises by the DM's call after big, public deeds (a cult broken, a world saved, a
 famous enemy killed); it is tracked on the campaign sheet.
