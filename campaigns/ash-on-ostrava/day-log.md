@@ -108,4 +108,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0738: Tamsin: it was a good apron on anyone but Corvane; on him it was a large piece of cloth. Corvane: 'Thank you for that, boss. Very kind.' Morcant and Tavi howled.
 - ~0739: 'He was going to burn himself alive too.' Corvane: the Sixth would rather burn than kneel. Hollis: and the vault's grain with him. Tavi counted five sacks soaked through, not food any more (the vault's grain down to 7,500 lb, about 86 days for 87 prisoners).
 - ~0740-0910: They moved the 75 good sacks to the next barn, dragged the five ruined ones out, sanded and swept the spill, propped the doors to air it, and carried the body out under a tarp. Kell came down at the noise and fixed the vault: two on it from now, cuffs checked before every meal, spoons counted out and back. 'My fault, brother. One man on eighty-odd. Won't happen again.'
+- ~0911: 'He stole time from us; he got that at least.' Kell: an hour and a half and five sacks, cheap for a barn and the vault's food; next time it costs him nothing. Morcant: and Corvane's apron.
 
