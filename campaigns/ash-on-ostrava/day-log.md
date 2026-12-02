@@ -73,4 +73,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0619: Tamsin's theory: the people they've taken aren't the masterminds; someone else is, and is coming on the Tender. Brenner: could be; if anyone's coming, the letters are the likeliest place to name him. He went to wake Seraphine.
 - ~0622: The player set it: every prisoner is in Fourteen's vault (88) except the bakers and Corlis in Cell 1 and the widow, Price and Ilse in Cell 2; Vosk stays in the medicae. Food: the ship feeds 38 (about 21 days); the vault eats Fourteen's grain (about 91 days).
 - ~0625: Tamsin crossed the yard to Fourteen's east vault to find IX's preacher: a ring at the far end, apart, gagged (Joren's call: he preached to the Sixth all night).
+- ~0627: Tamsin took IX's preacher off his ring to the gatehouse guardroom where he broke Kemp. The preacher walked on his own, slow and straight-backed, still gagged; the Sixth's hooded heads turned after his chain.
 
