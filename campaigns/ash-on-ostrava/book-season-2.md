@@ -53374,6 +53374,1032 @@ Ferro assists and opens nothing before she comes.*
 
 *Kesh.*
 
+
+## Chapter 160: This One
+
+Kesh wanted the widow Sallis taken quietly, before the Lamps. At about 2228 Tamsin went to
+Brenner.
+
+Brenner had his station off the bridge. He sat with one hip propped on a crate and Kesh's
+slate beside him, and the Hearthgate city vox murmured low in his ear. The Council had
+been called for dawn. The cordon on Silo Row had stood down at dusk.
+
+"We have a location?"
+
+Brenner had it. He had the port survey chart up, and the registry beside it, and he put
+his finger on the house. Sallis and Daughters: Number 7, the Quay of Weights. It was the
+weigh-guild's quay, about a kilometre downriver of Silo Row. The house was four storeys of
+merchant stone built flush to the quay front, with the counting-house on the ground floor
+and the family living above. Out back it had a private river landing, stone stairs down to
+the water, and on one side a walled cart yard. What was inside it, the registry did not
+say.
+
+"Which two are the ones I need to chat to?"
+
+Brenner had their names from their house passes. Abner Coyle was the cart's driver: the
+older one, short-sighted, with the cough. Rudd Kemp was the plate man, the one who had put
+a round through Tey's plate off the tailboard, and then run. Both of them were in the east
+vault at Fourteen, with the rest from the oven halls.
+
+"I remember what they look like."
+
+He went along to the bunks to see who was up. Most of the Light were asleep. Kell had the
+ramp watch, and Morcant was out on the water round in the vaults. Corvane was awake,
+healed and restless, cleaning his revolver. Nessa sat on her bunk oiling the Sisters. And
+at the end of the row Dag Holloway sat up in his collar, not sleeping.
+
+"We go out to the vault."
+
+---
+
+The east vault was a long stone undercroft under the high field's granary. Morcant had
+been round it with the water, and the lamps were lit down its length. About thirty
+prisoners lay in rows on the straw, cuffed to the floor rings, and it smelled of men who
+had been kept two days. Kemp and Coyle were cuffed near the back. Kemp was awake, and
+watching the door. Coyle was asleep sitting up.
+
+At about 2242 Tamsin walked down the rows to Rudd Kemp.
+
+"This one."
+
+Then to Abner Coyle.
+
+"This one."
+
+And he walked out.
+
+Morcant unlocked their rings. Corvane and Dag hauled Kemp up between them, and Nessa woke
+Coyle and walked him, and Morcant locked the vault behind them. Nessa kept the two of them
+apart without being told; it was an old habit of her trade. Kemp went into the gatehouse
+guardroom, which had a table, two stools and a lamp, and Coyle into the old vox room next
+door. Dag took Kemp's door, and Corvane took Coyle's. Kemp said nothing at all, and
+watched everything. Coyle coughed, and shook, and kept asking what was happening.
+
+Outside the two doors, Tamsin looked at Nessa.
+
+"I bet I can crack Kemp before you can Coyle."
+
+He named the stakes, and they were not Thrones.
+
+"If you win, I train you on all the knife and hand-to-hand I know. But if I win, you owe
+me a one-on-one bare fist in the ring."
+
+Nessa thought about it for about a second.
+
+"Either way I get my hands on you. Deal."
+
+They went in, one to each door.
+
+---
+
+At about 2246 Tamsin sat down across the table from Kemp. Kemp sat straight on his stool,
+with his cuffed hands on the table in front of him, and waited.
+
+"Rudd Kemp, family heirloom man, ran when it got hard... ties to Sallis men. I'm not just
+some raider taking you in. I'm an Interrogator, and that's what I do. So make this easy
+for me: where is she at?"
+
+Kemp gave him the least he could.
+
+"Home. Where she always is. You've had the house off the registry, I'd wager."
+
+Then, because one word had stung him:
+
+"I ran because the cart was done. Not me."
+
+Next door, Coyle was already talking. Nessa had started with his cough, and she was kind
+about it, and then she was kind about what was going to happen to him. Coyle was
+frightened, and he talked.
+
+---
+
+At about 2249 Tamsin laid the house out for him himself.
+
+"Number 7, downriver of Silo Row. Sallis and Daughters, tall merchant house, four storeys,
+flat to the quay front, sound familiar? Yeah, I know. Family lives above and a private
+river landing out back. I know it. But what's inside is for you to tell. Work with me and
+I can work with you."
+
+Kemp had guessed he would know the house. The offer, he had not expected. He looked at
+Tamsin for a long moment, and then he gave him the inside, as it had been on his last
+night there. The ground floor was the counting-house, with the clerks in it by day. At
+night there were two men on the street door and one on the river landing. The widow slept
+on the third floor. The strongroom was in the cellar.
+
+Then he asked the thing that was eating at him, and he asked it honestly.
+
+"What's she done? I drive her money. I don't count it."
+
+Through the wall, Nessa's voice was low and even, and Coyle's came back at her fast and
+wet with the cough.
+
+---
+
+At about 2252 Tamsin told him what she had done.
+
+"Plaguing the innocent and implanting spores in people to turn them into a mindless horde
+or walkers... you wanna be a part of that? You can be, and suffer for it in my report, or
+I say in there that you had no idea and cooperated nicely. How about that? Speak and
+you'll get out nicely."
+
+Kemp went grey. But he was not a man who opened up because he was told to, and he did not
+open up now. He wanted it proven.
+
+"Prove it. Show me. Then I'll tell you every door in that house."
+
+Next door Coyle had a coughing fit, a long one, and when it was over he had lost the
+thread of what he had been saying.
+
+---
+
+At about 2255 Tamsin opened his satchel and took out the bundle from Hemmet's rooms. He
+laid the receipts out on the table in front of Kemp one by one: six years of them, the
+triple payments, every one stamped *Sallis & Daughters, Quay of Weights*, and every one
+*for the Lamps bake*.
+
+"Now first think about it... I'm the Inquisition: you think I come over here to throw
+around false accusations and destroy silos and take out bakers for no reason? Bakers? For
+bread? Use your brain... For as many people as you know, most of them are in on it and
+fine with it because they get paid. Want proof? Here you go... Want to fix yourself, use
+your brain."
+
+Kemp read them. He read every one of them, slowly, with his cuffed hands flat on the table
+on either side. He knew the stamp. He had driven that money.
+
+He had said what he would do if it was proven, and he kept his word. He gave Tamsin every
+door in the house.
+
+The street door was iron-banded and barred on the inside at night, with two men on it. The
+clerks' side door opened off the cart yard; it was kept locked, and the house steward had
+the key. The river landing door had one man on it, and behind it were the cellar stair and
+the strongroom. There was a coal chute from the yard down into the cellar. It was never
+barred, and a man could fit down it. There was a skylight over the stairwell, on the flat
+roof. And at night Old Brannoch, the widow's own man, slept across her door on the third
+floor.
+
+Four men, on a normal night.
+
+Next door, Coyle had found his thread again.
+
+---
+
+At about 2258:
+
+"Guards, locks, how many people: I know you know, you're holding it from me. Don't make me
+add that to my report. Wanna help stop a woman who will plague a whole world? Fine, I'll
+fix it myself still. Want to make a difference and go down a different path... now that's
+a man who won't run. But from what I'm seeing you already run from problems well enough...
+that right?"
+
+Kemp gave him the rest of that. The street door had a bar and a chain on it. The
+strongroom door had a combination lock, and two people knew the combination: the widow,
+and her steward, Ammon Price, who kept the side-door key as well. In the house there were
+the widow, Hanne; her daughter, Miss Ilse, about thirty-five, who kept the books and lived
+on the fourth floor; Price, on the second floor; a cook and two maids, up in the attic;
+Old Brannoch; and the four night men.
+
+Then he looked up, and answered the jab.
+
+"I'm not running now. Am I."
+
+Next door it had gone very quiet, and Nessa's voice had dropped very low.
+
+---
+
+At about 2300:
+
+"Getting there, but you're still holding more: what they carry, what's important in there,
+who has what permissions, what she does and when she's there. If she's a merchant she goes
+out and comes back. Spit it out, tell me everything you know, and I'll make sure it goes
+on paper."
+
+Kemp looked at the receipts on the table for a long moment.
+
+And Rudd Kemp broke.
+
+He told Tamsin what they carried. The two on the street door had stub carbines and clubs.
+The landing man had a pump shotgun. Old Brannoch was an old Guard veteran, about sixty,
+with a heavy stub pistol and a long knife, and he never slept deep.
+
+He told him what mattered inside. The strongroom held coin, and deeds, and the house's
+true ledgers. There were two sets of books: a clean set for the Administratum, in Miss
+Ilse's counting-room on the fourth floor, and the true set, locked away below.
+
+He told him who held what. Price had every key in the house, and the strongroom's
+combination. Miss Ilse signed for the house and kept the books. Brannoch had the widow's
+person, and the night men answered to him.
+
+And he told him her days. Every morning at nine she went out to the weigh-guild's exchange
+on the Quay, with Brannoch and one man, and she was home by noon. Every second evening at
+six she went to chapel, at the old chapel on Chapel Square by the Lamplighters' Tower,
+with Brannoch, and she was home by eight. Otherwise she never went out after dark. Whether
+she was keeping to any of it now, with her cart never come home, Kemp did not know.
+
+"Put me in front of anyone you like. I'll say it."
+
+Next door, Coyle was still on the edge of it. Nessa had not got him there.
+
+Tamsin had won the bet. Nessa owed him a bare-fist bout in the ring.
+
+---
+
+At about 2302 Nessa came out of the vox room. She stopped in the guardroom door and looked
+at Kemp, still talking, and at the receipts spread out on the table in front of him. Then
+she looked at Tamsin for a long moment.
+
+"So next time I shouldn't use the tools in my hand? Gosh, I think that sounds like salt."
+
+"Salt? I'm a smuggler's daughter. I *invented* salt."
+
+"Dag, Corv, take them back."
+
+Dag and Corvane walked Kemp and Coyle back to the east vault, and Morcant locked it behind
+them. Tamsin gathered the receipts up off the table and put them back in his satchel.
+
+
+## Chapter 161: Silent Kits
+
+At about 2310 Tamsin went back to the ship, to Kell on the ramp watch, and gave him
+everything Kemp had given: every door, every man, every key and every hour. Then he left
+the plan to Kell.
+
+Kell had it inside a few minutes, the way he always did: the facts, then the next step.
+Tomorrow was eyes. Isk would go up onto a roof over the Quay of Weights before dawn and
+stay there. Nessa would be at the weigh-guild's exchange at nine, when the widow came.
+Sorel would be on Brannoch. Brenner would be up in the Valk with his auspex, counting the
+bodies in No. 7 through its walls. And they would find out which nights were her chapel
+nights. Then they would take her, one of two ways. If she kept her routine, at the chapel.
+If she didn't, at the house, at night: Nessa and Sorel down the coal chute into the
+cellar; Tamsin, Kell and Varga in by the skylight; Price for the keys; then Brannoch; then
+her. The true ledgers out of the strongroom. The household locked in their rooms. And out
+by the river landing to Mira. Morcant, Hollis, Tey, Tavi, Dace, Teo and Dag would hold the
+vaults and the ship. It would be tomorrow night, or the night after.
+
+Tamsin laughed.
+
+"You know, I figured you'd have a whole layout for it. If it was me I'd just rush it: they
+have scrap weapons and a few guards. But smarter is better no matter the situation. Sounds
+good to me."
+
+Kell gave him a look. It was the look of a man who had heard the word *rush*.
+
+"Uhhh, I'll think about it, Sergeant. Make sure you tell everyone silent kits, then."
+
+"Silent kits. Done."
+
+---
+
+At about 2312 Tamsin went to Ollin.
+
+Ollin was in the cargo office by the cage, still up past eleven under one lamp, with his
+slate in his hand. He was logging the two hauls, the weigh-house's and the oven halls',
+crate by crate. Behind him the two coolers hummed in the hold.
+
+The phosphex was the first thing. Tamsin wanted it to go to Kesh, through Aldwyn, as
+evidence: so that she could see how the garden had got its hands on it. The receipts might
+show that too.
+
+"Kesh can have it with my blessing. I'll seal it in a lead box till Aldwyn."
+
+"Anyway, I need a silenced gun to bring up, silenced and concealable."
+
+Ollin had four silenced stub pistols in the cage. Three had come from Crane Yard 6, and
+one of those had since been cleaned up. One had come from Quay 4, and it had been badly
+kept. The fourth was the weigh-house's, from Silo Row, the cleanest of them all and barely
+fired. Sorel had his own. Ollin put the weigh-house pistol on the counter, and beside it a
+shoulder rig that would sit under a coat. There was a crate of armour-piercing stub rounds
+off the weigh-house too, he said, four boxes of it, if plates were a worry.
+
+Tamsin signed for the pistol. He strapped the shoulder rig on over his carapace, under the
+coat, and loaded the magazine with armour-piercing. It took eight.
+
+"We got any more mags we found? No way this guy had one round in the gun."
+
+Two spare magazines had been in the same cupboard at the weigh-house; they were on the
+haul list. And the Crane Yard pistols took the same pattern. Ollin handed him three
+spares, and they sat at the counter and loaded them together, round by round: eight in the
+gun, and twenty-four more.
+
+Then Tamsin thought out loud about Dace. Dace's old breaching shield, and the Arbites
+suppression shield sitting in the cage: it was ugly, but it worked, and maybe Dace could
+make his own better with it.
+
+"Tell him in the morning," said Ollin. "He'll want both on his bench."
+
+Tamsin asked to see a kukri. Ollin brought out the two from the weigh-house crate, both
+Forge Bend pattern, and Tamsin took the clean one for the quiet work.
+
+"Better than my knife."
+
+Ollin dug in the crate and found its own leather scabbard, the weigh-guard's, on a belt
+frog that would sit at the small of the back or on the hip. Tamsin hung it at the small of
+his back, with the handle out to the left, for his left hand.
+
+He stayed leaning on the counter.
+
+"I already slept. I'm not even tired..."
+
+"Then be not tired somewhere that isn't my office. I've two hauls to log."
+
+---
+
+At about 2328 Tamsin went down the stair beside the hold to the lower deck, to Dace.
+
+Dace was still at his bench in the forge, late, under one lamp, with the small forge
+banked low. Sorel's hellgun lay stripped in front of him, about a third of the way
+rebuilt, and Dag's old irons hung on a hook by the door. Sallow's medal had been finished
+long since, and she wore it every day. Her new carbine was done on Dace's side of the
+bench.
+
+"Your half? So when does Sallow get her carbine? And Sorel won't have his hellgun for this
+next one?"
+
+Dace answered them in order, plainly. Sallow was still carrying her old lascarbine. The
+new one was finished on his side, and it waited only on Ferro's charger, which was a day
+of Ferro's bench. With Kesh's order that Ferro open nothing before Aldwyn came, Ferro was
+free from tomorrow. Sorel's hellgun was in pieces on its own base, a third rebuilt, and
+without it Sorel had only his silenced stub pistol and his shock baton. Dace could put it
+back together the way it had been, about two hours tonight, and the build would lose the
+day. Or Ollin could give Sorel a spare from Fourteen's haul for the job.
+
+"A spare hellgun, of course."
+
+So Sorel would carry a compact Accatran hellgun from Fourteen's haul, with two hot-shot
+packs, issued in the morning. His own would stay on Dace's bench, and the rebuild would go
+on.
+
+"And when you get a minute, go see Ollin; he has something for you."
+
+Dace put the file down at once.
+
+"Something for me?"
+
+He was already pulling his sleeves down.
+
+At about 2340, on his way out, Tamsin settled what he would wear for the widow if it came
+to the chapel, and the crowd. He would go as a man in a coat.
+
+"I'll have to wear the mesh."
+
+The spare mesh armour from the customs house had been in Ollin's cage since day 34, and it
+was silent under clothes. With it, the refractor under a coat, and no helm, bareheaded or
+hooded; the silenced pistol and the kukri. Ollin would issue the mesh in the morning. The
+loud kit would stay aboard.
+
+---
+
+At about 2350 Tamsin was in his office, and he put his vox to his mouth.
+
+"Corv, come to my office."
+
+Corvane was at the door in under a minute, with his revolver holstered and the slug on its
+cord at his neck.
+
+"Boss?"
+
+"Sit."
+
+Tamsin squared himself up in his chair the way an officer does. Corvane sat in front of
+the desk the way a lieutenant does who has been sent for, straight-backed, and waited for
+it.
+
+Tamsin asked him first what his role was. Corvane gave it to him the way he would have
+given it on a bridge.
+
+"The man you point at their best, boss. Up close. Your flank in the close rooms."
+
+And then:
+
+"I do not cross open ground for it."
+
+Tamsin asked whether he was good with both, the gun and the sword. Yes, said Corvane,
+both. And he said it before Tamsin could: the Ogryn and the meadow had not been his best.
+
+"Calm down, I am not here to scold you... You are one who people look up to, believe it or
+not. A man who runs in first and fights inside the fire, but a man who makes himself
+vulnerable is not a good look. All I ask is you be more mindful of your surroundings, take
+your time with your shots even. If you only have to hit one or two shots, sacrifice some
+of your time to make sure your shot hits. Your sword work is very impressive and I see no
+harm in it, but keep at it and make it so it will do you better than now. I feel as if the
+sabre you want will be a hindrance to your combat ability due to its less powerful hits,
+but your choice is your choice."
+
+Corvane took it the way an officer takes a fair word. He nodded once. From now on, he
+said, it would be one good shot over three hopeful ones.
+
+The sabre was Varo's, the commissar's power sabre with the gilded aquila basket hilt, in
+Tamsin's keeping, and Corvane had had his eye on it for a while.
+
+"It is a beautiful blade. And you are right: it cuts, it does not break. I will keep the
+sword I have, and earn its name."
+
+"Here to make my team better, not worse. Last time we had this talk it was a little
+different."
+
+Corvane looked slowly round the room, corners first, the way he read a breach, for the
+trap. There was none. A breath of a laugh got out of him.
+
+"Last time you told me my footwork was terrible and then called me the most gullible man
+on the ship."
+
+Then, dry:
+
+"I vowed it would not happen twice. So I will ask: this one is real?"
+
+He looked at Tamsin, and saw that it was.
+
+"Then thank you. This one I will keep."
+
+
+## Chapter 162: Rain on a Roof
+
+At about 0002 on day 50 Tamsin went forward to the astropaths' cabin.
+
+The five of them shared a quiet cabin at the front of the ship. Four were asleep.
+Seraphine Wenlock lay awake on her bunk with a damp cloth over her eyes. She had sent his
+report to Kesh in the afternoon and taken Kesh's answer at half past ten, and both had
+cost her. She was about seventy, sixty-one years soul-bound, with her white hair cropped
+short and a thin, worn face, in a grey choir-robe. Under the cloth her eyes were
+milk-white and blind. She knew him before he spoke; an astropath feels a mind at the door.
+
+"Interrogator. Come in. Quietly, please; the others sleep badly."
+
+"What would you like to happen after we get back to my rest point? I bet my Inquisitor
+would like to talk to you, but that's another thing. Plans when you get there?"
+
+Nobody had asked an astropath about her plans in a long time, she said. Her four came
+first. The Telepathica had healers, the quiet kind, for minds that had been through what
+theirs had, and she would see the four into their hands herself. As for her, the
+Telepathica would put her somewhere warm to fade.
+
+"I notice your ship has no voice of its own... I would rather be useful than warm."
+
+"I see you read my mind already."
+
+"I did not read you, Interrogator; that would be very rude. Your mind is loud; I hear its
+shape, not its words. And the shape was rather obvious."
+
+Then:
+
+"Ask your Inquisitor. If she says yes, and the Telepathica lets me go, I will be your
+voice."
+
+"How are you holding up so far?"
+
+She was tired. A sending cost more at seventy than it had at forty, and the nights were
+worse than the days. For nine days the garden had lain on their minds with its soft
+weight, like moss over a stone. It was gone now, but they remembered it.
+
+"Alive. Heard. Asked what I want. It has been a very good week."
+
+"Is there any way we can help you relax a little more?"
+
+She had three things, and she had plainly thought of them before. Real leaf tea, not the
+ship's recaf. A quarter of an hour at the shrine at dawn, so that the choir could keep its
+dawn hymn. And her four moved farther from the hold. They heard the prisoners in their
+sleep, she said, and not with their ears.
+
+"I'll see what I can do. I thank you. Try and find some rest."
+
+---
+
+He went back to Ollin, still logging in the cargo office. There was no real leaf tea
+aboard. Ollin did not have to look; he would have remembered logging it. But the Quay of
+Weights would have a tea-seller, and Nessa would be at the market in the morning.
+
+"Give it to her when she comes to grab her kit for the day, and tell her I said to buy
+some."
+
+So a few Thrones would go out with Nessa's kit in the morning, with the Interrogator's
+word to buy real leaf tea.
+
+"Oh, and Ollin... don't act like you don't want to see me."
+
+"I'm always glad to see you, Interrogator. It's the paperwork that follows you about I
+mind."
+
+A pause.
+
+"Mostly."
+
+---
+
+At about 0015 Tamsin went aft to the shrine, beside the mat and the weights corner, and
+set it up for the morning. He cleaned the brass aquila in its niche. He took fresh candles
+from the shrine's box and set five of them ready. He dragged the long crate-frame bench
+round from the weights corner to face the niche, where five could sit. And he hung a slate
+on the hatch, in his own hand.
+
+Then he went to Kell on the ramp, and told him to hold off the dawn training, the mat, the
+weights, and Tey and Varga's pistol drill, until the astropaths were done at the shrine.
+
+"Done. Quiet till the choir's finished."
+
+He would tell Tey and Varga at the five o'clock brief. Isk and Sorel would be gone before
+dawn anyway.
+
+---
+
+At about 0020 Tamsin went forward again to the astropaths' cabin, and opened the door
+quietly.
+
+"Hello."
+
+Benet Rowe, the youngest of them, nineteen, jolted upright on his bunk, gasping.
+
+"Who, who is it?"
+
+Saskia Thorne reached across from the next bunk and gripped his wrist. She was the
+steadiest of them, about twenty-eight, and she had been asleep curled against the
+bulkhead. Lene Varick had her fists knotted in her blanket. Halden Moss, the quiet one,
+sat up slowly. All four of them turned their blind faces to the door. Seraphine spoke from
+under her cloth, half asleep.
+
+"It is the Interrogator, children. He is kind. Loud, but kind."
+
+"How far do you have to be for you not to be bothered by them?"
+
+Saskia answered first. Most of the minds around them, she said, were rain on a roof: you
+stopped hearing it after a while. But the few with the garden in them were loud, like a
+smell. Steel helped, and distance helped: a hundred paces or more. Off the ship was best.
+And away from the vaults too, said Lene; the Sixth's men all had it in them.
+
+A drugged sleep dimmed a mind for hours, said Halden, slowly, round the stammer he had
+brought out of the choir-house. A blow was a poor, short sleep.
+
+Three were the loudest. The fine coat, who hummed the same few notes over and over: that
+was Corrow. The scribe, who counted days: that was Corlis. And worst of all, the old
+preacher on the rings. That was Brother Aske.
+
+"He's happy," said Benet.
+
+From under her cloth Seraphine said:
+
+"Please do not beat men for our sake."
+
+"I won't beat anyone. I wasn't going to. I will put them to sleep."
+
+Of his own mind they would say only a little. They did not look into a mind without leave,
+Saskia said, and they would rather not look tonight. But from the outside he was loud, and
+steady, like a bell rung a great many times.
+
+"I will fix your problem, with due time."
+
+---
+
+He went back to Ollin.
+
+"I need sedatives for three prisoners tonight."
+
+That was not the stores; that was Sallow. Ollin sent him on to the medicae.
+
+At about 0030 he was there. Pim was asleep. Vosk lay strapped down on the treatment couch
+in his purge, and Dag's fresh dressing had been done. Sallow was washing her hands at the
+basin, and she asked which three, and why.
+
+"Corrow, Corlis, Aske. Apparently the mind readers can't sleep with them awake; I told
+them I would help them out."
+
+Sallow understood at once. She had been mopping up the astropaths' nosebleeds for two
+days, and none of them had slept. She had six doses of morphia in the Bag. She would give
+them herself, and she wanted someone at her back while she did it.
+
+"You're coming with me."
+
+"Figured I would, and you're coming with me, not me with you."
+
+They went down the stair beside the hold to the cells. Sallow listened to Governor
+Corrow's chest first, before she gave him anything. He said nothing at all, and took the
+needle with his eyes shut. Corlis watched her fill the syringe.
+
+"Is this how the Ordo kills its scribes?"
+
+"It's how a medic puts one to bed."
+
+Then they went back up to the hold, to Brother Aske on the rings. Sallow looked him over
+for a long time before she gave him anything, and then she gave him only half. He smiled
+up at her.
+
+"Sleep, sister? The garden never sleeps."
+
+He was asleep before he had finished the thought. Sallow sat with him ten minutes anyway,
+counting his breaths.
+
+By about 0045 all three were under, in a deep sleep that would hold till about noon.
+Sallow had three doses of morphia left.
+
+
+## Chapter 163: Affirmative
+
+At about 0050 Tamsin went back to the medicae with Sallow.
+
+Pim was still asleep. Dag's dressing was fresh. And Commissar Vosk lay strapped to the
+treatment couch on the third day of his purge, grey, with the tube in his arm and Dross's
+coat on the hook by the door, and his eyes shut.
+
+Tamsin and Sallow talked over the basin about the three of them: the farm boy, Dunn's
+fist, and the Sixth's commissar.
+
+"You keep bringing home strays," said Sallow.
+
+Tamsin said what he thought of a commissar's trade: the good ones never shot their own.
+
+Vosk had been awake the whole time.
+
+"He is right, medic. The good ones never have to draw. I was not one of the good ones.
+Yet."
+
+Tamsin turned to the couch.
+
+"Almost done dying yet? Or are you going to pull through for me?"
+
+"I'll pull through. For you, if you like. For them, mostly."
+
+Sallow gave it to him flat. This was the third day of a purge that ran about seven. The
+fever had broken at ten. Four more days.
+
+Tamsin told Vosk that Kesh had seen worse than him; a broken commissar was the least of
+her worries. Vosk said he would try not to be her worry.
+
+Then they talked about who aboard had asked him why he was here. Tey never had; Tey was a
+good guard. Pim had asked whether he was going to shoot him. And Corvane had asked him
+plainly. Corvane had sat with him the night before and told him about Drachen, and about
+the collar.
+
+"He's still not sure he's earned it."
+
+"He knows he earned it; he's a fool if he still thinks he has to prove it."
+
+"Then tell him. He'll believe it from you."
+
+"Told him today he needs to work on a couple things but he's doing a good job. Good
+coaching, but from the way he first realised... he..."
+
+Tamsin stopped. He did not finish it. He walked out.
+
+---
+
+At about 0100 he went to find Corvane.
+
+Corvane was at the range in the hold, alone. He was firing slow single shots with his
+revolver at the far frame, one at a time, and taking his time over every one.
+
+At about 0105 Tamsin stood behind him, and Corvane holstered the revolver and came to
+attention.
+
+"Corvane, Light-bringer duelist, former lieutenant of traitor lord Drachen... I remember
+the night I took your collar off you..."
+
+"Varsaine turned the key. But it was your word that put it in his hand."
+
+"Why did the collar get taken off?"
+
+Corvane answered it like a report: for the bridge, for standing against Drachen there, and
+by the Inquisitor's judgement.
+
+"WRONG!"
+
+Corvane did not move. Then, slowly:
+
+"...Because I earned it, boss?"
+
+"Affirmative. I'm an Inquisitor, don't think you can withhold information from me. You
+make me proud, Corv... a damn good swordsman, almost to the likes of me... but when I see
+you doubt yourself and make rookie mistakes..."
+
+He touched the slug on its cord at Corvane's neck.
+
+"...it makes me sad... not disappointed, sad. Know you earned your spot on this team like
+anyone else. But hold it more, because you're better than some of them, not in an
+egotistical way. In your class, you own your role; don't make me explain again why I have
+it to you."
+
+Corvane broke from attention, for the first time. He said it very softly.
+
+"...That is what the first door felt like."
+
+Then he steadied, and something like a spark came into his face.
+
+"Almost to the likes of you, boss?"
+
+And:
+
+"I own my role. You will not have to explain it again."
+
+"Then don't make me have to come here and explain something that is not. And don't get
+shot."
+
+"Yes, boss."
+
+His hand went to the slug.
+
+"The last one was poor company."
+
+---
+
+At about 0112 Tamsin went to his cabin and slept for three hours.
+
+It was a quiet night. Corrow and Corlis slept in the cells under Sallow's morphia, and
+Aske on the rings, and forward in their cabin the astropaths slept too.
+
+
+## Chapter 164: Born Unimportant
+
+At about 0412 Tamsin woke. Kell was in the galley with the recaf, waking Isk, Sorel, Nessa
+and Brenner for the five o'clock brief. Ollin was laying out the kits: Sorel's spare
+Accatran, Nessa's tea money, Tamsin's mesh. In the side hangar Mira was readying the Valk.
+
+At about 0420 Tamsin went to Kell.
+
+"Just wanted to know what kit I'm wearing and where I stand; the rest is yours."
+
+Kell told him. He would be in the Valk with Brenner and Mira, high over the river, in
+command, and every eye would report to him. His face stayed off the Quay in daylight: the
+Row had seen it, and the palace, and Chapel Square, all in the last day. He would wear the
+mesh under a civilian coat, with the refractor, the silenced pistol and the kukri, dressed
+for the chapel at six if it came to that. Vigil and the sawn-off would ride in the Valk.
+
+At about 0425 Ollin issued it: the mesh from the customs house, a plain long coat of grey
+wool from the stores, and a soft cap; and Vigil and the sawn-off in a canvas gun bag for
+the Valk. Every pack aboard had been recharged at the coupling overnight, and every
+magazine and shell loop topped up. Ollin did that without being asked. It was his job.
+Tamsin signed.
+
+Kell gave the brief at five, and told Tey and Varga the mat stayed quiet until the choir
+was done.
+
+---
+
+At about 0526 Mira gave Tamsin the sums. It was an hour to Hearthgate. Lifting at half
+past five would put Isk down at half past six, in daylight. Flat out, she could have him
+there at about ten past.
+
+"Need him down there in the dark, do what you must."
+
+Mira flew it flat out: a low, hard run up the river with every light off, and she flew it
+clean. At about 0602 she put Isk down behind the counting-house across the Quay of Weights
+from No. 7, in the last of the dark.
+
+Isk went up the back of the counting-house and over the roof edge, and a porter with a
+handcart on the quay below saw him go. The porter stopped and stared up at a man going
+over a roof edge at six in the morning. Then he shrugged, and went on. It was Lamps week,
+and there were men up on half the roofs in Hearthgate stringing lamps.
+
+At about 0606 Isk was in place on the counting-house roof, down behind the parapet and a
+coil of lamp-line, with a straight look across the quay at No. 7's front and its yard
+gate.
+
+Mira set Nessa and Sorel down at the old barge landing, three hundred metres downriver, to
+walk in with the dawn crowd. Then she climbed, and held high over the river.
+
+Brenner put his auspex on No. 7 and swept it, and the house came up on his screen full and
+clear. Twelve people, and three dogs. On the ground floor, two by the street door, awake
+and standing, and one by the river-landing door, awake and sitting. In the cart yard one,
+awake and walking, and three warm shapes the size of dogs by the gate. On the second floor
+one lying still, and one on the stair landing, awake and pacing. On the third floor two:
+one lying still, and one sitting up against the door. On the fourth floor one, lying
+still. In the attic three lay still, and one was just sitting up.
+
+Brenner read it off for Tamsin. Six were awake and posted: Kemp's four, and two more, one
+in the yard and one on the stair. She had doubled up.
+
+At about 0612 Tamsin came on the bead.
+
+"Stay down and look like someone unimportant."
+
+Isk clicked once.
+
+"Unimportant," said Sorel. "Easy."
+
+"I was born unimportant," said Nessa.
+
+---
+
+The Quay of Weights woke up around them. Carts came down it, and porters, and the stalls
+by the exchange opened, under the festival lamps strung from house to house.
+
+At about 0712 Isk came on the bead.
+
+"Bell."
+
+The clerks' side door off the cart yard had opened. A maid came out with two empty market
+baskets, and the yard man came out with her. He was a hired man with a pump shotgun on a
+sling, and he left the three dogs in the yard behind the gate. He walked her up the Quay
+toward the market stalls by the exchange. The house would not let even a maid out alone
+now. On Brenner's screen the yard's warm shape left with a small one, and the dogs stayed.
+
+Tamsin had them in the magnoculars from the Valk.
+
+At about 0715:
+
+"Nessa, Sorel, there is a girl with a big man; he has a shotgun and a plate. She seems
+important; see if you can get close and listen, nothing more."
+
+Nessa drifted in from the tea stall with her packet, and she was just another woman at the
+market. Sorel ambled past the bread stall, eating. The escort watched the crowd, and he
+saw neither of them.
+
+The maid stopped at the bread stall, and the baker-woman knew her.
+
+"Morning, Liss. Your mistress not at the exchange today, love?"
+
+Liss was about sixteen, and she was frightened.
+
+"She's not left her room since yesterday. Not for the exchange, not for chapel. Old
+Brannoch sleeps across her door like a dog. We're all to stay in."
+
+"And chapel's tonight, isn't it?"
+
+"Not for her. She's sent word to the Father she's poorly."
+
+The escort said it low, to no one, with his eyes on the crowd.
+
+"Double watches till the Lamps are over. The old man's orders."
+
+Nessa heard every word of it, and passed it up on the bead. Then she bought the tea: real
+leaf, in a twist of paper, for a few Thrones.
+
+The chapel was off. The widow had gone to ground. Tonight was a chapel night, and she
+would not go.
+
+---
+
+At about 0722 Tamsin gave them his read.
+
+"We have to make a move fast though; she's not sitting in there doing nothing, she's
+sitting in there getting a ride out of here. She knows. But I know too."
+
+Brenner said what that meant. If she was waiting on a way out, it was the *Tender* at the
+Lamps, or a boat off her own landing any night she liked. So it had to be tonight. He
+would keep the auspex on the landing.
+
+"Wish I could be down there myself... but I suppose not. Take us back."
+
+On their way out, Nessa and Sorel walked past the house once, and looked. The cart yard
+had a high brick wall, and a barred double gate on a chain. Three big farm dogs were loose
+in the yard behind it, and they barked at anyone who came near the gate. The yard man had
+a lean-to by the gate. The coal chute was inside the yard: an iron hatch in the paving
+against the house wall, with a plain drop latch and no padlock. It was unbarred, as Kemp
+had said, but it was behind the gate and the dogs. Round the back, the river landing was
+stone stairs down to the water, with the landing man in its doorway, and the house's own
+skiff tied up below.
+
+From his roof Isk gave them the top of the house. It was flat, with a low parapet, and
+there was a glass skylight over the stairwell beside a chimney stack. There was nobody on
+it.
+
+At about 0745 Mira lifted Nessa and Sorel off the old barge landing, with the tea safe in
+Nessa's shawl. Isk stayed on his roof. On the way home a squall front came across the
+plateau, and it was a rough ride and twenty minutes late, and at about 0905 Mira set the
+Valk down at Fourteen.
+
+
+## Chapter 165: I Made You Kneel
+
+While they were gone the choir had sung at dawn. Five voices had sung the hymn at the
+shrine, by Tamsin's candles, and Kell had kept the mat quiet until they were done.
+
+At about 0910 Tamsin told Kell what he thought. She was waiting for a way out. So they
+moved fast; tonight; and by the quiet doors.
+
+Kell made the night plan, and laid it out the way he always did, one step after the next.
+First, Nessa would dart the three hounds from the top of the yard wall. Then she and Sorel
+would go over the wall, dart the yard man in his lean-to, and go down the coal chute into
+the cellar, past the strongroom and up the cellar stair, and take the landing man from
+behind. Tamsin, Kell and Varga would cross the roofs from three houses down, with Varga's
+pack lifting them up one at a time, and go in by the skylight: the man on the stair
+landing first, then Price, for the keys and the combination, then Brannoch at her door,
+Tamsin and Kell together, and fast. The widow would go out by the river door into her own
+skiff, and down the river to Mira, waiting off the old barge landing. No Valk over the
+house. The two on the street door would never know. Isk would stay on his roof through the
+change of watch, and they would go in in the quietest hour after it.
+
+And Corvane was fit, Kell said. That was the boss's call.
+
+At about 0912 Tamsin went to fetch Corvane himself. Corvane was on the mat at his footwork
+drills.
+
+"Bored? Want to get some action?"
+
+"Starving."
+
+Then, carefully:
+
+"How quiet? I will mind my ground."
+
+"Pretty quiet; get Ollin to kit you up with something not as big and loud."
+
+Ollin gave Corvane one of the Crane Yard silenced pistols, with armour-piercing magazines
+for it. Corvane kept his power sword; unpowered it made no sound, and powered it hummed.
+Ollin wrapped his carapace plates in cloth at the joints, and found him a pair of soft
+boots, which was Ollin's own idea.
+
+At about 0918:
+
+"Roof, with me and Kell."
+
+So the roof team was Tamsin, Kell, Varga and Corvane. Nessa and Sorel had the chute. Isk
+had his roof, and Brenner and Mira would be in the Valk, for the skiff off the old barge
+landing.
+
+---
+
+At about 0925 Tamsin took two practice swords off the rack, and held one out to Corvane.
+
+"Let's run a round on the mat. We can settle who is in denial and who is better."
+
+Blunt practice swords, first to five. Tey, Hollis, Tavi and Dag came to watch, and Kell,
+with his mug.
+
+Tamsin had the first attack. He came in with a lunge, and Corvane got his blade across it
+and blocked it. Tamsin kept coming off the block with a rising slice. It was scrappy, and
+it should not have worked, but Corvane's guard was a hair late, and the blunt edge caught
+him coming up. One to nothing.
+
+Corvane opened the next one, and the cut came from nowhere. Tamsin saw it, and was there
+to meet it, and it went through anyway and caught him clean. One all.
+
+Tamsin went low. He slid a slice in at Corvane's shins, and Corvane, set high, never got
+down to it. Two to one. From then on Corvane kept a guard on the low line.
+
+Corvane came in again, and Tamsin parried him hard and riposted straight off the parry,
+and it was in before Corvane could get back. Three to one.
+
+Corvane came again, and Tamsin parried again, and cut, and Corvane's block was late. Four
+to one.
+
+Then the long one. Corvane came in, and his bad knee buckled under him in the lunge.
+Tamsin turned the half-strength cut aside and came over the top with an overhead, and
+Corvane, off balance, still got his blade up and blocked it. Tamsin dropped to one knee
+and sliced low, at his legs. But Corvane had been guarding the low line since the third
+touch, and he parried it, and now he had the attack. He came down at Tamsin on his knee.
+Tamsin blocked the first one. The second came straight in behind it, and caught him there,
+down on one knee. Four to two.
+
+Then Tamsin opened with the lunge again. Halfway in it became a feint, and the feint
+became a side slice, and nothing could have stopped it. Five to two.
+
+Corvane stood a moment. Then he brought the practice sword up in a salute.
+
+"Five."
+
+And:
+
+"Not almost, boss. Not even close."
+
+A grin.
+
+"But I made you kneel."
+
+The watchers made their noise, and Kell went back to his mug.
+
+---
+
+At about 0950 Tamsin racked the practice sword and went to the weights corner. Morcant was
+there, as he usually was, off the vault water round, curling the iron bar in a
+sweat-soaked vest. He had watched the bout from across the mat.
+
+"Load the bar; I'm ready for whatever you throw at me this session."
+
+Morcant loaded it heavy, but not stupid. The boss was out tonight.
+
+First the deadlift. Tamsin stood it up clean and fast, and it was the best lift Morcant
+had ever seen from him. Morcant reached for another plate for the next one, and then
+thought better of it.
+
+Then the overhead press. The bar went up to his chin and stalled there, and stayed there,
+and Morcant stepped in and caught it and racked it.
+
+"Your shoulders are a duelist's, boss. Not a lifter's."
+
+Then the carry: the plates the length of the mat and back. His forearms burned the whole
+way. He made it, just, and dropped nothing.
+
+---
+
+At about 1015 Tamsin cleaned up in his cabin and kitted for the night. It would be the
+roofs, not the chapel. Full carapace with the heavy front, and Ollin wrapped the joints in
+cloth so that nothing on him would click. The refractor. His helm, with its pict lens and
+its rebreather. The silenced pistol, with eight in it and three spare magazines, and the
+kukri at the small of his back. Vigil, the sawn-off, his grenades and the smoke would ride
+in the Valk's gun bag.
+
+Then the day passed quietly.
+
+Isk reported from his roof every hour. There was no change of watch at No. 7 all day. The
+same six men stood their double watches, and as the hours went by they grew tired.
+Brannoch never left her door. Nothing came to the landing, and the house's own skiff was
+the only boat tied up at it. After midnight the two on the street door sat down on stools
+inside it, and the landing man nodded in his doorway.
+
+At Fourteen nothing happened at all. At about ten Nessa gave Seraphine her tea. The
+astropaths slept the morning through, and in the evening their candles were lit again at
+the shrine for the evening office. At about noon the three under the morphia woke up
+groggy, Corrow and Corlis in the cells and Aske on the rings, and Sallow checked all
+three, and they were fine. Ferro spent the whole day at his bench on the charger for
+Sallow's carbine. Dace had both shields on his bench, his own and the Arbites one. And the
+Light rested in shifts, and waited for the night.
+
 # Appendix: Session notes
 
 ### Session 8 (Season Two, mission 1: Ustrennos)
