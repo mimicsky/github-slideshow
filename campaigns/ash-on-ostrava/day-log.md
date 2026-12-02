@@ -76,4 +76,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0627: Tamsin took IX's preacher off his ring to the gatehouse guardroom where he broke Kemp. The preacher walked on his own, slow and straight-backed, still gagged; the Sixth's hooded heads turned after his chain.
 - ~0628: Tamsin told the gagged preacher he'd figured out why they're all still laughing, and they can't outsmart him. The preacher laughed behind the gag and leaned back to wait.
 - ~0629: Tamsin, grinning: it took him a minute, but only a few of them know the real plot of the speech: it's not the word, it's a phrase, a signal. The preacher's laugh stopped dead and the colour left his face; his eyes went once to the door, then back, hard; his hands closed into fists.
+- ~0630: Tamsin: he's shot up every place they were; when the Tender arrives, their last hope arrives with it. Checkmate. The preacher drew a long breath at 'Tender', then leaned in and tapped his gag twice, hard: he wants to answer.
 
