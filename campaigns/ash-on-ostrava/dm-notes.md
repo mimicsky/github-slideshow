@@ -4,6 +4,8 @@
 
 **Standing note (the player, day 51, word for word):** player stated that he wants more war, wants more action and fights, he says I am too easy, I will show him I am not
 
+**The player on Tamsin's death (day 51):** nothing is scripted unless he says so. He doesn't want Tamsin to die, and would be sad if he did; if it ever happens, his 10/10 ending is a last stand in a blaze of glory, when everything and everyone else is gone. He'd like to try other stories, classes and characters someday. The dice still stand (codex Part 6: lethality real, no fudging).
+
 **How to read this file:** read down to the **STOP** line on every resume (it's short, and it includes the index of triggers). Below it are the entries: open one only when its trigger comes up. When a thread closes, move it to `archive.md`.
 
 ---
