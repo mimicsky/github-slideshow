@@ -127,4 +127,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1015: 'I guess we'll see tomorrow.' Then: 'Brother, I have a question.' Dace put the file down and gave him his full attention.
 - ~1016: Why does Dace fight? He held a door on Cadia for a man who promised his family would get out, and they didn't; he held it anyway. Now he holds doors for people who keep their promises: 'You kept yours, brother. You took the collar off.' Being a protector is his promise, and he keeps it for them. 'And Nessa.' Then a sooty hug before Tamsin could stop him.
 - ~1017: Tamsin hugged him back: spit it out; he fights for Tamsin and the family? Dace, into his shoulder: 'Yes, brother. You and the family. That's all of it.' Then, stepping back, deadpan: 'Hugging's allowed.'
+- ~1018: Tamsin found Ferro next door at his bench on his plasma pistol, binary under his breath, the sealed G-IX cooler humming behind him. 'Interrogator. You have been to see the smith.'
 
