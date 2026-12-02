@@ -54,7 +54,7 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 | Item | Galley | Hold | Total (lb) |
 | --- | --- | --- | --- |
-| Munitorum ration bricks (hand-sized, ~1 lb each; crates of 40: the player, day 51) | | 20 crates | **800.0** |
+| Munitorum ration bricks (hand-sized, **2.2 lb each** (the player, from Dark Heresy); crates of 40: 88 lb a crate) | | 20 crates (800 bricks) | **1,760.0** |
 | Tinned protein (the cannery haul, day 34) | | 3 crates + loose tins | **100.0** (the player, day 51) |
 | Oats (dry) | 16.6 | 1 sealed 50 lb sack | **66.6** |
 | Tubers | 6.5 | 2 x 25 lb sacks | **56.5** |
@@ -63,13 +63,13 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 | Powdered egg | 2.5 | 7 x 2 lb tins | **16.5** |
 | Guard ration packs (2.2 lb each, a day's ration: the player, day 51) | | 6 packs | **13.2** |
 | Tinned peaches (Ollin's hoard) | 5 tins | | **5.0** |
-| **Total meal food** | | | **1,132.5 lb** |
+| **Total meal food** | | | **2,092.5 lb** |
 
 **Not counted toward portions:** lard 6.4 lb (2.4 galley, 4.0 hold); salt 11.7 lb (3.9, 7.8); recaf 7.6 lb (1.6, 6.0); pepper-moss 0.4 lb; chilli paste 0.9 lb (Mira's jar); off-world spice, 1 tin. **Drink:** spire amasec, 8 bottles; spire wine, 2 cases (one bottle short). **Personal:** Seraphine's leaf tea (hers). **Never used:** Gallowmere grain or flour (Sallow's ban since the jars).
 
 **Rolls (day 51 ~0610):** galley: oats 10-20 lb: 16.6; grox 2-8: 6.6; tubers 3-12: 6.5; onions 1-6: 5.9; egg 1-3: 2.5; lard 1-4: 2.4; salt 1-4: 3.9; pepper-moss 0.1-0.5: 0.4; recaf 1-6: 1.6; chilli 0.2-0.9: 0.9; peaches d6: 5. Hauls: tinned protein d6+2 crates: 3, loose d10: 7; ration packs d6+4: 6. Hold (last restock the Rest, day 42): bricks d20+15: 20 crates; oat sacks d4: 1; grox 20-60: 42.2; tuber sacks d4: 2; onion nets d3: 2; egg tins d6+2: 7; lard tins d4: 2; recaf bricks d6+2: 6; salt 5-15: 7.8.
 
-**Portions (proposed by the player, day 51; pending his answers):** Light-bringers and crew 3.0 lb a day; prisoners 1.0 lb a day (lean: Hungry unless fed more); subtracted once a day at the end-of-day tally from what was cooked. **Aboard now:** 31 at 3.0 (17 Light incl. Tamsin, 5 crew (Ollin, Joren, Dannel, Pim, Dag), Pell, 5 astropaths, 3 baker witnesses) = 93 lb; 8 prisoners at 1.0 (cells: Halloran, Corlis, Hemmet, Hanne, Price, Ilse; Aske; Vosk) = 8 lb: **~101 lb a day: ~11.2 days of food (runs out ~day 62).** (For scale: a Guard daily ration pack is 2.2 lb; the 3.0 portion is more generous than the Guard's.) Fourteen's vault prisoners: whose stores, not yet decided.
+**Portions (proposed by the player, day 51; pending his answers):** Light-bringers and crew 3.0 lb a day; prisoners 1.0 lb a day (lean: Hungry unless fed more); subtracted once a day at the end-of-day tally from what was cooked. **Aboard now:** 31 at 3.0 (17 Light incl. Tamsin, 5 crew (Ollin, Joren, Dannel, Pim, Dag), Pell, 5 astropaths, 3 baker witnesses) = 93 lb; 8 prisoners at 1.0 (cells: Halloran, Corlis, Hemmet, Hanne, Price, Ilse; Aske; Vosk) = 8 lb: **~101 lb a day: ~20.7 days of food (runs out ~day 71).** (For scale: a Guard daily ration pack is 2.2 lb; the 3.0 portion is more generous than the Guard's.) Fourteen's vault prisoners: whose stores, not yet decided.
 
 ## Onboard stores: the ammo count
 
