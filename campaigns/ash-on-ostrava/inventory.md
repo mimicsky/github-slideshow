@@ -73,9 +73,9 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 ## Fourteen's stores: the vault prisoners' food (day 51)
 
-- **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
+- **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
 - **The player's ruling (day 51):** whether the grain is tainted or not, **it has no bad effect on the vault prisoners** (most are plague-touched already).
-- **88 prisoners at 1.0 lb a day = 88 lb a day: ~91 days** (the seven from IX and the Kettle Ford eight added, day 51). All of them eat it, Corrow, Coyle and Kemp included (the player confirmed: at worst it carries the seed, and the cure is coming). (At 1.0 lb they count as Hungry: -1 on CON and WIS rolls.)
+- **88 prisoners (87 now: the escapee dead) at 1.0 lb a day = 87 lb a day: ~86 days** (the seven from IX and the Kettle Ford eight added, day 51). All of them eat it, Corrow, Coyle and Kemp included (the player confirmed: at worst it carries the seed, and the cure is coming). (At 1.0 lb they count as Hungry: -1 on CON and WIS rolls.)
 - The Sixth's dormitory rations: still uncounted.
 
 ## Onboard stores: the ammo count
