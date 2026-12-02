@@ -377,6 +377,11 @@ Torvane's Mart mission.)
 | [Ferro-Ashe's heresy](#ferro-ashes-heresy) | Ferro's workshop, the sealed case, the Mechanicus |
 | [Varsaine](#varsaine) | Varsaine appears |
 
+## For later: the player's planned beats (set day 51; trigger: the Light arrives at the Rest)
+
+- **'THE SUN' (only if Tamsin has reached SECTOR renown by the time he reaches the Rest):** people come out to see him and start saying a name: **'The Sun': 'the man who brings the light down with him. Get too close to the sun... and you burn.'** A nickname that should **shock** him: a story moment that shows Tamsin's fame **growing** past what he knows. Play it as a surprise; don't telegraph.
+- **BANNER (at the Rest, when Tamsin goes to meet Kesh):** a **new interrogator** is there: **BANNER**, a man, **an ex-commissar who hates heretics**, who has **read everything about the Light and its crew**. He **doesn't like that half the Light are ex-penitents** (Nessa, Corvane, Dace, Joren, Dannel, Dag) and **has things to say about Tamsin and his crew**. **'Maybe he does some other bad stuff': the DM decides what, later** (a real rival inside the Ordo: his own methods, his own agenda; build him properly when he's met: world.md row, traits, voice). Not a twist on Gallow (Gallow's budget is closed); this is the next arc.
+
 **STOP.** Below here are the entries: open one only when its trigger in the index above comes up.
 
 ---
