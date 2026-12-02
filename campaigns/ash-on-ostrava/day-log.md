@@ -81,4 +81,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0632: Tamsin stepped back, puzzling over why the preacher looked relieved. The preacher watched him think, amused, and said nothing.
 - ~0633: Tamsin, thinking aloud: the widow isn't the passenger; someone else in that house is, someone important. The preacher closed his eyes, let out half a laugh through his nose, and shook his head once, barely.
 - ~0634: Tamsin: unless they're coming for a passenger who isn't here, someone who's supposed to be here but isn't. The amusement drained out of the preacher; he went very still and watched Tamsin hard, and swallowed. He didn't shake his head this time.
+- ~0635: Tamsin worked it out: the passenger is the Bloom, meant to come here for the Lamps, and she never will. 'Maren is mine. Safe and sound.' At 'Bloom' the preacher jerked against his chain; at 'Maren' a half-shout tore out of him behind the gag and he strained at Tamsin till the chain snapped taut. Joren put his head in, hand on his lasgun. The preacher, eyes wet and furious, was working at the gag with his teeth to speak.
 
