@@ -121,4 +121,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1007: And Mira? She doesn't fight, she flies. The Navy said she'd never fly for anyone again; Kesh gave her a Valk and Tamsin let her fly it her way. And every time she drops the ramp and they come running up it, she counts them, every one. 'That's why.' Then: he still owes her rockets.
 - ~1008: Tamsin: she forgot her word, the one where she admits she cares. Mira, through her teeth, eyes on the map: 'Family. Happy?' Teo: 'Say it louder.' Mira: 'Throne's teeth.'
 - ~1011: Tamsin went down to the forge. Dace was at Sorel's hellgun, soot to the elbows, with the rebuilt breaching shield polished and leaning against the wall: 'Brother. Come see her.'
+- ~1012: Tamsin hefted the shield: no wonder he hadn't seen Dace in a while. Dace, proud: the Arbites face riveted over his old plate, forty rivets by hand; it'll stop a heavy round from the front; a slot to look through and a notch to shoot through. 'Hit it, brother. Go on.' Sorel's hellgun next, about two more days.
 
