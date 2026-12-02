@@ -2,6 +2,8 @@
 
 **Never read any of this out to the player.** It holds secrets, nemeses and pre-rolled results; the player learns them only in play.
 
+**Standing note (the player, day 51, word for word):** player stated that he wants more war, wants more action and fights, he says I am too easy, I will show him I am not
+
 **How to read this file:** read down to the **STOP** line on every resume (it's short, and it includes the index of triggers). Below it are the entries: open one only when its trigger comes up. When a thread closes, move it to `archive.md`.
 
 ---
