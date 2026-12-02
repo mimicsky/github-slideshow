@@ -350,3 +350,6 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 - **Not yet searched:** the bodies on the ground floor and stair (H2 Locust SMG, kukri, frag; H3 sawn-off with lumen foregrip, chainsword, vox-bead; H4 holdout, combat knife, carapace chest plate, vox-bead; H5 autogun, flak), the yard man (pump shotgun, dirk, carapace chest plate), the counting room, the cellar strongroom (Price's key and combination).
 
 **Day 50 builds:** the **Arbitrator suppression shield** went into Dace's breaching shield (its face plate and pistol notch; the rest scrap). **Sallow's medic's carbine** finished (Ferro's charger); her old lascarbine parts are in it.
+
+**Day 51:** **'The Ninth's Breakfast'**, the recipe in Tamsin's hand (measured), pinned inside the galley locker door by Ollin. Anyone cooking from it: d20 + WIS vs 12; a success makes that breakfast Well fed (DM's ruling, day 51).
+
