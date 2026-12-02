@@ -116,4 +116,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1000: On the bridge, Teo and Mira were arguing over where to hide the ship: Mira wants the river gorge, six minutes from Fourteen, hidden under the lip; Teo wants the dry canyons forty kilometres past the ridge, with room to lift and turn. Mira: forty kilometres is fifteen minutes, the fight's over by then. Both looked to Tamsin.
 - ~1002: Tamsin chose safe: the ship hides in Teo's dry canyons forty kilometres past the ridge; his ship's worth a lot to him, and if the fight's over in fifteen minutes, that's his team ending it. Teo nearly cheered; Mira groaned: fine, but she'll say it was her idea when it works.
 - ~1004: Tamsin set the move for the day before the Lamps (day 54); the Light stays the night at Fourteen in case the Tender comes early. Teo: the canyons by dark on day 54, and Aldwyn's due that same day. Mira: the Valk stays with the Light, lights out on the ridge.
+- ~1005: 'I've got a question for both of you.' Teo and Mira stopped arguing and waited.
 
