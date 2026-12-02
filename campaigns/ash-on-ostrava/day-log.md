@@ -78,4 +78,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0629: Tamsin, grinning: it took him a minute, but only a few of them know the real plot of the speech: it's not the word, it's a phrase, a signal. The preacher's laugh stopped dead and the colour left his face; his eyes went once to the door, then back, hard; his hands closed into fists.
 - ~0630: Tamsin: he's shot up every place they were; when the Tender arrives, their last hope arrives with it. Checkmate. The preacher drew a long breath at 'Tender', then leaned in and tapped his gag twice, hard: he wants to answer.
 - ~0631: Tamsin got in the preacher's face: he'd get it back in blood; let the Tender come; a certain woman was meant to leave on it, and she's in a cell on his ship now. It's over. At 'a certain woman' the preacher's fists loosened and his shoulders came down; the amusement crept back into his eyes, and he stopped asking to speak.
+- ~0632: Tamsin stepped back, puzzling over why the preacher looked relieved. The preacher watched him think, amused, and said nothing.
 
