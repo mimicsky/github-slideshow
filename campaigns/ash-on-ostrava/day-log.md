@@ -59,4 +59,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0515: Tamsin needled Nessa about aim training. Nessa: every dart went where she put it; the third dog and the yard man just had thick blood. 'Want to see aim training? Stand still.' Ollin: none in stores, strong or shard; she's down to eight shard and her other loads. Nessa: 'Lovely.'
 - ~0516: Tamsin: a knife thrower who can't sling a dart, a 'lovely' skillset. Nessa held out her hand for the throwing knife he borrowed to open the widow's door 'because you couldn't', and reminded him whose dart put Brannoch down with his blade at the man's neck. 'You're welcome.'
 - ~0517: Tamsin laughed, gave Nessa her knife back ('You're welcome... Interrogator') and thanked her properly: what would they do without her? Nessa: 'Be dead in a ditch, mostly.' Then, quieter: get her more of the strong darts and she'll keep him out of it.
+- ~0518: In the galley: Corvane in an apron, the oats on the floor, the grox burning; Varga heckling with her boots up; Sorel quietly peeling tubers at the sink to help (he voted himself).
 
