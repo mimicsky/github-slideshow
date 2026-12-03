@@ -169,4 +169,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1454: Price gave his report: the widow will talk to Tamsin alone if Ilse walks free; Ilse only ever kept the trade books. She'd told Price his old master would be ashamed of him.
 - ~1455: Tamsin told Price the wrong was hers, not his. Price turned: the house carts had run to the Row after curfew twice a month, and he'd signed the cartmen's wages without asking. Ilse heard her mother called a plague rat ('Mother?'). The widow only said: 'You have a steward now, Interrogator. You'll still want me.'
 - ~1456: Tamsin laid it out in front of Ilse: zombies, thousands dead, for money. Ilse drew away from her mother ('Mother, what did you do?'). The widow asked to be taken somewhere Ilse couldn't hear, and she'd give him what he came for.
+- ~1457: Tamsin told them that was proof enough, and told the widow she was next. He left the cells and crossed the yard to the gatehouse guardroom, where Kell and Varga held the two bakers, hooded.
 
