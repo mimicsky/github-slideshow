@@ -171,4 +171,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1456: Tamsin laid it out in front of Ilse: zombies, thousands dead, for money. Ilse drew away from her mother ('Mother, what did you do?'). The widow asked to be taken somewhere Ilse couldn't hear, and she'd give him what he came for.
 - ~1457: Tamsin told them that was proof enough, and told the widow she was next. He left the cells and crossed the yard to the gatehouse guardroom, where Kell and Varga held the two bakers, hooded.
 - ~1459: Tamsin pulled the hoods off and asked how this would go. Halloran said however he wanted it; Hemmet looked at Halloran, knew he'd talked, and told Tamsin to ask him about bread.
+- ~1500: Tamsin told them they'd bake for the Lamps, willing or not. Halloran agreed: the Lamps bake runs all night on the eve, every oven on the Row, and it needs the Row's hands, Hemmet's men, and other flour than the Silo's. Hemmet named his price: you want the bread, you want me, and a man who's wanted gets paid.
 
