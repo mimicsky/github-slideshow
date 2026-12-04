@@ -229,4 +229,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2034: Tamsin called them two old sheep who'd helped poison a city on its feast day, and asked if they had any shame. Halloran wept; Hemmet said he had more than Tamsin could put on him. Pim said there were kids in that city. Dag put a hand on his shoulder, just for a second.
 - ~2035: 'Good, then prove it.' Tamsin walked out to Teo at the Valk.
 - ~2036: Tamsin asked Teo whether Hearthgate had a Munitorum store. Teo reckoned a tithe port that size would have a depot near the ground port, and the PDF airfield would know where; at this hour it would be a night clerk and a locked gate.
+- ~2037-2140: Tamsin told Teo they'd go to the Munitorum depot in the morning, and they flew home, a quiet flight. At Fourteen, Morcant met him at the ramp: the widow had asked for him twice. She was ready, she said, and Ilse was asleep.
 
