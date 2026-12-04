@@ -203,4 +203,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1712-1720: Tamsin asked Ruel for the Valk's hull-plate rite. Ruel copied it onto a slate, with the wake-litany for a new panel, on one condition: the Light's smith reads it whole, skipping nothing. Haddo had never seen him do it for anyone.
 - ~1721: Tamsin told Ruel his smith had held off precisely to do it right. Ruel said that made Dace of the cog, colours or not, gave him the slate and went back to his engine.
 - ~1722: Tamsin signed for the panel and told Haddo that caring for the machine shows a man's character, and the machine knows it. Haddo admitted his lads bang on things when they stick, and so does he, and said he'd remember. Mira had the panel strapped in and was ready to go.
+- ~1723-1735: A quiet hop back to the Row. Dag reported a quiet hour: Hemmet talked to the starter more than to anyone. The starter had taken. Hemmet asked whether the bakers would sleep at the Row tonight, so someone could feed it at first light, or go back to Fourteen.
 
