@@ -183,6 +183,7 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 ## People (the player, day 49)
 
 - **New named people get built as they're met:** a row in `world.md` (who, look, voice in a line or two, what the Light knows of their background, status), and anyone who joins the Light gets a full bio with personality, how they talk and traits. **Existing people get added to** when play shows something new about them (a backstory told, a change of heart). Only what the Light knows goes in `world.md`; anything hidden stays in `dm-notes.md`.
+- **Name clashes** (the player, day 51): only fix a new name that clashes with a **major** NPC (the Light, recurring people). Minor NPCs sharing a near-name is fine; don't stop play to rename them.
 - **Trait watch (DM, `dm-notes.md`):** for the Light and other important characters, note play that could earn, lose or turn a trait (codex house rule 9: important characters' traits can change over time, at the DM's call). When a pattern holds over a few scenes, make the change and tell the player in a line.
 
 ## End of every in-game day
