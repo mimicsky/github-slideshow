@@ -217,4 +217,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1904: He took two tins of protein and a little salt, and a pinch of spice from the galley, for Dag and Pim.
 - ~1905: 'Little faith, huh?' Tamsin went to the onions.
 - ~1906-1918: Tamsin cooked Dag and Pim's supper himself: a diced onion, both tins of protein broken up in the pan, salt and spice, tasted and spiced again, then packed back into the two tins and closed. Ollin watched the whole thing and asked to scrape the pan.
+- ~1919-2025: Teo flew Tamsin back to the Row with the two tins, a quiet night flight. At the Row, Hemmet had chalked the whole eve's bake on the bunkroom wall; the bakers had eaten his flatbread and gone to sleep. Pim was on watch; Dag was asleep by the door.
 
