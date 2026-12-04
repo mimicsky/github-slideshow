@@ -204,7 +204,7 @@ People, places, the ship, Kesh's targets and mission briefs. **Not read on resum
 | **Coll** | Old oven-man on the Row (~50), forearms like hams; one of Hemmet's floor men | **Met day 51**; picked by Hemmet to help feed the starter |
 | **Fitch** | Young oven-hand on the Row (~20), quick and thin; picked by Hemmet for the starter | **Met day 51**; fetched the water for the mother; looked to Tamsin before he moved |
 | **Chief Haddo** | PDF hangar chief at Hearthgate's ground port airfield (~50); oil to the elbows, a cog tattoo on his neck | **Met day 51**; knew Tamsin on sight |
-| **Enginseer Ruel** | PDF enginseer at Hearthgate's ground port airfield; keeps the hangar's rite-slates | **Heard of day 51** (Haddo: the hull rite is his) |
+| **Enginseer Ruel** | PDF enginseer at Hearthgate's ground port airfield; keeps the hangar's rite-slates locked in his shrine-box. Hooded red robe stained black at the hem, a bronze mask over the lower face, one servo-arm, a censer of machine-incense | **Met day 51** (Haddo: he copies rites for no one outside the cog) |
 | **Captain Idris Fell** | Captain of the Governor's household guard (~50, grey moustache, duelling pistol); thirty years outside Corrow's door | **Stood his men down for the Ordo** (day 49); tells the Council: heresy, plague, the cult, taken by the Ordo, faces unseen. Correct to the last button; 'Better you found it than the plague did' |
 | **Sergeant Bram Okonjo** | PDF sergeant, the horn relay's section (~35, steady) | Stood aside on Fell's word (day 49); his section back to barracks |
 | **Corporal Hesse** | PDF vox-tech at the Lamplighters' Tower (~25, nervous, honest) | Shut the relay down and pulled the three master valves for Tamsin (day 49) |

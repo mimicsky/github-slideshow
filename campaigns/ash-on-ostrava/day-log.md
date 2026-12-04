@@ -195,4 +195,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1646: Tamsin told Mira to hurry so they could go for the panel and the manual. She sped up the clearing and cut the ground run short, and asked whether Dag, Pim and the bakers stayed at the Row or came along.
 - ~1647-1705: Dag, Pim and the bakers stayed at the Row; Mira had the PDF corporal walk the others inside to Dag and Pim. A quiet hop to the PDF airfield at the ground port; Chief Haddo, the hangar chief, came out to meet them and knew Tamsin on sight.
 - ~1706: Tamsin asked Haddo for a panel and the slate to fit it. The panel was his to give, signed for on a chit; the hull rite-slate belonged to Enginseer Ruel, inside the hangar.
+- ~1707: Haddo said there was nothing to pay: the Munitorum bills the Ordo. He led Tamsin into the hangar to Enginseer Ruel, mid-rite on a Valkyrie's port engine; Mira stayed to load the panel.
 
