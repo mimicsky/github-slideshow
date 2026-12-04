@@ -219,4 +219,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1906-1918: Tamsin cooked Dag and Pim's supper himself: a diced onion, both tins of protein broken up in the pan, salt and spice, tasted and spiced again, then packed back into the two tins and closed. Ollin watched the whole thing and asked to scrape the pan.
 - ~1919-2025: Teo flew Tamsin back to the Row with the two tins, a quiet night flight. At the Row, Hemmet had chalked the whole eve's bake on the bunkroom wall; the bakers had eaten his flatbread and gone to sleep. Pim was on watch; Dag was asleep by the door.
 - ~2026: Tamsin set the tins down and told them to eat while it was hot. Pim said it was good; Dag agreed. It was the first thing they'd agreed on.
+- ~2027: Tamsin looked over Hemmet's chalk plan: forty ovens, two shifts, about two hundred thousand loaves, every station named. Hemmet had the mother and the mixing troughs himself.
 
