@@ -209,4 +209,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1740-1840: Tamsin and Mira flew back to Fourteen. While they were gone, a message had come from Kesh through Seraphine asking for his status by nightfall: the Lamps, the Tender, the prisoners. Brenner and Kell met Tamsin at the ramp with it; no reply had been sent.
 - ~1842: Tamsin told Brenner to draft the reply and tell Kesh everything. Brenner wrote it all, the noon test included.
 - ~1844-1855: Tamsin had Brenner add that it was time-critical, he went on impulse, and he'd accept whatever punishment Kesh set. Seraphine sent it at about 1855.
+- ~1510-1840 (while Tamsin was at the Row): the rest of the Light at Fourteen trained to schedule and did their jobs (reps: the afternoon's routine for all at Fourteen). Dace had a breakthrough at the bench: he worked out how the stock and cell housing fit on Sorel's hellgun.
 
