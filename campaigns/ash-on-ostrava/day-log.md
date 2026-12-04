@@ -204,5 +204,6 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1721: Tamsin told Ruel his smith had held off precisely to do it right. Ruel said that made Dace of the cog, colours or not, gave him the slate and went back to his engine.
 - ~1722: Tamsin signed for the panel and told Haddo that caring for the machine shows a man's character, and the machine knows it. Haddo admitted his lads bang on things when they stick, and so does he, and said he'd remember. Mira had the panel strapped in and was ready to go.
 - ~1723-1735: A quiet hop back to the Row. Dag reported a quiet hour: Hemmet talked to the starter more than to anyone. The starter had taken. Hemmet asked whether the bakers would sleep at the Row tonight, so someone could feed it at first light, or go back to Fourteen.
-- ~1736: Tamsin let the bakers stay at the Row overnight, with Dag and Pim guarding them, and said he'd bring the two of them food. Hemmet sent Coll and Fitch home till first light. Aldo asked if he could sleep at home with his wife, three streets over.
+- ~1736: Tamsin let the bakers stay at the Row overnight, with Dag and Pim guarding them, and said he'd bring the two of them food. Hemmet sent Coll and Fitch home till first light. Aldo asked if he could sleep at home with his wife, Bett, three streets over.
+- ~1737: Tamsin told Aldo he was a free man, but if he disappeared, Tamsin would make sure he disappeared. Aldo, a little stung, said he'd led them down those stairs and wasn't running, and went home till first light.
 
