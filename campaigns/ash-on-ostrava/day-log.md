@@ -189,4 +189,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1638: Tamsin asked about bad blood. Dag had none with Hemmet. With Pim, he did: years back he broke two of Pim's uncle Abe's fingers on the Kettle Ford landing over punt fees, and Pim, twelve then, saw it.
 - ~1639: Tamsin gave them a clean slate: one team in the field, rivals outside it. Dag owned it and said he'd unbreak the fingers if he could; Pim said that wasn't worth anything. Both said they were clear. Pim swore to beat Dag at everything off the field; Dag told him the mat was free.
 - ~1641: Tamsin told Dag and Pim to stay together and keep each other in sight: he didn't know the bakers' real aims and wouldn't assume they'd play nice. He walked back up the hall to the big doors to see who else was about.
+- ~1643: Tamsin went out to Mira on the Valk's wing. The intake was packed with grain dust: twenty minutes by hand and a ground run before dark, and the engine would be fine.
 
