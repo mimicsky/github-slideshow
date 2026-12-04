@@ -233,4 +233,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2141: Tamsin sent word to Brenner to send the message; Morcant told him it had gone hours ago and Brenner was waiting on Kesh's answer. Tamsin went down to the cells. The widow was awake and waiting; Ilse and Price were asleep.
 - ~2143: Tamsin took the widow out of the cell and up into the yard, with Morcant and Brenner a few paces back. Before anything else she asked for his word that Ilse would walk free.
 - ~2144: Tamsin said his word depended on what her information was worth. She gave him a sample to weigh: the purse book he took was only the one she showed the Silo; the true book was in her strongroom at No. 7. And one entry from it: Prefect Calloway, four years on the purse at a hundred and twenty Thrones a month. Then she asked again for his word.
+- ~2145: Tamsin asked if she wanted him on a treasure hunt. No hunt, she said: give his word and she'd name the box and the false bottom, or take her there and she'd open it herself. And he'd want to be quick: if the Silo's people reached her strongroom first, the book would burn.
 
