@@ -231,4 +231,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2036: Tamsin asked Teo whether Hearthgate had a Munitorum store. Teo reckoned a tithe port that size would have a depot near the ground port, and the PDF airfield would know where; at this hour it would be a night clerk and a locked gate.
 - ~2037-2140: Tamsin told Teo they'd go to the Munitorum depot in the morning, and they flew home, a quiet flight. At Fourteen, Morcant met him at the ramp: the widow had asked for him twice. She was ready, she said, and Ilse was asleep.
 - ~2141: Tamsin sent word to Brenner to send the message; Morcant told him it had gone hours ago and Brenner was waiting on Kesh's answer. Tamsin went down to the cells. The widow was awake and waiting; Ilse and Price were asleep.
+- ~2143: Tamsin took the widow out of the cell and up into the yard, with Morcant and Brenner a few paces back. Before anything else she asked for his word that Ilse would walk free.
 
