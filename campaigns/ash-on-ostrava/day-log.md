@@ -186,4 +186,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1634: Dag and Pim fell in behind Hemmet, Coll and Fitch, into the cold oven halls. At the cellar door Hemmet found it locked; Tamsin still had the key from the night of the fight.
 - ~1635: Tamsin unlocked the cellar and sent Hemmet in first. The cooler and the dipper were gone, taken the night of the fight; the dozen Lamps flour sacks were still there. Hemmet's eyes rested on the bare wall a moment. The starter was alive but weak and sour. Hemmet slit a sack, sent Fitch for water and set to feeding it: an hour now, and again in the morning.
 - ~1637: Tamsin let them work and stood back by the last oven with Dag and Pim, then called the two of them over.
+- ~1638: Tamsin asked about bad blood. Dag had none with Hemmet. With Pim, he did: years back he broke two of Pim's uncle Abe's fingers on the Kettle Ford landing over punt fees, and Pim, twelve then, saw it.
 
