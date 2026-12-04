@@ -227,4 +227,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2032: Tamsin told Hemmet to live up to those words: the Emperor had sent him to give Hemmet one more chance. Hemmet broke. The Silo's men had brought the cold-box and the water, and on the eve he was to put a measure in every trough with his own hand. He'd been told it would make the city clean, and he'd believed it. He swore he'd bake it clean.
 - ~2033: Asked who else on the Row knew, Hemmet said nobody: one hand, one mouth. Only Halloran, who kept the spare water and sent the box's key; the widow's carts brought it sealed, and the carters never knew. He'd done it six eves. Halloran confirmed it from his bunk.
 - ~2034: Tamsin called them two old sheep who'd helped poison a city on its feast day, and asked if they had any shame. Halloran wept; Hemmet said he had more than Tamsin could put on him. Pim said there were kids in that city. Dag put a hand on his shoulder, just for a second.
+- ~2035: 'Good, then prove it.' Tamsin walked out to Teo at the Valk.
 
