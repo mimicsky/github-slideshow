@@ -220,4 +220,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1919-2025: Teo flew Tamsin back to the Row with the two tins, a quiet night flight. At the Row, Hemmet had chalked the whole eve's bake on the bunkroom wall; the bakers had eaten his flatbread and gone to sleep. Pim was on watch; Dag was asleep by the door.
 - ~2026: Tamsin set the tins down and told them to eat while it was hot. Pim said it was good; Dag agreed. It was the first thing they'd agreed on.
 - ~2027: Tamsin looked over Hemmet's chalk plan: forty ovens, two shifts, about two hundred thousand loaves, every station named. Hemmet had the mother and the mixing troughs himself.
+- ~2028: Tamsin wondered aloud about Hemmet on the troughs. Dag said Hemmet had drawn that line twice; Pim said Hemmet claimed nobody else knew the troughs. And Tamsin caught it: Hemmet wasn't asleep.
 
