@@ -216,4 +216,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1903: Tamsin went into the ship's food stores.
 - ~1904: He took two tins of protein and a little salt, and a pinch of spice from the galley, for Dag and Pim.
 - ~1905: 'Little faith, huh?' Tamsin went to the onions.
+- ~1906-1918: Tamsin cooked Dag and Pim's supper himself: a diced onion, both tins of protein broken up in the pan, salt and spice, tasted and spiced again, then packed back into the two tins and closed. Ollin watched the whole thing and asked to scrape the pan.
 
