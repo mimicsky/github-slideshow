@@ -210,4 +210,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1842: Tamsin told Brenner to draft the reply and tell Kesh everything. Brenner wrote it all, the noon test included.
 - ~1844-1855: Tamsin had Brenner add that it was time-critical, he went on impulse, and he'd accept whatever punishment Kesh set. Seraphine sent it at about 1855.
 - ~1510-1840 (while Tamsin was at the Row): the rest of the Light at Fourteen trained to schedule and did their jobs (reps: the afternoon's routine for all at Fourteen). Dace had a breakthrough at the bench: he worked out how the stock and cell housing fit on Sorel's hellgun.
+- ~1858: Tamsin called it a night and asked Ollin to take the cooking off his hands; Ollin said he could do tins and heat. Kell reminded him of the food promised to Dag and Pim at the Row.
 
