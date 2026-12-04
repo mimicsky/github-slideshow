@@ -222,4 +222,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2027: Tamsin looked over Hemmet's chalk plan: forty ovens, two shifts, about two hundred thousand loaves, every station named. Hemmet had the mother and the mixing troughs himself.
 - ~2028: Tamsin wondered aloud about Hemmet on the troughs. Dag said Hemmet had drawn that line twice; Pim said Hemmet claimed nobody else knew the troughs. And Tamsin caught it: Hemmet wasn't asleep.
 - ~2029: 'A bad faker you are. Watch yourself.' Hemmet opened his eyes: an old raider sleeps with one ear open. The troughs were where bread goes wrong, he said, so he'd be on them, and Tamsin was welcome to stand at his shoulder all night. Then he turned to the wall.
+- ~2030: Tamsin laid the cellar's jars on Hemmet. It hit hard: Hemmet sat up sweating and said the Silo put the cold-box there with its own key, and he didn't ask; then, too quickly, swore he'd bake it clean. Halloran's snoring stopped.
 
