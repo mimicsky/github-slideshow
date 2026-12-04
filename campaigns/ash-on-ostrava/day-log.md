@@ -228,4 +228,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2033: Asked who else on the Row knew, Hemmet said nobody: one hand, one mouth. Only Halloran, who kept the spare water and sent the box's key; the widow's carts brought it sealed, and the carters never knew. He'd done it six eves. Halloran confirmed it from his bunk.
 - ~2034: Tamsin called them two old sheep who'd helped poison a city on its feast day, and asked if they had any shame. Halloran wept; Hemmet said he had more than Tamsin could put on him. Pim said there were kids in that city. Dag put a hand on his shoulder, just for a second.
 - ~2035: 'Good, then prove it.' Tamsin walked out to Teo at the Valk.
+- ~2036: Tamsin asked Teo whether Hearthgate had a Munitorum store. Teo reckoned a tithe port that size would have a depot near the ground port, and the PDF airfield would know where; at this hour it would be a night clerk and a locked gate.
 
