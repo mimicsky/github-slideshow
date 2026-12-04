@@ -198,4 +198,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1707: Haddo said there was nothing to pay: the Munitorum bills the Ordo. He led Tamsin into the hangar to Enginseer Ruel, mid-rite on a Valkyrie's port engine; Mira stayed to load the panel.
 - ~1708: Tamsin asked Ruel if he was from Mars. No: ordained at the sub-sector's forge-temple and posted here eleven years ago. He asked why the Interrogator wanted to know.
 - ~1709: Tamsin told Ruel he'd once known a tech-priest from Mars, a true man of the machine, who taught him to listen to his gear. Ruel warmed to that, and asked which of Tamsin's machines speaks to him.
+- ~1710: Tamsin said all his machines speak to him, Vigil most, and touched it. Ruel read Vigil's seal aloud and asked if he might hear it.
 
