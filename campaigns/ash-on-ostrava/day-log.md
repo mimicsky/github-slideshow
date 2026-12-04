@@ -202,4 +202,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1711: Tamsin handed Vigil to Ruel. It hummed for him. Ruel said two hands had held it and the first was kept in the wire on the grip; it had been quiet because it was content, patient, waiting for Tamsin, and it knew the seal's words in his voice. He gave it back and asked what Tamsin needed.
 - ~1712-1720: Tamsin asked Ruel for the Valk's hull-plate rite. Ruel copied it onto a slate, with the wake-litany for a new panel, on one condition: the Light's smith reads it whole, skipping nothing. Haddo had never seen him do it for anyone.
 - ~1721: Tamsin told Ruel his smith had held off precisely to do it right. Ruel said that made Dace of the cog, colours or not, gave him the slate and went back to his engine.
+- ~1722: Tamsin signed for the panel and told Haddo that caring for the machine shows a man's character, and the machine knows it. Haddo admitted his lads bang on things when they stick, and so does he, and said he'd remember. Mira had the panel strapped in and was ready to go.
 
