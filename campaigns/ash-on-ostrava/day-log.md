@@ -211,4 +211,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1844-1855: Tamsin had Brenner add that it was time-critical, he went on impulse, and he'd accept whatever punishment Kesh set. Seraphine sent it at about 1855.
 - ~1510-1840 (while Tamsin was at the Row): the rest of the Light at Fourteen trained to schedule and did their jobs (reps: the afternoon's routine for all at Fourteen). Dace had a breakthrough at the bench: he worked out how the stock and cell housing fit on Sorel's hellgun.
 - ~1858: Tamsin called it a night and asked Ollin to take the cooking off his hands; Ollin said he could do tins and heat, and asked whether Dag and Pim would be back for supper.
+- ~1900: Tamsin told Ollin to count Dag and Pim out; he'd feed them himself. He went up to the bridge, where Teo was plotting the move to the canyons.
 
