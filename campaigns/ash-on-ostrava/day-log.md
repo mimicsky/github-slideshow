@@ -185,4 +185,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1633: Hemmet told the Row the Lamps was on and they'd bake the eve as always, every hand at first light, and promised double eve-wages in Inquisition coin without asking. He picked Coll and Fitch to help with the starter tonight. Someone asked about the men killed in the halls; Hemmet said dead men don't bake.
 - ~1634: Dag and Pim fell in behind Hemmet, Coll and Fitch, into the cold oven halls. At the cellar door Hemmet found it locked; Tamsin still had the key from the night of the fight.
 - ~1635: Tamsin unlocked the cellar and sent Hemmet in first. The cooler and the dipper were gone, taken the night of the fight; the dozen Lamps flour sacks were still there. Hemmet's eyes rested on the bare wall a moment. The starter was alive but weak and sour. Hemmet slit a sack, sent Fitch for water and set to feeding it: an hour now, and again in the morning.
+- ~1637: Tamsin let them work and stood back by the last oven with Dag and Pim, then called the two of them over.
 
