@@ -192,4 +192,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1643: Tamsin went out to Mira on the Valk's wing. The intake was packed with grain dust: twenty minutes by hand and a ground run before dark, and the engine would be fine.
 - ~1644: Tamsin said he was only checking on her, and asked about the Valk's old dents. Mira turned 'checking on me' back on him; the pocks were from the Kettle Ford landing, and she wanted Dace to beat them out at the Rest.
 - ~1645: Tamsin told Mira he did care, and asked about a book: Dace needs the hull-plate manual to fix the flank. Mira said no bookshop sells those, but the PDF fly Valkyries out of the ground port, and their hangar would have the manual and an enginseer.
+- ~1646: Tamsin told Mira to hurry so they could go for the panel and the manual. She sped up the clearing and cut the ground run short, and asked whether Dag, Pim and the bakers stayed at the Row or came along.
 
