@@ -173,4 +173,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1459: Tamsin pulled the hoods off and asked how this would go. Halloran said however he wanted it; Hemmet looked at Halloran, knew he'd talked, and told Tamsin to ask him about bread.
 - ~1500: Tamsin told them they'd bake for the Lamps, willing or not. Halloran agreed: the Lamps bake runs all night on the eve, every oven on the Row, and it needs the Row's hands, Hemmet's men, and other flour than the Silo's. Hemmet named his price: you want the bread, you want me, and a man who's wanted gets paid.
 - ~1501: Tamsin said the Row's men would be paid or made to cooperate, win-win. Hemmet laughed: a gun can't make bread rise; pay him and they'd bake it right. Halloran said most of the Row just bake for wages and know nothing; Hemmet gave him a look.
+- ~1502: Asked how he could promise it, Hemmet said ten years on that floor every Lamps eve: he knows the ovens, the troughs and the men, and they know his voice. A raider's word is good as long as the pay is.
 
