@@ -135,6 +135,26 @@ Standing preferences, set during play. They apply to every campaign.
   if the player has ordered training, they mostly train; the wounded rest;
   people follow their own worries. Roll openly when it's genuinely undecided.
   Set by the player, session 5.
+- **Off-screen rolls** (added at the player's request, Ash on Ostrava day 51). **When:** whenever the
+  character comes back to people he's been away from for an hour or more, or after a night. Roll openly:
+  the numbers go in the OOC line, the results show in the scene.
+  - **Major: d6, 1-2 something big happened.** The DM lists 3-6 things that could happen, built from what's
+    going on (the board, the prisoners, open threads), and rolls among them. Story-important (a message, a
+    prisoner's move, a thread moving) or a minor complication (raiders, protesters, a fire, a supply
+    shortfall). Big plot twists still come only from the mission's twist budget (Part 8, 5); a major event
+    never adds a new one. **Nobody knows what they couldn't:** no new mechanism is invented to explain a
+    result (the day-51 Kesh retcon).
+  - **Minor: always happens. d20, one roll per gap. Routine is the baseline: on any result, everyone not
+    caught up in it trained to schedule and did their jobs.**
+
+    | d20 | What happened |
+    | --- | --- |
+    | 1-2 | **Injury.** Roll who (from those on duty), then what they were doing; d6 for how bad: 1-3 a scrape (flavour only), 4-5 Grazed, 6 Hurt. Everyone else: routine. |
+    | 3-10 | **Routine.** Everyone trained to schedule and/or did their jobs. Reps and job progress logged. |
+    | 11-13 | **The team.** Something inside the team: a conflict, a resolution, a new friendship or rivalry, something new. Everyone else: routine. |
+    | 14-17 | **Talk.** A prisoner talked, or someone needs to talk to the character about something: character entry progress, backstory, new stuff. Everyone else: routine. |
+    | 18-20 | **Breakthrough (minor).** A step forward, never a finished job: partial progress on a schematic, a step toward a trait, a new technique or ability learned, or extra reps for hard work. Everyone else: routine. |
+
 - **Don't roll ordinary dialogue.** NPCs answer from their own character, history
   and what they know. Rolls are for real turning points, real refusals and
   genuinely undecided facts, not for how a conversation goes. Set by the player,
