@@ -208,4 +208,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1737: Tamsin told Aldo he was a free man, but if he disappeared, Tamsin would make sure he disappeared. Aldo, a little stung, said he'd led them down those stairs and wasn't running, and went home till first light.
 - ~1740-1840: Tamsin and Mira flew back to Fourteen. While they were gone, a message had come from Kesh through Seraphine asking for his status by nightfall: the Lamps, the Tender, the prisoners. Brenner and Kell met Tamsin at the ramp with it; no reply had been sent.
 - ~1842: Tamsin told Brenner to draft the reply and tell Kesh everything. Brenner wrote it all, the noon test included.
+- ~1844-1855: Tamsin had Brenner add that it was time-critical, he went on impulse, and he'd accept whatever punishment Kesh set. Seraphine sent it at about 1855.
 
