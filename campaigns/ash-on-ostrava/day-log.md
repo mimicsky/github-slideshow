@@ -176,4 +176,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1502: Asked how he could promise it, Hemmet said ten years on that floor every Lamps eve: he knows the ovens, the troughs and the men, and they know his voice. A raider's word is good as long as the pay is.
 - ~1503: Tamsin told him to pick: pay or freedom, since coin is nothing to a man in irons. Hemmet picked freedom after the bake, then asked what an Interrogator's word was worth.
 - ~1504: Tamsin gave his terms: he speaks for a sector and for Gallow; deliver the bread and walk free. Hemmet said done: he needs the Row by the morning of the eve, and Tamsin has to find flour that isn't the Silo's. He held out his cuffed hand.
+- ~1505: Tamsin shook on it: Hemmet runs the Row's floor on the eve and walks free after. Both bakers were brought out, still cuffed. Ollin brought Aldo and the two young bakers down from the ship; Aldo went white at the sight of Hemmet. By ~1507 all five bakers stood in the yard by the gatehouse wall, waiting to be briefed.
 
