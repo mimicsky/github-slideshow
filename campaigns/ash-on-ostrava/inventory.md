@@ -369,6 +369,11 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 
 **Noted day 49 (~1842):** **the three master valves of Hearthgate's horn relay** (the Lamplighters' Tower, Chapel Square), in a padded crate: **with Tamsin until the situation is resolved** (the relay is dead without them).
 
+## Day 51, Hearthgate PDF airfield (Chief Haddo, Enginseer Ruel)
+
+- **Valkyrie flank plate, starboard, Mark Two** (PDF stores; signed for on a Munitorum chit, billed to the Ordo).
+- **Data-slate: the hull-plate rite** (Valkyrie flank, Mark Two) + the wake-litany for a new panel, copied by Enginseer Ruel, sealed with a wax cog. **His condition: the smith reads it whole, no lines skipped.**
+
 ## Haul, day 51: No. 7, the Quay of Weights (in progress)
 
 - **Tamsin's (from Brannoch):** heavy stub pistol 'Magnum Centurion' (7 rounds; +2 to hide; hair trigger +1 first shot; strings of 3, recoil 1), **with the weighted grip Brannoch cut himself** (recoil -1; -1 quick-draw); clean (a veteran's gun); **2 spare 7-round magazines.**
