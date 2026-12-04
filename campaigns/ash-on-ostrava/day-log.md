@@ -214,4 +214,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1900: Tamsin told Ollin to count Dag and Pim out; he'd feed them himself. He went up to the bridge, where Teo was plotting the move to the canyons.
 - ~1901: Tamsin told Teo that Mira needed a break and to get ready to fly him, then went down to the galley, where Ollin was heating supper.
 - ~1903: Tamsin went into the ship's food stores.
+- ~1904: He took two tins of protein and a little salt, and a pinch of spice from the galley, for Dag and Pim.
 
