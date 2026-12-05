@@ -12,3 +12,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0530: Tamsin woke at first light. Teo was at his door, ready for the Munitorum. Behind him in the passage stood Brenner, red-eyed from a night with the widow's book: he'd found a way in, matching the true book's ciphered lines against the plain amounts in her show-book.
 - ~0532: Tamsin sent Brenner to get some sleep, told Teo to give him a minute, and went to his rack in Ollin's cage to kit up.
 - ~0535: Tamsin put on his full carapace and took Vigil and Last Word, then woke Ollin and asked if he wanted to go shopping. Ollin was up with his list before the word was finished.
+- ~0537: Tamsin told Ollin to bring some money; Ollin packed two thousand Thrones in notes. Tamsin went to the medicae, where Commissar Vosk sat up on his cot, awake and shaved, one wrist still restrained.
