@@ -250,4 +250,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2217-2318: Tamsin told Kell he'd see him in a bit, and they flew: Teo, Nessa, Dace, Corvane and Price. A quiet flight. Over the Quay of Weights, No. 7 was dark and shuttered, with one lamp in the ground-floor stair-room. Nessa suggested last night's jetty.
 - ~2319: Teo set the Valk down on the jetty, lights out. The team stacked at the ramp: Nessa on point, Tamsin, Dace with the shield, Price behind him, Corvane at the rear.
 - ~2320-2322: They crossed the quay to No. 7's side door. Tamsin caught Dace's shield before it struck a crate, but Price went down over a coil of hawser with a clatter of cuffs. The stair-room lamp went dark, and the side door's bolt drew back: someone was coming out to look, with a shotgun.
+- ~2323: On Tamsin's signal Nessa took the man at the door: the barrels shoved up, her knife at his throat. It was Brannoch, again. He let the shotgun go without a sound: '...You again.' He'd come alone; the house slept on.
 
