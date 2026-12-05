@@ -236,4 +236,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2145: Tamsin asked if she wanted him on a treasure hunt. No hunt, she said: give his word and she'd name the box and the false bottom, or take her there and she'd open it herself. And he'd want to be quick: if the Silo's people reached her strongroom first, the book would burn.
 - ~2146: Tamsin called her an ass and told her to spill first. She gave half: the book was in her late husband Edric's deed box, brass-cornered, on the bottom shelf behind the coin chests; Price would know it. The false bottom and what was taped under it would wait for his word.
 - ~2147: Tamsin asked what if he worked it out himself. She said Edric built the box for a man who didn't trust his clerks: force it wrong and a glass of ink breaks over everything inside. Something in how she said it didn't sit right.
+- ~2148: Tamsin called her bluff. She gave up the box: press the E of Edric's initials and slide the bottom toward the hinge; the book is taped underneath. But it's in her own cipher, and the key is only in her head. Brenner reckoned a week to break it, maybe more.
 
