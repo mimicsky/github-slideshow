@@ -1,5 +1,7 @@
 # DRAFT for the player's review (day 52); nothing here is in the game until approved.
 
+**REVIEW SO FAR (the player, day 52):** KEEP 1, 2, 3, 4, 5, 6, 7.
+
 New parts for the [attachment sheet](attachments.md). **43 parts, numbered 1-43 across the tables:** say "cut 7, change 12".
 
 - **Same slots, fit names and wording as the sheet** ([The rollable list](attachments.md#the-rollable-list)). All are regular parts (sold, and rolled on enemies by rarity once approved). No prices yet: the DM prices what the player keeps.
