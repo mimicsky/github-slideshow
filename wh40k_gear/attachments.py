@@ -13,6 +13,8 @@ melee, day 47). The rules for the roll:
   - special ammo is one more slot ('load'): uncommon, armour-piercing loads rare (the player, day 47)
   - 43 more regular parts (the player approved them all, day 52; catalogue/attachments.md, New parts (day 52)): the
     rail-clad handguard opens a second laser slot (OPENS); the taped knife never goes on with a bayonet (BLOCKS)
+  - 2 custom parts, the player's design (day 52; Custom builds, The player's designs): the auto-targeter takes the optic
+    and laser slots both (BLOCKS, NEEDS_BOTH); the hot-shot supercharger never shares a gun with the Mechanicus pack (EXCLUDES)
 Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
   - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) has EVERY slot it can
     take filled, each picked by the rules above (fits, rarity by wealth, poor never rare); no d100s for it
@@ -347,10 +349,19 @@ A = [
  ("c_box100", "100-round box mags", "U", "mag", {"sr"}, "autogun|columnus", None, 1, "100 rounds; a loaded box: Handling -1 and -1 quick-draw", C + "tamsins-columnus-schematic-18"),
  ("c_superv", "The Super V", "R", "action", {"sr"}, "autogun|columnus", None, 1, "auto strings up to 12, recoil 0; auto still no hit bonuses", C + "tamsins-columnus-schematic-18"),
  ("c_finned", "Short finned barrel", "U", "barrel", {"sr"}, "autogun|columnus", None, 1, "+1 inside ~10 m, -2 past ~30 m; strings of 8+ build 1 heat, the fins shed 1 when it doesn't fire; Handling -1", C + "tamsins-columnus-schematic-18"),
+ # the player's designs, day 52 (custom, rare): catalogue/attachments.md, Custom builds, The player's designs (day 52)
+ ("c_supercharge", "Hot-shot supercharger", "R", "generator", {"lp", "lr"}, r"hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "two armour tiers harder (through ceramite plate at any range; through power armour / ceramite-forged inside ~15 m on a solid hit); every shot burns 2 charges (a 30-shot pack gives 15); its cooling loop: no extra heat (heat as normal); not with the Mechanicus pattern hot-shot pack (one or the other)", C + "the-players-designs-day-52"),
+ ("c_autotarget", "Auto-targeter", "R", "optic", SIGHT | {"hs"}, None, None, 1, "takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing", C + "the-players-designs-day-52"),
 ]
 KEYS = {a[0] for a in A}
 BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
-          "tapedknife": {"bayonet"}}  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
+          "tapedknife": {"bayonet"},  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
+          "c_autotarget": {"laser"}}  # the auto-targeter takes the optic and the laser slot both (day 52)
+# Parts whose second slot (BLOCKS) the gun must take too (day 52): the auto-targeter only goes on a gun with an optic
+# AND a laser slot, so a gun that takes only some slots (SLOTLIMIT) has to take both.
+NEEDS_BOTH = {"c_autotarget"}
+# Parts that never share a gun (day 52): the hot-shot supercharger or the Mechanicus pattern hot-shot pack, one or the other.
+EXCLUDES = {"c_supercharge": {"a_mechpack"}}
 # Parts that open a second slot of a kind (day 52): the rail-clad handguard's side rail takes a second laser-slot part
 # (a laser and a lumen, say; their bonuses stack). {part key: (the slot it doubles, the name of the second one)}
 OPENS = {"railclad": ("laser", "rail")}
@@ -458,12 +469,22 @@ def free_slot(a, taken, have):
     return next((second for k, (slot, second) in OPENS.items() if k in have and slot == a[3] and second not in taken), None)
 
 
+def slots_needed(a):
+    """The slots a gun must take for this part (SLOTLIMIT): its own, and its second one for NEEDS_BOTH (day 52)."""
+    return {a[3]} | (BLOCKS[a[0]] if a[0] in NEEDS_BOTH else set())
+
+
+def clashes(a, have):
+    """True if this part can't share the gun with one already on it (EXCLUDES, either way round; day 52)."""
+    return bool(EXCLUDES.get(a[0], set()) & have) or any(a[0] in v for k, v in EXCLUDES.items() if k in have)
+
+
 def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
     cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
-             and all(a[3] in ok for rx, ok in SLOTLIMIT if rx.search(src))
+             and all(slots_needed(a) <= ok for rx, ok in SLOTLIMIT if rx.search(src))
              and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
-             and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken)]
+             and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken) and not clashes(a, have)]
     tiers = [t for t in weights if weights[t] and any(a[2] == t for a in cands)]
     if not tiers:
         return None
