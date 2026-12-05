@@ -71,11 +71,13 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 **Portions (proposed by the player, day 51; pending his answers):** Light-bringers and crew 3.0 lb a day; prisoners 1.0 lb a day (lean: Hungry unless fed more); subtracted once a day at the end-of-day tally from what was cooked. **Aboard now:** 31 at 3.0 (17 Light incl. Tamsin, 5 crew (Ollin, Joren, Dannel, Pim, Dag), Pell, 5 astropaths, 3 baker witnesses) = 93 lb; **6 prisoners at 1.0** (Cell 1: Calloway, Corlis; Cell 2: Hanne, Price, Ilse; the medicae: Vosk) = 6 lb: **~99 lb a day: ~21 days of food.** (Day 51 ~1452: Halloran and Hemmet to the vault; Calloway in.) (The player, day 51: every other prisoner is in Fourteen's vault.) (For scale: a Guard daily ration pack is 2.2 lb; the 3.0 portion is more generous than the Guard's.) **Fourteen's vault prisoners (88): fed from FOURTEEN's barns, not the ship's stores** (below).
 
+**Day 51 tally (subtracted ~0100 day 52):** aboard 31 x 3.0 + 6 x 1.0 (Calloway, Corlis, Hanne, Ilse, Price, Vosk) = **99 lb** (incl. Dag's and Pim's two tins; Halloran and Hemmet ate the Row's flour at the Row): **meal food 2,092.5 - 99 = 1,993.5 lb** (about 20 days at this rate). Drawn mostly from tinned protein, ration bricks and the breakfast's oats, grox, tubers and onions; Ollin's next count will itemise.
+
 ## Fourteen's stores: the vault prisoners' food (day 51)
 
 - **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
 - **The player's ruling (day 51):** whether the grain is tainted or not, **it has no bad effect on the vault prisoners** (most are plague-touched already).
-- **89 prisoners now (87 + Halloran and Hemmet, day 51 ~1452) at 1.0 lb a day = 89 lb a day: ~84 days** (the seven from IX and the Kettle Ford eight added, day 51). All of them eat it, Corrow, Coyle and Kemp included (the player confirmed: at worst it carries the seed, and the cure is coming). (At 1.0 lb they count as Hungry: -1 on CON and WIS rolls.)
+- **Day 51 tally (subtracted ~0100 day 52): the vault held 87 (Halloran and Hemmet went to the Row, not the vault) x 1.0 = 87 lb: 7,500 - 87 = 7,413 lb. From day 52: 88 (BRANNOCH in ~0056) = 88 lb a day: ~84 days.** Earlier line: **89 prisoners now (87 + Halloran and Hemmet, day 51 ~1452) at 1.0 lb a day = 89 lb a day: ~84 days** (the seven from IX and the Kettle Ford eight added, day 51). All of them eat it, Corrow, Coyle and Kemp included (the player confirmed: at worst it carries the seed, and the cure is coming). (At 1.0 lb they count as Hungry: -1 on CON and WIS rolls.)
 - The Sixth's dormitory rations: still uncounted.
 
 ## Onboard stores: the ammo count

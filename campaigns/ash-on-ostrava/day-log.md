@@ -261,4 +261,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 
 - ~2357-0055: Tamsin took Brannoch aboard, and they flew home, a quiet flight, landing just before one in the morning. At Fourteen, Ollin had reorganised the whole armoury cage overnight, every kit staged by role. Morcant met them at the ramp and asked where Brannoch was to go.
 - ~0056: Brannoch went to the vault and Price back to his cell; Morcant took the book to the briefing room. Tamsin turned his gear in to Ollin, who showed off his new racks and said he'd log the haul at first light.
+- ~0058-0100: Ollin showed Tamsin the brass flecks on his knife from the lock, and the two names scratched under the grip of Brannoch's pistol, father and son. Then Tamsin went to his room and slept.
 
