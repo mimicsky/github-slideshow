@@ -384,7 +384,7 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 ## Haul, day 51: No. 7, the Quay of Weights (in progress)
 
 - **Tamsin's (from Brannoch):** heavy stub pistol 'Magnum Centurion' (7 rounds; +2 to hide; hair trigger +1 first shot; strings of 3, recoil 1), **with the weighted grip Brannoch cut himself** (recoil -1; -1 quick-draw); clean (a veteran's gun); **2 spare 7-round magazines.**
-- **On Brannoch:** 300 Thrones; his long knife (Forge-pattern dirk); flak coat (still on him); Guard identity disc '31ST OSTRAVAN RIFLES · BRANNOCH, T.'; an old, faded pict of a girl on a pony (Miss Ilse as a child, thirty years back); lho-sticks.
+- **On Brannoch:** 300 Thrones; his long knife (Forge-pattern dirk); flak coat (still on him); Guard identity disc '31ST OSTRAVAN RIFLES · BRANNOCH, T.'; under the pistol's left grip panel, two scratched names, 'BRANNOCH, A.' over 'BRANNOCH, T.' (an heirloom, father to son; Ollin, day 52); an old, faded pict of a girl on a pony (Miss Ilse as a child, thirty years back); lho-sticks.
 - **The widow's room:** a lady's holdout ('Cutpurse' derringer, loaded); a jewel case (pearls, three gold rings, a mourning brooch: **400 Thrones, 4 TV**); **her writing box: the purse book (six years of payments, the last 'Lamps: paid in full', day 48) and a bundle of letters in Corlis's cipher (for Brenner)**; the house's trade ledgers.
 - **Taken:** HANNE SALLIS (gagged, bound, hooded, asleep). **The house's vox-caster** (Sorel).
 - **Price's key ring** (Nessa): the side-door key, the strongroom key.
