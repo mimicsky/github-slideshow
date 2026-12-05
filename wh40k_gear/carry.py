@@ -325,7 +325,8 @@ def places(it, carriers):
 
 def place(it, carriers, tried):
     """Give this thing a free place if there is one; if not, move something already placed to another place it fits,
-    to make room (a small search, one move leading to the next). Whatever was placed stays placed."""
+    to make room (a small search, one move leading to the next). Whatever was placed stays placed; if there's no room,
+    nothing moves."""
     opts = places(it, carriers)
     free = next((s for s in opts if s["item"] is None), None)
     if free:
@@ -359,10 +360,9 @@ def two_places(it, carriers):
 
 def fit(items, pieces, main=None):
     """Put everything somewhere, in the roll order, dropping as little as it can. Returns (carriers, dropped).
-    Each thing takes its own place first and the hand last, and moves what's already placed if that makes room (a gun goes
-    on the sling so the hand can take the baton); nothing placed is dropped for a later thing, so what's dropped is
-    always the end of the roll order. Then the main weapon goes in hand if the hand is free, or swaps with what's there
-    if that fits the main weapon's place."""
+    Each thing takes its own place first and the hand last, and moves what's already placed if that makes room (the
+    shotgun goes on the sling so the hand can take the baton). Nothing placed is dropped for a later thing, so the roll
+    order still decides what loses out. Last, the main weapon goes in hand if what's there can go somewhere else."""
     carriers = [{"name": "in hand", "slots": [{"size": "P", "takes": "weapon", "item": None}]},
                 {"name": "pockets", "slots": [{"size": "M", "takes": None, "item": None} for _ in range(2)]}] + \
                [{"name": p, "slots": slots(p)} for p in pieces]
@@ -372,8 +372,11 @@ def fit(items, pieces, main=None):
             dropped.append(it)
     hand = carriers[0]["slots"][0]
     spot = next((s for c in carriers[1:] for s in c["slots"] if s["item"] is main), None) if main else None
-    if spot and (hand["item"] is None or any(s is spot for s in places(hand["item"], carriers))):
-        hand["item"], spot["item"] = main, hand["item"]
+    if spot:
+        held = hand["item"]
+        hand["item"], spot["item"] = main, None
+        if held is not None and not place(held, carriers, {id(hand)}):
+            hand["item"], spot["item"] = held, main  # it has nowhere else to go: it stays in hand
     return carriers, dropped
 
 
