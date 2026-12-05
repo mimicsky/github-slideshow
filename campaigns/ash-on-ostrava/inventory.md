@@ -374,7 +374,7 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 - **The TRUE PURSE BOOK** (calf-bound; dates and amounts plain, payees in the widow's hand-cipher; six years). The widow reads it for Tamsin (the deal: Ilse placed where she can work).
 - **3 coin chests: 6,500 Thrones** (mostly bonded notes, some coin).
 - **The deed to SALLIS BONDED STORE, Lamps pier** + a ring of warehouse keys tagged 'PIER'.
-- Left in the strongroom: decades of trade ledgers, other deed boxes, a map-case.
+- **Also taken (the player: 'everything goes'):** ~70 trade ledgers (decades of the house's trade), 11 deed boxes, a leather map-case.
 
 ## Day 51, Hearthgate PDF airfield (Chief Haddo, Enginseer Ruel)
 
