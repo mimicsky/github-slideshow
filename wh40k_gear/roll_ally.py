@@ -3,8 +3,10 @@
 Recruits, allied soldiers or units met in the field, Sisters, NPCs who matter: the same rolls as enemies
 (role d20, stats, kit, armour, extra), read as loyal, plus their traits (codex house rule 9).
 Rules: bestiary/roles.md, 'Rolling new people' and 'Sister Novitiate'.
-Roll order (the player, day 52): weapons and gear, then carry gear, then ammo, then the random item (the ++ CARRY,
-++ AMMO, ++ RANDOM ITEM and ++ FIT lines: codex Part 8, Gear rules, Carry; carry.py), then traits.
+Roll order (the player, day 52): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then
+the random item, then the fit (the ++ CARRY, ++ AMMO, ++ RANDOM ITEM and ++ FIT lines: codex Part 8, Gear rules, Carry;
+carry.py), then traits. An Icon (** ICON) and finishes (++ FINISH) print with the weapons (codex Gear rules, Icon weapons
+and Finish); Sisters roll them too, and an Icon of hers fills every slot like anyone's.
 
 Usage:
   python3 roll_ally.py TYPE COUNT [WEALTH] [join]     allied soldiers through the enemy roller, + traits
@@ -95,7 +97,7 @@ def soldiers(kind, count, wealth, join):
         m = re.match(r"\s*(\d+)\. (grunt|SPECIALIST)", line)
         new = loyal(line)
         print(new)
-        if HERETIC.search(new) and not new.strip().startswith("++"):
+        if HERETIC.search(new) and not new.strip().startswith(("++", "**")):  # the ** ICON line repeats the kit above
             print("   !! a heretic item above: swap it for its loyal equivalent (DM)")
         if m:
             spec = m.group(2) == "SPECIALIST"
@@ -107,15 +109,19 @@ def sisters(count, wealth, join, vows):
     sys.path.insert(0, here)
     from role_weapons import ROLE_WEAPONS
     from carry import roll as carry_roll
+    from attachments import describe, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
     E = json.load(open(os.path.join(here, "enemies.json")))
     roles = sorted(E["traitor_elite"]["specialists"])
     level = wealth or "rich"
     w = WEIGHTS[level]
+    icon_chance = ICON_CHANCE[level]  # Icon weapons (the player, day 52)
+    own_rows = ROLE_WEAPONS["sister novitiate"]
     def pick(rows):
         tier = random.choices(list(w), weights=list(w.values()))[0]
         opts = [r for r in rows if r[1] == tier] or rows
         return random.choice(opts)[0]
-    print(f"SISTERS NOVITIATE x{count}, wealth {level.upper()} (roll_ally.py; allies only)" + (" | joining the Light" if join else ""))
+    print(f"SISTERS NOVITIATE x{count}, wealth {level.upper()} (roll_ally.py; allies only)" + (" | joining the Light" if join else "")
+          + f"  Icon: d100 1-{icon_chance} on the main weapon")
     for n in range(1, count + 1):
         st, dx = (random.randint(25, 45), random.randint(35, 50)) if vows else (random.randint(20, 35), random.randint(25, 40))
         r = random.randint(1, 20)
@@ -124,14 +130,32 @@ def sisters(count, wealth, join, vows):
         calling = "Militant" if c <= 4 else "Hospitaller" if c == 5 else "Dialogus"
         a = random.randint(1, 6)
         armour = "Robes over a flak vest" if a <= 3 else "Robes over reinforced flak" if a <= 5 else "Robes over a carapace chest plate (carapace inplate)"
+        main = main_rows = None
         if role:
+            main_rows = ROLE_WEAPONS.get(role) or E["traitor_elite"]["specialists"][role]
             main = pick(ROLE_WEAPONS[role]) if role in ROLE_WEAPONS else E["traitor_elite"]["specialists"][role][0][0]
-            kit = f"{main} (her role's) + {pick(ROLE_WEAPONS['sister novitiate'])}"
-        else:
-            kit = pick(ROLE_WEAPONS["sister novitiate"])
+        own = pick(own_rows)
+        # The Icon check (day 52) on her main weapon: her role's, or her own if her role's is no gun or blade (or no role yet)
+        icon_d = icon = was = None
+        if main and weapons_in(main):
+            icon_d, icon = icon_roll(main_rows, icon_chance, pick)
+            was, main = main, icon or main
+        elif weapons_in(own):
+            icon_d, icon = icon_roll(own_rows, icon_chance, pick)
+            was, own = own, icon or own
+        kit = f"{main} (her role's) + {own}" if role else own
         who = f"novitiate, role {role.upper()}" if role else "novitiate (no role yet)"
-        print(f"{n}. SISTER {who} (role d20 {r}; calling d6 {c}: {calling.upper()}): {kit} | {armour} (armour d6 {a}) | "
+        open_d = "" if icon_d is None else f"; icon d100 {icon_d}{': ICON' if icon else ''}"
+        print(f"{n}. SISTER {who} (role d20 {r}; calling d6 {c}: {calling.upper()}{open_d}): {kit} | {armour} (armour d6 {a}) | "
               f"STR {st} (+{st // 10}) DEX {dx} (+{dx // 10})" + (" | close to her vows" if vows else ""))
+        if icon:  # Sisters roll no attachments, but an Icon of hers fills every slot it can take
+            print(re.sub(r"\bHis\b", "Her", re.sub(r"\bhis\b", "her", icon_note(icon_d, icon_chance, icon, was))))
+            att = describe(kit, level, False, w, icon=True, others=False)
+            if att:
+                print(f"   ++ ATTACHMENTS (the Icon every slot): {att}")
+        fin = finishes([kit], icon=bool(icon))  # finishes print with the weapons (day 52)
+        if fin:
+            print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
         print("   Sister rules: front line; Shield of faith (+1 vs fear, breaks, warp, corruption; never breaks); "
               "Act of faith (one reroll a fight); her calling (roles.md)")
         for cl in carry_roll(kit, [], level):  # carry gear, ammo, random item, fit: before the traits (day 52)

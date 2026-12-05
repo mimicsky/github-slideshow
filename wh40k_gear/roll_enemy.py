@@ -69,7 +69,15 @@ Carry (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Carry; c
   harness for a heavy gun and a shield strap for a shield come automatically), then AMMO (d4 spare mags, cells or packs a gun,
   each a mini; shotgun shells 30 to a mini), then a RANDOM ITEM (a d10 for its type; the DM picks the item), then the FIT:
   base carry (1 primary in hand, 2 minis in pockets) plus the carry gear; whatever doesn't fit is DROPPED, and it says so.
-  Roll order: weapons and gear, carry gear, ammo, random item, traits (roll_ally.py prints the traits last).
+Icon weapons (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons): when a person's MAIN weapon is
+  picked (a ranged grunt's gun, a melee grunt's melee weapon, a team unit's weapon, a specialist's role weapon or preset
+  kit; a role whose weapon is no gun or blade, like a med-kit, checks his off weapon), an open d100: 1-2 (rich 1-3,
+  wealthy 1-4, special teams +2) is an ICON: the main weapon is rerolled from the same list and that's the Icon. It
+  fills every attachment slot it can take, always has a finish, and the DM gives it a name and a story (** ICON line).
+Finish (the player, day 52; codex Gear rules, Finish): every gun or blade he carries, 25% on a d100 (an Icon always): a
+  d10 for the type (++ FINISH line, with the weapons): a free extra slot, never an attachment slot; story only.
+  Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, traits
+  (finishes print with the weapons; roll_ally.py prints the traits last).
 Special teams (player-set): before the fight, 2d20 added; 31-40 means the group is
 a named special team of this type (factions.py; bestiary/): +5 STR and DEX levels, +1 on other rolls,
 armour one step better, +3 to the better-armed d20, and half their guns are the
@@ -123,7 +131,7 @@ def stats(role, skitarius=False, ogryn=False):
 P = E[kind]
 sys.path.insert(0, here)
 from factions import F
-from attachments import describe as attach, CHANCE as ATT_CHANCE
+from attachments import describe as attach, CHANCE as ATT_CHANCE, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
 from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
 team = None
@@ -147,6 +155,7 @@ heirloom = bool(team and team.get("richer"))  # a team whose gear rolls a wealth
 if heirloom: level = LEVELS[min(4, LEVELS.index(level) + team["richer"])]
 poor = level == "poor"
 w = WEIGHTS[level]
+ICON = ICON_CHANCE[level] + (2 if team else 0)  # Icon weapons (the player, day 52): d100 1-ICON on the main weapon
 better_armour = bool(team) or level in ("rich", "wealthy")
 EPIC_CHANCE = {"rich": 0.02, "wealthy": 0.05}.get(level, 0)  # epic (exotic) items, player-set session 9
 EPICS = [i["name"] for i in json.load(open(os.path.join(here, "pools.json"))) if i["rarity"] == "X"
@@ -207,7 +216,7 @@ if team and team.get("gear"):  # half-and-half teams (the player, day 48): half 
     half = set(random.sample(range(count), count // 2))
     print(f"HALF AND HALF: {team['name']}: {len(half)} roll as {team['gear']}, {count - len(half)} as {kind} (gear, stats, guns); they all PLAY as {kind}s (bestiary {kind}s.md)")
 print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): +5 STR/DEX levels, +1 other rolls, armour one step better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") if team else f"(2d20 {team_roll}: a basic group)")
-print(f"{kind} x{count}, wealth {level.upper()}" + ("" if given else " (default; roll it: roll_enemy.py wealth TYPE)") + (f", god {god}" if kind == "cultist" else "") + f", group d20: {raw} (+{3 if team else 0} = {d20})" + ("  ELITE TEAM" if elite else f"  better-armed: {better}") + ("  + RARE GEAR IN USE (natural 20)" if raw == 20 else ""))
+print(f"{kind} x{count}, wealth {level.upper()}" + ("" if given else " (default; roll it: roll_enemy.py wealth TYPE)") + (f", god {god}" if kind == "cultist" else "") + f", group d20: {raw} (+{3 if team else 0} = {d20})" + ("  ELITE TEAM" if elite else f"  better-armed: {better}") + ("  + RARE GEAR IN USE (natural 20)" if raw == 20 else "") + f"  Icon: d100 1-{ICON} on the main weapon")
 lucky = set(random.sample(range(count), better))
 for n in range(count):
     mk = kind  # this member's league for gear, stats and guns
@@ -217,6 +226,7 @@ for n in range(count):
     role_d20 = random.randint(1, 20)
     role = None
     blessed = False
+    main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
     roles = list(P["specialists"]) + (["blessed"] if mk == "cultist" else [])
     if role_d20 >= 16:
         role = random.choice(roles)
@@ -228,7 +238,8 @@ for n in range(count):
                 if role == "blessed":
                     role_d20 = 1  # blessed again: a blessed grunt
     if role_d20 >= 16:
-        backup = f" | {pick(P['melee'])}" if random.random() < 0.25 else ""  # 25% carry a melee backup
+        bk = pick(P['melee']) if random.random() < 0.25 else None  # 25% carry a melee backup
+        backup = f" | {bk}" if bk else ""
         random_kit = role not in ALWAYS_PRESET and random.random() < 0.5  # day 47: 50/50 preset or random kit
         skit = None
         if role == "tech-adept" and kind.startswith("traitor"):
@@ -242,11 +253,27 @@ for n in range(count):
         else:
             preset = pick(P['specialists'][role])
             if random_kit and not OGRYN_KIT.search(preset):
-                off = pick(P['weapon']) if random.random() < 0.5 else pick(P['melee'])
+                off_rows = P['weapon'] if random.random() < 0.5 else P['melee']
+                off = pick(off_rows)
                 main = pick(ROLE_WEAPONS[role]) if role in ROLE_WEAPONS else preset.split(' + ')[0]  # the role's list, by wealth
+                main_rows = ROLE_WEAPONS.get(role) or [(r[0].split(' + ')[0], r[1]) for r in P['specialists'][role]]
+                # The Icon check (day 52) on his role's weapon; a role whose weapon is no gun or blade checks his off weapon.
+                if weapons_in(main):
+                    icon_d, icon = icon_roll(main_rows, ICON, pick)
+                    icon_was, main = main, icon or main
+                elif weapons_in(off):
+                    icon_d, icon = icon_roll(off_rows, ICON, pick)
+                    icon_was, off = off, icon or off
                 kit = f"RANDOM KIT: {main} (his role's weapon, guaranteed) + off weapon: {off}"
                 backup = ""
             else:
+                if weapons_in(preset):  # the Icon check (day 52): a hit rerolls his kit from the role's list; its first gun or blade is the Icon
+                    icon_d, icon = icon_roll(P['specialists'][role], ICON, pick)
+                    icon_was, preset = preset, icon or preset
+                elif bk and weapons_in(bk):  # a kit with no gun or blade: his melee backup is his main weapon
+                    icon_d, icon = icon_roll(P['melee'], ICON, pick)
+                    icon_was, bk = bk, icon or bk
+                    backup = f" | {bk}"
                 kit = "PRESET: " + preset
         if "two-man team" in kit:
             kit += " [counts as two: gunner + loader with a lasgun and the ammo]"
@@ -259,19 +286,35 @@ for n in range(count):
             kit += f" [HERD: {herd}; kill the herder and the herd loses its march]"
         head = f"SPECIALIST {role.upper()} (d20 {role_d20}): {kit}{backup}"
     elif random.random() < (0.75 if mk.startswith("traitor") else 0.5):
-        head = f"grunt, ranged (d20 {role_d20}): {pick(P['weapon'])} | {pick(P['melee'])}"
+        gun = pick(P['weapon'])
+        main_pick = (gun, P['weapon'])
+        head = f"grunt, ranged (d20 {role_d20}): {gun} | {pick(P['melee'])}"
     else:
         side = pick(sidearms) if random.random() < 0.5 else "no sidearm"
-        head = f"grunt, melee (d20 {role_d20}): {pick(P['melee'])} | {side}"
+        blade = pick(P['melee'])
+        main_pick = (blade, P['melee'])
+        head = f"grunt, melee (d20 {role_d20}): {blade} | {side}"
     if team and team.get("units") and head.startswith("grunt"):  # team units (day 47)
         u6 = random.randint(1, 6)
         if u6 <= 2:
-            head = f"TEAM UNIT (d20 {role_d20}, d6 {u6}): {pick(team['units'])}"
+            unit = pick(team['units'])
+            main_pick = (unit, team['units'])
+            head = f"TEAM UNIT (d20 {role_d20}, d6 {u6}): {unit}"
     if team and head.startswith("grunt, ranged") and random.random() < 0.5:
         g = random.choice(team["favoured"])
+        main_pick = (g, [(f, "C") for f in team["favoured"]])
         head = head.split("): ", 1)[0] + "): " + g + " | " + head.split(" | ", 1)[1]
+    if main_pick and "(creature)" not in head and weapons_in(main_pick[0]):  # the Icon check (day 52): his main weapon leads his kit
+        icon_d, icon = icon_roll(main_pick[1], ICON, pick)
+        if icon:
+            icon_was = main_pick[0]
+            pre, kit = head.split("): ", 1)
+            head = f"{pre}): {icon}{kit[len(icon_was):]}"
     if "(creature)" in head:  # a team's beast or walker: no kit, armour or stats of its own
         print(f"{n+1}. {head}"); continue
+    if icon_d is not None:  # the Icon d100, shown openly
+        pre, kit = head.split("): ", 1)
+        head = f"{pre}; icon d100 {icon_d}{': ICON' if icon else ''}): {kit}"
     armour = pick(P['armour'])
     if better_armour:  # one step better: draw the armour from the top of the list
         armour = random.choice([r[0] for r in P['armour'] if r[1] in ("U", "R")] or [armour])
@@ -322,9 +365,14 @@ for n in range(count):
     if blessed:
         line = line.replace(f"{n+1}. ", f"{n+1}. !! BLESSED by {god}, rerolled: ", 1)
     print(line)
-    att = attach(head.split("): ", 1)[-1], level, team, w)  # attachments and ammo on every weapon (day 47)
+    if icon:  # Icon weapons (the player, day 52): the roller names nothing; the DM does
+        print(icon_note(icon_d, ICON, icon, icon_was))
+    att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon fills every slot (day 52)
     if att:
-        print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%): {att}")
+        print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon every slot' if icon else ''}): {att}")
+    fin = finishes([kit_text, found, epic], icon=bool(icon))  # finishes print with the weapons (day 52)
+    if fin:
+        print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
     # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
     for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head):
         print(cl)

@@ -11,11 +11,25 @@ melee, day 47). The rules for the roll:
   - Poor factions never get rares
   - custom parts roll like the rest: an enemy's custom part is his own smith's version
   - special ammo is one more slot ('load'): uncommon, armour-piercing loads rare (the player, day 47)
+Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
+  - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) has EVERY slot it can
+    take filled, each picked by the rules above (fits, rarity by wealth, poor never rare); no d100s for it
+  - a FINISH is a free extra slot on any gun or blade that never uses an attachment slot: story only, no stats.
+    25% a weapon (an Icon always has one); a d10 gives the type and a hint, the DM picks the details
 Print the list for the sheet: python3 attachments.py md
 """
 import random, re
 
 CHANCE = {"poor": 20, "steady": 25, "good": 30, "rich": 40, "wealthy": 50}
+ICON_CHANCE = {"poor": 2, "steady": 2, "good": 2, "rich": 3, "wealthy": 4}  # d100 on the main weapon; special teams +2
+FINISH_CHANCE = 25  # d100 a gun or blade; an Icon always has one
+# The finish d10 (the player, day 52): the roller prints the type and the hint only; the DM picks the details.
+FINISHES = {1: ("PAINT JOB", "camo from home, unit colours"), 2: ("PERSONAL MARK", "a star, initials, a symbol"),
+            3: ("DECORATED", "gilded, engraved, inlaid: high-born, or stolen, killed or betrayed for?"),
+            4: ("KILL TALLY", "notches, scratches"), 5: ("A NAME", "engraved or scratched: the gun's, or someone's"),
+            6: ("CHARM", "a trinket, token or feather tied on"), 7: ("WORN", "battered, taped, held together with love"),
+            8: ("PRAYER", "a scrawled litany or a seal of his own"), 9: ("TROPHY", "something taken from an enemy, worked in"),
+            10: ("MISMATCHED", "parts from other guns, a different stock or barrel")}
 
 # bw bow (day 47: only arrows roll; see catalogue/bows.md).
 # Gun types: lp las pistol, lr las rifle/carbine, sp stub pistol, smg, sr stub rifle/autogun, sg shotgun,
@@ -367,47 +381,130 @@ def guns_in(text):
     return out
 
 
+def fitted(taken, src):
+    """What a gun starts with: (slots its own parts fill, parts it has)."""
+    taken, have = set(taken), set()
+    if "optic" in taken and re.search(r"scope|sprinter|kasr lance", src):
+        have.add("scope")
+    return taken, have
+
+
+def one_part(gtype, src, taken, have, level, weights, skip=()):
+    """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
+    cands = [a for a in A if gtype in a[4] and a[3] not in taken and a[3] not in skip and a[0] not in have
+             and all(a[3] in ok for rx, ok in SLOTLIMIT if rx.search(src))
+             and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
+             and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken)]
+    tiers = [t for t in weights if weights[t] and any(a[2] == t for a in cands)]
+    if not tiers:
+        return None
+    tier = random.choices(tiers, weights=[weights[t] for t in tiers])[0]
+    a = random.choice([a for a in cands if a[2] == tier])
+    taken.add(a[3])
+    taken |= BLOCKS.get(a[0], set())
+    have.add(a[0])
+    if a[0] in ("tele", "c_lrscope"):
+        have.add("scope")
+    return a
+
+
 def roll_gun(gtype, src, taken, level, team, weights):
     """Roll one gun's attachments. Returns (d100 rolls, [attachment rows])."""
     chance = CHANCE[level] + (10 if team else 0) + (25 if re.search(r"solid patriot", src) else 0)  # the M4-style Patriot: +25% (the player, day 48)
-    taken, have, got, rolls = set(taken), set(), [], []
-    if "optic" in taken and re.search(r"scope|sprinter|kasr lance", src):
-        have.add("scope")
+    (taken, have), got, rolls = fitted(taken, src), [], []
     for _ in range(8):
         d = random.randint(1, 100)
         rolls.append(d)
         if d > chance:
             break
-        cands = [a for a in A if gtype in a[4] and a[3] not in taken and a[0] not in have
-                 and all(a[3] in ok for rx, ok in SLOTLIMIT if rx.search(src))
-                 and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
-                 and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken)]
-        if not cands:
+        a = one_part(gtype, src, taken, have, level, weights)
+        if a is None:
             break
-        tiers = [t for t in weights if weights[t] and any(a[2] == t for a in cands)]
-        if not tiers:
-            break
-        tier = random.choices(tiers, weights=[weights[t] for t in tiers])[0]
-        a = random.choice([a for a in cands if a[2] == tier])
         got.append(a)
-        taken.add(a[3])
-        taken |= BLOCKS.get(a[0], set())
-        have.add(a[0])
-        if a[0] in ("tele", "c_lrscope"):
-            have.add("scope")
     return rolls, got
 
 
-def describe(text, level, team, weights):
-    """One line listing what every weapon in this kit rolled, or '' if nothing."""
+def fill(gtype, src, taken, level, weights):
+    """An Icon's parts (the player, day 52): every slot it can take, filled, each by the rules above. No d100s; a taped
+    flashlight needs no slot, so it isn't one of them."""
+    (taken, have), got = fitted(taken, src), []
+    while len(got) < 60:
+        a = one_part(gtype, src, taken, have, level, weights, skip={"tape"})
+        if a is None:
+            break
+        got.append(a)
+    return got
+
+
+NOT_A_WEAPON = re.compile(r"\b(rounds|shells|cylinders?|speedloaders?|mags?|magazines?|packs?|cells?|canisters?)\b")
+
+
+def armed(w):
+    """A guns_in row that's a gun or blade: not a shield, not ammo (a 'spare Hammerfall cylinder' isn't a gun)."""
+    return w[0] != "sh" and not NOT_A_WEAPON.search(w[1].lower())
+
+
+def weapons_in(text):
+    """The guns and blades in a text: these can be an Icon, and each can take a finish."""
+    return [w for w in guns_in(text) if armed(w)]
+
+
+def icon_roll(rows, chance, pick):
+    """The Icon check on a person's main weapon (the player, day 52): (d100, the Icon or None). On a hit the main weapon
+    is rerolled from the same list (its guns and blades: an Icon is a weapon) with the roller's own pick()."""
+    d = random.randint(1, 100)
+    if d > chance:
+        return d, None
+    return d, pick([r for r in rows if weapons_in(r[0])] or rows)
+
+
+def icon_note(d, chance, icon, was):
+    """The ** ICON line under a person (the player, day 52). The roller names nothing: the DM gives the Icon its name and story."""
+    t, label, n, taken, src = weapons_in(icon)[0]
+    return (f"   ** ICON (icon d100 {d}, 1-{chance} hits): his {label}{' #1' if n > 1 else ''} is an Icon, his main weapon rerolled "
+            f"from the same list ({was} → {icon}). Every slot filled (++ ATTACHMENTS), always a finish (++ FINISH). THE DM GIVES "
+            f"IT A NAME AND A STORY: who carried it before, what's carved on it, why it matters")
+
+
+def describe(text, level, team, weights, icon=False, others=True):
+    """One line listing what every weapon in this kit rolled, or '' if nothing. icon: the kit's first gun or blade is
+    the person's Icon and fills every slot it can take; others=False rolls only the Icon (Sisters roll no attachments)."""
     parts = []
-    for t, label, n, taken, src in guns_in(text):
+    ws = guns_in(text)
+    main = next((j for j, w in enumerate(ws) if armed(w)), None) if icon else None
+    for j, (t, label, n, taken, src) in enumerate(ws):
         for i in range(n):
+            name = label + (f" #{i + 1}" if n > 1 else "")
+            if j == main and i == 0:
+                got = fill(t, src, taken, level, weights)
+                bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
+                parts.append(f"ICON {name}: " + (f"every slot filled: {bits}" if got else "no attachment slots"))
+                continue
+            if not others:
+                continue
             rolls, got = roll_gun(t, src, taken, level, team, weights)
             if got:
-                name = label + (f" #{i + 1}" if n > 1 else "")
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"{name}: {bits} [d100 {', '.join(map(str, rolls))}]")
+    return " || ".join(parts)
+
+
+def finishes(texts, icon=False):
+    """The finishes on every gun and blade a person carries (his kit first, then anything found or carried), or ''.
+    25% each on a d100; with icon, the kit's first gun or blade is his Icon and always has one (no d100)."""
+    parts, first = [], icon
+    for text in texts:
+        for t, label, n, taken, src in weapons_in(text or ""):
+            for i in range(n):
+                name = label + (f" #{i + 1}" if n > 1 else "")
+                d = None if first else random.randint(1, 100)
+                if first:
+                    name, first = f"ICON {name}", False
+                if d is not None and d > FINISH_CHANCE:
+                    continue
+                k = random.randint(1, 10)
+                kind, hint = FINISHES[k]
+                parts.append(f"{name}: {kind} ({hint}) [{'always' if d is None else f'd100 {d}'}, d10 {k}]")
     return " || ".join(parts)
 
 
