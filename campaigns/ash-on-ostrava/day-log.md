@@ -248,4 +248,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2159-2210: Tamsin called for Teo and three volunteers on the vox. Nessa came first, then Dace from the forge, then Corvane. Kell stayed to hold Fourteen. At the Valk, Nessa reminded him the strongroom had a combination lock, and only the steward knew it.
 - ~2212-2216: Nessa brought Price up from the cells. The widow said his name as he went; he answered 'Mistress' and kept walking. At the Valk he told Tamsin what he knew of the house: Brannoch and three guards, the cook and two maids; Brannoch would have sent to the Silo that morning, and if the Silo had been, they'd have gone to the strongroom first.
 - ~2217-2318: Tamsin told Kell he'd see him in a bit, and they flew: Teo, Nessa, Dace, Corvane and Price. A quiet flight. Over the Quay of Weights, No. 7 was dark and shuttered, with one lamp in the ground-floor stair-room. Nessa suggested last night's jetty.
+- ~2319: Teo set the Valk down on the jetty, lights out. The team stacked at the ramp: Nessa on point, Tamsin, Dace with the shield, Price behind him, Corvane at the rear.
 
