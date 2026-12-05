@@ -664,7 +664,7 @@ game-breaking.
 | 9 | Brave | +1 against fear and intimidation; **on a break check he reads the group's roll one closer to fighting on** (Breaking and Down) |
 | 10 | Lucky | Once a mission, reroll a natural 1 |
 | 11 | Night owl | No penalty for short sleep; +1 on night watches |
-| 12 | Organised | **Once a fight, a reload costs no beat** (everything sits where the hand goes), and always carries one extra of a small thing (a grenade, a pack, a stimm) |
+| 12 | Organised | **Once a fight, a reload costs no beat** (everything sits where the hand goes), and once a mission, has the one small thing the team needs right then (a spare pack, a stimm, a grenade, a tool) if it plausibly exists in stores (DM's call; changed by the player, day 52: was 'always carries one extra') |
 | 13 | Fast learner | +0.1 extra for every 5 hours of training (changed by the player, Ash on Ostrava day 37; was every 10) |
 | 14 | Inconspicuous | +1 on stealth and blending into a crowd |
 | 15 | Light on their feet | +1 when dodging |
