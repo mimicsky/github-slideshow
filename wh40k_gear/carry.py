@@ -3,7 +3,9 @@
 The rules are in DND_CODEX Part 8, Gear rules, Carry (sizes, base carry, the carry gear table, the d20 carry table,
 ammo, fitting); this file is that section in code, and the two must match. roll_enemy.py calls roll() for every
 person after his weapons, armour, extra and attachments; roll_ally.py prints the traits after it. Roll order (the
-player): weapons and gear, then carry gear, then ammo, then the random item, then traits. It prints four lines:
+player): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then the random item, then the
+fit, then traits (an Icon and finishes print with the weapons, before these: codex Gear rules, Icon weapons and Finish).
+It prints four lines:
   ++ CARRY  how many pieces (d4, -1 poor, +1 rich or wealthy) and the d20 for each; the automatic ones (a heavy
             harness for a heavy gun, a shield strap for a shield) and any carry gear his kit names (a sling, a
             bandolier, a bag: a satchel, a chest rig)

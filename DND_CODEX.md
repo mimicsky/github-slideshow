@@ -45,7 +45,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Nemeses | A fight ends (log witnesses); a mission starts |
 | Part 8: Crew posts | A crew post matters (cook, smith, surgeon, quartermaster) |
 | Part 8: The mission terminal | Briefing a new mission |
-| Part 8, Gear rules: Carry (sizes, base carry, carry gear, the d20 carry table, ammo, the random item, fitting) | Rolling anyone new; what someone can carry or pick up |
+| Part 8, Gear rules: Carry (sizes, base carry, carry gear, the d20 carry table, ammo, the random item, fitting); Icon weapons; Finish | Rolling anyone new; what someone can carry or pick up; an Icon or a finish comes up |
 | Part 8: Gear rules, the other headings (hot-shot, drop-prone, going Down drops weapons, plasma heat, ammo crates, shields, airborne, gear abilities, power cells, gun condition and jams, refractor and conversion fields, iron halo, doses) | Any of those comes up in play |
 | Part 8: Perils of the Warp, Psyker powers | A psyker or the warp |
 | Part 8: Custom weapons and crafting, Purity seals, Weapon blessings | Building, sealing or blessing gear |
@@ -1238,7 +1238,8 @@ A named weapon is its **base weapon** (Vigil, Officer and Mercy are hellguns; St
 machine pistol) **plus its listed attachments, mods and blessing**, each with its own catalogue entry.
 A **rebuilt** weapon (Corvane's revolver, Stinger) is its base weapon plus the list of what the smith
 changed, each change counted like an attachment. No separate entries are written for named weapons;
-the campaign sheet's Full kit lists each one as *Name (base) + attachments*.
+the campaign sheet's Full kit lists each one as *Name (base) + attachments*. **An Icon** (a rolled person's one-of-a-kind
+weapon, every slot filled, named by the DM: Gear rules, Icon weapons; the player, day 52) is read the same way.
 
 **Ammunition prices (Ash on Ostrava, set session 7).** Cheap ammunition is a
 sign of how cheap life is: a stub round costs less than a ration can. In TV
@@ -1279,7 +1280,7 @@ Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia; 
 
 **Vehicles:** light vehicles, APCs and tanks are assets added by mission type and wealth, with hull points and armour only heavy hits get through: `wh40k_gear/bestiary/vehicles.md` (set by the player, day 47). **New roles (day 47):** shield trooper, mauler, mutant charger, mortar team (`roles.md`; the roller hands them out); **the 6th's new units:** poxbursters, pox hounds, tox flamers, and armed walkers (`cultists.md`).
 
-**Enemy attachments** (set by the player, day 47): each enemy weapon (guns and melee) rolls a d100 for an attachment or special ammo (ammo uncommon, armour-piercing rare) by wealth (poor 20%, steady 25%, good 30%, rich 40%, wealthy 50%; special teams +10%; a hit rolls again; it must fit the gun; custom builds roll too, by rarity: simple fixes common, the interesting ones rare, and an enemy's is his own smith's version): [`wh40k_gear/catalogue/attachments.md`](wh40k_gear/catalogue/attachments.md). **The roller rolls them** (`roll_enemy.py` prints an ++ ATTACHMENTS line; the list is `wh40k_gear/attachments.py`).
+**Enemy attachments** (set by the player, day 47): each enemy weapon (guns and melee) rolls a d100 for an attachment or special ammo (ammo uncommon, armour-piercing rare) by wealth (poor 20%, steady 25%, good 30%, rich 40%, wealthy 50%; special teams +10%; a hit rolls again; it must fit the gun; custom builds roll too, by rarity: simple fixes common, the interesting ones rare, and an enemy's is his own smith's version): [`wh40k_gear/catalogue/attachments.md`](wh40k_gear/catalogue/attachments.md). **The roller rolls them** (`roll_enemy.py` prints an ++ ATTACHMENTS line; the list is `wh40k_gear/attachments.py`). **An Icon fills every slot it can take, and a finish is never a slot** (the player, day 52: Gear rules, Icon weapons and Finish).
 
 **Bosses:** monster bosses and human bosses (commanders with an honour guard) are in `wh40k_gear/bestiary/bosses.md` (set by the player, day 47): templates, the two-boss d6, and a roster from 40k lore.
 
@@ -1348,7 +1349,7 @@ which roles, how each role tends to act, and its rules** are in
 `wh40k_gear/bestiary/roles.md` (each role's "Who has it" line); tendencies, not
 scripts. A **two-man team** (a heavy weapon) is one specialist roll but two bodies:
 the gunner and a loader with a lasgun and the ammunition. Drugs, doses and the
-crash (berserkers, chem-doctors) follow **Doses** in Gear rules below. Every enemy also rolls armour and one extra, **then carry gear, ammo and a random item** (Gear rules, Carry; the player, day 52).  *Blessed* (a cultist marked by their god) is a
+crash (berserkers, chem-doctors) follow **Doses** in Gear rules below. Every enemy also rolls armour and one extra, **then carry gear, ammo and a random item** (Gear rules, Carry; the player, day 52). **His main weapon rolls an open d100 for an Icon, and every gun or blade 25% for a finish** (Gear rules, Icon weapons and Finish; the player, day 52).  *Blessed* (a cultist marked by their god) is a
 cultist specialist type; see the catalogue, Heretic and cult items. **Faction wealth** (set by the player, session 9). **Rolled d100 once per mission or
 world** (or at the first meeting with that faction there) with
 `python3 wh40k_gear/roll_enemy.py wealth TYPE`, then passed to every group from that
@@ -1887,8 +1888,63 @@ fits (the DM's defaults, day 52; the player may change them):
 - **Worn things take no carry:** armour, cloaks, jump packs and grav-chutes, charms and amulets, wrist guns, a
   bomb-runner's strapped-on charges.
 
-**Roll order for a new person:** **weapons and gear → carry gear → ammo → random item → traits** (house rule 9). The
-rollers print it in that order (++ CARRY, ++ AMMO, ++ RANDOM ITEM, ++ FIT, then the traits).
+**Roll order for a new person** (the player, day 52): **weapons (Icon check on the main weapon) and gear → carry → ammo →
+random item → fit → traits** (house rule 9). **Finishes print with the weapon.** The rollers print it in that order (the
+person's line with the open Icon d100, then ** ICON, ++ ATTACHMENTS and ++ FINISH with the weapons; then ++ CARRY, ++ AMMO,
+++ RANDOM ITEM, ++ FIT; then the traits). Icon weapons and Finish are the next two headings.
+
+#### Icon weapons
+
+**Icon weapons (the player, Ash on Ostrava day 52).** A **rare one-of-a-kind weapon with a story**, like the player's own
+named guns (Vigil, Shameholder). The rollers roll it for anyone new (`roll_enemy.py`, `roll_ally.py`, Sisters too; the
+same rules in code: [`wh40k_gear/attachments.py`](wh40k_gear/attachments.py)).
+- **When:** each person rolls for an Icon **when his main weapon is picked**: a ranged grunt's main gun, a melee grunt's
+  melee weapon, a specialist's role weapon. **One d100, printed openly** on his line, like the other rolls.
+- **The chance:** **1-2 on the d100** (about 1 in 50); **1-3 Rich, 1-4 Wealthy; special teams +2** (an elite or heirloom
+  team rolls at its richer level).
+- **On a hit:** the roller prints **ICON**, **rerolls the main weapon from the same list**, and **that result is the
+  Icon** (the first pick is shown beside it).
+- **An Icon gets:**
+  1. **Every attachment slot it can take, filled**, each slot picked by the normal attachment rules for that gun and wealth
+     (it has to fit; rarity by wealth, poor never rare; a part that needs another comes once the first is on: catalogue
+     [`attachments.md`](wh40k_gear/catalogue/attachments.md), Enemy attachments). No d100s for it.
+  2. **Always a finish** (Finish, below).
+  3. **A name and a story from the DM:** who carried it before, what's carved on it, why it matters. **The roller doesn't
+     invent names;** the ** ICON line only says it's the DM's to give.
+- **A melee Icon with no attachment slots** still gets its finish, its name and its story.
+- **In play** it's its base weapon plus its parts, like any named weapon (Weapons, Named and rebuilt weapons): the name and
+  the story change no numbers.
+- **What counts as the main weapon** (DM defaults, day 52; the player may change them): a **preset kit's** first gun or
+  blade (a hit rerolls the whole preset from the role's list); a role whose weapon **isn't a gun or blade** (a med-kit, a
+  vox-caster, a banner, a jump pack) rolls on **his off weapon** instead (a random kit's off weapon, a preset's melee
+  backup); a **team unit** on its weapon, a team's **favoured gun** from the favoured list. A pair (a gunslinger's two
+  pistols): the first one. **No roll** for a creature, a Skitarius's issued kit, or anyone with no gun or blade. A taped
+  flashlight needs no slot, so an Icon doesn't get one for free.
+
+#### Finish
+
+**Finish (the player, Ash on Ostrava day 52).** A **free extra slot on any gun or blade** that **never uses an attachment
+slot.** It's **mostly story: no stats;** the DM picks the details.
+- **The chance:** each gun or blade a person carries has **25%** (one d100 each; anything he found or carries counts).
+  **An Icon always has one.** Any melee weapon counts as a blade here (a maul, a club); a shield doesn't (DM default, day 52).
+- **The d10:** the roller prints the **type and the hint only**; the rest is the DM's.
+
+| d10 | Finish | The hint |
+| --- | --- | --- |
+| 1 | Paint job | camo from home, unit colours |
+| 2 | Personal mark | a star, initials, a symbol |
+| 3 | Decorated | gilded, engraved, inlaid: high-born, or stolen, killed or betrayed for? |
+| 4 | Kill tally | notches, scratches |
+| 5 | A name | engraved or scratched: the gun's, or someone's |
+| 6 | Charm | a trinket, token or feather tied on |
+| 7 | Worn | battered, taped, held together with love |
+| 8 | Prayer | a scrawled litany or a seal of his own |
+| 9 | Trophy | something taken from an enemy, worked in |
+| 10 | Mismatched | parts from other guns, a different stock or barrel |
+
+- **It prints with the weapon** (the ++ FINISH line, under ++ ATTACHMENTS, before the carry lines).
+- **A prayer finish's 'seal of his own' isn't a purity seal:** no rules, a keepsake like Shameholder's black wax seal
+  (Purity seals, below). A finish takes no carry either: it's on the weapon.
 
 #### Refractor field
 

@@ -785,7 +785,11 @@ PDF troopers; **traitor_elite**: storm troopers, Scions, Ordo teams), read the s
    Enforcer role's kit and rules, on our side (front line, the rousing-speech streak).
 6. **Sisters Novitiate** (player-set, Ash on Ostrava day 48) are met in the story (a convent, a mission, the
    Schola), and **rolled through these same steps as friendlies**, with the Sister Novitiate role's rules on top.
-7. **Carry gear, ammo and a random item** (the player, Ash on Ostrava day 52; codex Part 8, Gear rules, Carry), after the
+7. **Icon and finishes** (the player, Ash on Ostrava day 52; codex Part 8, Gear rules, Icon weapons and Finish), with the
+   kit: an open d100 on the **main weapon** (1-2, rich 1-3, wealthy 1-4, special teams +2) makes it an **Icon**: rerolled
+   from the same list, every slot filled, always a finish, and **the DM gives it a name and a story**. Every gun or blade
+   has 25% of a **finish** (a d10 for its type; story only). The script prints them with the weapons (** ICON, ++ FINISH).
+8. **Carry gear, ammo and a random item** (the player, Ash on Ostrava day 52; codex Part 8, Gear rules, Carry), after the
    kit and **before the traits**: d4 pieces of carry gear (-1 poor, +1 rich), d4 spare mags, cells or packs a gun, one d10
    random item (its type; the DM picks the thing), then **the fit: what doesn't fit is dropped.** The script prints them
    (++ CARRY, ++ AMMO, ++ RANDOM ITEM, ++ FIT), then the traits.

@@ -47,6 +47,12 @@ his faction's wealth:
   wealthy C25/U50/R25). **An enemy's custom part is his own smith's version, not Tamsin's design:** no trader carries
   it, someone built it (a story hook). Numbers written for one of the Light (Tamsin's +1 string) use the base.
 - The DM uses what's rolled in the fight like any other kit, and it's there to loot afterwards.
+- **Icons fill every slot** (the player, Ash on Ostrava day 52): a person whose main weapon rolls an **Icon** (an open
+  d100: 1-2, rich 1-3, wealthy 1-4, special teams +2) gets **every slot that weapon can take filled**, each part picked by
+  the rules above (it fits; rarity by wealth; poor never rare), with no d100s; the ++ ATTACHMENTS line marks it **ICON**.
+  The rest: [DND_CODEX Part 8, Gear rules, Icon weapons](../../DND_CODEX.md#icon-weapons).
+- **A finish is never a slot** (the player, day 52): 25% on any gun or blade (an Icon always), a d10 for its type, story
+  only, printed on its own ++ FINISH line ([DND_CODEX Part 8, Gear rules, Finish](../../DND_CODEX.md#finish)).
 
 ## The rollable list
 
