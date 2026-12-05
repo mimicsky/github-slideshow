@@ -286,28 +286,30 @@ def fits(it, slot):
 
 PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
 LATE_P = PACKS_P  # a sling or primary holster holds only a primary (a gun, a heavy blade, bulky kit)
+HAND = [("in hand", "P")]  # any one weapon; the hand goes last, to whatever weapon has no other place
 MINIS = [(c, "M") for c in ("pockets", "Pouch", "Belt", "Rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
         [(c, "S") for c in ("Belt", "Rig", "Shoulder rig")] + LATE_P
 
 
 def order(it):
-    """Where this thing goes, first choice first."""
+    """Where this thing may go, first choice first: its own places first (a weapon's sling, holster, frog or scabbard;
+    a grenade's harness), then the general ones, and for a weapon the hand last."""
     z, tg = it["size"], it["tags"]
     if z == "H":
         return [("Heavy harness", "H")]
     if z == "X":
         return [("Shield strap", "X")]
     if z == "P" and "weapon" in tg:
-        return [("in hand", "P")] + ([("Back scabbard", "P")] if "blade" in tg else []) + [("Sling", "P"), ("Primary holster", "P")] + PACKS_P
+        return ([("Back scabbard", "P")] if "blade" in tg else []) + [("Sling", "P"), ("Primary holster", "P")] + PACKS_P + HAND
     if z == "P":
         return PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
     if z == "S" and "gun" in tg:
-        return [("in hand", "P"), ("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S")] + LATE_P
+        return [("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S")] + LATE_P + HAND
     if z == "S" and "blade" in tg:
-        return [("in hand", "P"), ("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"),
-                ("Back scabbard", "P"), ("Holster", "S")] + LATE_P
+        return [("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"),
+                ("Back scabbard", "P"), ("Holster", "S")] + LATE_P + HAND
     if z == "S" and "weapon" in tg:
-        return [("in hand", "P"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P
+        return [("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P + HAND
     if z == "S":
         return [("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S")] + LATE_P
     first = ([("Heavy harness", "M")] if "feed" in tg else []) + ([("Grenade harness", "M")] if "grenade" in tg else []) + \
@@ -315,39 +317,63 @@ def order(it):
     return first + MINIS
 
 
-def fit(items, pieces):
-    """Put everything somewhere. Returns (carriers, dropped)."""
+def places(it, carriers):
+    """Every place this thing may go, first choice first (full or not)."""
+    return [s for cname, size in order(it) for c in carriers if c["name"] == cname
+            for s in c["slots"] if s["size"] == size and fits(it, s)]
+
+
+def place(it, carriers, tried):
+    """Give this thing a free place if there is one; if not, move something already placed to another place it fits,
+    to make room (a small search, one move leading to the next). Whatever was placed stays placed."""
+    opts = places(it, carriers)
+    free = next((s for s in opts if s["item"] is None), None)
+    if free:
+        free["item"] = it
+        return True
+    for s in opts:
+        if id(s) in tried or s["item"]["size"] == "H":  # a heavy outside its harness holds two places: it stays put
+            continue
+        tried.add(id(s))
+        if place(s["item"], carriers, tried):  # the one there moves on...
+            s["item"] = it                     # ...and this takes its place
+            return True
+    return False
+
+
+def two_places(it, carriers):
+    """A heavy with no harness free: two free primary places (a big backpack's, or in hand and one more)."""
+    for c in carriers:
+        free = [s for s in c["slots"] if s["size"] == "P" and s["item"] is None and s["takes"] is None]
+        if c["name"] == "Big backpack" and len(free) >= 2:
+            free[0]["item"] = free[1]["item"] = it
+            return True
+    hand = carriers[0]["slots"][0]
+    other = next((s for c in carriers[2:] for s in c["slots"] if s["size"] == "P" and s["item"] is None
+                  and s["takes"] is None), None)
+    if hand["item"] is None and other:
+        hand["item"] = other["item"] = it
+        return True
+    return False
+
+
+def fit(items, pieces, main=None):
+    """Put everything somewhere, in the roll order, dropping as little as it can. Returns (carriers, dropped).
+    Each thing takes its own place first and the hand last, and moves what's already placed if that makes room (a gun goes
+    on the sling so the hand can take the baton); nothing placed is dropped for a later thing, so what's dropped is
+    always the end of the roll order. Then the main weapon goes in hand if the hand is free, or swaps with what's there
+    if that fits the main weapon's place."""
     carriers = [{"name": "in hand", "slots": [{"size": "P", "takes": "weapon", "item": None}]},
                 {"name": "pockets", "slots": [{"size": "M", "takes": None, "item": None} for _ in range(2)]}] + \
                [{"name": p, "slots": slots(p)} for p in pieces]
     dropped = []
-    for it in items:
-        placed = False
-        for cname, size in order(it):
-            for c in carriers:
-                if c["name"] != cname:
-                    continue
-                slot = next((s for s in c["slots"] if s["size"] == size and fits(it, s)), None)
-                if slot:
-                    slot["item"], placed = it, True
-                    break
-            if placed:
-                break
-        if not placed and it["size"] == "H":  # no harness: two free primary places (a big backpack, or in hand and one more)
-            for c in carriers:
-                free = [s for s in c["slots"] if s["size"] == "P" and s["item"] is None and s["takes"] is None]
-                if c["name"] == "Big backpack" and len(free) >= 2:
-                    free[0]["item"] = free[1]["item"] = it
-                    placed = True
-                    break
-            hand = carriers[0]["slots"][0]
-            other = next((s for c in carriers[2:] for s in c["slots"] if s["size"] == "P" and s["item"] is None
-                          and s["takes"] is None), None)
-            if not placed and hand["item"] is None and other:
-                hand["item"] = other["item"] = it
-                placed = True
-        if not placed:
+    for it in items:  # the roll order
+        if not place(it, carriers, set()) and not (it["size"] == "H" and two_places(it, carriers)):
             dropped.append(it)
+    hand = carriers[0]["slots"][0]
+    spot = next((s for c in carriers[1:] for s in c["slots"] if s["item"] is main), None) if main else None
+    if spot and (hand["item"] is None or any(s is spot for s in places(hand["item"], carriers))):
+        hand["item"], spot["item"] = main, hand["item"]
     return carriers, dropped
 
 
@@ -438,7 +464,7 @@ def roll(kit, gear, level, two_man=False):
              [w for w in rest if w["size"] == "P"] + [w for w in rest if w["size"] == "S" and "gun" in w["tags"]] + \
              [w for w in rest if w["size"] == "S" and "gun" not in w["tags"]] + \
              [i for z in ("P", "S", "M") for i in kit_items if i["size"] == z] + ammo + [extra_item]
-    carriers, dropped = fit(things, pieces)
+    carriers, dropped = fit(things, pieces, main)
     where = []
     for c in carriers:
         got = [s["item"] for s in c["slots"] if s["item"] is not None]
