@@ -272,8 +272,7 @@ def slots(name):
 
 
 def fits(it, slot):
-    if slot["item"] is not None:
-        return False
+    """Could this place hold this thing (if it were empty)? Its size, and what the place takes."""
     if slot["size"] == "X" or it["size"] == "X":
         return slot["size"] == "X" and "shield" in it["tags"]
     if it["size"] == "H":
