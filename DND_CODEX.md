@@ -1874,7 +1874,7 @@ examples only; the roller never draws from a list.
 
 **Fitting:** **everything must fit in base carry plus carry gear. Overflow is dropped, and the roller says what.** How it
 fits (the DM's defaults, day 52; the player may change them):
-- **In hand: any one weapon** (the primary, or a sidearm if there's no primary). A heavy outside its harness needs two
+- **In hand: any one weapon** (usually the main weapon; when a primary rides a sling or holster, the hand can take a sidearm or blade instead). A heavy outside its harness needs two
   primary places (a big backpack, or in hand and one more).
 - **A bigger place takes one smaller thing** on a belt, rig, shoulder rig or pack (a grenade where a sidearm would go, a
   medkit in a backpack's primary place). **A holster takes only a sidearm weapon; a sling or primary holster only a
