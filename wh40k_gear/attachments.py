@@ -11,6 +11,8 @@ melee, day 47). The rules for the roll:
   - Poor factions never get rares
   - custom parts roll like the rest: an enemy's custom part is his own smith's version
   - special ammo is one more slot ('load'): uncommon, armour-piercing loads rare (the player, day 47)
+  - 43 more regular parts (the player approved them all, day 52; catalogue/attachments.md, New parts (day 52)): the
+    rail-clad handguard opens a second laser slot (OPENS); the taped knife never goes on with a bayonet (BLOCKS)
 Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
   - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) has EVERY slot it can
     take filled, each picked by the rules above (fits, rarity by wealth, poor never rare); no d100s for it
@@ -101,6 +103,43 @@ A = [
  ("autocrystal", "Las auto-fire crystal", "R", "action", {"lr"}, r"^(?!.*(hot-shot|hellgun)).*(lasgun|lascarbine)", None, 0, "strings up to 12; no hit bonuses in the string, misses still -1; strings of 8+ build 1 heat, vent at 3", K + "las-auto-fire-crystal"),
  ("sweep", "Sweep emitter", "U", "muzzle", {"hv", "lr"}, r"multi-laser|multilaser|las-box|las-lmg|kasr rain", None, 0, "one string across up to 3 standing abreast; the swap's -1 once per extra target", K + "sweep-emitter"),
  ("repeater", "Repeater crystal", "R", "action", {"lp", "lr"}, None, None, 0, "strings up to 7; no chain bonuses in the string, misses still -1", K + "repeater-crystal"),
+ # day 52 (the player approved all 43 parts from catalogue/attachments-draft.md): regular parts, full entries with
+ # their flavour in catalogue/attachments.md, New parts (day 52). Guns and sidearms (pistol parts: glow-bead sights,
+ # pistol shoulder-stock, knuckle-bow grip, racking hook) here; the melee parts with the melee below.
+ ("emberglass", "Ember-glass sight", "R", "optic", SIGHT, None, None, 0, "sees heat: no darkness or smoke penalty on warm targets; blind to cold ones (servitors, the walking dead, machines); any fire in view (a flamer's gout, a burning body, a melta shot) whites it out: -1 through it that beat", "attachments.md#new-parts-the-player-day-52"),
+ ("deflring", "Deflection-ring sight", "U", "optic", RIFLE | {"smg", "sg", "hs"}, None, None, 0, "aimed shots count a moving target one band slower (running +2 as +1, walking +1 as nothing, abnormally fast +3 as +2); -1 aimed past ~60 m", "attachments.md#new-parts-the-player-day-52"),
+ ("servolens", "Servo-lens sight", "R", "optic", RIFLE | {"hs"}, None, None, 0, "+1 aimed at any range, +1 more past ~60 m; no close-range penalty; -1 quick-draw; on a natural 1 it sulks: no bonus until someone spends a beat on the litany of focus", "attachments.md#new-parts-the-player-day-52"),
+ ("glowbead", "Glow-bead sights", "C", "optic", PIST, None, None, 0, "+1 aimed inside ~15 m in the dark or in smoke (he sees his sights; the darkness penalty on the target still applies); nothing in daylight", "attachments.md#new-parts-the-player-day-52"),
+ ("periscope", "Corner-glass periscope", "U", "mount", RIFLE, None, None, 0, "from full cover (a corner, a parapet) he shoots without peeking out, so there's no window for their 2 shots; but every shot -3 and no hit bonuses in the string; folding the mirror out is the short move", "attachments.md#new-parts-the-player-day-52"),
+ ("cheekweld", "Leather cheek-weld", "C", "cheek", {"lr", "sr", "br", "sg"}, None, None, 0, "+1 on aimed shots after the first in a string, at the same target; -1 on swap shots (his face is glued to the stock)", "attachments.md#new-parts-the-player-day-52"),
+ ("pencilbeam", "Pencil-beam lumen", "C", "laser", SIGHT | {"hs", "fl"}, None, None, 0, "no darkness penalty on the one target in the beam, out to ~30 m; he isn't lit up (only someone in the beam's line sees it); can't blind; no help on swap shots", "attachments.md#new-parts-the-player-day-52"),
+ ("sear", "Pull-and-release sear", "R", "trigger", {"lp", "lr", "sp", "sr", "np", "nr"}, r"^(?!.*(revolver|hammerfall|pump|lever|bolt-action|break-action|light machine gun|las-lmg|las-box|auto laspistol)).*", None, 0, "fires on the pull and again on the release: +1 shot on every string; +1 recoil; Dirty after ~20 shots, not ~30; doesn't stack with Trigger Finger's extra shots", "attachments.md#new-parts-the-player-day-52"),
+ ("gripsafety", "Grip-safety lever", "U", "pin", PIST | RIFLE | {"smg", "sg"}, None, None, 0, "a lever in the back of the grip: the gun fires only while it's squeezed, so it's never drop-prone (hair trigger or not); -1 on the first shot after a quick-draw", "attachments.md#new-parts-the-player-day-52"),
+ ("heatgov", "Heat governor", "U", "limiter", {"pp", "pg"}, None, None, 0, "strings capped at 2; heat builds 1 per 3 shots, not 1 per 2", "attachments.md#new-parts-the-player-day-52"),
+ ("spout", "Underslung igniter spout", "R", "under", {"lr", "sr", "br"}, None, None, 0, "a hand flamer's gout (~6 m line, targets catch fire) as the beat's main thing, no swap; 2 gouts a canister, a beat to change it; -1 aimed", "attachments.md#new-parts-the-player-day-52"),
+ ("hatchclaw", "Hatch-claw foregrip", "C", "under", RIFLE | {"smg", "sg"}, None, None, 0, "+2 on STR to force a hatch, door, crate or grate (the claw); no bonus to shots", "attachments.md#new-parts-the-player-day-52"),
+ ("trenchspike", "Trench spike", "C", "bayonet", {"lr", "sr"}, None, None, 0, "a spear thrust in melee as the bayonet (chains 2; Bayonet Charge), but no +1 to strike first; a thrust that lands gets one armour step further", "attachments.md#new-parts-the-player-day-52"),
+ ("spadestock", "Spade stock", "U", "stock", {"lr", "sr", "br", "sg"}, None, None, 0, "the butt unfolds into a spade: in loose ground (earth, rubble, ash) a beat of digging makes light cover where he lies, half cover after 3 beats; -1 aimed", "attachments.md#new-parts-the-player-day-52"),
+ ("pistolstock", "Pistol shoulder-stock", "U", "stock", PIST, None, None, 0, "+1 aimed past ~15 m; Handling -1; clipping it on or off is the short move", "attachments.md#new-parts-the-player-day-52"),
+ ("duckbill", "Duckbill spreader", "U", "muzzle", {"sg"}, r"^(?!.*(sawn-off|duckbill)).*", None, 0, "inside ~10 m a hit also clips one man within ~1 m of the target for half a step (0.5), where his armour doesn't shrug it; -1 more past ~15 m", "attachments.md#new-parts-the-player-day-52"),
+ ("dustcap", "Shot-through dust cap", "C", "muzzle", (SIGHT - {"pp", "pg", "mg"}) | {"hs"}, None, None, 0, "capped, the gun can't go Neglected from mud, grit, sand, vacuum or a gale; the first shot blows it off (no penalty); one cap a fight", "attachments.md#new-parts-the-player-day-52"),
+ ("twinmags", "Clamped twin magazines", "C", "mag", {"sp", "smg", "sr"}, r"^(?!.*(revolver|hammerfall|hand cannon|lever|break-action|pipe|chain-fed|boarding pistol)).*", None, 0, "two loaded magazines clamped together: every second reload (flipping to the other) is half a beat (reload and fire one shot the same beat); Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("crankpack", "Crank-dynamo las pack", "U", "mag", {"lp", "lr"}, r"^(?!.*(hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun)).*", None, 0, "40 shots, not 45; cranked by hand, a dead pack is back to 10 shots in ~10 minutes, anywhere, no charging station", "attachments.md#new-parts-the-player-day-52"),
+ ("bracecuff", "Brace-cuff grip", "U", "grip", {"lr", "sr", "br", "smg", "sg"}, None, None, 0, "a cuff locks the gun to his forearm: a long gun fired one-handed (Handling +4, Spin-cock) takes 1 less on every shot; -1 quick-draw", "attachments.md#new-parts-the-player-day-52"),
+ ("knucklebow", "Knuckle-bow grip", "C", "grip", PIST, None, None, 0, "a punch with the gun hand hits as rivet knuckles, the pistol still in hand; -1 quick-draw (it snags)", "attachments.md#new-parts-the-player-day-52"),
+ ("ashweave", "Ash-weave grip wrap", "U", "sleeve", {"pp", "pg"}, None, None, 0, "an overheat burns him for half a step (0.5), not a full one (the gun's still out of the fight)", "attachments.md#new-parts-the-player-day-52"),
+ ("railclad", "Rail-clad handguard", "U", "handguard", {"lr", "sr", "br", "smg", "sg"}, None, None, 0, "a second laser-slot part fits on its side rail (a laser and a lumen, say); their bonuses stack (the player, day 52); Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("dartquiver", "Dart-quiver saddle", "U", "saddle", {"nr"}, None, None, 0, "holds 6 darts of a second load: switching the gun to them (or back) is the short move", "attachments.md#new-parts-the-player-day-52"),
+ ("qcbarrel", "Quick-change barrel and spare", "U", "barrel", {"hs", "sr"}, r"heavy (belt )?stubber|light machine gun", None, 0, "once a fight, swapping in the cool spare (the beat's main thing) clears Dirty and any heat", "attachments.md#new-parts-the-player-day-52"),
+ ("polishedpump", "Polished pump action", "C", "action", {"sg"}, r"pump", None, 0, "Slam jams only on a natural 3 or below, not 5 or below", "attachments.md#new-parts-the-player-day-52"),
+ ("hydrobuffer", "Hydraulic recoil buffer", "U", "bolt", {"bp", "br"}, None, None, 0, "the STR it needs is 10 less (a boltgun 20, a bolt pistol 10); Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("rackhook", "Racking hook", "C", "slide", {"sp", "bp"}, r"^(?!.*revolver).*(autopistol|stub automatic|bolt pistol)", None, 0, "clearing a jam is half a beat, one-handed (clear and fire one shot the same beat), not the whole beat", "attachments.md#new-parts-the-player-day-52"),
+ ("jetneedle", "Jet-needle igniter", "U", "igniter", {"hf", "fl"}, None, None, 0, "a tight jet: reaches half as far again, but catches only the first body in the line", "attachments.md#new-parts-the-player-day-52"),
+ ("feedchute", "Feed chute and link guide", "U", "feeder", {"hs"}, None, None, 0, "with a loader beside him, the loader links on the next belt: the gunner's reload costs him no beat (it's the loader's main thing)", "attachments.md#new-parts-the-player-day-52"),
+ ("coolant", "Coolant bulb", "U", "vent", {"pp", "pg"}, None, None, 0, "once a fight, a squeeze drops heat to 0 (the short move); refilled between fights", "attachments.md#new-parts-the-player-day-52"),
+ ("stakes", "Aiming stakes and bubble level", "C", "arc", {"mo"}, None, None, 0, "the first round at a new spot is -1, not -2; resetting the stakes is a beat each time the mortar moves", "attachments.md#new-parts-the-player-day-52"),
+ ("silkstring", "Hive-silk bowstring", "U", "string", {"bw"}, r"^(?!.*(crossbow|condemnor))", None, 0, "+1 arrow to every string; the -2 starts 10 m sooner", "attachments.md#new-parts-the-player-day-52"),
+ ("tapedknife", "Taped knife", "C", "tape", {"lr", "sr", "br", "smg", "sg"}, None, None, 0, "a thrust in melee: chains 1, at -1; no Bayonet Charge; works loose on a natural 1 (half a beat to re-tape)", "attachments.md#new-parts-the-player-day-52"),
  # melee (day 47)
  ("tuning", "Power weapon tuning kit", "R", "field", {"pw"}, None, None, 0, "+1 to parry with it; its power cell lasts twice as long (60 power-mode swings)", K + "power-weapon-tuning-kit"),
  ("whetstone", "Diamantine whetstone", "U", "hone", {"bl"}, None, None, 0, "honed before the fight: +1 pierce on its next 2 hits (~10 uses)", K + "diamantine-whetstone"),
@@ -129,6 +168,16 @@ A = [
  ("cwpommel", "Counterweight pommel", "C", "pommel", {"bl", "ch", "pw"}, r"^(?!.*(glove|fist|knuckle|axe|shovel)).*(sword|sabre|cutlass|rapier|jian|knife|dagger|blade|machete|stiletto|odachi|katana|wakizashi)", None, 0, "Handling +1", "kit.md#melee-handling-and-handling-parts-the-player-day-48"),
  ("wtdhead", "Weighted head", "U", "head", {"bt"}, None, None, 0, "Handling -2; Strength behind the blow at STR 40+, not 50+", "kit.md#melee-handling-and-handling-parts-the-player-day-48"),
  ("lightbar", "Lightened chain bar", "U", "bar", {"ch"}, None, None, 0, "Handling +1; -1 on Saw Lock's STR contest", "kit.md#melee-handling-and-handling-parts-the-player-day-48"),
+ # melee, day 52 (the player approved all 43): catalogue/attachments.md, New parts (day 52)
+ ("fieldtrim", "Field-trim governor", "U", "field", {"pw"}, None, None, 0, "only swings that land draw on the cell (misses, blocks and parries are free); the field never fully blooms: no Field Burst", "attachments.md#new-parts-the-player-day-52"),
+ ("shockboss", "Shock boss", "U", "spikes", {"sh"}, None, None, 0, "a shield bash that lands stuns: -2 on their next roll; 6 charges a fight", "attachments.md#new-parts-the-player-day-52"),
+ ("sleevedhaft", "Plasteel-sleeved haft", "U", "haft", {"bl", "bt", "pw"}, r"axe|hammer|mace|maul|pick\b|glaive", None, 0, "a chain weapon can't Saw Lock it (the teeth skid off); Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("overbored", "Overbored motor", "U", "motor", {"ch"}, None, None, 0, "+2 on Saw Lock's STR contest; the scream carries: everyone within ~100 m knows where he is; Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("quillons", "Catching quillons", "U", "guard", {"bl", "pw"}, r"sword|sabre|cutlass|rapier|jian", None, 0, "a parry with it by 5 or more traps their weapon and twists it away (it lands ~2 m off); Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("monoedge", "Mono-ground edge", "R", "edge", {"bl"}, None, None, 0, "a hit gets through one armour step further; a natural 1-2 on a parry with it chips the edge: no bonus until a smith regrinds it (a day)", "attachments.md#new-parts-the-player-day-52"),
+ ("hookbeak", "Hooked beak", "U", "head", {"bt"}, r"hammer|mace|pick\b|morning star", None, 0, "the swing after any block (his or theirs) ignores the defender's shield bonus; Handling -1", "attachments.md#new-parts-the-player-day-52"),
+ ("hollowpommel", "Hollow pommel", "C", "pommel", {"bl", "bt", "pw"}, r"^(?!.*(two-handed|great|eviscerator|shovel|glaive|sledge|headsman|glove|fist|knuckle|claws)).*", None, 0, "a screw-cap cache for a stimm, one dose or anything that size: +2 to keep it hidden in a search; a stimm from it needs no bag", "attachments.md#new-parts-the-player-day-52"),
+ ("hexwire", "Hexagrammic wire-wrap", "R", "regulator", {"st"}, None, None, 0, "the staff's Perils trigger is one smaller (1-3 becomes 1-2); every quick power -1 (the wire chokes those too)", "attachments.md#new-parts-the-player-day-52"),
  # flamers and mortars, more (the player, day 48): full entries in scrap.md, Flamer and mortar parts (day 48)
  ("sglong", "Long shotgun barrel", "U", "barrel", {"sg", "lr"}, r"^(?!.*(sawn-off|pipe|junk|nailer)).*(shotgun|scattergun|shotlas|ripper)", None, 0, "the close blast reaches ~20 m, not ~15; -1 on quick-draws", "stub.md#long-shotgun-barrel"),
  ("tubestock", "Tube stock", "C", "stock", {"lr", "sr", "br", "smg", "sg"}, None, None, 0, "Handling +2; +1 on shots inside ~10 m; +1 recoil", "kit.md#gun-parts-day-48"),
@@ -300,7 +349,11 @@ A = [
  ("c_finned", "Short finned barrel", "U", "barrel", {"sr"}, "autogun|columnus", None, 1, "+1 inside ~10 m, -2 past ~30 m; strings of 8+ build 1 heat, the fins shed 1 when it doesn't fire; Handling -1", C + "tamsins-columnus-schematic-18"),
 ]
 KEYS = {a[0] for a in A}
-BLOCKS = {"c_intsupp": {"muzzle"}}  # parts that fill a second slot (the full-barrel suppressor, day 48)
+BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
+          "tapedknife": {"bayonet"}}  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
+# Parts that open a second slot of a kind (day 52): the rail-clad handguard's side rail takes a second laser-slot part
+# (a laser and a lumen, say; their bonuses stack). {part key: (the slot it doubles, the name of the second one)}
+OPENS = {"railclad": ("laser", "rail")}
 # Custom parts that don't go in the gun roll, and why (shown on the sheet).
 NOT_ROLLED = [
  ("Stinger's frame rails; Dace's top and bottom rails", "no rule of their own"),
@@ -398,9 +451,16 @@ def fitted(taken, src):
     return taken, have
 
 
+def free_slot(a, taken, have):
+    """The free slot this part would fill: its own, or the second one a fitted part opens (OPENS, day 52); None if neither."""
+    if a[3] not in taken:
+        return a[3]
+    return next((second for k, (slot, second) in OPENS.items() if k in have and slot == a[3] and second not in taken), None)
+
+
 def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
-    cands = [a for a in A if gtype in a[4] and a[3] not in taken and a[3] not in skip and a[0] not in have
+    cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
              and all(a[3] in ok for rx, ok in SLOTLIMIT if rx.search(src))
              and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
              and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken)]
@@ -409,7 +469,7 @@ def one_part(gtype, src, taken, have, level, weights, skip=()):
         return None
     tier = random.choices(tiers, weights=[weights[t] for t in tiers])[0]
     a = random.choice([a for a in cands if a[2] == tier])
-    taken.add(a[3])
+    taken.add(free_slot(a, taken, have))
     taken |= BLOCKS.get(a[0], set())
     have.add(a[0])
     if a[0] in ("tele", "c_lrscope"):

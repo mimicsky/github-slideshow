@@ -1,3 +1,5 @@
+**MERGED into attachments.md/attachments.py, day 52; kept for the record**
+
 # DRAFT for the player's review (day 52); nothing here is in the game until approved.
 
 **REVIEW DONE (the player, day 52): ALL 43 APPROVED** (23 changed: two laser-slot bonuses stack). Being wired into attachments.md and attachments.py.
