@@ -1890,7 +1890,7 @@ fits (the DM's defaults, day 52; the player may change them):
 
 **Roll order for a new person** (the player, day 52): **weapons (Icon check on the main weapon) and gear → carry → ammo →
 random item → fit → traits** (house rule 9). **Finishes print with the weapon.** The rollers print it in that order (the
-person's line with the open Icon d100, then ** ICON, ++ ATTACHMENTS and ++ FINISH with the weapons; then ++ CARRY, ++ AMMO,
+person's line with the open Icon d100, then `** ICON`, ++ ATTACHMENTS and ++ FINISH with the weapons; then ++ CARRY, ++ AMMO,
 ++ RANDOM ITEM, ++ FIT; then the traits). Icon weapons and Finish are the next two headings.
 
 #### Icon weapons
@@ -1910,7 +1910,7 @@ same rules in code: [`wh40k_gear/attachments.py`](wh40k_gear/attachments.py)).
      [`attachments.md`](wh40k_gear/catalogue/attachments.md), Enemy attachments). No d100s for it.
   2. **Always a finish** (Finish, below).
   3. **A name and a story from the DM:** who carried it before, what's carved on it, why it matters. **The roller doesn't
-     invent names;** the ** ICON line only says it's the DM's to give.
+     invent names;** the `** ICON` line only says it's the DM's to give.
 - **A melee Icon with no attachment slots** still gets its finish, its name and its story.
 - **In play** it's its base weapon plus its parts, like any named weapon (Weapons, Named and rebuilt weapons): the name and
   the story change no numbers.
