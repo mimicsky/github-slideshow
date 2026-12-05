@@ -291,7 +291,7 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | **Ferro-Ashe** | 19 | 27.3 | 20 | 51.3 | 19.7 | 12 | 5.0 (Fine). |
 | **Ollin Brake** | 18 | 17.5 | 25 | 24.6 | 18 | 17.7 | 5.0 (Fine). Haggles d20 + CHA bonus (+1); cleans handed-in guns. |
 | **Pim** (Light Trainee, grunt; day 48) | 22 | 21 | 20 | 12 | 19.2 | 14 | **4.0 (Grazed) from ~2000 day 49** (Nessa's dart in the reeds, day 47; healing 2d4 5 days - Sallow's care day - **Fast healer** (a day less; missed at first, fixed) = 3: **Fine ~2000 day 50**). Age 17. STR/DEX rolled with Kettle Ford's cell (commoner #1); CON-CHA set by the DM from his past. Grunt: no role, no specialty yet. |
-| **Dag Holloway** (penitent, grunt; day 48; joined day 49, collared) | 10 | 13 | 28 | 14 | 23.6 | 16 | 4.0 (Grazed) (Tamsin's patch ~0445 day 49; healing d4 3 - Sallow's care day = 2: **Fine ~day 51**). STR d21 1 + 9, DEX d16 4 + 9 (civilian); CON-CHA set by the DM (a hard man; reads men; menace). Grunt: no role, no specialty yet. |
+| **Dag Holloway** (penitent, grunt; day 48; joined day 49, collared; **Tamsin's deal, day 52: at DEX 30 and STR 20 Tamsin pays the Tollys' reparations**) | 10 | 13 | 28 | 14 | 23.6 | 16 | 4.0 (Grazed) (Tamsin's patch ~0445 day 49; healing d4 3 - Sallow's care day = 2: **Fine ~day 51**). STR d21 1 + 9, DEX d16 4 + 9 (civilian); CON-CHA set by the DM (a hard man; reads men; menace). Grunt: no role, no specialty yet. |
 
 ## Hidden notes
 
