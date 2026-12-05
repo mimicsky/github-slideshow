@@ -13,8 +13,9 @@ melee, day 47). The rules for the roll:
   - special ammo is one more slot ('load'): uncommon, armour-piercing loads rare (the player, day 47)
   - 43 more regular parts (the player approved them all, day 52; catalogue/attachments.md, New parts (day 52)): the
     rail-clad handguard opens a second laser slot (OPENS); the taped knife never goes on with a bayonet (BLOCKS)
-  - 2 custom parts, the player's design (day 52; Custom builds, The player's designs): the auto-targeter takes the optic
-    and laser slots both (BLOCKS, NEEDS_BOTH); the hot-shot supercharger never shares a gun with the Mechanicus pack (EXCLUDES)
+  - 3 custom parts, the player's design (day 52; Custom builds, The player's designs): the auto-targeter takes the optic
+    and laser slots both (BLOCKS, NEEDS_BOTH); the hot-shot supercharger never shares a gun with the Mechanicus pack
+    (EXCLUDES); the auto-sensor rides the side rail (siderail, the heartbeat scanner's slot)
 Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
   - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) has EVERY slot it can
     take filled, each picked by the rules above (fits, rarity by wealth, poor never rare); no d100s for it
@@ -349,9 +350,11 @@ A = [
  ("c_box100", "100-round box mags", "U", "mag", {"sr"}, "autogun|columnus", None, 1, "100 rounds; a loaded box: Handling -1 and -1 quick-draw", C + "tamsins-columnus-schematic-18"),
  ("c_superv", "The Super V", "R", "action", {"sr"}, "autogun|columnus", None, 1, "auto strings up to 12, recoil 0; auto still no hit bonuses", C + "tamsins-columnus-schematic-18"),
  ("c_finned", "Short finned barrel", "U", "barrel", {"sr"}, "autogun|columnus", None, 1, "+1 inside ~10 m, -2 past ~30 m; strings of 8+ build 1 heat, the fins shed 1 when it doesn't fire; Handling -1", C + "tamsins-columnus-schematic-18"),
- # the player's designs, day 52 (custom, rare): catalogue/attachments.md, Custom builds, The player's designs (day 52)
+ # the player's designs, day 52 (custom, rare): catalogue/attachments.md, Custom builds, The player's designs (day 52).
+ # The auto-sensor's 'rail slot' is the side rail (siderail), the heartbeat scanner's slot: the guns with one.
  ("c_supercharge", "Hot-shot supercharger", "R", "generator", {"lp", "lr"}, r"hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "two armour tiers harder (through ceramite plate at any range; through power armour / ceramite-forged inside ~15 m on a solid hit); every shot burns 2 charges (a 30-shot pack gives 15); its cooling loop: no extra heat (heat as normal); not with the Mechanicus pattern hot-shot pack (one or the other)", C + "the-players-designs-day-52"),
  ("c_autotarget", "Auto-targeter", "R", "optic", SIGHT | {"hs"}, None, None, 1, "takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing", C + "the-players-designs-day-52"),
+ ("c_autosensor", "Auto-sensor", "R", "siderail", RIFLE | {"smg"}, None, None, 1, "an invisible scanner beam that beeps on a body (a friendly in a different tone); in use: no darkness or smoke penalty on its target; he shoots people he can't see behind smoke, darkness or light concealment (foliage, cloth, a thin plank wall) at normal odds, not through solid walls (brick, steel); never hits a friendly by mistake; one less shot in every string while he uses it", C + "the-players-designs-day-52"),
 ]
 KEYS = {a[0] for a in A}
 BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
@@ -364,7 +367,7 @@ NEEDS_BOTH = {"c_autotarget"}
 EXCLUDES = {"c_supercharge": {"a_mechpack"}}
 # Parts that open a second slot of a kind (day 52): the rail-clad handguard's side rail takes a second laser-slot part
 # (a laser and a lumen, say; their bonuses stack). {part key: (the slot it doubles, the name of the second one)}
-OPENS = {"railclad": ("laser", "rail")}
+OPENS = {"railclad": ("laser", "laser2")}
 # Custom parts that don't go in the gun roll, and why (shown on the sheet).
 NOT_ROLLED = [
  ("Stinger's frame rails; Dace's top and bottom rails", "no rule of their own"),
