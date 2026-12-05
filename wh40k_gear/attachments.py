@@ -13,7 +13,7 @@ melee, day 47). The rules for the roll:
   - special ammo is one more slot ('load'): uncommon, armour-piercing loads rare (the player, day 47)
   - 43 more regular parts (the player approved them all, day 52; catalogue/attachments.md, New parts (day 52)): the
     rail-clad handguard opens a second laser slot (OPENS); the taped knife never goes on with a bayonet (BLOCKS)
-  - 3 custom parts, the player's design (day 52; Custom builds, The player's designs): the auto-targeter takes the optic
+  - 3 custom parts, the player's design (day 52; Custom builds, The player's designs): the scan-lock targeter takes the optic
     and laser slots both (BLOCKS, NEEDS_BOTH); the hot-shot supercharger never shares a gun with the Mechanicus pack
     (EXCLUDES); the auto-sensor rides the side rail (siderail, the heartbeat scanner's slot)
 Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
@@ -353,14 +353,14 @@ A = [
  # the player's designs, day 52 (custom, rare): catalogue/attachments.md, Custom builds, The player's designs (day 52).
  # The auto-sensor's 'rail slot' is the side rail (siderail), the heartbeat scanner's slot: the guns with one.
  ("c_supercharge", "Hot-shot supercharger", "R", "generator", {"lp", "lr"}, r"hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "two armour tiers harder (through ceramite plate at any range; through power armour / ceramite-forged inside ~15 m on a solid hit); every shot burns 2 charges (a 30-shot pack gives 15); its cooling loop: no extra heat (heat as normal); not with the Mechanicus pattern hot-shot pack (one or the other)", C + "the-players-designs-day-52"),
- ("c_autotarget", "Auto-targeter", "R", "optic", SIGHT | {"hs"}, None, None, 1, "takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing", C + "the-players-designs-day-52"),
+ ("c_autotarget", "Scan-lock targeter", "R", "optic", SIGHT | {"hs"}, None, None, 1, "takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing", C + "the-players-designs-day-52"),
  ("c_autosensor", "Auto-sensor", "R", "siderail", RIFLE | {"smg"}, None, None, 1, "an invisible scanner beam that beeps on a body (a friendly in a different tone); in use: no darkness or smoke penalty on its target; he shoots people he can't see behind smoke, darkness or light concealment (foliage, cloth, a thin plank wall) at normal odds, not through solid walls (brick, steel); never hits a friendly by mistake; one less shot in every string while he uses it", C + "the-players-designs-day-52"),
 ]
 KEYS = {a[0] for a in A}
 BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
           "tapedknife": {"bayonet"},  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
-          "c_autotarget": {"laser"}}  # the auto-targeter takes the optic and the laser slot both (day 52)
-# Parts whose second slot (BLOCKS) the gun must take too (day 52): the auto-targeter only goes on a gun with an optic
+          "c_autotarget": {"laser"}}  # the scan-lock targeter takes the optic and the laser slot both (day 52)
+# Parts whose second slot (BLOCKS) the gun must take too (day 52): the scan-lock targeter only goes on a gun with an optic
 # AND a laser slot, so a gun that takes only some slots (SLOTLIMIT) has to take both.
 NEEDS_BOTH = {"c_autotarget"}
 # Parts that never share a gun (day 52): the hot-shot supercharger or the Mechanicus pattern hot-shot pack, one or the other.
