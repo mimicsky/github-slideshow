@@ -1,6 +1,6 @@
 # DRAFT for the player's review (day 52); nothing here is in the game until approved.
 
-**REVIEW SO FAR (the player, day 52):** KEEP 1, 2, 3, 4, 5, 6, 7.
+**REVIEW SO FAR (the player, day 52):** KEEP 1-14.
 
 New parts for the [attachment sheet](attachments.md). **43 parts, numbered 1-43 across the tables:** say "cut 7, change 12".
 
