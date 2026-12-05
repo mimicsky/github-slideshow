@@ -238,4 +238,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2147: Tamsin asked what if he worked it out himself. She said Edric built the box for a man who didn't trust his clerks: force it wrong and a glass of ink breaks over everything inside. Something in how she said it didn't sit right.
 - ~2148: Tamsin called her bluff. She gave up the box: press the E of Edric's initials and slide the bottom toward the hinge; the book is taped underneath. But it's in her own cipher, and the key is only in her head. Brenner reckoned a week to break it, maybe more.
 - ~2149: Tamsin asked what the book held that was worth letting a prisoner go. Six years of the garden's coin in Hearthgate, she said: every hand paid, how much, through which accounts, and where the coin came from. Names at the Council's table, and one higher. And it wasn't an escape: Ilse never paid anyone; her only crime was being her daughter.
+- ~2150: Tamsin asked if she meant the councillor in his cells. The Prefect was one line, she said; she meant the ones still at the Council table tonight, and the one above them, in the big house on the hill.
 
