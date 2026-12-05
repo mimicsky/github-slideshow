@@ -1,0 +1,427 @@
+"""The carry system (designed by the player, Ash on Ostrava day 52): what fits on a person, and the roll for it.
+
+The rules are in DND_CODEX Part 8, Gear rules, Carry (sizes, base carry, the carry gear table, the d20 carry table,
+ammo, fitting); this file is that section in code, and the two must match. roll_enemy.py calls roll() for every
+person after his weapons, armour, extra and attachments; roll_ally.py prints the traits after it. Roll order (the
+player): weapons and gear, then carry gear, then ammo, then traits. It prints three lines:
+  ++ CARRY  how many pieces (d4, -1 poor, +1 rich or wealthy) and the d20 for each; the automatic ones (a heavy
+            harness for a heavy gun, a shield strap for a shield) and any carry gear his kit names (a sling, a
+            bandolier, a bag: a satchel, a chest rig)
+  ++ AMMO   d4 spare mags, cells or packs for every gun, each one a mini (shotgun shells: 30 to a mini)
+  ++ FIT    where everything rides, and what's DROPPED because it doesn't fit
+Quick test: python3 carry.py "kit text" [WEALTH]
+"""
+import random, re
+from attachments import TYPES, MTYPES
+
+# --- carry gear (the codex table): primary, sidearm and mini slots, and what it takes (None: anything that size) ---
+GEAR = {
+ "Belt": (0, 1, 2, None),
+ "Pouch": (0, 0, 2, None),
+ "Rig": (0, 1, 4, None),
+ "Holster": (0, 1, 0, "weapon"),            # hip or thigh: a sidearm weapon
+ "Sling": (1, 0, 0, None),
+ "Primary holster": (1, 0, 0, None),
+ "Backpack": (1, 0, 10, None),
+ "Big backpack": (2, 0, 15, None),
+ "Shoulder rig": (0, 1, 2, None),
+ "Blade frog / sheath": (0, 1, 0, "blade"),  # a light or medium blade
+ "Back scabbard": (1, 0, 0, "blade"),        # a blade of any size; a heavy blade there counts as its primary
+ "Bandolier": (0, 0, 6, None),
+ "Grenade harness": (0, 0, 4, "grenade"),
+ "Shell belt": (0, 0, 1, "loose"),           # loose rounds: 30 shells = 1 mini's worth
+ "Satchel": (0, 0, 6, None),
+ "Heavy harness": (0, 0, 4, "feed"),         # + one heavy weapon (both primary slots); the 4 minis are its feed
+ "Shield strap": (0, 0, 0, None),            # one shield, on the arm or across the back
+}
+# The d20 carry table: the common five (belt, pouch, holster, sling, rig) two faces each, the rest one, smallest to biggest.
+TABLE = [(2, "Belt"), (4, "Pouch"), (6, "Holster"), (8, "Sling"), (10, "Rig"),
+         (11, "Shoulder rig"), (12, "Bandolier"), (13, "Satchel"), (14, "Blade frog / sheath"), (15, "Shell belt"),
+         (16, "Grenade harness"), (17, "Primary holster"), (18, "Back scabbard"), (19, "Backpack"), (20, "Big backpack")]
+ONE_EACH = {"Belt", "Rig", "Shoulder rig"}  # one to a body: a second is rolled again (DM default, day 52)
+PACKS = {"Backpack", "Big backpack"}         # one pack on the back, either kind
+RANK = {"M": 0, "S": 1, "P": 2, "H": 3}
+
+# --- what a kit's words are ---
+HEAVY_GUN = re.compile(r"heavy bolter|autocannon|lascannon|multi-laser|multilaser|heavy (?:belt )?stubber(?! pistol)|"
+                       r"heavy flamer|multi-melta|mortar|missile|hellstrike|rocket launcher")
+HEAVY_MELEE = re.compile(r"two-handed|great|eviscerator|thunder hammer|relic blade|odachi|sledge|crusher|claymore|"
+                         r"bastard sword|bardiche|glaive|danish axe|quarterstaff|\bstaff\b|\bstave\b|twinbite|double-bladed|"
+                         r"zweihander|longchop|heavy (?:scrap |war )?axe|pipe pick|grox-prod|push axe|breaching axe|"
+                         r"headsman|war maul|halberd|huge")
+SIDEARM_GUN = re.compile(r"machine pistol|chain-fed autopistol|sawn-off|pistol|revolver|hand cannon")
+OTHER_GUN = re.compile(r"rifle|carbine|\bgun\b|shotgun|launcher|blaster|incinerator|cannon|repeater|\bsmg\b|grenade tube")
+NOT_CARRIED = re.compile(r"turret|sentry|gauntlet|wrist|bayonet|servo|^'|claws|limbs")  # mounted, worn, or a body part
+BLUNT = re.compile(r"maul|mace|hammer|fist|glove|knuckle(?!.*(knife|blade))|club|baton|prod|flail|cosh|truncheon|bat\b|pry-bar|girder|morning star")
+LOOSE = re.compile(r"(?<!auto-)revolver|hand cannon|lever|break-action|bolt-action|hunting stub")
+WORN = re.compile(r"strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
+                  r"refractor|conversion field|ward|amulet|charm|insignia|rosette|cloak|flight suit|greatcoat|carapace|"
+                  r"\bplates?\b|flak|armour|rags|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
+                  r"mastiff|beasts?|rats|leash|\bcap\b")
+BULKY = re.compile(r"vox-caster|vox caster|command vox|turret|sentry|banner|standard|colours|\bflag\b|on a pole|backpack cell")
+BIG = re.compile(r"med-?kit|medicae kit|auspex|scanner|demo (?:charge|satchel)|demo satchels|breaching charges?|mining charges?|"
+                 r"krak charge|vox[- ]?jammer(?! grenade)|cutting torch|repair kit|map-slate|door-locker|lock-breaker|"
+                 r"magnoculars|\bicon\b")
+AMMO = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|boxes|drums|missiles|darts)\b|"
+                  r"(?:\bx?\d+|spare|extra) [\w' -]*?\b(pack|cell|canister|belt|mag|magazine|box|drum|missile)\b|speedloader|cylinder")
+GRENADE = re.compile(r"grenade|\bfrags?\b|\bkraks?\b|smoke|fire bottles?|fire bomb|pipe-bombs?|tin-can|cracker|gas bottle|"
+                     r"melta bombs?|haywire|\bmines?\b")
+MINI = re.compile(r"stimm|\bdoses?\b|\bdrugs?\b|slaught|frenzon|quicksilver|antitoxin|dressings?|bandage|tourniquet|morphia|"
+                  r"detonator|lock-?picks?|multi-key|spoof-tags?|vox-bead|lho|amasec|ration|candles|prayer[- ]?book|grimoire|"
+                  r"spice|id chits|\bseal\b|keys|gemstones|\bjar\b|cure-all|tonic|flare|dead-man's grip|garrotte|syringe spike")
+PLURAL_2 = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|boxes|drums|missiles|darts|grenades|frags|kraks|"
+                      r"bottles|pipe-bombs|bombs|mines|stimms|doses|drugs|dressings)\b")  # 'stimms' with no number: 2
+WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
+
+
+def item(size, label, *tags, plural=None, shells=0):
+    return {"size": size, "label": label, "plural": plural, "tags": set(tags), "shells": shells}
+
+
+def count_of(low, plural_ok):
+    m = re.search(r"\bx(\d+)\b", low) or re.match(r"(\d+) ", low)
+    if m:
+        return int(m.group(1))
+    m = re.match(r"(a pair of|one|two|three|four|five|six) ", low)
+    if m:
+        return 2 if m.group(1) == "a pair of" else WORDS[m.group(1)]
+    if re.match(r"box of ", low):
+        return 1
+    return 2 if plural_ok and PLURAL_2.search(low) else 1
+
+
+def clean(text):
+    text = re.sub(r"\bx\d+\b", "", text)
+    text = re.sub(r"^(?:\d+|a pair of|a|an|the|his|her|their|one|two|three|four|five|six|paired|with)\s+", "", text.strip(), flags=re.I)
+    text = re.sub(r"\s+", " ", text).strip(" ,;")
+    return text[:1].upper() + text[1:]
+
+
+def singular(text):
+    words = text.split(" ")
+    for i, w in enumerate(words):
+        if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+            words[i] = w[:-2] if re.search(r"(xes|ches|shes)$", w) else w[:-1]
+            break
+    return " ".join(words)
+
+
+def weapon(frag, piece):
+    """One weapon fragment: (item, gun type or None, count) or None."""
+    low = re.sub(r"^.*?: ", "", frag.lower()).strip()
+    if NOT_CARRIED.search(low):
+        return None
+    t = next((t for t, p in TYPES if re.search(p, low)), None)
+    melee = None if t else next((m for m, p in MTYPES if re.search(p, low) and "bayonet" not in low), None)
+    if not t and not melee:
+        if re.search(r"shuriken|throwing star", low):
+            melee = "bl"
+        elif SIDEARM_GUN.search(low):
+            t = "sp"
+        elif OTHER_GUN.search(low) or HEAVY_GUN.search(low):
+            t = "gun"
+        else:
+            return None
+    n = 2 if re.match(r"(two|2|paired|a pair of)\s", low) or "in each hand" in low else 1
+    label = clean(re.sub(r"^.*?: ", "", frag).split(" in each hand")[0])
+    if melee == "sh":
+        return item("X", label, "shield"), None, n
+    if melee:
+        heavy = bool(HEAVY_MELEE.search(low)) and "one-handed" not in piece.lower()
+        blade = melee in ("bl", "ch") or (melee == "pw" and not BLUNT.search(low))
+        tags = ("weapon", "melee") + (("blade",) if blade else ())
+        return item("P" if heavy else "S", label, *tags), None, n
+    if HEAVY_GUN.search(low) or t in ("hv", "mo") or (t == "hs" and "pistol" not in low):
+        return item("H", label, "weapon", "gun", "heavy"), t, n
+    if t in ("lp", "sp", "bp", "pp", "np", "hf") or SIDEARM_GUN.search(low):
+        return item("S", label, "weapon", "gun"), t, n
+    return item("P", label, "weapon", "gun"), t, n
+
+
+def kit_item(low):
+    """One non-weapon fragment: [items] (empty if it's worn, a body, or flavour)."""
+    low = re.sub(r"^.*?: ", "", low).strip()
+    if not low or low == "nothing" or WORN.search(low):
+        return []
+    for rx, size, tags, plural_ok in ((BULKY, "P", ("kit",), False), (BIG, "S", ("kit",), True), (AMMO, "M", ("ammo",), True),
+                                      (GRENADE, "M", ("grenade",), True), (MINI, "M", ("kit",), True)):
+        if rx.search(low):
+            k = count_of(low, plural_ok)
+            text = clean(low)
+            tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set())
+            one = singular(text) if k > 1 else text
+            return [item(size, one, *tg, plural=text if k > 1 else None) for _ in range(k)]
+    return []
+
+
+def kit_carriers(piece):
+    """Carry gear a kit already names (not rolled): a sling, a bandolier, a bag (a satchel), a chest rig, a drug satchel."""
+    low = piece.lower()
+    found = []
+    if re.search(r"(?<!under)(?<!gun)\bsling\b", low):
+        found.append("Sling")
+    if "bandolier" in low:
+        found.append("Bandolier")
+    if re.search(r"\bbag of\b", low) or "drug satchel" in low:
+        found.append("Satchel")
+    if "chest rig" in low:
+        found.append("Rig")
+    return found
+
+
+def parse(texts):
+    """Everything a person carries, from his kit and gear texts: (weapons [(item, type, count)], kit items, carriers)."""
+    weapons, kit, carriers = [], [], []
+    for text in texts:
+        if not text or text.upper().startswith("STRAPPED ON"):
+            continue  # a bomb zealot's charges are strapped on: worn, no slot
+        text = re.sub(r"\[.*?\]", "", text)
+        text = re.sub(r"\((\d+)\)", r"x\1", text)
+        text = re.sub(r"\(([^()]*)\)", lambda m: " two-handed" if "two-handed" in m.group(1) else "", text)
+        text = re.sub(r"\([^()]*\)", "", text)
+        for chunk in text.split(" | "):
+            for piece in chunk.split(" + "):
+                carriers += kit_carriers(piece)
+                piece = re.sub(r"\b(bag|bandolier) of\b", "", piece, flags=re.I).replace("chest rig", "")
+                piece = re.sub(r"(?i)^[^:]*satchel: ", "", piece)
+                for part in re.split(r" with |; ", piece):
+                    for sub in part.split(" and "):
+                        for frag in sub.split(", "):
+                            if not frag.strip():
+                                continue
+                            w = weapon(frag, piece)
+                            if w:
+                                weapons.append(w)
+                            else:
+                                kit += kit_item(frag.lower())
+    return weapons, kit, carriers
+
+
+def ammo_for(it, t):
+    """One gun's spares: (singular, plural, tags, shells) for one mini, or None (bows)."""
+    low = it["label"].lower()
+    if t == "bw" or re.search(r"\bbow\b|crossbow", low):
+        return None
+    if "heavy" in it["tags"]:
+        for rx, s in ((r"bolter|stubber(?!.*drum)", "belt"), (r"drum", "drum"), (r"autocannon", "ammo box"), (r"lascannon", "lascannon pack"),
+                      (r"multi-laser|multilaser", "power pack"), (r"mortar", "mortar round"), (r"missile|hellstrike|rocket", "missile"),
+                      (r"flamer", "fuel tank"), (r"melta", "melta canister")):
+            if re.search(rx, low):
+                return s, s + "s", {"ammo", "feed"}, 0
+        return "feed box", "feed boxes", {"ammo", "feed"}, 0
+    if t in ("lp", "lr") or re.search(r"\blas|hellgun|hellpistol|long-las", low):
+        s = "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
+        return s, s + "s", {"ammo"}, 0
+    if t in ("pp", "pg") or "plasma" in low:
+        return "plasma cell", "plasma cells", {"ammo"}, 0
+    if t == "mg" or "melta" in low or "inferno" in low:
+        return "melta canister", "melta canisters", {"ammo"}, 0
+    if t in ("hf", "fl") or re.search(r"flamer|incinerator|torch|sprayer", low):
+        return "fuel canister", "fuel canisters", {"ammo"}, 0
+    if t == "gl" or re.search(r"grenade|thumper", low):
+        return "launcher grenade", "launcher grenades", {"ammo", "grenade"}, 0
+    if re.search(r"rocket", low):
+        return "rocket", "rockets", {"ammo"}, 0
+    if t == "sg" or re.search(r"shotgun|scattergun|sawn-off|shot-revolver", low):
+        if re.search(r"drum|ripper|cyclone|box", low):
+            return "drum", "drums", {"ammo"}, 0
+        return "30 shells", "shells", {"ammo", "loose"}, 30
+    if t in ("np", "nr") or "needle" in low:
+        return "dart clip", "dart clips", {"ammo"}, 0
+    if LOOSE.search(low):
+        return "reload of loose rounds", "reloads of loose rounds", {"ammo", "loose"}, 0
+    if t in ("bp", "br") or "bolt" in low:
+        return "bolt mag", "bolt mags", {"ammo"}, 0
+    return "mag", "mags", {"ammo"}, 0
+
+
+def slots(name):
+    p, s, m, takes = GEAR[name]
+    if name == "Heavy harness":
+        return [{"size": "H", "takes": "heavy", "item": None}] + [{"size": "M", "takes": "feed", "item": None} for _ in range(m)]
+    if name == "Shield strap":
+        return [{"size": "X", "takes": "shield", "item": None}]
+    return [{"size": z, "takes": takes, "item": None} for z, k in (("P", p), ("S", s), ("M", m)) for _ in range(k)]
+
+
+def fits(it, slot):
+    if slot["item"] is not None:
+        return False
+    if slot["size"] == "X" or it["size"] == "X":
+        return slot["size"] == "X" and "shield" in it["tags"]
+    if it["size"] == "H":
+        return slot["size"] == "H"
+    if slot["size"] == "H":
+        return False
+    if slot["takes"] and slot["takes"] not in it["tags"]:
+        return False
+    return RANK[it["size"]] <= RANK[slot["size"]]  # a slot takes one smaller thing instead (DM default, day 52)
+
+
+PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
+LATE_P = PACKS_P + [("Sling", "P"), ("Primary holster", "P")]
+MINIS = [(c, "M") for c in ("pockets", "Pouch", "Belt", "Rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
+        [(c, "S") for c in ("Belt", "Rig", "Shoulder rig")] + LATE_P
+
+
+def order(it):
+    """Where this thing goes, first choice first."""
+    z, tg = it["size"], it["tags"]
+    if z == "H":
+        return [("Heavy harness", "H")]
+    if z == "X":
+        return [("Shield strap", "X")]
+    if z == "P" and "weapon" in tg:
+        return [("in hand", "P")] + ([("Back scabbard", "P")] if "blade" in tg else []) + [("Sling", "P"), ("Primary holster", "P")] + PACKS_P
+    if z == "P":
+        return PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
+    if z == "S" and "gun" in tg:
+        return [("in hand", "P"), ("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S")] + LATE_P
+    if z == "S" and "blade" in tg:
+        return [("in hand", "P"), ("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"),
+                ("Back scabbard", "P"), ("Holster", "S")] + LATE_P
+    if z == "S" and "weapon" in tg:
+        return [("in hand", "P"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P
+    if z == "S":
+        return [("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S")] + LATE_P
+    first = ([("Heavy harness", "M")] if "feed" in tg else []) + ([("Grenade harness", "M")] if "grenade" in tg else []) + \
+            ([("Shell belt", "M")] if "loose" in tg else [])
+    return first + MINIS
+
+
+def fit(items, pieces):
+    """Put everything somewhere. Returns (carriers, dropped)."""
+    carriers = [{"name": "in hand", "slots": [{"size": "P", "takes": "weapon", "item": None}]},
+                {"name": "pockets", "slots": [{"size": "M", "takes": None, "item": None} for _ in range(2)]}] + \
+               [{"name": p, "slots": slots(p)} for p in pieces]
+    dropped = []
+    for it in items:
+        placed = False
+        for cname, size in order(it):
+            for c in carriers:
+                if c["name"] != cname:
+                    continue
+                slot = next((s for s in c["slots"] if s["size"] == size and fits(it, s)), None)
+                if slot:
+                    slot["item"], placed = it, True
+                    break
+            if placed:
+                break
+        if not placed and it["size"] == "H":  # no harness: two free primary places (a big backpack, or in hand and one more)
+            for c in carriers:
+                free = [s for s in c["slots"] if s["size"] == "P" and s["item"] is None and s["takes"] is None]
+                if c["name"] == "Big backpack" and len(free) >= 2:
+                    free[0]["item"] = free[1]["item"] = it
+                    placed = True
+                    break
+            hand = carriers[0]["slots"][0]
+            other = next((s for c in carriers[2:] for s in c["slots"] if s["size"] == "P" and s["item"] is None
+                          and s["takes"] is None), None)
+            if not placed and hand["item"] is None and other:
+                hand["item"] = other["item"] = it
+                placed = True
+        if not placed:
+            dropped.append(it)
+    return carriers, dropped
+
+
+def group(items):
+    """'3 las packs', '90 shells', 'Autopistol x2'."""
+    out, seen = [], []
+    for it in items:
+        if not any(it is s for s in seen):  # a heavy in hand and on the sling is one gun
+            seen.append(it)
+    keys = []
+    for it in seen:
+        k = (it["label"], it["shells"])
+        if k not in keys:
+            keys.append(k)
+    for label, shells in keys:
+        same = [i for i in seen if (i["label"], i["shells"]) == (label, shells)]
+        n = len(same)
+        if shells:
+            out.append(f"{shells * n} shells")
+        elif n == 1:
+            out.append(label)
+        elif same[0]["plural"]:
+            out.append(f"{n} {same[0]['plural']}")
+        else:
+            out.append(f"{label} x{n}")
+    return ", ".join(out)
+
+
+def roll(kit, gear, level, two_man=False):
+    """The carry lines for one person. kit: his weapon text; gear: his extra, found, epic and other carried things."""
+    weapons, kit_items, named = parse([kit] + [g for g in gear if g])
+    # carry gear: how many, which
+    d4 = random.randint(1, 4)
+    mod = -1 if level == "poor" else 1 if level in ("rich", "wealthy") else 0
+    n = max(0, d4 + mod)
+    pieces, rolls = list(named), []
+    for _ in range(n):
+        for _ in range(20):
+            d = random.randint(1, 20)
+            p = next(name for top, name in TABLE if d <= top)
+            if (p in ONE_EACH and p in pieces) or (p in PACKS and PACKS & set(pieces)):
+                rolls.append(f"d20 {d} {p} (has one: again)")
+                continue
+            rolls.append(f"d20 {d} {p}")
+            pieces.append(p)
+            break
+    guns = [(w, t, k) for w, t, k in weapons if "gun" in w["tags"]]
+    auto = []
+    if any("heavy" in w["tags"] for w, t, k in guns):
+        auto.append("Heavy harness")
+    auto += ["Shield strap"] * sum(k for w, t, k in weapons if "shield" in w["tags"])
+    pieces += auto
+    sign = f" {'-' if mod < 0 else '+'} 1 {level}" if mod else ""
+    head = f"   ++ CARRY (d4 {d4}{sign} = {n}): " + ("; ".join(rolls) if rolls else "base carry only (1 primary in hand, 2 minis in pockets)")
+    if auto:
+        head += " | automatic: " + ", ".join(auto)
+    if named:
+        head += " | in his kit: " + ", ".join(named)
+    # ammo: d4 spares a gun
+    ammo, notes = [], []
+    for w, t, k in guns:
+        a = ammo_for(w, t)
+        for i in range(k):
+            name = w["label"] + (f" #{i + 1}" if k > 1 else "")
+            if not a:
+                notes.append(f"{name}: none (its arrows are in the kit)")
+                continue
+            s, pl, tags, shells = a
+            r = random.randint(1, 4)
+            got = [item("M", s, *tags, plural=pl, shells=shells) for _ in range(r)]
+            ammo += got
+            notes.append(f"{name} d4 {r} = {group(got)}")
+    ammo_line = "   ++ AMMO (d4 spares a gun, each a mini; shells 30 to a mini): " + ("; ".join(notes) if notes else "no guns")
+    # fit: weapons biggest first (kit order within a size), then the gear, then the ammo (the roll order)
+    feed_heavy = any("heavy" in w["tags"] for w, t, k in guns)
+    for it in kit_items:
+        if feed_heavy and "ammo" in it["tags"]:
+            it["tags"].add("feed")
+    wl = [dict(w, tags=set(w["tags"])) for w, t, k in weapons for _ in range(k)]
+    things = [w for z in ("H", "X", "P", "S") for w in wl if w["size"] == z] + \
+             [i for z in ("P", "S", "M") for i in kit_items if i["size"] == z] + ammo
+    carriers, dropped = fit(things, pieces)
+    where = []
+    for c in carriers:
+        got = [s["item"] for s in c["slots"] if s["item"] is not None]
+        if got:
+            where.append(f"{c['name']}: {group(got)}")
+    loader = [d for d in dropped if two_man and "feed" in d["tags"]]
+    dropped = [d for d in dropped if d not in loader]
+    fit_line = "   ++ FIT: " + " · ".join(where)
+    if any(p == "Shield strap" for p in pieces) and PACKS & set(pieces):
+        fit_line += " (the shield on the arm: slung on the back it blocks the pack)"
+    if loader:
+        fit_line += f" | THE LOADER CARRIES: {group(loader)}"
+    fit_line += f" | DROPPED (doesn't fit): {group(dropped)}" if dropped else " | everything fits"
+    return [head, ammo_line, fit_line]
+
+
+if __name__ == "__main__":
+    import sys
+    lvl = sys.argv[2] if len(sys.argv) > 2 else "steady"
+    for line in roll(sys.argv[1] if len(sys.argv) > 1 else "Lasgun | Combat knife", sys.argv[3:], lvl):
+        print(line)
