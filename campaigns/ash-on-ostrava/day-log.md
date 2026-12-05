@@ -253,4 +253,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2323: On Tamsin's signal Nessa took the man at the door: the barrels shoved up, her knife at his throat. It was Brannoch, again. He let the shotgun go without a sound: '...You again.' He'd come alone; the house slept on.
 - ~2324: Nessa had no sleep darts left, so she choked Brannoch out and tied him. Tamsin went inside: a dark back passage, the kitchen on the left, the cellar door ahead, the front hall to the right.
 - ~2325: Kukri and silenced pistol out, Tamsin led everyone down into the cellar. At the strongroom's iron door Price had the combination, but not the key: it was on the ring Nessa had taken from him last night, back aboard the ship.
+- ~2326-2327: Price worked the dial, and Tamsin picked the strongroom lock with his Kasr Holn knife. Inside: old ledgers, deed boxes, three banded coin chests, and behind them on the bottom shelf, Edric's oak deed box with his initials burned in the lid.
 
