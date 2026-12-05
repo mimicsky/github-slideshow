@@ -2375,4 +2375,5 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~0751 Tamsin walks into PIM's room (the side room off the halls).** PIM asleep on a bunk, boots on, hellgun propped within reach, a blanket half off; deep in it after his watch. Stopped on Tamsin.
 - **~0752 Tamsin, officer's voice: 'PIM.'** No roll. PIM explodes awake: grabs the hellgun, rolls off the cot onto the floor, comes up to a knee aiming at the shelves; sees Tamsin; scrambles up to attention, gun at the port, blanket round one boot: 'Sir! Awake, sir!' Stopped on Tamsin.
 - **~0753 Tamsin: 'Guarding the room, eh?'** PIM, red to the ears, kicks the blanket off his boot: 'The flour looked shifty, sir.' A weak grin. Then straight again: Dag woke him at four for his watch, he did it, then Dag sent him to sleep. Stopped on Tamsin.
+- **~0754 Tamsin: 'Hmm, sent you to sleep? Very well. But now it's time for watch. Make sure they do the right thing.'** PIM: 'Yes, sir!'; out to the hall, takes the spot by the troughs where he can see Hemmet's hands and the door; Dag at the stair head; the two of them nod to each other (Dag first). Teo waiting in the yard. Stopped on Tamsin.
 
