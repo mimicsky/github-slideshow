@@ -362,7 +362,8 @@ def fit(items, pieces, main=None):
     """Put everything somewhere, in the roll order, dropping as little as it can. Returns (carriers, dropped).
     Each thing takes its own place first and the hand last, and moves what's already placed if that makes room (the
     shotgun goes on the sling so the hand can take the baton). Nothing placed is dropped for a later thing, so the roll
-    order still decides what loses out. Last, the main weapon goes in hand if what's there can go somewhere else."""
+    order still decides what loses out. Last, the main weapon goes in hand if what's there can go somewhere else, and
+    everything settles into the places it likes best that are still free."""
     carriers = [{"name": "in hand", "slots": [{"size": "P", "takes": "weapon", "item": None}]},
                 {"name": "pockets", "slots": [{"size": "M", "takes": None, "item": None} for _ in range(2)]}] + \
                [{"name": p, "slots": slots(p)} for p in pieces]
@@ -377,7 +378,23 @@ def fit(items, pieces, main=None):
         hand["item"], spot["item"] = main, None
         if held is not None and not place(held, carriers, {id(hand)}):
             hand["item"], spot["item"] = held, main  # it has nowhere else to go: it stays in hand
+    tidy(carriers)
     return carriers, dropped
+
+
+def tidy(carriers):
+    """Anything with a free place it likes better moves there (the hand stays as it is; nothing is added or dropped)."""
+    moved = True
+    while moved:
+        moved = False
+        for c in carriers[1:]:
+            for s in c["slots"]:
+                it = s["item"]
+                if it is None or it["size"] == "H":
+                    continue
+                best = next((o for o in places(it, carriers) if o is s or o["item"] is None), s)
+                if best is not s:
+                    best["item"], s["item"], moved = it, None, True
 
 
 def group(items):
