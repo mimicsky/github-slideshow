@@ -55,9 +55,9 @@ NOT_CARRIED = re.compile(r"turret|sentry|gauntlet|wrist|bayonet|servo|^'|claws|l
 BLUNT = re.compile(r"maul|mace|hammer|fist|glove|knuckle(?!.*(knife|blade))|club|baton|prod|flail|cosh|truncheon|bat\b|pry-bar|girder|morning star")
 LOOSE = re.compile(r"(?<!auto-)revolver|hand cannon|lever|break-action|bolt-action|hunting stub")
 WORN = re.compile(r"strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
-                  r"refractor|conversion field|ward|amulet|charm|insignia|rosette|cloak|flight suit|greatcoat|carapace|"
-                  r"\bplates?\b|flak|armour|rags|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
-                  r"mastiff|beasts?|rats|leash|\bcap\b")
+                  r"refractor|conversion field|\bward|amulet|charm|insignia|rosette|cloak|flight suit|greatcoat|carapace|"
+                  r"\bplates?\b|flak|armour|\brags\b|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
+                  r"mastiff|beasts?|\brats\b|leash|\bcap\b")
 BULKY = re.compile(r"vox-caster|vox caster|command vox|turret|sentry|banner|standard|colours|\bflag\b|on a pole|backpack cell")
 BIG = re.compile(r"med-?kit|medicae kit|auspex|scanner|demo (?:charge|satchel)|demo satchels|breaching charges?|mining charges?|"
                  r"krak charge|vox[- ]?jammer(?! grenade)|cutting torch|repair kit|map-slate|door-locker|lock-breaker|"
@@ -124,6 +124,8 @@ def weapon(frag, piece):
             return None
     n = 2 if re.match(r"(two|2|paired|a pair of)\s", low) or "in each hand" in low else 1
     label = clean(re.sub(r"^.*?: ", "", frag).split(" in each hand")[0])
+    if n > 1:
+        label = singular(label)
     if melee == "sh":
         return item("X", label, "shield"), None, n
     if melee:
@@ -148,6 +150,7 @@ def kit_item(low):
         if rx.search(low):
             k = count_of(low, plural_ok)
             text = clean(low)
+            text = text[:1].lower() + text[1:]  # gear in lower case, weapons capitalised
             tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set())
             one = singular(text) if k > 1 else text
             return [item(size, one, *tg, plural=text if k > 1 else None) for _ in range(k)]
@@ -259,7 +262,7 @@ def fits(it, slot):
 
 
 PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
-LATE_P = PACKS_P + [("Sling", "P"), ("Primary holster", "P")]
+LATE_P = PACKS_P  # a sling or primary holster holds only a primary (a gun, a heavy blade, bulky kit)
 MINIS = [(c, "M") for c in ("pockets", "Pouch", "Belt", "Rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
         [(c, "S") for c in ("Belt", "Rig", "Shoulder rig")] + LATE_P
 
