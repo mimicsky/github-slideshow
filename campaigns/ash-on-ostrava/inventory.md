@@ -371,6 +371,16 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 
 **Noted day 49 (~1842):** **the three master valves of Hearthgate's horn relay** (the Lamplighters' Tower, Chapel Square), in a padded crate: **with Tamsin until the situation is resolved** (the relay is dead without them).
 
+## Day 52 ~0710, Hearthgate's Munitorum depot (Factor Velloc; under Kesh's seal, the Ordo billed; 300 Thrones to Velloc for his trouble)
+
+- **30 rebreathers + 60 spare filters** (Munitorum pattern).
+- **40 frag grenades.**
+- **2 repeater crystals.**
+- **2 Valkyrie rocket pods** (PDF stores).
+- **60 sacks of flour, OUTER FIELD MILLS (clean)**, sent on the depot's cart to the Row's oven halls by noon.
+- **The depot's LADING BOOK** (on a receipt under seal): six years of Row 3 lots consigned by the Silo, carted by Sallis & Daughters; the tithe's first port Atoma Prime.
+- Coin: 2,000 Thrones taken from the coin box; 300 paid to Velloc; **1,700 back**.
+
 ## Day 51 ~2335, No. 7's strongroom (the second visit)
 
 - **The TRUE PURSE BOOK** (calf-bound; dates and amounts plain, payees in the widow's hand-cipher; six years). The widow reads it for Tamsin (the deal: Ilse placed where she can work).
