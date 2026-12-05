@@ -356,8 +356,14 @@ BUILTIN = [("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exe
            ("stock", r"solid frost|breach cyclone"), ("cheek", r"solid frost"), ("guard", r"forge corsair")]  # the player's gun list, day 48: issued scopes, cans and built-in stocks  # the pernach's built-in ergo grip and banner (day 48)  # a kit that names its arrows has its load
 
 
-def guns_in(text):
-    """The weapons in a kit string (guns, then melee): [(type, label, count, builtins, src)]."""
+# Guns and blades that take no attachments (the SKIP guns, and blades the melee types miss): no slots, but each can be an
+# Icon or take a finish (the player, day 52). guns_in(text, odd=True) lists them, as type None.
+ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|trident|"
+                 r"entrenching tool|\bjian\b")
+
+
+def guns_in(text, odd=False):
+    """The weapons in a kit string, in order: [(type, label, count, builtins, src)]. odd: the no-slot ones too (type None)."""
     out = []
     for chunk in text.split(" | "):
         for piece in chunk.split(" + "):
@@ -366,13 +372,16 @@ def guns_in(text):
                 for frag in sub.split(", "):  # one weapon per fragment; turrets, odd scrap guns, 'X' pattern skipped
                     low = re.sub(r"^.*?: ", "", frag.lower())
                     if SKIP.search(low):
+                        if odd and ODD.search(low):
+                            found.append((None, frag))
                         continue
                     t = next((t for t, p in TYPES if re.search(p, low)), None) or \
                         next((t for t, p in MTYPES if re.search(p, low) and "bayonet" not in low), None)
-                    if t:
+                    if t or (odd and ODD.search(low)):
                         found.append((t, frag))
+            real = sum(1 for t, sub in found if t)  # the odd ones don't change a real weapon's src
             for t, sub in found:
-                src = (piece if len(found) == 1 else sub).lower()
+                src = (piece if real == 1 else sub).lower()
                 taken = {s for s, p in BUILTIN if re.search(p, src)}
                 label = re.sub(r"^.*?: ", "", sub).split(",")[0].split(" (")[0].split(" with ")[0].strip()
                 label = re.sub(r"^(two|a|an) ", "", label)
@@ -445,8 +454,8 @@ def armed(w):
 
 
 def weapons_in(text):
-    """The guns and blades in a text: these can be an Icon, and each can take a finish."""
-    return [w for w in guns_in(text) if armed(w)]
+    """The guns and blades in a text, in order (the no-slot ones too): these can be an Icon, and each can take a finish."""
+    return [w for w in guns_in(text, odd=True) if armed(w)]
 
 
 def icon_roll(rows, chance, pick):
@@ -470,7 +479,7 @@ def describe(text, level, team, weights, icon=False, others=True):
     """One line listing what every weapon in this kit rolled, or '' if nothing. icon: the kit's first gun or blade is
     the person's Icon and fills every slot it can take; others=False rolls only the Icon (Sisters roll no attachments)."""
     parts = []
-    ws = guns_in(text)
+    ws = guns_in(text, odd=True)
     main = next((j for j, w in enumerate(ws) if armed(w)), None) if icon else None
     for j, (t, label, n, taken, src) in enumerate(ws):
         for i in range(n):
@@ -480,7 +489,7 @@ def describe(text, level, team, weights, icon=False, others=True):
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"ICON {name}: " + (f"every slot filled: {bits}" if got else "no attachment slots"))
                 continue
-            if not others:
+            if not others or t is None:  # a no-slot weapon rolls nothing
                 continue
             rolls, got = roll_gun(t, src, taken, level, team, weights)
             if got:
