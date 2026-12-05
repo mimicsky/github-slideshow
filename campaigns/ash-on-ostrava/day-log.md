@@ -13,3 +13,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0532: Tamsin sent Brenner to get some sleep, told Teo to give him a minute, and went to his rack in Ollin's cage to kit up.
 - ~0535: Tamsin put on his full carapace and took Vigil and Last Word, then woke Ollin and asked if he wanted to go shopping. Ollin was up with his list before the word was finished.
 - ~0537: Tamsin told Ollin to bring some money; Ollin packed two thousand Thrones in notes. Tamsin went to the medicae, where Commissar Vosk sat up on his cot, awake and shaved, one wrist still restrained.
+- ~0538: Tamsin asked Vosk if he was better. Better than he deserved, Vosk said: the purge was four days in, and Sallow said three more would see it out of his blood. Then he asked whether the Inquisitor had decided his fate.
