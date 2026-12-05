@@ -1,6 +1,6 @@
 # DRAFT for the player's review (day 52); nothing here is in the game until approved.
 
-**REVIEW SO FAR (the player, day 52):** KEEP 1-23 (23 changed: two laser-slot bonuses stack).
+**REVIEW DONE (the player, day 52): ALL 43 APPROVED** (23 changed: two laser-slot bonuses stack). Being wired into attachments.md and attachments.py.
 
 New parts for the [attachment sheet](attachments.md). **43 parts, numbered 1-43 across the tables:** say "cut 7, change 12".
 
