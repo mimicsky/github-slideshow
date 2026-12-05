@@ -263,7 +263,6 @@ A = [
  ("c_twin", "Twin-shot switch", "R", "selector", {"lr"}, None, None, 1, "TWIN: a hit drops a step, one armour tier harder, 2 hits toward wear-down; 2 pack a shot", C + "kells-officer-schematic-8"),
  ("c_krak", "Underslung krak launcher", "R", "under", {"lr", "sr"}, None, None, 1, "one krak a beat out to ~60 m, rolled like a throw; a beat to reload", C + "tavis-tiny-schematic-9"),
  ("c_shotstock", "Heavy shotgun stock with grenade loops", "C", "stock", {"lr", "sr", "sg"}, None, None, 1, "+1 aimed; Handling -1; 3 grenade loops", C + "tavis-tiny-schematic-9"),
- ("c_sling", "Quick-release sling", "C", "sling", RIFLE | {"smg", "sg"}, None, None, 1, "dropping it to his chest or bringing it up costs nothing", C + "sallows-carbine-schematic-10"),
  ("c_medstock", "Hollow medicine-cabinet stock", "C", "stock", {"lr", "sr"}, None, None, 1, "a stimm, a bandage and a tourniquet inside: he patches from the gun; -1 aimed past ~30 m", C + "sallows-carbine-schematic-10"),
  ("c_popgrip", "Hollow pop-lock grip", "C", "grip", HAND, None, None, 1, "one more stimm or bandage inside", C + "sallows-carbine-schematic-10"),
  ("c_charger", "Tuned charger", "U", "action", {"lp", "lr"}, None, None, 1, "strings up to 7; no hit bonuses in the string, misses still -1", C + "sallows-carbine-schematic-10"),
@@ -310,7 +309,7 @@ SLOTLIMIT = [(re.compile(r"farmer's pump|three-shooter|harrow|trinity|holdout|cu
              (re.compile(r"ironhound"), {"optic", "laser", "load", "tape"}),
              (re.compile(r"outrider"), {"laser", "muzzle", "load", "tape"}),
              (re.compile(r"siege ping"), {"trigger", "barrel", "grip", "sleeve", "load"}),  # internal mods only (day 48)
-             (re.compile(r"siege hinge"), {"optic", "sling", "load", "tape"}),
+             (re.compile(r"siege hinge"), {"optic", "load", "tape"}),  # its sling is carry gear now (day 52)
              (re.compile(r"gutter smg|grease gun"), {"load", "tape"}),
              (re.compile(r"hell complete"), {"load"}),  # a full setup: no attachments (day 48)  # scrap SMGs (day 48)
              (re.compile(r"magnum firebrand"), {"muzzle", "laser", "load", "tape"}),

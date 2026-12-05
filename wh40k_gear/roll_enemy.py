@@ -64,6 +64,12 @@ or a special ammo load: poor 20%,
 steady 25%, good 30%, rich 40%, wealthy 50%, special teams +10%; a hit picks one that fits (rarity by wealth;
 custom parts are the enemy smith's own version) and rolls again. The list and the rules: attachments.py and
 catalogue/attachments.md.
+Carry (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Carry; carry.py): after his weapons, gear and
+  attachments, every person rolls CARRY GEAR (d4 pieces, -1 poor, +1 rich or wealthy, each a d20 on the carry table; a heavy
+  harness for a heavy gun and a shield strap for a shield come automatically), then AMMO (d4 spare mags, cells or packs a gun,
+  each a mini; shotgun shells 30 to a mini), then a RANDOM ITEM (a d10 for its type; the DM picks the item), then the FIT:
+  base carry (1 primary in hand, 2 minis in pockets) plus the carry gear; whatever doesn't fit is DROPPED, and it says so.
+  Roll order: weapons and gear, carry gear, ammo, random item, traits (roll_ally.py prints the traits last).
 Special teams (player-set): before the fight, 2d20 added; 31-40 means the group is
 a named special team of this type (factions.py; bestiary/): +5 STR and DEX levels, +1 on other rolls,
 armour one step better, +3 to the better-armed d20, and half their guns are the
@@ -118,6 +124,7 @@ P = E[kind]
 sys.path.insert(0, here)
 from factions import F
 from attachments import describe as attach, CHANCE as ATT_CHANCE
+from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
 team = None
 if forced_team:  # the story says who they are (day 47)
@@ -296,17 +303,21 @@ for n in range(count):
     cond = random.choice(["Dirty", "Neglected"]) if mk in ("cultist", "raider") else "Dirty" if mk == "pirate" else "Clean"  # commoners: Clean (they barely fire them and have time to clean)
     if role_d20 >= 16 and role == "veteran": cond = "Clean (a veteran: never Dirty)"
     line = f"{n+1}. {head} | {armour} | {extra} | {stats(role if role_d20 >= 16 else None, "SKITARIUS" in head, bool(OGRYN_KIT.search(head.split("): ", 1)[-1].replace("PRESET: ", ""))))} | guns {cond}"
+    gren = found = epic = None  # carried things beyond the kit and extra: they go through the carry fit too (day 52)
     if role_d20 >= 16 and role == "grenadier":
-        line += f"  ** EXTRA GRENADE (grenadier; found/made): {pick(GRENADES[mk])}"
+        gren = pick(GRENADES[mk])
+        line += f"  ** EXTRA GRENADE (grenadier; found/made): {gren}"
     if role_d20 >= 16 and role == "chem-doctor":  # the player, day 48: the ally gets the drug he rolled, not a flat +2
         named = [d for d in DRUGS if d.lower().split()[0] in head.lower()]
         pool_d = named or list(DRUGS)[:6]
         doses = [random.choice(pool_d) for _ in range(3)]
         line += "  ** DOSES HE GIVES (rolled, in order; each its own effect and backfire, drugs.md): " + "; ".join(f"{d} ({DRUGS[d]})" for d in doses)
     if n in lucky:
-        line += f"  ** FOUND/MADE: {random.choice([f for f in P['found'] if not poor or f[1] != 'R'] or P['found'])[0]}"
+        found = random.choice([f for f in P['found'] if not poor or f[1] != 'R'] or P['found'])[0]
+        line += f"  ** FOUND/MADE: {found}"
     if EPIC_CHANCE and random.random() < EPIC_CHANCE:
-        line += f"  ** EPIC: {random.choice(EPICS)}"
+        epic = random.choice(EPICS)
+        line += f"  ** EPIC: {epic}"
     if half is not None: line += f"  [rolled as {mk}]"
     if blessed:
         line = line.replace(f"{n+1}. ", f"{n+1}. !! BLESSED by {god}, rerolled: ", 1)
@@ -314,3 +325,6 @@ for n in range(count):
     att = attach(head.split("): ", 1)[-1], level, team, w)  # attachments and ammo on every weapon (day 47)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%): {att}")
+    # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
+    for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head):
+        print(cl)

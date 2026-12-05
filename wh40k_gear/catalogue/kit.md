@@ -392,9 +392,14 @@ is part of the move.
 
 **Belt side-pouch** (common, 0.25 TV): two grenades or small kit, ready to grab.
 
-## Back gun-scabbard / heavy sling mount
+## Primary holster and heavy harness (carry gear)
 
-**Back gun-scabbard / heavy sling mount** (uncommon, 1 TV): carries a second long gun or a heavy weapon across the back; swapping to it is one move, not a beat. For anyone running two big guns (Morcant: stubber and pump).
+**Folded into the carry system** (the player, Ash on Ostrava day 52): the old **back gun-scabbard / heavy sling mount** is
+gone; what it did is two pieces of **carry gear** now (what each holds, and the rest of the carry gear: DND_CODEX Part 8,
+Gear rules, Carry). Both keep the old mount's rule: **swapping to the gun on it is one move, not a beat.**
+- **Primary holster** (uncommon, 1 TV): **1 primary** across the back (a second long gun, a heavy blade).
+- **Heavy harness** (uncommon, 1 TV): **1 heavy weapon** (both its primary slots) **+ 4 minis for its feed.** Anyone
+  rolled with a heavy gun has one (the roller gives it; it isn't rolled).
 
 ## Pistol holster
 

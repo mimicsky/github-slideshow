@@ -715,7 +715,7 @@ shots, no wasted movement, never in the open longer than needed.
 - **Steady:** **+1 against fear and break checks.** They know when a fight's lost: they **surrender or
   fall back** rather than die for nothing, but they don't panic.
 - **Kit:** their league's veteran kit, or a random kit from the veteran list (Role weapons, below); their
-  main weapon always has **one attachment they fitted themselves** (a sling, a sight, a grip: DM's pick).
+  main weapon always has **one attachment they fitted themselves** (a sight, a grip: DM's pick).
 
 *Side note: cultist veterans have survived a dozen rites. Still zealots, but they take cover, and the cult
 listens to them.*
@@ -785,6 +785,10 @@ PDF troopers; **traitor_elite**: storm troopers, Scions, Ordo teams), read the s
    Enforcer role's kit and rules, on our side (front line, the rousing-speech streak).
 6. **Sisters Novitiate** (player-set, Ash on Ostrava day 48) are met in the story (a convent, a mission, the
    Schola), and **rolled through these same steps as friendlies**, with the Sister Novitiate role's rules on top.
+7. **Carry gear, ammo and a random item** (the player, Ash on Ostrava day 52; codex Part 8, Gear rules, Carry), after the
+   kit and **before the traits**: d4 pieces of carry gear (-1 poor, +1 rich), d4 spare mags, cells or packs a gun, one d10
+   random item (its type; the DM picks the thing), then **the fit: what doesn't fit is dropped.** The script prints them
+   (++ CARRY, ++ AMMO, ++ RANDOM ITEM, ++ FIT), then the traits.
 
 ## Ogryn
 

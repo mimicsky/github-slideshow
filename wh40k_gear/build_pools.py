@@ -221,7 +221,8 @@ add("armour","R","MAF",[("Storm trooper carapace set",15),("Storm shield (power 
 # Player design (Ash on Ostrava day 45): rules in DND_CODEX, Iron halo (human pattern).
 add("armour","L","AF",[("Iron halo, human pattern (field ring on a back or belt frame; stops what power armour stops, heavier hits on 5-6; 5 hits a beat)",150)])
 add("armour","R","MF",[("Tempestus Scion helmet (rebreather, auspex; +2 Perception, +1 shooting)",25)])
-add("gear","U","MBF",[("Back gun-scabbard / heavy sling mount (carry a second long gun or a heavy on the back)",1)])
+# The back gun-scabbard / heavy sling mount folded into the carry system (the player, Ash on Ostrava day 52): DND_CODEX, Carry.
+add("gear","U","MBF",[("Primary holster (carry gear: 1 primary across the back)",1),("Heavy harness (carry gear: 1 heavy weapon + 4 minis of its feed)",1)])
 add("gear","C","MBF",[("Mag belt / bandolier (+4 packs or mags ready)",0.5),("Melee sheath / scabbard (fits the weapon)",0.25),("Belt side-pouch (2 grenades or small kit)",0.25),("Pistol holster (hip or chest)",0.25)])
 add("armour","R","E",[("Sororitas power armour, damaged",50),("Rosarius (blessed field, small)",30)])
 # --- Optics / sights / mods ---

@@ -41,7 +41,7 @@ his faction's wealth:
   **AP, CAP and man-stopper shells are rare only in the enemy roll; in shops they stay uncommon** (the player, day 47). The rest keep their catalogue rarity (hellfire belts, widow and truth darts are rare).
 - **What a gun comes with doesn't count** (a kit's listed scope, a gun's built-in parts): the roll only adds.
 - **Custom builds roll too, by their rarity** (the player, day 47): **simple fixes are common** (swapped springs, cut
-  barrels, grips, slings, stocks), **real bench work is uncommon** (a new motor, a twin tray, a matched cell), and
+  barrels, grips, stocks), **real bench work is uncommon** (a new motor, a twin tray, a matched cell), and
   **the interesting ones are rare** (new mechanisms and modes: the Super V, an energy selector, a charge trigger, a
   heartbeat scanner). Rarity follows the faction's wealth as for any loot (`roll_enemy.py`: rich C40/U45/R15,
   wealthy C25/U50/R25). **An enemy's custom part is his own smith's version, not Tamsin's design:** no trader carries
@@ -67,7 +67,7 @@ rifle and a sidearm, a machete and a shield). **Melee weapons roll too** (the pl
 
 **Slots:** optic, mount (the side rail beside the optic: the range-finder sight, or a second sight that rides a scope), cheek, laser, trigger, pin, limiter, under (under-barrel),
 bayonet, stock, stockmag, muzzle, mag, grip, sleeve, handguard, saddle (a round or shell sleeve on the stock), biolock, barrel (the shot accelerator too), coil, action, selector, bolt, slide, igniter, feeder,
-tripod, holster, generator, sling, siderail, counter, vent, arc, tubesel, loader, chamber and breech (mortars), string, bowsight and tracker (bows), tape (a taped
+tripod, holster, generator, siderail, counter, vent, arc, tubesel, loader, chamber and breech (mortars), string, bowsight and tracker (bows), tape (a taped
 flashlight: needs no slot), **load** (special ammo); melee:
 field, hone, spikes, slot, overdrive, fuller, haft, bar, motor, material (teeth), mgrip, mselector, strap, guard, edge, head, rim, pommel,
 balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band, shape, extender.
@@ -294,7 +294,6 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Twin-shot switch** *(Custom)* | rare | selector | las rifles | TWIN: a hit drops a step, one armour tier harder, 2 hits toward wear-down; 2 pack a shot | [attachments.md](attachments.md#kells-officer-schematic-8) |
 | **Heartbeat scanner** *(Custom)* | rare | siderail | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns | heartbeats through walls to ~30 m; while he watches it, nobody with a heartbeat surprises him | [attachments.md](attachments.md#brenners-accatran-schematic-12) |
 | **Lightened slide and tower grip** *(Custom)* | common | slide | stub pistols (only: autopistol) | strings up to 5; recoil stays 0 | [attachments.md](attachments.md#daces-autopistol-schematic-1) |
-| **Quick-release sling** *(Custom)* | common | sling | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | dropping it to his chest or bringing it up costs nothing | [attachments.md](attachments.md#sallows-carbine-schematic-10) |
 | **Ergonomic grip cover (stock removed)** *(Custom)* | common | stock | SMGs, shotguns | +1 quick-draw; fits a holster | [attachments.md](attachments.md#corvanes-shotlas-schematic-11) |
 | **Heavy grip and recoil stock** *(Custom)* | common | stock | heavy belt stubbers | recoil 0 braced | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
 | **Heavy shotgun stock with grenade loops** *(Custom)* | common | stock | autoguns and stub rifles, las rifles, shotguns | +1 aimed; Handling -1; 3 grenade loops | [attachments.md](attachments.md#tavis-tiny-schematic-9) |
@@ -432,7 +431,7 @@ On paper (16th). Source: [schematic 9](../../campaigns/ash-on-ostrava/schematics
 
 **On the bench** (2nd; just started, day 45). Source: [schematic 10](../../campaigns/ash-on-ostrava/schematics.md#schematic-10-sallows-lascarbine-rebuilt-as-a-medics-carbine).
 
-- **Quick-release sling** (sling; **common**) *(Custom, not traditional: no trader carries this.)*: dropping it to hang on her chest, or bringing it back up, **costs nothing.**
+- **Quick-release sling:** *no longer a gun part* (the player, Ash on Ostrava day 52: **slings are carry gear now**, not attachments). It's **her carry sling** for the carbine, perk kept: dropping it to hang on her chest, or bringing it back up, **costs nothing** (DND_CODEX Part 8, Gear rules, Carry; the campaign sheet).
 - **Hollow skeleton stock (medicine cabinet)** (stock; **common**) *(Custom, not traditional: no trader carries this.)*: **3 compartments: a stimm, a bandage, a tourniquet;** **-1 on aimed shots past ~30 m.**
 - **Hollow pop-lock grip** (grip; **common**) *(Custom, not traditional: no trader carries this.)*: one more stimm, bandage or anything that size. With the stock: **she can patch from the gun without the Bag** (a stimm: Down to Hurt; a bandage or tourniquet: +1.0 on someone Hurt or Grazed).
 - **Tuned charger** (action; **uncommon**) *(Custom, not traditional: no trader carries this.)*: **strings up to 7,** no extra pack cost; the fast-gun rule: **no hit bonuses in the string,** misses still -1.

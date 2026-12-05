@@ -899,7 +899,7 @@ when it runs dry the empty clip pings out, and **anyone within ~20 m hears that 
 **Break-action rifle, 'Siege Hinge' pattern** (uncommon, 6 TV; Munitorum; the player's design, day 48: a Militarum .50
 break-action, like a pellet gun made for .50). **One round: break it, load it, close it: the beat's main thing.** **Its
 thing: it never jams, even Dirty** (no scrap quirk). **The long barrel: +1 on aimed shots.** **A padded stock: STR 35.**
-**Slots: optic and sling.**
+**Slots: optic** (its sling is carry gear now, not a slot: the player, day 52; DND_CODEX Part 8, Gear rules, Carry).
 
 ## Siege marksman rifle (day 48)
 

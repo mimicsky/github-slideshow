@@ -3,6 +3,8 @@
 Recruits, allied soldiers or units met in the field, Sisters, NPCs who matter: the same rolls as enemies
 (role d20, stats, kit, armour, extra), read as loyal, plus their traits (codex house rule 9).
 Rules: bestiary/roles.md, 'Rolling new people' and 'Sister Novitiate'.
+Roll order (the player, day 52): weapons and gear, then carry gear, then ammo, then the random item (the ++ CARRY,
+++ AMMO, ++ RANDOM ITEM and ++ FIT lines: codex Part 8, Gear rules, Carry; carry.py), then traits.
 
 Usage:
   python3 roll_ally.py TYPE COUNT [WEALTH] [join]     allied soldiers through the enemy roller, + traits
@@ -84,9 +86,12 @@ def soldiers(kind, count, wealth, join):
     args = [sys.executable, os.path.join(here, "roll_enemy.py"), kind, str(count)] + ([wealth] if wealth else [])
     out = subprocess.run(args, capture_output=True, text=True, cwd=here).stdout
     print(f"ALLIES, rolled as friendlies (roll_ally.py; read as loyal): {kind} x{count}" + (" | joining the Light" if join else ""))
+    pending = []  # a person's traits wait until his carry, ammo, random item and fit lines are out (roll order, day 52)
     for line in out.splitlines():
         if line.startswith("SPECIAL TEAM") or line.startswith("("):
             print(line); continue
+        if re.match(r"\s*\d+\. ", line):  # the next person: the last one's traits now
+            while pending: show_traits(*pending.pop())
         m = re.match(r"\s*(\d+)\. (grunt|SPECIALIST)", line)
         new = loyal(line)
         print(new)
@@ -94,12 +99,14 @@ def soldiers(kind, count, wealth, join):
             print("   !! a heretic item above: swap it for its loyal equivalent (DM)")
         if m:
             spec = m.group(2) == "SPECIALIST"
-            show_traits(3 if join else (2 if spec else 1), join, join)
+            pending.append((3 if join else (2 if spec else 1), join, join))
+    while pending: show_traits(*pending.pop())
 
 # --- Sisters Novitiate (bestiary roles, Sister Novitiate) ---
 def sisters(count, wealth, join, vows):
     sys.path.insert(0, here)
     from role_weapons import ROLE_WEAPONS
+    from carry import roll as carry_roll
     E = json.load(open(os.path.join(here, "enemies.json")))
     roles = sorted(E["traitor_elite"]["specialists"])
     level = wealth or "rich"
@@ -127,6 +134,8 @@ def sisters(count, wealth, join, vows):
               f"STR {st} (+{st // 10}) DEX {dx} (+{dx // 10})" + (" | close to her vows" if vows else ""))
         print("   Sister rules: front line; Shield of faith (+1 vs fear, breaks, warp, corruption; never breaks); "
               "Act of faith (one reroll a fight); her calling (roles.md)")
+        for cl in carry_roll(kit, [], level):  # carry gear, ammo, random item, fit: before the traits (day 52)
+            print(cl.replace(" his ", " her "))
         show_traits(3 if join else (2 if role else 1), join, join)
 
 if __name__ == "__main__":

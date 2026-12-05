@@ -45,6 +45,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Nemeses | A fight ends (log witnesses); a mission starts |
 | Part 8: Crew posts | A crew post matters (cook, smith, surgeon, quartermaster) |
 | Part 8: The mission terminal | Briefing a new mission |
+| Part 8, Gear rules: Carry (sizes, base carry, carry gear, the d20 carry table, ammo, the random item, fitting) | Rolling anyone new; what someone can carry or pick up |
 | Part 8: Gear rules, the other headings (hot-shot, drop-prone, going Down drops weapons, plasma heat, ammo crates, shields, airborne, gear abilities, power cells, gun condition and jams, refractor and conversion fields, iron halo, doses) | Any of those comes up in play |
 | Part 8: Perils of the Warp, Psyker powers | A psyker or the warp |
 | Part 8: Custom weapons and crafting, Purity seals, Weapon blessings | Building, sealing or blessing gear |
@@ -1347,7 +1348,7 @@ which roles, how each role tends to act, and its rules** are in
 `wh40k_gear/bestiary/roles.md` (each role's "Who has it" line); tendencies, not
 scripts. A **two-man team** (a heavy weapon) is one specialist roll but two bodies:
 the gunner and a loader with a lasgun and the ammunition. Drugs, doses and the
-crash (berserkers, chem-doctors) follow **Doses** in Gear rules below. Every enemy also rolls armour and one extra.  *Blessed* (a cultist marked by their god) is a
+crash (berserkers, chem-doctors) follow **Doses** in Gear rules below. Every enemy also rolls armour and one extra, **then carry gear, ammo and a random item** (Gear rules, Carry; the player, day 52).  *Blessed* (a cultist marked by their god) is a
 cultist specialist type; see the catalogue, Heretic and cult items. **Faction wealth** (set by the player, session 9). **Rolled d100 once per mission or
 world** (or at the first meeting with that faction there) with
 `python3 wh40k_gear/roll_enemy.py wealth TYPE`, then passed to every group from that
@@ -1644,7 +1645,7 @@ Ember) are exempt.
 
 **Going Down drops your weapons.** When anyone (the Light or an enemy) goes
 **Down**, whatever is in their hands falls. A long gun **on a sling** stays on them
-and doesn't count as dropped. A gun with no sling, or a pistol in hand, hits the
+and doesn't count as dropped (a sling is carry gear: Carry, below). A gun with no sling, or a pistol in hand, hits the
 deck: it can be grabbed or kicked away, and a drop-prone one rolls on the table
 above. Holstered and sheathed weapons stay put.
 
@@ -1771,6 +1772,123 @@ they top up as A beat says).
   | 41-100 | 0.5 TV |
   | 100+ | 1 TV |
 
+#### Carry
+
+**Carry (designed by the player, Ash on Ostrava day 52).** What someone carries is what fits on them. Every item has a
+**size**, everyone has a **base carry**, and **carry gear** adds room; **everything must fit, and what doesn't is
+dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; the same rules in code:
+[`wh40k_gear/carry.py`](wh40k_gear/carry.py), and the two must match). **The Light's own kits aren't refitted to it yet**
+(the player, day 52: hold that).
+
+**Sizes:**
+- **Primary:** any long gun (rifles, carbines, shotguns, SMG-length guns) and **heavy melee**. **Heavy guns take 2 primary slots.**
+- **Sidearm:** pistols, and **light or medium melee** (the weights: Swapping, recoil and attachment slots, Melee Handling).
+- **Mini:** a magazine, cell or pack, a grenade, a stimm, a small tool.
+- **Big non-weapon kit** (a medkit, an auspex, a demo charge) takes **1 sidearm slot**. **Really bulky kit** (a vox-caster)
+  takes **1 primary slot**.
+
+**Base carry, always, with clothes on:** **1 primary in hand + 2 minis in pockets.**
+
+**Carry gear:**
+
+| Gear | Holds |
+| --- | --- |
+| Belt | 1 sidearm + 2 minis |
+| Pouch | 2 minis |
+| Rig | 1 sidearm + 4 minis |
+| Holster (hip or thigh) | 1 sidearm |
+| Sling | 1 primary |
+| Primary holster | 1 primary |
+| Backpack | 1 primary + 10 minis |
+| Big backpack | 2 primaries + 15 minis |
+| Shoulder rig | 1 sidearm + 2 minis |
+| Blade frog / sheath | 1 light or medium blade |
+| Back scabbard | 1 blade of any size (a heavy blade there counts as its primary) |
+| Bandolier | 6 minis |
+| Grenade harness | 4 minis, grenades only |
+| Shell belt | loose rounds: 30 shells = 1 mini's worth |
+| Satchel | 6 minis |
+| Heavy harness | 1 heavy weapon (both primary slots) + 4 minis for its feed |
+| Shield strap | 1 shield on the arm, or slung across the back (blocks a backpack while it's on the back) |
+
+**Slings moved here from the attachments** (day 52): a sling is carry gear, not a gun part. **Sallow's quick-release
+sling** is her carry sling now and keeps its perk: **dropping the carbine to her chest or bringing it up costs nothing**
+(the campaign sheet; catalogue attachments.md, Sallow's carbine). **The back gun-scabbard / heavy sling mount is folded
+in:** it's the **primary holster**, or the **heavy harness** for heavies (catalogue kit.md, Primary holster and heavy
+harness).
+
+**Rolling carry gear for someone new** (an enemy, an NPC, a recruit):
+- **How many pieces:** **d4, -1 if poor, +1 if rich** (Rich or Wealthy). **Zero means base carry only.**
+- **Which:** each piece is **a d20 on the carry table** below.
+- **Automatic pieces, not rolled:** the **heavy harness** for anyone with a heavy gun, and the **shield strap** for
+  anyone with a shield. Carry gear their kit already names (a sling, a bandolier, a bag of grenades as a satchel, a chest
+  rig) comes with the kit, on top.
+
+| d20 | Carry gear |
+| --- | --- |
+| 1-2 | Belt |
+| 3-4 | Pouch |
+| 5-6 | Holster (hip or thigh) |
+| 7-8 | Sling |
+| 9-10 | Rig |
+| 11 | Shoulder rig |
+| 12 | Bandolier |
+| 13 | Satchel |
+| 14 | Blade frog / sheath |
+| 15 | Shell belt |
+| 16 | Grenade harness |
+| 17 | Primary holster |
+| 18 | Back scabbard |
+| 19 | Backpack |
+| 20 | Big backpack |
+
+The common five (belt, pouch, holster, sling, rig) take two faces each, half the die; the other ten one face each,
+roughly smallest to biggest, so a 20 is the big backpack.
+
+**Ammo:** each gun gets **d4 spare mags, cells or packs**, each one a mini (for a heavy, its belts, boxes or rounds; a
+flamer or melta, canisters; a launcher, grenades). **Shotgun shells count 30 to a mini** (a shotgun's d4 is that many
+minis of shells). A heavy gun's spares are its feed and ride its harness first. Bows roll none (their arrows are in the kit).
+
+**Random item** (the player, Ash on Ostrava day 52): **one d10 a person, after the ammo. The die gives the type only:**
+the DM picks the actual item to fit the person (usually logical, sometimes odd on purpose). The examples below are
+examples only; the roller never draws from a list.
+
+| d10 | Type | For example |
+| --- | --- | --- |
+| 1 | Junk | a broken lighter, a cracked lens, string, a bent spoon |
+| 2 | Keepsake | a picture, a child's drawing, a lucky stone, a lock of hair |
+| 3 | Spare mags (extra for his gun) | |
+| 4 | Loose rounds (sometimes for a gun he doesn't carry) | |
+| 5 | Extra money (the amount fits his wealth) | Thrones, scrip, a debt marker |
+| 6 | Valuable | a watch, jewellery, a nugget in a jar, a fine knife |
+| 7 | Heirloom (something old with a name or a story on it) | |
+| 8 | Consumable | a flask, a stimm, a ration, a tin of something good |
+| 9 | Trinket or tool | cards, dice, a pocket tool, a whistle |
+| 10 | Story info | a letter, an order, a map, a name |
+
+- **It's carried:** it takes **1 mini, or none if it's tiny** like a picture (DM's call), and it goes through the fit
+  like everything else.
+- **Story info only comes from threads already in play.** It never adds a new twist: **the mission's twist budget still
+  rules** (Enemy numbers and tactics, 5).
+
+**Fitting:** **everything must fit in base carry plus carry gear. Overflow is dropped, and the roller says what.** How it
+fits (the DM's defaults, day 52; the player may change them):
+- **In hand: any one weapon** (the primary, or a sidearm if there's no primary). A heavy outside its harness needs two
+  primary places (a big backpack, or in hand and one more).
+- **A bigger place takes one smaller thing** on a belt, rig, shoulder rig or pack (a grenade where a sidearm would go, a
+  medkit in a backpack's primary place). **A holster takes only a sidearm weapon; a sling or primary holster only a
+  primary** (a gun, a heavy blade, bulky kit like a vox-caster); the frog, scabbard, harnesses, strap and shell belt only
+  what their row says.
+- **One to a body:** a second belt, rig or shoulder rig, or a second pack (backpack or big backpack), is rolled again.
+  Pouches, holsters, slings, bandoliers and the rest can double up.
+- **What goes in first:** weapons (biggest first), then the rest of the gear, then the ammo, then the random item (the
+  roll order); what's left over is dropped. **A two-man team's loader carries the feed the gunner's harness can't** (that's
+  what he's there for).
+- **Worn things take no carry:** armour, cloaks, jump packs and grav-chutes, charms and amulets, wrist guns, a
+  bomb-runner's strapped-on charges.
+
+**Roll order for a new person:** **weapons and gear → carry gear → ammo → random item → traits** (house rule 9). The
+rollers print it in that order (++ CARRY, ++ AMMO, ++ RANDOM ITEM, ++ FIT, then the traits).
 
 #### Refractor field
 

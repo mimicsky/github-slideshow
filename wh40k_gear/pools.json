@@ -2422,7 +2422,14 @@
   "sellers": "MF"
  },
  {
-  "name": "Back gun-scabbard / heavy sling mount (carry a second long gun or a heavy on the back)",
+  "name": "Primary holster (carry gear: 1 primary across the back)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy harness (carry gear: 1 heavy weapon + 4 minis of its feed)",
   "tv": 1,
   "cat": "gear",
   "rarity": "U",

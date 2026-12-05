@@ -17,7 +17,7 @@ legendary included. Only the hidden exotic list (in `../pools.json`, never read
 out to the player) stays out, so those finds stay a surprise.
 
 **General rules** that apply to many items (hot-shot conversion, plasma heat,
-drop-prone guns, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
+drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in DND_CODEX Part 8, **Gear rules**.
 
 ## [Las weapons](las.md)
 
@@ -425,7 +425,7 @@ drop-prone guns, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules*
 - [Mag belt / bandolier](kit.md#mag-belt--bandolier)
 - [Melee sheath / scabbard](kit.md#melee-sheath--scabbard)
 - [Belt side-pouch](kit.md#belt-side-pouch)
-- [Back gun-scabbard / heavy sling mount](kit.md#back-gun-scabbard--heavy-sling-mount)
+- [Primary holster and heavy harness (carry gear)](kit.md#primary-holster-and-heavy-harness-carry-gear) (was the back gun-scabbard / heavy sling mount; the carry system: DND_CODEX Part 8, Gear rules, Carry)
 - [Pistol holster](kit.md#pistol-holster)
 - [Mag-strip holster](kit.md#mag-strip-holster) (3 sizes; +2 first draw)
 - [Range-finder sight](kit.md#range-finder-sight)
