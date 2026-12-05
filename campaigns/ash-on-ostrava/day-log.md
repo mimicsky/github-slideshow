@@ -257,3 +257,7 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2328-2335: Tamsin pressed the E and slid the box's bottom toward the hinge, and there was the true book, taped underneath: plain figures and dates, every name in her cipher. Nessa's search turned up the deed to the Sallis bonded store on the Lamps pier, with its keys. They took the book, the deed and keys, and the three coin chests.
 - ~2336-2356: Tamsin had them take everything, slowly and carefully: the coin chests, some seventy ledgers, eleven deed boxes and the map-case, trip after trip across the quay to the Valk. Nobody in the house woke. Brannoch lay tied at the side door, awake again and watching.
 
+## Day 52
+
+- ~2357-0055: Tamsin took Brannoch aboard, and they flew home, a quiet flight, landing just before one in the morning. At Fourteen, Ollin had reorganised the whole armoury cage overnight, every kit staged by role. Morcant met them at the ramp and asked where Brannoch was to go.
+
