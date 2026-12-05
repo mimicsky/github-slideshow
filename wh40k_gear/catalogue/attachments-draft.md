@@ -1,6 +1,6 @@
 # DRAFT for the player's review (day 52); nothing here is in the game until approved.
 
-**REVIEW SO FAR (the player, day 52):** KEEP 1-22.
+**REVIEW SO FAR (the player, day 52):** KEEP 1-23 (23 changed: two laser-slot bonuses stack).
 
 New parts for the [attachment sheet](attachments.md). **43 parts, numbered 1-43 across the tables:** say "cut 7, change 12".
 
@@ -140,7 +140,7 @@ New parts for the [attachment sheet](attachments.md). **43 parts, numbered 1-43 
 
 | # | Name | Rarity | Fits | Effect | Flavour |
 | --- | --- | --- | --- | --- | --- |
-| 23 | **Rail-clad handguard** | uncommon | SMGs, autoguns and stub rifles, boltguns, las rifles, shotguns | a second laser-slot part fits on its side rail (a laser and a lumen, say); two hip bonuses don't add (the better counts); Handling -1 | A Munitorum handguard bristling with rails: the quartermaster's answer to "where does the lumen go?" |
+| 23 | **Rail-clad handguard** | uncommon | SMGs, autoguns and stub rifles, boltguns, las rifles, shotguns | a second laser-slot part fits on its side rail (a laser and a lumen, say); their bonuses stack (the player, day 52); Handling -1 | A Munitorum handguard bristling with rails: the quartermaster's answer to "where does the lumen go?" |
 
 ### Saddle
 
