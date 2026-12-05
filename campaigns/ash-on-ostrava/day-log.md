@@ -254,4 +254,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2324: Nessa had no sleep darts left, so she choked Brannoch out and tied him. Tamsin went inside: a dark back passage, the kitchen on the left, the cellar door ahead, the front hall to the right.
 - ~2325: Kukri and silenced pistol out, Tamsin led everyone down into the cellar. At the strongroom's iron door Price had the combination, but not the key: it was on the ring Nessa had taken from him last night, back aboard the ship.
 - ~2326-2327: Price worked the dial, and Tamsin picked the strongroom lock with his Kasr Holn knife. Inside: old ledgers, deed boxes, three banded coin chests, and behind them on the bottom shelf, Edric's oak deed box with his initials burned in the lid.
+- ~2328-2335: Tamsin pressed the E and slid the box's bottom toward the hinge, and there was the true book, taped underneath: plain figures and dates, every name in her cipher. Nessa's search turned up the deed to the Sallis bonded store on the Lamps pier, with its keys. They took the book, the deed and keys, and the three coin chests.
 

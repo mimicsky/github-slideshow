@@ -369,6 +369,13 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 
 **Noted day 49 (~1842):** **the three master valves of Hearthgate's horn relay** (the Lamplighters' Tower, Chapel Square), in a padded crate: **with Tamsin until the situation is resolved** (the relay is dead without them).
 
+## Day 51 ~2335, No. 7's strongroom (the second visit)
+
+- **The TRUE PURSE BOOK** (calf-bound; dates and amounts plain, payees in the widow's hand-cipher; six years). The widow reads it for Tamsin (the deal: Ilse placed where she can work).
+- **3 coin chests: 6,500 Thrones** (mostly bonded notes, some coin).
+- **The deed to SALLIS BONDED STORE, Lamps pier** + a ring of warehouse keys tagged 'PIER'.
+- Left in the strongroom: decades of trade ledgers, other deed boxes, a map-case.
+
 ## Day 51, Hearthgate PDF airfield (Chief Haddo, Enginseer Ruel)
 
 - **Valkyrie flank plate, starboard, Mark Two** (PDF stores; signed for on a Munitorum chit, billed to the Ordo).
