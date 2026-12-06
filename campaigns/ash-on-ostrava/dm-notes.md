@@ -2433,4 +2433,5 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~1214 Tamsin: 'Sleep dart, twice. He's alive and wondering about you.'** (In fact a dart, then Nessa's choke; Tamsin's words stand.) ILSE: a sound between a laugh and a sob; sits down hard; picks up the beads; 'He used to steer by his ears.' Then: 'Can I see him?' Stopped on Tamsin.
 - **~1215 Tamsin: 'No... not now. You'll have to wait some time. The only person who can decide that is my Inquisitor.'** No check. ILSE: the disappointment, swallowed; a nod; then a smaller ask: 'Will you tell him I'm all right? That I'm not hurt.' Stopped on Tamsin.
 - **~1216 Tamsin: 'I already did.'** ILSE: the first real smile; 'Thank you, Interrogator.'; winds the beads back round her fingers, loose this time. Stopped on Tamsin.
+- **~1217 Tamsin to DANNEL: 'I don't think she's going to try anything, but keep an eye on her.'** DANNEL: 'Aye, boss.' Locks the door; settles on a stool beside it; quietly offers through the grille to bring her tea later. Stopped on Tamsin.
 
