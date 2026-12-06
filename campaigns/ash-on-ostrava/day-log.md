@@ -61,3 +61,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1448 Tamsin takes Varga's challenge: a mat bout, best of five, out of his carapace. Varga opens.
 - ~1456 Tamsin beats Varga five to two on the mat. Tally: a mat bout won.
 - ~1458 Tamsin to the range (carapace left by the mat). Corvane shooting; Tey watching.
+- ~1500 Tamsin's timed draw with Last Word: 1.35 s, six on the plate (Corvane's mark 1.9). Tally: a quick-draw drill.
