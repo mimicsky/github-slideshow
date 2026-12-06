@@ -2455,4 +2455,5 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~1245 Tamsin to the next in line: DACE.** The galley quiets. DACE at attention, shield grounded, chin up, trying not to grin and failing. Stopped on Tamsin.
 - **~1246 One line on DACE's plate: 'One, for the Light.'** DACE holds attention; the grin wins; 'Brother.' Then waits, in case there's more. The line watches the brush. Stopped on Tamsin.
 - **~1247 A second line on DACE: 'And one more for being here since the start. Smith, Sergeant Dace.'** **DACE PROMOTED TO SERGEANT** (tag: Sergeant Dace (Light-bringer, bodyguard; smith)). DACE breaks: drops the shield's rim, pulls Tamsin into a hug, paint and all ('Hugging's allowed', his own words, day 51); the galley cheers again; KELL, three lines, nods to him across the room, sergeant to lieutenant. Stopped on Tamsin.
+- **~1248 Tamsin to the next in line: VARGA.** VARGA (Light-bringer, jumper) at attention, jump pack on, Mercy slung, her small star stencilled on the pack's casing; deadpan, eyes front; the faintest nerves in a thumb tapping her thigh once. Stopped on Tamsin.
 
