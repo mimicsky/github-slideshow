@@ -156,6 +156,11 @@ Standing preferences, set during play. They apply to every campaign.
     | 14-17 | **Talk.** A prisoner talked, or someone needs to talk to the character about something: character entry progress, backstory, new stuff. Everyone else: routine. |
     | 18-20 | **Breakthrough (minor).** A step forward, never a finished job: partial progress on a schematic, a step toward a trait, a new technique or ability learned, or extra reps for hard work. Everyone else: routine. |
 
+- **Passive scores** (kept by the player, Ash on Ostrava day 52). When someone hides something from the
+  character and he isn't actively looking (a lie, a bluff, faking sleep, a tell), the DM rolls their
+  attempt against his **passive score: 10 + the skill's bonus** (passive Insight for lies and tells, passive
+  Perception for things seen or heard), instead of asking for his d20 or rolling it for him. Shown openly in
+  the OOC line. When he actively looks or reads someone, he rolls the skill as usual.
 - **Don't roll ordinary dialogue.** NPCs answer from their own character, history
   and what they know. Rolls are for real turning points, real refusals and
   genuinely undecided facts, not for how a conversation goes. Set by the player,
