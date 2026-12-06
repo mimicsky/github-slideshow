@@ -2435,4 +2435,5 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~1216 Tamsin: 'I already did.'** ILSE: the first real smile; 'Thank you, Interrogator.'; winds the beads back round her fingers, loose this time. Stopped on Tamsin.
 - **~1217 Tamsin to DANNEL: 'I don't think she's going to try anything, but keep an eye on her.'** DANNEL: 'Aye, boss.' Locks the door; settles on a stool beside it; quietly offers through the grille to bring her tea later. Stopped on Tamsin.
 - **~1218 (continue) The crew-deck passage outside Ilse's cabin.** DACE (his own follow-up from the cage at ~0910: he heard 'as soon as I get chewed out'), coming up the ladder, shield off now, wiping his hands: falls in beside Tamsin, low: 'Brother. "Chewed out." By who?' Ollin's lunch of tins on the hot plate (noon); Brenner asleep; the Row's flour cart due by now (unseen). Stopped on Tamsin.
+- **~1219 Tamsin: 'Kesh...'** DACE stops walking; a low whistle; works it out (he was at the noon test yesterday; he didn't know she'd forbidden it): 'The jars. She said no, didn't she.' Then the brother: 'When she does it, I'm stood behind you. She can chew the both of us.' Stopped on Tamsin.
 
