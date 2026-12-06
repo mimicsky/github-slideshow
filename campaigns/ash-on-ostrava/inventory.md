@@ -371,6 +371,11 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 
 **Noted day 49 (~1842):** **the three master valves of Hearthgate's horn relay** (the Lamplighters' Tower, Chapel Square), in a padded crate: **with Tamsin until the situation is resolved** (the relay is dead without them).
 
+## Day 52 ~1130, the prisoner search (Fourteen)
+
+- **Death capsules: 6 whole** (Corlis's, found by Sallow day 51; Kreel's, Quint's, Drayle's, the plague-priest's, Teague's) **+ Mordane's, bitten** (he lived): sealed in a jar on Sallow's shelf.
+- **A charcoal map on shirt-tail** (the yard, the barns, the vault door, the guard changes) **and a sharpened spoon**, off a young trooper of the Sixth (ring 19).
+
 ## Day 52 ~0710, Hearthgate's Munitorum depot (Factor Velloc; under Kesh's seal, the Ordo billed; 300 Thrones to Velloc for his trouble)
 
 - **30 rebreathers + 60 spare filters** (Munitorum pattern).
