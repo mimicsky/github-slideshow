@@ -29,7 +29,7 @@ People, places, the ship, Kesh's targets and mission briefs. **Not read on resum
 
 **Personality and voice entries (set with the player, day 34)** sit under each person. **"Newer character, still developing"** (the player's rule): try new things with that person's personality in play; if it gets a reaction from the player or it sticks, keep it and write it into their entry.
 
-- **Sergeant Kell** (Light-bringer sergeant, leader; 41, ex-Tempestus Scion, nine years
+- **Lieutenant Kell** (Light-bringer, leader; **promoted to Lieutenant by Tamsin, day 52: three black lines on his shoulder plate**; was sergeant; 41, ex-Tempestus Scion, nine years
   with the Ordos). Tamsin's "brother"; their fist-bump handshake. Hellgun
   **Officer** (named by Tamsin): bracket straightened, Ottrick's tube stock,
   Dace's fore-grip stamped K. Schola fighting knife. **Tessaly's plasma pistol** (given by Tamsin, warp day 1 to the Rest) with its 4-shot cell and a full spare cell. Ordered Tamsin: "Bring them
