@@ -2432,4 +2432,5 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~1213 Tamsin: 'You're an innocent. You live. And somewhere... someone in that vault wants to see that happen.'** No check. ILSE: hope first ('Mother?'), then, seeing his face, the other name: 'Brannoch?' She didn't know he'd been taken (asleep when he came aboard; moved out before the shuffle). 'He's alive? He's here?' Stopped on Tamsin.
 - **~1214 Tamsin: 'Sleep dart, twice. He's alive and wondering about you.'** (In fact a dart, then Nessa's choke; Tamsin's words stand.) ILSE: a sound between a laugh and a sob; sits down hard; picks up the beads; 'He used to steer by his ears.' Then: 'Can I see him?' Stopped on Tamsin.
 - **~1215 Tamsin: 'No... not now. You'll have to wait some time. The only person who can decide that is my Inquisitor.'** No check. ILSE: the disappointment, swallowed; a nod; then a smaller ask: 'Will you tell him I'm all right? That I'm not hurt.' Stopped on Tamsin.
+- **~1216 Tamsin: 'I already did.'** ILSE: the first real smile; 'Thank you, Interrogator.'; winds the beads back round her fingers, loose this time. Stopped on Tamsin.
 
