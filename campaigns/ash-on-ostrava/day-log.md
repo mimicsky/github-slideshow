@@ -60,3 +60,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1439-1444: Tamsin came down and saw through it: soap, not almond, and fits that came in a rhythm. When Skell grinned that it had been worth a try, and laughed that Tamsin had stopped short of the bars, Tamsin reached through, took his head and slammed it into the steel. Skell dropped to his knees with a bloody nose and a split brow. Sallow said the brow wanted closing, but it would keep.
 - ~1448 Tamsin takes Varga's challenge: a mat bout, best of five, out of his carapace. Varga opens.
 - ~1456 Tamsin beats Varga five to two on the mat. Tally: a mat bout won.
+- ~1458 Tamsin to the range (carapace left by the mat). Corvane shooting; Tey watching.
