@@ -82,3 +82,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0050 (day 53) Back at Fourteen with Wend. While Tamsin was away, Corlis has been asking for him since about twenty-three hundred. Tey and Corvane have a draw-time wager. Brenner is still waiting in the galley.
 - ~0057 Ollin will make up the purses by the sixth bell and ride with Tamsin to count every sack. ~0110 Tamsin washed and changed.
 - ~0123-0450 The widow reads Tamsin the whole true book, with Brenner checking every line. The house on the hill (five hundred a month, through the Lord Steward's household account); the Colonel (two hundred a month, through the Third Rifles' widows' fund); the Prefect; the office; the pier; the beds; the horns. Every line true.
+- ~0503-0530 Corlis had been asking for Tamsin because Calloway's leg wound went bad. Sallow drained and cleaned it; Calloway will keep.
