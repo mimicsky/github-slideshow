@@ -14,3 +14,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0742-0832 Greaves's mill: Ollin counts five loads (the Hallams sent an extra sack 'for the roof'); Tamsin pays five hundred and seventy. Tamsin lends Ollin Last Word to stay and pay the Haywards and Holm. ~0853 at the palace pad; Fell meets him.
 - ~0900-0910 The Council: a loaf a soul and twenty thousand over, forty-one chapels, the tithe-carts with Graye's men. The cure still waits on the Magos. The Governor 'recovers at a quiet house'. Graye confesses the widows'-fund coin. Tamsin tells Vance the house on the hill went through his household account: the Governor's 'rents'.
 - ~0937 Back at the mill: Ollin paid the Haywards and Holm. All seven farms are paid. Three hundred and eighty-one sacks are grinding; the first hundred go by barge to Velloc's depot by noon.
+- ~1040 Home to Fourteen. Calloway's fever has come back worse; Sallow meets the Valk to ask Tamsin's call.
