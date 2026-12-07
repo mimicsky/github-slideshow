@@ -139,12 +139,16 @@ Standing preferences, set during play. They apply to every campaign.
 - **Off-screen rolls** (added at the player's request, Ash on Ostrava day 51). **When:** whenever the
   character comes back to people he's been away from for an hour or more, or after a night. Roll openly:
   the numbers go in the OOC line, the results show in the scene.
-  - **Major: d6, 1-2 something big happened.** The DM lists 3-6 things that could happen, built from what's
-    going on (the board, the prisoners, open threads), and rolls among them. Story-important (a message, a
-    prisoner's move, a thread moving) or a minor complication (raiders, protesters, a fire, a supply
-    shortfall). Big plot twists still come only from the mission's twist budget (Part 8, 5); a major event
-    never adds a new one. **Nobody knows what they couldn't:** no new mechanism is invented to explain a
-    result (the day-51 Kesh retcon).
+  - **Major: d20 (changed from a d6 by the player, Ash on Ostrava day 53).**
+
+    | d20 | What happened |
+    | --- | --- |
+    | 1 | **A major attack.** An enemy force hits the Light's position in strength (the ship, the base, a post, a convoy). The dice decide there's an attack; **who attacks and why is the DM's call, and it has to make sense** (the mission's enemies, someone the Light has wronged, a faction with a reason). The DM picks the moment inside the gap: the character is called in on the bead or vox, or arrives into it, and it's **played as a fight** (rolled with `roll_enemy.py`). A rolled attack is the dice's doing, not a twist from the mission's budget. |
+    | 2-7 | **Something big.** The DM lists 3-6 things that could happen, built from what's going on (the board, the prisoners, open threads), and rolls among them: story-important (a message, a prisoner's move, a thread moving) or a minor complication (raiders, protesters, a fire, a supply shortfall). Big plot twists still come only from the mission's twist budget (Part 8, 5); this never adds a new one. |
+    | 8-20 | **Nothing big.** |
+
+    **Nobody knows what they couldn't:** no new mechanism is invented to explain a result (the day-51 Kesh
+    retcon).
   - **Minor: always happens. d20, one roll per gap. Routine is the baseline: on any result, everyone not
     caught up in it trained to schedule and did their jobs.**
 
