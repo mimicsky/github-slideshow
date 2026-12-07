@@ -1566,6 +1566,18 @@ a mission (Dace as smith); otherwise a crew member is hired or recruited for it.
   have, and buys what the player picks**, haggling by their CHA: **d20 + CHA bonus: 9
   or less full price, 10-14 10% off, 15-19 20% off, 20+ 30% off** (and sells loot for
   the same % more). One run per shop restock.
+  - **Haggling in person (Ash on Ostrava, day 52).** The same table when the character haggles himself: **d20 + CHA
+    bonus** (Persuasion). **Leaning on authority** (a rosette, a threat) rolls **Intimidation** instead and adds one
+    band: **25+ gets half price**; a squeeze like that leaves a grudge with the seller and the people around him.
+  - **Haggling again: the Will system (the player's design, day 52).** The first haggle roll sets the price at that
+    seller. To push past it, the player uses the **Will system** (Part 5, 8, Will): the seller gets a hidden **price
+    Will** (50-100%, how firm he is: pride, need, who's watching) and a hidden **breaking point** for the price the
+    player is after (**the further below the rolled price, the lower the DM sets it**; a fair price sits near 40-50%,
+    half price near 20-25%). The player argues it line by line; **a line that gets in earns a will check** (the DM rolls
+    it openly with the character's bonus: Persuasion, Intimidation or Deception by what's said), the usual bands take
+    Will off, and **when Will drops below the breaking point the seller takes the player's price.** The same card twice,
+    or the same thing said harder, usually doesn't get in. **Walking away ends it** (the price stands at the last one
+    offered).
 
 ### Shop size by market (set by the player, session 9)
 
