@@ -75,4 +75,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2231 The Merrows: Tamsin and Teo help save their hedge from the stubble burn. Forty sacks at two fifty. A hundred more to find.
 - ~2241 The Oakes, a young farm on credit: Tamsin pays their full four for thirty sacks. Seventy more to find.
 - ~2247-2301 The Fenwicks: the grandson Jem wears the garden's wheatsheaf, from Brother Wend's chapel nights at the outer field chapel. Jem is a dupe and is spared. Tamsin: Wend won't live past tonight. Thirty sacks at three. Forty more to find.
-- ~2308 Tamsin kicks in Brother Wend's door at the outer field chapel and knocks him out. Wend is Down, alive.
+- ~2308 Tamsin kicks in Brother Wend's door at the outer field chapel and knocks him out with one blow. Wend is Grazed and out cold.
