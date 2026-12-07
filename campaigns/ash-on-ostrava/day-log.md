@@ -4,7 +4,7 @@ Day log for Ash on Ostrava. One bullet per timestamp. At the day's end the day g
 
 Safety-net notes, one line per big scene, deleted once the day's chapter is written (README, End of every in-game day).
 
-- **Days 38-50 are all in the book** (day 50: Chapters 160-165) (Chapter 120: day 38; Chapters 121-123: days 39-41; Chapters 124-126: day 42; Chapters 127-128: day 43; Chapter 129: day 44; Chapter 130: day 45, to ~0600 day 46; Chapters 131-133: day 46; Chapters 134-144: day 47, to ~0025 day 48; Chapters 145-148: day 48; Chapters 149-159: day 49). Their tallies are done (days 46-49 in archive.md).
+- **Days 38-52 are all in the book** (day 52: Chapters 178-189; day 51: Chapters 166-177; day 50: Chapters 160-165) (Chapter 120: day 38; Chapters 121-123: days 39-41; Chapters 124-126: day 42; Chapters 127-128: day 43; Chapter 129: day 44; Chapter 130: day 45, to ~0600 day 46; Chapters 131-133: day 46; Chapters 134-144: day 47, to ~0025 day 48; Chapters 145-148: day 48; Chapters 149-159: day 49). Their tallies are done (days 46-49 in archive.md).
 
 ## Day 53
 
