@@ -74,3 +74,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2212 The Hallams sell forty sacks at two Thrones, and the Light will fix Mother Hallam's granary roof. A hundred and forty more to find.
 - ~2231 The Merrows: Tamsin and Teo help save their hedge from the stubble burn. Forty sacks at two fifty. A hundred more to find.
 - ~2241 The Oakes, a young farm on credit: Tamsin pays their full four for thirty sacks. Seventy more to find.
+- ~2247-2301 The Fenwicks: the grandson Jem wears the garden's wheatsheaf, from Brother Wend's chapel nights at the outer field chapel. Jem is a dupe and is spared. Tamsin: Wend won't live past tonight. Thirty sacks at three. Forty more to find.
