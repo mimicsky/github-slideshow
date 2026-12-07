@@ -144,8 +144,18 @@ Standing preferences, set during play. They apply to every campaign.
     | d20 | What happened |
     | --- | --- |
     | 1 | **A major attack.** An enemy force hits the Light's position in strength (the ship, the base, a post, a convoy). The dice decide there's an attack; **who attacks and why is the DM's call, and it has to make sense** (the mission's enemies, someone the Light has wronged, a faction with a reason). The DM picks the moment inside the gap: the character is called in on the bead or vox, or arrives into it, and it's **played as a fight** (rolled with `roll_enemy.py`). A rolled attack is the dice's doing, not a twist from the mission's budget. |
-    | 2-7 | **Something big.** The DM lists 3-6 things that could happen, built from what's going on (the board, the prisoners, open threads), and rolls among them: story-important (a message, a prisoner's move, a thread moving) or a minor complication (raiders, protesters, a fire, a supply shortfall). Big plot twists still come only from the mission's twist budget (Part 8, 5); this never adds a new one. |
-    | 8-20 | **Nothing big.** |
+    | 2-4 | **Something big, bad.** The DM lists 3-6 complications built from what's going on and rolls among them: a prisoner's move, raiders, protesters, a fire, a breakdown, a supply shortfall. |
+    | 5-7 | **Something big, story.** The DM lists 3-6 story moves built from what's going on and rolls among them: a message, news, a thread moving, someone arriving. |
+    | 8-14 | **Nothing big.** |
+    | 15 | **A windfall.** Something useful turns up: spare stock found, a gift from someone the Light helped, a trader's good deal, food, ammo, coin. |
+    | 16 | **A helping hand.** An ally or someone the Light did right by does something useful unasked: a warning, a repair, a watch kept, a ride, a door opened. |
+    | 17 | **A fast heal.** Someone hurt (the worst hurt, or roll among the hurt) heals faster than anyone expected: one step better at once, and the rest of their recovery is halved. |
+    | 18 | **Someone talked.** A prisoner, contact or witness gives something real and useful, from what they actually know: a slip, a deal, a change of heart. Not a Will break; it has to fit who they are. |
+    | 19 | **Major progress.** Something in the works jumps ahead: a build's next stage done, a cipher cracked, a schematic finished, the cure work moving, a trait or technique close. |
+    | 20 | **Two good things.** Roll twice on 15-19 (reroll a repeat), or the DM picks two that fit. |
+
+    **Rows 2-7 and 15-20 use what's already going on:** big plot twists still come only from the mission's twist
+    budget (Part 8, 5), and nothing here adds a new one.
 
     **A major attack: how big and how (the player, day 53).** On a 1, roll a **d20 for how big**, then a **d10 for the
     plan**. Who they are, what they want (free prisoners, kill the leader, take the haul, burn the ship) and where they
