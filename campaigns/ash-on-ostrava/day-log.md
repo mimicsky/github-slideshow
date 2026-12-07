@@ -78,3 +78,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2308 Tamsin kicks in Brother Wend's door at the outer field chapel and knocks him out with one blow. Wend is Grazed and out cold.
 - ~2312 Wend's ledger of the chapel nights (twenty-three names; the next night is 'the eve') and sixteen Thrones taken. Wend, out cold, carried to the Valk.
 - ~2323 The Haywards: thirty sacks at three fifty. The farms come to two hundred and thirty, ten short. Six hundred and seventy-five Thrones owed at Greaves's mill tomorrow, plus Sumner's two hundred and forty.
+- ~2349 The Penhale estate: Factor Holm sells fifty sacks at four and will come to Greaves's to be paid. The grain is covered with forty to spare. Wend wakes in the hold.
