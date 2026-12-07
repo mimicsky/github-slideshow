@@ -71,3 +71,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2039 Tamsin seals Velloc's order: three hundred and forty sacks from the Outer Field Mills, at the Row by dusk tomorrow. Asks about coal; Velloc writes a second order.
 - ~2052-2105 Sumner's coal yard: inspected clean. Twenty carts come off the Corn Exchange's order for the Row. Tamsin will be back at the seventh bell tomorrow with two hundred and forty Thrones.
 - ~2121-2152 The Outer Field Mills: Greaves can grind it all but only has grain for about a hundred sacks. The farm run, with Greaves hidden in the Valk: Draycott sells sixty sacks at three Thrones (broken on Will), coin at the mill tomorrow. A hundred and eighty more to find.
+- ~2212 The Hallams sell forty sacks at two Thrones, and the Light will fix Mother Hallam's granary roof. A hundred and forty more to find.
