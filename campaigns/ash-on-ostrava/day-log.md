@@ -66,3 +66,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1503-1900 Tamsin trains Deadeye at the range, Tey watching. Off-screen: a Council runner arrives (~1900); Brenner wants a word (not yet shown). Tally: about four hours of range work.
 - ~1905 Vance's letter: the Council wants to know how many clean loaves for the Lamps, and for which chapels. Tamsin will be at the Council at the ninth bell tomorrow. Brenner asks for a minute about the book.
 - ~1918 The Valk's two rocket pods are fitted (Mira, Teo, Ferro). Tamsin brings the paint to Teo.
+- ~1920 Teo flies Tamsin to the Row with the paint, about fifty minutes, a quiet flight. Down at ~2010.
