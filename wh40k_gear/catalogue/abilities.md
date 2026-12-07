@@ -286,3 +286,19 @@ hunters' lever-actions, the [Breach Outrider](stub.md#lever-action-shotgun-breac
 plasma repeater (its lever runs along the stock). **Owned in Ash on Ostrava:** Tamsin's Ironside Frontier (**STR 32.6: not
 yet**, he needs 35).
 
+## Deadeye
+
+**Every pistol** (the player's design, Ash on Ostrava day 52). He stands up in the open and puts the whole string into heads.
+- **The pistol's normal string, head shots only, split across up to three targets.**
+- **Close to mid range only:** within 30 m (point blank and close) each shot needs a **total of 20 or more**; at mid range
+  (31-60 m) **25 or more**. Past 60 m it can't be used.
+- **A hit is a clean headshot and counts as a crit** (the extra step; it gets through armour, except Too weak to matter).
+  **A miss is a clean miss:** no body hit on a lower total.
+- **The string's usual modifiers still count** (chain, recoil, swaps, laser, Handling), and **the target's cover adds to
+  the 20 or 25** (+1 / +2 / +4) (DM defaults, day 52).
+- **Fully exposed that beat:** he stands up in the open, so **no cover for him that beat.**
+- Cooldown: 3 beats, and it's his one ability that beat.
+
+**Items with it:** **every pistol** in [las.md](las.md), [stub.md](stub.md), [bolt.md](bolt.md), [plasma.md](plasma.md),
+[scrap.md](scrap.md) and [assassinorum.md](assassinorum.md) (said once at the top of each file). Not the combat drug of
+the same name ([drugs.md](drugs.md)). **Owned in Ash on Ostrava:** every pistol in the Light, Tamsin's Last Word first.

@@ -2,7 +2,7 @@
 
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
-**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Bolt pistols and boltguns have [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47).
+**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Bolt pistols and boltguns have [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; no cover that beat; 3-beat cooldown).
 
 
 **Every bolter has a STR need (set by the player, Ash on Ostrava day 48).** **Bolt pistols 20 · the bolt-pipe 25 ·
