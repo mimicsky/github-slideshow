@@ -11,3 +11,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0535 Tamsin asleep (day 52 written up as chapters 178-189). Ollin wakes him at ~0630.
 - ~0630 Ollin wakes Tamsin. Brenner has a third of Corlis's cipher, cribbed from the widow's letters and the true book. Teo: it's an hour to Hearthgate, and the seventh bell is in thirty minutes.
 - ~0718-0724 Sumner's yard, eighteen minutes late: the Exchange's coal-factor Bellamy backs down. Ollin pays Sumner his two hundred and forty.
+- ~0742-0832 Greaves's mill: Ollin counts five loads (the Hallams sent an extra sack 'for the roof'); Tamsin pays five hundred and seventy. Tamsin lends Ollin Last Word to stay and pay the Haywards and Holm. ~0853 at the palace pad; Fell meets him.
