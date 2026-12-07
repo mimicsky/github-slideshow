@@ -300,7 +300,7 @@ yet**, he needs 35).
   the 20 or 25** (+1 / +2 / +4) (DM defaults, day 52).
 - **The price (the player, day 52): it eats his whole beat** (no move, nothing else) **and he's fully exposed:** he stands
   up in the open, so **no cover for him that beat.**
-- Cooldown: 3 beats, and it's his one ability that beat.
+- Cooldown: 3 beats (confirmed by the player, day 52), and it's his one ability that beat.
 
 **Items with it:** **every pistol** in [las.md](las.md), [stub.md](stub.md), [bolt.md](bolt.md), [plasma.md](plasma.md),
 [scrap.md](scrap.md) and [assassinorum.md](assassinorum.md) (said once at the top of each file). (The combat drug once called
