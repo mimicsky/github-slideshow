@@ -418,8 +418,12 @@ role=bounty_hunter` (every member a hunter). One drawn inside a raider band is a
 a rare), and his guns are always **Clean**. **The bounty kit, always** (the roller prints it): manacles, a bounty slate
 (the mark's pict, the price, dead or alive), two smoke grenades for the exit, magnoculars.
 
-**He comes with a plan, never a charge.** Before a hunter shows himself, the DM sets the bounty (who posted it, on whom,
-dead or alive, the price; **from existing threads only**, never a new twist) and uses his **plan d6** (the roller rolls it):
+**The bounty (the player, day 53): if the dice spawn a hunter, the dice have decided there's a bounty on someone's
+head.** Who posted it, on whom, dead or alive, and the price are **the DM's call, and it has to make sense** (the Light's
+enemies, the mark's own past, who'd pay and why). A rolled bounty is the dice's doing, not a twist from a mission's budget.
+
+**He comes with a plan, never a charge.** Before a hunter shows himself, the DM sets the bounty and uses his **plan d6**
+(the roller rolls it):
 1. **The snatch:** he watches and waits until the mark is alone or asleep (on watch, washing, off the ship), then takes
    him quietly.
 2. **The lure:** a false message, job or meeting that brings the mark to ground the hunter chose.
