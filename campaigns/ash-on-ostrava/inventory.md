@@ -411,4 +411,4 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 **Day 50 builds:** the **Arbitrator suppression shield** went into Dace's breaching shield (its face plate and pistol notch; the rest scrap). **Sallow's medic's carbine** finished (Ferro's charger); her old lascarbine parts are in it.
 
 **Day 51:** **'The Ninth's Breakfast'**, the recipe in Tamsin's hand (measured), pinned inside the galley locker door by Ollin. Anyone cooking from it: d20 + WIS vs 12; a success makes that breakfast Well fed (DM's ruling, day 51).
-
+- **Day 52 ~2251: JEM FENWICK's garden token** (a small carved wheatsheaf wound with briar, on a cord; from BROTHER WEND's chapel nights at the outer field chapel): in Tamsin's hand.
