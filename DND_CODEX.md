@@ -147,6 +147,25 @@ Standing preferences, set during play. They apply to every campaign.
     | 2-7 | **Something big.** The DM lists 3-6 things that could happen, built from what's going on (the board, the prisoners, open threads), and rolls among them: story-important (a message, a prisoner's move, a thread moving) or a minor complication (raiders, protesters, a fire, a supply shortfall). Big plot twists still come only from the mission's twist budget (Part 8, 5); this never adds a new one. |
     | 8-20 | **Nothing big.** |
 
+    **A major attack: how big and how (the player, day 53).** On a 1, roll a **d20 for how big**, then a **d10 for the
+    plan**. Who they are, what they want (free prisoners, kill the leader, take the haul, burn the ship) and where they
+    hit stay the DM's call, and it has to make sense. Then roll the force with `roll_enemy.py`.
+
+    | d20 | How big |
+    | --- | --- |
+    | 1-5 | **A probe:** a small team (3-5) testing the defences, ready to pull back |
+    | 6-12 | **A raid:** a band (6-12) with a clear target |
+    | 13-18 | **An assault:** a large force (13-25), specialists and heavy weapons among them |
+    | 19-20 | **All-out:** everything they have (25+), with heavy support or vehicles |
+
+    | d10 | The plan |
+    | --- | --- |
+    | 1-2 | **Ambush:** they wait on ground the Light has to cross (a convoy, a patrol, the ramp at dawn) and strike first, with surprise |
+    | 3-4 | **Full assault:** straight in, in force, from one or more sides; loud |
+    | 5-6 | **Stealth:** in quiet, usually at night, to hit one target (the cells, the vault, the armoury, a person) and out before the alarm |
+    | 7-8 | **Infiltration:** some are already inside or come in disguised (a delivery, workers, a prisoner) and open the way for the rest |
+    | 9-10 | **Barrage:** they hit from range first (mortars, rockets, snipers, a gunship) to soften, then move in, or not |
+
     **Nobody knows what they couldn't:** no new mechanism is invented to explain a result (the day-51 Kesh
     retcon).
   - **Minor: always happens. d20, one roll per gap. Routine is the baseline: on any result, everyone not
