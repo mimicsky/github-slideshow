@@ -63,3 +63,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1458 Tamsin to the range (carapace left by the mat). Corvane shooting; Tey watching.
 - ~1500 Tamsin's timed draw with Last Word: 1.35 s, six on the plate (Corvane's mark 1.9). Tally: a quick-draw drill.
 - ~1502 Tamsin's first Deadeye string at the range: four of four, heads on all three frames. Tey asks if he could learn it.
+- ~1503-1900 Tamsin trains Deadeye at the range, Tey watching. Off-screen: a Council runner arrives (~1900); Brenner wants a word (not yet shown). Tally: about four hours of range work.
