@@ -19,6 +19,10 @@ QUIET = [("Silenced stub pistol", "C"), ("Suppressed autopistol", "C"),
 
 ROLE_WEAPONS = {
  "assassin": QUIET,
+ "bounty hunter": [("Headhunter autogun, Agripaa pattern", "U"), ("Combat shotgun, semi-auto", "U"), ("Two heavy laspistols", "U"),
+                   ("Hellpistol and a shock maul", "U"), ("Lascarbine", "U"), ("Scoped autogun", "U"),
+                   ("Needle pistol and a shock baton", "U"), ("Burst pistol, 'Ironside Trice' pattern, suppressed", "U"),
+                   ("Suppressed Agripinaa autogun", "U")],  # raiders (the player, day 53): mid-tier only, so every row is uncommon
  "infiltrator": QUIET,
  "sniper": [("Scoped lasgun", "C"), ("Scoped autogun", "C"), ("Hunting rifle, 'Solid Stag' pattern, with a scope", "C"),
             ("Hunting stub rifle with an old scope", "C"), ("Long-las, Mezoa", "U"), ("Long-las, 'Kasr Sprinter' stripped pattern", "U"),

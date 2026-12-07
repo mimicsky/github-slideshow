@@ -9,6 +9,7 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
   GOD:   cultists only: khorne, nurgle, slaanesh, tzeentch, undivided (default random)
+  role=NAME: force every member into one specialist role (a bounty hunter crew: role=bounty_hunter; underscores read as spaces)
   team=NAME: force a named special team (part of its name, e.g. team=moebian), when the story
          already says who they are; it uses TYPE's pool but the team's bonuses and units.
 Team units (player-set, day 47): when a special team's member rolls grunt, a d6: 1-2 makes them one of
@@ -103,7 +104,8 @@ E = json.load(open(os.path.join(here, "enemies.json")))
 kind = (sys.argv[1] if len(sys.argv) > 1 else "cultist").lower()
 count = int(sys.argv[2]) if len(sys.argv) > 2 else 5
 forced_team = [a.split("=", 1)[1].lower() for a in sys.argv[3:] if a.lower().startswith("team=")]
-rest = [a for a in sys.argv[3:] if not a.isdigit() and a.lower() not in LEVELS and not a.lower().startswith("team=")]  # an old BOOK number is accepted and ignored
+forced_role = [a.split("=", 1)[1].lower().replace("_", " ") for a in sys.argv[3:] if a.lower().startswith("role=")]  # day 53
+rest = [a for a in sys.argv[3:] if not a.isdigit() and a.lower() not in LEVELS and not a.lower().startswith("team=") and not a.lower().startswith("role=")]  # an old BOOK number is accepted and ignored
 given = [a.lower() for a in sys.argv[3:] if a.lower() in LEVELS]
 level = given[0] if given else ("good" if kind.startswith("traitor") else "steady")
 if kind.startswith("traitor") and LEVELS.index(level) < 2: level = "good"  # traitors are Good and up
@@ -124,6 +126,8 @@ def stats(role, skitarius=False, ogryn=False):
     if role in STR_ROLES and role != "ogryn": st += 5
     if role in DEX_ROLES: dx += 5
     if team: st, dx = st + 5, dx + 5
+    if role == "bounty hunter":  # Bounty hunter (raiders; the player, day 53): high stats, +10 to both
+        st, dx = st + 10, dx + 10
     if role == "veteran":  # Veteran (the player, day 48): +10 to the best of STR and DEX
         if st >= dx: st += 10
         else: dx += 10
@@ -228,7 +232,11 @@ for n in range(count):
     blessed = False
     main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
     roles = list(P["specialists"]) + (["blessed"] if mk == "cultist" else [])
-    if role_d20 >= 16:
+    if forced_role:  # role=NAME (day 53): every member takes the forced role
+        if forced_role[0] not in P["specialists"]:
+            sys.exit(f"no role '{forced_role[0]}' for {mk}; roles: {', '.join(P['specialists'])}")
+        role_d20, role = 20, forced_role[0]
+    elif role_d20 >= 16:
         role = random.choice(roles)
         if role == "blessed":
             blessed = True
@@ -284,7 +292,9 @@ for n in range(count):
                     "slaanesh": f"{n_d} DAEMONETTES (lesser daemons of Slaanesh)",
                     "tzeentch": f"{n_d} PINK HORRORS (lesser daemons of Tzeentch)"}.get(god, f"{n_d} FURIES (lesser daemons, undivided)")
             kit += f" [HERD: {herd}; kill the herder and the herd loses its march]"
-        head = f"SPECIALIST {role.upper()} (d20 {role_d20}): {kit}{backup}"
+        if role == "bounty hunter":  # day 53: the bounty kit, always (roles.md, Bounty hunter)
+            kit += " [BOUNTY KIT: manacles, a bounty slate (the mark's pict, the price, dead or alive), 2 smoke grenades (the exit), magnoculars; PLAN d6 " + str(random.randint(1, 6)) + " (roles.md)]"
+        head = f"SPECIALIST {role.upper()} ({'forced: role=' if forced_role else 'd20 '}{'' if forced_role else role_d20}{forced_role[0] if forced_role else ''}): {kit}{backup}"
     elif random.random() < (0.75 if mk.startswith("traitor") else 0.5):
         gun = pick(P['weapon'])
         main_pick = (gun, P['weapon'])
@@ -345,6 +355,7 @@ for n in range(count):
         extra = "STRAPPED ON: " + ", ".join(pick(BOMBS) for _ in range(random.randint(3, 5)))
     cond = random.choice(["Dirty", "Neglected"]) if mk in ("cultist", "raider") else "Dirty" if mk == "pirate" else "Clean"  # commoners: Clean (they barely fire them and have time to clean)
     if role_d20 >= 16 and role == "veteran": cond = "Clean (a veteran: never Dirty)"
+    if role_d20 >= 16 and role == "bounty hunter": cond = "Clean (a hunter keeps his tools)"
     line = f"{n+1}. {head} | {armour} | {extra} | {stats(role if role_d20 >= 16 else None, "SKITARIUS" in head, bool(OGRYN_KIT.search(head.split("): ", 1)[-1].replace("PRESET: ", ""))))} | guns {cond}"
     gren = found = epic = None  # carried things beyond the kit and extra: they go through the carry fit too (day 52)
     if role_d20 >= 16 and role == "grenadier":

@@ -17,7 +17,7 @@ zealot's grunts don't flee while he stands, even brittle commoners with their pr
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Bounty hunter](#bounty-hunter) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -406,6 +406,40 @@ time. Pride is their weakness: they can be baited.
 
 *Side note: the Light's gunslinger (Tey): the **+3 applies to one-handed guns only**
 (pistols, machine pistols) (changed with the player, day 36 cleanup).*
+
+## Bounty hunter
+
+**Who has it:** raiders (the player, Ash on Ostrava day 53). A hired hunter who works for a price on one head.
+
+**Usually alone, or a crew of two or three (d3).** Roll a crew with `python3 wh40k_gear/roll_enemy.py raider N WEALTH
+role=bounty_hunter` (every member a hunter). One drawn inside a raider band is a hunter riding with them for the same mark.
+
+**High stats: +10 levels to both STR and DEX.** **Mid-tier kit:** his role weapon is always uncommon (never scrap, never
+a rare), and his guns are always **Clean**. **The bounty kit, always** (the roller prints it): manacles, a bounty slate
+(the mark's pict, the price, dead or alive), two smoke grenades for the exit, magnoculars.
+
+**He comes with a plan, never a charge.** Before a hunter shows himself, the DM sets the bounty (who posted it, on whom,
+dead or alive, the price; **from existing threads only**, never a new twist) and uses his **plan d6** (the roller rolls it):
+1. **The snatch:** he watches and waits until the mark is alone or asleep (on watch, washing, off the ship), then takes
+   him quietly.
+2. **The lure:** a false message, job or meeting that brings the mark to ground the hunter chose.
+3. **The ambush:** prepared ground on a route the mark has to take (a chokepoint, a rooftop, a crowd).
+4. **The disguise:** he walks in as someone who belongs there (a dock hand, a clerk, a pilgrim) to get close.
+5. **The long shot:** for a dead bounty, a rifle from far off at the one moment the mark is clear.
+6. **The trade:** he buys what he needs first: the mark's movements from someone close, a guard's bribe, a door left open.
+
+**Only the mark matters.** He ignores everyone else unless they're in the way, avoids killing bystanders (bodies bring
+heat and cut the price), and doesn't stay to win a fight.
+
+**He won't fight outnumbered or fair.** If he's spotted early, if the mark is guarded, or if the odds turn, **he breaks
+off**: smoke, a prepared exit, gone. **Then he tries again another day** with a new plan. The DM rolls a new plan d6, and
+a plan that failed isn't used twice on the same mark. A hunter who gets away is tracked in `dm-notes.md` like a nemesis
+until he's dead, caught or paid off.
+
+**If he gets the mark:** for an alive bounty, manacles or a paralytic dart (the needle pistol's CON save); for a dead
+bounty, a body. Then straight to the exit.
+
+*Side note: a crew splits the work: one watches, one takes the mark, one holds the exit.*
 
 ## Brute / mutant
 
@@ -909,6 +943,7 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **berserker:** Chainsword (common); Chain axe (common); Heavy scrap axe (common); Saw-cleaver (common); Two chain axes (uncommon); Eviscerator (rare); Great chain axe, 'Butcher' pattern (rare); Power axe (rare); Chainsword, Lucius heavy (rare); Combat chain-knife, 'Forge Gnaw' pattern (uncommon); Claymore greatsword, 'Forge Cairn' pattern (uncommon); Dadao two-handed sabre, 'Forge Broadback' pattern (common); Glaive, 'Forge Reach' pattern (uncommon)
 - **bodyguard:** Combat shotgun, pump, and a boarding shield (common); Boarding shield and a shock maul (common); Combat shotgun, semi-auto, and a boarding shield (uncommon); Boarding shield and a hellpistol (uncommon); Storm shield and a power maul (rare); Lucius-pattern 'Ironclad' shotgun (rare); Heavy SMG, 'Magnum Orlock' pattern (uncommon); Rotary SMG, 'Hive Spinner' pattern (uncommon); Scutum shield (Roman) (uncommon); Heater shield (uncommon)
 - **breacher:** Combat shotgun, pump, and a breaching charge (common); Folding breaching shotgun, 'Breach Jackknife' pattern (uncommon); Pump shotgun, 'Harrow' pattern, and 2 breaching charges (common); Sawn-off shotgun and a breaching charge (common); Combat shotgun, 'Breach Sweeper' duckbill pattern (uncommon); Tactical breaching axe, 'Forge Sapper' pattern (uncommon); Lucius-pattern 'Ironclad' shotgun (rare); Bolt-shotgun, 'Breacher' pattern (rare); Arbites combat shotgun (shock shells) (uncommon); Hydraulic push axe, 'Forge Ram' pattern (rare); Las-SMG, 'Sterl' pattern (uncommon); Compact autogun, 'Solid Hive' pattern (uncommon); Bullpup SMG, 'Ironside Adder' pattern (uncommon); Mining melta-cutter (uncommon); Officer's bolt carbine, 'Throne Patrician' pattern (rare); Battle rifle, 'Rampart Bronze' close pattern (uncommon); Breaching shotgun, 'Breach Latchkey' pattern (uncommon); Combat shotgun, 'Breach Bulwark' pattern (uncommon); Auto-shotgun, 'Breach Cyclone' pattern (rare)
+- **bounty hunter:** Headhunter autogun, Agripaa pattern (uncommon); Combat shotgun, semi-auto (uncommon); Two heavy laspistols (uncommon); Hellpistol and a shock maul (uncommon); Lascarbine (uncommon); Scoped autogun (uncommon); Needle pistol and a shock baton (uncommon); Burst pistol, 'Ironside Trice' pattern, suppressed (uncommon); Suppressed Agripinaa autogun (uncommon)
 - **brute:** Sledgehammer (common); Heavy scrap axe (common); Two-handed scrap great-axe (common); Trench club and a door for a shield (common); Chain axe (uncommon); Stolen Ogryn ripper gun and a club (rare); Brute stubber, 'Bone'ead Deddog' pattern (rare); Ogryn zweihander, 'Bone'ead Longchop' pattern (rare)
 - **chem-doctor:** Drug satchel: stimms, slaught and Frenzon (common); Syringe spike and a drug satchel (uncommon); Injector stiletto (toxin) and concentrated stimms (rare); Injector stiletto, 'Forge Sting' pattern, and a drug satchel (uncommon); Needle pistol, 'Asp Doc' pattern, and a drug satchel (uncommon)
 - **commander:** Chainsword and a command vox (common); Shot-revolver, 'Breach Magistrate' officer's pattern, and a command vox (rare); Laspistol and a command vox (common); Bolt pistol and a command vox (uncommon); Hellpistol and a command vox (uncommon); Power sword and a command vox (rare); Plasma pistol and a command vox (rare); Boltgun, Phobos pattern (rare); Las-fist, 'Kasr Knuckle' pattern (rare); Storm bolter, 'Throne Armageddon' pattern (rare); Combi-plasma, 'Throne Twinfire' pattern (rare); Officer's bolt carbine, 'Throne Patrician' pattern (rare); Captain's heraldic shield (coat of arms) (rare)
