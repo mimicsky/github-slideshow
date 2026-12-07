@@ -68,3 +68,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1918 The Valk's two rocket pods are fitted (Mira, Teo, Ferro). Tamsin brings the paint to Teo.
 - ~1920 Teo flies Tamsin to the Row with the paint, about fifty minutes, a quiet flight. Down at ~2010.
 - ~2019 Tamsin promises Hemmet the missing flour (about three hundred and forty sacks) at the Row by tomorrow night. Coal: about twenty cartloads by noon on the eve. ~2033 back at the Munitorum depot to see Velloc.
+- ~2039 Tamsin seals Velloc's order: three hundred and forty sacks from the Outer Field Mills, at the Row by dusk tomorrow. Asks about coal; Velloc writes a second order.
