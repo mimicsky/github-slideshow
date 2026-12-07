@@ -76,3 +76,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2241 The Oakes, a young farm on credit: Tamsin pays their full four for thirty sacks. Seventy more to find.
 - ~2247-2301 The Fenwicks: the grandson Jem wears the garden's wheatsheaf, from Brother Wend's chapel nights at the outer field chapel. Jem is a dupe and is spared. Tamsin: Wend won't live past tonight. Thirty sacks at three. Forty more to find.
 - ~2308 Tamsin kicks in Brother Wend's door at the outer field chapel and knocks him out with one blow. Wend is Grazed and out cold.
+- ~2312 Wend's ledger of the chapel nights (twenty-three names; the next night is 'the eve') and sixteen Thrones taken. Wend, out cold, carried to the Valk.
