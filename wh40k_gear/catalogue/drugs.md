@@ -49,7 +49,7 @@ says it lasts.
 ## Combat drugs
 
 **Combat drugs** (uncommon, 1.5 TV a dose; one at a time): **Quicksilver** (+2
-Athletics and moving), **Deadeye** (+2 shooting), **Frenzon** (+2 melee, -2 to
+Athletics and moving), **Dead Shot** (+2 shooting), **Frenzon** (+2 melee, -2 to
 block or parry while it lasts), **Slaught** (the world slows down: +2 to strike
 first and to dodge, +1 STR), **Adrenaline** (player design; heightened senses:
 +4 Perception, +1 shooting). Length, chaining and the crash: Codex,
@@ -63,7 +63,7 @@ only on 1-2. Same dose rules.
 ## Drugs and interrogation
 
 **Anyone under a dose can't be interrogated properly.** What they give you depends
-on the drug (the table below; plain stimms and Quicksilver/Deadeye/Adrenaline
+on the drug (the table below; plain stimms and Quicksilver/Dead Shot/Adrenaline
 leave them clear-headed). Wait for the dose to wear off, or work with what the
 drug lets through.
 

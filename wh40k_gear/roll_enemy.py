@@ -166,7 +166,7 @@ TIER_SETS = {1: "Flak armour set", 2: "Reinforced flak set", 3: "Carapace inplat
              9: "Heavy adamantium set"}
 # A chem-doctor's doses (the player, day 48): the first six are the d6 for a kit that names none.
 DRUGS = {"Frenzon": "+2 melee, -2 to block or parry", "Slaught": "+2 strike first and dodge, +1 STR",
-         "Quicksilver": "+2 Athletics and moving", "Deadeye": "+2 shooting", "Adrenaline": "+4 Perception, +1 shooting",
+         "Quicksilver": "+2 Athletics and moving", "Dead Shot": "+2 shooting", "Adrenaline": "+4 Perception, +1 shooting",
          "Onslaught": "two moves a beat, -2 shooting", "Rot-stimm": "ignores Hurt and Badly hurt",
          "Forbidden tonic": "heals a step, +1 on all rolls; the crash is to Down", "Spur": "+1 to everything; crashes a beat early",
          "Blood-stimm": "+3 melee; must attack the nearest body"}

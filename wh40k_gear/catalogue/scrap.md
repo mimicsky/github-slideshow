@@ -1,6 +1,6 @@
 # Scrap guns
 
-**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; no cover that beat; 3-beat cooldown).
+**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
 
 
 Handmade guns of the hive gangs, cultists and raiders (player request, Ash on Ostrava

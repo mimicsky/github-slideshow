@@ -2,7 +2,7 @@
 
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
-**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; no cover that beat; 3-beat cooldown).
+**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
 
 The Imperium's temple assassins carry gear made for one kill and no witnesses.
 **All of it is epic or legendary** (player-set): **epic** is the exotic tier

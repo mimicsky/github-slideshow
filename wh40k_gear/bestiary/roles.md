@@ -197,9 +197,9 @@ The medic's ugly cousin. **Doses allies with combat drugs at the start of the fi
 and again mid-fight.** **The ally gets the drug he was given: that drug's own effect and its own backfire, not a
 flat +2** (settled by the player, day 48: 'the dose does whatever one he rolls and gives it to them'; catalogue
 `drugs.md`: Frenzon +2 melee and -2 to block or parry; Slaught +2 to strike first and to dodge, +1 STR; Quicksilver
-+2 Athletics and moving; Deadeye +2 shooting; Adrenaline +4 Perception, +1 shooting; Onslaught two moves a beat, -2
++2 Athletics and moving; Dead Shot +2 shooting; Adrenaline +4 Perception, +1 shooting; Onslaught two moves a beat, -2
 shooting; the cult drugs). **Which drug: rolled among the combat drugs his kit names; a kit that only says 'combat
-drugs' or 'a drug satchel' rolls a d6: 1 Frenzon, 2 Slaught, 3 Quicksilver, 4 Deadeye, 5 Adrenaline, 6 Onslaught.**
+drugs' or 'a drug satchel' rolls a d6: 1 Frenzon, 2 Slaught, 3 Quicksilver, 4 Dead Shot, 5 Adrenaline, 6 Onslaught.**
 The roller rolls his first three doses and prints them on his line. **His dose is a dose like any
 other** (codex Gear rules, Doses): **3 or 4 beats** (the d6), and **one beat after it
 ends the ally crashes to 2.0 (Badly hurt)** unless he is dosed again; three doses in a row and the crash is to Down.
