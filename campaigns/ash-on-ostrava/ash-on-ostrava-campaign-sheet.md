@@ -147,21 +147,21 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | --- | --- | --- |
 | Tamsin | Coaching and calling orders; then range work | WIS; then DEX (+0.5) |
 | Kell | Chain axe and shield arm | STR |
-| Varga | Rifle and flying (jumper) | DEX |
+| Varga | Rifle and flying (jumper) (3 h) + **weights** (3 h) (**Tamsin, day 54 rundown**) | DEX + STR |
 | Hollis | Drum launcher arcs and ranges | DEX |
-| Brenner | Ciphers and tech | INT |
+| Brenner | Ciphers and tech (3 h) + **stealth and running** (3 h) (**Tamsin, day 54**) | INT + DEX |
 | Isk | Long shots, high ground, grav-chute drops | DEX |
-| Tavi | **Shooting** (3 h) + demo satchel and breaching (3 h) (changed day 36) | DEX + INT |
-| Morcant | **Shooting only** (changed day 36) | DEX |
+| Tavi | **Shooting** (3 h) + **the mat with his Rashad axe** (3 h) (**Tamsin, day 54**: 'didn't give him that axe for nothing'; no satchel aboard) | DEX + STR |
+| Morcant | **Shooting** (3 h) + **running** (3 h) (**Tamsin, day 54**, after his sleep) | DEX |
 | Sallow | Field surgery (4 h) + **light range work** (2 h) (added day 36) | WIS + DEX |
 | Corvane | Shotlas (one-handed) plus sword in one beat: his duelist move | DEX; **changing after the range debt (Tamsin, day 36): sword work on the mat, and duels with Tamsin himself ('so you can't lose'): STR/DEX by the blade** |
-| Nessa | Stealth, silent movement (3 h) + **throwing practice** (3 h) (added day 36) | DEX |
+| Nessa | Stealth, silent movement (3 h) + **weights** (3 h) (**Tamsin, day 54**: 'or that shotgun will throw her arms off'; throwing set aside) | DEX + STR |
 | Mira | **Light shooting** (2 h) + **intellect work** (4 h) (changed day 36; flying drills off while in the warp) | DEX + INT |
 | Teo | **Light shooting** (2 h) + **intellect work** (4 h) (changed day 36, same as Mira) | DEX + INT |
 | Dace | **Forge and bench work, all 6 h: the schematics and the Valk panel first** (Tamsin, day 45; was forge 3 h + mat sword 3 h) | INT |
 | Sorel | Tracking drills with Nessa (3 h) + **shooting** (3 h) (added day 36) | WIS + DEX |
-| Tey | Pistol drill (his gunslinger focus) | DEX |
-| Ferro-Ashe | **Schematic work** (changed day 36) + **range work with his lasgun** (from day 44, Tamsin: he goes down on Gallowmere; 3 h and 3 h: DM's assumption) | INT + DEX |
+| Tey | Pistol drill (his gunslinger focus); **strength work once the calf heals (~day 57)** (Tamsin, day 54) | DEX (then STR) |
+| Ferro-Ashe | **Schematic and bench work, most of the day** ('same as Dace, mostly': Tamsin, day 54) + a little range work with his lasgun | INT (+ DEX) |
 
 **Time in the Light (as of day 53; Season One set by the player, day 53, since it has no day count):** Tamsin, Kell, Varga, Dace ~130 days (the founders); Kell's six (Hollis, Brenner, Isk, Tavi, Morcant, Sallow) ~80 days; Corvane ~79 days (a penitent one day after Kell's six, on the same run to the Rest; DM default, the player may change it); Ferro and Teo 53 (day 1); Mira 53 aboard, 37 since 'But fine. Family.' (day 17); Nessa 53 aboard, 41 as a Light-bringer (day 13); Sorel and Tey 40 (trainees day 14), 20 as full Light-bringers (day 34); Ollin 26 (day 28); Joren and Dannel 31 (penitents day 23), 12 as Light Hands (day 42); Pim 6 (day 48); Dag 5 (day 49). Add a day to each per day played.
 
