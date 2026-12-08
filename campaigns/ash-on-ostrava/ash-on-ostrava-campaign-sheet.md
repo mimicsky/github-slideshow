@@ -74,7 +74,7 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Rank | **Interrogator** of Inquisitor Kesh's Ordo (rosette, warp day 20, session 7). Leads the Light; takes his orders from Kesh (Varsaine stayed with the Lantern). (Interrogator-designate from session 5.) |
 | Class | Fighter 11, **Champion** (crits on 19-20). Action Surge, **Extra Attack (2)**, **Remarkable Athlete** (half proficiency on untrained STR/DEX/CON checks) |
 | Health | **5.0 (Fine)** (healed day 20; numbers from day 48: 5.0 Fine, 4.0 Grazed, 3.0 Hurt, 2.0 Badly hurt, 1.0 Down; codex house rule 4) |
-| Stats (levels 1-100) | STR **37.2** (**+3**), DEX **97.9** (**+9**, crossed 90 day 47), CON **25.0** (+2), INT **14.6** (+1), WIS **64.5** (**+6**, crossed 60 day 49), CHA **41.3** (**+4**, **crossed 40 day 52**) (tally day 52). **WIS +6 from day 50: Perception d20 + 10, Insight d20 + 6, WIS saves + 6.** **STEALTH d20 + 11** (DEX 9 + Remarkable Athlete 2: not proficient; fixed day 51: the night at No. 7 was rolled at +10 and Perception at +9, one low each; no result changed). **CHA +4 from day 53 (crossed 40 at the day-52 tally; +3 from day 48 till then): Persuasion/Deception +4 off will checks, +5 on will checks (CHA 4 + manual 1); Intimidation +8 off will checks (CHA 4 + proficiency 4), +9 on will checks (+ manual 1); a haggle d20 + 4 (leaning on the rosette: Intimidation +8).** **DEX +9 from day 48** (knife bouts +13). |
+| Stats (levels 1-100) | STR **37.7** (**+3**), DEX **98.3** (**+9**, crossed 90 day 47), CON **25.0** (+2), INT **14.6** (+1), WIS **66.9** (**+6**, crossed 60 day 49), CHA **42.2** (**+4**, **crossed 40 day 52**) (tally day 53). **WIS +6 from day 50: Perception d20 + 10, Insight d20 + 6, WIS saves + 6.** **STEALTH d20 + 11** (DEX 9 + Remarkable Athlete 2: not proficient; fixed day 51: the night at No. 7 was rolled at +10 and Perception at +9, one low each; no result changed). **CHA +4 from day 53 (crossed 40 at the day-52 tally; +3 from day 48 till then): Persuasion/Deception +4 off will checks, +5 on will checks (CHA 4 + manual 1); Intimidation +8 off will checks (CHA 4 + proficiency 4), +9 on will checks (+ manual 1); a haggle d20 + 4 (leaning on the rosette: Intimidation +8).** **DEX +9 from day 48** (knife bouts +13). |
 | Renown | **Multiple planets (tier 5 of 10): d20 +5** (the player's new eleven-tier scale, day 51; codex Part 8, Renown) (known on Ustrennos, the Mart and Gallowmere). **+5 more where a deed happened:** **Ustrennos** (the Spindle, the Kestrel, the pirate ship), **the Mart** (taken days 31-36), **Gallowmere** (Kettle Ford, Fourteen, the vaults, Silo Row, the Governor, the horns, No. 7). **Thask's network knows exactly who he is.** **On Gallowmere: d20 + 5 + 5 = d20 + 10 vs 15: recognised on a 5 or better.** Next (Sector, +7): something sector-wide and public. |
 | Proficiency | **+4** (levels 9-12). Skills: Perception, Athletics, Survival, Intimidation. **+1 on will checks** (house rule 8; the provost's manual, finished day 19) |
 | Flaw | Doesn't trust officers, and says so |
@@ -279,26 +279,26 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 
 | | STR | DEX | CON | INT | WIS | CHA | Health (number and state; codex house rule 4) and notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Kell** | 46.2 | 43.9 | 30.4 | 10 | 33.2 | 10 | 5.0 (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
-| **Varga** | 26.4 | 57.0 | 25.4 | 10 | 28.8 | 5.2 | 5.0 (Fine). |
-| **Dace** | 28.7 | 23.5 | 20.1 | 36.3 | 6.3 | 5.2 | 5.0 (Fine) (hip healed by day 33). |
-| **Sorel** | 41.8 | 38.4 | 29.1 | 18 | 34.7 | 14.1 | 5.0 (Fine). Tracker; hive clearance +2. |
-| **Tey** | 18.7 | 57.0 | 28.6 | 14.1 | 10.3 | 14.1 | **3.0 (Hurt) from ~0800 day 52** (a quick-draw drill: his own round through the meat of the left calf; Sallow cleaned and stitched it). **Healing (rolled end of day 52): 2d4 [1, 4] = 5 days; Sallow's care d20 1 + 5 WIS + 4 = 10 vs 15: missed (she may try again, as Corvane's on day 49): 4.0 (Grazed) ~0800 day 53, Fine ~0800 day 57** (a day sooner if her care lands). Was 5.0 (Fine). **Pistol focus (gunslinger) +3** (day 45 = drill day 30: up from +2, nightly drill confirmed by the player; next +1 at drill day 40; day 36 = drill day 21; +1 per 10 drill days to +5). Pistol drill nightly; 5 for 5 under Varga at dawn on day 32. His flinch came from a long trigger pull (a hair trigger would beat it; not fitted). **At Tamsin's side from day 16: goes everywhere with him, into the action.** |
-| **Hollis** | 29.6 | 54.3 | 32.5 | 17.3 | 27.2 | 12 | 5.0 (Fine). |
-| **Brenner** | 21.2 | 32.1 | 26.4 | 50.7 | 20.2 | 10 | 5.0 (Fine) from waking, day 50 (three SMG crits through his carapace's gaps, day 49, left shoulder, left hip x2; Sallow, then Tamsin; healing d4 1 - Sallow's care day). |
-| **Isk** | 20.1 | 61.0 | 28.2 | 13.5 | 37.2 | 10 | 5.0 (Fine). |
-| **Tavi** | 20.8 | 45.5 | 23.2 | 36.9 | 18.6 | 17.1 | 5.0 (Fine) (a hand-cannon crit at Crane Yard 6's gate ~0435; Dace patched him). |
-| **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 51.7 | 35.5 | 33.7 | 15 | 22.3 | 17 | 5.0 (Fine). |
-| **Sallow** | 20 | 34.6 | 22 | 25 | 51.2 | 20 | 5.0 (Fine). |
-| **Corvane** | 33.3 | 52.4 | 31.8 | 21.5 | 21.0 | 22.2 | **5.0 (Fine) from ~2118 day 49.** Was 4.0 (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
-| **Nessa** | 18.9 | 63.0 | 18.2 | 21.2 | 31.0 | 27.9 | 5.0 (Fine). |
-| **Mira** | 14.8 | 52.1 | 20 | 36.1 | 32.6 | 15 | 5.0 (Fine). |
-| **Teo** | 18.1 | 47.3 | 18 | 30.4 | 20.0 | 28.2 | 5.0 (Fine). |
-| **Ferro-Ashe** | 19 | 27.3 | 20 | 51.9 | 19.7 | 12 | 5.0 (Fine). |
+| **Kell** | 46.9 | 43.9 | 30.4 | 10 | 33.7 | 10 | 5.0 (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
+| **Varga** | 26.4 | 57.7 | 25.4 | 10 | 28.8 | 5.2 | 5.0 (Fine). |
+| **Dace** | 28.7 | 23.5 | 20.1 | 37.0 | 6.3 | 5.2 | 5.0 (Fine) (hip healed by day 33). |
+| **Sorel** | 42.3 | 38.4 | 29.1 | 18 | 34.9 | 14.1 | 5.0 (Fine). Tracker; hive clearance +2. |
+| **Tey** | 18.7 | 57.7 | 28.6 | 14.1 | 10.3 | 14.1 | **3.0 (Hurt) from ~0800 day 52** (a quick-draw drill: his own round through the meat of the left calf; Sallow cleaned and stitched it). **Healing (rolled end of day 52): 2d4 [1, 4] = 5 days; Sallow's care d20 1 + 5 WIS + 4 = 10 vs 15: missed (she may try again, as Corvane's on day 49): 4.0 (Grazed) ~0800 day 53, Fine ~0800 day 57** (a day sooner if her care lands). Was 5.0 (Fine). **Pistol focus (gunslinger) +3** (day 45 = drill day 30: up from +2, nightly drill confirmed by the player; next +1 at drill day 40; day 36 = drill day 21; +1 per 10 drill days to +5). Pistol drill nightly; 5 for 5 under Varga at dawn on day 32. His flinch came from a long trigger pull (a hair trigger would beat it; not fitted). **At Tamsin's side from day 16: goes everywhere with him, into the action.** |
+| **Hollis** | 29.6 | 55.0 | 32.5 | 17.3 | 27.2 | 12 | 5.0 (Fine). |
+| **Brenner** | 21.2 | 32.1 | 26.4 | 51.4 | 20.2 | 10 | 5.0 (Fine) from waking, day 50 (three SMG crits through his carapace's gaps, day 49, left shoulder, left hip x2; Sallow, then Tamsin; healing d4 1 - Sallow's care day). |
+| **Isk** | 20.1 | 61.7 | 28.2 | 13.5 | 37.2 | 10 | 5.0 (Fine). |
+| **Tavi** | 21.0 | 45.6 | 23.2 | 36.9 | 19.0 | 17.1 | 5.0 (Fine) (a hand-cannon crit at Crane Yard 6's gate ~0435; Dace patched him). |
+| **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 51.7 | 36.2 | 33.7 | 15 | 22.5 | 17 | 5.0 (Fine). |
+| **Sallow** | 20 | 34.6 | 22 | 25 | 52.3 | 20 | 5.0 (Fine). |
+| **Corvane** | 33.7 | 52.7 | 31.8 | 21.5 | 21.1 | 22.2 | **5.0 (Fine) from ~2118 day 49.** Was 4.0 (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
+| **Nessa** | 19.2 | 63.2 | 18.2 | 21.2 | 31.1 | 27.9 | 5.0 (Fine). |
+| **Mira** | 14.8 | 52.3 | 20 | 36.7 | 32.6 | 15 | 5.0 (Fine). |
+| **Teo** | 18.4 | 47.3 | 18 | 30.4 | 20.0 | 28.2 | 5.0 (Fine). |
+| **Ferro-Ashe** | 19 | 27.7 | 20 | 51.9 | 19.7 | 12 | 5.0 (Fine). |
 | **Ollin Brake** | 18 | 17.5 | 25 | 24.6 | 18 | 17.7 | 5.0 (Fine). Haggles d20 + CHA bonus (+1); cleans handed-in guns. |
 | **Pim** (Light Trainee, grunt; day 48) | 22 | 21 | 20 | 12 | 20.7 | 14 | 5.0 (Fine) from ~2000 day 50 (Nessa's dart in the reeds, day 47; healing 2d4 5 days - Sallow's care day - Fast healer = 3). Age 17. STR/DEX rolled with Kettle Ford's cell (commoner #1); CON-CHA set by the DM from his past. Grunt: no role, no specialty yet. |
 | **V** (Light Trainee, grunt; day 54) | 24 | 20 | 15 | 10 | 10 | 10 | 5.0 (Fine). ~18. STR/DEX rolled (roll_ally.py commoner, day 53 ~2304); the rest set at the base 10-15 until tested. |
-| **Dag Holloway** (penitent, grunt; day 48; joined day 49, collared; **Tamsin's deal, day 52: at DEX 30 and STR 20 Tamsin pays the Tollys' reparations**) | 10 | 13 | 28 | 14 | 25.3 | 16 | 5.0 (Fine) from ~day 51 (Tamsin's patch ~0445 day 49; healing d4 3 - Sallow's care day = 2). STR d21 1 + 9, DEX d16 4 + 9 (civilian); CON-CHA set by the DM (a hard man; reads men; menace). Grunt: no role, no specialty yet. |
+| **Dag Holloway** (penitent, grunt; day 48; joined day 49, collared; **Tamsin's deal, day 52: at DEX 30 and STR 20 Tamsin pays the Tollys' reparations**) | 10 | 13 | 28 | 14 | 26.2 | 16 | 5.0 (Fine) from ~day 51 (Tamsin's patch ~0445 day 49; healing d4 3 - Sallow's care day = 2). STR d21 1 + 9, DEX d16 4 + 9 (civilian); CON-CHA set by the DM (a hard man; reads men; menace). Grunt: no role, no specialty yet. |
 
 ## Hidden notes
 
