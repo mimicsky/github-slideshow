@@ -2983,3 +2983,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **(The player: the bar ladder's first set is vs 5, an easy warm-up, then +2 a plate: 5, 7, 9, 11, 13... Codex updated.)** Tamsin's first set vs 5: player's d20 asked.
 - **~0631 Tamsin lies back, hands on the bar: 'How much are we starting at, Morcant?'** MORCANT (towering over the rack, grinning hard): 'Warm-up, boss. The bar and two little plates. Sixty, give or take.' (Each good set: Morcant adds a plate: ~+10 a time; DM's scale.) Player's d20 (vs 5) still asked.
 - **BAR LADDER, TAMSIN: set 1 (~60): 9 + 3 STR = 12 vs 5: MADE.** Morcant adds a plate (~70). Set 2 vs 7: player's d20 asked.
+- **TAMSIN set 2 (~70): 7 + 3 = 10 vs 7: MADE.** Morcant adds a plate (~80). Set 3 vs 9: player's d20 asked.
