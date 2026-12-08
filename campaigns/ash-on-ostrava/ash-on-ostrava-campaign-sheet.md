@@ -161,6 +161,8 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Tey | Pistol drill (his gunslinger focus) | DEX |
 | Ferro-Ashe | **Schematic work** (changed day 36) + **range work with his lasgun** (from day 44, Tamsin: he goes down on Gallowmere; 3 h and 3 h: DM's assumption) | INT + DEX |
 
+**Time in the Light (as of day 53; Season One set by the player, day 53, since it has no day count):** Tamsin, Kell, Varga, Dace ~130 days (the founders); Kell's six (Hollis, Brenner, Isk, Tavi, Morcant, Sallow) ~80 days; Corvane ~79 days (a penitent one day after Kell's six, on the same run to the Rest; DM default, the player may change it); Ferro and Teo 53 (day 1); Mira 53 aboard, 37 since 'But fine. Family.' (day 17); Nessa 53 aboard, 41 as a Light-bringer (day 13); Sorel and Tey 40 (trainees day 14), 20 as full Light-bringers (day 34); Ollin 26 (day 28); Joren and Dannel 31 (penitents day 23), 12 as Light Hands (day 42); Pim 6 (day 48); Dag 5 (day 49). Add a day to each per day played.
+
 **Roles (set by the player, session 9).** **Tags (set by the player, day 36): every tag is rank + this role** (e.g. Kell (Light-bringer sergeant, leader), Dace (Light-bringer, bodyguard), Mira (Light-pilot, fighter pilot)). Each member of the Light now also has a **bestiary role** (`wh40k_gear/bestiary/roles.md`), with its rules in bold, and **the Light counts as traitor elites** for the role side notes (professionals: e.g. a jumper takes only -1 airborne). Specialty bonuses stay as below.
 
 | Who | Role |
