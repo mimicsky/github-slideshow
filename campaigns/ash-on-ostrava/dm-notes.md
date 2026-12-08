@@ -18,7 +18,11 @@
 - The player is a collector: put interesting things in the world; invented gear is fine if it fits. In the field, carry what's plausible.
 - The player's d20s run hot (about 14.5 average in sessions 4-5). The dice stand; shot chains were the player's own answer.
 
-## Live now: Gallowmere, Kettle Ford (day 47, ~1830)
+## Live now: Gallowmere, day 53 night (the chapels)
+
+**The live entry is `## Day 53` (near the end of this file), its last lines** (Saddlehill and Mire Cross; the AUDIT line lists tonight's prisoners' Will, breaking points and traits; the boss meter floor 13%). (Updated day 53 ~2257 after the player's 'lock in'. The day-47 pointer below is history.)
+
+## Was live: Gallowmere, Kettle Ford (day 47, ~1830)
 
 **The live entry is `## Day 46 (hidden; never read out)` below, its last lines** (the Kettle Ford stealth op: H-hour
 1900, four cells, Tamsin and Nessa at house 3, Wil hidden in Corran's back room; the boss meter line). Read from
