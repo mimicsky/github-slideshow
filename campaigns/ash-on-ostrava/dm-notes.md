@@ -2988,3 +2988,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **TAMSIN set 4 (~90): 17 + 3 = 20 vs 11: MADE.** Morcant adds a plate (~100). Set 5 vs 13: player's d20 asked.
 - **TAMSIN set 5 (~100): 15 + 3 = 18 vs 13: MADE.** Morcant adds a plate (~110). Set 6 vs 15: player's d20 asked.
 - **TAMSIN set 6 (~110): 13 + 3 = 16 vs 15: MADE (just).** Morcant adds a plate (~120). Set 7 vs 17: player's d20 asked.
+- **TAMSIN set 7 (~120): 6 + 3 = 9 vs 17: FAILED** (the bar stalls an inch off his chest on the third rep; Morcant takes it and racks it). **TAMSIN's SCORE: set 6, ~110.** (Tally: six sets made = six successful STR rolls; hard training hours.) MORCANT: 'A hundred and ten, boss. That's a real number.' TAVI (pointing): 'VARGA NEXT. He said she'd die on it!' VARGA (flat): 'He did say that.' Stopped on Tamsin (who's next).
