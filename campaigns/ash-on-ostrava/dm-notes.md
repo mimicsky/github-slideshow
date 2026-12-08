@@ -2985,3 +2985,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **BAR LADDER, TAMSIN: set 1 (~60): 9 + 3 STR = 12 vs 5: MADE.** Morcant adds a plate (~70). Set 2 vs 7: player's d20 asked.
 - **TAMSIN set 2 (~70): 7 + 3 = 10 vs 7: MADE.** Morcant adds a plate (~80). Set 3 vs 9: player's d20 asked.
 - **TAMSIN set 3 (~80): 13 + 3 = 16 vs 9: MADE.** Morcant adds a plate (~90). Set 4 vs 11: player's d20 asked.
+- **TAMSIN set 4 (~90): 17 + 3 = 20 vs 11: MADE.** Morcant adds a plate (~100). Set 5 vs 13: player's d20 asked.
