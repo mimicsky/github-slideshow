@@ -998,6 +998,7 @@ and Down), cover (Cover), conditions (Roll checklist, line 9) and leveling (by X
 | Shock baton (Arbites) | → catalogue: melee.md, Shock baton (Arbites) | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | Toxin needle-blade | → catalogue: melee.md, Toxin needle-blade | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | Needle pistol (Nessa's, Kesh's pattern) | → catalogue: stub.md, Needle pistol (Kesh's pattern) | Ash on Ostrava, session 10 (DM default from Nessa's 'one dart, done'; the player may change it) |
+| Firing someone up (a pep talk or a jab, outside a fight) | **The player asked for it (day 54, the bar ladder).** Tamsin (or anyone) fires up an ally for one roll: **d20 + CHA bonus vs 12** (Persuasion for a pep talk, Intimidation for a jab; DM's hidden number, 12 by default). **Made: +1 on that ally's next roll**; a near miss (1-2 short): +0, no harm done. Once per roll per ally. In fights, orders (+2) do this job instead | Ash on Ostrava, day 54 (DM default; the player may change it) |
 | Genuinely undecided facts | When the DM hasn't decided something in advance (what an unlabelled lever does), it is rolled in the open, not chosen | Ash on Ostrava, session 2 |
 
 ---
