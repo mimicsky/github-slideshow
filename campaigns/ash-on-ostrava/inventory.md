@@ -183,7 +183,7 @@ update the Full kit row and this count in the same save.
 The Light's container, Container 2 and the hold, all together (what isn't carried by someone).
 
 - **Long guns:** **17 Cadian hellguns** (one to Sorel), ~2 lasguns (the stolen Kantrael went to Ferro-Ashe, two to the penitents, day 33), **1 Accatran lascarbine** (Kesh's
-  2nd), 3 pump shotguns, the combat-shotgun-and-axe boarding rig, a junk double shotgun and a sawn-off (day 25), 1 spare
+  2nd), 2 pump shotguns (one to Nessa, day 53), the combat-shotgun-and-axe boarding rig, a junk double shotgun and a sawn-off (day 25), 1 spare
   heavy belt stubber. **Spire pad loot (day 33, unloaded ~1127; Ollin to clean):** 2 ripper guns (the Ogryn's, Dirty, full drum; the ripper gunner's, Neglected, half a drum + 1 spare drum; the drums fit Doorknocker), 2 junk shotguns (1 Neglected, 1 Dirty), 1 pump combat shotgun (Dirty).
 - **Sidearms:** 3 bolt pistols + **21 bolt rounds**, 2 stub revolvers, 1 stub pistol, a stub automatic, Haddle's stub
   pistol, 1 autopistol, 1 compact autopistol (2 mags), the twin-barrel boarding pistol, the **ornate captain's laspistol**
