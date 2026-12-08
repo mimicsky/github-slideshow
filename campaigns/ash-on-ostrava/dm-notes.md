@@ -2796,3 +2796,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - **The word came from BROTHER ASKE of Kettle Ford** (the river's chapel nights), who brought the wheatsheaf pattern and the litany at harvest time. **'He's in your vault. I saw him this afternoon.'** (Aske taken day 47-48; true.)
   - He knows nothing above Aske ('the city', he was told; no names). Same tokens, same litany at the other two chapels.
   Stopped on Tamsin.
+- **~1807 Tamsin: 'I'll go look, and I'll hit the ground shooting, and if you're wrong. You die.'** WEND (true; no flinch): accepts ('then I'll live'); pleads for the flocks: the brothers carry the word, the flocks are farmers; Lisle's vigil has whole families, children too; Amsel's fen men will fight. Stopped on Tamsin.
