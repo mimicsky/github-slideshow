@@ -16,3 +16,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0937 Back at the mill: Ollin paid the Haywards and Holm. All seven farms are paid. Three hundred and eighty-one sacks are grinding; the first hundred go by barge to Velloc's depot by noon.
 - ~1040 Home to Fourteen. Calloway's fever has come back worse; Sallow meets the Valk to ask Tamsin's call.
 - ~1040-1230 Home: Calloway's leg worse (antitoxin, not taken yet; the evening bell decides). Ferro's plasma pistol named Rite Maker. Dannel will be a Light Trainee at the Rest. Vosk shoots Last Word (two of three, twice). Hollis gets a strike team of five to pick. A cooking lesson. Range work till lunch.
+- ~1235-1339 Stew run to the Row with Mira: the starter rose and forty-one Row folk came back to work unasked. A deep talk with Dag ('Doors'; 'A name. My own.'). His weapon, one day, will be called Pride.
