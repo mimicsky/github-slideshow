@@ -199,6 +199,10 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 - **Name clashes** (the player, day 51): only fix a new name that clashes with a **major** NPC (the Light, recurring people). Minor NPCs sharing a near-name is fine; don't stop play to rename them.
 - **Trait watch (DM, `dm-notes.md`):** for the Light and other important characters, note play that could earn, lose or turn a trait (codex house rule 9: important characters' traits can change over time, at the DM's call). When a pattern holds over a few scenes, make the change and tell the player in a line.
 
+## Start of every in-game day
+
+- **Kell's morning rundown (Tamsin's standing order, day 54 ~0032):** every morning (the sixth bell, or when Tamsin wakes), **Lieutenant Kell reports to Tamsin in person**, in the scene, in his own voice: **the Light one by one** (how each is doing in plain words: what they're strong at and what they're lacking, from the stats table and the last tally; who needs what: kit, rest, a word; where each is right now), then **round the ship:** the builds and schematics (the Build order line), **Sallow's medicae** (the sick and hurt, and how each is healing), and **everyone aboard** (the prisoners and where they're held, the vault, the cells, guests). Built from the sheet, the DM notes and the last tally, only what Kell would know (THE BIG TWO). **No game terms in his mouth (THE BIG ONE):** 'his shooting's coming on', not levels or numbers; the numbers stay in the DM's math lines if the player asks.
+
 ## End of every in-game day
 
 1. Show the **tally sheet** (Tamsin's stats before and after, then the Light's). **Anyone whose STR crosses 50: flag 'STR 50+: Strength behind the blow' on their sheet row** (codex Part 8, Armour; the paper trail).
