@@ -17,3 +17,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1040 Home to Fourteen. Calloway's fever has come back worse; Sallow meets the Valk to ask Tamsin's call.
 - ~1040-1230 Home: Calloway's leg worse (antitoxin, not taken yet; the evening bell decides). Ferro's plasma pistol named Rite Maker. Dannel will be a Light Trainee at the Rest. Vosk shoots Last Word (two of three, twice). Hollis gets a strike team of five to pick. A cooking lesson. Range work till lunch.
 - ~1235-1339 Stew run to the Row with Mira: the starter rose and forty-one Row folk came back to work unasked. A deep talk with Dag ('Doors'; 'A name. My own.'). His weapon, one day, will be called Pride.
+- ~1600-1804 Wend preached in the vault and was moved to the gatehouse. Tamsin gives his word that Wend lives as the Ordo's prisoner. Wend names two more chapels: Brother Lisle at Saddlehill and Brother Amsel at Mire Cross. The word came from Brother Aske.
