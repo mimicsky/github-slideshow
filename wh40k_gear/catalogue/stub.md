@@ -63,7 +63,7 @@ port**, which is its weak point.
   the slide seizes and the grip scalds (the shooter drops a step, the pistol is out of the fight). Heat clears
   after cooling or when the fight ends.
 - **One ejection port:** any shot die of **1-2** is a **jam** instead of the shot (a beat to clear).
-- A magazine lasts about two and a half full strings; a fresh one takes half a beat.
+- **40 rounds in the magazine; every shot uses one** (two full strings of 16 = 32, then 8 left); a magazine swap mid-fight is **the beat's main thing** (codex, Pack sizes, day 48). **Count the rounds** (codex Gear rules, Pack sizes).
 
 ## Machine pistol, 'Solid Hornet' pattern
 
@@ -97,7 +97,7 @@ magazine**, a **select-fire switch**, a front grip and a **folding stock**. Stub
 - **Semi:** single aimed shots, **no recoil**, and **+1 with the stock out**.
 - **Folding stock:** folded, it fits a holster and draws like a pistol (-1 quick-draw); out, it shoulders
   like a carbine.
-- A magazine lasts about **three full strings**; a fresh one takes half a beat.
+- **30 rounds in the magazine; every round fired comes off it:** a full-auto shot 1, **a burst 2**, a semi shot 1 (three full-auto strings of 8 = 24, then 6 left); a magazine swap mid-fight is **the beat's main thing** (codex, Pack sizes, day 48). **Count the rounds** (codex Gear rules, Pack sizes).
 
 ## Stamped submachine gun, 'Munitorum Mk I' pattern
 
@@ -114,7 +114,7 @@ your hands, and it does, on purpose.
   shoulders fine.
 - **Threaded muzzle:** takes any muzzle attachment (a silencer, a flash hider).
 - **Simple:** strips and cleans in **~15 minutes**; anyone can fix it, and **two broken ones make one working
-  one.** A magazine lasts about three full strings; a fresh one takes half a beat.
+  one.** **30 rounds in the magazine; every shot uses one** (three full strings of 8 = 24, then 6 left); a magazine swap mid-fight is **the beat's main thing** (codex, Pack sizes, day 48). **Count the rounds.**
 
 ## Silenced submachine gun, 'Ironside Whisper' pattern
 
