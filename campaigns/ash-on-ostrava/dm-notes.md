@@ -3023,3 +3023,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **TAMSIN ladder 2, set 2 (~70): 11 + 3 = 14 vs 7: MADE.** Dace adds a plate (~80). Set 3 vs 9: player's d20 asked.
 - **TAMSIN ladder 2, set 3 (~80): 10 + 3 = 13 vs 9: MADE.** Dace adds a plate (~90). Set 4 vs 11: player's d20 asked.
 - **TAMSIN ladder 2, set 4 (~90): 13 + 3 = 16 vs 11: MADE.** Dace adds a plate (~100). Set 5 vs 13: player's d20 asked.
+- **TAMSIN ladder 2, set 5 (~100): 14 + 3 = 17 vs 13: MADE.** Dace adds a plate (~110). Set 6 vs 15 (ties his best if made): player's d20 asked.
