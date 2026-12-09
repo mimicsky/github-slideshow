@@ -3021,3 +3021,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~0701 Tamsin: 'Three dead. My turn again.'** (THE MAT OWED: NESSA, VARGA, MORCANT.) The corner: a groan and a cheer at once. **TAMSIN's second ladder** (DM's reading: a fresh ladder from ~60 vs 5, like everyone; no tired penalty yet: the hourly d20 at ~0730). MORCANT (arms done) hands the spot to DACE. Set 1 vs 5: player's d20 asked.
 - **TAMSIN ladder 2, set 1 (~60): 4 + 3 = 7 vs 5: MADE.** Dace adds a plate (~70). Set 2 vs 7: player's d20 asked.
 - **TAMSIN ladder 2, set 2 (~70): 11 + 3 = 14 vs 7: MADE.** Dace adds a plate (~80). Set 3 vs 9: player's d20 asked.
+- **TAMSIN ladder 2, set 3 (~80): 10 + 3 = 13 vs 9: MADE.** Dace adds a plate (~90). Set 4 vs 11: player's d20 asked.
