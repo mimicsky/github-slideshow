@@ -52677,10 +52677,10 @@ Corvane pulled the dressing back. There was a hole the size of a thumb under his
 ribs, where the slug had gone in under the edge of his chest plate at Kettle Ford, and
 Sallow's stitches were neat across it. The bruise ran from his armpit to his hip, black
 and purple and going yellow at the edges. It was clean, and there was no heat in it. He
-was only grazed now; Sallow reckoned he would be fit by tonight. He held up the slug,
+was healing well; Sallow reckoned he would be fit by tonight. He held up the slug,
 flattened, which Sallow had dug out of him with pliers. He had kept it.
 
-"By the time you're back, maybe. Wound don't look too bad. Gonna keep a stub round? I'll
+"By the time you're back, maybe. Wound don't look too bad. Gonna keep that slug? I'll
 call that the out-of-position mistake bullet."
 
 He tapped it.
