@@ -77,7 +77,9 @@ Icon weapons (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, I
   fills every attachment slot it can take, always has a finish, and the DM gives it a name and a story (** ICON line).
 Finish (the player, day 52; codex Gear rules, Finish): every gun or blade he carries, 25% on a d100 (an Icon always): a
   d10 for the type (++ FINISH line, with the weapons): a free extra slot, never an attachment slot; story only.
-  Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, traits
+  Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, food, traits
+Food on a body (the player, day 54; DND_CODEX Part 8, Loot, Food on a body; carry.py): one d6 a person for small portions;
+  a cultist's food is UNTESTED (the DM rolls the taint hidden at looting, by how deep he is).
   (finishes print with the weapons; roll_ally.py prints the traits last).
 Special teams (player-set): before the fight, 2d20 added; 31-40 means the group is
 a named special team of this type (factions.py; bestiary/): +5 STR and DEX levels, +1 on other rolls,
@@ -385,5 +387,6 @@ for n in range(count):
     if fin:
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
     # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
-    for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head):
+    for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head, league=mk,
+                         who=head + (" blessed" if blessed else "")):  # + the FOOD line (day 54)
         print(cl)

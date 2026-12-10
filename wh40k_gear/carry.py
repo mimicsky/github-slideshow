@@ -5,13 +5,15 @@ ammo, fitting); this file is that section in code, and the two must match. roll_
 person after his weapons, armour, extra and attachments; roll_ally.py prints the traits after it. Roll order (the
 player): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then the random item, then the
 fit, then traits (an Icon and finishes print with the weapons, before these: codex Gear rules, Icon weapons and Finish).
-It prints four lines:
+It prints five lines:
   ++ CARRY  how many pieces (d4, -1 poor, +1 rich or wealthy) and the d20 for each; the automatic ones (a heavy
             harness for a heavy gun, a shield strap for a shield) and any carry gear his kit names (a sling, a
             bandolier, a bag: a satchel, a chest rig)
   ++ AMMO   d4 spare mags, cells or packs for every gun, each one a mini (shotgun shells: 30 to a mini)
   ++ RANDOM ITEM  one d10 for the TYPE of one odd thing he has (the DM picks the item); it fits as 1 mini
   ++ FIT    where everything rides, and what's DROPPED because it doesn't fit
+  ++ FOOD   one d6 for small portions of food (-1 poor, +1 rich or wealthy: 3 or less none, 4-5 one, 6+ two); a
+            cultist's food is UNTESTED: the DM rolls its taint hidden at looting (codex Part 8, Loot, Food on a body)
 Quick test: python3 carry.py "kit text" [WEALTH]
 """
 import random, re
@@ -47,6 +49,10 @@ RANDOM_ITEM = {1: "JUNK", 2: "KEEPSAKE", 3: "SPARE MAGS (extra for his gun)", 4:
                5: "EXTRA MONEY (the amount fits his wealth)", 6: "VALUABLE", 7: "HEIRLOOM (something old with a name or a story on it)",
                8: "CONSUMABLE", 9: "TRINKET OR TOOL",
                10: "STORY INFO (only from threads already in play: never a new twist; the twist budget rules, codex Part 8, 5)"}
+# Food on a body (the player, Ash on Ostrava day 54): one d6 a person after the fit, -1 poor, +1 rich or wealthy: 3 or less
+# none, 4-5 one portion, 6+ two. A portion is one meal for one person, tiny (a pocket: no fit). A cultist's food is
+# UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
+BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
 ONE_EACH = {"Belt", "Rig", "Shoulder rig"}  # one to a body: a second is rolled again (DM default, day 52)
 PACKS = {"Backpack", "Big backpack"}         # one pack on the back, either kind
 RANK = {"M": 0, "S": 1, "P": 2, "H": 3}
@@ -422,7 +428,24 @@ def group(items):
     return ", ".join(out)
 
 
-def roll(kit, gear, level, two_man=False):
+def food_line(level, league=None, who=""):
+    """The FOOD line (day 54): small portions on a body, and whether they need testing."""
+    d6 = random.randint(1, 6)
+    mod = -1 if level == "poor" else 1 if level in ("rich", "wealthy") else 0
+    t = d6 + mod
+    n = 0 if t <= 3 else 1 if t <= 5 else 2
+    sign = f" {'+' if mod > 0 else '-'} {abs(mod)} = {t}" if mod else ""
+    line = f"   ++ FOOD (d6 {d6}{sign}): " + ("none" if n == 0 else "ONE PORTION" if n == 1 else "TWO PORTIONS")
+    if n:
+        line += " (a meal each; tiny, a pocket; the DM picks what: a ration bar, a heel of bread, a tin, dried meat or fish)"
+        if league == "cultist":
+            band = ("a BELIEVER: tainted on 1-4" if BELIEVER.search(who.lower()) else "rank and file: tainted on 1-3")
+            line += (f" | CULT FOOD, UNTESTED: the DM rolls the taint d6 HIDDEN at looting ({band}; "
+                     f"if he's really a dupe, not a believer: a 1 only; the DM's call)")
+    return line
+
+
+def roll(kit, gear, level, two_man=False, league=None, who=""):
     """The carry lines for one person. kit: his weapon text; gear: his extra, found, epic and other carried things."""
     weapons, kit_items, named = parse([kit] + [g for g in gear if g])
     # carry gear: how many, which
@@ -500,7 +523,7 @@ def roll(kit, gear, level, two_man=False):
     fit_line += f" | DROPPED (doesn't fit): {group(dropped)}" if dropped else " | everything fits"
     if any(d is extra_item for d in dropped):
         fit_line += " (the random item stays if it's tiny)"
-    return [head, ammo_line, item_line, fit_line]
+    return [head, ammo_line, item_line, fit_line, food_line(level, league, who)]
 
 
 if __name__ == "__main__":

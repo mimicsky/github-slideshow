@@ -31,7 +31,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | **Part 8:** The reskin, Armour, Weapons (incl. named and rebuilt weapons) | **Always** |
 | **Part 8, Gear rules:** "Swapping, recoil and attachment slots" (with Handling) and "Pack sizes" | **Always** |
 | Part 6, house rule 7: stat levels, training reps, the training manual, coaching, books | At the daily tally; training, coaching or a book comes up |
-| Part 6, Food | Food is in doubt (a mission, a siege, a bad jump); a cook |
+| Part 6, Food | Food is in doubt (a mission, a siege, a bad jump); a cook; food found on bodies or in places (Part 8, Loot, Food on a body; cult food is untested) |
 | Part 6, house rule 8: Will | An interrogation or a recruiting attempt |
 | Part 6, house rule 9: Traits | Rolling anyone new (enemies, NPCs, recruits); any roll a trait touches |
 | Part 6, Rulings made at the table | A situation those rulings cover (looting, white armour, undecided facts) |
@@ -607,7 +607,7 @@ when it's in doubt (missions, sieges, long hunts, bad jumps), not every meal.
 | **Starving** | 3+ days with almost nothing | **-2 on everything**; no natural healing |
 
 A staffed **cook** crew post makes the ship's meals count as **Well fed** (on top of its +2 to
-healing aboard).
+healing aboard). **Food found on bodies and in places, and testing cult food:** Part 8, Loot, Food on a body (day 54).
 
 ---
 
@@ -1369,6 +1369,37 @@ their purse by how they live. Valuables (gems, gold, rings) come on top.
 | Comfortable: sergeant, mate, merchant's man, pirate officer, gang boss | d6 x 50 (50-300) |
 | Rich: captain, broker, minor noble, cult leader | d6 x 500 (500-3,000; 5-30 TV) |
 | Very rich: rogue trader, noble house, a broker like Thask (strongbox or vault, not purse) | d10 x 2,000 (2,000-20,000) |
+
+**Food on a body (set by the player, Ash on Ostrava day 54).** Everyone rolled carries a little food, or none: **one d6 a
+person, -1 poor, +1 rich or wealthy: 3 or less none; 4-5 one portion; 6+ two** (the roller's ++ FOOD line: `carry.py`). A
+**portion** is one meal for one person (a ration bar, a heel of bread, a tin, dried meat or fish: the DM picks it to fit
+the person). It's tiny: a pocket, no space in the fit. **Two portions in a day keep someone Fed** in the field (Part 6,
+Food). **A place's food** (a kitchen, a larder, a camp's stores) is a place-loot item like any other: **a food stash, d6 x 5
+portions**.
+
+**Cult food is untested (the player: 'some of them are not really cultists and some are').** Food off a cultist, or out of
+a cult's place, **isn't safe till someone tests it.** At looting **the DM rolls a d6, hidden, for each person's food** (or
+each stash), by how deep they were in it; on the band it's **tainted**, otherwise it's clean:
+
+| Who it came off | Tainted on |
+| --- | --- |
+| **A believer:** blessed, zealots, leaders, commanders, icon bearers, psykers; anyone play has shown believes | **1-4** |
+| **Rank and file:** an ordinary cultist | **1-3** |
+| **A dupe:** pulled in but not a believer (a chapel flock, a farmhand at the 'chapel nights'); the DM's call from what play has shown | **1** |
+| Everyone else (commoners, raiders, pirates, traitors) | clean, unless the story says otherwise |
+
+- **The roller only knows the role,** so it prints the believer or rank-and-file band; **the DM moves anyone play has shown
+  to be a dupe down to a 1.** The result goes in `dm-notes.md`, never to the player.
+- **Testing:** a few minutes for one person's food (or one stash, if it all came from one pot). **Sallow: d20 + WIS + 2
+  (her specialty: wounds and sickness); Ferro: d20 + INT, with his tools; a Magos Biologis knows at once.** Against a
+  hidden number (**13**; it's an ability check, so the near-miss rule applies):
+  - **Hit:** they know whether it's clean or tainted, and with what.
+  - **Miss by 1-2:** they know whether it's tainted, not with what.
+  - **Miss by 3+:** they can't tell; it stays untested (someone else can try).
+- **Eating tainted food:** a **CON save, d20 + CON bonus, against 15** (Iron gut +1; a purity seal or plague-ward filter
+  doesn't help: it's in the gut, not the air). **Fail: the cult's taint takes hold** (the DM sets it by the cult: on
+  Gallowmere, the garden's seed). **Pass:** a bad gut for an hour, nothing more. Either way the portion still counts as a
+  meal.
 
 **Special teams and the bestiary (set by the player, session 8).** Before a fight,
 2d20 added: 31-40 makes the group a named special team of its league (+5 STR and DEX levels, +1 on other
