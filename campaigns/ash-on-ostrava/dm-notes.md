@@ -376,7 +376,7 @@ Torvane's Mart mission.)
 | [Ustrennos](#ustrennos) | Back at Ustrennos: Merrick, Pask, Brannick, Lusk, ring four |
 | [The Spindle after the trade](#the-spindle-after-the-trade) | Going back to the Spindle; Brask; Orne's gold |
 | [TALLY's home: the Weir](#tallys-home-the-weir) | Gallowmere's outer belt; Orne's people |
-| [The Bone Wardens](#the-bone-wardens) | The boltgun, the Chapter, a dead sun, Velk |
+| [The Storm Wardens](#the-storm-wardens) | The boltgun, the Chapter, a dead sun, Velk |
 | [Vhal Korrin compound 8](#vhal-korrin-compound-8) | The Vhal Korrin mission |
 | [Ferro-Ashe's heresy](#ferro-ashes-heresy) | Ferro's workshop, the sealed case, the Mechanicus |
 | [Varsaine](#varsaine) | Varsaine appears |
@@ -449,9 +449,11 @@ Rolled at the end of session 9 for the Spindle survivors (all +3 for Orne's kill
 
 A hidden anchorage in Gallowmere's outer belt, a dead ore-processing platform. Orne's people go there after a bad night. Fenn knows; Sly and Harrack don't.
 
-### The Bone Wardens
+### The Storm Wardens
 
-They lost a strike cruiser in this sector about 18 months ago, "out past a dead sun", and the wreck was never found; whoever armed TALLY found it (may tie to Velk: a dead sun, the seed went there 18 months ago). Returning their dead brother's boltgun through Kesh earns the Light a Chapter's remembrance: one day, one favour. **Their reply came (rolled day 36, d6 6), carried by Aldwyn: a bone-white token, a carved chevron on a cord, and three words: 'Returned is remembered.' Shown to any Bone Warden, it buys Tamsin a hearing and one favour, once.** (What favour, and when the Wardens come: not set.)
+**Renamed by the player, day 54 (OOC): the Chapter was the invented 'Bone Wardens'; it is now the real Storm Wardens, rewritten clean everywhere.** Lore (fan wikis, Lexicanum's colours): homeworld Sacris (feudal highland clans), Calixis Sector; blue armour with silver pauldrons and trim; Sacris claymores; the Tempest Blades are the First Company's claymore elite; they watch the Halo Stars border and the warp storms. **Their mark in this campaign: a silver claymore on storm-blue** (the DM's; their official shoulder icon wasn't confirmed). Far from Calixis here, on the Chapter's business.
+
+They lost a strike cruiser in this sector about 18 months ago, "out past a dead sun", and the wreck was never found; whoever armed TALLY found it (may tie to Velk: a dead sun, the seed went there 18 months ago). Returning their dead brother's boltgun through Kesh earns the Light a Chapter's remembrance: one day, one favour. **Their reply came (rolled day 36, d6 6), carried by Aldwyn: a polished silver token, a claymore cut in it, set in storm-blue enamel, on a black cord, and three words: 'Returned is remembered.' Shown to any Storm Warden, it buys Tamsin a hearing and one favour, once.** (What favour, and when the Wardens come: not set.)
 
 ### Vhal Korrin compound 8
 
@@ -3102,4 +3104,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 - **~1355 Tamsin to IVRA: 'I asked Aldwyn this, but I never got to meet you last time: what's the coolest thing you've fought? And your closest time to death?'** (Looked up: at the Mart, day 36, he asked Aldwyn 'what have you been up to'.) IVRA (set now, her own past; within the lore; no new plot): **the coolest:** 'A Defiler. A daemon engine, in the forge-shrines under Hadrian's Gate. Twice the height of your ship's ramp, and it walked.' Flat: 'I climbed it and burned the crew out through the vents.' **The closest:** 'A heretic marksman on a hive spire. A round through the gap at my gorget.' A finger at the old scar under her jaw: 'Aldwyn dragged me back behind a pillar by the cape. Held it shut with her hand till the medic came.' A beat: 'That's why I laugh at her cards.' Stopped on Tamsin.
 - **~1357 Tamsin: 'I feel that. Respect is earned on the field. Not on a mat, not in a range. In the mud.'** IVRA (a slow nod; true to her; she saw the Light at the Mart, day 36): 'In the mud.' A glance toward the Light's ranks by the ramp: 'Aldwyn says your people earned theirs at the Mart.' Flat: 'I'll make up my own mind when I see it.' Stopped on Tamsin.
 - **~1358 Tamsin: 'Some more than others. My ranks aren't due from time, only when they stand out and show me they deserve it. That's why you can be wise and still be a recruit.' 'Next time, we'll be coming to save you. And then you'll see.'** IVRA (deadpan, the twitch back at her mouth): 'Sisters don't need saving, Interrogator.' A beat: 'But if you come, bring something that isn't las.' Stopped on Tamsin.
-- **~1359 Tamsin: 'Ever seen a Marine?'** IVRA (true: she was at the Rest when the Bone Warden brought Tamsin's token, ~day 25, by Aldwyn's account at the Mart): 'One, close. At the Rest. The Bone Warden who brought your token.' A glance across the yard at MORCANT's empty place in the ranks: 'A head taller than your big one, and twice as wide. He stood in Kesh's hall the whole time. Never sat.' Flat: 'Said eleven words. I counted.' Before that, 'twice, far off, on a battlefield'. Stopped on Tamsin.
+- **~1359 Tamsin: 'Ever seen a Marine?'** IVRA (true: she was at the Rest when the Storm Warden brought Tamsin's token, ~day 25, by Aldwyn's account at the Mart): 'One, close. At the Rest. The Storm Warden who brought your token.' A glance across the yard at MORCANT's empty place in the ranks: 'A head taller than your big one, and twice as wide. He stood in Kesh's hall the whole time. Never sat.' Flat: 'Said eleven words. I counted.' Before that, 'twice, far off, on a battlefield'. Stopped on Tamsin.

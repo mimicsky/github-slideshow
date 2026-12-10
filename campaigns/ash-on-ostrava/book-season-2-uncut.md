@@ -9264,9 +9264,9 @@ at her belt.
 
 "You did."
 
-She held it out on her armoured palm: a small token of polished bone-white, no bigger than
-a medal, on a plain black cord. A chevron was carved into its face, black on bone, the
-same mark that had been half scraped off that boltgun's stock. On the back, cut small and
+She held it out on her armoured palm: a small token of polished silver, no bigger than
+a medal, on a plain black cord. A claymore was cut into its face, set in storm-blue enamel,
+the same mark that had been half scraped off that boltgun's stock. On the back, cut small and
 deep, were three words.
 
 *Returned is remembered.*
@@ -9277,7 +9277,7 @@ left."
 
 Her voice stayed dry, but she was watching him closely.
 
-"Show that to any Bone Warden, anywhere, and you'll be heard. A Chapter remembers who
+"Show that to any Storm Warden, anywhere, and you'll be heard. A Chapter remembers who
 brings its dead home. Keep it close."
 
 She let him take it.

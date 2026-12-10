@@ -4990,8 +4990,8 @@ docket.
 > *Receive: W.*
 > *Low Quay, berth 31.*
 
-On the stock of the Astartes boltgun, almost scraped away, was a mark: a black chevron
-on a bone-white field. Someone had tried hard to get it off and had not quite managed.
+On the stock of the Astartes boltgun, almost scraped away, was a mark: a silver claymore
+on a storm-blue field. Someone had tried hard to get it off and had not quite managed.
 
 And of the six spoof-tags, five were blank. The sixth had letters scratched into its
 casing with a knife point. *TALLY - ORNE.*
@@ -7280,11 +7280,11 @@ She listened to each in turn.
 And: "Send the vox-caster and the tag, both. The Inquisitor's cryptographers will
 break what your vox-man couldn't."
 
-When he described the black chevron on bone-white, her eyes narrowed.
+When he described the silver claymore on storm-blue, her eyes narrowed.
 
-"The Bone Wardens. A small Chapter. Astartes." She said it carefully. "They lost a
+"The Storm Wardens. A Chapter out of Calixis. Astartes." She said it carefully. "They lost a
 strike cruiser in this sector eighteen months ago. Out past a dead sun. No wreck was
-ever found." A pause. "If TALLY are carrying a Bone Warden's boltgun, someone found
+ever found." A pause. "If TALLY are carrying a Storm Warden's boltgun, someone found
 that wreck. And a Chapter wants its dead's weapons back, Interrogator. Remember that
 if you keep it."
 
@@ -7296,12 +7296,12 @@ requisition. What exactly do you want, Interrogator? Say it plainly. I'll carry 
 
 She shook her head slightly. "It's yours. You took it off the men who carried it. I
 won't take it from you." She weighed it. "But understand what it is. Given to the
-Inquisitor, it goes home to the Bone Wardens with her name on it, and a Chapter
+Inquisitor, it goes home to the Storm Wardens with her name on it, and a Chapter
 remembers who returns its dead. Kept, it's the finest gun on your ship, and one day
-someone in bone-white plate may come asking where you got it. Your choice,
+someone in blue and silver plate may come asking where you got it. Your choice,
 Interrogator."
 
-"Give it to Kesh. Send it home to the Bone Wardens."
+"Give it to Kesh. Send it home to the Storm Wardens."
 
 Aldwyn inclined her head, and for the first time there was something like approval in
 it. "Good. A Chapter remembers."
@@ -7333,7 +7333,7 @@ arranging the march of eleven prisoners. Out on the berth Kell let out a long br
 "*Not much trouble.*" He shook his head. "From her, brother, that's practically a
 medal."
 
-He peeled off toward the container to fetch the Bone Warden boltgun.
+He peeled off toward the container to fetch the Storm Warden boltgun.
 
 ---
 
@@ -7428,7 +7428,7 @@ Nothing for the revolver.
 "Come back tomorrow. The bin changes."
 
 He walked back along ring two to berth 2-9. The hold was busy. Kell was wrapping the
-Bone Warden boltgun in oilcloth on top of the *FOR KESH* box, ready for Aldwyn's
+Storm Warden boltgun in oilcloth on top of the *FOR KESH* box, ready for Aldwyn's
 people, and Hollis was cleaning his drum launcher on a crate. Through the open hold
 door Merrick's troopers could be seen on the berth apron, starting to march a line of
 cuffed prisoners toward the courier at 2-10.
@@ -7534,14 +7534,14 @@ it was quarter to eleven.
 
 Tamsin went over it in his head, and not all of it had gone across. The vials and
 Thask's letter, the round, the *FOR KESH* box and all eleven prisoners were with
-Aldwyn. But the Bone Warden boltgun still lay on the box in its oilcloth where Kell
+Aldwyn. But the Storm Warden boltgun still lay on the box in its oilcloth where Kell
 had left it when he got pulled into fitting his carapace. Brenner still had the pirate
 vox-caster and the ORNE spoof-tag. Joss's sealed bottle of rot-gas was still locked
 away in the hold, marked for Kesh. And Merrick still held the evidence tins from
 Orsk's cell, the poisoned flask and the film, which she had sealed "for your
 Inquisitor."
 
-He took the oilcloth bundle off the box himself. The Bone Warden boltgun was so heavy
+He took the oilcloth bundle off the box himself. The Storm Warden boltgun was so heavy
 he had to sling it across his back like a second rifle. Brenner handed over the
 vox-caster with the spoof-tag already taped to its side, and said nothing. From the
 hold lock-up Tamsin took Joss's rot bottle, still wrapped in two rags inside a sealed
@@ -7552,7 +7552,7 @@ without a word, and signed his slate.
 At twenty to twelve Sister Ivra met him at the foot of the courier's ramp and took the
 things off him one at a time, checking each against a list on her slate. Aldwyn came
 down the ramp last of all. She took the boltgun herself, in both hands, and looked at
-the half-scraped chevron for a long moment before she passed it up into the courier.
+the half-scraped claymore for a long moment before she passed it up into the courier.
 
 "That's everything, Interrogator?"
 
@@ -36929,15 +36929,15 @@ Also, what have you been up to?"
 
 "You did."
 
-She held it out on her armoured palm: a small token of polished bone-white on a plain
-black cord. A chevron was carved into its face, black on bone, the same mark that had been
-half scraped off that boltgun's stock. On the back, cut small and deep, were three words.
+She held it out on her armoured palm: a small token of polished silver on a plain
+black cord. A claymore was cut into its face, set in storm-blue enamel, the same mark that
+had been half scraped off that boltgun's stock. On the back, cut small and deep, were three words.
 
 *Returned is remembered.*
 
 "It came to the Rest eleven days ago, by their own courier. A Space Marine, Interrogator.
 He stood in the Inquisitor's hall for exactly as long as it took to hand that over, and he
-left. Show that to any Bone Warden, anywhere, and you'll be heard. A Chapter remembers who
+left. Show that to any Storm Warden, anywhere, and you'll be heard. A Chapter remembers who
 brings its dead home. Keep it close."
 
 At *what have you been up to* her face did something that was almost amused. "Carrying the
