@@ -1658,7 +1658,7 @@ days** (stock holds for two days, then rolls fresh).
 
 ### Food at markets (set by the player, Ash on Ostrava day 54)
 
-The list (about 120 foods: fruit, vegetables, vat-grown, grain and bread, meat and fish, dairy and eggs, cheese, nuts and
+The list (about 167 foods: fruit, vegetables, vat-grown, grain and bread, meat, poultry and fowl, fish and seafood, dairy and eggs, cheese, nuts and
 seeds, herbs and spices, drinks, and prepared goods) is [`wh40k_gear/catalogue/food.md`](wh40k_gear/catalogue/food.md),
 made from [`wh40k_gear/food.py`](wh40k_gear/food.py), which rolls everything below.
 

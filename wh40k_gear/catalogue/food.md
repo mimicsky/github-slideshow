@@ -95,23 +95,70 @@ after.
 | Black bread | Common | 1 | cold, temperate |  |
 | White loaf | Uncommon | 2 | temperate |  |
 
-## Meat and fish
+## Meat
 
 | Food | Rarity | Price | Grows in | Effect |
 | --- | --- | --- | --- | --- |
 | Grox meat | Common | 2 | cold, temperate, warm |  |
-| Chicken | Common | 2 | cold, temperate, warm |  |
+| Grox offal | Common | 1 | cold, temperate, warm |  |
+| Grox steak | Uncommon | 4 | cold, temperate, warm |  |
+| Grox tongue (a delicacy) | Rare | 10 | cold, temperate, warm |  |
 | Pork | Common | 2 | temperate, warm |  |
-| Mutton | Common | 2 | cold, temperate |  |
-| Sausages | Common | 2 | cold, temperate |  |
-| River fish | Common | 1.5 | cold, temperate |  |
-| Eels | Common | 1 | temperate |  |
-| Beef | Uncommon | 4 | temperate |  |
-| Game (venison, boar) | Uncommon | 4 | cold, temperate |  |
+| Salt pork | Common | 1.5 | cold, temperate, warm |  |
 | Bacon | Uncommon | 3 | cold, temperate |  |
-| Sea fish | Uncommon | 2 | cold, temperate, warm |  |
 | Smoked ham hock | Uncommon | 6 | cold, temperate |  |
-| Shellfish | Rare | 8 | temperate, warm |  |
+| Sausages | Common | 2 | cold, temperate |  |
+| Black pudding | Common | 1 | cold, temperate |  |
+| Liver | Common | 1 | cold, temperate, warm |  |
+| Mutton | Common | 2 | cold, temperate |  |
+| Lamb | Uncommon | 3 | cold, temperate |  |
+| Goat | Common | 2 | cold, temperate, warm |  |
+| Beef | Uncommon | 4 | temperate |  |
+| Veal | Uncommon | 5 | temperate |  |
+| Rabbit | Common | 1.5 | cold, temperate |  |
+| Game (venison, boar) | Uncommon | 4 | cold, temperate |  |
+| Ambull haunch (a burrowing desert beast; tough and gamey) | Rare | 20 | warm |  |
+| Hive rats | Common | 0.5 | vat |  |
+| Synth-meat slab (vat-grown protein) | Common | 1 | vat |  |
+
+## Poultry and fowl
+
+| Food | Rarity | Price | Grows in | Effect |
+| --- | --- | --- | --- | --- |
+| Chicken | Common | 2 | cold, temperate, warm |  |
+| Pigeon | Common | 1 | cold, temperate, warm |  |
+| Duck | Common | 2 | cold, temperate, warm |  |
+| Goose | Uncommon | 3 | cold, temperate |  |
+| Turkey | Uncommon | 4 | temperate |  |
+| Pheasant | Uncommon | 4 | cold, temperate |  |
+| Quail | Uncommon | 3 | temperate, warm |  |
+
+## Fish and seafood
+
+| Food | Rarity | Price | Grows in | Effect |
+| --- | --- | --- | --- | --- |
+| River fish | Common | 1.5 | cold, temperate |  |
+| Carp | Common | 1.5 | temperate, warm |  |
+| Eels | Common | 1 | temperate |  |
+| Herring | Common | 1 | cold, temperate |  |
+| Cod | Common | 2 | cold, temperate |  |
+| Mackerel | Common | 1.5 | temperate, warm |  |
+| Mussels | Common | 1.5 | cold, temperate |  |
+| Clams | Common | 1.5 | temperate, warm |  |
+| Sea fish (a mixed catch) | Uncommon | 2 | cold, temperate, warm |  |
+| Trout | Uncommon | 3 | cold, temperate |  |
+| Pike | Uncommon | 2 | cold, temperate |  |
+| Salmon | Uncommon | 5 | cold |  |
+| Ice-fish (pale, from under frozen seas) | Uncommon | 4 | cold |  |
+| Shrimp | Uncommon | 3 | temperate, warm |  |
+| Prawns | Uncommon | 4 | warm |  |
+| Squid | Uncommon | 3 | temperate, warm |  |
+| Octopus | Uncommon | 4 | warm |  |
+| Crab | Uncommon | 4 | cold, temperate, warm |  |
+| Oysters | Rare | 10 | temperate |  |
+| Lobster | Rare | 15 | cold, temperate |  |
+| Sump shrimp (hive-pool grown) | Common | 0.5 | vat |  |
+| Void-krill paste (station vats) | Common | 1 | vat |  |
 
 ## Dairy and eggs
 

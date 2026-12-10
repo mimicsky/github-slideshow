@@ -5,6 +5,7 @@ catalogue page is catalogue/food.md (made from this file: `python3 food.py md > 
 
   python3 food.py world NAME TYPE CLIMATE [FORCED ...]   roll what a world grows, ONCE, the first time the Light shop
                                                          there; saved to the campaign's food-worlds.json
+  python3 food.py extend NAME                            new foods added to the list since: roll just those
   python3 food.py market NAME [SIZE]                     roll a market's food stock on that world (SIZE: small,
                                                          medium, large, huge; default medium)
   python3 food.py list                                   the whole list
@@ -63,14 +64,31 @@ FOOD = [
     ("Oats", "Grain and bread", "C", 0.5, (C, T), ""), ("Rye", "Grain and bread", "C", 0.5, (C, T), ""),
     ("Millet", "Grain and bread", "C", 0.5, (W,), ""), ("Rice", "Grain and bread", "U", 1, (W,), ""),
     ("Black bread", "Grain and bread", "C", 1, (C, T), ""), ("White loaf", "Grain and bread", "U", 2, (T,), ""),
-    # Meat and fish
-    ("Grox meat", "Meat and fish", "C", 2, (C, T, W), ""), ("Chicken", "Meat and fish", "C", 2, (C, T, W), ""),
-    ("Pork", "Meat and fish", "C", 2, (T, W), ""), ("Mutton", "Meat and fish", "C", 2, (C, T), ""),
-    ("Sausages", "Meat and fish", "C", 2, (C, T), ""), ("River fish", "Meat and fish", "C", 1.5, (C, T), ""),
-    ("Eels", "Meat and fish", "C", 1, (T,), ""), ("Beef", "Meat and fish", "U", 4, (T,), ""),
-    ("Game (venison, boar)", "Meat and fish", "U", 4, (C, T), ""), ("Bacon", "Meat and fish", "U", 3, (C, T), ""),
-    ("Sea fish", "Meat and fish", "U", 2, (C, T, W), ""), ("Smoked ham hock", "Meat and fish", "U", 6, (C, T), ""),
-    ("Shellfish", "Meat and fish", "R", 8, (T, W), ""),
+    # Meat (40k: grox is the Imperium's meat beast; ambull and the vat meats are the hive and frontier versions)
+    ("Grox meat", "Meat", "C", 2, (C, T, W), ""), ("Grox offal", "Meat", "C", 1, (C, T, W), ""),
+    ("Grox steak", "Meat", "U", 4, (C, T, W), ""), ("Grox tongue (a delicacy)", "Meat", "R", 10, (C, T, W), ""),
+    ("Pork", "Meat", "C", 2, (T, W), ""), ("Salt pork", "Meat", "C", 1.5, (C, T, W), ""), ("Bacon", "Meat", "U", 3, (C, T), ""),
+    ("Smoked ham hock", "Meat", "U", 6, (C, T), ""), ("Sausages", "Meat", "C", 2, (C, T), ""),
+    ("Black pudding", "Meat", "C", 1, (C, T), ""), ("Liver", "Meat", "C", 1, (C, T, W), ""),
+    ("Mutton", "Meat", "C", 2, (C, T), ""), ("Lamb", "Meat", "U", 3, (C, T), ""), ("Goat", "Meat", "C", 2, (C, T, W), ""),
+    ("Beef", "Meat", "U", 4, (T,), ""), ("Veal", "Meat", "U", 5, (T,), ""), ("Rabbit", "Meat", "C", 1.5, (C, T), ""),
+    ("Game (venison, boar)", "Meat", "U", 4, (C, T), ""),
+    ("Ambull haunch (a burrowing desert beast; tough and gamey)", "Meat", "R", 20, (W,), ""),
+    ("Hive rats", "Meat", "C", 0.5, (H,), ""), ("Synth-meat slab (vat-grown protein)", "Meat", "C", 1, (H,), ""),
+    # Poultry and fowl
+    ("Chicken", "Poultry and fowl", "C", 2, (C, T, W), ""), ("Pigeon", "Poultry and fowl", "C", 1, (C, T, W), ""), ("Duck", "Poultry and fowl", "C", 2, (C, T, W), ""),
+    ("Goose", "Poultry and fowl", "U", 3, (C, T), ""), ("Turkey", "Poultry and fowl", "U", 4, (T,), ""), ("Pheasant", "Poultry and fowl", "U", 4, (C, T), ""),
+    ("Quail", "Poultry and fowl", "U", 3, (T, W), ""),
+    # Fish and seafood (40k: ice-fish off frozen seas; sump shrimp and void-krill from hive pools and station vats)
+    ("River fish", "Fish and seafood", "C", 1.5, (C, T), ""), ("Carp", "Fish and seafood", "C", 1.5, (T, W), ""), ("Eels", "Fish and seafood", "C", 1, (T,), ""),
+    ("Herring", "Fish and seafood", "C", 1, (C, T), ""), ("Cod", "Fish and seafood", "C", 2, (C, T), ""), ("Mackerel", "Fish and seafood", "C", 1.5, (T, W), ""),
+    ("Mussels", "Fish and seafood", "C", 1.5, (C, T), ""), ("Clams", "Fish and seafood", "C", 1.5, (T, W), ""),
+    ("Sea fish (a mixed catch)", "Fish and seafood", "U", 2, (C, T, W), ""), ("Trout", "Fish and seafood", "U", 3, (C, T), ""),
+    ("Pike", "Fish and seafood", "U", 2, (C, T), ""), ("Salmon", "Fish and seafood", "U", 5, (C,), ""),
+    ("Ice-fish (pale, from under frozen seas)", "Fish and seafood", "U", 4, (C,), ""), ("Shrimp", "Fish and seafood", "U", 3, (T, W), ""),
+    ("Prawns", "Fish and seafood", "U", 4, (W,), ""), ("Squid", "Fish and seafood", "U", 3, (T, W), ""), ("Octopus", "Fish and seafood", "U", 4, (W,), ""),
+    ("Crab", "Fish and seafood", "U", 4, (C, T, W), ""), ("Oysters", "Fish and seafood", "R", 10, (T,), ""), ("Lobster", "Fish and seafood", "R", 15, (C, T), ""),
+    ("Sump shrimp (hive-pool grown)", "Fish and seafood", "C", 0.5, (H,), ""), ("Void-krill paste (station vats)", "Fish and seafood", "C", 1, (H,), ""),
     # Dairy and eggs
     ("Eggs", "Dairy and eggs", "C", 0.5, (C, T, W), ""), ("Milk", "Dairy and eggs", "C", 0.5, (C, T), ""),
     ("Butter", "Dairy and eggs", "U", 2, (C, T), ""), ("Cream", "Dairy and eggs", "U", 2, (C, T), ""),
@@ -112,7 +130,7 @@ GOODS = [
     ("Spoiled ration", "C", 0, "CON save against 12, or -1 on rolls for an hour"),
 ]
 NOT_SOLD = {"Spoiled ration"}  # found on people, never on a stall
-CATS = ["Fruit", "Vegetables", "Vat-grown", "Grain and bread", "Meat and fish", "Dairy and eggs", "Cheese",
+CATS = ["Fruit", "Vegetables", "Vat-grown", "Grain and bread", "Meat", "Poultry and fowl", "Fish and seafood", "Dairy and eggs", "Cheese",
         "Nuts and seeds", "Herbs, spices and sweet", "Drinks"]
 RAR = {"C": "Common", "U": "Uncommon", "R": "Rare"}
 # What grows: d100 chance by world type and rarity, for items that fit the climate (vat items: their own line).
@@ -157,7 +175,7 @@ def world(name, wtype, climate, forced):
             local.append(n)
         lines.append(f"  {n} ({RAR[r]}, {chance}%): d100 {d} {'GROWN HERE' if d <= chance else 'no'}")
     data = load()
-    data[name] = {"type": wtype, "climate": climate, "forced": forced, "local": local}
+    data[name] = {"type": wtype, "climate": climate, "forced": forced, "local": local, "rolled": [n for n, *_ in FOOD]}
     os.makedirs(os.path.dirname(WORLDS_FILE), exist_ok=True)
     json.dump(data, open(WORLDS_FILE, "w", encoding="utf-8"), indent=1)
     print(f"{name}: {wtype}, {climate}. What grows there (saved to {os.path.relpath(WORLDS_FILE)}):")
@@ -167,6 +185,26 @@ def world(name, wtype, climate, forced):
         got = [n for n, c, *_ in FOOD if c == cat and n in local]
         if got:
             print(f"  {cat}: {', '.join(got)}")
+
+
+def extend(name):
+    """New foods added to the list after a world was rolled: roll just those for it (its old results stand)."""
+    data = load()
+    w = data[name]
+    wtype, climate, rolled = w["type"], w["climate"], set(w.get("rolled", []))
+    w["local"] = [n for n in w["local"] if n in {f[0] for f in FOOD}]
+    print(f"{name}: rolling the foods added since its first roll ({wtype}, {climate}):")
+    for n, cat, r, p, clim, eff in FOOD:
+        if n in rolled:
+            continue
+        chance = VAT_LOCAL.get(wtype, 0) if H in clim else GROW[wtype][RI[r]] if climate in clim else 0
+        d = random.randint(1, 100) if chance else 0
+        if chance and d <= chance:
+            w["local"].append(n)
+        if chance:
+            print(f"  {n} ({RAR[r]}, {chance}%): d100 {d} {'GROWN HERE' if d <= chance else 'no'}")
+    w["rolled"] = [n for n, *_ in FOOD]
+    json.dump(data, open(WORLDS_FILE, "w", encoding="utf-8"), indent=1)
 
 
 def market(name, size="medium"):
@@ -222,6 +260,8 @@ if __name__ == "__main__":
         print(__doc__)
     elif a[0] == "world":
         world(a[1], a[2], a[3], a[4:])
+    elif a[0] == "extend":
+        extend(a[1])
     elif a[0] == "market":
         market(a[1], a[2] if len(a) > 2 else "medium")
     elif a[0] == "list":
