@@ -40,6 +40,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Enemy numbers and tactics (mission type x wealth, how they fight, vehicles, new roles) | **Every fight** (the Fight checklist sends you there) |
 | Part 8: Loot (incl. the two rare rolls, coin on a body, special teams, enemy stats) | Rolling enemies; a fight ends |
 | Part 8: The quartermaster's stock, Shop size by market, The Void Exchange | Shopping, selling, ordering |
+| Part 8: Food at markets (`wh40k_gear/food.py`; catalogue `food.md`) | A market with food; the first visit to a world's market (roll what it grows); buying, selling or cooking food |
 | Part 8: Renown | Walking into a new place |
 | Part 8: Power rating | The player asks for ratings, or the Full kit changes |
 | Part 8: Nemeses | A fight ends (log witnesses); a mission starts |
@@ -607,7 +608,7 @@ when it's in doubt (missions, sieges, long hunts, bad jumps), not every meal.
 | **Starving** | 3+ days with almost nothing | **-2 on everything**; no natural healing |
 
 A staffed **cook** crew post makes the ship's meals count as **Well fed** (on top of its +2 to
-healing aboard). **Food found on bodies and in places, and testing cult food:** Part 8, Loot, Food on a body (day 54).
+healing aboard). **Food found on bodies and in places, and testing cult food:** Part 8, Loot, Food on a body (day 54). **The food list, what a world grows and market food:** Part 8, Food at markets.
 
 ---
 
@@ -1654,6 +1655,30 @@ traders), **huge** (20-25: a fleet anchorage's Munitorum stores, a hive market, 
 hub like the Mart). Roll with `python3 wh40k_gear/roll.py SELLER SIZE`. A big place has
 **several shops**, one per seller type, each rolled separately. **Shops restock every 2
 days** (stock holds for two days, then rolls fresh).
+
+### Food at markets (set by the player, Ash on Ostrava day 54)
+
+The list (about 120 foods: fruit, vegetables, vat-grown, grain and bread, meat and fish, dairy and eggs, cheese, nuts and
+seeds, herbs and spices, drinks, and prepared goods) is [`wh40k_gear/catalogue/food.md`](wh40k_gear/catalogue/food.md),
+made from [`wh40k_gear/food.py`](wh40k_gear/food.py), which rolls everything below.
+
+1. **What a world grows: rolled ONCE, the first time the Light go to a market there:** `python3 wh40k_gear/food.py world
+   NAME TYPE CLIMATE [FORCED ...]`. Each food that fits the climate (cold, temperate, warm) rolls a d100 against the world
+   type's chance for its rarity: **agri 90 / 60 / 25** (common / uncommon / rare), **feudal 75 / 40 / 10**, **civilised
+   60 / 35 / 10**, **frontier 40 / 20 / 5**, **hive 20 / 10 / 2**, **forge 10 / 5 / 0**, **void** (a station or ship)
+   **none**. **Vat-grown** food (sump fungus, algae, corpse-starch, soylens) is local on hive, forge and void worlds (a
+   civilised world 30%). **Anything play has already shown grows there is FORCED local** (wheat on Gallowmere). The
+   result is saved (the campaign's `food-worlds.json`) and never rolled again.
+2. **A market's food:** `python3 wh40k_gear/food.py market NAME [SIZE]` (the shop sizes, above). **Local food** is in stock
+   on **70 / 40 / 15**, at **list price**; **anything else that turns up is IMPORTED: 12 / 6 / 3, at three times the
+   price.** Size scales it (small x0.6, large x1.3, huge x1.6). **Prepared and preserved goods** (Munitorum rations, tins,
+   recaf twists, amasec) are shipped everywhere: **60 / 30 / 10** at list price on any world. Restocks with the shops
+   (every 2 days).
+3. **Effects (★):** a few foods do something, **one-shot**: from when it's eaten, for an hour (or as written). Nothing to
+   track after. **Raw food is ingredients:** eaten as it is, a meal at best (Fed); **cooked into a proper hot meal by
+   someone who can cook, Well fed** (Part 6, Food).
+4. **Selling food:** as any loot (Rulings, Selling loot to a trader); **imported food sells best where it isn't grown.**
+5. **Food on people** (the random item's 11-12) and **cult food** (untested): Loot, Food on a body.
 
 ### The Void Exchange
 

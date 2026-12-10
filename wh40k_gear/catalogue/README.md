@@ -16,6 +16,8 @@ add its entry to the right category file and a line here, and add it to
 legendary included. Only the hidden exotic list (in `../pools.json`, never read
 out to the player) stays out, so those finds stay a surprise.
 
+**[Food](food.md)** (day 54): about 120 foods by category, with rarity, price a portion, the climates they grow in and the few one-shot effects (★); what a world grows and a market's food are rolled with `../food.py` (DND_CODEX Part 8, Food at markets).
+
 **General rules** that apply to many items (hot-shot conversion, plasma heat,
 drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in DND_CODEX Part 8, **Gear rules**.
 
