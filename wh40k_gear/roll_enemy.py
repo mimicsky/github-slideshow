@@ -68,7 +68,7 @@ catalogue/attachments.md.
 Carry (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Carry; carry.py): after his weapons, gear and
   attachments, every person rolls CARRY GEAR (d4 pieces, -1 poor, +1 rich or wealthy, each a d20 on the carry table; a heavy
   harness for a heavy gun and a shield strap for a shield come automatically), then AMMO (d4 spare mags, cells or packs a gun,
-  each a mini; shotgun shells 30 to a mini), then a RANDOM ITEM (a d10 for its type; the DM picks the item), then the FIT:
+  each a mini; shotgun shells 30 to a mini), then a RANDOM ITEM (a d12 for its type, 11-12 food; the DM picks the item), then the FIT:
   base carry (1 primary in hand, 2 minis in pockets) plus the carry gear; whatever doesn't fit is DROPPED, and it says so.
 Icon weapons (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons): when a person's MAIN weapon is
   picked (a ranged grunt's gun, a melee grunt's melee weapon, a team unit's weapon, a specialist's role weapon or preset
@@ -77,9 +77,9 @@ Icon weapons (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, I
   fills every attachment slot it can take, always has a finish, and the DM gives it a name and a story (** ICON line).
 Finish (the player, day 52; codex Gear rules, Finish): every gun or blade he carries, 25% on a d100 (an Icon always): a
   d10 for the type (++ FINISH line, with the weapons): a free extra slot, never an attachment slot; story only.
-  Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, food, traits
-Food on a body (the player, day 54; DND_CODEX Part 8, Loot, Food on a body; carry.py): one d6 a person for small portions;
-  a cultist's food is UNTESTED (the DM rolls the taint hidden at looting, by how deep he is).
+  Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, traits
+Food on a body (the player, day 54; DND_CODEX Part 8, Loot, Food on a body; carry.py): the random item's 11-12, in a
+  pocket; a cultist's food is UNTESTED (the DM rolls the taint hidden at looting, by how deep he is).
   (finishes print with the weapons; roll_ally.py prints the traits last).
 Special teams (player-set): before the fight, 2d20 added; 31-40 means the group is
 a named special team of this type (factions.py; bestiary/): +5 STR and DEX levels, +1 on other rolls,
@@ -388,5 +388,5 @@ for n in range(count):
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
     # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
     for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head, league=mk,
-                         who=head + (" blessed" if blessed else "")):  # + the FOOD line (day 54)
+                         who=head + (" blessed" if blessed else "")):  # league/who: cult food on the random item (day 54)
         print(cl)

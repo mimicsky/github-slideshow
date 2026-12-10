@@ -5,15 +5,14 @@ ammo, fitting); this file is that section in code, and the two must match. roll_
 person after his weapons, armour, extra and attachments; roll_ally.py prints the traits after it. Roll order (the
 player): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then the random item, then the
 fit, then traits (an Icon and finishes print with the weapons, before these: codex Gear rules, Icon weapons and Finish).
-It prints five lines:
+It prints four lines:
   ++ CARRY  how many pieces (d4, -1 poor, +1 rich or wealthy) and the d20 for each; the automatic ones (a heavy
             harness for a heavy gun, a shield strap for a shield) and any carry gear his kit names (a sling, a
             bandolier, a bag: a satchel, a chest rig)
   ++ AMMO   d4 spare mags, cells or packs for every gun, each one a mini (shotgun shells: 30 to a mini)
-  ++ RANDOM ITEM  one d10 for the TYPE of one odd thing he has (the DM picks the item); it fits as 1 mini
+  ++ RANDOM ITEM  one d12 for the TYPE of one odd thing he has (the DM picks the item); it fits as 1 mini (a pocket);
+            11-12 are FOOD (day 54): a cultist's food is UNTESTED (codex Part 8, Loot, Food on a body)
   ++ FIT    where everything rides, and what's DROPPED because it doesn't fit
-  ++ FOOD   one d6 for small portions of food (-1 poor, +1 rich or wealthy: 3 or less none, 4-5 one, 6+ two); a
-            cultist's food is UNTESTED: the DM rolls its taint hidden at looting (codex Part 8, Loot, Food on a body)
 Quick test: python3 carry.py "kit text" [WEALTH]
 """
 import random, re
@@ -43,15 +42,16 @@ GEAR = {
 TABLE = [(2, "Belt"), (4, "Pouch"), (6, "Holster"), (8, "Sling"), (10, "Rig"),
          (11, "Shoulder rig"), (12, "Bandolier"), (13, "Satchel"), (14, "Blade frog / sheath"), (15, "Shell belt"),
          (16, "Grenade harness"), (17, "Primary holster"), (18, "Back scabbard"), (19, "Backpack"), (20, "Big backpack")]
-# The random item (the player, day 52): one d10 a person, after the ammo. The die gives the TYPE only; the DM picks the
+# The random item (the player, day 52; a d12 from day 54, 11-12 food): one d12 a person, after the ammo. The die gives the TYPE only; the DM picks the
 # item to fit the person (examples are in the codex, not here: the roller spawns nothing). It fits as 1 mini (none if tiny).
 RANDOM_ITEM = {1: "JUNK", 2: "KEEPSAKE", 3: "SPARE MAGS (extra for his gun)", 4: "LOOSE ROUNDS (sometimes for a gun he doesn't carry)",
                5: "EXTRA MONEY (the amount fits his wealth)", 6: "VALUABLE", 7: "HEIRLOOM (something old with a name or a story on it)",
                8: "CONSUMABLE", 9: "TRINKET OR TOOL",
-               10: "STORY INFO (only from threads already in play: never a new twist; the twist budget rules, codex Part 8, 5)"}
-# Food on a body (the player, Ash on Ostrava day 54): one d6 a person after the fit, -1 poor, +1 rich or wealthy: 3 or less
-# none, 4-5 one portion, 6+ two. A portion is one meal for one person, tiny (a pocket: no fit). A cultist's food is
-# UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
+               10: "STORY INFO (only from threads already in play: never a new twist; the twist budget rules, codex Part 8, 5)",
+               11: "FOOD: ONE PORTION (a meal for one: a ration bar, a heel of bread, a tin, dried meat or fish)",
+               12: "FOOD: TWO PORTIONS (two meals, one pocket)"}
+# Food on a body (the player, Ash on Ostrava day 54): the random item's 11-12, in a pocket like any random item. A
+# cultist's food is UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
 BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
 ONE_EACH = {"Belt", "Rig", "Shoulder rig"}  # one to a body: a second is rolled again (DM default, day 52)
 PACKS = {"Backpack", "Big backpack"}         # one pack on the back, either kind
@@ -428,21 +428,13 @@ def group(items):
     return ", ".join(out)
 
 
-def food_line(level, league=None, who=""):
-    """The FOOD line (day 54): small portions on a body, and whether they need testing."""
-    d6 = random.randint(1, 6)
-    mod = -1 if level == "poor" else 1 if level in ("rich", "wealthy") else 0
-    t = d6 + mod
-    n = 0 if t <= 3 else 1 if t <= 5 else 2
-    sign = f" {'+' if mod > 0 else '-'} {abs(mod)} = {t}" if mod else ""
-    line = f"   ++ FOOD (d6 {d6}{sign}): " + ("none" if n == 0 else "ONE PORTION" if n == 1 else "TWO PORTIONS")
-    if n:
-        line += " (a meal each; tiny, a pocket; the DM picks what: a ration bar, a heel of bread, a tin, dried meat or fish)"
-        if league == "cultist":
-            band = ("a BELIEVER: tainted on 1-4" if BELIEVER.search(who.lower()) else "rank and file: tainted on 1-3")
-            line += (f" | CULT FOOD, UNTESTED: the DM rolls the taint d6 HIDDEN at looting ({band}; "
-                     f"if he's really a dupe, not a believer: a 1 only; the DM's call)")
-    return line
+def cult_food_note(league=None, who=""):
+    """Day 54: a cultist's food is untested; the band for the DM's hidden taint d6 by how deep he is."""
+    if league != "cultist":
+        return ""
+    band = "a BELIEVER: tainted on 1-4" if BELIEVER.search(who.lower()) else "rank and file: tainted on 1-3"
+    return (f" | CULT FOOD, UNTESTED: the DM rolls the taint d6 HIDDEN at looting ({band}; "
+            f"if he's really a dupe, not a believer: a 1 only; the DM's call)")
 
 
 def roll(kit, gear, level, two_man=False, league=None, who=""):
@@ -491,8 +483,8 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
             notes.append(f"{name} d4 {r} = {group(got)}")
     ammo_line = "   ++ AMMO (d4 spares a gun, each a mini; shells 30 to a mini): " + ("; ".join(notes) if notes else "no guns")
     # the random item: the type only; the DM picks the item
-    d10 = random.randint(1, 10)
-    item_line = (f"   ++ RANDOM ITEM (d10 {d10}): {RANDOM_ITEM[d10]}; the DM picks the item to fit the person (usually logical, "
+    d10 = random.randint(1, 12)  # a d12 from day 54: 11-12 are food
+    item_line = (f"   ++ RANDOM ITEM (d12 {d10}): {RANDOM_ITEM[d10]}; the DM picks the item to fit the person (usually logical, "
                  f"sometimes odd on purpose); 1 mini in the fit, none if it's tiny (DM's call)")
     extra_item = item("M", "random item", "kit", "random")
     # fit: weapons biggest first (kit order within a size), then the gear, then the ammo, then the random item (the roll order)
@@ -523,7 +515,9 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
     fit_line += f" | DROPPED (doesn't fit): {group(dropped)}" if dropped else " | everything fits"
     if any(d is extra_item for d in dropped):
         fit_line += " (the random item stays if it's tiny)"
-    return [head, ammo_line, item_line, fit_line, food_line(level, league, who)]
+    if d10 >= 11:
+        item_line += cult_food_note(league, who)
+    return [head, ammo_line, item_line, fit_line]
 
 
 if __name__ == "__main__":

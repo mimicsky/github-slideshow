@@ -1370,10 +1370,9 @@ their purse by how they live. Valuables (gems, gold, rings) come on top.
 | Rich: captain, broker, minor noble, cult leader | d6 x 500 (500-3,000; 5-30 TV) |
 | Very rich: rogue trader, noble house, a broker like Thask (strongbox or vault, not purse) | d10 x 2,000 (2,000-20,000) |
 
-**Food on a body (set by the player, Ash on Ostrava day 54).** Everyone rolled carries a little food, or none: **one d6 a
-person, -1 poor, +1 rich or wealthy: 3 or less none; 4-5 one portion; 6+ two** (the roller's ++ FOOD line: `carry.py`). A
-**portion** is one meal for one person (a ration bar, a heel of bread, a tin, dried meat or fish: the DM picks it to fit
-the person). It's tiny: a pocket, no space in the fit. **Two portions in a day keep someone Fed** in the field (Part 6,
+**Food on a body (set by the player, Ash on Ostrava day 54).** Food comes off the **random item** roll (Gear rules, Carry): **11 is one
+portion, 12 is two**, and it rides in a **pocket** (1 mini) like any random item. A **portion** is one meal for one
+person (a ration bar, a heel of bread, a tin, dried meat or fish: the DM picks it to fit the person). **Two portions in a day keep someone Fed** in the field (Part 6,
 Food). **A place's food** (a kitchen, a larder, a camp's stores) is a place-loot item like any other: **a food stash, d6 x 5
 portions**.
 
@@ -1389,7 +1388,7 @@ each stash), by how deep they were in it; on the band it's **tainted**, otherwis
 | Everyone else (commoners, raiders, pirates, traitors) | clean, unless the story says otherwise |
 
 - **The roller only knows the role,** so it prints the believer or rank-and-file band; **the DM moves anyone play has shown
-  to be a dupe down to a 1.** The result goes in `dm-notes.md`, never to the player.
+  to be a dupe down to a 1.** The result goes in `dm-notes.md`, never to the player. (The roller's RANDOM ITEM line says CULT FOOD, UNTESTED.)
 - **Testing:** a few minutes for one person's food (or one stash, if it all came from one pot). **Sallow: d20 + WIS + 2
   (her specialty: wounds and sickness); Ferro: d20 + INT, with his tools; a Magos Biologis knows at once.** Against a
   hidden number (**13**; it's an ability check, so the near-miss rule applies):
@@ -1934,11 +1933,11 @@ roughly smallest to biggest, so a 20 is the big backpack.
 flamer or melta, canisters; a launcher, grenades). **Shotgun shells count 30 to a mini** (a shotgun's d4 is that many
 minis of shells). A heavy gun's spares are its feed and ride its harness first. Bows roll none (their arrows are in the kit).
 
-**Random item** (the player, Ash on Ostrava day 52): **one d10 a person, after the ammo. The die gives the type only:**
+**Random item** (the player, Ash on Ostrava day 52; **a d12 from day 54: 11-12 are food**): **one d12 a person, after the ammo. The die gives the type only:**
 the DM picks the actual item to fit the person (usually logical, sometimes odd on purpose). The examples below are
 examples only; the roller never draws from a list.
 
-| d10 | Type | For example |
+| d12 | Type | For example |
 | --- | --- | --- |
 | 1 | Junk | a broken lighter, a cracked lens, string, a bent spoon |
 | 2 | Keepsake | a picture, a child's drawing, a lucky stone, a lock of hair |
@@ -1950,6 +1949,8 @@ examples only; the roller never draws from a list.
 | 8 | Consumable | a flask, a stimm, a ration, a tin of something good |
 | 9 | Trinket or tool | cards, dice, a pocket tool, a whistle |
 | 10 | Story info | a letter, an order, a map, a name |
+| 11 | **Food: one portion** (day 54) | a ration bar, a heel of bread, a tin, dried meat or fish; **a cultist's is untested** (Loot, Food on a body) |
+| 12 | **Food: two portions** (day 54) | two meals in one pocket; **a cultist's is untested** |
 
 - **It's carried:** it takes **1 mini, or none if it's tiny** like a picture (DM's call), and it goes through the fit
   like everything else.

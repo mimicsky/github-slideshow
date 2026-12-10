@@ -120,7 +120,7 @@ Then roll.
 **10. When the fight ends.**
 - **Down enemies:** d6 each (1-3 dead, 4-6 alive; +2 for limb-shot-only Downs), **only for those who stopped at exactly 1.0**: an enemy taken below 1.0 or hit again while Down is already dead (day 48). Codex Part 6, Breaking and Down; house rule 4.
 - **Loot every body, the full count:** every gun, blade, armour piece, grenade and charge, coin, and anything odd (codex
-  Part 8, Loot: the two rare rolls). **Food too (the roller's FOOD line): a cultist's is untested; roll its taint d6 hidden into `dm-notes.md` (codex Part 8, Loot, Food on a body; day 54).** The player wants the whole haul listed, not a short pick. Loot lines go on the sheet.
+  Part 8, Loot: the two rare rolls). **Food too (the random item's 11-12, in a pocket): a cultist's is untested; roll its taint d6 hidden into `dm-notes.md` (codex Part 8, Loot, Food on a body; day 54).** The player wants the whole haul listed, not a short pick. Loot lines go on the sheet.
 - **Reps** into the day log (kills, hits, orders, successful rolls). **Full kit and the crate** updated.
 - **Witnesses** for nemeses (codex Part 8, Nemeses; `dm-notes.md`).
 - **Prisoners taken:** for each one, at once, in `dm-notes.md` (hidden): **Will % and breaking point** (codex house rule 8) and their **traits** (house rule 9). Missed once (the 6th's three, day 36): don't skip it.
