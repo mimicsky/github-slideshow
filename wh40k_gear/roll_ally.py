@@ -53,11 +53,13 @@ OPPOSITES = [("Eagle-eyed", "Short-sighted"), ("Keen hearing", "Hard of hearing"
              ("Muscles!", "Frail"), ("Strong back", "Skin and bone"), ("Hawk eye", "Short-sighted"),
              ("Brawler", "Weak swing"), ("Strong swing", "Hesitant"), ("Silver tongue", "Awkward"), ("Steady hands", "Bad aim"),
              ("Shooter born in heaven", "Shaky hands"), ("Agile", "Clumsy"), ("Light on their feet", "Slower"),
-             ("Lucky bastard", "Frick you")]
+             ("Lucky bastard", "Frick you"), ("Veteran specialist", "Initiate specialist")]
 def clashes(a, b):
     return any({a, b} == {x, y} for x, y in OPPOSITES)
 
-def roll_traits(n, important, light):
+ROLE_TRAITS = {"Veteran specialist", "Initiate specialist"}  # day 54: a specialist's role buff; a grunt rerolls them
+
+def roll_traits(n, important, light, specialist=None):
     T = trait_tables()
     got, log = [], []
     while len(got) < n:
@@ -72,11 +74,13 @@ def roll_traits(n, important, light):
             log.append(f"{tag} {name} (contradicts, rerolled)"); continue
         if light and name == "Lho habit":
             log.append(f"{tag} {name} (no smokers in the Light, rerolled)"); continue
+        if specialist is False and name in ROLE_TRAITS:
+            log.append(f"{tag} {name} (a grunt has no role buff, rerolled)"); continue
         got.append((name, eff)); log.append(f"{tag} {name}")
     return got, log
 
-def show_traits(n, important, light):
-    got, log = roll_traits(n, important, light)
+def show_traits(n, important, light, specialist=None):
+    got, log = roll_traits(n, important, light, specialist)
     odds = "75/25" if important else "50/50"
     print(f"   TRAITS ({n}, {odds}): " + "; ".join(f"{a} ({b})" for a, b in got))
     print(f"   (rolls: {', '.join(log)})")
@@ -109,7 +113,7 @@ def soldiers(kind, count, wealth, join):
             print("   !! a heretic item above: swap it for its loyal equivalent (DM)")
         if m:
             spec = m.group(2) == "SPECIALIST"
-            pending.append((3 if join else (2 if spec else 1), join, join))
+            pending.append((3 if join else (2 if spec else 1), join, join, spec))
     while pending: show_traits(*pending.pop())
 
 # --- Sisters Novitiate (bestiary roles, Sister Novitiate) ---
@@ -168,7 +172,7 @@ def sisters(count, wealth, join, vows):
               "Act of faith (one reroll a fight); her calling (roles.md)")
         for cl in carry_roll(kit, [], level):  # carry gear, ammo, random item, fit: before the traits (day 52)
             print(cl.replace(" his ", " her "))
-        show_traits(3 if join else (2 if role else 1), join, join)
+        show_traits(3 if join else (2 if role else 1), join, join, bool(role))
 
 if __name__ == "__main__":
     a = [x.lower() for x in sys.argv[1:]]
