@@ -28,7 +28,7 @@ WEIGHTS = {"poor": {"C": 80, "U": 20, "R": 0}, "steady": {"C": 70, "U": 25, "R":
 def trait_tables():
     text = open(os.path.join(here, "..", "DND_CODEX.md")).read()
     out = {}
-    for kind, head in (("good", "**Good traits (d36)**"), ("bad", "**Bad traits (d36)**")):
+    for kind, head in (("good", "**Good traits (d"), ("bad", "**Bad traits (d")):  # the die is the table's size (d44 / d45 from day 54)
         block = text[text.index(head):].split("\n\n", 2)[1]
         rows = {}
         for line in block.splitlines():
@@ -46,7 +46,13 @@ OPPOSITES = [("Eagle-eyed", "Short-sighted"), ("Keen hearing", "Hard of hearing"
              ("Iron will", "Big mouth"), ("Quick reflexes", "Slow reflexes"), ("Defender", "Exposed"), ("Brawler", "Hesitant"),
              ("Iron gut", "Sickly"), ("Hard to kill", "Glass jaw"), ("Cool under fire", "Jumpy"), ("Raider Hater", "Retired Raider"),
              ("Cultist Eradicator", "Cultist Rememberer"), ("Heretic Destroyer", "Forgotten Penitent"),
-             ("Traitor Hater", "Renowned Traitor"), ("Pious", "Superstitious")]
+             ("Traitor Hater", "Renowned Traitor"), ("Pious", "Superstitious"),
+             # day 54
+             ("Shooter born in heaven", "Bad aim"), ("Strong swing", "Weak swing"), ("A genius?", "Stupid"), ("Agile", "Slower"),
+             ("Charming", "Awkward"), ("Muscles!", "Skin and bone"), ("Hawk eye", "Blurry vision"), ("Aura holder", "Pressure"),
+             ("Inconspicuous", "Standout"), ("Muscles!", "Frail"), ("Strong back", "Skin and bone"), ("Hawk eye", "Short-sighted"),
+             ("Brawler", "Weak swing"), ("Strong swing", "Hesitant"), ("Silver tongue", "Awkward"), ("Steady hands", "Bad aim"),
+             ("Shooter born in heaven", "Shaky hands"), ("Agile", "Clumsy"), ("Light on their feet", "Slower")]
 def clashes(a, b):
     return any({a, b} == {x, y} for x, y in OPPOSITES)
 
@@ -55,8 +61,9 @@ def roll_traits(n, important, light):
     got, log = [], []
     while len(got) < n:
         good = random.randint(1, 4) <= 3 if important else random.randint(1, 2) == 1
-        d = random.randint(1, 36)
-        name, eff = T["good" if good else "bad"][d]
+        table = T["good" if good else "bad"]
+        d = random.randint(1, len(table))
+        name, eff = table[d]
         tag = f"{'good' if good else 'bad'} {d}"
         if name in [g[0] for g in got]:
             log.append(f"{tag} {name} (duplicate, rerolled)"); continue

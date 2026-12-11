@@ -676,7 +676,7 @@ game-breaking.
   | Specialists | 2 | an enemy with a bestiary role (a flamer, a sniper, a medic), or a skilled NPC |
   | Important characters | 3 | the Light's named people, and named figures: Captain Merrick, Venn, the bosses (Thask, Crale, Old Wick, Tegg) |
 
-- **Each roll:** first good or bad, then a **d36** on that table (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits).
+- **Each roll:** first good or bad, then a **d44 (good) or d45 (bad)** on that table (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits; **from day 54, a d44 on the good table and a d45 on the bad**, after the player's stat, aim, swing, long-shot and aura traits).
   - **Everyone except important characters: 50/50** (d2: 1 good, 2 bad).
   - **Important characters: 75/25** (d4: 1-3 good, 4 bad).
 - **Rerolls:** a trait that contradicts one they already have (Eagle-eyed and Short-sighted, Strong back
@@ -692,9 +692,9 @@ game-breaking.
   Light all at once when the system starts, then each new recruit when they join, **and every new ally
   they meet (an allied soldier or unit, a Sister, an NPC who matters): the full roll, as a friendly** (the player, Ash on Ostrava day 48; bestiary roles, Rolling new people).
 
-**Good traits (d36)**
+**Good traits (d44)**
 
-| d36 | Trait | Effect |
+| d44 | Trait | Effect |
 | --- | --- | --- |
 | 1 | Eagle-eyed | +1 on Perception to spot things |
 | 2 | Keen hearing | +1 to notice by sound, and never caught napping by noise |
@@ -732,10 +732,18 @@ game-breaking.
 | 34 | Cultist Eradicator | **+1 on attacks against cultists** (added by the player, day 37) |
 | 35 | Heretic Destroyer | **+1 on attacks against traitor elites** (renegade Inquisition teams, traitor storm troopers) (added by the player, day 37) |
 | 36 | Traitor Hater | **+1 on attacks against traitors** (renegade Guard, e.g. the Moebian 6th) (added by the player, day 37) |
+| 37 | Shooter born in heaven | **+1 on shooting** (every shot) (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 38 | Strong swing | **+1 in melee** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 39 | A genius? | **+1 on INT rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 40 | Agile | **+1 on DEX rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 41 | Charming | **+1 on CHA rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 42 | Muscles! | **+1 on STR rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 43 | Hawk eye | **+1 on shots at 100 m or farther** (added by the player, Ash on Ostrava day 54; DRAFT); the player's 'Eagle eye', renamed by the DM so it doesn't clash with Eagle-eyed |
+| 44 | Aura holder | **+1 more from aura buffs** (a buff from someone else's presence to everyone near: a leader's +1, an enforcer's rousing speech, a zealot's or an icon bearer's) (added by the player, Ash on Ostrava day 54; DRAFT) |
 
-**Bad traits (d36)**
+**Bad traits (d45)**
 
-| d36 | Trait | Effect |
+| d45 | Trait | Effect |
 | --- | --- | --- |
 | 1 | Short-sighted | -1 on shots past ~30 m |
 | 2 | Hard of hearing | -1 to notice by sound; can miss a bead call in a loud fight |
@@ -773,8 +781,17 @@ game-breaking.
 | 34 | Cultist Rememberer | **-1 on attacks against cultists** (some part of them remembers the chant) (added by the player, day 37) |
 | 35 | Forgotten Penitent | **-1 on attacks against traitor elites** (the ones who judged them once) (added by the player, day 37) |
 | 36 | Renowned Traitor | **-1 on attacks against traitors** (they know the name, and the name hesitates) (added by the player, day 37) |
+| 37 | Bad aim | **-1 on shooting** (every shot) (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 38 | Weak swing | **-1 in melee** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 39 | Stupid | **-1 on INT rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 40 | Slower | **-1 on DEX rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 41 | Awkward | **-1 on CHA rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 42 | Skin and bone | **-1 on STR rolls** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 43 | Standout | **-1 on stealth and blending in** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 44 | Blurry vision | **-1 on shots at 100 m or farther** (added by the player, Ash on Ostrava day 54; DRAFT) |
+| 45 | Pressure | **1 less from aura buffs** (a +1 aura gives them nothing) (added by the player, Ash on Ostrava day 54; DRAFT) |
 
-**Examples:** a militia trooper rolls once: d2 2 (bad), d36 13: **Loud**. A Hookman flamer
+**Examples:** a militia trooper rolls once: d2 2 (bad), d45 13: **Loud**. A Hookman flamer
 (specialist) rolls twice: good **Iron gut**, bad **Hothead**. Kell (important) rolls three times on
 75/25: good, good, bad, e.g. **Brave**, **Cool under fire**, **Restless sleeper**. Traits go in the
 roll checklist (line 8, standing bonuses, and line 9, conditions) like any other modifier.
