@@ -16,9 +16,11 @@ applies.
 zealot's grunts don't flee while he stands, even brittle commoners with their preacher.
 
 **Looks (the player, day 54):** each role has a **Look**: clothes, headwear, marks and manner only. **Armour and
-weapons are rolled, so a look never names them.** **Each Look is an example, not a uniform:** use it, change it or
-ignore it; the DM dresses each person by who they are, their league and their wealth (a Poor cultist and a Wealthy
-traitor elite in the same role look nothing alike). Grunts get no trick; a role's trick is its bold rule. **Looks and role text say they/them: any role can be anyone**
+weapons are rolled, so a look never names them.** **Each Look is an example, not a uniform. The DM's choice (the player, day 54): take a couple or more of
+the Look's details or how they act, use them exactly or flip them entirely, then add the DM's own design on top,**
+by the story and everything around it: **their league, their wealth, the team they're in, the storyline, the gear
+and the random rolls they came out with, whether they know Tamsin or not, and any rivalry** (a Poor cultist and a
+Wealthy traitor elite in the same role look nothing alike; a hunter who's heard of the Light acts differently). Grunts get no trick; a role's trick is its bold rule. **Looks and role text say they/them: any role can be anyone**
 (the player, day 54: don't let 'he' turn every assassin into a man); the person's own pronouns come when they're rolled.
 
 ## Index (open only the roles in the fight)
