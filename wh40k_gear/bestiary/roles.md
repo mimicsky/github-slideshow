@@ -435,6 +435,8 @@ hiding spots.*
 
 **Who has it:** raiders, traitor soldiers, traitor elites.
 
+**Look:** Dark, close-fitting clothes with nothing that flaps or clinks, a blacked or wrapped face, soft boots, a hood. Never where you last saw them: moving low and slow, or standing still in a hidden spot, above or below. Who knows? Rarely talks; a lone wolf.
+
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
 going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on every DEX roll** (stealth, shooting,
 throws, dodges, the takedown when it's on DEX; the player, day 54).
@@ -453,6 +455,8 @@ the party first.*
 
 **Who has it:** raiders, pirates, traitor soldiers, traitor elites (elites added by the player, session 9).
 
+**Look:** Flashy: a showy coat, a wide-brimmed hat, rings, a bandana, guns worn low. Talks the whole time, grins and poses.
+
 Cocky, flashy and very good. **Rolls 50/50 for two pistols or one good gun.**
 **+3 on shooting.** **Seeks a one-on-one with the party's best shooter**, even if
 it costs their team: calls them out, steps into the open to duel. Talks the whole
@@ -465,6 +469,8 @@ time. Pride is their weakness: they can be baited.
 
 **Who has it:** cultists, raiders, traitor soldiers, traitor elites, commoners (the big farmhand).
 
+**Look:** Huge, in clothes that don't fit, torn at the seams or barely there; mutations or old scars. Breathes loud and moves like bad weather. Doesn't speak well; usually dumb, or charges first and asks questions later.
+
 Huge: a mutant, a renegade Ogryn, a penal monster. **Takes 2 more hits than a
 normal person before going Down** (two extra health steps: **starts at 7.0**). **Skin armour: flak** (an armour
 class under whatever it wears: codex Part 8, Armour class; the player, day 48; a gap shot still meets the skin; **not
@@ -476,6 +482,8 @@ sometimes ignores orders.
 ## Beast handler
 
 **Who has it:** all six leagues.
+
+**Look:** Bite scars on the forearms, a whistle on a cord, leashes and a pouch of meat on the belt; smells of animal. Talks to the beasts more than to people.
 
 Comes with **2-3 beasts, 2 health steps each (they start at 3.0; no state penalties)** (hounds, mutant dogs,
 cyber-mastiffs, warp-hounds) that fight on their own. **Skin armour (the player, day 48): cyber-mastiffs (plated
@@ -497,6 +505,8 @@ Killing the handler has no effect on them.*
 ## Herder
 
 **Who has it:** cultists only. (Player design, Ash on Ostrava session 10.)
+
+**Look:** Covered in the herd's filth, with a bell or a chain they ring to keep the herd moving. Chants a marching song, and the herd follows the sound.
 
 Drives their god's herd ahead of the group with a bell, a horn or a goad, and stays well
 behind it. **Nurgle:** a swarm of 2d10+10 **poxwalkers** (bestiary, cultists: the Moebian
