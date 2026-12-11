@@ -646,6 +646,8 @@ they carry).
   block and dodge.** Dual-wielding, this replaces the ordinary dual-wielding bonus (codex house rule 5, Dual-wielding: +1
   swing and +1 on attacks); it doesn't stack with it. A raw 17+ still can't be stopped.
 - **Fast on their feet:** **+15 m on a sprint** (40 m), and **the short move that goes with a swing is 10 m, not 5.**
+- **Swift Strike (the player, day 54):** **once a beat, a free dash of up to 5 m** on top of everything else: it costs
+  none of their sprint or their swing's move. They cross it at a blur and land right on the target.
 - **Stats:** +5 levels to the better of STR and DEX (their blade arm).
 - **How they fight:** straight at the best fighter they can see; they'll call a challenge (no callout roll: that's the
   duelist's and the gunslinger's) and they hate being shot from far off. Going back to guns costs them a beat.
