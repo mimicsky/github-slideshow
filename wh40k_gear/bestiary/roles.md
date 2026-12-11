@@ -15,6 +15,9 @@ applies.
 **A role's ability beats a league's rule where the two clash** (settled by the player, Ash on Ostrava day 48): a
 zealot's grunts don't flee while he stands, even brittle commoners with their preacher.
 
+**Looks (the player, day 54):** each role has a **Look**: clothes, headwear, marks and manner only. **Armour and
+weapons are rolled, so a look never names them.** Grunts get no trick; a role's trick is its bold rule.
+
 ## Index (open only the roles in the fight)
 
 [Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Bounty hunter](#bounty-hunter) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
@@ -22,6 +25,8 @@ zealot's grunts don't flee while he stands, even brittle commoners with their pr
 ## Grunt (ranged)
 
 **Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
+
+**Look:** Work clothes or his league's uniform gone shabby, a cap or a rag tied over his head, a pouch or two on the belt. Keeps low, and keeps glancing at whoever's in charge.
 
 The rank and file. Wants to live through this. Shoots from cover, follows whoever
 is shouting orders, ducks when shot at, and is the first to run when the leader
@@ -34,6 +39,8 @@ surrender while the leader stands (fanatics and fallen professionals).*
 ## Grunt (melee)
 
 **Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
+
+**Look:** Sleeves rolled or torn off for swinging, taped knuckles, a scarf over his face; often the scrappiest-looking of the lot. Moves in a crouch, cover to cover.
 
 The ones who couldn't get a gun, or prefer not to. Rushes when the group rushes,
 hangs back otherwise. Waits behind cover for the enemy to come close, **moves from
@@ -50,6 +57,8 @@ to cover far better than the rest.*
 ## Sniper
 
 **Who has it:** all six leagues.
+
+**Look:** A hood, a cloak or a draped sheet of scrap and cloth strips to break his shape; mud to the knees from crawling into position; a cord round his neck for a scope cap or magnoculars. Still for hours.
 
 Patient and cold, and **harder to spot**. Picks a high or distant spot, waits for a
 shot, and aims for the important people on a team and anyone exposed. **Moves after
@@ -71,6 +80,8 @@ shooting** on his shooting lines (changed with the player, day 36 cleanup).*
 
 **Who has it:** all six leagues.
 
+**Look:** Scorched sleeves, singed eyebrows, burn scars on the hands, something stuffed in the ears; spare pins and fuses tucked in a hatband. Counts his grenades on his fingers.
+
 Likes clusters. Thinks in **three ways**: waits for a team to bunch up and lobs into
 the cluster; throws to **flush people out of cover** for the shooters; and goes for
 a target caught in a **cramped space**. Throws into doorways before anyone goes
@@ -91,6 +102,8 @@ shots) (changed with the player, day 36 cleanup).*
 ## Heavy gunner
 
 **Who has it:** all six leagues.
+
+**Look:** Big and broad (he carries the gun); padded shoulders on his coat where it rides; wraps in his ears, or none and half deaf; sweat-dark from hauling. Walks heavy.
 
 One soldier with a heavy gun. Sets up somewhere solid and hoses the lane the party
 has to cross. **Suppresses: anyone they're firing at takes -2 on their shots.** Slow
