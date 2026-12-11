@@ -418,8 +418,8 @@ taking pot shots at you, then rush in with melee.*
 **Look:** Plain and forgettable: drab clothes, a hood or a scarf, nothing that shines; you look right past them in a crowd. Up close: calm eyes, small scars on the hands. Quiet, and only talks when talked to; good at being still, and good at faking things.
 
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
-going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on a quiet takedown** (the takedown roll,
-with a quiet weapon; the player, day 54).
+going in, moving, coming out within ~15 m, the attack that takes them down, the quiet roll). **+2 on a quiet
+takedown** (the quiet roll; the player, day 54).
 
 **Proficient with knives and pistols: +2 to hit with them** (they need a lower
 roll to land). Patient and quiet. **Hides anywhere they can fit or climb:** in
@@ -444,8 +444,8 @@ hiding spots.*
 **Look:** Dark, close-fitting clothes with nothing that flaps or clinks, a blacked or wrapped face, soft boots, a hood. Never where you last saw them: moving low and slow, or standing still in a hidden spot, above or below. Who knows? Rarely talks; a lone wolf.
 
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
-going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on every DEX roll** (stealth, shooting,
-throws, dodges, the takedown when it's on DEX; the player, day 54).
+going in, moving, coming out within ~15 m, the attack that takes them down, the quiet roll). **+2 on every DEX
+roll** (stealth, shooting, throws, dodges, the quiet roll; the player, day 54).
 
 **Starts hidden** behind or beside the party, already in position (its going-in rolled hidden before the fight). **Never moves
 with their team; always lags behind it.** If the party spots the team from
@@ -469,7 +469,7 @@ it costs their team: calls them out, steps into the open to duel. Talks the whol
 time. Pride is their weakness: they can be baited.
 
 **The callout (the player, day 54): the same as the duelist's** (Duelist, The callout: one target at a time, an
-intimidation roll against the target's d20 + WIS; it works: -1 on everything until the 1v1; it fails: the challenge
+intimidation roll against the target's d20 + WIS; it works: -1 on everything until the 1v1 or the fight ends; it fails: the challenge
 still stands), **but a gunslinger leans on them with the gun: d20 + DEX bonus** (the fast hands, the twirl, the
 showing off; the Light's gunslinger, Tey, uses CHA).
 
@@ -618,7 +618,7 @@ unless ordered. **The callout (the player, day 54): one target at a time, they c
 can lean on them: an intimidation roll, the duelist's d20 + STR bonus (an enemy's threat is physical: codex house
 rule 2, STR + Intimidation; the Light's duelist uses CHA) against the target's d20 + WIS (Brave +1, Strong will,
 Weak minded and the like apply; Tamsin: d20 + 6 WIS + 1 Brave).** **It works: the target takes
--1 on everything until they take the 1v1 or the duel.** **It fails: nothing, but the challenge still stands.** A free
+-1 on everything until they take the 1v1 or the duel, or until the fight ends** (the word carries). **It fails: nothing, but the challenge still stands.** A free
 shout on their turn, once per target. **Can shoot and swing in the same beat** (one shot and one
 melee attack). **If they take only one kind of action that beat (only shooting, or
 only melee), +1 on that roll.**

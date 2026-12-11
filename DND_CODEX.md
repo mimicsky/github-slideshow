@@ -26,7 +26,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | **Part 6:** the settings table, "How the player likes to play" | **Always** |
 | **Part 6, house rules 1-6:** near-miss, variant pairing, hidden DCs, narrative mode (health numbers and states), the exchange, shot chains | **Always** |
 | **Part 6:** Cover, Roll checklist (with Stacking), A beat, Shots and hits, Breaking and Down, Matches, bouts and knife bouts | **Always** |
-| Part 6: Stealth (infiltrators and assassins: going in, moving, coming out, the attack, the takedown) | An infiltrator or assassin hides or strikes (an enemy, or Nessa) |
+| Part 6: Stealth (infiltrators and assassins: going in, moving, coming out, the attack and takedown, the quiet roll; the auspex sweep) | An infiltrator or assassin hides or strikes (an enemy, or Nessa) |
 | **A fight is on or starting:** the campaign's **Fight checklist** (Ash on Ostrava: the campaign README), every step, before the first die | **Always, in every fight** |
 | **Part 7:** Describing the world (no option menus, layout is free) | **Always** |
 | **Part 8:** The reskin, Armour, Weapons (incl. named and rebuilt weapons) | **Always** |
@@ -871,22 +871,28 @@ heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md
    ~15 m and strike in the same beat.** **Pass: the target never sees them coming: surprised** (A beat, Surprise: +2 on the attack,
    no defence, no action this beat). **Fail: the target sees them at the last moment:** no surprise; the target defends and
    acts as normal.
-4. **The attack (d20):** the strike, rolled as usual: a shot against the range number (Shots and hits), a throw, or a
-   melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled against 10**). All the
-   usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
-5. **The takedown (d20), if the attack hit:** **d20 + the better of STR or DEX against the target's d20 + STR** (**an
-   assassin +2 on a quiet takedown**; an infiltrator's +2 on DEX rolls counts when it's on DEX: roles.md)
-   (the target fights it off; a surprised target still resists). **Win (a tie goes to the sneak): the target goes Down
-   at once, whatever their health.** **Lose: it's a normal hit** (a step), and the target is still up and can shout or fight.
-   - **Quiet or loud:** with a quiet weapon (a knife, a garrotte, a needle, a bow, a silenced gun, bare hands) it's a
-     **quiet takedown: nobody past arm's reach hears it.** Anything else is **loud**: still Down, but everyone near hears.
-   - **Kill or keep:** their call before they roll. **Kill: dead** (no survival d6). **Keep: Down at exactly 1.0**, alive.
-   - **Armour doesn't stop a takedown** (it goes for the throat and the gaps); **Ogryns, brutes and bosses** aren't put
-     Down by one: a won takedown drops them **two steps** instead.
+4. **The attack (d20): the takedown itself.** The strike, rolled as usual: a shot against the range number (Shots and
+   hits), a throw, or a melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled
+   against 10**). All the usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
+   **Against a surprised target (step 3 passed), a hit takes them Down** (that's the takedown); **Ogryns, brutes and
+   bosses** aren't put Down by one: it drops them **two steps** instead. Armour doesn't stop it (it goes for the throat
+   and the gaps). **Not surprised (step 3 failed): it's a normal hit** (a step), and the fight is on.
+   - **Kill or keep (an enemy target):** the sneak's call before the roll. **Kill: dead** (no survival d6). **Keep: Down
+     at exactly 1.0**, alive. **One of the Light taken down is Down, never dead from it** (Breaking and Down: they die only
+     if finished off; the sneak finishing them is another beat).
+5. **The quiet roll (d20), after the takedown (the player, day 54):** was it silent? **d20 + DEX (an assassin +2 on a
+   quiet takedown; an infiltrator's +2 on DEX rolls) against the target's d20 + STR** (the struggle, the gasp, the
+   kicked bucket; a tie goes to the sneak). **Win: a quiet takedown: nobody past arm's reach hears it.** **Lose: it's
+   heard:** everyone near turns toward the noise. **Only with a quiet weapon** (a knife, a garrotte, a needle, a bow, a
+   silenced gun, bare hands); **anything else is loud, no roll:** everyone near hears.
 - **Enemy infiltrators who start hidden** (roles.md) rolled their going-in before the fight: **the DM rolls it hidden**
   (dm-notes) and shows it when they come out; on a fail, the Light member with the best Perception saw something, and
   the spotting check (step 1) is the player's.
 - **After the takedown** they're out of stealth; going back in is step 1 again (their next main thing).
+- **An auspex finds them (the player, day 54):** whoever holds an auspex (Brenner's rig; an enemy vox/auspex) can sweep
+  for a hidden sneak in its range, **as their beat's main thing: d20 + INT (+ a specialty that covers it: Brenner's tech
+  +2) against the sneak's d20 + DEX.** **Win: found** (they're seen: out of stealth). Lose: nothing on the screen. (The
+  enemy vox/auspex's own rule still stands: **their group can't be ambushed** while they're on the team.)
 
 ### Roll checklist (set by the player, Ash on Ostrava session 10; expanded day 34)
 
