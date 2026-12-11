@@ -523,6 +523,8 @@ himself and the enemy.*
 
 **Who has it:** every league except commoners.
 
+**Look:** Bare, scarred arms and fresh cuts, often shirtless, veins standing out, spit at the mouth. Breathing hard before the fight even starts; can't stand still; laughs or screams.
+
 **Starts the fight normal.** Once they make contact, they get behind cover and
 dose up, then they're drugged out of their mind and want to kill something close.
 Charges the nearest target, ignores orders and cover. **Doses: +2 in melee and
@@ -533,6 +535,8 @@ fighting a beat after going Down.**
 ## Bomb zealot
 
 **Who has it:** cultists, raiders, pirates.
+
+**Look:** Wild-eyed and calm at once; scripture and prayers painted on the skin; a death grip on a trigger cord. Sings or prays out loud while walking at you.
 
 A cultist who wants to die well. Runs straight at the party (or a vehicle, or a
 door) with explosives strapped on. **If they reach their target, they go off.**
@@ -552,6 +556,8 @@ pressured too much.*
 
 **Who has it:** cultists only.
 
+**Look:** Marked by their god where it shows (Nurgle: rot, flies, bloat; Khorne: brands and blood; Tzeentch: shifting colours, extra eyes; Slaanesh: piercings, perfume, faces too perfect). The other cultists treat them like something holy.
+
 A cultist touched by their god (catalogue, Heretic and cult items, Blessed
 cultists). Fanatical, unafraid, often the one others rally around. Their god's
 blessing shapes how they fight: Khorne charges, Nurgle shrugs off hits,
@@ -566,6 +572,8 @@ Khorne, 2 beats in all.
 
 **Who has it:** every league except commoners. (Player design, Ash on Ostrava session 9; also a Light
 subclass: Varga.)
+
+**Look:** **The pack is the biggest giveaway**, and maybe a helmet. Scorched boot soles and singed trouser legs from the jets, goggles, a scarf against the wind. Restless, always looking up for a ledge; lands in a crouch.
 
 Wears a jump pack or lift pack. Comes out into the air on purpose, to draw every eye,
 moves fast from point to point overhead, and shoots down in quick strings.
@@ -589,6 +597,8 @@ middle of the enemy team.*
 ## Duelist
 
 **Who has it:** every league except commoners. (Player design, Ash on Ostrava session 9.)
+
+**Look:** Neat and proud: a good coat kept clean, gloves, a duelling scar or several. Stands side-on, calls out or salutes before a fight, watches the opponent's hands. **Giving them the respect of the one-on-one can sometimes win you something later...**
 
 Wants the fight, and pushes up as far and as fast as they can. Carries a **one-handed gun
 and a sword** (changed by the player, Ash on Ostrava session 10): a pistol, an SMG, or a shotgun
