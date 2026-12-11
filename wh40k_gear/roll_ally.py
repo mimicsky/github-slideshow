@@ -54,7 +54,8 @@ OPPOSITES = [("Eagle-eyed", "Short-sighted"), ("Keen hearing", "Hard of hearing"
              ("Brawler", "Weak swing"), ("Strong swing", "Hesitant"), ("Silver tongue", "Awkward"), ("Steady hands", "Bad aim"),
              ("Shooter born in heaven", "Shaky hands"), ("Agile", "Clumsy"), ("Light on their feet", "Slower"),
              ("Lucky bastard", "Frick you"), ("Veteran specialist", "Initiate specialist"),
-             ("Scrounger", "Overlook"), ("Good arm", "Weak arc")]
+             ("Scrounger", "Overlook"), ("Good arm", "Weak arc"),
+             ("Strong will", "Weak minded"), ("Brave", "Weak minded"), ("Iron will", "Weak minded")]
 def clashes(a, b):
     return any({a, b} == {x, y} for x, y in OPPOSITES)
 
