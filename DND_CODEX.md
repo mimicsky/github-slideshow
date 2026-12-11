@@ -874,13 +874,14 @@ heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md
 4. **The attack (d20): the takedown itself.** The strike, rolled as usual: a shot against the range number (Shots and
    hits), a throw, or a melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled
    against 10**). All the usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
-   **Against a surprised target (step 3 passed), a hit takes them Down** (that's the takedown); **Ogryns, brutes and
-   bosses** aren't put Down by one: it drops them **two steps** instead. Armour doesn't stop it (it goes for the throat
-   and the gaps). **Not surprised (step 3 failed): it's a normal hit** (a step), and the fight is on.
-   - **Kill or keep (an enemy target):** the sneak's call before the roll. **Kill: dead** (no survival d6). **Keep: Down
-     at exactly 1.0**, alive. **One of the Light taken down is Down, never dead from it** (Breaking and Down: they die only
-     if finished off; the sneak finishing them is another beat).
-5. **The quiet roll (d20), after the takedown (the player, day 54):** was it silent? **d20 + DEX (an assassin +2 on a
+   **Against a surprised target (step 3 passed), a hit is a guaranteed crit** (the player, day 54): **it drops one extra
+   step** (Shots and hits, Crit; against armour that would have shrugged it, 1.0 flat; Too weak to matter still
+   applies), with the weapon's own crit effects. **Not surprised (step 3 failed): a normal hit** (a step), and the fight is on.
+   - **Down, dead or alive** by the normal rules (house rule 4; Breaking and Down): below 1.0 an enemy is dead, at exactly
+     1.0 they roll the survival d6 after; bare hands and sleep darts stop at 1.0. **One of the Light is never killed by
+     it**: they stop at 1.0, Down (finishing them is another beat).
+5. **The quiet roll (d20), after the strike (the player, day 54):** was it silent? (A target still standing can
+   still shout on their own turn.) **d20 + DEX (an assassin +2 on a
    quiet takedown; an infiltrator's +2 on DEX rolls) against the target's d20 + STR** (the struggle, the gasp, the
    kicked bucket; a tie goes to the sneak). **Win: a quiet takedown: nobody past arm's reach hears it.** **Lose: it's
    heard:** everyone near turns toward the noise. **Only with a quiet weapon** (a knife, a garrotte, a needle, a bow, a
