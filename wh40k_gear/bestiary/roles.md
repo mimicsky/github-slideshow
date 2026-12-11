@@ -620,6 +620,8 @@ cover counts for +2 more against shots at them** (the player's "+10%", as a d20 
 
 **Who has it:** every league except commoners. (Player pick, Ash on Ostrava session 9.)
 
+**Look:** Calm, a little apart from the fight; a map case or a slate, a handset at the ear. The better uniform; points with two fingers; never runs.
+
 The group's brain. The leader is the group's voice; the commander picks the target
 and the person, and stays where they can see the whole fight. **Once a beat, gives
 one ally a direct order (it doesn't use the commander's own action that beat): that
@@ -648,6 +650,8 @@ one is present.*
 session 9; renamed from Pilot, end of session 9, to set it apart from the ship's
 Navigator crew post.)
 
+**Look:** A flight suit or jacket, a leather cap with goggles, a scarf, a swagger. Talks with their hands to show the angles; first to the drink.
+
 Air-to-ground and gunship work.
 
 At home in anything with an engine. **In a vehicle:** a **strafing run** (1 beat) hits
@@ -665,6 +669,8 @@ strafing run on the same target gets +2.*
 
 **Who has it:** every league except commoners. (Player pick, session 9.)
 
+**Look:** A notebook or a slate, a pencil behind the ear; lies flat beside the sniper or up on a rooftop, muttering ranges and wind. **Calls targets out for their team, on the vox or out loud.**
+
 Eyes for the guns. Hangs back with magnoculars, an auspex or a scope. **Spends 1 beat
 marking a target, by shouting it or over comms; a shout lets the target know they're
 marked. The next beat, every ally who shoots at that target gets +2, and the target
@@ -679,6 +685,8 @@ the marked target becomes everyone's highest-value target.*
 ## Tracker
 
 **Who has it:** all six leagues. (Player pick, session 9.)
+
+**Look:** A weathered outdoor face and a hunting cloak, mud to the knee. Kneels to touch the ground and sniffs the air; quiet, eyes on the trail.
 
 Hunter. Reads ground, blood, dust and air vents. **+2 to find hidden enemies, tracks
 and traps** (a spotted trap can be avoided or used); **an enemy can't break contact
@@ -716,6 +724,8 @@ a bow, who feeds their family off it.
 ## Zealot
 
 **Who has it:** all six leagues. (Player pick, session 9.)
+
+**Look:** Robes, a holy book or a string of beads, scripture painted on the skin, burning eyes. Shouts sermons the whole fight, and the crowd hangs on every word. **A loud, commanding presence: usually harsh, and does whatever it takes to win.**
 
 Burns with faith, for the Emperor or for a dark god. Fights in front and never
 stops shouting. **Their side gets +1 on nerve, and while the zealot stands their
