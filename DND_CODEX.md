@@ -26,6 +26,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | **Part 6:** the settings table, "How the player likes to play" | **Always** |
 | **Part 6, house rules 1-6:** near-miss, variant pairing, hidden DCs, narrative mode (health numbers and states), the exchange, shot chains | **Always** |
 | **Part 6:** Cover, Roll checklist (with Stacking), A beat, Shots and hits, Breaking and Down, Matches, bouts and knife bouts | **Always** |
+| Part 6: Stealth (infiltrators and assassins: going in, moving, coming out, the attack, the takedown) | An infiltrator or assassin hides or strikes (an enemy, or Nessa) |
 | **A fight is on or starting:** the campaign's **Fight checklist** (Ash on Ostrava: the campaign README), every step, before the first die | **Always, in every fight** |
 | **Part 7:** Describing the world (no option menus, layout is free) | **Always** |
 | **Part 8:** The reskin, Armour, Weapons (incl. named and rebuilt weapons) | **Always** |
@@ -806,6 +807,53 @@ side it blocks. Shots from behind or above it ignore it.
 - **Light cover breaks**: two or three heavy hits (or a shotgun at close range) and it's gone.
 - **Grenades** and flames ignore cover that doesn't close over the target.
 - **Suppressed** targets stay down in their cover (Morcant's -2 applies to their shots).
+
+### Stealth: infiltrators and assassins (set by the player, Ash on Ostrava day 54; DRAFT, numbers the DM's)
+
+**Who:** anyone with the **Infiltrator** or **Assassin** role, enemy or ally (Nessa: the player, 'the one I have is
+practically useless'). Everyone else still hides with a plain Stealth roll. Five steps, each its own d20:
+
+**The number (by the surroundings, where he goes in or comes out):**
+
+| Surroundings | Number |
+| --- | --- |
+| **Lots of cover:** a city street, a hive, a crowded market, a dark warehouse, thick woods, a ship's guts | **8** |
+| **Some cover:** a village, a farmyard, a compound, scrub, a ship's decks | **12** |
+| **Little cover:** hedged fields, a lit yard, a wide hall | **15** |
+| **Open:** an open field, flat ground, a bare deck in the light | **18** |
+
+**Night, smoke, rain or loud noise: -2 to the number.** Bright white armour still +2 (Rulings).
+
+**His roll:** d20 + DEX + his stealth bonuses (a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
++1, Loud -1; quiet kit by its catalogue entry: dark rags, chameleoline; a Shadow seal +1).
+
+1. **Going in (d20).** **Pass: he's hidden, and he can't be spotted** while he stays in stealth (only what hits an area
+   finds him: a flamer, a grenade on his spot). **Fail: he still goes into stealth, but someone saw him go in, or where
+   he was heading.** Whoever saw can **look for him or follow him** (Perception, or tracking for a tracker): **d20 + WIS
+   (+ Perception proficiency, Eagle-eyed +1, a tracker's +2) against his going-in total, as their beat's main thing;**
+   a hit finds him (he's seen: out of stealth).
+2. **Moving.** He moves his normal distance each beat (A beat: the short move, or a sprint as the whole beat) toward
+   wherever he's going. No roll while he moves.
+3. **Coming out (d20),** against the number where he comes out. **He has to come out once he's within ~15 m of his
+   target** (no closer unseen), or **sooner, whenever he chooses.** Coming out is a rush: **he closes the last ~15 m and
+   strikes in the same beat.** **Pass: the target never sees him coming: surprised** (A beat, Surprise: +2 on the attack,
+   no defence, no action this beat). **Fail: the target sees him at the last moment:** no surprise; he defends and acts
+   as normal.
+4. **The attack (d20):** the strike, rolled as usual: a shot against the range number (Shots and hits), a throw, or a
+   melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled against 10**). All the
+   usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
+5. **The takedown (d20), if the attack hit:** **d20 + the better of STR or DEX against the target's d20 + STR**
+   (he's fighting it off; a surprised target still resists). **Win (a tie is his): the target goes Down at once,
+   whatever his health.** **Lose: it's a normal hit** (a step), and the target is still up and can shout or fight.
+   - **Quiet or loud:** with a quiet weapon (a knife, a garrotte, a needle, a bow, a silenced gun, bare hands) it's a
+     **quiet takedown: nobody past arm's reach hears it.** Anything else is **loud**: still Down, but everyone near hears.
+   - **Kill or keep:** his call before he rolls. **Kill: dead** (no survival d6). **Keep: Down at exactly 1.0**, alive.
+   - **Armour doesn't stop a takedown** (it goes for the throat and the gaps); **Ogryns, brutes and bosses** aren't put
+     Down by one: a won takedown drops them **two steps** instead.
+- **Enemy infiltrators who start hidden** (roles.md) rolled their going-in before the fight: **the DM rolls it hidden**
+  (dm-notes) and shows it when he comes out; on a fail, the Light member with the best Perception saw something, and
+  the spotting check (step 1) is the player's.
+- **After the takedown** he's out of stealth; going back in is step 1 again (his next main thing).
 
 ### Roll checklist (set by the player, Ash on Ostrava session 10; expanded day 34)
 
