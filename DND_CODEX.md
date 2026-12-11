@@ -820,7 +820,7 @@ practically useless'). **Only these two roles** use the five steps below, each i
 ~15 m.) A miss by 1-2 gets through, but someone half-noticed something (house rule 1); **a fail: they're noticed**, and
 the watchers can look for them (step 1's Perception check). Standing still in a hiding spot, no new roll.
 
-**The number (by the surroundings, where he goes in or comes out):**
+**The number (by the surroundings, where they go in or come out):**
 
 | Surroundings | Number |
 | --- | --- |
@@ -831,38 +831,38 @@ the watchers can look for them (step 1's Perception check). Standing still in a 
 
 **Night, smoke, rain or loud noise: -2 to the number.** Bright white armour still +2 (Rulings).
 
-**His roll:** d20 + DEX + his stealth bonuses (**an infiltrator +2 on every DEX roll**: roles.md; a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
+**Their roll:** d20 + DEX + their stealth bonuses (**an infiltrator +2 on every DEX roll**: roles.md; a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
 +1, Loud -1; quiet kit by its catalogue entry: dark rags, chameleoline; a Shadow seal +1; **noisy plate: carapace and
 heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md, Armour; the player, day 54).
 
-1. **Going in (d20).** **Pass: he's hidden, and he can't be spotted** while he stays in stealth (only what hits an area
-   finds him: a flamer, a grenade on his spot). **Fail: he still goes into stealth, but someone saw him go in, or where
-   he was heading.** Whoever saw can **look for him or follow him** (Perception, or tracking for a tracker): **d20 + WIS
-   (+ Perception proficiency, Eagle-eyed +1, a tracker's +2) against his going-in total, as their beat's main thing;**
-   a hit finds him (he's seen: out of stealth).
-2. **Moving.** He moves his normal distance each beat (A beat: the short move, or a sprint as the whole beat) toward
-   wherever he's going. No roll while he moves.
-3. **Coming out (d20),** against the number where he comes out. **He has to come out once he's within ~15 m of his
-   target** (no closer unseen), or **sooner, whenever he chooses.** Coming out is a rush: **he closes the last ~15 m and
-   strikes in the same beat.** **Pass: the target never sees him coming: surprised** (A beat, Surprise: +2 on the attack,
-   no defence, no action this beat). **Fail: the target sees him at the last moment:** no surprise; he defends and acts
-   as normal.
+1. **Going in (d20).** **Pass: they're hidden, and they can't be spotted** while they stay in stealth (only what hits an
+   area finds them: a flamer, a grenade on their spot). **Fail: they still go into stealth, but someone saw them go in, or
+   where they were heading.** Whoever saw can **look for them or follow them** (Perception, or tracking for a tracker): **d20 + WIS
+   (+ Perception proficiency, Eagle-eyed +1, a tracker's +2) against their going-in total, as the watcher's beat's main thing;**
+   a hit finds them (they're seen: out of stealth).
+2. **Moving.** They move their normal distance each beat (A beat: the short move, or a sprint as the whole beat) toward
+   wherever they're going. No roll while they move.
+3. **Coming out (d20),** against the number where they come out. **They have to come out once they're within ~15 m of
+   their target** (no closer unseen), or **sooner, whenever they choose.** Coming out is a rush: **they close the last
+   ~15 m and strike in the same beat.** **Pass: the target never sees them coming: surprised** (A beat, Surprise: +2 on the attack,
+   no defence, no action this beat). **Fail: the target sees them at the last moment:** no surprise; the target defends and
+   acts as normal.
 4. **The attack (d20):** the strike, rolled as usual: a shot against the range number (Shots and hits), a throw, or a
    melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled against 10**). All the
    usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
 5. **The takedown (d20), if the attack hit:** **d20 + the better of STR or DEX against the target's d20 + STR** (**an
    assassin +2 on a quiet takedown**; an infiltrator's +2 on DEX rolls counts when it's on DEX: roles.md)
-   (he's fighting it off; a surprised target still resists). **Win (a tie is his): the target goes Down at once,
-   whatever his health.** **Lose: it's a normal hit** (a step), and the target is still up and can shout or fight.
+   (the target fights it off; a surprised target still resists). **Win (a tie goes to the sneak): the target goes Down
+   at once, whatever their health.** **Lose: it's a normal hit** (a step), and the target is still up and can shout or fight.
    - **Quiet or loud:** with a quiet weapon (a knife, a garrotte, a needle, a bow, a silenced gun, bare hands) it's a
      **quiet takedown: nobody past arm's reach hears it.** Anything else is **loud**: still Down, but everyone near hears.
-   - **Kill or keep:** his call before he rolls. **Kill: dead** (no survival d6). **Keep: Down at exactly 1.0**, alive.
+   - **Kill or keep:** their call before they roll. **Kill: dead** (no survival d6). **Keep: Down at exactly 1.0**, alive.
    - **Armour doesn't stop a takedown** (it goes for the throat and the gaps); **Ogryns, brutes and bosses** aren't put
      Down by one: a won takedown drops them **two steps** instead.
 - **Enemy infiltrators who start hidden** (roles.md) rolled their going-in before the fight: **the DM rolls it hidden**
-  (dm-notes) and shows it when he comes out; on a fail, the Light member with the best Perception saw something, and
+  (dm-notes) and shows it when they come out; on a fail, the Light member with the best Perception saw something, and
   the spotting check (step 1) is the player's.
-- **After the takedown** he's out of stealth; going back in is step 1 again (his next main thing).
+- **After the takedown** they're out of stealth; going back in is step 1 again (their next main thing).
 
 ### Roll checklist (set by the player, Ash on Ostrava session 10; expanded day 34)
 

@@ -18,7 +18,8 @@ zealot's grunts don't flee while he stands, even brittle commoners with their pr
 **Looks (the player, day 54):** each role has a **Look**: clothes, headwear, marks and manner only. **Armour and
 weapons are rolled, so a look never names them.** **Each Look is an example, not a uniform:** use it, change it or
 ignore it; the DM dresses each person by who they are, their league and their wealth (a Poor cultist and a Wealthy
-traitor elite in the same role look nothing alike). Grunts get no trick; a role's trick is its bold rule.
+traitor elite in the same role look nothing alike). Grunts get no trick; a role's trick is its bold rule. **Looks and role text say they/them: any role can be anyone**
+(the player, day 54: don't let 'he' turn every assassin into a man); the person's own pronouns come when they're rolled.
 
 ## Index (open only the roles in the fight)
 
@@ -28,7 +29,7 @@ traitor elite in the same role look nothing alike). Grunts get no trick; a role'
 
 **Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
 
-**Look:** Work clothes or his league's uniform gone shabby, a cap or a rag tied over his head, a pouch or two on the belt. Keeps low, and keeps glancing at whoever's in charge.
+**Look:** Work clothes or their league's uniform gone shabby, a cap or a rag tied over the head, a pouch or two on the belt. Keeps low, and keeps glancing at whoever's in charge.
 
 The rank and file. Wants to live through this. Shoots from cover, follows whoever
 is shouting orders, ducks when shot at, and is the first to run when the leader
@@ -42,7 +43,7 @@ surrender while the leader stands (fanatics and fallen professionals).*
 
 **Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
 
-**Look:** Sleeves rolled or torn off for swinging, taped knuckles, a scarf over his face; often the scrappiest-looking of the lot. Moves in a crouch, cover to cover.
+**Look:** Sleeves rolled or torn off for swinging, taped knuckles, a scarf over the face; often the scrappiest-looking of the lot. Moves in a crouch, cover to cover.
 
 The ones who couldn't get a gun, or prefer not to. Rushes when the group rushes,
 hangs back otherwise. Waits behind cover for the enemy to come close, **moves from
@@ -60,7 +61,7 @@ to cover far better than the rest.*
 
 **Who has it:** all six leagues.
 
-**Look:** A hood, a cloak or a draped sheet of scrap and cloth strips to break his shape; mud to the knees from crawling into position; a cord round his neck for a scope cap or magnoculars. Still for hours.
+**Look:** A hood, a cloak or a draped sheet of scrap and cloth strips to break their shape; mud to the knees from crawling into position; a cord round the neck for a scope cap or magnoculars. Still for hours.
 
 Patient and cold, and **harder to spot**. Picks a high or distant spot, waits for a
 shot, and aims for the important people on a team and anyone exposed. **Moves after
@@ -82,7 +83,7 @@ shooting** on his shooting lines (changed with the player, day 36 cleanup).*
 
 **Who has it:** all six leagues.
 
-**Look:** Scorched sleeves, singed eyebrows, burn scars on the hands, something stuffed in the ears; spare pins and fuses tucked in a hatband. Counts his grenades on his fingers.
+**Look:** Scorched sleeves, singed eyebrows, burn scars on the hands, something stuffed in the ears; spare pins and fuses tucked in a hatband. Counts grenades on their fingers.
 
 Likes clusters. Thinks in **three ways**: waits for a team to bunch up and lobs into
 the cluster; throws to **flush people out of cover** for the shooters; and goes for
@@ -105,7 +106,7 @@ shots) (changed with the player, day 36 cleanup).*
 
 **Who has it:** all six leagues.
 
-**Look:** Big and broad (he carries the gun); padded shoulders on his coat where it rides; wraps in his ears, or none and half deaf; sweat-dark from hauling. Walks heavy.
+**Look:** Big and broad (they carry the gun); padded shoulders on the coat where it rides; wraps in the ears, or none and half deaf; sweat-dark from hauling. Walks heavy.
 
 One soldier with a heavy gun. Sets up somewhere solid and hoses the lane the party
 has to cross. **Suppresses: anyone they're firing at takes -2 on their shots.** Slow
@@ -129,7 +130,7 @@ suppression (changed with the player, day 36 cleanup).*
 
 **Who has it:** cultists (looted guns; added by the player, day 48), raiders, pirates, traitor soldiers, traitor elites.
 
-**Look:** Two who've worked together a long time: the gunner broad and slow, the loader wiry with a tool roll on his belt. They talk in grunts and nods.
+**Look:** Two who've worked together a long time: the gunner broad and slow, the loader wiry with a tool roll on the belt. They talk in grunts and nods.
 
 Two people, gunner and loader, on a big gun. Takes a strong position early and holds
 it. **One roll, two bodies: it takes two kills to silence it.** **Kill one and the gun
@@ -146,7 +147,7 @@ ground.*
 
 **Who has it:** raiders, pirates, traitor soldiers, traitor elites.
 
-**Look:** Heat-scarred hands and a blistered sleeve on the gun arm, welder's goggles pushed up on the forehead, hair singed short, a vent-tool on the belt. Watches his gun more than the fight.
+**Look:** Heat-scarred hands and a blistered sleeve on the gun arm, welder's goggles pushed up on the forehead, hair singed short, a vent-tool on the belt. Watches the gun more than the fight.
 
 Looks for a big shot on a **priority target**: armour, a door, a vehicle, whoever
 looks most important or dangerous. Careful about heat; will vent rather than risk
@@ -161,7 +162,7 @@ overheated, even with a backup weapon.*
 
 **Who has it:** every league except commoners.
 
-**Look:** Soot to the elbows, no eyebrows, a face wrapped in a scorched scarf; the smell of promethium arrives before he does. Often bald from old burns.
+**Look:** Soot to the elbows, no eyebrows, a face wrapped in a scorched scarf; the smell of promethium arrives before they do. Often bald from old burns.
 
 Wants to be close and loves close quarters. Clears cover by burning it, and **sprays
 fire over cover to suppress** whoever is behind it. Moves forward behind other
@@ -182,7 +183,7 @@ beat.*
 
 **Who has it:** every league except commoners.
 
-**Look:** Missing a finger or two; wire spools and pliers on a cord, pockets bulging, a lamp strapped to his cap. Talks loud: his ears ring.
+**Look:** Missing a finger or two; wire spools and pliers on a cord, pockets bulging, a lamp strapped to the cap. Talks loud: their ears ring.
 
 Mines the approach, rigs doors, blows cover out from under the party. **Their traps
 can be spotted with a Perception check.** Prefers to fight before the fight: traps
@@ -197,7 +198,7 @@ run into you and blow themselves up.*
 
 **Who has it:** all six leagues.
 
-**Look:** A red rag or a cross tied on the arm so his side knows who to call; blood to the wrists, sleeves pushed up. Moves crouched from body to body.
+**Look:** A red rag or a cross tied on the arm so their side knows who to call; blood to the wrists, sleeves pushed up. Moves crouched from body to body.
 
 Stays behind the line and drags the wounded back. **Patches one ally a beat: gives
 them back one health step (+1.0), once per person** (Badly hurt to Hurt, Hurt to Grazed, Grazed to Fine; **a Down
@@ -218,7 +219,7 @@ someone who's Down.*
 
 **Who has it:** cultists, raiders, pirates.
 
-**Look:** A crazy person. Either he barely speaks, or he has that look: wild, too-bright eyes, a grin at the wrong moments. Stained fingers and a stained smock, a magnifying lens on a headband, needle marks up his own arms; vials clink in his pockets.
+**Look:** A crazy person. Either they barely speak, or they have that look: wild, too-bright eyes, a grin at the wrong moments. Stained fingers and a stained smock, a magnifying lens on a headband, needle marks up their own arms; vials clink in their pockets.
 
 The medic's ugly cousin. **Doses allies with combat drugs at the start of the fight
 and again mid-fight.** **The ally gets the drug he was given: that drug's own effect and its own backfire, not a
@@ -245,7 +246,7 @@ prisoners. **Their bag is loot, and a crime to keep.**
 
 **Who has it:** all six leagues.
 
-**Look:** Often the oldest of them, or whoever carries the biggest, baddest gun (the Ork way). Something marks him out: a better coat, a sash, a badge or a feather in his hat, a preacher's stole, an officer's cap. Stands where he can be seen; a loud voice and a pointing hand.
+**Look:** Often the oldest of them, or whoever carries the biggest, baddest gun (the Ork way). Something marks them out: a better coat, a sash, a badge or a feather in the hat, a preacher's stole, an officer's cap. Stands where they can be seen; a loud voice and a pointing hand.
 
 The voice of the group: preacher, boss, captain, sergeant or officer. Stays where
 they can see and be heard, **gives orders (+1 to their side's rolls)**, and keeps the
@@ -271,7 +272,7 @@ Down. Killing them has little effect.*
 
 **Who has it:** every league except commoners.
 
-**Look:** Big, still and watchful, never more than a step from the one he guards. Scarred knuckles, a broken nose; his eyes on the room, not on the fight in front of him.
+**Look:** Big, still and watchful, never more than a step from the one they guard. Scarred knuckles, a broken nose; their eyes on the room, not on the fight in front of them.
 
 Shield, armour, and loyalty. **Sticks to the leader; with no leader, guards the most valuable specialist** (the witch, the heavy, the vox man). **Once a beat, can take a hit aimed at the one they guard.** Doesn't chase; stays put.
 
@@ -283,7 +284,7 @@ Shield, armour, and loyalty. **Sticks to the leader; with no leader, guards the 
 
 **Who has it:** traitor soldiers, traitor elites; and loyal ones on our side (a commissar; Rolling new people, below).
 
-**Look:** A long coat and a peaked cap (a commissar's, or the boss executioner's own version), a stiff back, spotless boots in a filthy fight. His own men won't meet his stare.
+**Look:** A long coat and a peaked cap (a commissar's, or the boss executioner's own version), a stiff back, spotless boots in a filthy fight. Their own side won't meet their stare.
 
 A renegade commissar, a commissar, or the boss's executioner: **a tactical anchor who leads by
 example**, jumps into the battle and can snowball a fight around fast. **Watches their own side and
@@ -306,7 +307,7 @@ the other just as much.** (Changed by the player, Ash on Ostrava day 48.)
 
 **Who has it:** every league except commoners.
 
-**Look:** **The icon is the giveaway: he always has it**, the banner or the icon on its pole, held high where everyone can see it. Robes or a tabard in the faction's colours, its sign painted on his face or chest, prayer strips or trophies hanging off him. Chants, and stands tall in the open.
+**Look:** **The icon is the giveaway: they always have it**, the banner or the icon on its pole, held high where everyone can see it. Robes or a tabard in the faction's colours, its sign painted on the face or chest, prayer strips or trophies hanging off them. Chants, and stands tall in the open.
 
 Carries the banner, idol or colours. Stays near the middle where it can be seen.
 **Allies within sight of the icon get +1 to rolls.** Fanatical about it; won't
@@ -324,6 +325,8 @@ their basic grunts, melee and ranged, charge.*
 ## Rogue psyker
 
 **Who has it:** every league except commoners.
+
+**Look:** Something's wrong about them: nosebleeds, frost or static on the skin, eyes that won't settle, hair gone white early; lamps flicker nearby. Often hooded, or hung with charms they made themselves. Looks off in random directions for no reason, talks to themselves, stares into nothing. Their own side gives them room and doesn't react: anyone who's been around a psyker knows what's up. But sometimes, when bad things happen, you see it too.
 
 Unsanctioned and dangerous, mostly to themselves. Uses powers when they feel safe
 or desperate. **When charging a power, they get into cover first if they can** (a charge
@@ -348,6 +351,8 @@ their team starts to lose, they panic and push it more: -1 to their Perils trigg
 ## Vox / auspex
 
 **Who has it:** all six leagues.
+
+**Look:** A headset or an earpiece with a mic on a cord, cables taped down the arm, a wrist readout lighting the face. Head stuck to the screen, always muttering into it, staying low near the back; waves people away when they try to talk: busy, always busy.
 
 Carries a vox, an auspex, or both: the eyes and ears. Calls in help, warns the
 others, stays behind cover more, and only fights when they need to. **Kill them
@@ -376,6 +381,8 @@ fall back to make the call.*
 
 **Who has it:** every league except commoners.
 
+**Look:** Oil to the elbows, a tool roll and a pouch of parts, sometimes a mechanical eye or hand; a heretek wears scraps of Mechanicus red with the holy signs scratched out or turned. Murmurs to machines. Keeps to themselves, always busy with something; usually the one who modifies and makes things for the team, so people come to them asking for it.
+
 Fixes things mid-fight: clears jams, restarts a dead turret, re-arms a mine. Sets
 up an auto-turret or locks a door the party needs. **Each of these costs 1 beat.**
 A heretek may **jam the party's vox, making it unusable** (they cut it off but
@@ -385,6 +392,8 @@ party to follow. Protected by the others when possible.
 ## Breacher
 
 **Who has it:** every league except commoners.
+
+**Look:** Squat, or broad and fast; elbows and knees scuffed raw from doorways, plugs in the ears. Always first at the door. Always moving, checking corners, every step in a room slicing the pie (taking a doorway angle by angle).
 
 Goes through doors first. Shields, shotguns, SMGs, always ready; rushes straight
 into the room. Loves tight spaces: **+1 to shooting in close quarters.** Out in
@@ -399,6 +408,8 @@ taking pot shots at you, then rush in with melee.*
 ## Assassin
 
 **Who has it:** cultists, raiders, pirates, traitor elites.
+
+**Look:** Plain and forgettable: drab clothes, a hood or a scarf, nothing that shines; you look right past them in a crowd. Up close: calm eyes, small scars on the hands. Quiet, and only talks when talked to; good at being still, and good at faking things.
 
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
 going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on a quiet takedown** (the takedown roll,
@@ -701,22 +712,22 @@ chance comes up.*
 ## Bow master
 
 **Who has it:** **commoners only** (the player, Ash on Ostrava day 54). The **bow hunter**: the village's best shot with
-a bow, who feeds his family off it.
+a bow, who feeds their family off it.
 
 - **+5 on every shot with a bow** (a recurve or a compound bow; not crossbows, not guns). Stacks with the bow's own
-  bonuses and his DEX (a DEX role: +5 DEX levels).
-- **His kit:** a bow and a quiver (`enemies.json`, commoner; the catalogue's [bows.md](../catalogue/bows.md)): the arrow decides
-  what it gets through (metal arrows only dent flak; steel gets through flak), so he's deadly on the unarmoured and
-  mostly dents plate. **Silent:** his shots don't give him away (bows.md).
-- **Look (the player, day 54):** usually **hooded**; a **quiver** on his back and a **thigh quiver**, a **backpack**, arrows
-  sticking out of all of them; often the **bow slung across his back by its string**. (The look is how he's drawn; what
-  he actually carries is still the roller's kit and carry gear.)
-- **How he fights (the player, day 54):** from cover, at range, one target at a time. Two ways:
+  bonuses and their DEX (a DEX role: +5 DEX levels).
+- **Their kit:** a bow and a quiver (`enemies.json`, commoner; the catalogue's [bows.md](../catalogue/bows.md)): the arrow
+  decides what it gets through (metal arrows only dent flak; steel gets through flak), so they're deadly on the
+  unarmoured and mostly dent plate. **Silent:** their shots don't give them away (bows.md).
+- **Look (the player, day 54):** usually **hooded**; a **quiver** on the back and a **thigh quiver**, a **backpack**, arrows
+  sticking out of all of them; often the **bow slung across the back by its string**. (The look is how they're drawn;
+  what they actually carry is still the roller's kit and carry gear.)
+- **How they fight (the player, day 54):** from cover, at range, one target at a time. Two ways:
   - **Peek and duck** (codex Part 6, Cover): out, shoot, back in, like anyone.
-  - **Volley over cover:** he **stays in full cover** and lobs his arrows up and over it at the target, **at -3 on
-    each shot.** He never leaves full cover to do it, so he can't be shot back (except by what full cover never
+  - **Volley over cover:** they **stay in full cover** and lob their arrows up and over it at the target, **at -3 on
+    each shot.** They never leave full cover to do it, so they can't be shot back (except by what full cover never
     stops: through-cover guns, grenades round it, flamers).
-    **The arrows come down from above, so the target's cover only counts if it's roofed** (it closes over him: a
+    **The arrows come down from above, so the target's cover only counts if it's roofed** (it closes over them: a
     roof, an overhang, a bunker, a vehicle's hull). **Open-topped cover doesn't count** (a wall, crates, a sandbag line,
     a ditch): the volley ignores it, as grenades do (the player, day 54).
 
