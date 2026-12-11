@@ -749,6 +749,8 @@ rolled from the traitor-elite list (new recruits and NPCs) as a **loyal Skitariu
 the **tech-adept / heretek** role, roll a second d20; on **18-20** they are a Skitarius
 instead.
 
+**Look:** More machine than person: glowing mechanical eyes, a vox-grille where the mouth should be, Mechanicus red robes (a corrupted one: the red stained dark, the holy signs defaced). Speaks in bursts of machine code; moves with clockwork precision.
+
 The Mechanicus's soldiers: humans rebuilt with machine parts until they are barely
 human, obeying their Tech-Priests through data-links. Corrupted ones serve hereteks.
 
@@ -785,6 +787,8 @@ they never break while their master lives.*
 
 **Who has it:** traitor elites. (player-set, Ash on Ostrava day 44.)
 
+**Look:** Stiff and severe: the Lex badge worn where it shows, a slate of charges. Speaks in sentences and citations ('You are in violation...'), never smiles. **Calls enemies out by their book or register name: 'HERETIC!', 'SEXTUS MINORIUS, ONE-FOUR-ONE!'**
+
 A fallen Adeptus Arbites enforcer who still acts like the law: reads out charges,
 orders people to kneel, takes prisoners for confession and kills the ones who won't.
 **Arbites carapace** (heavy carapace on the front). Comes as **one of two kinds**
@@ -809,6 +813,8 @@ prisoner. **Never surrenders.**
 
 **Who has it:** all leagues (cultists, raiders, pirates, traitors, traitor elites, commoners), and
 allies. (player-set, Ash on Ostrava day 48.)
+
+**Look:** Older, grey at the temples, scars and an old campaign ribbon. Calm when nobody else is; moves without wasted effort; checks their gun without looking. **Their kit is worn right and set up for its best use: nothing clunky, everything where the hand expects it.**
 
 An old hand who has lived through more fights than anyone around them, and fights like it: no wasted
 shots, no wasted movement, never in the open longer than needed.
@@ -842,6 +848,8 @@ own ground.*
 
 **Who has it:** **allies only** (player-set, Ash on Ostrava day 48): novices of the Adepta Sororitas, met
 through the story (a convent, a mission, the Schola). Never rolled for enemies (a fallen version: not set).
+
+**Look:** Young, cropped hair, a novice's tabard in her order's colours, prayer beads at the belt. Earnest, fierce, a little too eager; sings hymns under fire. (The Sisters are women in the lore: 'her' is right here.)
 
 **A new Sister is rolled like anyone new, as a friendly** (the player, day 48; Rolling new people, below):
 STR and DEX by background (Stats, below), the **role d20** (1-15 a plain novitiate with no role yet;
@@ -905,6 +913,8 @@ PDF troopers; **traitor_elite**: storm troopers, Scions, Ordo teams), read the s
 **Who has it:** every league except commoners, and loyal ones from the recruit list. (Player design,
 Ash on Ostrava session 9; distinct from the brute/mutant: a real Ogryn, trained and
 kitted.)
+
+**Look:** Enormous, a head or two above anyone; small eyes, thick skull; scraps of a uniform that never fits. Loves big guns and shiny things. **Generally stupid, and talks very, very simply; shows off their gun and makes fun of anyone smaller than them (so almost everyone).**
 
 A giant abhuman, about 3 m tall: dumb, loyal, and it hits like a truck.
 
