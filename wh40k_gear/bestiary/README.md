@@ -39,7 +39,7 @@ Each enemy weapon (guns and melee) rolls a d100 for an attachment or special amm
 
 ## [Vehicles](vehicles.md)
 
-Light vehicles, APCs and tanks: when they show up (by mission type and wealth), hull points, what gets through their armour, the damage d6, and what the Light can answer them with (set by the player, day 47).
+Light vehicles, APCs and tanks, and **the four Valkyrie patterns** (the bus, the Regular, the attack Valk, the zippy; day 54): when they show up (by mission type and wealth), hull points, what gets through their armour, the damage d6, and what the Light can answer them with (set by the player, day 47).
 
 ## [Commoners (militia)](commoners.md)
 

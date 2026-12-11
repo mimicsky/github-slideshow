@@ -65,6 +65,28 @@ force's numbers.**
 - **The enemy's commander uses it like a chess piece** (codex: the enemy plays smart): to cut off a retreat,
   to carry a squad round a flank, to stand off at range where small arms can't hurt it.
 
+## Valkyries: four patterns (the player, Ash on Ostrava day 54; numbers and prices the DM's draft)
+
+The Imperium's airborne carrier comes in more than one build. The **Light flies the Regular** (Mira and Teo; its kit on the
+campaign sheet: the nose multi-laser, the rocket pods). The others can be bought (a yard, the Void Exchange, Kesh's
+refit) or met in the enemy's hands (rich traitor elites, pirates). **All of them are aircraft:** shots at them take
+**-3** while they're in the air (codex Gear rules, Airborne), they take **+2** for being a big target as any vehicle,
+and a **fighter pilot's** strafing run and evasive flying work in all four (roles.md, Fighter pilot).
+
+| Pattern | Seats | Hull | Armour | Guns | Speed | Price |
+| --- | --- | --- | --- | --- | --- | --- |
+| **The bus** ('Sky Talon' pattern, troop-hauler fit; in the lore the Sky Talon is the heavy-lift Valkyrie) | 2 pilots + **30 comfortable, 40 at most** | **6** | APC | A nose heavy belt stubber, two door guns; **no hardpoints** (all lift, no fight) | **Slow:** shots at it **+1**; evasive flying only -1 | **~350 TV** |
+| **The Regular** ('Valkyrie' pattern: the Light's) | 2 pilots + **15 comfortable, 20 at most** (the player, day 53) | **5** | APC | A nose gun (the Light's: a multi-laser), **two hardpoints** (rocket or Hellstrike pods), two door guns | Normal | **~300 TV** |
+| **The attack Valk** ('Vulture' pattern gunship, from the lore) | **2: pilot and gunner, no passengers** | **5** | APC | A nose heavy bolter, **four hardpoints** (pods, twin autocannons or a twin lascannon); **fires everything every beat** | Normal; **its strafing run drops a mob two steps** (a squad: a d6 + 2 hit) | **~400 TV** |
+| **The zippy** ('Sparrow' pattern light lifter: the DM's name, not from the lore) | 2 pilots + **4** | **3** | Light | **One light gun:** a nose heavy belt stubber or a light multi-laser | **Fast:** shots at it an extra **-1**; evasive flying **-3**; in and out in one beat for a light extraction | **~120 TV** (cheap to buy and to run) |
+
+- **Armour** reads off the three classes above: **APC** (only kraks, melta, plasma, autocannons, lascannons, demo charges,
+  the heavy rockets get through) or **Light** (carapace-grade: hellguns and heavy belt stubbers get through too). The zippy
+  is paper next to the others: that's the price of speed.
+- **Hurting them, wrecks, fire:** as any vehicle (Hurting it, above). **A downed aircraft crashes:** everyone aboard rolls
+  a d6, 1-2 a step, and the wreck burns (on fire).
+- **Door guns** are the passengers' to work (a heavy belt stubber or a heavy bolter on a pintle each side).
+
 ## The Light's answers
 
 Kraks (Tavi's, and Tiny's krak tube), melta bombs, **the three inferno pistols taken at Fourteen**, plasma,
