@@ -831,7 +831,8 @@ the watchers can look for them (step 1's Perception check). Standing still in a 
 **Night, smoke, rain or loud noise: -2 to the number.** Bright white armour still +2 (Rulings).
 
 **His roll:** d20 + DEX + his stealth bonuses (a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
-+1, Loud -1; quiet kit by its catalogue entry: dark rags, chameleoline; a Shadow seal +1).
++1, Loud -1; quiet kit by its catalogue entry: dark rags, chameleoline; a Shadow seal +1; **noisy plate: carapace and
+heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md, Armour; the player, day 54).
 
 1. **Going in (d20).** **Pass: he's hidden, and he can't be spotted** while he stays in stealth (only what hits an area
    finds him: a flamer, a grenade on his spot). **Fail: he still goes into stealth, but someone saw him go in, or where

@@ -48,7 +48,11 @@ quirk, a fail wastes half the plasteel). DM default amounts (the player may chan
 A chest plate alone reads as carapace inplate (codex, Armour: Part-armour). **Skitarii war plate** is heavy plasteel
 fitted to an augmetic body: it can't be worn by anyone else without a rebuild.
 
-No tier costs dodges or stealth (the player kept it that way).
+**Noisy plate (the player, Ash on Ostrava day 54): carapace and anything heavier (carapace / plasteel, heavy carapace,
+ceramite and up) is -4 on stealth.** **Wrapping the joints in cloth** (Ollin, about an hour a set; it stays wrapped till
+it's taken off) **brings it to -2, never better.** **Light armour costs nothing:** none, flak, reinforced flak, mesh, and
+carapace inplate (a chest plate over flak or mesh: Nessa's quiet kit). Enemy professionals wrap theirs: **traitor-elite
+infiltrators and assassins in carapace are -2** (DM default). No tier costs dodges (the player kept it that way).
 
 **Storm trooper carapace** (Tempestus pattern; looted or issue): **a carapace-tier set** (chest, back, arms and legs). Better made and cut closer, but **no other difference in the rules** (DM ruling, Ash on Ostrava day 48, the player asked).
 
