@@ -151,6 +151,47 @@ bolt rounds: everyone within ~6 m is hit through carapace. Fire 1-2 a pass.
   grenade throw; **miss by 1-2 and it still bursts close, at half effect (half a step, 0.5).**
 - **Reload:** **6 rockets, 12 TV** (rare; Munitorum, Free Traders); reloading takes a landing and ~10 minutes.
 
+## Valkyrie weapons (day 54)
+
+Four aircraft weapons for the Valkyrie patterns (bestiary vehicles.md, Valkyries: four patterns), designed with the player,
+Ash on Ostrava day 54 (**DRAFT: the numbers and prices are the DM's**). **Where they go:** a **door** pintle (the bus and
+the Regular), a **hardpoint** (the Regular's two, the attack Valk's four), or the **nose** (every pattern; the zippy's one
+light gun). **Mounted, so no STR needed and their mounted recoil.** Fired by the pilot (the nose), the second seat (the
+hardpoints) or a passenger (the doors).
+
+### Rotary autogun, 'Solid Cyclone' pattern (a minigun)
+
+(uncommon, 15 TV; Munitorum, Free Traders.) Six autogun barrels on a spinning drive. **Door, hardpoint or nose; mounted
+only.** **Spin-up: the first beat it only spins** (its main thing); **then strings of up to 20, no hit bonuses, recoil 0
+on the mount. Suppression -3.** **Autogun rounds:** through no armour and flak; reinforced flak and better shrug them
+(codex Part 8, Armour), so it's a crowd-sweeper, not an armour-breaker. **A 200-round drum** (10 strings); a spare drum
+0.5 TV empty, autogun rounds as usual. **The zippy's light gun** can be one.
+
+### Storm bolter, pintle mount
+
+(rare: the gun 45 TV + the pintle kit 3 TV.) The **Throne Armageddon storm bolter** ([bolt.md](bolt.md#storm-bolter-throne-armageddon-pattern))
+on a door pintle. **Strings of 6, recoil 0 on the pintle, no STR needed.** **Fed from a 100-round box** (about 16 strings)
+instead of its 30-round twin box. **A bolt's punch:** through everything up to semi power armour; **light vehicles** too.
+
+### 50 kg bomb, Munitorum drop pattern
+
+(uncommon, 8 TV each; Munitorum, Navy chandlers.) **Hung on a hardpoint, two to a hardpoint; dropped on a pass** over a
+spot the crew can see or has been called (a spotter, a vox). **The drop:** the pilot rolls **d20 + DEX against the hidden
+number for the spot** (like a rocket pod: a grenade's spot numbers, the height counted as the distance).
+- **On the spot (a hit):** **everyone within ~10 m drops two steps; ~10-20 m one step.** Cover that doesn't close over
+  them is gone in the blast; **roofed cover** halves it (one step, then none). **A vehicle on the spot takes 3 hull
+  points** (an APC or a tank from above); within ~10 m, 1.
+- **Miss by 1-2:** it lands close: **half effect** (one step within ~10 m, half a step out to ~20 m).
+- **Miss by 3+:** off the spot; the DM places it (**it can land on friends**).
+- **The bombing run** takes the aircraft low and straight: **that beat, shots at it lose half the airborne -3** (-1 only).
+
+### Las stormer, 'Kasr Tempest' pattern
+
+(rare, 60 TV; Mechanicus, Free Traders.) A rotary multi-laser, vehicle-grade, **fed from the aircraft's own power: no
+packs.** **Nose or hardpoint.** **Strings of up to 12, recoil 0. Hits like a hellgun** (through carapace). **Heat: after
+every 3 strings it must vent for a beat** (no shots), or the next string jams it till the beat after. **Vehicles:** through
+**light vehicles**; APCs shrug it. Hums, then screams.
+
 ## Las-cannon, medium tripod emplacement
 
 **Las-cannon, medium tripod emplacement** (rare, 35 TV; re-tuned with the player, day 47, so the bigger gun

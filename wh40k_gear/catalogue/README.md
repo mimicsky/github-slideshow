@@ -509,5 +509,6 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Hellstrike launcher, 'Bone'ead' pattern (Ogryn)](heavy.md#hellstrike-launcher-boneead-pattern-ogryn) (brutes only, Valkyrie missiles)
 - [Man-portable multi-laser](heavy.md#man-portable-multi-laser)
 - [Valkyrie bolt-rocket pods, pair](heavy.md#valkyrie-bolt-rocket-pods-pair)
+- [Valkyrie weapons (day 54)](heavy.md#valkyrie-weapons-day-54): [rotary autogun 'Solid Cyclone'](heavy.md#rotary-autogun-solid-cyclone-pattern-a-minigun), [storm bolter, pintle mount](heavy.md#storm-bolter-pintle-mount), [50 kg bomb](heavy.md#50-kg-bomb-munitorum-drop-pattern), [las stormer 'Kasr Tempest'](heavy.md#las-stormer-kasr-tempest-pattern) (draft)
 - [Las-cannon, medium tripod emplacement](heavy.md#las-cannon-medium-tripod-emplacement)
 - [Ship and vehicle autocannons on people](heavy.md#ship-and-vehicle-autocannons-on-people) (rule)
