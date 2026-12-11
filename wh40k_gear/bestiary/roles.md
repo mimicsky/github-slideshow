@@ -16,7 +16,9 @@ applies.
 zealot's grunts don't flee while he stands, even brittle commoners with their preacher.
 
 **Looks (the player, day 54):** each role has a **Look**: clothes, headwear, marks and manner only. **Armour and
-weapons are rolled, so a look never names them.** Grunts get no trick; a role's trick is its bold rule.
+weapons are rolled, so a look never names them.** **Each Look is an example, not a uniform:** use it, change it or
+ignore it; the DM dresses each person by who they are, their league and their wealth (a Poor cultist and a Wealthy
+traitor elite in the same role look nothing alike). Grunts get no trick; a role's trick is its bold rule.
 
 ## Index (open only the roles in the fight)
 
@@ -127,6 +129,8 @@ suppression (changed with the player, day 36 cleanup).*
 
 **Who has it:** cultists (looted guns; added by the player, day 48), raiders, pirates, traitor soldiers, traitor elites.
 
+**Look:** Two who've worked together a long time: the gunner broad and slow, the loader wiry with a tool roll on his belt. They talk in grunts and nods.
+
 Two people, gunner and loader, on a big gun. Takes a strong position early and holds
 it. **One roll, two bodies: it takes two kills to silence it.** **Kill one and the gun
 fires only every other beat** (the survivor works it alone), and there's a **50%
@@ -142,6 +146,8 @@ ground.*
 
 **Who has it:** raiders, pirates, traitor soldiers, traitor elites.
 
+**Look:** Heat-scarred hands and a blistered sleeve on the gun arm, welder's goggles pushed up on the forehead, hair singed short, a vent-tool on the belt. Watches his gun more than the fight.
+
 Looks for a big shot on a **priority target**: armour, a door, a vehicle, whoever
 looks most important or dangerous. Careful about heat; will vent rather than risk
 it unless desperate. **Prone to surrendering if the gun is overheated and they have
@@ -154,6 +160,8 @@ overheated, even with a backup weapon.*
 ## Flamer
 
 **Who has it:** every league except commoners.
+
+**Look:** Soot to the elbows, no eyebrows, a face wrapped in a scorched scarf; the smell of promethium arrives before he does. Often bald from old burns.
 
 Wants to be close and loves close quarters. Clears cover by burning it, and **sprays
 fire over cover to suppress** whoever is behind it. Moves forward behind other
@@ -174,6 +182,8 @@ beat.*
 
 **Who has it:** every league except commoners.
 
+**Look:** Missing a finger or two; wire spools and pliers on a cord, pockets bulging, a lamp strapped to his cap. Talks loud: his ears ring.
+
 Mines the approach, rigs doors, blows cover out from under the party. **Their traps
 can be spotted with a Perception check.** Prefers to fight before the fight: traps
 set in advance. Will blow something in a panic rather than be taken. **If surprised
@@ -186,6 +196,8 @@ run into you and blow themselves up.*
 ## Medic
 
 **Who has it:** all six leagues.
+
+**Look:** A red rag or a cross tied on the arm so his side knows who to call; blood to the wrists, sleeves pushed up. Moves crouched from body to body.
 
 Stays behind the line and drags the wounded back. **Patches one ally a beat: gives
 them back one health step (+1.0), once per person** (Badly hurt to Hurt, Hurt to Grazed, Grazed to Fine; **a Down
