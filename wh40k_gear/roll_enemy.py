@@ -120,7 +120,7 @@ STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirat
 STR_ROLES = {"brute", "berserker", "breacher", "bodyguard", "enforcer", "duelist", "zealot", "bomb zealot", "arbitrator",
              "shield trooper", "mauler", "mutant charger"}
 DEX_ROLES = {"sniper", "grenadier", "assassin", "flamer", "demolitions", "jumper", "spotter", "tracker", "fighter pilot",
-             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team"}
+             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master"}
 def stats(role, skitarius=False, ogryn=False):
     if ogryn: role = "ogryn"  # an Ogryn kit under any role (a brute's 'Renegade Ogryn') gets Ogryn stats (day 47 fix)
     (s0, s1), (d0, d1) = ((30, 45), (35, 50)) if skitarius else ((60, 80), (10, 20)) if role == "ogryn" else STATS[stat_kind]

@@ -3908,6 +3908,20 @@
      "Retired Guardsman: his old Kantrael lasgun and a bayonet",
      "U"
     ]
+   ],
+   "bow master": [
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 metal arrows",
+     "C"
+    ],
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 15 metal and 5 steel arrows",
+     "U"
+    ],
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 steel arrows and 2 scrap explosive arrows",
+     "R"
+    ]
    ]
   }
  },

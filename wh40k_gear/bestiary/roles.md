@@ -17,7 +17,7 @@ zealot's grunts don't flee while he stands, even brittle commoners with their pr
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Bounty hunter](#bounty-hunter) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Bounty hunter](#bounty-hunter) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -655,6 +655,18 @@ that sense. **+3 on tracking rolls** (instead of +2).*
 spotting and disarming traps**). They steal valuables or take trophies whenever the
 chance comes up.*
 
+## Bow master
+
+**Who has it:** **commoners only** (the player, Ash on Ostrava day 54). The **bow hunter**: the village's best shot with
+a bow, who feeds his family off it.
+
+- **+5 on every shot with a bow** (a recurve or a compound bow; not crossbows, not guns). Stacks with the bow's own
+  bonuses and his DEX (a DEX role: +5 DEX levels).
+- **His kit:** a bow and a quiver (`enemies.json`, commoner; the catalogue's [bows.md](../catalogue/bows.md)): the arrow decides
+  what it gets through (metal arrows only dent flak; steel gets through flak), so he's deadly on the unarmoured and
+  mostly dents plate. **Silent:** his shots don't give him away (bows.md).
+- **How he fights:** from cover, at range, hunter-style: one target at a time, the shot that's sure.
+
 ## Zealot
 
 **Who has it:** all six leagues. (Player pick, session 9.)
@@ -971,6 +983,7 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **spotter:** Magnoculars (common); Range-finder magnoculars (uncommon); Auspex (uncommon); Vox-caster and range-finder magnoculars (rare); Magnoculars and a recon lascarbine, folding stock (uncommon)
 - **tech-adept:** Servo-arm and a repair kit (common); Scrap-built auto-turret and a cutting torch (uncommon); Vox jammer and a servo-skull (uncommon); Heavy auto-turret and a servo-arm (rare); Servo-arm and an Omnissian axe (rare); Omnissian power sword and a repair kit (rare); Phosphor blast pistol and a servo-arm (rare); Lasgun, Ryza Mechanicus cable pattern, and a backpack cell (rare); Lasgun, Mars pattern, and a repair kit (rare)
 - **sister novitiate:** Autopistol and a chainsword (common); Autogun (common); Autopistol and a novitiate's mace (common); Laspistol and a chainsword (common); Sacred banner and an autopistol (uncommon); Hand flamer and an autopistol (uncommon); Bolt pistol and a chainsword (uncommon); Sororitas bolt pistol (Godwyn-De'az) and a blessed power maul (rare); Inferno pistol (Sororitas) and a chainsword (rare); Sororitas power sword and a bolt pistol (rare); Stake crossbow, 'Condemnor' pattern (uncommon); Sororitas boltgun (rare); Sororitas bolt pistol (Godwyn-De'az) (rare)
+- **bow master:** Recurve bow, 'Reedhawk' pattern, and a quiver of 20 metal arrows (common); Recurve bow, 'Reedhawk' pattern, and a quiver of 15 metal and 5 steel arrows (uncommon); Recurve bow, 'Reedhawk' pattern, and a quiver of 20 steel arrows and 2 scrap explosive arrows (rare)
 - **tracker:** Two war dogs on leashes (common); Magnoculars and a hunting rifle (common); Auspex (uncommon); Bio-scanner (rare); Catachan shotgun and magnoculars (uncommon); Catachan butcher knife (uncommon); Tactical hand axe, 'Fenris' pattern (uncommon); Crossbow, 'Hunter Windlass' pattern (uncommon)
 - **veteran:** Lasgun (common); Autogun (common); Combat shotgun, pump (common); Hunting rifle with an old scope (common); Lascarbine (uncommon); Hellgun (uncommon); Scoped autogun (uncommon); Hellgun with a holo sight (rare); Long-las with a scope (rare); Lucius-pattern 'Ironclad' shotgun (rare); Catachan shotgun (rare); Lasgun, Agripinaa (uncommon); Lascarbine, Accatran Mk VI (uncommon); Lasgun, Krieg pattern (uncommon); Chainsword, Lucius heavy (rare); Las bullpup SMG, 'Kasr Volt' pattern (uncommon); Combi-plasma, 'Throne Twinfire' pattern (rare); Combi-flamer, 'Throne Twinfire' pattern (rare); Boltgun, Locke Mk IIb 'Spearhead' (rare); Battle rifle, 'Siege Bulldog' pattern (rare); Hellgun, 'Hell Modular' pattern (rare); Battle rifle, 'Rampart Spear' pattern (rare); Battle rifle, 'Rampart Halberd' pattern (rare)
 - **vox:** Vox-caster (common); Vox-caster and an auspex (uncommon); Vox-caster and a spoof-tag (uncommon); Vox jammer (rare); Vox-caster and a recon lascarbine, folding stock (uncommon)
