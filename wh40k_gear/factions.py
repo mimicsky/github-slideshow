@@ -28,6 +28,9 @@ F = [
  {"name":"Renegade Void-Raiders","type":"raider","favoured":["Lascarbine, Accatran Mk IV","Combat shotgun, semi-auto","Heavy laspistol"]},
  {"name":"Crangor's Buccaneers","type":"raider","favoured":["Auto-revolver, 'Hammerfall' pattern, stub barrel","Ripper gun / drum-fed shotgun","Hand cannon, 'Magnum Six' pattern"]},
  {"name":"The Fallen Maelstrom Wardens","type":"raider","favoured":["Hellgun, Ryza pattern","Boltgun, Godwyn pattern (stolen)","Vigilante autogun, 'Solid Warden' pattern"]},
+ # The Bounty Hunters (the player, day 53-54): a raider special team like the 6th, a small crew (d3) after one mark;
+ # +10 STR/DEX (not +5), Clean guns, the bounty kit each, one plan d6 for the crew (bestiary raiders.md).
+ {"name":"The Bounty Hunters","type":"raider","crew":True,"favoured":["Headhunter autogun, Agripaa pattern","Combat shotgun, semi-auto","Hunting rifle, 'Solid Stag' pattern, with a scope","Heavy laspistol","Lascarbine"],"units":[["Hunter: Headhunter autogun + needle pistol (paralytic darts)","U"],["Hunter: combat shotgun, semi-auto + shock maul","U"],["Hunter: two heavy laspistols + mono-knife","U"],["Hunter: scoped autogun + needle pistol (paralytic darts)","U"]]},
  {"name":"Chaos Cultist Scavengers","type":"raider","favoured":["Scrap autogun with drum","Hive-gang 'scattergun'","Ganger's chain-fed autopistol"]},
  # Traitor elites: fallen companies of famous regiments
  {"name":"The Lost 88th Cadian (fallen company)","type":"traitor_elite","favoured":["Lasgun, Kantrael M36","Hellgun, Ryza pattern","Plasma gun, Mars pattern"]},

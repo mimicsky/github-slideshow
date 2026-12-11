@@ -9,7 +9,8 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
   GOD:   cultists only: khorne, nurgle, slaanesh, tzeentch, undivided (default random)
-  role=NAME: force every member into one specialist role (a bounty hunter crew: role=bounty_hunter; underscores read as spaces)
+  role=NAME: force every member into one specialist role (underscores read as spaces); a bounty hunter crew is a
+         special team now: team=bounty (day 54)
   team=NAME: force a named special team (part of its name, e.g. team=moebian), when the story
          already says who they are; it uses TYPE's pool but the team's bonuses and units.
 Team units (player-set, day 47): when a special team's member rolls grunt, a d6: 1-2 makes them one of
@@ -127,9 +128,7 @@ def stats(role, skitarius=False, ogryn=False):
     st, dx = random.randint(s0, s1), random.randint(d0, d1)
     if role in STR_ROLES and role != "ogryn": st += 5
     if role in DEX_ROLES: dx += 5
-    if team: st, dx = st + 5, dx + 5
-    if role == "bounty hunter":  # Bounty hunter (raiders; the player, day 53): high stats, +10 to both
-        st, dx = st + 10, dx + 10
+    if team: st, dx = (st + 10, dx + 10) if team.get("crew") else (st + 5, dx + 5)  # the Bounty Hunters: +10 (day 53-54)
     if role == "veteran":  # Veteran (the player, day 48): +10 to the best of STR and DEX
         if st >= dx: st += 10
         else: dx += 10
@@ -149,6 +148,13 @@ elif team_roll >= 31 and any(f["type"] == kind for f in F):  # commoners have no
     opts = [f for f in F if f["type"] == kind and (kind != "cultist" or not god_given or f.get("god") == god)] or [f for f in F if f["type"] == kind]
     team = random.choice(opts)
     if team.get("god"): god = team["god"]
+crew_note = ""
+if team and team.get("crew"):  # the Bounty Hunters (day 54): a crew of d3 after one mark, whatever the band's size
+    if not forced_team:
+        crew = random.randint(1, 3)
+        crew_note = f" | the band's 2d20 brought THE BOUNTY HUNTERS: a crew of d3 {crew} (the DM's call whether the rest of the band is there too: roll them as a plain raider group)"
+        count = crew
+    crew_note += f" | THE BOUNTY: the dice say there's a price on someone's head (who, on whom, dead or alive, the price: the DM's call, and it has to make sense) | PLAN d6 {random.randint(1, 6)} (raiders.md, The Bounty Hunters)"
 stat_kind = kind
 raw = random.randint(1, 20)
 d20 = min(20, raw + (3 if team else 0))
@@ -221,7 +227,7 @@ half = None
 if team and team.get("gear"):  # half-and-half teams (the player, day 48): half the group rolls as the other league, half as this one
     half = set(random.sample(range(count), count // 2))
     print(f"HALF AND HALF: {team['name']}: {len(half)} roll as {team['gear']}, {count - len(half)} as {kind} (gear, stats, guns); they all PLAY as {kind}s (bestiary {kind}s.md)")
-print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): +5 STR/DEX levels, +1 other rolls, armour one step better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") if team else f"(2d20 {team_roll}: a basic group)")
+print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): " + ("+10" if team.get("crew") else "+5") + " STR/DEX levels, +1 other rolls, armour one step better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") + crew_note if team else f"(2d20 {team_roll}: a basic group)")
 print(f"{kind} x{count}, wealth {level.upper()}" + ("" if given else " (default; roll it: roll_enemy.py wealth TYPE)") + (f", god {god}" if kind == "cultist" else "") + f", group d20: {raw} (+{3 if team else 0} = {d20})" + ("  ELITE TEAM" if elite else f"  better-armed: {better}") + ("  + RARE GEAR IN USE (natural 20)" if raw == 20 else "") + f"  Icon: d100 1-{ICON} on the main weapon")
 lucky = set(random.sample(range(count), better))
 for n in range(count):
@@ -294,8 +300,6 @@ for n in range(count):
                     "slaanesh": f"{n_d} DAEMONETTES (lesser daemons of Slaanesh)",
                     "tzeentch": f"{n_d} PINK HORRORS (lesser daemons of Tzeentch)"}.get(god, f"{n_d} FURIES (lesser daemons, undivided)")
             kit += f" [HERD: {herd}; kill the herder and the herd loses its march]"
-        if role == "bounty hunter":  # day 53: the bounty kit, always (roles.md, Bounty hunter)
-            kit += " [BOUNTY KIT: manacles, a bounty slate (the mark's pict, the price, dead or alive), 2 smoke grenades (the exit), magnoculars; PLAN d6 " + str(random.randint(1, 6)) + " (roles.md)]"
         head = f"SPECIALIST {role.upper()} ({'forced: role=' if forced_role else 'd20 '}{'' if forced_role else role_d20}{forced_role[0] if forced_role else ''}): {kit}{backup}"
     elif random.random() < (0.75 if mk.startswith("traitor") else 0.5):
         gun = pick(P['weapon'])
@@ -357,8 +361,10 @@ for n in range(count):
         extra = "STRAPPED ON: " + ", ".join(pick(BOMBS) for _ in range(random.randint(3, 5)))
     cond = random.choice(["Dirty", "Neglected"]) if mk in ("cultist", "raider") else "Dirty" if mk == "pirate" else "Clean"  # commoners: Clean (they barely fire them and have time to clean)
     if role_d20 >= 16 and role == "veteran": cond = "Clean (a veteran: never Dirty)"
-    if role_d20 >= 16 and role == "bounty hunter": cond = "Clean (a hunter keeps his tools)"
+    if team and team.get("crew"): cond = "Clean (a hunter keeps their tools)"
     line = f"{n+1}. {head} | {armour} | {extra} | {stats(role if role_d20 >= 16 else None, "SKITARIUS" in head, bool(OGRYN_KIT.search(head.split("): ", 1)[-1].replace("PRESET: ", ""))))} | guns {cond}"
+    if team and team.get("crew"):  # the bounty kit, every hunter (day 53-54)
+        line += " [BOUNTY KIT: manacles, a bounty slate (the mark's pict, the price, dead or alive), 2 smoke grenades (the exit), magnoculars]"
     gren = found = epic = None  # carried things beyond the kit and extra: they go through the carry fit too (day 52)
     if role_d20 >= 16 and role == "grenadier":
         gren = pick(GRENADES[mk])

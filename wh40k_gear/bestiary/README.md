@@ -73,6 +73,7 @@ Ordinary people under arms: Poor, Steady, or Good in rich places. Brittle; can b
 - [Renegade Void-Raiders](raiders.md#renegade-void-raiders)
 - [Crangor's Buccaneers](raiders.md#crangors-buccaneers)
 - [The Fallen Maelstrom Wardens](raiders.md#the-fallen-maelstrom-wardens)
+- [The Bounty Hunters](raiders.md#the-bounty-hunters) (a crew of d3 after one mark; day 54)
 - [Chaos Cultist Scavengers](raiders.md#chaos-cultist-scavengers)
 
 ## [Traitor elites](traitor-elites.md)

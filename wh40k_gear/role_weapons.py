@@ -19,16 +19,6 @@ QUIET = [("Silenced stub pistol", "C"), ("Suppressed autopistol", "C"),
 
 ROLE_WEAPONS = {
  "assassin": QUIET,
- "bounty hunter": [("Headhunter autogun, Agripaa pattern", "U"), ("Combat shotgun, semi-auto", "U"), ("Two heavy laspistols", "U"),
-                   ("Hellpistol and a shock maul", "U"), ("Lascarbine", "U"), ("Scoped autogun", "U"),
-                   ("Needle pistol and a shock baton", "U"), ("Burst pistol, 'Ironside Trice' pattern, suppressed", "U"),
-                   ("Suppressed Agripinaa autogun", "U")],  # raiders (the player, day 53): mid-tier only, so every row is uncommon
- "infiltrator": QUIET,
- "sniper": [("Scoped lasgun", "C"), ("Scoped autogun", "C"), ("Hunting rifle, 'Solid Stag' pattern, with a scope", "C"),
-            ("Hunting stub rifle with an old scope", "C"), ("Long-las, Mezoa", "U"), ("Long-las, 'Kasr Sprinter' stripped pattern", "U"),
-            ("Compound bow, 'Hunter Kestrel' pattern, and a quiver of steel arrows", "U"), ("Long-las, Helbore", "R"),
-            ("Vraks-pattern sniper autorifle", "R"), ("Hot-shot long-las with range-finder", "R"),
-            ("Charge long-las, 'Kasr Lance' pattern", "R"), ("Anti-materiel rifle, 'Siege Breaker' pattern", "R"), ("Headhunter autogun, Agripaa pattern", "U"), ("Anti-materiel rifle, 'Siege Longreach' semi-auto pattern", "R"), ("Break-action rifle, 'Siege Hinge' pattern", "U"), ("Lasgun, 'Kasr Arrow' marksman pattern", "U"), ("Marksman rifle, 'Rampart Longwatch' pattern", "R"), ("Marksman rifle, 'Rampart Chassis' pattern", "U"), ("Marksman rifle, 'Siege Twinshot' pattern", "R"), ("Bolt marksman rifle, 'Throne Recluse' pattern", "R"), ("Marksman rifle, 'Rampart Dragoon' pattern", "U"), ("Sniper rifle, 'Rampart Falcon' pattern", "U"), ("Marksman rifle, 'Rampart Overwatch' pattern", "R"), ("Sniper rifle, 'Rampart Arctic' pattern", "R"), ("Sniper rifle, 'Rampart Ballista' pattern", "R")],
  "flamer": [("Torch-thrower (scrap flamer)", "C"), ("Promethium sprayer (homemade)", "C"), ("Hand flamer", "U"),
             ("Flamer, Ryza pattern + 2 canisters", "U"), ("Heavy flamer", "R"), ("Ecclesiarchy 'cleansing' flamer", "U"), ("Torch-pistol (scrap hand flamer)", "C"), ("Wrist flamer", "U"), ("Hose-fed hand flamer, Militarum pattern", "U"), ("Hose-fed hand flamer, 'Pyre' pattern", "R")],
  "heavy gunner": [("Heavy belt stubber", "C"), ("Braced autogun with drum", "C"), ("Heavy belt stubber with drum mag", "U"),
