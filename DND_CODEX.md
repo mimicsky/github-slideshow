@@ -676,7 +676,7 @@ game-breaking.
   | Specialists | 2 | an enemy with a bestiary role (a flamer, a sniper, a medic), or a skilled NPC |
   | Important characters | 3 | the Light's named people, and named figures: Captain Merrick, Venn, the bosses (Thask, Crale, Old Wick, Tegg) |
 
-- **Each roll:** first good or bad, then a **d46** on that table (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits; **d46 from day 54**, after the player's stat, aim, swing, long-shot and aura traits).
+- **Each roll:** first good or bad, then a **d46** on the good table, a **d47** on the bad (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits; **d46 from day 54**, after the player's stat, aim, swing, long-shot and aura traits).
   - **Everyone except important characters: 50/50** (d2: 1 good, 2 bad).
   - **Important characters: 75/25** (d4: 1-3 good, 4 bad).
 - **Rerolls:** a trait that contradicts one they already have (Eagle-eyed and Short-sighted, Strong back
@@ -725,7 +725,7 @@ game-breaking.
 | 27 | Iron will | +1 against interrogation; if taken, their Will starts 10% higher |
 | 28 | Field medic | +1 on their own patch rolls (a medic's patch, or anyone's patch on someone Hurt or Grazed) |
 | 29 | Quick reflexes | +1 to act first when it matters who moves first (an ambush going off, a shootout) |
-| 30 | Scrounger | When they're part of the search, the looting d20 finds a stashed rare on a **17-20**, not just a natural 20 (Part 8, Loot; changed by the player, Ash on Ostrava day 37; was 19-20) |
+| 30 | Scrounger | **+1 on search rolls for loot** (place loot's search roll, a body search; the player, day 54), and when they're part of the search, the looting d20 finds a stashed rare on a **17-20**, not just a natural 20 (Part 8, Loot; changed by the player, Ash on Ostrava day 37; was 19-20) |
 | 31 | Defender | Better in cover: **cover on them counts one step more** (light +2, half +3, heavy +5) (added by the player, Ash on Ostrava day 37) |
 | 32 | Brawler | **+1 on melee rolls**, attacking and defending in the exchange (added by the player, Ash on Ostrava day 37; name the DM's) |
 | 33 | Raider Hater | **+1 on attacks against raiders** (shots and melee) (added by the player, Ash on Ostrava day 37) |
@@ -743,9 +743,9 @@ game-breaking.
 | 45 | Lucky bastard | **-1 on anything trying to hit them** (every shot, swing and throw at them) (added by the player, Ash on Ostrava day 54) |
 | 46 | Veteran specialist | **+1 on their role's buff**: the number their bestiary role gives (a gunslinger's +3 is +4, a bow master's +5 is +6, a leader's +1 to the side is +2, a spotter's mark +3); **specialists only: a grunt rerolls it** (added by the player, Ash on Ostrava day 54) |
 
-**Bad traits (d46)**
+**Bad traits (d47)**
 
-| d46 | Trait | Effect |
+| d47 | Trait | Effect |
 | --- | --- | --- |
 | 1 | Short-sighted | -1 on shots past ~30 m |
 | 2 | Hard of hearing | -1 to notice by sound; can miss a bead call in a loud fight |
@@ -793,8 +793,9 @@ game-breaking.
 | 44 | Pressure | **1 less from aura buffs** (a +1 aura gives them nothing) (added by the player, Ash on Ostrava day 54; the details the DM's call) |
 | 45 | Frick you | **+1 on anything trying to hit them** (every shot, swing and throw at them: the universe has it in for them) (added by the player, Ash on Ostrava day 54) |
 | 46 | Initiate specialist | **-1 on their role's buff** (a gunslinger's +3 is +2; a breacher's +1 in close quarters is gone; the role's own penalties don't change); **specialists only: a grunt rerolls it** (added by the player, Ash on Ostrava day 54) |
+| 47 | Overlook | **-1 on search rolls for loot** (place loot's search roll, a body search: they miss things) (added by the player, Ash on Ostrava day 54) |
 
-**Examples:** a militia trooper rolls once: d2 2 (bad), d46 13: **Loud**. A Hookman flamer
+**Examples:** a militia trooper rolls once: d2 2 (bad), d47 13: **Loud**. A Hookman flamer
 (specialist) rolls twice: good **Iron gut**, bad **Hothead**. Kell (important) rolls three times on
 75/25: good, good, bad, e.g. **Brave**, **Cool under fire**, **Restless sleeper**. Traits go in the
 roll checklist (line 8, standing bonuses, and line 9, conditions) like any other modifier.
