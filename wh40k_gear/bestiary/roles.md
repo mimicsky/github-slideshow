@@ -673,6 +673,9 @@ a bow, who feeds his family off it.
   - **Volley over cover:** he **stays in full cover** and lobs his arrows up and over it at the target, **at -3 on
     each shot.** He never leaves full cover to do it, so he can't be shot back (except by what full cover never
     stops: through-cover guns, grenades round it, flamers).
+    **The arrows come down from above, so the target's cover only counts if it's roofed** (it closes over him: a
+    roof, an overhang, a bunker, a vehicle's hull). **Open-topped cover doesn't count** (a wall, crates, a sandbag line,
+    a ditch): the volley ignores it, as grenades do (the player, day 54).
 
 ## Zealot
 
