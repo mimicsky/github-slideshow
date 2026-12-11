@@ -129,6 +129,9 @@ def stats(role, skitarius=False, ogryn=False):
     if role in STR_ROLES and role != "ogryn": st += 5
     if role in DEX_ROLES: dx += 5
     if team: st, dx = (st + 10, dx + 10) if team.get("crew") else (st + 5, dx + 5)  # the Bounty Hunters: +10 (day 53-54)
+    if role == "dual melee":  # Dual melee (the player, day 54): +5 to the better of STR and DEX (their blade arm)
+        if st >= dx: st += 5
+        else: dx += 5
     if role == "veteran":  # Veteran (the player, day 48): +10 to the best of STR and DEX
         if st >= dx: st += 10
         else: dx += 10
@@ -219,7 +222,7 @@ GRENADES = {
 ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fight with guns
 # Specialist kits (day 47): roles that are their kit always take the preset; a random kit keeps the role's desired
 # weapon (the preset kit's first piece) and randomises the off weapon.
-ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger"}
+ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger", "dual melee"}
 # Role weapons (the player, day 47): a random kit's guaranteed weapon comes from the role's list, by wealth.
 from role_weapons import ROLE_WEAPONS
 OGRYN_KIT = re.compile(r"^(Renegade )?Ogryn\b|^Ogryn |Bullgryn")
@@ -291,6 +294,13 @@ for n in range(count):
                     icon_was, bk = bk, icon or bk
                     backup = f" | {bk}"
                 kit = "PRESET: " + preset
+        if role == "dual melee":  # day 54: two melee weapons in hand (rolled from the league's melee list), maybe a third carried
+            from carry import HEAVY_MELEE  # two-handed weapons can't be dual-wielded (codex house rule 5)
+            carried = [r for r in P["melee"] if not re.search(r"throwing|bayonet", r[0].lower())] or P["melee"]
+            blades = [r for r in carried if not HEAVY_MELEE.search(r[0].lower())] or carried
+            third = pick(carried) if random.random() < 0.5 else None
+            kit = f"PRESET: DUAL MELEE: {pick(blades)} + {pick(blades)} (one in each hand)" + (f" | carried: {third}" if third else "")
+            backup = ""
         if "two-man team" in kit:
             kit += " [counts as two: gunner + loader with a lasgun and the ammo]"
         if role == "herder":  # player design, session 10: cultists only; the herd follows their god

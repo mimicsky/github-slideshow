@@ -676,7 +676,7 @@ game-breaking.
   | Specialists | 2 | an enemy with a bestiary role (a flamer, a sniper, a medic), or a skilled NPC |
   | Important characters | 3 | the Light's named people, and named figures: Captain Merrick, Venn, the bosses (Thask, Crale, Old Wick, Tegg) |
 
-- **Each roll:** first good or bad, then a **d47** on the good table, a **d49** on the bad (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits; **d46 from day 54**, after the player's stat, aim, swing, long-shot and aura traits).
+- **Each roll:** first good or bad, then a **d50** on the good table, a **d49** on the bad (d20 until the tables grew to 30, day 35; d36 from day 37, when the player added Defender, Brawler, Exposed, Hesitant and the eight enemy-type traits; **d46 from day 54**, after the player's stat, aim, swing, long-shot and aura traits).
   - **Everyone except important characters: 50/50** (d2: 1 good, 2 bad).
   - **Important characters: 75/25** (d4: 1-3 good, 4 bad).
 - **Rerolls:** a trait that contradicts one they already have (Eagle-eyed and Short-sighted, Strong back
@@ -692,9 +692,9 @@ game-breaking.
   Light all at once when the system starts, then each new recruit when they join, **and every new ally
   they meet (an allied soldier or unit, a Sister, an NPC who matters): the full roll, as a friendly** (the player, Ash on Ostrava day 48; bestiary roles, Rolling new people).
 
-**Good traits (d47)**
+**Good traits (d50)**
 
-| d47 | Trait | Effect |
+| d50 | Trait | Effect |
 | --- | --- | --- |
 | 1 | Eagle-eyed | +1 on Perception to spot things |
 | 2 | Keen hearing | +1 to notice by sound, and never caught napping by noise |
@@ -743,6 +743,9 @@ game-breaking.
 | 45 | Lucky bastard | **-1 on anything trying to hit them** (every shot, swing and throw at them) (added by the player, Ash on Ostrava day 54) |
 | 46 | Veteran specialist | **+1 on their role's buff**: the number their bestiary role gives (a gunslinger's +3 is +4, a bow master's +5 is +6, a leader's +1 to the side is +2, a spotter's mark +3); **specialists only: a grunt rerolls it** (added by the player, Ash on Ostrava day 54) |
 | 47 | Strong will | **-1 on anyone's intimidation against them** (stacks with Brave) (added by the player, Ash on Ostrava day 54) |
+| 48 | Swordsman | **+1 on melee rolls with a medium weapon** (swings, parries, blocks) (added by the player, Ash on Ostrava day 54) |
+| 49 | Knife master | **+1 on melee rolls with a light weapon** (swings, parries, blocks) (added by the player, Ash on Ostrava day 54) |
+| 50 | Mauler expert | **+1 on melee rolls with a heavy weapon** (swings, parries, blocks) (added by the player, Ash on Ostrava day 54) |
 
 **Bad traits (d49)**
 

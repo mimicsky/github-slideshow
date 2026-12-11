@@ -798,6 +798,12 @@
      "Autocannon dragged on a cart (two-man team)",
      "R"
     ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -1697,6 +1703,12 @@
      "Old raider: long-las with a scope",
      "R"
     ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -2552,6 +2564,12 @@
     [
      "Old hand: hellgun with a reflex sight",
      "R"
+    ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
     ]
    ]
   },
@@ -3411,12 +3429,6 @@
      "R"
     ]
    ],
-   "mutant charger": [
-    [
-     "Mutant claws, the rot's gift (no gun)",
-     "C"
-    ]
-   ],
    "mortar team": [
     [
      "Light mortar, 6 frag rounds (two-man team)",
@@ -3435,6 +3447,12 @@
     [
      "Grizzled veteran: hellgun with a holo sight",
      "R"
+    ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
     ]
    ]
   },
@@ -3903,6 +3921,12 @@
     [
      "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 steel arrows and 2 scrap explosive arrows",
      "R"
+    ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
     ]
    ]
   }
@@ -4669,6 +4693,12 @@
     [
      "Veteran storm trooper: hot-shot volley gun",
      "R"
+    ]
+   ],
+   "dual melee": [
+    [
+     "Dual melee: two melee weapons from the league's melee list (the roller rolls them)",
+     "C"
     ]
    ]
   },
