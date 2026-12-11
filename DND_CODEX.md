@@ -811,7 +811,13 @@ side it blocks. Shots from behind or above it ignore it.
 ### Stealth: infiltrators and assassins (set by the player, Ash on Ostrava day 54; DRAFT, numbers the DM's)
 
 **Who:** anyone with the **Infiltrator** or **Assassin** role, enemy or ally (Nessa: the player, 'the one I have is
-practically useless'). Everyone else still hides with a plain Stealth roll. Five steps, each its own d20:
+practically useless'). **Only these two roles** use the five steps below, each its own d20.
+
+**Everyone else (Tamsin and the rest of the Light, every other role; the player, day 54):** a plain **Stealth d20**
+(d20 + DEX + proficiency if trained + the same stealth bonuses) against **the same surroundings number** (below),
+**rolled again every ~50 m they move while hidden.** (The two roles don't: once they're in, they move unchecked to
+~15 m.) A miss by 1-2 gets through, but someone half-noticed something (house rule 1); **a fail: they're noticed**, and
+the watchers can look for them (step 1's Perception check). Standing still in a hiding spot, no new roll.
 
 **The number (by the surroundings, where he goes in or comes out):**
 
