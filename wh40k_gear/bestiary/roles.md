@@ -966,6 +966,8 @@ the 7.0 health track, shots at it +2, the once-a-fight charge, loyal and dumb, a
 **Who has it:** cultists (scrap shields), raiders, pirates (boarding shields), traitor soldiers (boarding
 shields), traitor elites (storm shields), commoners (riot shields). (Player's pick, Ash on Ostrava day 47.)
 
+**Look:** Shoulder always into the shield, a bruised forearm, a squat stance; peers through the slot; moves in short shuffling steps. **The sword-and-shield type: 'Get behind me and charge with me. If not, you die.'**
+
 A slab of metal in one hand and a sidearm or a club in the other. **From the front, his shield gives its own
 cover** (catalogue kit.md; settled by the player, day 48): **scrap or makeshift shield: light (+1); riot,
 boarding, cogitator and forged shields: half (+2); an Arbites suppression shield or a storm shield: most
@@ -981,6 +983,8 @@ solid hit or an Ogryn's blow shatters one).
 
 **Who has it:** cultists, raiders, pirates, traitor soldiers, traitor elites. (Player's pick, day 47.)
 
+**Look:** An executioner: a hood or a mask (leather, iron, or a sack with eyeholes), bare scarred arms, an apron stained dark. Never says a word; breathes slow and heavy; drags the axe head along the floor.
+
 An executioner in heavy plates with a two-handed axe (a scrap great-axe, a headsman's axe, a chain axe, a
 power axe). **Armour one step better than its group.** **Its blows are heavy:** a chain or power axe goes
 through carapace; a scrap or headsman's axe goes through flak, and through carapace on a solid hit. **Cleave:**
@@ -990,6 +994,8 @@ fires a gun. Best stopped before it arrives. **Abilities:** [Wide Slash](../cata
 ## Mutant charger
 
 **Who has it:** cultists, raiders, traitor soldiers (the rot's gift). (Player's pick, day 47.)
+
+**Look:** Long-limbed and twisted, too many joints, skin stretched over bone; lopes, or runs on all fours. Clicks and hisses, eyes locked on one target.
 
 A long-limbed, twisted mutant that hunts one target at a time. **Charge (any beat it isn't holding someone):**
 it sprints ~30 m and grabs: the target makes a **DEX dodge against its STR roll**; a fail and it's **grabbed**:
@@ -1002,6 +1008,8 @@ player, day 48). No guns. **Never surrenders or runs** (half its brain is gone: 
 
 **Who has it:** cultists (looted), raiders (scrap), pirates, traitor soldiers, traitor elites. (Player's pick,
 day 47.)
+
+**Look:** Two of them, out of sight: dirt to the elbows from digging in, cotton in their ears, range tables chalked on a slate or a sleeve. **They shout degrees at each other ('FIFTEEN DEGREES LEFT!').**
 
 A **two-man team** (gunner and loader) with a light mortar, **set up out of sight** (behind a wall, a building,
 a ridge) and fed targets by a spotter, a vox or its own eyes. **Indirect fire:** one round a beat onto any spot
