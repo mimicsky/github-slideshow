@@ -50,7 +50,7 @@ OPPOSITES = [("Eagle-eyed", "Short-sighted"), ("Keen hearing", "Hard of hearing"
              # day 54
              ("Shooter born in heaven", "Bad aim"), ("Strong swing", "Weak swing"), ("A genius?", "Stupid"), ("Agile", "Slower"),
              ("Charming", "Awkward"), ("Muscles!", "Skin and bone"), ("Hawk eye", "Blurry vision"), ("Aura holder", "Pressure"),
-             ("Inconspicuous", "Standout"), ("Muscles!", "Frail"), ("Strong back", "Skin and bone"), ("Hawk eye", "Short-sighted"),
+             ("Muscles!", "Frail"), ("Strong back", "Skin and bone"), ("Hawk eye", "Short-sighted"),
              ("Brawler", "Weak swing"), ("Strong swing", "Hesitant"), ("Silver tongue", "Awkward"), ("Steady hands", "Bad aim"),
              ("Shooter born in heaven", "Shaky hands"), ("Agile", "Clumsy"), ("Light on their feet", "Slower")]
 def clashes(a, b):
