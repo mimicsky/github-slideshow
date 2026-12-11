@@ -468,6 +468,11 @@ Cocky, flashy and very good. **Rolls 50/50 for two pistols or one good gun.**
 it costs their team: calls them out, steps into the open to duel. Talks the whole
 time. Pride is their weakness: they can be baited.
 
+**The callout (the player, day 54): the same as the duelist's** (Duelist, The callout: one target at a time, an
+intimidation roll against the target's d20 + WIS; it works: -1 on everything until the 1v1; it fails: the challenge
+still stands), **but a gunslinger leans on them with the gun: d20 + DEX bonus** (the fast hands, the twirl, the
+showing off; the Light's gunslinger, Tey, uses CHA).
+
 *Side note: the Light's gunslinger (Tey): the **+3 applies to one-handed guns only**
 (pistols, machine pistols) (changed with the player, day 36 cleanup).*
 
