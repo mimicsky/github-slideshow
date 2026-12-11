@@ -29,7 +29,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Dual melee](#dual-melee) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -632,23 +632,23 @@ to cover, fast for the rush: **+2 on DEX rolls while moving between cover**.*
 close cover to cover, and they're good at it: **while moving between cover, their
 cover counts for +2 more against shots at them** (the player's "+10%", as a d20 bonus).*
 
-## Dual melee
+## Blademaster
 
-**Who has it:** **all six leagues** (the player, Ash on Ostrava day 54). Two melee weapons in hand (rolled from their
-league's melee list: the roller does it), and often more on them.
+**Who has it:** **all six leagues** (the player, Ash on Ostrava day 54; was 'Dual melee' for a few minutes). A melee
+specialist. **A d2 first** (the roller rolls it): **1, they dual-wield: two weapons, light or medium** (you can't
+dual-wield heavy); **2, one weapon: light, medium or heavy.** Rolled from their league's melee list, and often more on them.
 
 **Look:** scabbards and holders everywhere: on the back, the hip, the side, the chest. Wants the fight and loves a
 challenge, to prove they're the best; most of them want to be the best swordsman there is (or the best with whatever
 they carry).
 
 - **Their chain: +1 swing** on whatever class they use (light 4, medium and heavy 3), **and +3 on every swing, parry,
-  block and dodge.** This replaces the ordinary dual-wielding bonus (codex house rule 5, Dual-wielding: +1 swing and +1
-  on attacks); it doesn't stack with it. A raw 17+ still can't be stopped.
+  block and dodge.** Dual-wielding, this replaces the ordinary dual-wielding bonus (codex house rule 5, Dual-wielding: +1
+  swing and +1 on attacks); it doesn't stack with it. A raw 17+ still can't be stopped.
 - **Fast on their feet:** **+15 m on a sprint** (40 m), and **the short move that goes with a swing is 10 m, not 5.**
 - **Stats:** +5 levels to the better of STR and DEX (their blade arm).
 - **How they fight:** straight at the best fighter they can see; they'll call a challenge (no callout roll: that's the
-  duelist's and the gunslinger's) and they hate being shot from far off. Going back to guns costs them a beat, as for
-  anyone dual-wielding.
+  duelist's and the gunslinger's) and they hate being shot from far off. Going back to guns costs them a beat.
 
 ## Commander
 
