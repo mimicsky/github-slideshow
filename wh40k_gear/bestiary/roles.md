@@ -612,7 +612,7 @@ fired one-handed. Calls a target out, fights them one on one, and mostly ignores
 unless ordered. **The callout (the player, day 54): one target at a time, they call someone out for the 1v1 and
 can lean on them: an intimidation roll, the duelist's d20 + STR bonus (an enemy's threat is physical: codex house
 rule 2, STR + Intimidation; the Light's duelist uses CHA) against the target's d20 + WIS (Brave +1, Strong will,
-Weak minded and the like apply; Tamsin adds his will-check proficiency where it fits).** **It works: the target takes
+Weak minded and the like apply; Tamsin: d20 + 6 WIS + 1 Brave).** **It works: the target takes
 -1 on everything until they take the 1v1 or the duel.** **It fails: nothing, but the challenge still stands.** A free
 shout on their turn, once per target. **Can shoot and swing in the same beat** (one shot and one
 melee attack). **If they take only one kind of action that beat (only shooting, or
