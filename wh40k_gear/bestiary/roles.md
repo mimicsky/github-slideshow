@@ -366,7 +366,8 @@ taking pot shots at you, then rush in with melee.*
 **Who has it:** cultists, raiders, pirates, traitor elites.
 
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
-going in, moving, coming out within ~15 m, the attack, the takedown).
+going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on a quiet takedown** (the takedown roll,
+with a quiet weapon; the player, day 54).
 
 **Proficient with knives and pistols: +2 to hit with them** (they need a lower
 roll to land). Patient and quiet. **Hides anywhere they can fit or climb:** in
@@ -389,7 +390,8 @@ hiding spots.*
 **Who has it:** raiders, traitor soldiers, traitor elites.
 
 **Stealth (the player, day 54): goes in and out of hiding by the five-step stealth rule** (codex Part 6, Stealth:
-going in, moving, coming out within ~15 m, the attack, the takedown).
+going in, moving, coming out within ~15 m, the attack, the takedown). **+2 on every DEX roll** (stealth, shooting,
+throws, dodges, the takedown when it's on DEX; the player, day 54).
 
 **Starts hidden** behind or beside the party, already in position (its going-in rolled hidden before the fight). **Never moves
 with their team; always lags behind it.** If the party spots the team from

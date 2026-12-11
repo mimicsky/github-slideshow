@@ -830,7 +830,7 @@ the watchers can look for them (step 1's Perception check). Standing still in a 
 
 **Night, smoke, rain or loud noise: -2 to the number.** Bright white armour still +2 (Rulings).
 
-**His roll:** d20 + DEX + his stealth bonuses (a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
+**His roll:** d20 + DEX + his stealth bonuses (**an infiltrator +2 on every DEX roll**: roles.md; a specialty that covers it: Nessa's infiltration +2; traits: Inconspicuous
 +1, Loud -1; quiet kit by its catalogue entry: dark rags, chameleoline; a Shadow seal +1; **noisy plate: carapace and
 heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md, Armour; the player, day 54).
 
@@ -849,7 +849,8 @@ heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md
 4. **The attack (d20):** the strike, rolled as usual: a shot against the range number (Shots and hits), a throw, or a
    melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled against 10**). All the
    usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
-5. **The takedown (d20), if the attack hit:** **d20 + the better of STR or DEX against the target's d20 + STR**
+5. **The takedown (d20), if the attack hit:** **d20 + the better of STR or DEX against the target's d20 + STR** (**an
+   assassin +2 on a quiet takedown**; an infiltrator's +2 on DEX rolls counts when it's on DEX: roles.md)
    (he's fighting it off; a surprised target still resists). **Win (a tie is his): the target goes Down at once,
    whatever his health.** **Lose: it's a normal hit** (a step), and the target is still up and can shout or fight.
    - **Quiet or loud:** with a quiet weapon (a knife, a garrotte, a needle, a bow, a silenced gun, bare hands) it's a

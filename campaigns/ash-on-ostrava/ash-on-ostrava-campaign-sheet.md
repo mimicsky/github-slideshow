@@ -246,7 +246,7 @@ carapace from the front (carapace from the side and back); refractor field (auto
 **Fixed shooting lines (day 47 audit; add Kell's +1 when he's present, +2 for an order, and the gun's own chain, recoil and range rules):**
 - **Isk, Patience, aimed:** d20 + 5 DEX + 1 long barrel + 1 lens + 1 elite sniper (+1 Scion helmet) = **+9 inside ~30 m**; past ~30 m add the range-finder +2 and his long-shot specialty +2: **+13**.
 - **Varga, Mercy:** aimed inside ~30 m: 5 DEX + 2 aimed specialty + 3 targeter + 2 reflex sight = **+12**; aimed past ~30 m: 5 + 2 + 3 - 1 reflex + 2 rangefinder = **+11**; not aimed inside ~30 m **+5**, past ~30 m **+6**. Airborne -1 (jumper, traitor-elite side note).
-**The Light's standing modifiers:** specialties (+2), roles (bestiary), traitor-elite side notes, finished books, Morcant's
+**The Light's standing modifiers:** **Nessa (infiltrator): +2 on every DEX roll** (stealth, shooting, throws, dodges; roles.md, Infiltrator, day 54; the stealth steps: codex Part 6, Stealth); specialties (+2), roles (bestiary), traitor-elite side notes, finished books, Morcant's
 suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss by 1-2: Grenadier role rule), Corvane's revolver (+1 inside
 15 m, 3-shot chains), **Tey's Gunslinger role (+3 with one-handed guns only)**, Varga's shooting eye (rangefinder, targeter, gun-link).
 
