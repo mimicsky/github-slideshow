@@ -218,7 +218,7 @@ someone who's Down.*
 
 **Who has it:** cultists, raiders, pirates.
 
-**Look:** A crazy person. Either he barely speaks, or he has that look: wild, too-bright eyes, a grin at the wrong moments. Stained fingers and a stained smock, needle marks up his own arms; vials clink in his pockets.
+**Look:** A crazy person. Either he barely speaks, or he has that look: wild, too-bright eyes, a grin at the wrong moments. Stained fingers and a stained smock, a magnifying lens on a headband, needle marks up his own arms; vials clink in his pockets.
 
 The medic's ugly cousin. **Doses allies with combat drugs at the start of the fight
 and again mid-fight.** **The ally gets the drug he was given: that drug's own effect and its own backfire, not a
