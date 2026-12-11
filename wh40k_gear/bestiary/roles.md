@@ -218,6 +218,8 @@ someone who's Down.*
 
 **Who has it:** cultists, raiders, pirates.
 
+**Look:** A crazy person. Either he barely speaks, or he has that look: wild, too-bright eyes, a grin at the wrong moments. Stained fingers and a stained smock, needle marks up his own arms; vials clink in his pockets.
+
 The medic's ugly cousin. **Doses allies with combat drugs at the start of the fight
 and again mid-fight.** **The ally gets the drug he was given: that drug's own effect and its own backfire, not a
 flat +2** (settled by the player, day 48: 'the dose does whatever one he rolls and gives it to them'; catalogue
@@ -243,6 +245,8 @@ prisoners. **Their bag is loot, and a crime to keep.**
 
 **Who has it:** all six leagues.
 
+**Look:** Often the oldest of them, or whoever carries the biggest, baddest gun (the Ork way). Something marks him out: a better coat, a sash, a badge or a feather in his hat, a preacher's stole, an officer's cap. Stands where he can be seen; a loud voice and a pointing hand.
+
 The voice of the group: preacher, boss, captain, sergeant or officer. Stays where
 they can see and be heard, **gives orders (+1 to their side's rolls)**, and keeps the
 rest fighting. Usually fights hard when cornered. **Kill or silence them and the
@@ -267,6 +271,8 @@ Down. Killing them has little effect.*
 
 **Who has it:** every league except commoners.
 
+**Look:** Big, still and watchful, never more than a step from the one he guards. Scarred knuckles, a broken nose; his eyes on the room, not on the fight in front of him.
+
 Shield, armour, and loyalty. **Sticks to the leader; with no leader, guards the most valuable specialist** (the witch, the heavy, the vox man). **Once a beat, can take a hit aimed at the one they guard.** Doesn't chase; stays put.
 
 *Side note: cultist and raider bodyguards throw themselves onto any danger (a bomb, a grenade, a heavy-hitting shot) to block it. If the hit kills them, their body soaks all of it and no one else takes damage. If they survive it, the hit carries on to the others as normal.*
@@ -276,6 +282,8 @@ Shield, armour, and loyalty. **Sticks to the leader; with no leader, guards the 
 ## Enforcer
 
 **Who has it:** traitor soldiers, traitor elites; and loyal ones on our side (a commissar; Rolling new people, below).
+
+**Look:** A long coat and a peaked cap (a commissar's, or the boss executioner's own version), a stiff back, spotless boots in a filthy fight. His own men won't meet his stare.
 
 A renegade commissar, a commissar, or the boss's executioner: **a tactical anchor who leads by
 example**, jumps into the battle and can snowball a fight around fast. **Watches their own side and
@@ -297,6 +305,8 @@ the other just as much.** (Changed by the player, Ash on Ostrava day 48.)
 ## Icon bearer
 
 **Who has it:** every league except commoners.
+
+**Look:** **The icon is the giveaway: he always has it**, the banner or the icon on its pole, held high where everyone can see it. Robes or a tabard in the faction's colours, its sign painted on his face or chest, prayer strips or trophies hanging off him. Chants, and stands tall in the open.
 
 Carries the banner, idol or colours. Stays near the middle where it can be seen.
 **Allies within sight of the icon get +1 to rolls.** Fanatical about it; won't
