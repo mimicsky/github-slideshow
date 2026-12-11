@@ -21,7 +21,10 @@ the Look's details or how they act, use them exactly or flip them entirely, then
 by the story and everything around it: **their league, their wealth, the team they're in, the storyline, the gear,
 the random rolls and **the traits** they came out with (codex house rule 9: Jumpy, Greedy, Brave...), whether they know
 Tamsin or not, and any rivalry** (a Poor cultist and a
-Wealthy traitor elite in the same role look nothing alike; a hunter who's heard of the Light acts differently). Grunts get no trick; a role's trick is its bold rule. **Looks and role text say they/them: any role can be anyone**
+Wealthy traitor elite in the same role look nothing alike; a hunter who's heard of the Light acts differently). **Who gets the full build (the player, day 54): leaders,
+specialists, anyone named, and anyone who survives or gets away. Grunts get one detail each** (a flapping coat, a hum, a
+flinch) **until Tamsin talks to one, deals with one, or watches them from stealth before the fight: then that one
+gets the full build.** Take the time it takes: the player would rather wait a few seconds than meet a cardboard enemy. Grunts get no trick; a role's trick is its bold rule. **Looks and role text say they/them: any role can be anyone**
 (the player, day 54: don't let 'he' turn every assassin into a man); the person's own pronouns come when they're rolled.
 
 ## Index (open only the roles in the fight)
