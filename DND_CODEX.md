@@ -193,7 +193,8 @@ Standing preferences, set during play. They apply to every campaign.
 
 - **Passive scores** (kept by the player, Ash on Ostrava day 52). When someone hides something from the
   character and he isn't actively looking (a lie, a bluff, faking sleep, a tell), the DM rolls their
-  attempt against his **passive score: 10 + the skill's bonus** (passive Insight for lies and tells, passive
+  attempt against his **passive score: the skill's bonus alone, no base 10** (changed by the player, Ash on Ostrava
+  day 54: 10 + the bonus was too strong; Tamsin: passive Perception **10**, passive Insight **6**) (passive Insight for lies and tells, passive
   Perception for things seen or heard), instead of asking for his d20 or rolling it for him. Shown openly in
   the OOC line. When he actively looks or reads someone, he rolls the skill as usual.
 - **Don't roll ordinary dialogue.** NPCs answer from their own character, history
