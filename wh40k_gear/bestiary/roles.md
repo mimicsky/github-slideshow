@@ -665,7 +665,14 @@ a bow, who feeds his family off it.
 - **His kit:** a bow and a quiver (`enemies.json`, commoner; the catalogue's [bows.md](../catalogue/bows.md)): the arrow decides
   what it gets through (metal arrows only dent flak; steel gets through flak), so he's deadly on the unarmoured and
   mostly dents plate. **Silent:** his shots don't give him away (bows.md).
-- **How he fights:** from cover, at range, hunter-style: one target at a time, the shot that's sure.
+- **Look (the player, day 54):** usually **hooded**; a **quiver** on his back and a **thigh quiver**, a **backpack**, arrows
+  sticking out of all of them; often the **bow slung across his back by its string**. (The look is how he's drawn; what
+  he actually carries is still the roller's kit and carry gear.)
+- **How he fights (the player, day 54):** from cover, at range, one target at a time. Two ways:
+  - **Peek and duck** (codex Part 6, Cover): out, shoot, back in, like anyone.
+  - **Volley over cover:** he **stays in full cover** and lobs his arrows up and over it at the target, **at -3 on
+    each shot.** He never leaves full cover to do it, so he can't be shot back (except by what full cover never
+    stops: through-cover guns, grenades round it, flamers).
 
 ## Zealot
 
