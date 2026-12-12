@@ -220,6 +220,10 @@ On a long day, add a one-line note to the day log after each big scene, so nothi
 
 Award XP (the sheet's XP table), check the book is up to date with every day played, update "Where we stopped", commit and push.
 
+## Leaving a world
+
+- **The warp roll (the player, day 54): whenever the ship leaves a world or is about to go into the warp, a d20** (codex Part 8, Leaving a world: the warp roll): 1-3 attacked (a fight), 4-5 a storm (days lost; Ferro holds the Geller field), 6-20 clean.
+
 ## Start of a mission
 
 - Roll the faction's wealth: `python3 wh40k_gear/roll_enemy.py wealth TYPE` (once per mission or world).

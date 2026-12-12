@@ -41,6 +41,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Enemy numbers and tactics (mission type x wealth, how they fight, vehicles, new roles) | **Every fight** (the Fight checklist sends you there) |
 | Part 8: Loot (incl. the two rare rolls, coin on a body, special teams, enemy stats) | Rolling enemies; a fight ends |
 | Part 8: The quartermaster's stock, Shop size by market, The Void Exchange | Shopping, selling, ordering |
+| Part 8: Leaving a world: the warp roll | The ship leaves a world or is about to go into the warp |
 | Part 8: Food at markets (`wh40k_gear/food.py`; catalogue `food.md`) | A market with food; the first visit to a world's market (roll what it grows); buying, selling or cooking food |
 | Part 8: Renown | Walking into a new place |
 | Part 8: Power rating | The player asks for ratings, or the Full kit changes |
@@ -1787,6 +1788,19 @@ it is **Mag Vashti's Void Exchange**, a Free Trader Ottrick buys from wholesale.
 
 The quartermaster also takes **favours** as payment: a small favour (an errand,
 a watch, a bet, an extra item from a drop) buys one small item.
+
+### Leaving a world: the warp roll (set by the player, Ash on Ostrava day 54)
+
+**Whenever the ship leaves a world or is about to go into the warp, roll a d20** (open). The sector sits on the
+Maelstrom's edge (the campaign's world file, The sector), so the space lanes aren't safe.
+
+| d20 | What happens |
+| --- | --- |
+| **1-3** | **Attacked.** Someone hits the ship on the way out or at the jump point: pirates, raiders out of the storm, a Chaos warband, the hunters someone sent; **who and why are the DM's call, and it has to make sense.** Roll **the size (d20) and the plan (d10)** from the off-screen major attack tables (Part 6, The world moves off-screen), and roll the force with `roll_enemy.py`. **Run it as a fight:** a boarding action aboard (the usual fight rules), or a run for the jump point under fire (the pilot's rolls; the ship's turret and the Valk's guns as the fight's heavy weapons). |
+| **4-5** | **A storm in the lanes.** The passage takes **a d6 of days longer.** **Ferro holds the Geller field: d20 + INT + 2 (his rites) against 13;** a fail and **something gets close** (the DM's call: a scare, a voice, a short fight in the dark). Anyone **Warp-sick** suffers it as written. |
+| **6-20** | **A clean passage.** |
+
+**In the warp itself** nothing finds you (orders go by astropath: Gear rules, vox); the danger is getting in and out.
 
 ### The mission terminal
 

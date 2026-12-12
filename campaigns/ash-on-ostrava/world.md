@@ -4,6 +4,7 @@ People, places, the ship, Kesh's targets and mission briefs. **Not read on resum
 
 ## Contents
 
+- [The sector](#the-sector)
 - [Ustrennos Station](#ustrennos-station)
 - [The Light: who they are (bios)](#the-light-who-they-are-bios)
 - [NPCs](#npcs)
@@ -19,6 +20,23 @@ People, places, the ship, Kesh's targets and mission briefs. **Not read on resum
 - [What the Light knows about Thask](#what-the-light-knows-about-thask)
 
 ---
+
+## The sector
+
+**The Ostrava Sector** (set by the player, day 54, as it always was): named for its capital world, **Ostrava** (Season
+One's world; its garrison is Kesh's when she wants it; the 31st Ostravan Rifles are raised there). It lies in the
+**Segmentum Obscurus, on the edge of the Maelstrom**, the great warp storm: dozens of systems swallowed in torn,
+storm-wracked space, home to pirates, renegades and Chaos warbands (the Red Corsairs the worst of them). The Imperium
+keeps watch on the storm's edge; some of the watchers went over (the Fallen Maelstrom Wardens).
+
+- **What it's like: heretic turf.** Cults on every kind of world, traitor regiments (the Moebian 6th), pirates and
+  raiders out of the storm, supply markets for Chaos (Torvane's Mart), a Nurgle seed in a breadbasket's grain
+  (Gallowmere). **Good hunting for the Ordo Hereticus.**
+- **Xenos are rare here,** mostly at the edges: an Ork band drifting in, Eldar raiders, something waking on a dead world.
+  A big xenos threat is the Ordo Xenos's, unless it's in the Light's way.
+- **Places the Light knows:** Ostrava (the capital), Ustrennos Station (the fleet anchorage), Torvane's Mart, Gallowmere,
+  the Rest (Kesh's house), Vashti's Rock, Velk (the ice world); and the storm itself, on every chart.
+- **Leaving a world or going into the warp:** the warp roll (codex Part 8, Leaving a world: the warp roll).
 
 ## Ustrennos Station
 
