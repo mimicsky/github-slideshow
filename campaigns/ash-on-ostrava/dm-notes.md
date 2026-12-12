@@ -481,6 +481,11 @@ data-slate) **is in a cult's hands, and the Light must recover it.** What it is 
 played, within the player's frame: **from the Old Ones' age or near it** ("not old old, but still": Old Ones-touched, or
 Dark Age of Technology work that studied them). **It has to make sense:** who has it, why the cult wants it, why Kesh
 (Ordo Hereticus) is the one going for it. Not told to the player before the briefing.
+**SCALE (the player, day 54: 'not a big big schematic... that's Space Marine territory, bigger than me'):** keep it
+**Interrogator-sized.** A **fragment**, not a world-changer: a scholar's half-burned research slate, notes from a dig on
+an old ruin, a partial study of something the Old Ones left. **Dangerous in a cult's hands and important to Kesh, but
+local:** the kind of thing an Inquisitor's cell recovers quietly before bigger players notice it exists. No galaxy-level
+secrets, no Webway keys, nothing that would bring the Astartes or a fleet. It can still have a sting in its tail.
 
 ### Ferro-Ashe's heresy
 
