@@ -216,6 +216,12 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 
 On a long day, add a one-line note to the day log after each big scene, so nothing is lost if the context is cut.
 
+## Seasons and books (the player, day 54)
+
+- **Season Two (`book-season-2.md`) closes back at the Rest**, after Gallowmere and Kesh's debrief (end of that day's
+  chapters; a closing chapter for the season). **Season Three opens at the Rest before the Light leave for the hive
+  world** (Vhal Korrin): a new `book-season-3.md`, starting with the briefing; add it to the Files table then.
+
 ## End of a session
 
 Award XP (the sheet's XP table), check the book is up to date with every day played, update "Where we stopped", commit and push.
