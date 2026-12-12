@@ -377,7 +377,9 @@ Torvane's Mart mission.)
 | [The Spindle after the trade](#the-spindle-after-the-trade) | Going back to the Spindle; Brask; Orne's gold |
 | [TALLY's home: the Weir](#tallys-home-the-weir) | Gallowmere's outer belt; Orne's people |
 | [The Storm Wardens](#the-storm-wardens) | The boltgun, the Chapter, a dead sun, Velk |
+| [Kesh's word: the Maelstrom waking](#keshs-word-the-maelstrom-waking) | **Next word from Kesh: Aldwyn before she leaves (day 54), or the next astropathic message** |
 | [Vhal Korrin compound 8](#vhal-korrin-compound-8) | The Vhal Korrin mission |
+| [Vhal Korrin: the changed brief (the slate)](#vhal-korrin-the-changed-brief-the-slate) | **Briefed at the Rest for the hive world** |
 | [Ferro-Ashe's heresy](#ferro-ashes-heresy) | Ferro's workshop, the sealed case, the Mechanicus |
 | [Varsaine](#varsaine) | Varsaine appears |
 
@@ -455,9 +457,30 @@ A hidden anchorage in Gallowmere's outer belt, a dead ore-processing platform. O
 
 They lost a strike cruiser in this sector about 18 months ago, "out past a dead sun", and the wreck was never found; whoever armed TALLY found it (may tie to Velk: a dead sun, the seed went there 18 months ago). Returning their dead brother's boltgun through Kesh earns the Light a Chapter's remembrance: one day, one favour. **Their reply came (rolled day 36, d6 6), carried by Aldwyn: a polished silver token, a claymore cut in it, set in storm-blue enamel, on a black cord, and three words: 'Returned is remembered.' Shown to any Storm Warden, it buys Tamsin a hearing and one favour, once.** (What favour, and when the Wardens come: not set.)
 
+### Kesh's word: the Maelstrom waking
+
+**The player's idea (day 54, OOC; he learned of the Maelstrom out of game the same day).** Kesh sends the Light word to
+**watch for raiders**: **"Raider activity has been reported at a higher rate in your area, and the Maelstrom is waking
+again."** **Delivery:** the next word from Kesh: **through Aldwyn before she leaves (day 54)**, as Kesh's word she was
+told to pass on (plausible: she came from the Rest), or the next astropathic message if Aldwyn's gone. **Tamsin knows of
+the Maelstrom** (it's the sector's storm: world.md, The sector); how he takes the news is the player's. **It fits the warp
+roll** (codex Part 8): raiders out of the storm are the likeliest thing waiting in orbit. (No change to the roll's odds:
+the player didn't ask for one.)
+
 ### Vhal Korrin compound 8
 
 The marker is wrong. The real compound is two levels down from where it's marked; the marked spot is a hive-gang den that will fight anyone.
+
+### Vhal Korrin: the changed brief (the slate)
+
+**The player's idea (day 54, OOC, after watching lore).** When the Light are back at the Rest and Kesh briefs them for the
+hive world, **she changes the objectives**: the other ships sent to Vhal Korrin have done most of the job, so **the Light
+are on clean-up duty** (the compounds and cells left, the stragglers, the loose ends; compound 8, above, still stands).
+**The real job, the big one:** Kesh has word that **a piece of very old research** (a schematic, a set of plans, a
+data-slate) **is in a cult's hands, and the Light must recover it.** What it is exactly is the DM's to build when it's
+played, within the player's frame: **from the Old Ones' age or near it** ("not old old, but still": Old Ones-touched, or
+Dark Age of Technology work that studied them). **It has to make sense:** who has it, why the cult wants it, why Kesh
+(Ordo Hereticus) is the one going for it. Not told to the player before the briefing.
 
 ### Ferro-Ashe's heresy
 
