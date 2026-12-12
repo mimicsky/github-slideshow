@@ -222,7 +222,7 @@ Award XP (the sheet's XP table), check the book is up to date with every day pla
 
 ## Leaving a world
 
-- **The warp roll (the player, day 54): whenever the ship leaves a world or is about to go into the warp, a d20** (codex Part 8, Leaving a world: the warp roll): 1-3 attacked (a fight), 4-5 a storm (days lost; Ferro holds the Geller field), 6-20 clean.
+- **The warp roll (the player, day 54): right after the ship takes off from a world (or before a jump from a station), a d20** (codex Part 8, Leaving a world: the warp roll): 1-3 attacked (a ship was waiting in orbit or lifts with them: a fight), 4-5 a storm (days lost; Ferro holds the Geller field), 6-20 clean.
 
 ## Start of a mission
 

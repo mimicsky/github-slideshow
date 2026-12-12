@@ -1791,12 +1791,13 @@ a watch, a bet, an extra item from a drop) buys one small item.
 
 ### Leaving a world: the warp roll (set by the player, Ash on Ostrava day 54)
 
-**Whenever the ship leaves a world or is about to go into the warp, roll a d20** (open). The sector sits on the
+**Right after the ship takes off from a world** (or, leaving a station or deep space, before the jump), **roll a d20**
+(open). The sector sits on the
 Maelstrom's edge (the campaign's world file, The sector), so the space lanes aren't safe.
 
 | d20 | What happens |
 | --- | --- |
-| **1-3** | **Attacked.** Someone hits the ship on the way out or at the jump point: pirates, raiders out of the storm, a Chaos warband, the hunters someone sent; **who and why are the DM's call, and it has to make sense.** Roll **the size (d20) and the plan (d10)** from the off-screen major attack tables (Part 6, The world moves off-screen), and roll the force with `roll_enemy.py`. **Run it as a fight:** a boarding action aboard (the usual fight rules), or a run for the jump point under fire (the pilot's rolls; the ship's turret and the Valk's guns as the fight's heavy weapons). |
+| **1-3** | **Attacked.** **A ship was waiting for them** (the player, day 54): in orbit, or at the port and lifting with them, and it comes after them between the world and the jump point: pirates, raiders out of the storm, a Chaos warband, the hunters someone sent; **who and why are the DM's call, and it has to make sense.** Roll **the size (d20) and the plan (d10)** from the off-screen major attack tables (Part 6, The world moves off-screen), and roll the force with `roll_enemy.py`. **Run it as a fight:** a boarding action aboard (the usual fight rules), or a run for the jump point under fire (the pilot's rolls; the ship's turret and the Valk's guns as the fight's heavy weapons). |
 | **4-5** | **A storm in the lanes.** The passage takes **a d6 of days longer.** **Ferro holds the Geller field: d20 + INT + 2 (his rites) against 13;** a fail and **something gets close** (the DM's call: a scare, a voice, a short fight in the dark). Anyone **Warp-sick** suffers it as written. |
 | **6-20** | **A clean passage.** |
 
