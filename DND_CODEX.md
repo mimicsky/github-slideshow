@@ -1300,6 +1300,41 @@ limited to what the character would know. Darktide is a useful shared reference.
 
 ### Armour
 
+**AP against AL (set by the player, Ash on Ostrava day 54, after the tabletop's armour piercing).** **Every armour has
+an Armour Level (AL); every weapon or load has an Armour Piercing level (AP).** **The AL is the tier number on the
+ladder below** (none 0, flak 1, reinforced flak 2, carapace inplate 3, carapace 4, heavy carapace 5, ceramite 6,
+ceramite-forged 7, adamantium plate 8, heavy adamantium 9, semi power armour 10, Space Marine armour 11), so the
+eleven tiers the player built on day 48 stay. Compare the hit's AP with the AL of whatever covers the spot it hits:
+
+| The hit's AP | What happens |
+| --- | --- |
+| **AL or higher** | **Full damage** (HP, house rule 4: the weapon's damage roll). Above the AL makes no difference. |
+| **AL - 1** | **Reduced: half damage**, rounded up. |
+| **AL - 2** | **Shrugged:** no damage, but it **counts toward wear-down** (every 6 shrugged hits take 10 HP; 8 for heavy adamantium, 10 for the power armours). |
+| **AL - 3 or lower** | **Ignored:** nothing at all, no wear-down (the old "Too weak to matter"). |
+
+| AP | Weapons and loads |
+| --- | --- |
+| **0** | Weak: bare hands, pipe guns, scrap arrows, the tin-can bomb |
+| **1** | Stub (pistols, revolvers, rifles), autoguns and autopistols, SMGs and machine pistols, shotgun shells past ~15 m, needles, laspistols, plain blades and clubs, metal arrows |
+| **2** | Lasguns and lascarbines, frags, steel arrows |
+| **3** | Shotguns inside ~15 m (the close blast), heavy stub, heavy auto, stub AP loads |
+| **4** | Hellguns, hellpistols and hot-shot, heavy belt stubbers, multi-lasers, flamers, chain weapons |
+| **9** | Plasma |
+| **10** | Bolt weapons |
+| **12** | Power weapons, melta, kraks, lascannons, missiles, demo charges: through everything |
+
+- **+1 AP on a solid hit** (beat the number by 3+): the old "gets through on a solid hit".
+- **+2 AP on a crit, but an ignored hit stays ignored** (Too weak to matter still holds).
+- **+1 AP for each "one armour step further"** in any entry: STR 50+ in melee and throws (Strength behind the blow), the
+  compound bow, special loads, a Heavy Attack, a mod.
+- **Gaps and part-armour as before:** the hit meets the AL of whatever covers that spot (a chest plate doesn't cover the
+  legs). **Armour class (skin armour)** is an AL like any other.
+- **Older entries that say what a weapon "gets through" or "shrugs"** keep working: their weapon's AP is in this table,
+  and their own extras (+1 a step further) add to it. Where they disagree with the table, the AP wins.
+
+**The old ladder (the AL is its number; the columns below are the old reading, kept for reference):**
+
 Armor Class stays off in narrative mode. Armour decides how far down the health
 ladder a hit moves you.
 
