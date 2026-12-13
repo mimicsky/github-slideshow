@@ -504,6 +504,8 @@ loop lever.
 
 **Abilities:** [Spin-cock](abilities.md#spin-cock) (lever-action guns; STR 35+); [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
+**HP and AP (day 54; DM's ruling, written once):** **recoil 2** (stub calibre; the entry gave none). **Single lever: AP 1** (stub), damage **2d6 + 3** (rifles). **Double lever: AP 5** (its own lines: through flak on any hit, carapace on a solid hit: carapace's AL 6 - 1), **and the shot lands as two rounds: roll the damage twice.** Loads: **HP and HV are AP 2** (flak doesn't shrug them); HP's solid hit against no armour or flak is +10.
+
 ## Web pistol, Arbites pattern
 
 **Web pistol, Arbites pattern** (rare, 8 TV; Munitorum, black market). Fires a
