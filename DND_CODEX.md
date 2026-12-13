@@ -319,6 +319,53 @@ What stays on:
   rather than through a hit point total.
 - **Hidden DCs, told saves, no option menus.** All unchanged.
 
+**HP: hit points (set by the player, Ash on Ostrava day 54: 'I like HP points... just do it').** Health is now counted
+in **HP**: **an ordinary person has 50.** **Everything older is still right if you read it ×10: a "step" is 10 HP, a "half
+step" is 5, "N.0 health" is N×10 HP** (a zealot's 6.0 is 60; a mastiff's 3.0 is 30). Nothing written in steps needs
+rewriting; it converts.
+
+| HP | State | Meaning | Effect |
+| --- | --- | --- | --- |
+| **41-50** | Fine | Untouched or scratched | none |
+| **31-40** | Grazed | Nicked, bruised, breathing hard | none |
+| **21-30** | Hurt | Bleeding, slowed, still dangerous | **-1 on rolls** |
+| **11-20** | Badly hurt | One more bad exchange from going down | **-2 on rolls, no sprint** |
+| **1-10** | Down | Out of the fight (as below); **enemies roll the survival d6 after the fight** | out |
+| **0 or less** | Dead (enemies) | **The Light never go below 1 from a hit:** they stop at 1, Down, and die only if finished off | dead |
+
+**Damage: every hit that gets through rolls its weapon's damage** (instead of a flat step). Armour still decides
+whether it gets through at all (Part 8, Armour: shrugs, solid hits, Too weak to matter); the damage roll is only for
+hits that get through.
+
+| Weapon family | Damage |
+| --- | --- |
+| **Weak** (the half-step weapons: bare hands, scrap arrows, the tin-can bomb, a weak gun past its range, laspistol punch on flak) | **d6 + 2** (3-8) |
+| **Pistols and light guns** (laspistols, stub pistols and revolvers, autopistols, needle pistols, SMGs and machine pistols) | **2d6 + 2** (4-14) |
+| **Rifles** (lasguns, lascarbines, autoguns, stub rifles, shotguns past close range, bows with metal or steel arrows, frags in the blast) | **2d6 + 3** (5-15) |
+| **Hard hitters** (hellguns and hellpistols, hot-shot, heavy stub, heavy auto, heavy belt stubbers, multi-lasers, flamers) | **2d6 + 5** (7-17) |
+| **Bolt weapons** | **3d6 + 4** (7-22) |
+| **Plasma** | **3d6 + 6** (9-24) |
+| **Anti-armour** (melta, lascannons, kraks, missiles, demo charges) | **4d6 + 8** (12-32) |
+| **Melee, light** (knives, short blades, batons) | **2d6 + 1** + STR bonus |
+| **Melee, medium** (swords, axes, maces) | **2d6 + 3** + STR bonus |
+| **Melee, heavy** (two-handers, mauls, great axes) | **2d6 + 6** + STR bonus |
+| **Chain weapons** | their class **+ 2** |
+| **Power weapons** | **3d6 + 4** + STR bonus |
+
+- **"An extra step" in any entry (a crit, a shotgun's close blast, heavy bolts, a guaranteed-crit takedown) is +10 on the
+  damage.** **"Two steps" (a battle cannon, the 50 kg bomb) is +10 too, on top of the roll.** **A crit against armour that
+  would have shrugged the hit does 10 flat** (one step), as before. **Half a step: half the roll, rounded up.**
+- **Wear-down:** every 6 shrugged hits (8, 10 for the heavy tiers) **take 10 HP.** **Non-lethal** hits (bare hands, sleep
+  darts, limb shots meant to take alive) **stop at 1: Down.**
+- **Patches give back 10 HP** (a near-miss patch 5); **a Down patient comes back at 30 (Hurt)**; never above their full HP.
+  **Healing: each 10 HP missing (rounded up) takes a d4 of days**, as each step did.
+- **Who rolls damage:** **Tamsin's damage dice are the player's** (Every reply: never roll Tamsin's dice); the Light's and the
+  enemies' are rolled openly by the DM, on the roll line.
+- **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
+  bosses **90**. Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
+
+**The old health number (kept for the record; read it ×10):**
+
 **Health: a number that names a state** (states and penalties set by the player, Ash on Ostrava session 10; **the numbers
 and half steps set by the player, day 48**):
 
