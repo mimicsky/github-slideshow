@@ -504,7 +504,7 @@ loop lever.
 
 **Abilities:** [Spin-cock](abilities.md#spin-cock) (lever-action guns; STR 35+); [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
-**HP and AP (day 54; DM's ruling, written once):** **recoil 2** (stub calibre; the entry gave none). **Single lever: AP 1** (stub), damage **2d6 + 3** (rifles). **Double lever: AP 4** (the player's call, day 54: full through inplate, carapace shrugs it; the old 'carapace on a solid hit' is gone), **and the shot lands as two rounds: roll the damage twice.** Loads: **HP and HV are AP 2** (flak doesn't shrug them); HP's solid hit against no armour or flak is +10.
+**HP and AP (day 54; DM's ruling, written once):** **recoil 2** (stub calibre; the entry gave none). **Single lever: AP 1** (stub), damage **2d6 + 3** (rifles). **Double lever: AP 4** (the player's call, day 54: full through inplate, carapace shrugs it; the old 'carapace on a solid hit' is gone), **and the shot lands as two rounds: roll the damage twice.** Loads (the AP-by-load table below): **HP** +1d6 against no armour or flak, shrugged by anything heavier; **HV AP 2**; **AP AP 3**; flat-tip AP 1, a shrug counts double toward wear-down.
 
 ## Web pistol, Arbites pattern
 
@@ -786,6 +786,19 @@ autopistols, Hammerfall auto-revolvers, the Solid Hornet). **Standard rounds** (
 shrugs them at range, reinforced flak and carapace shrug them. A magazine holds one load at a time. **In the enemy
 roll, AP and CAP count as rare** (only there; the shop rarity below stands: the player, day 47;
 [attachments.md](attachments.md#enemy-attachments)).
+
+**AP by load (day 54; the player locked it; codex Part 8, Armour, AP against AL): each load changes its calibre's AP.** **Base AP: stub 1, heavy stub 2, auto 4, heavy auto 5.**
+
+| Load | Rule | Stub | Heavy stub | Auto | Heavy auto |
+| --- | --- | --- | --- | --- | --- |
+| **HP** | **+1d6 damage against no armour or flak; shrugged by reinforced flak and anything heavier** (it flattens) | 1 | 2 | 4 | 5 |
+| **HV** | **+1 AP**; +1 on aimed shots past 30 m; fouls the gun as below | 2 | 3 | 5 | 6 |
+| **AP** | **+2 AP** | 3 | 4 | 6 | 7 |
+| **CAP** | **+3 AP** | n/a | n/a | 7 | 8 |
+| **Flat-tip** | its calibre's AP; **a shrugged hit counts 2 toward wear-down** | 1 | 2 | n/a | n/a |
+
+This table replaces the armour wording in the load rows below (which shrugs what); their other effects stand. The old heavy stub and heavy auto wording on armour is replaced by their base AP the same way.
+
 
 | Load | Calibre | Rarity, price | Effect |
 | --- | --- | --- | --- |

@@ -1335,7 +1335,7 @@ load has an Armour Piercing level (AP).** Compare the hit's AP with the AL of wh
 | **2** | Heavy stub (the player's call), laspistols, steel arrows |
 | **3** | Lasguns and lascarbines |
 | **4** | Autoguns and autopistols (the player's call), frags, plain blades and clubs |
-| **5** | Heavy auto (the player's call), shotguns inside ~15 m (the close blast), stub AP loads |
+| **5** | Heavy auto (the player's call), shotguns inside ~15 m (the close blast) |
 | **6** | Hellguns, hellpistols and hot-shot, heavy belt stubbers, multi-lasers, flamers, chain weapons (the player's call) |
 | **8** | Autocannons |
 | **11** | Plasma |
@@ -1345,6 +1345,8 @@ load has an Armour Piercing level (AP).** Compare the hit's AP with the AL of wh
 
 - **A crit:** a hit that would do full or half damage does **full damage + 10**; a hit that would be shrugged does **10
   flat**; an ignored hit **stays ignored** (Too weak to matter still holds).
+- **Stub and autogun loads** change their calibre's AP (catalogue stub.md, AP by load: HP +1d6 on the soft and shrugged by
+  anything heavier; HV +1; AP +2; CAP +3; flat-tip doubles its wear-down).
 - **"One armour step further" is +2 AP** (the scale is spread: one tier is about 2 AL): STR 50+ in melee and throws
   (Strength behind the blow), the compound bow, special loads, a Heavy Attack, a mod.
 - **Gaps and part-armour as before:** the hit meets the AL of whatever covers that spot (a chest plate doesn't cover the

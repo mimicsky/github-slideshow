@@ -64,7 +64,7 @@ It is steps 6-9 of the campaign README's Fight checklist in short; steps 1-5 (wh
 - **Knife defence is footwork:** a block is a slip, a parry an evade-and-counter, same math. Anyone may **dodge** instead of using the weapon: **d20 + DEX**, proficiency only if trained in Acrobatics (**Tamsin: Remarkable Athlete +2**) (codex, HR5 Knife defence and dodging).
 ## 5b. Armour: AP against AL (day 54, spread; codex Part 8, Armour)
 - **AL:** none 0, flak 2, reinforced flak/mesh 3, inplate 4, carapace 6, heavy carapace 7, ceramite 8, forged 9, adamantium 10, heavy adamantium 11, Sisters' power armour 12, Marine 13.
-- **AP:** weak, scrap/metal arrows 0; stub, needles, shells past 15 m 1; heavy stub, laspistols, steel arrows 2; lasguns 3; autoguns, frags, plain blades 4; heavy auto, shotguns inside 15 m, stub AP 5; hellguns, hot-shot, heavy stubbers, multi-lasers, flamers, chain 6; autocannons 8; plasma 11; bolters 12; power 13; melta, krak, lascannon 14.
+- **AP:** weak, scrap/metal arrows 0; stub, needles, shells past 15 m 1; heavy stub, laspistols, steel arrows 2; lasguns 3; autoguns, frags, plain blades 4; heavy auto, shotguns inside 15 m 5 (loads: HP +1d6 on the soft, shrugged by heavier; HV +1; AP +2; CAP +3: stub.md); hellguns, hot-shot, heavy stubbers, multi-lasers, flamers, chain 6; autocannons 8; plasma 11; bolters 12; power 13; melta, krak, lascannon 14.
 - **AP ≥ AL full; AL−1 half (full on a solid hit); AL−2 shrugged (wear-down); AL−3 or lower ignored.** A crit: full or half → full + 10; a shrug → 10 flat; ignored stays ignored. **One armour step further = +2 AP.** An entry's own armour lines set its AP. Vehicles keep hull points.
 
 ## 6. Health, Down and breaking
