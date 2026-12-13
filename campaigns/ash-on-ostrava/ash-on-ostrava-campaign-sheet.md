@@ -287,7 +287,7 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | **Hollis** | 29.6 | 55.0 | 32.5 | 17.3 | 27.2 | 12 | 5.0 (Fine). |
 | **Brenner** | 21.2 | 32.1 | 26.4 | 51.4 | 20.2 | 10 | 5.0 (Fine) from waking, day 50 (three SMG crits through his carapace's gaps, day 49, left shoulder, left hip x2; Sallow, then Tamsin; healing d4 1 - Sallow's care day). |
 | **Isk** | 20.1 | 61.7 | 28.2 | 13.5 | 37.2 | 10 | 5.0 (Fine). |
-| **Tavi** | 21.0 | 45.6 | 23.2 | 36.9 | 19.0 | 17.1 | 5.0 (Fine) (a hand-cannon crit at Crane Yard 6's gate ~0435; Dace patched him). |
+| **Tavi** | 21.0 | 45.6 | 23.2 | 36.9 | 19.0 | 17.1 | **4.0 (Grazed: no penalty) since ~1330 day 54** (his shoulder, strained on the bar that morning, gave lifting Hal Wellan's stretcher onto the Magos's table in the medicae; Sallow strapped it). **Healing: d4 3 days - Sallow's care (7 + 5 WIS + 4 = 16 vs 15: a day off) = 2: Fine ~1330 day 56.** Was 5.0 (Fine). |
 | **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 51.7 | 36.2 | 33.7 | 15 | 22.5 | 17 | 5.0 (Fine). |
 | **Sallow** | 20 | 34.6 | 22 | 25 | 52.3 | 20 | 5.0 (Fine). |
 | **Corvane** | 33.7 | 52.7 | 31.8 | 21.5 | 21.1 | 22.2 | **5.0 (Fine) from ~2118 day 49.** Was 4.0 (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
