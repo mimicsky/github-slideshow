@@ -361,8 +361,8 @@ hits that get through.
   darts, limb shots meant to take alive) **stop at 1: Down.**
 - **Patches give back 10 HP** (a near-miss patch 5); **a Down patient comes back at 30 (Hurt)**; never above their full HP.
   **Healing: each 10 HP missing (rounded up) takes a d4 of days**, as each step did.
-- **Who rolls damage:** **Tamsin's damage dice are the player's** (Every reply: never roll Tamsin's dice); the Light's and the
-  enemies' are rolled openly by the DM, on the roll line.
+- **Who rolls damage:** **the DM, openly, on the roll line, for everyone, Tamsin included** (the player, day 54: 'you do the
+  d6, I'll do the d20'). The player still rolls Tamsin's d20s.
 - **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
   bosses **90**. Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
 
