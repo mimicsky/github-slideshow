@@ -1302,46 +1302,62 @@ limited to what the character would know. Darktide is a useful shared reference.
 
 ### Armour
 
-**AP against AL (set by the player, Ash on Ostrava day 54, after the tabletop's armour piercing).** **Every armour has
-an Armour Level (AL); every weapon or load has an Armour Piercing level (AP).** **The AL is the tier number on the
-ladder below** (none 0, flak 1, reinforced flak 2, carapace inplate 3, carapace 4, heavy carapace 5, ceramite 6,
-ceramite-forged 7, adamantium plate 8, heavy adamantium 9, semi power armour 10, Space Marine armour 11), so the
-eleven tiers the player built on day 48 stay. Compare the hit's AP with the AL of whatever covers the spot it hits:
+**AP against AL (set by the player, Ash on Ostrava day 54, after the tabletop's armour piercing; spread out the same day,
+tested in 3,000 simulated fights to keep the old balance).** **Every armour has an Armour Level (AL); every weapon or
+load has an Armour Piercing level (AP).** Compare the hit's AP with the AL of whatever covers the spot it hits:
 
 | The hit's AP | What happens |
 | --- | --- |
 | **AL or higher** | **Full damage** (HP, house rule 4: the weapon's damage roll). Above the AL makes no difference. |
-| **AL - 1** | **Reduced: half damage**, rounded up. |
+| **AL - 1** | **Reduced: half damage**, rounded up. **A solid hit (beat the number by 3+) makes it full.** |
 | **AL - 2** | **Shrugged:** no damage, but it **counts toward wear-down** (every 6 shrugged hits take 10 HP; 8 for heavy adamantium, 10 for the power armours). |
 | **AL - 3 or lower** | **Ignored:** nothing at all, no wear-down (the old "Too weak to matter"). |
 
+| AL | Armour (the eleven tiers of the old ladder below, spread out) |
+| --- | --- |
+| **0** | None, a coat, work clothes |
+| **2** | Flak |
+| **3** | Reinforced flak, mesh |
+| **4** | Carapace inplate (a carapace chest plate over flak) |
+| **6** | Carapace / plasteel |
+| **7** | Heavy carapace / heavy plasteel |
+| **8** | Ceramite |
+| **9** | Ceramite-forged |
+| **10** | Adamantium plate |
+| **11** | Heavy adamantium |
+| **12** | Semi power armour (the Sisters) |
+| **13** | Space Marine armour |
+
 | AP | Weapons and loads |
 | --- | --- |
-| **0** | Weak: bare hands, pipe guns, scrap arrows, the tin-can bomb |
-| **1** | Stub (pistols, revolvers, rifles), autoguns and autopistols, SMGs and machine pistols, shotgun shells past ~15 m, needles, laspistols, plain blades and clubs, metal arrows |
-| **2** | Lasguns and lascarbines, frags, steel arrows |
-| **3** | Shotguns inside ~15 m (the close blast), heavy stub, heavy auto, stub AP loads |
-| **4** | Hellguns, hellpistols and hot-shot, heavy belt stubbers, multi-lasers, flamers, chain weapons |
-| **9** | Plasma |
-| **10** | Bolt weapons |
-| **12** | Power weapons, melta, kraks, lascannons, missiles, demo charges: through everything |
+| **0** | Weak: bare hands, pipe guns, scrap and metal arrows, the tin-can bomb |
+| **1** | Stub (pistols, revolvers, rifles, SMGs and machine pistols), needles, shotgun shells past ~15 m |
+| **2** | Heavy stub (the player's call), laspistols, steel arrows |
+| **3** | Lasguns and lascarbines |
+| **4** | Autoguns and autopistols (the player's call), frags, plain blades and clubs |
+| **5** | Heavy auto (the player's call), shotguns inside ~15 m (the close blast), stub AP loads |
+| **6** | Hellguns, hellpistols and hot-shot, heavy belt stubbers, multi-lasers, flamers, chain weapons (the player's call) |
+| **8** | Autocannons |
+| **11** | Plasma |
+| **12** | Bolt weapons |
+| **13** | Power weapons |
+| **14** | Melta, kraks, lascannons, missiles, demo charges: through everything |
 
-- **A solid hit (beat the number by 3+) turns half damage into full** (an AL - 1 hit does full); it never turns a shrug
-  into anything. (Tested day 54: a flat +1 AP on every solid hit made enemy lasguns about four times as dangerous to the
-  Light in carapace; this keeps the old balance.)
 - **A crit:** a hit that would do full or half damage does **full damage + 10**; a hit that would be shrugged does **10
   flat**; an ignored hit **stays ignored** (Too weak to matter still holds).
-- **+1 AP for each "one armour step further"** in any entry: STR 50+ in melee and throws (Strength behind the blow), the
-  compound bow, special loads, a Heavy Attack, a mod.
+- **"One armour step further" is +2 AP** (the scale is spread: one tier is about 2 AL): STR 50+ in melee and throws
+  (Strength behind the blow), the compound bow, special loads, a Heavy Attack, a mod.
 - **Gaps and part-armour as before:** the hit meets the AL of whatever covers that spot (a chest plate doesn't cover the
-  legs). **Armour class (skin armour)** is an AL like any other.
+  legs). **Armour class (skin armour)** takes the AL of its tier (an Ogryn's reinforced flak is 3).
 - **An entry's own armour lines set its AP** (the mono-knife, the needle-blade, a Mauler's axe, special loads): **the highest
   AL it gets through on an ordinary hit is its AP; a tier it gets through only on a solid hit makes its AP that AL - 1**
   (half damage, full on a solid hit). An entry with no armour lines takes its family's AP from the table.
 - **Vehicles keep their own three armour classes and hull points** (bestiary vehicles.md); AP and AL are for people and
   creatures.
+- **What the spread changed on purpose:** hellguns no longer touch power armour (plasma and bolters do half there, full on
+  a solid hit); lasguns can't hurt carapace at all now (no wear-down), and autoguns get through reinforced flak.
 
-**The old ladder (the AL is its number; the columns below are the old reading, kept for reference):**
+**The old ladder (kept for reference; its tiers' AL is in the table above, and the AP table replaces its columns):**
 
 Armor Class stays off in narrative mode. Armour decides how far down the health
 ladder a hit moves you.
