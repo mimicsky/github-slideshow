@@ -339,7 +339,7 @@ hits that get through.
 
 | Weapon family | Damage |
 | --- | --- |
-| **Weak** (the half-step weapons: bare hands, scrap arrows, the tin-can bomb, a weak gun past its range, laspistol punch on flak) | **d6 + 2** (3-8) |
+| **Weak** (the half-step weapons: bare hands, scrap arrows, the tin-can bomb, a weak gun past its range) | **d6 + 2** (3-8) |
 | **Pistols and light guns** (laspistols, stub pistols and revolvers, autopistols, needle pistols, SMGs and machine pistols) | **2d6 + 2** (4-14) |
 | **Rifles** (lasguns, lascarbines, autoguns, stub rifles, shotguns past close range, bows with metal or steel arrows, frags in the blast) | **2d6 + 3** (5-15) |
 | **Hard hitters** (hellguns and hellpistols, hot-shot, heavy stub, heavy auto, heavy belt stubbers, multi-lasers, flamers) | **2d6 + 5** (7-17) |
@@ -355,6 +355,8 @@ hits that get through.
 - **"An extra step" in any entry (a crit, a shotgun's close blast, heavy bolts, a guaranteed-crit takedown) is +10 on the
   damage.** **"Two steps" (a battle cannon, the 50 kg bomb) is +10 too, on top of the roll.** **A crit against armour that
   would have shrugged the hit does 10 flat** (one step), as before. **Half a step: half the roll, rounded up.**
+- **Older text on Down and death:** "stopped at exactly 1.0" reads **Down (1-10 HP)**, so every Down enemy rolls the
+  survival d6 after the fight; "below 1.0" reads **0 or less**.
 - **Wear-down:** every 6 shrugged hits (8, 10 for the heavy tiers) **take 10 HP.** **Non-lethal** hits (bare hands, sleep
   darts, limb shots meant to take alive) **stop at 1: Down.**
 - **Patches give back 10 HP** (a near-miss patch 5); **a Down patient comes back at 30 (Hurt)**; never above their full HP.
@@ -1324,14 +1326,20 @@ eleven tiers the player built on day 48 stay. Compare the hit's AP with the AL o
 | **10** | Bolt weapons |
 | **12** | Power weapons, melta, kraks, lascannons, missiles, demo charges: through everything |
 
-- **+1 AP on a solid hit** (beat the number by 3+): the old "gets through on a solid hit".
-- **+2 AP on a crit, but an ignored hit stays ignored** (Too weak to matter still holds).
+- **A solid hit (beat the number by 3+) turns half damage into full** (an AL - 1 hit does full); it never turns a shrug
+  into anything. (Tested day 54: a flat +1 AP on every solid hit made enemy lasguns about four times as dangerous to the
+  Light in carapace; this keeps the old balance.)
+- **A crit:** a hit that would do full or half damage does **full damage + 10**; a hit that would be shrugged does **10
+  flat**; an ignored hit **stays ignored** (Too weak to matter still holds).
 - **+1 AP for each "one armour step further"** in any entry: STR 50+ in melee and throws (Strength behind the blow), the
   compound bow, special loads, a Heavy Attack, a mod.
 - **Gaps and part-armour as before:** the hit meets the AL of whatever covers that spot (a chest plate doesn't cover the
   legs). **Armour class (skin armour)** is an AL like any other.
-- **Older entries that say what a weapon "gets through" or "shrugs"** keep working: their weapon's AP is in this table,
-  and their own extras (+1 a step further) add to it. Where they disagree with the table, the AP wins.
+- **An entry's own armour lines set its AP** (the mono-knife, the needle-blade, a Mauler's axe, special loads): **the highest
+  AL it gets through on an ordinary hit is its AP; a tier it gets through only on a solid hit makes its AP that AL - 1**
+  (half damage, full on a solid hit). An entry with no armour lines takes its family's AP from the table.
+- **Vehicles keep their own three armour classes and hull points** (bestiary vehicles.md); AP and AL are for people and
+  creatures.
 
 **The old ladder (the AL is its number; the columns below are the old reading, kept for reference):**
 
