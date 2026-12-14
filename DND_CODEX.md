@@ -333,6 +333,20 @@ rewriting; it converts.
 | **1-10** | Down | Out of the fight (as below); **enemies roll the survival d6 after the fight** | out |
 | **0 or less** | Dead (enemies) | **The Light never go below 1 from a hit:** they stop at 1, Down, and die only if finished off | dead |
 
+**How injuries show in the story (the player, Ash on Ostrava day 54; DRAFT).** What a scene can say about someone, by their
+state, and how long it lasts. **Colour, not extra penalties:** the only penalties are the state's and the limb wounds'.
+
+| State | What the story can say | How long it shows |
+| --- | --- | --- |
+| **Fine** (41-50) | Nothing wrong. Old scars, stiffness after hard training, a welt from the mat: flavour only | n/a |
+| **Grazed** (31-40) | **Minor or almost-healed:** cuts and bruises, a stitched graze, sore ribs, a limp that doesn't slow them, breathing hard after a fight | **Until they're back to Fine** (a d4 of days a 10 HP); mention it as colour, never as a slowdown |
+| **Hurt** (21-30) | **Real wounds:** blood through the dressing, a bad limp, an arm held close, pale and sweating, wincing on stairs | While Hurt (-1), then it fades to Grazed as they heal |
+| **Badly hurt** (11-20) | **Serious:** can't run, shaking, needs a shoulder to walk, grey-faced, close to passing out | While Badly hurt (-2, no sprint): days of rest |
+| **Down** (1-10) | **Out:** unconscious or unable to fight; carried, or lying where they fell | Until patched (back to Hurt) or healed |
+| **Limb wound** (any state) | The arm or leg that took it: a bandaged forearm, a hand that won't close, a dragged leg | -1 each, until a medic patches it (one a patch) or it heals |
+| **Training strain** | A strained shoulder, back or wrist: careful, sore, rubbing at it | An hour's rest (house rule 7, hard training) |
+| **Scars** | Once healed, a scar can stay as part of who they are | For good, if it's a good story |
+
 **Damage: every hit that gets through rolls its weapon's damage** (instead of a flat step). Armour still decides
 whether it gets through at all (Part 8, Armour: shrugs, solid hits, Too weak to matter); the damage roll is only for
 hits that get through.
