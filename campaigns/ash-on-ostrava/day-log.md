@@ -13,3 +13,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 54
 
 - ~0003-0035 Kell tests V; V sworn in (~0002). Kell's new standing duty: the morning rundown, with Ollin on the money. Tamsin to sleep ~0036.
+- ~2111 The Valk back at Fourteen (the Magos to the courier; Ferro and Corvane into the fort). Aldwyn's farewell at the gatehouse stair: Vosk's terms confirmed; 'Finish the Sixth tomorrow.' (Full day-54 beats in dm-notes.)
