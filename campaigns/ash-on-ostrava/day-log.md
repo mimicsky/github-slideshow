@@ -15,3 +15,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0003-0035 Kell tests V; V sworn in (~0002). Kell's new standing duty: the morning rundown, with Ollin on the money. Tamsin to sleep ~0036.
 - ~2111 The Valk back at Fourteen (the Magos to the courier; Ferro and Corvane into the fort). Aldwyn's farewell at the gatehouse stair: Vosk's terms confirmed; 'Finish the Sixth tomorrow.' (Full day-54 beats in dm-notes.)
 - ~2112-2115 Aldwyn's grip ('Don't thank me, Interrogator. Win.'); the courier lifts for the Rest with the Magos, Vosk, Halloran and the prisoners. Hand-off done.
+- ~0258 day 55 The Tender sighted over the north ridge; 'Appointment' on the bead; the garden's set: 'Tender to Silo. Thorn.'
