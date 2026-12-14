@@ -70001,6 +70001,3832 @@ He went out of the door with the old rifle on his shoulder to find Kell.
 At about three minutes past midnight Tamsin sat alone at his desk, and the ship hummed
 round him.
 
+## Chapter 202: Range Debt
+
+Tamsin waited at his desk while Kell put the new boy through it.
+
+He could hear some of it through the bulkheads. First the range: the flat, old-fashioned
+bark of a stub rifle, three times, well spaced, and nothing after any of them. Then boots
+on the hold deck going round and round, a long time, slowing, and stopping, and then going
+round again. Then, last of all, the slap of a body landing on the mat.
+
+At about 0028 he keyed the vox.
+
+"Kell, my office when you get a second."
+
+"On my way."
+
+Kell came in two minutes later and took the chair across the desk without being asked. He
+sat the way he always sat, square and easy, and gave it to him flat, in the order it had
+happened.
+
+"Can't shoot past thirty yet. Close in, maybe." A pause. "Four pull-ups. Didn't quit. Ran
+the hold till he was sick, then ran it again."
+
+"Quick on his feet. I put him on the mat anyway."
+
+Then, after a moment, the thing he had actually come to say.
+
+"And his eyes went over every shiny thing in the armoury cage. Watch that."
+
+He sat back.
+
+"He'll do. Give me a month."
+
+"If he ends up taking something, he'll have to know where to put it. But there will be
+hell to pay. In debt. Range debt."
+
+He leaned forward.
+
+"And from now on, every morning, you come and report to me. The Light, one by one: how
+each of them is doing, what they're strong at, what they're lacking in. Like, 'Tamsin is
+lacking on some thinking skills, but doing good on shooting.' Who needs what, and where
+everyone is. Then the reports from round the ship: the schematics and the builds, Sallow's
+medicae, all the people on board, prisoners included. A whole rundown of the Light. Get it
+to me by morning."
+
+Kell took it in without a word. Then he gave it back, the way he gave everything back.
+
+"Range debt. He'll love that." A nod. "Every morning. One by one: how they're doing, what
+they need, where they are. The ship's jobs, Sallow's lot, everyone aboard."
+
+The corner of his mouth moved.
+
+"Lacking on thinking. Noted, boss."
+
+He stood.
+
+"You'll have it at the sixth bell."
+
+At the door he stopped, and for a moment it was the brother talking and not the
+lieutenant.
+
+"And get some sleep. You've been up since half six."
+
+"Oh yes, and Ollin too. He'll give you the money situation, and anything else we've got
+today or coming up, we'll talk about. But know this: me and you will make the decisions
+here about things, so be ready." Then: "I'll see you in the morning with my brief...
+goodnight."
+
+Kell looked at him a moment longer. Three lines on his shoulder, and now a seat at the
+table where the calls were made. He nodded once.
+
+"Night, boss."
+
+The door shut. At about 0036 Tamsin lay down, and he was asleep before the ship had
+finished humming.
+
+---
+
+The night watches stood. Sallow was up most of the night in her medicae with the sick, and
+nobody turned.
+
+At about 0412 Brenner, on the bridge, took a message on the vox. It came from Sister
+Aldwyn's courier. She was in-system and on time, and she would be down at Fourteen at
+midday, with the Magos. She asked that the prisoner list and the evidence be ready for
+transfer when she landed. The Magos added a request of his own: every sick person to be
+kept apart, and nobody given anything for the blight before he had seen them.
+
+Brenner wrote it all down, word for word, and put it on Kell's slate for the morning.
+
+---
+
+At about 0600, the sixth bell, there was a knock on Tamsin's door.
+
+Kell came in with his slate, and Ollin came in behind him with his own slate held against
+his chest and the coin count on it. Kell took the chair. Ollin stood by the door, trying
+to take up as little room as possible.
+
+Kell started with where everyone was. Varga and Dace had stood the vault door all night,
+and Corvane and Hollis had just taken it over from them. Morcant had had the gatehouse,
+Wend and Mordane, all night, and Isk had relieved him. Sorel and Joren were in the medicae
+with Sallow, on Tamsin's order. Tavi and Tey had the Cell 2 passage, Tey sitting down.
+Dannel was on Ilse's door. Brenner was on the bridge. Dag and Pim were at the Row with the
+bake preparations. Mira was out on the Valk doing her checks for the move, Teo was asleep,
+and Ferro was in his workshop. V was asleep on a bench in the bunkroom. Vosk was on the
+end bunk, awake.
+
+Then Kell read him the courier's message, word for word, as Brenner had written it.
+
+Then he went through the Light, one by one, and he started with Tamsin.
+
+"Good on shooting, boss. Lacking on some thinking skills."
+
+Tamsin laughed.
+
+"Stole that one."
+
+Kell went down the list, and Tamsin answered each name as it came.
+
+Varga had been up all night on the vault, and her arms were the weak part of her. "Sleep,
+then get her in the weights." Dace was still on the Valk's panel. "He'll be on the forge
+for a while." Then Sorel.
+
+"Still in the middle, aye?"
+
+"Aye," said Kell. "Middle of the pack at most things. Good at all of them, best at none."
+
+Tey's leg was mending: strength training for him, once it healed. Tavi was to go on the
+mat. "Didn't give him that axe for nothing." Hollis had been watching the trainees and the
+Hands and asking about his five.
+
+"He picks his five when I get the new ship. Tell him to be patient."
+
+Brenner was to work on his stealth and his running. Isk: "Good." Morcant: sleep, and then
+running. Corvane: the mat, when he got the chance. Nessa: the weights, "or that shotgun
+blast will throw her arms off." Sallow had been up most of the night with the sick.
+"Sleep." Mira and Teo: "Good." Ferro was at his bench and still forbidden the cure. "Same
+as Dace... mostly." Dag, Pim, Dannel: "Heard." V and Vosk got only a "Hmm."
+
+The medicae was quiet: eleven sick, nobody worse, nobody turned. "The Magos should be here
+soon." The preachers and Wend: "Good." Then Aldwyn's list, the vault and the cells.
+
+"You and the vault guards get started on that."
+
+Ollin gave him the coin count. It was where it should be.
+
+"Good. Keep that in check."
+
+"In check, boss."
+
+Kell made his marks.
+
+"Heard. Hollis'll grumble, then wait." A pause. "V I'll draw up myself."
+
+Then he looked up. He had two questions left, and he put them plainly.
+
+"Aldwyn's list. Everyone in the vault and the cells, or do you keep any back for
+questions?" He tapped the slate. "And the ship. Do we move before she lands, or after?"
+
+"She gets everyone labelled as prisoner. Not including Vosk. But she gets everyone else."
+
+"Heard." Kell did not write it yet. "Three to check."
+
+He held up a finger.
+
+"Hemmet. He's baking your clean bread tonight. Take him at noon and there's no bake."
+
+A second finger.
+
+"The sick. Eleven of them in the medicae, cuffed. Prisoners, or patients? You told them
+they'd go home cured. And the Magos wants them kept apart anyway."
+
+A third.
+
+"And the girl. The widow's deal was the girl works, not a cell."
+
+Then, without a pause:
+
+"And the ship, boss. Before she lands, or after?"
+
+"That's why I said labelled as prisoner. Hemmet is a penitent right now, technically. Sick
+ones are patients. The girl is technically free, but we're keeping her." Then: "What do
+you mean, the ship?"
+
+"Heard. Hemmet stays at the Row, the sick stay with Sallow, the girl stays." Now Kell
+wrote it. Then he put the stylus down.
+
+"The ship. You and Teo set it on the bridge. She goes to his canyons today, so the
+*Tender* doesn't see her over Fourteen tomorrow, in by dark, and the Light sleeps here in
+the fort tonight in case they come early." He turned the slate round on the desk so Tamsin
+could see the list. "But the cells are aboard. And Sallow's sick are in her medicae. Move
+before Aldwyn lands, and the Magos comes down to an empty yard, and we ferry prisoners
+forty kilometres by Valk. Move after, and she loads straight off our ramp."
+
+Then his own view, plainly, as he always gave it once.
+
+"I'd say after."
+
+"After."
+
+"After," said Kell, and stood. "I'll start the list and the evidence with the vault crew."
+
+Ollin tucked his slate under his arm.
+
+"Breakfast's on, boss. Porridge."
+
+They went out, and Tamsin sat alone for a minute in his cabin with the day in front of
+him. It was about 0615.
+
+---
+
+The galley smelled of porridge. It was Ollin's porridge, plain and hot and filling, with
+no cook's hand in it, and Ollin was behind the counter ladling it out.
+
+The night watch was coming off and the early risers were coming in, and the long table was
+half full. Varga sat with her eyes half shut over her bowl. Dace's hands were already
+black from the forge. Morcant was wolfing a second bowl. Tey had his bad leg up on the
+bench. Tavi was talking with his mouth full. Nessa came in late with her hair everywhere,
+and Brenner had a slate propped against his bowl and was reading it while he ate.
+
+Then V shuffled in from the bunkroom with Stubborn on his back and stopped dead in the
+doorway at the sight of them all.
+
+"Oi!" said Tavi. "It's the kid!"
+
+Nessa did not look up. "The one with the shiny rifle."
+
+Morcant shifted his bowl along the bench to make room. He said nothing.
+
+V did not move. He stood frozen in the doorway as if the table might bite.
+
+Tamsin walked in past him.
+
+"Morning, everyone. I hope we're wide awake enough for today. Today and tomorrow will be
+great ones. Filled with action."
+
+"Define awake," said Varga, without opening her eyes any further.
+
+"*Action*." Tavi pointed his spoon. "Tomorrow's the Lamps, yeah? The *Tender*?"
+
+"Lovely," said Nessa, into her recaf.
+
+Morcant grinned slowly. Dace nodded. Brenner glanced up from his slate, and then went back
+to it.
+
+Behind Tamsin, V slipped in and sat down in the gap Morcant had made, with Stubborn across
+his knees. Ollin put a bowl in front of him. He stared at it.
+
+Tey had been waiting for his moment, and he took it.
+
+"Boss. Tomorrow." He nodded down at his leg. "The leg'll hold. Put me somewhere I can sit
+and shoot?"
+
+"Only if you're okay. Then you're up with me... Tey, front lines."
+
+Tey lit up.
+
+"*Yesss*, boss. I'll be okay. I'll be *so* okay."
+
+Tamsin turned to the boy at the end of the bench.
+
+"You introduce yourself yet? And did you turn in your rifle to Ollin?"
+
+V scrambled up so fast the bench scraped. He said it to the whole table at once, very
+fast.
+
+"I'm, um, V. Varsalona. From Mire Cross. Light Trainee. Since..." He swallowed. "...last
+night."
+
+"We know, kid," said Tavi. "Sit down."
+
+Then the second half of the question reached him, and his hands closed on Stubborn's
+sling.
+
+"Turn it... in?" He held on to it. "It's my pa's."
+
+"I clean them and keep them in the cage, lad," said Ollin from the counter, mildly. It was
+his job, and he had said it to every new face. "You draw it for the range and the field.
+Nobody else touches it."
+
+V looked at Tamsin. He was still holding the rifle.
+
+Tamsin told him how it was. He turned in his own three pieces every day, he said, and they
+meant more to him than his life. They were a part of him. And every day Ollin took care of
+them. And then the harder thing: a stub rifle would not cut it against what the Light
+fought. On Gallowmere, against ordinary folk, it would just do.
+
+"Just."
+
+V let out a long breath.
+
+"Yes, Interrogator."
+
+He got up, walked Stubborn to the counter and handed it over to Ollin with both hands.
+
+Ollin turned the rifle over in the lamplight with a quartermaster's eye. It was spotless.
+
+"Kept it clean. Good." His thumb rested on the machined block forward of the chamber, the
+one piece of it far finer and newer than the rest. "And that part's worth more than the
+rest of the gun, lad."
+
+He tagged it on his slate.
+
+V went back to his bowl, and ate the porridge like a dog that had not been fed for a week.
+
+"Welcome to the cage," said Tavi, grinning.
+
+Tamsin sat down with his own bowl.
+
+"Open day today. Might fill it with lots of work..." He ate a spoonful. "We all like work,
+yeah?"
+
+A groan went round the table.
+
+"Love it," said Varga, flat.
+
+"Depends," said Tavi. "Is it the boom kind?"
+
+"No," said Nessa.
+
+"Aye," said Morcant.
+
+"Forge is work enough," said Dace.
+
+"Sitting-down work?" said Tey.
+
+"Some of us never stopped," said Brenner, not looking up from his slate.
+
+"Y-yes!" said V, too fast and much too loud.
+
+The whole table turned round and looked at him.
+
+Then Tavi cracked up, and the rest of them went with him, and V went red to the tips of
+his ears and stared into his porridge.
+
+Tamsin ate a little more.
+
+"Kell tells me some people need some hard strength training."
+
+Varga and Nessa spoke at exactly the same moment, in exactly the same flat voice.
+
+"He means me."
+
+They looked at each other.
+
+"He means you *two*," said Tavi, delighted.
+
+Morcant rolled one huge shoulder, smug. "Weights rack's mine at eight."
+
+Tey sat very still with his leg on the bench, quietly relieved that he was off the hook
+until it healed. At the end of the bench V looked down at his own skinny arms.
+
+"You're basically fine, Tey. You do it too."
+
+"*Awwww*, boss." Then: "Yes, boss." Then, quickly: "Arms only, though. Sallow'll skin me
+if I put weight on this leg."
+
+"Three of us, then," Nessa said to Varga. "Lovely."
+
+"Hmm, fine."
+
+Tamsin finished his bowl and stood.
+
+"PT kits, and I'll see you all in the weight room."
+
+## Chapter 203: Boss 120
+
+The weights corner was a square of rubber matting off the end of the mat, where Morcant
+usually lived: an iron bar on its rack, the plates stacked beside it, a pull-up bar bolted
+across two stanchions, and a long padded bench.
+
+At about 0628 they came in, in PT kit: vests and trousers, bare arms. Varga, Nessa, Tavi,
+Morcant and Brenner, and Tey behind them, hopping on a stick with his calf wrapped. V came
+last, in a borrowed vest so big it hung off him like a sack.
+
+Varga stopped in front of Tamsin. She did not know Kell's part in this yet, and she had
+been on the vault door since dark.
+
+"Up all night on that door, boss. Just so you know."
+
+Then Dace came in, the last of them, still in his forge apron, with soot to the elbows.
+
+"The panel, boss? Or the bar?"
+
+Tamsin looked at Varga first.
+
+"Then you can die on the bar."
+
+"Noted," said Varga.
+
+"The bar, of course."
+
+Dace untied his apron.
+
+Tamsin told them how it would go. One at a time on the bench, while the rest of them
+watched and shouted. Ten presses. If you made the ten, Morcant put another plate on and
+you went again, and you kept going until the bar beat you.
+
+"I'll start."
+
+He lay back on the bench and put his hands on the bar.
+
+"How much are we starting at, Morcant?"
+
+Morcant towered over the rack, grinning hard.
+
+"Warm-up, boss. The bar and two little plates. Sixty, give or take."
+
+Sixty went up easily, and Morcant added a plate. Seventy went up. Eighty went up clean.
+Ninety and a hundred went up harder and faster, and the corner had started counting with
+him. A hundred and ten was a fight at the end, but it went up.
+
+At a hundred and twenty the bar stalled an inch off his chest on the third press and would
+not come any further. Morcant took it off him and racked it.
+
+"A hundred and ten, boss." He sounded pleased about it. "That's a real number."
+
+Tavi was pointing already.
+
+"VARGA NEXT. He said she'd die on it!"
+
+"He did say that," said Varga.
+
+Tamsin came up off the bench fired up, slapped Dace on the back, and shouted it at the
+whole corner.
+
+"COME ONNNNN!"
+
+Dace rocked a step, grinning. "Easy, boss."
+
+---
+
+Varga lay down on the bench. Morcant set her up on sixty.
+
+On the fourth press the bar sank to her chest and did not come back up. Morcant lifted it
+off her.
+
+For a moment nobody said anything at all.
+
+"Died on the bar," said Nessa.
+
+Varga lay there staring at the ceiling.
+
+"I was up all night."
+
+Tavi could not breathe for laughing.
+
+"Again."
+
+"Fine," said Varga.
+
+The second time it was ugly and slow, and every press was a fight, but she locked out the
+tenth. The corner was cheering her now.
+
+"ONE!" shouted Tavi.
+
+Morcant reached for a plate.
+
+"Don't," said Varga, breathing hard, still flat.
+
+Tamsin gave Morcant a thumbs-up. Morcant loaded it.
+
+"I hate you both."
+
+Seventy went up cleaner than the sixty had, and angrier.
+
+"TWO!"
+
+Morcant reached for another plate, and Varga lay there glaring at it.
+
+"Don't act like you don't like this..." Tamsin let it hang a moment. "I bet Isk would get
+it..."
+
+Varga's eyes narrowed.
+
+"Load it."
+
+Eighty went up twice, and on the third it pinned her. Morcant took it off.
+
+Varga sat up and glared at Tamsin.
+
+"Don't tell Isk."
+
+"Telling Isk," said Tavi.
+
+"Tavi, let's go."
+
+"Ohhh no," said Tavi, instantly regretting his mouth, and lay down.
+
+Sixty was easy for him. He talked the whole way through it.
+
+"ONE," said Varga, flat, from the side.
+
+Morcant added a plate.
+
+"Get it, or don't get Tiny 2.0."
+
+For once in his life Tavi went dead silent.
+
+"Not Tiny."
+
+Seventy went up fast and furious, and he did not say a single word.
+
+"TWO!"
+
+He racked it, gasping. "For Tiny."
+
+"Let's see it."
+
+Eighty went up clean, and the corner lost it.
+
+"THREE!"
+
+Tavi was wild-eyed. "Who's laughing *now*, Varga?"
+
+"Still me," said Varga.
+
+Tamsin nodded at him, ready to shout the next one with the rest of them. Ninety went up
+seven times, and on the eighth it stalled, and Morcant took it.
+
+Tavi lay there beating himself up about it, the way he did.
+
+"...*Throne*. Three more. *Three*."
+
+Then he caught Varga's eye.
+
+"Still beat you."
+
+"You did," said Varga.
+
+---
+
+"Nessa. Show the bar how lovely you are."
+
+Nessa lay back on the bench and gave him a look that could have peeled paint.
+
+"Lovely."
+
+Sixty went up five times, and then her arms quit, and Morcant lifted it off her. Tavi
+started to laugh. Nessa sat up, red to the ears, and turned on Tamsin.
+
+"*ROOK!*"
+
+"She's not trying, you can tell. Do it again."
+
+"Not trying," said Nessa, furious and flat at once.
+
+She lay back down, and on pure rage she put up all ten.
+
+"ONE!"
+
+She racked it and did not look at him.
+
+"Happy?"
+
+Tamsin nodded to Morcant to load it.
+
+"Told you she wasn't trying."
+
+Nessa made a noise like a kettle.
+
+Seventy went up on spite, and every press came with a curse under her breath.
+
+"TWO!"
+
+Morcant added a plate. Tavi had gone quiet.
+
+"She's going to pass me," he said, worried.
+
+"Make this or I'll have to take the Sisters back..."
+
+Nessa went white around the lips. The Sisters were her throwing knives.
+
+"You wouldn't."
+
+Eighty went up nine times on her own. On the tenth it stalled an inch from the top, and
+Morcant laid two fingers on the bar and helped it the rest of the way. Her arms were done.
+
+"ASSISTED!" Tavi was outraged. "That was *ASSISTED!*"
+
+"Two fingers," said Morcant mildly.
+
+Nessa sat up with her arms hanging dead at her sides and looked straight at Tamsin.
+
+"Mine. They stay mine."
+
+"Just stay yours. Just."
+
+She glared at him. Then, very nearly, she smiled.
+
+Tamsin turned to the corner and looked at Dace.
+
+"All that smithing, and you'd think he'd be a beast."
+
+Dace lay down on the bench, mild as ever. "A hammer's not a bar, boss."
+
+He took sixty slowly and carefully, every press the same, like a man working iron.
+
+"ONE!"
+
+"You say that, but I remember a time you were down there hammering away at Promise Holder.
+Now you're just a technician."
+
+A flash of pride crossed Dace's face.
+
+"Technician." He breathed out slowly. "Nine folds, brother. By hand."
+
+Seventy went up harder and faster than the sixty, the way he had worked in the old forge
+days.
+
+"TWO!"
+
+"Yeah, but you don't do that any more. You just sit down and relax. No more hard work.
+Ain't that right?"
+
+It landed. Dace's jaw set.
+
+"Load it."
+
+Eighty went up eight times on fury, and then the bar won, and Morcant took it.
+
+Dace sat up, rueful, and deadpan.
+
+"Sat down and relaxed, brother. Like you said."
+
+The corner laughed.
+
+---
+
+"Alright, gunslinger, let's see if you can sling weight like you can sort of sling shots
+around."
+
+Tey hopped to the bench on his stick, outraged.
+
+"Sort of?! Boss. Sort *OF?*"
+
+He lay back with his wrapped calf hanging off the end of the bench. He took sixty in
+quick, twitchy presses, like a draw.
+
+"ONE!"
+
+"Sling *that*."
+
+"Only sixty, and you struggled."
+
+"I did *not* struggle! Load it, Morcant!"
+
+He took seventy clean, to prove a point.
+
+"TWO!"
+
+"*Struggled*, he says."
+
+Morcant loaded eighty.
+
+"It's like watching him shoot himself all over again, flopping around like a fish."
+
+Tey went scarlet. "That was *ONE TIME!*"
+
+The corner howled. Tey was rattled, and eighty went up four times and then sank, and
+Morcant took it.
+
+Tey lay on the bench with an arm over his eyes.
+
+"Flopping. He says *flopping*."
+
+"You were flopping a bit," said Tavi, gleeful.
+
+Tamsin patted Tey on the back and looked at V.
+
+"Let's see if you've got it."
+
+V swallowed. "Y-yes, Interrogator."
+
+He lay back in his enormous vest. Morcant stood over him, and he looked down at the boy
+the way a mountain looks at a sapling.
+
+V was wiry, and every press was a fight, but every press went up. Ten.
+
+"ONE!" the corner shouted, loud for the new kid.
+
+V sat bolt upright, beaming.
+
+"On track to beat my team already."
+
+"OI!" said Tavi.
+
+"Rude," said Varga.
+
+Tey, from under his arm: "Already beat me."
+
+Seventy went up. The last three presses were a grind, but they went up.
+
+"TWO!" The corner was grudging, and loud.
+
+Morcant loaded eighty. If the boy made it, he would be level with Tavi and Nessa, and
+ahead of Varga, Dace and Tey.
+
+Tamsin looked at Nessa and Varga.
+
+"If he makes it... I'll kill both of you on the mat."
+
+Nessa and Varga turned and spoke to V at exactly the same time.
+
+"Drop it, kid."
+
+V went white. "...Sorry."
+
+He did nine on his own. The tenth stalled an inch short, and Morcant's two fingers
+finished it.
+
+"ASSISTED!" said Nessa, instantly.
+
+"Two fingers," said Morcant mildly.
+
+"That's not a make," said Varga to Tamsin.
+
+"It's *exactly* as much a make as Nessa's was," said Tavi.
+
+"Dead."
+
+Nessa and Varga gave V a look of pure murder. V tried to disappear into his vest.
+
+"Load it."
+
+Morcant stopped with a plate in each hand.
+
+"Kid's arms are gone, boss." He nodded down at the bench. "Look at him."
+
+V's hands would not close properly on the bar.
+
+"Brenner, your turn."
+
+Brenner set his slate down on the end of the bench, squared to the edge, like a man
+putting away a cipher. Then he lay back and pressed sixty with perfect form. The corner
+was stunned.
+
+He sat up, mild.
+
+"It's a lever problem. Elbows in, bar over the wrist."
+
+"Who *ARE* you?" said Tavi.
+
+"That was something."
+
+Brenner gave a small, pleased nod and lay back down. Seventy held its form, but only just,
+and the last press crawled up.
+
+"TWO!"
+
+Brenner breathed hard, still precise. "Lever's fine. The motor's weak."
+
+"Come on."
+
+Eighty went up three times in perfect form, and then the motor quit, and Morcant took it.
+
+Brenner sat up and picked up his slate, unbothered.
+
+"Data."
+
+---
+
+That left one.
+
+"My turn, then," said Morcant, stripping the bar.
+
+"Alright, if you don't beat me, I kill you too."
+
+Morcant grinned all over his face. "Deal."
+
+Dace stepped in to spot him without being asked.
+
+On the very first press of sixty the bar slipped in Morcant's sweaty grip and wobbled, and
+the corner gasped. He gritted his teeth and got all ten.
+
+"Struggled," said Nessa, sweetly.
+
+"Sweat," said Morcant, laughing.
+
+"On sixty? What is it?"
+
+Morcant shifted on the bench and resettled his grip.
+
+"What? The seat height? Now you got it?"
+
+Morcant grinned up at him. "Now I've got it."
+
+Seventy flew up. His grip was dry and the bar went up like nothing.
+
+"TWO!"
+
+Dace loaded eighty.
+
+"Fails here," said Tamsin.
+
+On the eighth press the grip slipped again. Dace's two fingers went on the bar for the
+ninth and the tenth.
+
+Morcant stared at his slick hands. Then he laughed.
+
+"The *SWEAT*, boss."
+
+"Called it," Tavi told the corner. "Boss called it."
+
+Nessa turned to Morcant, very kindly. "Welcome."
+
+So that was three of them who owed him the mat: Nessa, Varga and Morcant.
+
+"Three dead. My turn again."
+
+The corner groaned and cheered at the same time. Morcant's arms were gone, and he handed
+the spot to Dace.
+
+Tamsin lay back on the bench and started again from sixty.
+
+Sixty, seventy and eighty went up. Ninety and a hundred went up. At a hundred and ten he
+matched his best, and it was cleaner than the first time. Dace put on another plate.
+
+A hundred and twenty. The bar that had beaten him half an hour before.
+
+It went up.
+
+The corner exploded.
+
+Dace put on another plate, and at a hundred and thirty the bar came down twice and pinned
+him. Dace took it off.
+
+"A hundred and twenty, brother." Dace racked it. "On the wall."
+
+Tavi found a stick of chalk somewhere and wrote it on the bulkhead in letters a hand high.
+
+*BOSS 120*
+
+It was about 0707.
+
+---
+
+They did the rest of the hour: pull-ups, rows, the iron bar for curls. The three who had
+been helped up, Nessa, V and Morcant, rested their arms on the bench and worked their legs
+instead.
+
+At the end of the hour Tavi pulled something in his shoulder on the pull-up bar, and Nessa
+strained her wrist on the curls, and both of them went to sit out an hour on the bench.
+Dace was flagging. So was V. So, though he would not have said so, was Tamsin.
+
+"We do the hour."
+
+They did the second hour: the bar in tens, the pull-up bar, the curls, squats with the bar
+across their shoulders. Tey did his arms only. Tavi and Nessa sat on the bench and
+heckled. At about 0805 Teo wandered in with a mug, yawning, looked round at all of it and
+left again fast, before anybody could hand him a plate. At the end of the hour V caught
+the bar on his collarbone as he racked it, and went to the bench with a cold rag. Morcant
+and Brenner were flagging now too.
+
+"We do another hour."
+
+The third hour was the worst. Tavi and Nessa were back off the bench and wanted their
+numbers back, and went at the bar again. The rest ground out tens. Dace's arms were lead,
+and Morcant's. Tey's arms were going. V sat on the bench with the cold rag on his
+collarbone and counted the presses out loud for everybody, every one. Near the end Brenner
+pulled something low in his back on the squat and had to be helped to sit down.
+
+At about 0931 Tamsin racked the bar.
+
+"Good work. We'll call it there. Everyone get cleaned up."
+
+A groan of pure relief went round the corner.
+
+"Bed," said Varga, and was gone.
+
+Morcant flexed his dead hands. "Good session, boss."
+
+"Second breakfast?" said Tavi.
+
+"Shower first, Tavi," said Nessa. "*Throne*."
+
+V came up to Tamsin with the rag still on his collarbone and beamed at him.
+
+"Thank you, Interrogator."
+
+## Chapter 204: The Other Half
+
+Tamsin washed in cold water and put on a clean shirt and trousers. His arms felt like
+lead.
+
+At about 0948 he came back to his cabin and found Ollin at the door. The quartermaster had
+the carapace on its rack, wiped down. Vigil was cleaned, with a fresh pack in it and two
+spares. Last Word had a fresh pack too, and Shameholder was on its hook.
+
+"Kit, boss," said Ollin. "For the Sister."
+
+"For the Sister?"
+
+"Sister Aldwyn, boss. Kesh's Sister." He had heard every word of Kell's rundown at six.
+"She's down at midday with the Magos, for the prisoners." A small shrug. "Thought you'd
+want to meet her in your plate."
+
+"Ohh, ohh. Yes. Thank you."
+
+Ollin buckled the back straps for him. Full carapace with the heavy front plate, the
+refractor, the helm under his arm. Vigil over his shoulder, Last Word on his thigh,
+Shameholder on his back, the Kasr Holn knife on his belt.
+
+Tamsin keyed the vox to the whole Light.
+
+"Everyone look presentable and in full plate when Aldwyn arrives. Heard?"
+
+"Heard," said Kell.
+
+"Heard..." Sallow's voice was thick with sleep.
+
+"Heard, boss," said Morcant.
+
+"Heard!" said Tavi. "Does presentable mean washed?"
+
+"Yes, Tavi," said Nessa.
+
+Varga did not answer. She was asleep, and Kell knew it.
+
+"I'll wake the Sergeant at eleven."
+
+"V, meet me at Ollin's in five."
+
+"Y-yes, Interrogator!"
+
+---
+
+Tamsin walked with Ollin to the armoury cage. Ollin had issued Pim his kit, and he knew
+how it went.
+
+"What are we giving the lad, boss? Same as Pim? A hellgun, two packs, a bayonet, a set of
+carapace painted grey and white, a helm."
+
+"What do we have to give?"
+
+Ollin told him, off the top of his head, the way he knew every rack. Cadian hellguns,
+plenty of them, fifteen-odd. Two lasguns. Kesh's Accatran lascarbine. Two pump shotguns, a
+boarding rig, a junk double and a sawn-off. Three bolt pistols with hardly any rounds
+between them, two plain laspistols, the captain's ornate one, stub revolvers and
+autopistols. Bayonets, combat knives, two officer's sabres, a cutlass, boarding axes, a
+pair of chain-knives. Gate Guard carapace, about seven sets sound, flak coats, and helms
+by the crate. "And Container Two, boss, if you want to go digging."
+
+At about 0954 V came into the cage. He had washed. His hair was wet, and he had swapped
+the borrowed vest for his own patched shirt. One hand rested on his sore collarbone. His
+eyes went straight to the racks and stayed there.
+
+"Interrogator."
+
+"Hellgun, two packs, combat knife, carapace and helm. All he needs is his belt to carry
+that, yeah?"
+
+"His own belt, a pouch and a pack," said Ollin. "That'll carry it."
+
+He took them down one by one and laid them on the counter: a Cadian hellgun and two
+hot-shot packs, a combat knife, a set of Gate Guard carapace and a helm.
+
+"The plate gets painted grey and white tonight. Back to the cage every night, like the
+rifle."
+
+V reached out and touched the hellgun's casing as if it were made of gold.
+
+"Mine?"
+
+"Issued," said Ollin.
+
+"Issued." V nodded hard. "Yes. Thank you, Interrogator."
+
+"Put it on and stay right here."
+
+V struggled into the carapace. Ollin did the back straps for him, and V winced as the
+plate settled onto his sore collarbone. He stood there with the helm under his arm.
+
+Tamsin went to find the paint. Ollin was ahead of him.
+
+"The black's on my bench with the grey and white, boss. Teo gave it me when we unloaded."
+
+He set the three pots and the brush out on the cage counter.
+
+"Good."
+
+Tamsin painted V's plate himself, exactly as he had painted the others: grey plate, white
+trim. Then the black. On the shoulder plate he drew a single short stroke down from the
+top, and stopped it halfway: half a line, the trainee's mark.
+
+It took about half an hour. V stood stock still the whole time. Ollin passed the pots.
+
+At about 1030 it was done. The paint was tacky. It would be dry by noon.
+
+V turned his head and looked down at his shoulder for a long moment. He had seen the
+others' full lines at breakfast.
+
+"Half a line?"
+
+"Half a Light-bringer. Half a true soldier."
+
+V was quiet.
+
+"Half."
+
+He reached up and touched the very edge of the wet line with one fingertip, carefully, not
+smudging it. Then he stood up straighter in the new plate.
+
+"Then I'll earn the other half, Interrogator."
+
+"Don't touch it till noon, lad," said Ollin mildly, packing the pots away.
+
+V snatched his finger back.
+
+"You'll earn it and not steal it... understand? I see that look in your eyes. I have it
+too. We had to sell it all, and I was very unhappy, then happy again when I saw the
+money."
+
+V had been caught, and he knew it. He went red.
+
+"I... yes, Interrogator."
+
+Then, low:
+
+"Up the fens, a shiny thing was a week's eating."
+
+Then he looked straight at Tamsin.
+
+"I won't steal. I'll earn it."
+
+"Everything in this cage is counted twice, lad," said Ollin, without looking up from his
+pots.
+
+"And plus, you'll be stealing for what? You get free food, and the rest you just ask for.
+Ninety percent of the time me or Ollin will say yes."
+
+That landed. Nobody had ever just handed V anything.
+
+"Just... ask."
+
+He turned it over. Then, carefully, testing it:
+
+"Can I... could I have a second breakfast?"
+
+Ollin did not hesitate. "Galley. Tell Tavi I said so."
+
+V looked at Tamsin for leave.
+
+"Don't smudge the paint, or else. Dismissed."
+
+"Yes, Interrogator!"
+
+He walked out of the cage with his arms held stiffly away from his sides, like a man
+carrying two full buckets, so that nothing would touch the wet plate, and went off down
+the main deck toward the galley.
+
+Ollin watched him go. The corner of his mouth moved.
+
+"He'll do, boss."
+
+---
+
+Tamsin looked round the cage.
+
+"Speaking of that, I can't wait to have these containers full again."
+
+"They're fuller than you'd think, boss." Ollin kept the count, and he knew. "IX and the
+weigh-house are still stacked in Container Two. Never sold."
+
+He ticked them off on his fingers: the Volkite, the inferno pistols, the plasma pistols,
+the stubbers, the mortar, a wall of armour.
+
+"And eight rebreathers off the weigh-house, so Pim and the new lad can have one."
+
+"Add it to the kits of people who don't have any."
+
+"Pim, the new lad, Vosk, Dag, Joren and Dannel." He marked them on his slate. "That's six,
+and two left over."
+
+Something on the Container Two rack caught Tamsin's eye.
+
+"The Locust? You have it? The one that punched through Brenner?"
+
+"Aye, boss. G6's, off the weigh-house. Put Brenner on his back."
+
+Ollin pulled it off the rack: a stubby stub gun with the stock folded, clean, because he
+had cleaned it himself. Its one magazine was in it.
+
+"Six to a burst. Hungry on ammunition."
+
+Tamsin turned it over and handed it back.
+
+"Interesting. Now, what about Corv and his slug? What hit him, you think?"
+
+Corvane wore that slug on a cord round his neck now. He called it the out-of-position
+bullet.
+
+"A slug's a shotgun, boss, not a rifle." Ollin thought about it. "It came from those
+houses at the north end. We brought every gun off Kettle Ford aboard after. There was a
+sawn-off off the floor of Mott's front room. I cleaned it myself. Both barrels fired."
+
+A small shrug.
+
+"Could be that one. Could be any of them." Then, practical: "Hold his slug up to the bore
+and you'd know."
+
+"I know it's a shotgun. I was wondering if you knew any shotguns we picked up in
+particular, or anyone we looted that had slugs on them."
+
+Ollin scrolled back on his slate to Kettle Ford.
+
+"Slugs..." He found it. "One man. Mott. Three slugs loose in his coat pocket when Varga
+turned him out in the lane." He tapped the slate. "And the sawn-off off his front-room
+floor, both barrels fired. Same man, same house."
+
+He looked up.
+
+"Mott's in the vault, boss. He goes to the Sister at noon."
+
+"Not a big deal, but it's crazy how one slug dropped Corv. All that armour, and for what."
+Tamsin tapped his own chest, Dace's riveted ceramite front. "Can't wait till we're rich
+enough to have everyone wearing this."
+
+Ollin had seen the wound, and the plate.
+
+"It went under the edge, boss. Low on the left, where the chest plate stops. No plate
+covers everything." Then the quartermaster in him: "And ceramite's dear. Dace had the one
+sheet for your front, and that was all we had." A pause. "Get us a yard and a forge-world
+trader, and I'll start a list."
+
+"Hold me to that, then. I'll have a big request for Kesh. But I think I bring a lot to the
+table."
+
+"I'll hold you to it, boss." A small smile. "The refit after the Lamps. That's when to
+ask." Then his own offer: "I'll draft the list. Plate for everyone, by size, what we've
+got and what we'd need. You can tear it up after."
+
+"Thing is, I'll be asking for a ship restructuring, and additions... and remodelling."
+
+"Kesh already gave the core refit, boss. Berths, a bigger hold, a proper armoury. And half
+the guns." Ollin looked at him. He had been in the room at six. "This morning you told
+Kell 'the new ship'. So which is it, boss? This one rebuilt, or a new one?"
+
+"It was always this one rebuilt. Me and the team spent months painting and building and
+making it our own."
+
+"Good." It was warm, for Ollin. He had cleaned every deck of her. He glanced round the
+cage, at the racks he had built himself. "I'd hate to start the count over."
+
+He wrote on his slate.
+
+"I'll put the rebuild on the list too, then. Where the strike team sleeps, for a start."
+
+---
+
+They drafted it there in the cage, Tamsin talking and Ollin drawing a rough outline of the
+decks on his slate over the old one. It took about ten minutes. It was for Kesh, for Ordo
+business and efficiency, and it went like this: a second bunk room. A vault with a big
+cooler for evidence. A real mat room and a weight room. A bigger armoury cage and more
+containers. More rooms for people. An office. Quarters for the ship's crew. A bigger,
+better forge for Dace, because it was cramped down there. More cells. A bigger briefing
+room, a bigger medicae, a bigger hangar. A bigger, better enginarium, for speed. And guns
+all round.
+
+"And the guns? Teo made a drawing of them."
+
+"The one he slid under your door on the way to the Rest, boss?" Ollin nodded. "He's talked
+the galley through it often enough. The lascannon in a turret under her chin. The turrets
+over the ramp and the hangar door. The missiles. The augur for the dorsal twin." He nearly
+smiled. "And a page on its own for the void shield."
+
+He added a line to the list: *Guns: see Teo's plan.*
+
+Then he caught something of his own.
+
+"And the galley, boss? We're feeding the whole Light off one stove."
+
+"You're right: a better stores and galley. The stores are across the ship right now, and
+that's a hassle."
+
+Ollin lit up. It was his daily walk.
+
+"Stores by the galley." He wrote it down. "I'll stop walking the length of her twice a
+meal."
+
+"Hopefully she says yes."
+
+Ollin saved the slate.
+
+"She said yes to the core refit and half the guns, boss. And that was before Gallowmere."
+A pause, dry and loyal. "Bring her the Lamps clean, and I'd ask for the void shield too."
+
+---
+
+At about 1100 Tamsin went up to the bridge.
+
+Teo was in the pilot's seat in his flight suit with his boots up on the console and a mug
+in his hand. The canyon charts were spread over the plot. His plate sat on the deck beside
+the seat, waiting for noon.
+
+"Boss!" He was bright and quick. "Kell says we lift after the Sister's gone. Canyons by
+dark, easy." He swung his boots down. "You need me?"
+
+"We got time to go check on Dag and Pim?"
+
+"To the Row?" Teo had flown it. "Fifty minutes pushing her, boss. Each way." He glanced at
+the chrono. "We'd land back about one. The Sister's down at twelve."
+
+"Suppose not, then. You know where to go and hide the ship?"
+
+Teo was ready for that one. He tapped the plot.
+
+"Third canyon in from the ridge. A side cut, dead end, sand floor flat as a table. The
+wall's undercut on the north side. She sits under the lip, and you can't see her unless
+you fly right over the top." His finger traced it. "Room to lift and turn, and the ridge
+between her and Fourteen. Fifteen minutes to your yard if you call."
+
+A grin.
+
+"Mira says it's too far. Mira's wrong."
+
+"Make sure you're there when the fight starts, you hear? I'll need you above."
+
+Teo went deadly serious, the way he only ever did about his ship and her guns.
+
+"I hear you, boss. Engines warm from first light, listening on the vox, fifteen minutes
+from your call. Less if you call early." Then, honest: "Only the dorsal twin, mind. She's
+half blind at the deck without Ferro's augur."
+
+A pause.
+
+"Still. Half blind and angry's worth something."
+
+"Aye, I'll call early. I'll try. But you've done some good shooting even half blind."
+
+Teo was pleased, and it showed. "Nine on the Mart, boss. Not that I'm counting." He leaned
+back, grinning. "More than Mira's Valk got."
+
+A pause.
+
+"Don't tell her I said that."
+
+Tamsin laughed and went out onto the main deck.
+
+---
+
+The ship was getting ready for noon. Tavi stood in the bunkroom doorway buckling his
+carapace. Morcant was polishing a scuff off his shoulder plate with his sleeve. Kell went
+past with a slate, the Aldwyn list, and Varga came behind him, freshly woken, plate on,
+hair wet, and deadpan murder in her eyes.
+
+Then Sallow came out of the medicae with her plate on and her mask round her neck. The
+night before, she had wanted a look at everyone who had carried the sick, at dawn, and she
+had slept through dawn on his order.
+
+"Boss. Hands. I said dawn; it's late. Gloves off."
+
+Tamsin took his gloves off and held his hands out.
+
+She turned them over under the deck light: palms, backs, wrists, and up the forearms past
+the edge of the vambraces.
+
+"Clean."
+
+She let go.
+
+"Sorel, Nessa, Tavi and Joren next." She glanced back at the medicae door. "They held the
+night, boss. Nobody worse. The Magos can have them at noon."
+
+"Good. Everyone that's going to them is prepped to go?"
+
+"Mine are." Her side only, and she gave it straight. "The two preachers go to the Sister
+on stretchers. Legs dressed, fresh bandages, dosed light so they can answer if she asks.
+The sick stay with me for the Magos: washed, the cots clean, each one's sores written up
+on my slate for him."
+
+"Calloway and Corlis are ready in Cell One. Mordane's fit to walk if he's slow about it."
+A nod down the deck. "The vault and the gatehouse are Kell's. He's doing the list now."
+
+"Good."
+
+She nodded and went off down the deck after Sorel.
+
+"Sorel! *Hands!*"
+
+---
+
+At about 1108 Tamsin went to the mat. He took his gauntlets off and worked the striking
+post with his bare fists, the wrapped timber post the Light drilled on, for about forty
+minutes. At the far end of the mat Corvane was going through his forms with a practice
+blade, and neither of them spoke.
+
+At about 1150 Brenner came on the vox.
+
+"Boss. The courier's on the auspex. Coming in from the north, ten minutes out." A pause.
+"Sister Aldwyn's call sign."
+
+## Chapter 205: The Sister's List
+
+Tamsin pulled his gauntlets on and went out into the yard.
+
+Kell already had the Light falling in by the ramp, in full plate, on Tamsin's word about
+looking presentable. They stood in two ranks with the trainee at the end. V's half line
+had dried. Pim was at the Row. Varga stood stone-faced, and Tavi's plate was actually
+clean. The prisoners were still where they had been all night, in the vault and the cells
+and the gatehouse. Kell had the list on his slate, and they would come out on the Sister's
+word.
+
+At about 1200 the courier came in over the north ridge.
+
+She was a blunt black Ordo hull with a prison hold slung under her belly, and she set down
+in the yard beside the *Bright Light* and threw dust over everything. The ramp dropped.
+
+Sister Aldwyn came down it first. She was tall and older, grey at the temples, in black
+and bone-white power armour under a scarlet half-cape, with a bolter mag-locked at her hip
+and the old scar running from her brow down across her lip to her jaw. Sister Ivra came
+behind her with the heavy flamer, its pilot light a small blue tongue. Four Ordo armsmen
+followed.
+
+And last came the Magos Biologis.
+
+He was a stooped figure in dark-red robes. A bundle of slender mechadendrites lay folded
+on his back like a spider's legs, and where his face should have been there was a cluster
+of lenses. A servo-skull hung at his shoulder with a sample-case slung under it, humming.
+
+Aldwyn stopped in front of Tamsin.
+
+"Interrogator Rook."
+
+Her eyes went once along the Light's ranks and came back.
+
+"Magos Thale-Ortis. The Inquisitor's orders: hold nothing back from the Magos, and give me
+every name on your list."
+
+Behind her the Magos's lenses had already turned toward the *Bright Light*'s ramp. They
+clicked softly, eagerly.
+
+Tamsin waved Kell forward.
+
+"I'm good too, thanks for asking."
+
+The corner of Aldwyn's mouth moved. Barely.
+
+"Noted, Interrogator."
+
+Then it was business, and he told her everything.
+
+It took about fifteen minutes, standing in the yard, with Kell at his shoulder and the
+slate. He gave her the prisoners first, everyone in the vault, the cells and the
+gatehouse, and the two chapel brothers who would go on stretchers, and Halloran at the
+Row. Wend's own flock had gone for him in the vault the night before, and Tamsin had given
+Wend his word: he would live, as the Ordo's prisoner. Then the ones who were not going:
+Vosk, on Kesh's word; Hemmet, a penitent, baking the clean bread that night; Ilse, free,
+and kept; and the eleven sick, who were patients, for the Magos.
+
+Then the evidence: the widow's true purse book and Brenner's crib for it, her ledgers and
+deed boxes, the deed to the Sallis bonded store, the three chapel ledgers, the two jars of
+the cup and the dark bread, Aske's two letters, the tokens.
+
+Then the plot. The garden's Lamps bread, to go house to house through the outer field. The
+chapels and their ready. The Row 3 flour, seeded and sealed for the tithe in the Munitorum
+depot, with the tithe lifter due for it in two days and a first port at Atoma Prime. The
+Council, and the Governor's purse. And the *Hesk Tender* at the Lamps tomorrow, and the
+Light's plan for her.
+
+Aldwyn listened to all of it without saying a word. When he had finished, she gave him
+three things, plainly.
+
+"The tithe flour. Still sealed in the depot?"
+
+It was.
+
+"The Inquisitor will want it held where it is till the Magos has tested it. Nobody moves
+it."
+
+"Your word to the preacher stands. The Ordo keeps its Interrogators' word. He lives."
+
+"The Magos goes first. Then my list."
+
+The Magos spoke for the first time. His voice came through a vox-grille, soft and fast and
+almost sing-song, with little chirps of binary running under the words.
+
+"The afflicted. The vessel of the cup. And a sample of the seed, if the Interrogator
+permits."
+
+His lenses whirred toward the ramp.
+
+"My pleasure." Tamsin turned. "Sallow, Ferro, come here."
+
+Sallow stepped out of the rank with her slate of the sores under her arm. Ferro-Ashe came
+out after her, and he was stiffer than any of them had ever seen him. His lens was fixed
+on the Magos.
+
+A burst of binary passed between them, too fast for anyone else to follow. The Magos sent,
+and Ferro answered in kind, low and flat, and it went on long enough to carry a history.
+Then Ferro spoke aloud, formally.
+
+"Ferro-Ashe. Excommunicate. Enginseer of the *Bright Light*."
+
+He held out a data-slate.
+
+"Forty-one steps. Written for you. Nothing opened, under the Inquisitor's order."
+
+The Magos took the slate with one mechadendrite and read it in a flicker of lenses. Then
+he gave a soft chirp.
+
+"Heresy of method."
+
+A pause.
+
+"Your method is... thorough."
+
+It was, between the two of them, respect. The Magos turned his lenses to Tamsin.
+
+"This one assists me, Interrogator. If you permit."
+
+"Eleven sick, two bad," said Sallow to the Magos, plainly. "Sores written up. Nobody's had
+anything for it but water and dressings."
+
+"These two will assist you for the time being. Anything else you need is available to
+you."
+
+The Magos made a pleased trill.
+
+"Acknowledged, Interrogator."
+
+He went up the ramp toward the medicae with Sallow and Ferro and the servo-skull trailing
+after him. Ollin went after them on his own call, because the evidence locker was his. He
+carried the two jars of the cup and the dark bread, and behind him came the crates of
+sealed jars from Quay 4 that had sat in the hold, unopened, since day 47. The Magos had
+asked for a sample of the seed.
+
+Aldwyn turned back to Kell's slate.
+
+"Now my list, Interrogator."
+
+"Vault first, Sister?" said Kell. "Eighty-odd. In tens, cuffed, to your hold."
+
+Ivra did not unsling anything. She simply moved to the foot of the courier's ramp.
+
+---
+
+Kell handed Aldwyn the slate. She read it through once, fast, and nodded.
+
+"Vault first. In tens."
+
+The first ten came out of the vault into the noon light, cuffed and blinking. Corvane and
+Morcant walked them across the yard to the courier's prison hold, and Ivra's armsmen took
+them at the ramp.
+
+Old Brannoch was in the first ten. He had gone with the widow's girl wherever she went,
+and he did not know yet that she was staying. At the foot of the courier's ramp he stopped
+and looked back across the yard at Tamsin, and called out, low and steady over the
+engines.
+
+"Son."
+
+The armsman's hand was on his arm. He did not move yet.
+
+"The girl. Is she going on this ship?"
+
+"No. She is staying."
+
+It landed on the old man. He stood a long moment. Then, as the armsman started him up the
+ramp, he said it over his shoulder.
+
+"Then let me stay with her, son. I'll sleep across her door like I did. I'll not be any
+trouble."
+
+The armsman tugged. He went up, looking back the whole way.
+
+Tamsin turned to Aldwyn.
+
+"As you can see, some of the list are people who are semi-important, or have things they
+need to be kept around for. Some are trouble."
+
+Aldwyn's eyes went from Brannoch's back to Tamsin. She was practical about it.
+
+"Then name them, Interrogator. The ones I keep apart, the ones I keep close, and the ones
+I watch."
+
+She held the slate ready, with a stylus over it. Tamsin held out his hand, and she gave
+him the slate, and he read down Kell's list.
+
+The Sixth's forty-four, Teague and Edo among them. The twenty-seven from day 49. IX's six,
+with Quint and IX's preacher. The Kettle Ford eight: Brother Aske, Mott, Gil Marsh, Tobias
+Renn and the rest. Governor Corrow, hooded and kept apart. Brannoch, the widow, Price.
+Calloway and Corlis, Skell, Varn and Oske, Wend and Mordane, Lisle and Amsel, and Halloran
+at the Row.
+
+He marked it and handed it back. Wend apart. Mordane and Aske watched. Corrow close.
+
+Aldwyn read the marks as she wrote them up.
+
+"The preacher apart. His own flock went for him in your vault. Mordane and Aske watched.
+The Governor close." She did not look up. "Kesh will want him whole."
+
+Then she looked up the courier's ramp, where Brannoch had gone.
+
+"And the old soldier who called you 'son'?"
+
+"Brannoch, Teague, Edo, Price, the widow, Gil Marsh. All 'good', but still watch them.
+Some of them are roped into this mess, less than the others."
+
+She marked each one.
+
+"Then they ride apart from the garden's lot. Clean with clean, under watch." A last stroke
+of the stylus. "Kesh will have your word on each of them."
+
+She handed the slate back to Kell.
+
+"Carry on, Lieutenant."
+
+The transfer went on in tens, and it went smoothly. In the hold Brannoch was moved forward
+to the clean cage. Wend was given a cell of his own.
+
+"One more thing. They will all be with Kesh when we get there. Some still have information
+we can get, and some are mildly innocent."
+
+That was within her charge, and she answered it plainly.
+
+"They go to the Rest's cells and stay there. Nobody's judged, nobody's shipped on, until
+you've stood in front of Kesh." Then, dry: "She'll want you there for it anyway."
+
+"Alright, let's get to it."
+
+---
+
+He worked the transfer with Kell at the foot of the courier's ramp, checking each ten
+against the slate as it went by.
+
+Governor Corrow came across the yard hooded, walked between two armsmen. At the ramp he
+heard Tamsin's voice reading names, and he stopped dead. His voice came hoarse through the
+hood.
+
+"Interrogator. Elin. The children."
+
+His breath went in and out under the hood.
+
+"Quint said you gave your word for them."
+
+Quint had been ringed in the same vault since day 49. He had told him.
+
+"And?"
+
+Corrow was still a believer, and the creed was not in what he said next. Only his family
+was. It was the one crack in him. A ragged breath went in and out under the hood.
+
+"They know nothing. Elin never knew. The boy's ten." Then, low: "Whatever you do with me.
+Don't let them pay for it."
+
+The armsmen shifted. From the top of the ramp, Aldwyn watched.
+
+"They won't. You will pay for yourself. Free people do not suffer under my watch. But
+you?"
+
+He waved the armsmen on, and they walked him up the ramp.
+
+"You suffer."
+
+Corrow said nothing more. The hood bowed, and he went up into the hold.
+
+The tens kept coming. IX's six went up. Mott went up in his ten, past Corvane, and Tamsin
+watched him go: three slugs in a coat pocket and a sawn-off on a front-room floor, and
+nobody had held Corvane's slug up to its bore. Brother Aske went up watched, as he had
+been marked, blessing his own under his breath until an armsman gagged him.
+
+At about 1256 it was the widow.
+
+Hanne Sallis came across the yard cuffed, her iron-grey braid down her back and her chin
+up. She did not know yet that her daughter was staying. At the ramp she stopped, with the
+armsman's hand on her elbow, and spoke to Tamsin as precisely as she had read him her
+book.
+
+"Interrogator. I read you every name, as I said I would."
+
+Then, with her chin still up:
+
+"My daughter. Where is she?"
+
+"With us. Like I promised."
+
+Her composure held, only just. She let out a long breath through her nose.
+
+"Good."
+
+Then:
+
+"Tell her to keep the books straight. She'll know what I mean."
+
+She went up the ramp without looking back. Through the open hold Tamsin saw Brannoch get
+to his feet in the clean cage as she went past him.
+
+Then the rest. Skell, Varn and Oske out of Cell 2, quietly. Corlis out of Cell 1, and then
+Calloway on a stretcher, grey and fevered, with Sallow's notes on her leg handed to Ivra.
+Mordane from the gatehouse, walking slowly, watched. Wend, to his own cell. At the foot of
+the ramp he caught Tamsin's eye and gave him one slow nod: his life, as promised. Lisle
+and Amsel went up last, on their stretchers.
+
+At about 1315 Kell checked the last line.
+
+"That's all of them here, Sister. Bar one. Halloran's at the Row, with Dag and Pim. An
+hour each way."
+
+"I'll want him," said Aldwyn.
+
+They both looked at Tamsin.
+
+He keyed the vox.
+
+"Teo, go ahead and fly to the Row, then bring Halloran back."
+
+"On it, boss." Teo was already moving. "Taking the Valk. She's faster low."
+
+"Morcant goes with him," said Kell. There would be a prisoner in the back.
+
+"Aye," said Morcant.
+
+At about 1320 the Valk lifted for the Row. Aldwyn watched it go, unbothered.
+
+"Two hours. The Magos will use them."
+
+The courier's hold was sealed on the rest.
+
+---
+
+"So, are you still terrible at cards?"
+
+Aldwyn did not look round.
+
+"Ivra."
+
+It was the same rebuke she had given at the Mart. Then, to Tamsin, dry:
+
+"I am improving."
+
+"She isn't," said Ivra flatly, from the ramp.
+
+"Did you see Varsa at all, and tell him what I said?"
+
+"Not yet. The *Lantern*'s still out on the Inquisitor's business. No word of her in
+eighteen days. It's waiting for him. 'Shame is still hungry.' Word for word."
+
+"You know what he's been up to?"
+
+"The Inquisitor's business. Where, I don't know." The scar pulled. "And I still wouldn't
+tell you if I did."
+
+Then, almost kindly:
+
+"He'll tell you himself. Late, I expect."
+
+"Laaaame... Sounds like your life has been fun recently. Now, about your sister there. I
+never got to meet her properly last time."
+
+Aldwyn's face said what it thought of *lame*.
+
+"Prisoners and fire, Interrogator. It's a living."
+
+She tilted her head toward the ramp.
+
+"Sister Ivra. Eleven years with that flamer."
+
+Ivra came over, flat and unhurried, with the heavy flamer slung.
+
+"Interrogator."
+
+A pause, deadpan.
+
+"She lost at cards again. On the way here."
+
+"*Ivra.*"
+
+"Now, serious question for both of you."
+
+Aldwyn's face settled back into stone. Ivra's hand came off her flamer strap. They waited.
+
+He told them about Maren. She was a big deal, he said, and she was with Kesh. He wanted
+her to go into the Schola, as an initiate. It was far off, and it was a lot to ask. And
+maybe hands-on training too, with Aldwyn and Ivra.
+
+"I'm not sure how it works. And to be honest, I don't know how the Schola works either."
+
+Aldwyn knew the girl. Maren and Pell had been living in Kesh's house, and Aldwyn kept them
+both.
+
+"I know Maren. She's been under my roof since your Light brought her in."
+
+Then, plainly:
+
+"The Schola Progenium takes the orphans of the Emperor's servants. Her father was the
+Gardener. They won't take her on her own merits. Only under the Inquisitor's seal."
+
+"And not while the Sixth want her. She doesn't leave Kesh's sight until that's finished."
+
+Then, for the first time, something warmer cracked through the stone.
+
+"But the litanies, the drill, how to hold a blade. I can give her those at the Rest. She
+already asks."
+
+"She beats Aldwyn at cards," said Ivra.
+
+"Ask Kesh, Interrogator. I'll stand beside you when you do."
+
+"I kinda sorta already did."
+
+Aldwyn had been at the Rest when he asked. She knew the answer.
+
+"Then you know what she said. After the Lamps."
+
+The faintest edge of a smile.
+
+"The Lamps are tomorrow, Interrogator. Finish it. Then ask her again."
+
+"And you'll stand by me?"
+
+"I said it once, Interrogator." She met his eyes. "I don't say things twice."
+
+"She means yes," said Ivra flatly, to nobody.
+
+"Thank you."
+
+Then, like a switch, back to business.
+
+"Anything else the Light can help you with, Sister?"
+
+Aldwyn had two things.
+
+"The evidence. All of it, sealed and counted, aboard before I lift."
+
+"And the depot. That flour stays sealed where it is until the Magos says otherwise. If the
+Munitorum, the Governor's people or anyone else tries to move it, you stop them. In Kesh's
+name."
+
+A pause.
+
+"And win tomorrow."
+
+"I always win." He jerked his head at the ship. "Got loads of evidence. Take it off me."
+
+---
+
+They walked to the container and Ollin's evidence locker. From about 1331 to 1350 the
+armsmen carried it out while Ollin stood by with his slate, and every crate was counted
+and sealed as it went.
+
+It was a long list. The *FOR KESH* box. The Mart's daybook. From IX, the order sheet, the
+Sixth's vox codebook, the duty log and the pay-roll ledger, the unsent letters, the ship
+discs with the *Odran's Purse*'s among them, and the pump room's jars and samples. The
+cult gas bottle. Halloran's vault ledger. From No. 7, about seventy ledgers, eleven deed
+boxes, the map-case, and the deed and keys to the Sallis bonded store. The three chapel
+ledgers, Wend's, Lisle's and Amsel's. The tokens, Jem Fenwick's and the twenty-odd spares
+and Amsel's big one. Aske's two letters.
+
+Three things stayed back. The Quay 4 jars, the two cups and the bread were with the Magos
+in the medicae, his to take. The widow's true purse book stayed with Brenner, on Aldwyn's
+own word once she heard about his crib.
+
+"Let your vox man keep the true book till he's done with it. Bring it to the Rest
+yourself."
+
+And Corlis's satchel of letters for the *Tender* stayed too.
+
+"Those are for tomorrow, Sister," said Ollin.
+
+Aldwyn signed each line on his slate as it went.
+
+"Keep the letters until it's done."
+
+She looked at the sealed crates going up into her ship, and then at Tamsin.
+
+"That's a ledger's worth of a war, Interrogator."
+
+"Worth every bullet of it."
+
+She gave a short nod.
+
+"Kesh will read every line of it."
+
+Then she turned for the *Bright Light*.
+
+"I'll see what the Magos has made of your sick."
+
+She went up the ramp toward the medicae. Ivra stayed with the sealed crates.
+
+---
+
+Tamsin looked at the heavy flamer on Ivra's back.
+
+"How much to 'accidentally lose' your flamer?"
+
+Ivra did not even look at it.
+
+"More than you've got, Interrogator." A pause. "It's blessed. It would find its way back."
+Another, flat. "And it would find you on the way."
+
+The corner of her mouth twitched, very faintly.
+
+"How blessed?"
+
+"My Canoness blessed it the day I took my vows. Eleven years ago." She laid a hand on the
+tank. "Every load of promethium is prayed over before it goes in. By me."
+
+Flat:
+
+"It has burned nine heretic shrines and one very rude Interrogator's eyebrows." A pause.
+"Not yours. Yet."
+
+"You pray every reload? Even mid-fight?"
+
+"The long prayer's done before. When I fill the tanks, the night before a fight." She
+tapped the coupling. "Mid-fight, one line. While the new tank seats."
+
+She said it low, out of habit, as if her mouth knew it on its own.
+
+"*Emperor, let it be clean.*"
+
+Then flat again.
+
+"Same time as the swap. The Emperor's patient. The heretic isn't."
+
+"I asked Aldwyn this, but I never got to meet you last time. What's the coolest thing
+you've fought? And your closest time to death?"
+
+Ivra thought about it, which took no time at all.
+
+"A Defiler. A daemon engine, in the forge-shrines under Hadrian's Gate. Twice the height
+of your ship's ramp, and it walked." Flat. "I climbed it and burned the crew out through
+the vents."
+
+"The closest. A heretic marksman on a hive spire. A round through the gap at my gorget."
+
+She touched an old scar under her jaw with one finger.
+
+"Aldwyn dragged me back behind a pillar by the cape. Held it shut with her hand till the
+medic came."
+
+She glanced at the *Bright Light*'s ramp, where Aldwyn had gone up.
+
+"That's why I laugh at her cards."
+
+"I feel that. Respect is earned on the field. Not on a mat, not in a range. In the mud."
+
+Ivra nodded, slowly.
+
+"In the mud."
+
+She glanced over at the Light, still at ease in their loose ranks by the ramp.
+
+"Aldwyn says your people earned theirs at the Mart." Flat. "I'll make up my own mind when
+I see it."
+
+"Some more than others. My ranks aren't due from time, only when they stand out and show
+me they deserve it. That's why you can be wise and still be a recruit." Then: "Next time,
+we'll be coming to save you. And then you'll see."
+
+The twitch came back to her mouth.
+
+"Sisters don't need saving, Interrogator." A pause. "But if you come, bring something that
+isn't las."
+
+"Ever seen a Marine?"
+
+"One, close. At the Rest. The Storm Warden who brought your token."
+
+Her eyes went across the yard to the gap in the Light's ranks where Morcant usually stood.
+
+"A head taller than your big one, and twice as wide. He stood in Kesh's hall the whole
+time. Never sat." Flat. "Said eleven words. I counted."
+
+"Before that, twice, far off. On a battlefield."
+
+Tamsin looked out over the yard: the courier's sealed hold, the armsmen at its ramp, his
+own people standing in the heat.
+
+"The tides are shifting, aren't they. If the Imperium doesn't rally, and we keep at this
+pace... Throne knows what will become of us."
+
+Ivra looked at him for a long moment, the way she might have looked at a heretic who had
+started making a decent point.
+
+"The Imperium's been dying for ten thousand years, Interrogator." A small shrug under the
+plate. "It's still here."
+
+She looked out over the yard with him: the Light in their ranks, the sealed hold, the dust
+settling.
+
+"It'll be here when you and I aren't." Flat. "That's the point of it."
+
+Her gauntlet settled back on the flamer's coupling.
+
+Tamsin nodded to her, and went up into the ship.
+
+## Chapter 206: The Maelstrom
+
+Up the ramp the heat of the yard fell away into the ship's cool, recycled air. Tamsin went
+forward past the hold, where both containers stood shut and the range was empty for once,
+past the cargo office and the stair head, past the mat and the little shrine with its
+candles burning low. By the armoury cage the smell reached him before the medicae door
+did: counterseptic and hot metal, and under them something sweet and wrong, like fruit
+left too long in a warm room.
+
+The medicae was full. Cots lined both walls, and two more had been wedged in down the
+middle. There were eleven sick under clean sheets. Old Gorse was propped up, glaring at
+the ceiling. Kit Gorse was curled up small. Tibb Haskett's mother Hilde was asleep in a
+chair beside him with one hand still on his blanket. Garth Bellis was grey and sweating.
+And Hal Wellan lay on the scanning table under the big lumen, still on the door they had
+carried him in on, breathing shallow.
+
+The Magos was bent over Hal. Two of his slender mechadendrites hovered over the man's
+chest, and a third held a glass dish up to the light. His servo-skull circled slowly
+overhead with its sample-case clicking. Sallow stood at the foot of the table, writing on
+her slate. Ferro was at the side bench under a second lumen, where a rack of small sealed
+vials glowed faintly amber. His servo-arm was folded, and his lens was fixed on the dish
+in the Magos's grip.
+
+Aldwyn stood just inside the door with her arms folded, watching all of it.
+
+And Tavi sat on a stool in the corner with his left arm strapped across his chest in a
+sling and a guilty look on his face.
+
+"Ohhh, hey boss." Quick, and too bright. "It's *nothing*. Shoulder went. Helping lift Hal
+onto the table." He winced and tried to hide it. It was the shoulder he had pulled on the
+bar that morning. "Sallow says two days. I *told* her it's nothing."
+
+"It's two days," said Sallow, without looking up.
+
+The Magos lowered the dish and turned. His lenses clicked and refocused on Tamsin, and he
+made a soft, pleased trill.
+
+"Interrogator. You arrive at a fortunate moment."
+
+He lifted the dish a little. Something dark sat in the bottom of it, threaded with fine
+grey lines. In the middle of it was a clear ring, spreading outward like ice melting.
+
+"The seed is identified. A cultured bloom, grown in living blood, dormant in a carrier
+until it is told to wake." A mechadendrite gestured toward the side bench. "Your
+enginseer's twenty-ninth step was the key. A binding that survives heat. Thorough, as I
+said."
+
+Ferro's lens did not move from the dish. His servo-arm shifted, very slightly.
+
+"The counter-agent kills it. In the dish." The lenses clicked. "Not yet in a man."
+
+He set the dish down beside Hal's head.
+
+"My estimate. A carrier, where the seed sleeps, is purged by one dose and a flush of the
+blood over a day. The touched, where the seed is awake..." His mechadendrites took in the
+eleven cots. "...need three doses across three days."
+
+A pause, and the trill went flat.
+
+"The two worst may not take it."
+
+His lenses settled on Tamsin.
+
+"These are your patients, Interrogator. The first dose goes into no one without your
+word."
+
+Sallow looked up from her slate. Ferro turned from the bench. By the door Aldwyn had not
+moved, but she was watching him now.
+
+Tamsin looked at Ferro and raised an eyebrow.
+
+"Ferro. Simplify."
+
+Ferro's lens turned from the dish to him. He was quiet for a moment, turning the Magos's
+words into something plainer.
+
+"The seed is a sickness. Grown in blood. It sleeps in anyone who ate the Lamps bread." A
+small movement of the servo-arm toward the cots. "In these eleven, it is awake."
+
+"The Magos's medicine kills it in a glass. It has never been given to a person." Flat,
+exact. "A sleeper needs one dose. Clean in a day. These eleven need three doses. Three
+days."
+
+His lens went to the table, to Hal's shallow breathing, and then down the row to Garth
+Bellis, grey and sweating on his cot.
+
+"Hal Wellan and Garth Bellis are the worst. They may die of it anyway." A pause. "The
+Magos needs your permission for the first dose."
+
+Then, quieter:
+
+"If it is not given, I know of nothing else that will help them."
+
+The servo-skull hummed over Hal's table. In the corner Hilde had woken, and was looking
+from Tamsin to the Magos, very still.
+
+"Oh yeah, go ahead. So we need to bake more bread, then? Because three doses is..."
+
+The Magos gave a short, satisfied trill, and the room started moving.
+
+"Acknowledged."
+
+A mechadendrite lifted the first amber vial from Ferro's rack. Sallow already had a clean
+needle ready, and took the vial without a word. She went to Old Gorse first, the nearest
+cot. He glared at her, at the needle and at Tamsin, and then shoved his sleeve up himself.
+
+"Get on with it, then."
+
+"Hold still." She gave the dose and moved to the next cot.
+
+The Magos turned back to Tamsin while she worked down the row.
+
+"Clarification, Interrogator. The three doses are for these eleven, given by hand." The
+lenses clicked. "The bread is for the sleepers. The city. One dose to a loaf."
+
+"Step twenty-nine," said Ferro. "The binding survives heat." Flat. "It will survive an
+oven."
+
+"And the flush afterward is only water. A great deal of it, the next day." A mechadendrite
+tapped the rack of vials. "The difficulty is the making."
+
+"If the Magos and I work straight through until the ovens are lit tonight," said Ferro,
+"there will be enough for about half the bake." He did not soften it. "Not all of it."
+
+"So yes, Interrogator." The trill went dry. "More bread. Another bake after your Lamps,
+for the other half of the city. Or the screening your Council spoke of, and doses by
+hand." His lenses settled. "The choice of which half eats first is not mine."
+
+Behind him Sallow had reached Tibb's cot. Hilde held her son's hand while the needle went
+in, her eyes shut and her lips moving in a prayer.
+
+By the door Aldwyn spoke, quiet and dry.
+
+"Well. You did say you always win, Interrogator."
+
+"Now the only big thing left is the fight."
+
+In the corner Tavi sat up straighter on his stool before Tamsin had finished the sentence.
+
+"Boss, I can *fight*. It's a sling. I've got the other arm. I've got *kraks*."
+
+"Two days," said Sallow from Garth's cot, without looking up.
+
+Aldwyn unfolded her arms. She stepped one pace into the room, and her voice dropped, flat
+and exact, the way she carried orders.
+
+"Not the only thing, Interrogator."
+
+The servo-skull went on humming over Hal. Nobody else made a sound.
+
+"The Inquisitor gave me word for you. I was to give it before I lifted."
+
+Then, word for word, the way she gave everything:
+
+"*Raider activity has been reported at a higher rate in your area, and the Maelstrom is
+waking again.*"
+
+She let it sit a moment. Then, plainer, in her own words:
+
+"Watch the lanes when you leave this world, Interrogator." Her eyes went briefly to the
+deckhead, as if she could see through the hull. "And the sky over your Lamps."
+
+"Huh? What's that mean? Raiders? We've never interacted with raiders? And the Maelstrom?"
+
+Aldwyn's face did not change, but she took a moment to choose where to begin.
+
+"The Maelstrom is a warp storm, Interrogator. The great one, on this sector's edge. It's
+on every chart you've ever flown by." A slight tilt of her head. "Dozens of systems
+drowned in it. Space that tears ships apart, and hides anything that knows its way
+through."
+
+"Pirates live in it. Renegades. Worse." Flat. "The Red Corsairs are the worst of them.
+Marines who turned pirate."
+
+Behind her, Tavi had gone very quiet on his stool.
+
+"When the storm wakes, it grows. And more comes out of it."
+
+"Raiders are what comes out. Void raiders. Ships out of the storm that hit a world or a
+convoy, take what they can carry, and go back in before anyone can answer." A glance at
+him. "Your Mart's dock gangs were small fish beside them."
+
+She looked round the medicae: the eleven cots, the amber vials, the Magos bent over Hal.
+
+"And a harvest world full of grain, at its feast, with ships coming and going." She let
+that land. "That's why she sent it to you."
+
+"Greattt. Now I have to worry about raiders coming to third-party me?"
+
+The scar at the corner of her mouth pulled. It was the nearest she came to a smile.
+
+"They don't come for *you*, Interrogator." Dry. "They come for grain. Ships. A feast full
+of fat purses."
+
+"If you're standing between them and it?" A small shrug of the plate. "Then yes."
+
+She glanced back at the cots and the vials, and then at him again.
+
+"Most likely they never come near you." A pause. "The Inquisitor sends word so you're not
+surprised. Not so you'll fret."
+
+On his stool, Tavi muttered just loud enough to hear.
+
+"*Throne*. More things to blow up."
+
+"Two. Days," said Sallow, from Garth's cot, without turning round.
+
+"You ever run into them? What do they normally carry? Scrap, or whatever they find?"
+
+Aldwyn shook her head.
+
+"Fought them? No." A pause. "I've walked through what they leave behind."
+
+Her voice stayed flat, but she took her time.
+
+"They carry whatever they took last. The poor bands, scrap: pipe guns, junk shotguns,
+blades they made themselves." A small motion of her gauntlet. "Stolen Guard issue, when
+they can get it. Void-suits and boarding axes, because they fight on decks. Shotguns, for
+the close ones."
+
+"The rich bands are another thing. Better kit than the Guard. Some of them used to *be*
+the Guard."
+
+She looked at him, measuring.
+
+"They fight fast and they leave fast. They don't hold ground they don't need. If they stop
+to fight you, it's because you've got something they want more than their own skins."
+
+"Understood. Okay, let's get to work."
+
+Aldwyn gave him a short nod as he went. Behind him the Magos was already back at Ferro's
+bench, the two of them bent over the vials, and Sallow moved on to the next cot.
+
+---
+
+At about 1408 Tamsin came down the ramp into the afternoon heat. The dust had settled into
+a fine pale film over everything: the crates, the courier's flanks, the Light's grey
+plate.
+
+They had been standing since before noon, and it showed. Varga's face was stone, but her
+weight had shifted onto one hip. Tey was bouncing a little on his good leg. Hollis had his
+helm off and was scratching his scalp, and when he saw Tamsin he put it back on, too late.
+Brenner had his wrist readout lit and was half-reading something on it. Nessa looked bored
+enough to fall asleep standing up. Corvane had not moved an inch since noon. Isk and Sorel
+stood side by side, both watching the north ridge out of habit. Dace had his shield
+grounded beside him like a door he was leaning on. Mira was openly staring at the
+courier's engines. At the far end V stood very straight with his half line on his
+shoulder, with Joren and Dannel beside him.
+
+Kell stepped out of the rank with the slate under his arm.
+
+"Boss. Transfer's done. Evidence is aboard hers. Everyone who's here is standing here." A
+tilt of his head at the ship. "Sallow, Ferro, Tavi inside. Teo and Morcant at the Row with
+Dag and Pim."
+
+"Halloran lands about fifteen-fifteen. Then she lifts." His eyes went to the courier, and
+then the ridge. "Then we move the ship to the canyon. In by dark."
+
+He waited.
+
+"Orders, brother?"
+
+Tamsin stepped back.
+
+"Alright, everyone at ease... but come gather round. I have info that is to be told."
+
+The ranks broke at once, with a general sag of relief and a few stretched backs. Hollis's
+helm came straight back off.
+
+"*Finally*. My feet have been dead since the Sister landed."
+
+They closed in round him in the shade of the ramp. Tey limped in fast for a front spot.
+Varga came last and folded her arms. Dace planted his shield beside him. Ollin hurried
+over from the container with his slate held to his chest. V hung at the back edge of them
+until Corvane stepped aside without a word and made room for him.
+
+By the crates, Ivra stayed where she was. She was close enough to hear, and she did not
+pretend otherwise.
+
+"Info," said Nessa. "Lovely. Is it the good kind or the Throne-help-us kind?"
+
+"Let him talk," said Kell quietly.
+
+"Alright. So first, we need more bread. They found the cure, and can make half, so we will
+do what we can with it. We have the *Hesk* soon, and we'll be taking that on. Then, after
+that... apparently the Maelstrom is waking again, and raiders will be ready for whoever
+comes after whatever ship leaves this planet. And of course, if we get attacked, or
+pirates come down to raid or something, we have to protect."
+
+The word *cure* went round the circle like a breath let out. Tey grinned outright. Dace
+shut his eyes for a second.
+
+Then he got to the Maelstrom, and the circle went quiet in a different way.
+
+Nessa spoke first, and she did not sound bored any more.
+
+"The Maelstrom." A slow breath out through her nose. "*Lovely.*"
+
+She felt the looks, and shrugged.
+
+"I sold to raider crews. Years back, through the dock rings." There was no apology in it.
+"They pay in whatever they stole. And they're not stupid. Don't let anyone tell you
+they're just scrap and noise."
+
+"If they board," said Corvane from the back, formally, "I would like the hatch." A pause.
+"I have held one before."
+
+"If they want the Valk," said Mira, "they'll have to *catch* her first." She said it like
+a promise to the bird.
+
+"More things to shoot," said Hollis, settling his helm. "Good. Was getting bored of
+farmers."
+
+Brenner had his readout up already. "Once the ship's up, boss, raiders talk on the open
+bands. They're sloppy about it." A half-smile. "I'll sweep for them."
+
+Kell waited until it was quiet again, and went straight to the next step.
+
+"Half the bake. Then the doses have to be at the Row before Hemmet lights the ovens
+tonight." He looked at Tamsin. "Who carries them, brother? And when?"
+
+"Whoever. As long as they get there."
+
+Kell nodded once, as if he had already decided.
+
+"Teo, then. Valk's back about fifteen-fifteen. When the doses are done, he flies them to
+the Row at dusk. Straight in." He looked across the circle. "Corvane rides guard."
+
+"Understood," said Corvane.
+
+"Dag and Pim take them from the pad to Hemmet's ovens." A glance up at the ship. "Ferro
+tells us when they're ready. I'll tell Teo when he lands."
+
+He tucked the slate under his arm.
+
+"And the rest of the afternoon, boss?"
+
+"Negative. Teo has to reposition the ship. Mira will have to take it. For the rest of the
+day, we prepare for what's coming."
+
+Kell did not blink.
+
+"Mira, then."
+
+At the edge of the circle, Mira's whole face lit up.
+
+"*Yes*. Dusk run, low and fast, straight into the Row." She was already looking at the
+Valk's empty pad. "She'll be fuelled and warm by seventeen hundred."
+
+"I will be aboard," said Corvane.
+
+"You heard him," said Kell. "The rest of today is for tomorrow."
+
+He handed it out, plain and fast, the way he always did. Fourteen dressed up as the
+Sixth's fort. Nessa's kit and her lines as Ilsabet. Varga and Isk to find the high ground.
+Hollis on the charges. Brenner on the vox. Dace and Corvane on the gate. The trainee and
+the Light Hands on dressing the fort. Ollin to have every kit full by dark. People peeled
+off as their names came up.
+
+"If I have to be Ilsabet," said Nessa, heading for the ship, "I want her good coat. Not
+the one with the bloodstain."
+
+Kell turned back to Tamsin with the last thing on his slate.
+
+"One more. Nessa and Varga still owe you the mat from this morning. Morcant too, when he's
+back." A flat look. "Today, or after the Lamps?"
+
+"Want them on the mat that bad? Trust me, I do too, but more pressing matters are here."
+
+The corner of Kell's mouth moved.
+
+"After the Lamps, then." He tapped the slate. "Written down. They won't get out of it."
+
+From the ramp, Varga called back over her shoulder without turning round.
+
+"*Heard* that."
+
+---
+
+The yard started moving. Brenner went up the gatehouse stair with a coil of vox cable.
+Hollis and V hauled a crate of the Sixth's old tat out of the vault: rusted badges, a
+stained banner with the three circles on it, fly-blown sacking. Dannel held the banner up
+at arm's length as if it might bite him. Isk and Varga walked the wall, pointing at the
+north ridge and the silo tops. Dace dragged the gate's barricade carts back into the
+Sixth's old layout while Sorel walked the angles from outside. Ollin stood by the
+container calling names for kit checks. Ivra watched from the crates.
+
+At about 1515 the Valk came in low over the north ridge with her engines howling and
+settled on her pad in a storm of pale dust that coated everybody on the wall.
+
+By then Fourteen looked like a different place. The Sixth's stained banner with its three
+circles hung over the gatehouse again. Fly-blown sacking was draped along the wall walk.
+Rusted badges had been nailed back up where Dace had prised them off days before. From the
+ridge it would have looked as if nobody had ever left.
+
+The ramp dropped. Morcant came down first with Halloran in front of him, hooded and cuffed
+and shuffling. Ivra's armsmen met them halfway across the yard and took him without a
+word, and up the courier's ramp he went, into the hold. The hatch thumped shut behind him.
+
+Teo jogged over from the cockpit, pulling his gloves off.
+
+"Boss. One Halloran, delivered, slightly grumpy." A grin. "Coal's all in at the Row.
+Hemmet's got his fires going, happy as a pig. Dag and Pim are fine."
+
+Morcant ambled up behind him, sweaty and coal-black to the elbows.
+
+"That Dag." He shook his head, grinning. "Couldn't keep up with me on the sacks. Not even
+close." He laughed. "Didn't stop, either. Not once. Like him."
+
+Then Aldwyn came down the *Bright Light*'s ramp from the medicae and walked straight
+across the yard to Tamsin.
+
+"Interrogator." Flat and practical. "Your Magos says he works until the ovens. The
+Inquisitor sent him for that cure." A short look at the courier. "So he stays until it's
+done. I lift tonight. After. Not now."
+
+She glanced at the *Bright Light*, and then at the ridge, the way the ship was meant to
+go.
+
+"Your ship was meant to be gone by dark." A pause. "That's your problem to solve, not
+mine."
+
+---
+
+Tamsin went back up the ramp to the medicae.
+
+It was quieter now. The eleven lay under their sheets with the first dose in them. Old
+Gorse was snoring. Hilde had fallen asleep with her head on the edge of Tibb's cot. Sallow
+was moving down the row with her slate, taking pulses. Tavi's stool in the corner was
+empty; she had sent him to his bunk.
+
+At the bench Ferro and the Magos were bent over a row of small steel moulds out of Ferro's
+reclamator. Ferro was pressing amber paste into them with his servo-arm, fast and exact.
+The rack of finished vials had grown a great deal.
+
+Then he saw who was in the middle of the room.
+
+Vosk sat on a stool by the scanning table in Dross's greatcoat, cuffed at the wrists, with
+one sleeve rolled to the elbow and a dressing taped over the inside of his arm. He was
+pale, and calm, like a man who had already been told how this ended.
+
+Ivra stood just inside the door with the heavy flamer slung, waiting to escort somebody.
+
+The Magos turned at Tamsin's step. His lenses clicked.
+
+"Interrogator. Fortunate again." A mechadendrite gestured at Vosk. "Your commissar came
+for his last examination. He is clean. Caught early, and burned out." A pleased trill.
+"The only man known to have survived the burn. His blood is the proof that it works."
+
+"I require him at the Rest. I have asked the Sister to see him to the courier's hold."
+
+"I was told to collect a prisoner," said Ivra from the door, flat. Her eyes went to
+Tamsin. "Nobody said he was yours."
+
+Vosk looked up at Tamsin and said nothing.
+
+Ferro spoke from the bench without stopping his work.
+
+"Also, Interrogator." Flat. "The moulds are faster. Two-thirds of the bake, by the ovens.
+Not all."
+
+"Collect him and do what, exactly?"
+
+The Magos answered first, with no heat in it at all.
+
+"Study, Interrogator. At the Rest's facility." A mechadendrite ticked the points off. "His
+blood drawn, often. Observation, over weeks. The trace the burn left in him, mapped. So
+the cure can be bettered, for your city and any other."
+
+His lenses refocused on Vosk.
+
+"He will live." A pause, precise. "In all likelihood."
+
+Ivra did not move from the door.
+
+"My part's simple. A prisoner goes in the hold with the others, and the Inquisitor decides
+the rest." Flat. "But I don't take a man you say isn't a prisoner. Not without Sister
+Aldwyn's word."
+
+Vosk had been looking at his cuffed hands. Now he looked up at Tamsin, straight-backed
+even on the stool.
+
+"I'll go where I'm sent, Interrogator." His dry voice was quieter than usual.
+
+A pause.
+
+"I'd rather it was by you."
+
+"Fine. But no harm shall be done to him. And when I get the Inquisitor's yes on him, I
+want him back... understood?"
+
+The Magos inclined his head, and his lenses whirred.
+
+"Acknowledged, Interrogator. No harm beyond the needle."
+
+"Understood," said Ivra. "He rides apart from the garden's lot. And Sister Aldwyn hears
+your terms from me before we lift."
+
+Vosk stood. Even cuffed, he gave Tamsin a commissar's salute, his two joined hands brought
+up to the brim of Dross's oversized cap.
+
+"Understood, Interrogator."
+
+The greatcoat went with him. It was the only thing he had.
+
+Ivra stepped aside to let him through the door first, then followed him out toward the
+ramp. Their footsteps faded down the passage.
+
+Behind Tamsin the medicae went back to its work: Ferro's servo-arm pressing paste into the
+moulds, the Magos sorting cooled vials, Sallow moving down the row of sleeping sick.
+
+"Now, the other business. I need to move my ship now, for my plan for the *Tender* to
+work. The prisoners are off, so there should be no objections to moving my ship?"
+
+The Magos did not even look up from the vials.
+
+"None, Interrogator. My work is this bench." A mechadendrite tapped it. "And the bench is
+aboard your ship. Where it goes, the work goes."
+
+Ferro's servo-arm stopped over a half-filled mould.
+
+"The moulds are setting." Flat. "Smooth flying. No hard banks, or a tray spills."
+
+"The eleven are fine to move," said Sallow from the cots. She glanced at Hal on the table.
+"Tell Teo to set her down *gently*."
+
+The Magos lifted a cooled vial to the lumen, checked it and racked it. Then, practically:
+
+"One thing. When the doses are finished, your bird carries them to the ovens." His lenses
+turned to Tamsin. "And the Sister's courier will want me back before she lifts. Someone
+fetches me from wherever your ship has gone."
+
+"Done."
+
+He keyed the bead to the whole Light.
+
+"Everyone on the ship. Teo, let's get this ship moving now."
+
+"On it, boss!" Teo was on the bridge, and answered instantly. "Spinning her up. Ten
+minutes to lift." The deck began to hum under Tamsin's boots as the engines woke.
+
+Out in the yard heads turned toward the ramp. Hollis dropped the sacking he was hanging. V
+froze halfway up the wall walk with a rusted badge in his hand. Ollin came hurrying back
+from the container with his slate.
+
+Then Kell came on the bead, calm and low.
+
+"Boss. Everyone?" A pause. "We set it this morning: the Light sleeps in the fort tonight,
+in case the *Tender* comes early. And the fort's only half-dressed." Plain. "Whole Light
+aboard, or does a crew stay?"
+
+Mira cut in straight after him.
+
+"And the Valk, boss. With the ship, or does she stay here on the pad for the dusk run?"
+
+"Well, everyone needs to get on and grab their gear first. And the Valk stays off the
+ship."
+
+Kell read it back on the bead, quick and plain, the way he did when an order needed
+filling in.
+
+"Heard. Gear off the ship for the night. The Light holds the fort." A pause while he built
+the rest. "The ship goes with her working crew. Teo flying. Sallow and the eleven. Ferro
+and the Magos at the bench. Tavi resting. The girl Ilse in her cabin. Joren and Dannel as
+hands."
+
+"Ollin, kit to the fort. Every kit full by dark."
+
+"Aye, Lieutenant!" Ollin was already at the ramp, breathless.
+
+"You heard him. Gear, then out."
+
+"Valk stays on the pad, then," said Mira. "She'll be warm for dusk."
+
+The ramp filled. The Light came up it in a hurry, down the passage past the medicae door
+to the bunkroom and the armoury cage, and back out again with bedrolls and packs and gun
+cases over their shoulders. Dace carried his shield in one hand and a crate of something
+in the other. V was trying to carry everyone's helmets at once. Under all of it the
+engines climbed steadily to a whine, and through the deck Tamsin could feel Teo bringing
+her up.
+
+Kell was the last up the ramp. He stopped in the passage outside the medicae with his
+slate under his arm.
+
+"And you, boss?" Flat. "Fort, or ship?"
+
+"I'll be in the fort. Give me a few, I'll be back, and then Teo will leave."
+
+"Heard." Then, on the bead: "Teo, hold for the boss."
+
+"Holding, boss. She's warm."
+
+Tamsin went forward to his cabin and back to Ollin's cage, and collected his kit: Vigil on
+its sling with its two spare packs on his belt, Last Word in the thigh holster, the
+Stinger, Shameholder across his back, the Kasr Holn knife, Brannoch's Magnum Centurion and
+its two spare magazines, the kukri at the small of his back, and the silenced pistol with
+its magazines. The Frontier and the Columnus stayed racked in the cage. He was already in
+his carapace.
+
+Then he stood in the cage and looked at it all, and handed the Stinger and the silenced
+pistol back across the counter. He could not carry all of that. Tonight's kit was lighter:
+Vigil, Last Word, Shameholder, the knife, the Centurion and the kukri.
+
+He went back down the passage to the medicae.
+
+Ferro was at the bench pressing the last of a tray into its moulds, and the Magos stood
+beside him lifting cooled vials to the light. Ferro's lens turned to Tamsin, though his
+servo-arm kept working.
+
+"Interrogator."
+
+"Ferro, are you fighting, or are you staying here?"
+
+Ferro finished the tray and set it aside to cool before he answered. Then his lens settled
+on Tamsin.
+
+"You said I would be on the ground when the *Tender* comes, Interrogator." Flat and exact,
+the way he quoted a manual. "I hold you to it."
+
+A small movement toward the moulds.
+
+"Tonight, the doses. Tomorrow, the ground."
+
+Then, practically, because he had already worked it out:
+
+"When the doses are done, the Valk comes to the canyon for them. And for the Magos." His
+lens flicked toward the red-robed figure beside him. "It can carry me back to the fort
+with them."
+
+The Magos made a soft trill that might have been approval.
+
+"Good. Then I'll see you at the fight."
+
+Ferro's vox-grille gave a short burst of binary, a clipped rattle like a counting machine,
+before he spoke.
+
+"Affirmative." Flat. "Probability of my attendance: one hundred percent." His lens held on
+Tamsin. "The flesh will be tired. It will be there."
+
+Beside him the Magos trilled softly and racked another vial.
+
+"The enginseer's oath is logged, Interrogator." A pause, and something close to warmth in
+the lenses. "Praise the Omnissiah."
+
+Tamsin went down the passage and down the ramp. Behind him it groaned up and sealed. The
+engines climbed from a whine to a roar, and the dust lifted off the yard in a sheet. The
+*Bright Light* rose slowly and smoothly, the way Ferro had asked, turned her nose to the
+north ridge, and slid away low over the fields toward the canyons. In a minute she was a
+grey shape, then a glint, then gone.
+
+It was suddenly very quiet.
+
+Fourteen's yard looked emptier without her. The Light stood among their kit piles:
+bedrolls, gun cases, Ollin's crates. The Sixth's banner over the gatehouse snapped in the
+dust she had left behind. The Valk sat on her pad, and Aldwyn's black courier squatted in
+the corner of the yard. The sun had begun its long slide toward the western silos.
+
+It was about 1530.
+
+## Chapter 207: Appointment
+
+At about 1531 Tamsin keyed the bead.
+
+"Everyone, meet me in the yard."
+
+Within a minute they were coming in from all over the fort. Isk and Varga climbed down off
+the wall walk. Brenner came out of the gatehouse with vox cable still looped over his
+shoulder. Dace dropped his end of a barricade cart where it stood. Morcant ambled over
+from the vault doors, still coal-black to the elbows. Hollis and V came round the corner
+of the barn with an armful of the Sixth's sacking between them. Nessa appeared from
+nowhere, as usual. Tey bounced in on his good leg, and Corvane walked in exactly on time.
+Mira jogged over from the Valk's pad, and Ollin came last, clutching his slate.
+
+They gathered in the long shadow of the gatehouse among the kit piles, fourteen of them.
+The rest were away: Teo, Sallow and her eleven, Ferro and the Magos, Tavi, Joren, Dannel
+and Ilse on the *Bright Light* in her canyon, and Dag and Pim at the Row.
+
+Across the yard Ivra leaned against the courier's ramp strut and watched with mild
+interest.
+
+"All here who's here, boss," said Kell.
+
+They waited.
+
+"Alright. Let's get on the watchtowers, get in gear, and look like we're here and ready
+for whatever. Nessa will look like the one in charge, along with me. Once they get down,
+and they come out in the open and they're here, I will say a word. A code word that means
+fire. And one I'll say on the mic when we see the *Tender* approaching us."
+
+Heads nodded round the circle. Isk was already glancing up at the north tower. Varga was
+looking at the gatehouse roof as if she were measuring it.
+
+"Heard," said Kell.
+
+Brenner had his readout up and his thumb over the bead channel.
+
+"What are the words, boss?" Crisp. "One for 'Tender sighted', one for 'fire'. I'll set
+them on the bead so nobody misses them."
+
+Nessa had not said anything yet. She had been looking down at her own chest plate: Light
+grey, white trim, one black line on the shoulder.
+
+"And, boss." Flat. "From the air, we're all grey and white."
+
+She lifted her eyes to the Sixth's banner over the gate.
+
+"The Sixth weren't. They'll come in and see Light-bringers on their friends' walls."
+
+"Appointment. And success." Then: "That's why we change gear. We already said we'd do
+that, yes?"
+
+"We did," said Kell. "Three days back, at the brief."
+
+Ollin lifted his slate, a little proud.
+
+"Sized and cleaned, boss. Three crates by the vault." His face fell. "They still smell."
+
+"We get to *dress up*," said Morcant, delighted.
+
+Brenner tapped the words into his readout and read them back over the bead, crisp.
+
+"*Appointment*: *Tender* sighted. *Success*: open fire." A click. "Set. Every bead's got
+them."
+
+Kell waited for the murmur to settle, and then asked one more thing.
+
+"And Teo, boss." He tipped his head toward the north ridge, where the *Bright Light* had
+gone. "We planned it. When they're here, she comes in from the canyon and rains down on
+their ship. Does he come in on *Appointment*?"
+
+Ollin's voice had caught Tamsin's ear, and something came to him.
+
+"Ollin... why are you here, on the field?"
+
+He nodded to Brenner as he said it.
+
+Ollin froze with his slate against his chest, like a man caught somewhere he should not
+be.
+
+"Lieutenant said kit to the fort, boss. Sir." Quick and nervous. "Somebody's got to keep
+it all full. And the Sixth's crates." He swallowed. "I'm, um..." His eyes flicked to the
+watchtowers. "Not staying for the *shooting*. Am I?"
+
+"My call, boss," said Kell, unbothered. "The kit needed him." A shrug. "Your call where he
+sleeps."
+
+Brenner unslung the vox-caster, keyed it and spoke low into the handset. A crackle, and
+Teo's voice came back thin across the forty kilometres from the canyon.
+
+"*Appointment*. Copy, boss." He was grinning; they could hear it. "I'll be on them before
+they've finished landing."
+
+Brenner hung the handset back on his chest.
+
+Ollin was still waiting, clutching his slate.
+
+"Your call, huh?"
+
+Tamsin walked up to Ollin.
+
+"Suppose my quartermaster does have to prove he belongs here in the Light... you know the
+best way to prove that."
+
+Ollin's face went the colour of old flour. He looked up at Tamsin, then at the
+watchtowers, then back.
+
+"On the wall, boss?" Small. A hard swallow. "With a gun."
+
+A pause. His thumb rubbed the edge of his slate.
+
+"I don't *have* a gun, boss."
+
+Morcant was grinning from ear to ear.
+
+"Give him one, boss," said Hollis, dry. "What could go wrong."
+
+"Everything," said Nessa, without looking round.
+
+Tamsin drew Last Word from the thigh holster and held it out to him grip first.
+
+"I gave it to you before. Let's see if you do anything with it."
+
+Ollin took it in both hands, the way you take a hot pan off a stove: carefully, much too
+carefully, as if it might go off from being looked at.
+
+"Aye, boss. At the mill." He stared down at it. "I never fired it once."
+
+"Hair trigger," said Dace, plainly, from beside his shield. He pointed with one finger.
+"Finger off it till you mean it."
+
+Ollin lifted his finger well clear of the guard at once.
+
+"Off. Till I mean it. Aye, Sergeant."
+
+He tucked his slate under one arm and held Last Word against his chest with the other:
+Ollin, on the field, with a gun. Morcant looked as if it were his birthday.
+
+Dace knew that trigger better than any of them. Back on Ustrennos, at the *Kestrel's Due*,
+Tamsin had thrown the two of them off the side of her ramp to get clear of a melta bomb,
+and when they hit the deck Venn's hair trigger had jarred and Last Word had gone off into
+Dace's hip.
+
+"Dace would know it well. But I don't want you in the fight. You stay far back and defend
+from a good full-cover position, understand?"
+
+Without looking up, Dace laid a hand flat against his hip, over the old scar under the
+plate.
+
+"I would," he said, quiet and dry.
+
+Ollin let out a breath he had plainly been holding since *on the wall*. It came out half
+relief, and half guilt at the relief.
+
+"Aye, boss." Earnest. "Far back. Full cover." He looked down at Last Word. "Finger off
+it."
+
+Kell had already picked the spot. "The vault mouth. Stone on both sides, and a steel door
+he can shut."
+
+"*Aw*," said Morcant, honestly disappointed on Ollin's behalf.
+
+---
+
+"Alright, suit up and look the part, talk the part. Let's sell it, alright."
+
+Ollin broke open the three crates by the vault, and the smell hit everyone at once: old
+rot under fresh lye soap. The yard groaned.
+
+"*Oh*, that's foul," said Morcant, grinning anyway, and pulled out a cloak.
+
+It took twenty minutes, and at the end of it Fourteen's yard was full of ghosts. The
+Sixth's long greenish-grey cloaks hung over the Light's plate, scrubbed and still stained
+at the hems. The Sixth's helmets with their gas masks, round dead lenses and ribbed hoses
+covered every face. Varga's eye was gone behind one. Hollis's grin was gone. Even Tey
+looked like something that had crawled out of a silo. The Sixth's battered shoulder plates
+were strapped over the Light's own, hiding the black lines and the role marks. Their
+armour under it all was their own, and their weapons were their own; nobody looks twice at
+a Guardsman's lasgun.
+
+Tamsin stood among them in a Sixth officer's cloak and helm, the same disguise he had worn
+as the Ninth's senior survivor on the hauler road. Through the mask's lenses everything
+was a little green.
+
+Then Nessa came out of the gatehouse, and the yard went quiet.
+
+She was wearing Ilsabet's good coat. It had been boxed in the hold with Ilsabet's things
+since the Mart, and Ollin had brought it out with the crates on Nessa's word: long, dark,
+fine wool, with silver clasps at the throat and the hem just brushing her boots. Her hair
+was pulled up tight, the way she had said Ilsabet wore it. She had borrowed rings out of
+the haul's valuables off Ollin's tally, and there was one on nearly every finger of both
+hands. She walked differently, too: taller, slower, with her chin up. She owned the yard.
+
+She stopped in front of Tamsin and looked him over through his mask's lenses. Her voice
+came out cold and clipped and not quite her own.
+
+"Father would have hated the smell." A pause. "Well? Will they believe it?"
+
+Behind her Morcant whispered, far too loudly, "*Throne*. That's *creepy*."
+
+"Pretty good. We all smell like shit. I think it'll do."
+
+Ilsabet fell off Nessa like a coat dropped off a hook. Her shoulders came down, her chin
+dropped, and the cold clipped voice was her own flat one again.
+
+"*Lovely*."
+
+The yard laughed behind the masks. It sounded strange through a dozen rebreather hoses, a
+wheezing, snorting laugh that would probably have frightened anyone who did not know what
+it was.
+
+Kell was already on to the next thing.
+
+"Night watch on the walls, in this kit. Two hours a turn, starting at dark." He looked at
+the wall walk, and then at Tamsin. "I'll post the rota."
+
+"Valk's warm by seventeen hundred, boss," said Mira. She glanced at Corvane, who had
+somehow made the Sixth's cloak look tailored. "Canyon for the doses and the Magos, then
+the Row, then home."
+
+"I will be ready," said Corvane.
+
+It was about 1601. The shadows of the walls were stretching across the yard.
+
+"If anyone sees the *Tender*, vox Teo the word. Make sure he's on the way."
+
+Brenner lifted a hand, his voice muffled through the Sixth's mask.
+
+"One thing, boss. The beads won't reach the canyon. Too far." He patted the vox-caster on
+his chest. "Only this does."
+
+"So whoever sees it calls *Appointment* on the bead, and I put it on the caster straight
+to Teo." He was already working out the night. "When I'm asleep, the caster goes up on the
+wall with whoever's on watch. I'll show each watch the channel."
+
+"Heard," said Kell. "It goes on the rota."
+
+The circle broke up. Masked figures drifted back to their kit and the walls. Isk and Varga
+made for the north tower. Ollin carried Last Word toward the vault mouth very carefully,
+held away from his body. Mira went to wake up the Valk.
+
+---
+
+Tamsin went to Brenner, and for about an hour he learned.
+
+Brenner had turned the gatehouse guardroom into a nest. There was vox cable coiled over a
+chair back, his auspex rig lay open on the table with its wrist readout glowing, and
+slates and pages sat in neat stacks weighted down with spent power cells. He had pushed
+his mask up onto his forehead, and when he saw Tamsin come in to learn, his face lit up.
+
+"*Oh*, finally. Sit, boss. I've been dying to show someone this."
+
+He started with ciphers, using the crib for the widow's true purse book and a page of
+Corlis's, the work he had been grinding at since day 51.
+
+"Every cipher gives itself away. People can't help it." He tapped a column of letter
+counts. "There's always a letter that shows up too often. And always a word the writer
+can't stop using." A grin. "Corlis loves the word *garden*. He writes it everywhere.
+Eleven times on this page alone. So I know where it is, even scrambled."
+
+He walked Tamsin through it: count the letters, mark the repeats, find the same
+five-letter pattern turning up again and again. By the end of half an hour Tamsin could
+see *garden* sitting in a line of gibberish, as plain as a footprint.
+
+Then the auspex. Brenner strapped the wrist readout on Tamsin's arm and had Hollis walk
+past the guardroom window, and then behind the barn wall.
+
+"Heat's the bright bit. Mass is how big the blob is. Movement's the trail." He pointed.
+"Hollis, behind the wall, see? He's scratching his head again. He always does."
+
+Then the Sixth's old call signs, off their captured codebook, so that Tamsin would know
+their chatter if the *Tender* talked on it.
+
+At about 1700 the Valk's engines started up on the pad, a rising whine that rattled the
+guardroom window. Through it they could see Mira in the cockpit and Corvane climbing in at
+the side door in his tailored cloak.
+
+Brenner closed the codebook.
+
+"Good hour, boss." He sounded pleased. "You're not *bad* at this."
+
+"So you can see... everything... through a wall. Even if someone's taking a piss, you can
+see that."
+
+Brenner considered it with the full seriousness of a man asked a technical question.
+
+"Not *see*, boss. It's not a picture." He tapped the readout. "Heat, mass, movement. A
+blob."
+
+"So what I'd see is a warm blob standing very still in a corner for about thirty seconds."
+A pause. "And a smaller warm patch spreading at its feet."
+
+He kept a perfectly straight face.
+
+"I draw no conclusions." He slid the readout off Tamsin's wrist. "That's why I knock."
+
+Outside, the Valk's whine climbed to a roar. Dust hissed against the window, and she
+lifted off the pad and banked north toward the canyon with her running lights dark, low,
+the way Mira liked to fly her. It was about 1702.
+
+"But how did you know he was scratching his head? Or is making it out the hard part?"
+
+Brenner grinned. He had been caught out, and he was pleased to be.
+
+"Honestly? I didn't *see* him scratch." He held up the readout and traced it with a
+finger. "I saw an arm-sized smudge go up to the head-sized blob and wiggle."
+
+"Could've been picking his nose." A shrug. "But it's Hollis. He scratches when he's
+thinking. And he's *always* thinking."
+
+He set the readout down, and his voice went a little more serious, the way it did when a
+lesson mattered.
+
+"That's the hard part, boss. The auspex gives you shapes. You fill in the rest from what
+you know." He tapped his temple. "Who walks like that. Who stands still like that. What a
+man does before he runs."
+
+"And it's the part that gets people killed when you guess wrong."
+
+"And when you hack into their vox and hear what they say? I've seen you do it, but how
+does it actually work? I'd assume it's kinda hard to do mid-fight."
+
+Brenner brightened. It was his favourite subject.
+
+"Three ways, boss." He counted on his fingers. "One, open bands. Anyone sloppy just talks
+in the clear, and I listen. Raiders are *always* sloppy."
+
+"Two, with their codes." He patted the Sixth's codebook. "Like the Ninth. I could read
+them, so I could *be* them. You remember: Fourteen asking us to report, and you giving me
+the words to send back."
+
+"Three, without codes. That's a cipher, and ciphers are slow. Days." He nodded at the
+stack of Corlis's pages. "Never mid-fight."
+
+He leaned back.
+
+"Mid-fight, I listen. I call out what I hear. I can get a bearing on who's doing the
+talking, which is usually whoever's in charge." A small smile. "What I can't do is crack
+something new with rounds coming through the wall."
+
+He tapped the codebook again.
+
+"Tomorrow, though? If that *Tender* talks on the Sixth's band, boss, I'll hear every
+word."
+
+"Good. And make sure you say every word."
+
+"Every word, boss. Word for word." He grinned. "I'll underline the rude ones."
+
+He pulled the codebook back in front of him and found the page for the Sixth's band. He
+was already settling in for a long night of listening.
+
+---
+
+Tamsin laid Vigil down on the guardroom table beside the codebook.
+
+Brenner looked at the rifle, and then at him, one eyebrow up.
+
+"...Boss?"
+
+The Kasr Holn knife slid out of its sheath, its tip still scorched black from the Geller
+node. Tamsin slipped out of the guardroom door.
+
+Hollis was up on the wall walk above the gate, about twenty-five metres along the stone.
+Kell had put him on the charges. He was kneeling with his back to the stair and his mask
+pushed up on his forehead, humming something tuneless, and in front of him was a neat
+string of frags that he was wiring into the killing ground under the gate arch, one
+careful twist at a time.
+
+Tamsin took the gatehouse stair one step at a time, keeping his weight off the boards that
+creaked. Halfway along the wall walk he stepped over Brenner's cable without touching it.
+The Sixth's cloak whispered on the stone, and his plate creaked once. Hollis was humming
+over it, and did not hear a thing.
+
+Then he was right behind him, close enough to touch.
+
+Hollis knelt with the tip of his tongue poking out of the corner of his mouth, his gloved
+fingers twisting the last wire of the string into place. Six grenades sat in a neat row
+along the edge of the wall, their pins taped down. He was humming badly.
+
+Tamsin's arm came round his chest, and the back of the blade lay cold across his throat.
+He did not say a word.
+
+Hollis's whole body jolted as if he had been shot. His wiring hand jerked back, and the
+wire tore clean out of the string's junction. The grenades rattled against the stone;
+their taped pins held, and nothing went off. His other hand slammed up and clamped round
+Tamsin's wrist, quick as a trap.
+
+He twisted his head to look.
+
+An inch from his face was a Sixth trooper's gas-masked face: round dead lenses and a
+ribbed hose, and the Sixth's stained sleeve across his chest.
+
+Hollis went completely still. Tamsin could feel his heart hammering through both sets of
+plate. The hand stayed locked round his wrist.
+
+Down in the yard, nobody had looked up yet.
+
+"Hollis. Are you paying attention?"
+
+The voice through the mask landed, and the breath went out of Hollis in one long shudder.
+The hand on Tamsin's wrist slowly let go.
+
+"...Boss."
+
+He did not move otherwise, with the blade still at his throat.
+
+"I am *now*," he said, as dry as dust.
+
+His eyes slid down to the torn wire hanging from his glove, and then to the frag string
+lying loose along the edge of the wall.
+
+"You owe me ten minutes." A pause. "And a new heart."
+
+Then he went quiet, the serious kind of quiet, and Tamsin could feel him working it out.
+
+"In this kit, I'd never have known you weren't one of theirs."
+
+From the top of the north tower Varga's voice drifted down through her mask, flat and
+carrying.
+
+"Boss is hunting the help again."
+
+"No, you owe me that and more. I shouldn't be able to sneak up on you."
+
+Hollis let out a breath that was half a laugh.
+
+"Aye, boss." Quietly. "Fair."
+
+Tamsin took the blade away. Hollis picked up the loose wire and started again on the
+junction, a little slower this time, glancing over his shoulder every so often.
+
+Tamsin looked up at the north tower.
+
+"Were you paying attention? Did you see me?"
+
+Varga's masked head turned toward him. She took her time.
+
+"Saw you when he jumped, boss." Flat. "Before that, I was watching the ridge."
+
+She pointed one gloved finger out at the darkening fields to the north without looking
+that way.
+
+"That's the job you gave me." A pause. "The ridge."
+
+Tamsin turned round.
+
+Tey was standing in the yard right under the gatehouse wall, where he had obviously been
+the whole time. His mask was pushed up on his forehead and he was grinning like a boy at a
+fair.
+
+"Boss," he said, in a whisper that carried anyway. "That was *amazing*."
+
+A second later he heard how it sounded, and it came out in a rush.
+
+"I didn't say *anything*! I wanted to see if he'd notice!"
+
+The grin wobbled as he looked from Tamsin to Hollis, still rewiring with his shoulders
+hunched, and back.
+
+"...Was I supposed to say something?"
+
+"You knew it was me? Or you assumed?"
+
+"I *knew*, boss!" Eager, a little proud. "I saw you go in to Brenner, and then come out of
+the gatehouse with your knife."
+
+He pointed up.
+
+"Officer's cloak. Nobody else got one."
+
+Then he slowed down. He was working it out, and Tamsin watched it happen. He looked along
+the wall walk and round the yard at the masked shapes: Morcant hunched at the corner, Dace
+at the gate, somebody on the barn roof with sacking, all in the same stained green-grey
+with the same dead round lenses.
+
+"But if I hadn't seen you come out..." Quieter. "I wouldn't know who anyone is." He
+swallowed. "Not one of them."
+
+Tamsin pointed the knife down at him.
+
+"Keep on your toes."
+
+"Yes, boss!"
+
+And because he was Tey, he went up on his toes and stayed there, wobbling a little on his
+bad calf.
+
+---
+
+Tamsin went along the wall walk, low and slow in the shadow of the parapet. The light was
+going amber-orange and the shadows were growing long, and that helped.
+
+Morcant was at the east corner, about forty-five metres away, down on one knee with his
+back half to Tamsin, wrestling the heavy stubber's tripod into a gap in the parapet. He
+might have heard Varga call out a minute before, from the north tower, but not what she
+had said.
+
+Halfway there a loose chip of stone skittered off the edge under Tamsin's boot and dropped
+into the yard. Morcant's swearing covered it.
+
+Then Tamsin was behind him.
+
+Morcant had his mask shoved up on his forehead and both hands on the tripod. One foot of
+it was wedged in the gap and would go no further, and he was leaning his whole
+considerable weight on it.
+
+"Go *in*, you stubborn little..."
+
+He had no idea anyone was there.
+
+Tamsin drew the Centurion, the heavy stub pistol with Brannoch's weighted grip. The safety
+was on and the hammer was down. He laid the muzzle in the small of Morcant's back.
+
+Morcant went completely still.
+
+Then, slowly and deliberately, he took both hands off the tripod and raised them shoulder
+high, open. He did not turn round.
+
+"If that's the boss, I'm bein' good." It was calm and loud, with a grin in it they could
+hear without seeing.
+
+A pause. The grin went out of his voice, and what was left was a big man who had done this
+before.
+
+"If it's not..." His shoulders shifted, very slightly, under the plate. "You picked the
+wrong big lad to stand behind, friend."
+
+Tamsin dropped his voice, low and rough, and the Sixth's mask made it hollow and strange.
+
+"Or what?"
+
+The words hung at the corner of the wall. Morcant's raised hands did not move. Nothing
+about him moved, except that his weight was settling lower, very slowly, onto his bent
+knee.
+
+Then he went.
+
+He spun on that knee far faster than a man his size had any right to. His left forearm
+swept back to knock the gun off his spine, and his right fist came round after it like a
+swinging cargo hook. But he was spinning off one knee on a narrow wall walk with a tripod
+in the way, and the fist came round wide and late.
+
+Tamsin had seen it coming. He was already a step back when the fist came round. It whipped
+through the air where his mask had been, close enough that he felt the wind of it, and
+Morcant's own weight carried him round the rest of the way onto both feet.
+
+They stood face to face. Morcant's big chest was heaving, his hands up and open.
+
+Tamsin brought the Centurion up level with his face and jerked it back in a mimed shot,
+recoil and all.
+
+"Pow." A pause. Then, in his own voice, out of the mask: "Then what? You'd almost had it."
+
+For one second Morcant just stared at the mask.
+
+Then he knew him, and a laugh came out of him, enormous, rattling through his rebreather
+hose. Heads turned all along the wall.
+
+"*Throne*, boss!"
+
+He rubbed the back of his neck, sheepish now, still grinning.
+
+"Swung like a drunk Ogryn." He looked down at his fist, and then at the gun. "Next time I
+go for the *gun*. Not the man."
+
+"You wouldn't have been able to. I saw you preparing for the swing; I was already dodging
+before you thought about swinging. Next time, pay more attention. Better than Hollis, for
+sure. But pay attention."
+
+Morcant took it. He nodded slowly, and the grin faded into something more serious.
+
+"Aye, boss. Pay attention."
+
+Then the rest of it caught up with him, and the grin came straight back, twice as wide.
+
+"*Better than Hollis?*" Delighted. "What'd Hollis do?"
+
+From forty-five metres down the wall walk, still kneeling over his frag string and not
+turning round:
+
+"I'm *right here*," said Hollis.
+
+Morcant cupped his hands. "What'd you *DO*, Hollis?"
+
+"Ripped my own wire out."
+
+Morcant howled. He doubled over the tripod, wheezing through his rebreather hose, and
+smacked the parapet with one huge palm.
+
+---
+
+Tamsin put the Centurion back in its shoulder rig and the knife back on his belt. Tey fell
+in a step behind him without being asked, and the two of them walked the fort.
+
+At the east corner the stubber was bedded in its gap at last, its barrel laid across the
+landing ground below. Morcant gave them a thumbs-up and an innocent look. On the north
+tower a masked head turned slowly back and forth over the ridge.
+
+"Still nothing, boss," said Varga.
+
+On the south-west silo top they only found Isk because they knew he was there: a lump
+under a sheet of the Sixth's sacking. A gloved hand rose an inch, and went back down.
+
+Sorel came in through the little postern door, muddy to the knee.
+
+"Two ways in they'd use: the north track, and the drainage cut by the silos." He glanced
+that way. "I'd watch the cut."
+
+At the gate the barricade carts were back in the Sixth's old layout, with a gap a man
+could walk through. Dace leaned on his shield, watching the road. At the gatehouse door
+Nessa had taken her rings off and was pacing a slow line in Ilsabet's walk. She saw them
+coming.
+
+"Don't."
+
+On the barn roof V was hanging the last of the sacking. He waved enthusiastically and
+nearly went off the edge. At the vault mouth Ollin had rows of kit laid out, and Last Word
+sat on a crate in front of him; he was staring at it as if it might bite. In the yard Kell
+had nailed the watch rota to the gatehouse door. He nodded once as they passed.
+
+As they went by the guardroom window, Tey leaned in close.
+
+"Boss." Quietly. "Your rifle's still on Brenner's table."
+
+It was about 1727. The light had gone red over the western silos. The Valk would be at the
+canyon by now, too far for the beads to reach.
+
+"Grab it for me, would you."
+
+Tey sprinted off and was back in under a minute, a little out of breath, holding Vigil out
+in both hands like a holy relic. It went back on its sling.
+
+Then Tamsin went down to the drainage cut that Sorel had named, and Tey came with him,
+past the burned silo ruins toward the south wall.
+
+It was easy to find once you knew where to look. A stone-lined channel ran along the
+inside of the south wall, about a metre and a half deep and a metre wide, with a trickle
+of grey water in the bottom. It led to a low arch in the foundation of the wall, about a
+metre and a quarter high, so that a man would have to stoop or crawl through it. On the
+far side the channel became a ditch running out across the fields toward the cut. There
+was no grate. They could see where there had been one: rusted hinge pins in the stone, and
+the grate itself lying half sunk in the silt a few metres along, bent and orange with
+rust.
+
+Tey crouched at the lip of the channel and peered through the arch at the fields beyond.
+
+"Huh." He looked back at Tamsin. "You could crawl right in through there and nobody'd
+know."
+
+"Looks like an easy plug. Fill it with rubble, put a trip-mine grenade on it, and call it
+a day. Too bad Tavi isn't here to do that. So: plug it with rubble."
+
+They went to work. The burned silo ruins gave up rubble easily: broken rockcrete, slabs of
+scorched plate, chunks of fallen masonry, all of it still smelling of old smoke. Tey
+staggered back and forth with pieces half his size, panting through the Sixth's mask.
+Tamsin heaved the big slabs down into the channel and wedged them into the mouth of the
+arch, and filled the gaps with smaller stuff. The grey trickle began to back up and pool
+round their boots.
+
+Halfway through Tey stopped with a chunk of rockcrete hugged to his chest. He had watched
+Hollis on the wall an hour before.
+
+"Boss..." He tipped his head back toward the gate. "Hollis is doing frag strings right
+now. Up at the gate."
+
+A shrug, the rockcrete bouncing in his arms.
+
+"He could rig one in here."
+
+"I can do it... so, you have a frag on you?"
+
+Tey patted himself down out of habit, as if one might have appeared.
+
+"Me? No, boss. Just my pistols and the knives."
+
+He set his chunk of rockcrete on the pile in the arch and wiped his gloves on the Sixth's
+cloak.
+
+"Hollis has a whole bag of them." He nodded up toward the gate. "Or Ollin might have some
+in the crates."
+
+"Go have Ollin give you one, then come back."
+
+Tey went off at a jog toward the vault mouth.
+
+Tamsin found string by the barn wall, a bundle of twine V had cut off the Sixth's sacking
+and left in a heap, and pulled out a good long length. Back at the arch he picked out a
+chunk of rockcrete about the size of a fist and a half, heavy for its size, and tied the
+twine round it twice with a hard knot, leaving about two metres hanging free.
+
+Tey came back across the yard at a run, holding something out in front of him very
+carefully: one frag, its pin taped.
+
+"From Ollin, boss." He handed it over as if it were an egg. "He said, and I quote, '*One
+frag, to Tey, for the boss. Logged.*'"
+
+The arch was two-thirds plugged, and the light was going red and long across the fields
+beyond.
+
+Tamsin peeled the transport tape off the pin and wrapped it round his glove to keep it out
+of the water. He tied the free end of the twine to the pin ring, snug and careful. Then he
+reached into the half-built plug and wedged the frag deep into a gap between two slabs,
+just inside the mouth of the arch, with its spoon pressed tight against the rockcrete. The
+twine ran back out through the gaps to the lip of the rubble, and there he set the heavy
+block, balanced right on the edge.
+
+"If anyone tries to crawl in and push the rubble out, good chance they push this down too.
+And if it falls, the frag goes off inside a tight little hole. Dark as hell in there too,
+so you can't even see the frag."
+
+Tey had stopped breathing behind him.
+
+"...That's so *evil*, boss," he said, in a very small voice.
+
+The knot held and the frag sat snug. The block balanced on the lip of the rubble exactly
+where Tamsin had put it: one push from outside and it would go over.
+
+They filled the last third of the arch round it, the smaller rubble fitted by hand, slow
+and careful near the twine, until the arch was a solid wall of broken rockcrete with no
+light showing through it and the grey water pooled deep behind. From the field side it
+would look like nothing but a collapsed drain.
+
+Tey stood back and looked at it for a long moment, wiping his gloves on his cloak.
+
+"So if anyone tries to get in that way..."
+
+He did not finish. He did not need to.
+
+"Should we tell the others, boss?" A little uncertain. "So nobody goes poking at it?"
+
+It was about 1750. The sun was touching the western silos, and only the two of them knew
+what was in that wall.
+
+Tamsin keyed the bead.
+
+"No one goes down the drain down here. I doubt anyone will come in this way, but... just
+don't come here. I set a trap. I also don't think the enemies will come either, but."
+
+The bead clicked back almost at once.
+
+"Heard," said Kell. "Drain's off-limits." A pause. "It goes on the rota."
+
+"Good," said Sorel, low. "It's the only quiet way in."
+
+Then, from the gate, as dry as old bread:
+
+"The boss rigged a frag," said Hollis. A pause. "On his own." Another pause. "I'm going to
+go and look at it later." A longer pause. "From a distance."
+
+Somewhere on the east wall, Morcant's laugh rattled through his rebreather.
+
+Tey stood beside Tamsin, very pleased to have been one of the two who knew first.
+
+## Chapter 208: Showtime
+
+Tamsin looked at Tey.
+
+"Alright, your turn. Sneak up on someone. And try to tell them it's you before you get
+hurt, not after."
+
+Tey's eyes went wide with delight. He looked round the darkening fort, thinking hard, and
+settled on the obvious target: V, the newest of them, up on the barn roof hanging the last
+of the sacking.
+
+"Watch this, boss," he whispered.
+
+He crept across the yard, and to be fair to him that part went well enough. Then he
+reached the barn ladder and started to climb, and his plate clanked on every single rung.
+*Clank. Clank. Clank.*
+
+Up on the roof, V stopped what he was doing.
+
+He did not call out, and he did not turn round. He put the sacking down, quietly crouched
+at the edge of the roof right above the ladder, and waited.
+
+Tey's masked head came up over the gutter.
+
+V was right there, face to face with him, a hand's width away.
+
+"Hi."
+
+Tey yelped, a high startled noise through the rebreather, and lurched backward off the top
+rung. V's hand shot out and caught him by the collar of the Sixth's cloak before he went
+over.
+
+They hung there for a second: Tey dangling off the ladder by his collar, V holding him up.
+
+"You're really loud, Tey," said V, perfectly politely.
+
+Tamsin walked over.
+
+By the time he reached the barn, V had hauled Tey back onto the ladder, and Tey was
+climbing down very carefully, rung by clanking rung. At the bottom he pushed his mask up.
+His face was red to the ears.
+
+"Sorrryyy, boss."
+
+V came down after him, quick and quiet. He stopped at the bottom and stood up straight
+with his half line showing on his shoulder, trying very hard not to look pleased with
+himself. He did not quite manage it.
+
+"V, this is your first fight, yeah?"
+
+The pleased look dropped off V's face, and he straightened even more.
+
+"Y-yes, Interrogator."
+
+He took a breath and made himself be honest about it.
+
+"Held a revolver at the Brother's fire. Never fired it."
+
+His eyes went past Tamsin to the darkening walls: the masked shapes along the parapet, the
+stubber's barrel at the east corner, Dace's shield at the gate.
+
+"Shot rats with Stubborn. A grox once." Quieter. A swallow. "Never a man."
+
+"Alright. Not too different from rats. That's what these men are, anyway. But stay down,
+don't shoot at all, and stay in cover if you have to. And if you get shot..."
+
+Tamsin tapped the boy's chest plate with his knuckles, the painted carapace under the
+Sixth's cloak. V looked down at it as if he were seeing it for the first time.
+
+"...this will save your life, trust me. My men know."
+
+He looked at Tey.
+
+"But shooting yourself in the leg does no good either."
+
+"*Boss!*" Tey was outraged at once, with a hand on his hip and the leg in question tucked
+back out of sight. "That was *one time*."
+
+V looked from Tey to Tey's leg and back. Then he seemed to decide he did not want to know.
+
+"Y-yes, Interrogator. Down. No shooting. Cover." He said it carefully, like a lesson.
+
+Then, after a moment, the thing he actually wanted to ask.
+
+"Then... what do I do?" His voice dropped. "When it starts?"
+
+"It's simple, really. Shoot, cover, shoot, cover. All in one motion. Don't want to get
+shot? Stand somewhere you can do that. Meaning somewhere that has good cover, and when you
+shoot, snap back into cover. If you're good enough, you're like a ghost that shoots out
+and is back in a second."
+
+V listened hard, nodding at each part. His hands moved a little at his sides, half miming
+it: out, shoot, back.
+
+Then he stopped, and they could see him lining it up against what he had been told a
+minute before. He was careful, and very literal.
+
+"So..." He picked his words. "I *do* shoot?"
+
+A pause.
+
+"You said not to shoot at all, Interrogator."
+
+Tey leaned in, being helpful. "That's *peek and duck*." He grinned. "You'll love it."
+
+"I said stay down and don't shoot at all, if that's what you have to do. If you're
+overwhelmed and shots are cracking at you left and right, get down. I was giving you some
+advice, not an order."
+
+The worry went out of V's shoulders. He nodded, and then said it over to himself so it
+would stick.
+
+"Advice. Y-yes, Interrogator." He counted it off on two fingers. "Bad: get down. Not bad:
+peek and duck."
+
+He gave a small, determined nod, more to himself than to anyone.
+
+Tey clapped him on the shoulder hard enough to rock him.
+
+"See? Easy."
+
+Behind them the sun slipped the last of the way behind the western silos, and the red
+drained out of the sky. Lamps came on along the wall walk, hooded low so they would not
+show far. The first watch climbed the gatehouse stair, the Sixth's cloaks dark against the
+darker sky, and Brenner's vox-caster went up with them. It was about 1800: dusk.
+
+Tamsin pointed at Tey.
+
+"And you have stealth training with Nessa while we're in the warp."
+
+Tey's face did three things one after another: delight, understanding, and then pure
+dread.
+
+"With *Nessa?*"
+
+He looked over at the gatehouse door, where Nessa was pacing her slow Ilsabet walk in the
+lamplight, the rings back on and the coat swaying.
+
+"Boss," he said faintly, "she'll *kill* me."
+
+V considered this seriously.
+
+"Probably quietly, though."
+
+"Now run V down on how to engage a fight, and how to do it properly."
+
+Tey took it as if he had been handed a medal.
+
+"Me, boss? *Yes*." He already had V by the elbow and was steering him toward the barn
+wall, where the lamplight was best. "Right. Right. Okay. V. *Listen*."
+
+He went through it in the dusk, counting on his fingers, more serious than Tamsin had ever
+heard him.
+
+"One. Find your cover before the first shot. Not after. *Before*. Wall, cart, barrel,
+whatever. Pick it, then you're allowed to shoot."
+
+"Two. The beads. *Appointment*: they're here. *Success*: everybody shoots. If you don't
+hear *Success*, you don't shoot."
+
+"Three. What the boss said. Out, shoot, back. Like a ghost." He mimed it with an empty
+hand for a pistol, popped out from the corner of the barn and back again. "Stay out too
+long and someone finds you."
+
+"Four. Count your shots. Your hellgun's got thirty in a pack. Know when you're getting
+low. And *never* reload standing in the open."
+
+"Five. Shoot whatever's shooting at you, or at one of us. Not just whatever moves."
+
+"Six. Corners. Somebody always comes round a corner."
+
+Then he stopped and looked round at the masked shapes on the walls.
+
+"Seven." Quieter. "Tomorrow everyone looks like the Sixth. So if it talks on the bead,
+it's *ours*. If it doesn't, it isn't."
+
+He hesitated, and went a little red.
+
+"And eight." He did not look at Tamsin. "Finger off the trigger till the gun's clear of
+the holster."
+
+V had been nodding at every one of them, his lips moving as he said them over under his
+breath. At eight he looked at Tey's leg, and then very carefully did not say anything.
+
+It was about 1830. Full dark was coming down over Fourteen, and the first watch was on the
+walls.
+
+---
+
+Tamsin found Ollin at the vault mouth.
+
+He sat on a crate under a hooded lamp with a tarp spread on the stone in front of him and
+the kit laid out on it in neat rows: las packs, hot-shot packs, stub magazines, the
+Sixth's spare cloaks folded in a stack, a few boxes labelled in his small careful hand.
+His slate was on his knee, and he was ticking things off.
+
+Last Word sat on a separate crate beside him, a little too far away to reach quickly, as
+if he were afraid it might go off from being looked at.
+
+He heard Tamsin's boots and looked up, and the stylus stopped.
+
+"Boss." He half rose. "Everything's counted. Every kit's full." A pause, and his eyes slid
+to the pistol. "I haven't touched it. Not once."
+
+"Don't have any hellguns in there you'd rather carry?"
+
+Ollin looked at the rows on his tarp, and then at Tamsin, apologetic.
+
+"Not here, boss." He gestured at all of it: packs, magazines, cloaks. "I brought what
+fills the guns, not the guns. The spares are in the container." A small wince. "On the
+ship."
+
+Then his quartermaster's brain caught up, and he brightened.
+
+"I could ask Mira to bring one back on the Valk tonight? From the crate. When she's done
+at the Row."
+
+His eyes slid sideways to Last Word on its crate.
+
+"Something with a..." Hopefully. "...*normal* trigger."
+
+"It is a normal trigger. But no, it's fine. That's what you're using, so I'd do a couple
+of test shots before you get into it."
+
+Ollin nodded quickly and earnestly, the way he did when he had been given a job.
+
+"Test shots. Aye, boss."
+
+Then he looked round: the dark yard, the hooded lamps, the masked watch on the walls, the
+black fields beyond.
+
+"Now?" A pause. "Here?" He looked at the pistol, and then out at the dark past the wall.
+"At... *what*, boss?"
+
+"Some of the Sixth's grain bags. We won't be using them, and nor will anyone, so you can
+shoot those."
+
+He walked Ollin over to the barn, where the Sixth's grain sacks were stacked chest high by
+the door, fat and dusty, and stood him about ten metres off. Ollin held Last Word in both
+hands like a hot pan again, his arms stiff and locked out in front of him.
+
+"Finger off it till you mean it..." he told himself.
+
+He meant it.
+
+*Crack*. A bright red bolt punched into the middle of the top sack, dead centre. *Crack*.
+A second went in a hand's width beside it. The kick was not much, but he was tense enough
+that the third shot went wide and spat a shower of sparks off the barn wall.
+
+Grain began to trickle out of two neat holes in the sack.
+
+Ollin stared at it. Then at the pistol. Then at Tamsin, his eyes huge.
+
+"I-I hit it!" Breathless. "*Twice!* Boss, did you *see?*"
+
+Morcant's voice boomed down from the east wall through his rebreather.
+
+"*OLLIN!*"
+
+Over by the courier, Ivra glanced across at the shots, saw what they were, and looked away
+again.
+
+Tamsin had him do another.
+
+He settled a little better this time. He still had both hands on the grip and his arms
+were still locked, but his shoulders were not up round his ears any more. *Crack. Crack.*
+Two more bolts went into the sack, and grain poured out of four holes now. *Crack*. The
+third spat sparks off the barn wall again, a hand's width wider than the last.
+
+Ollin lowered the pistol and stared at the sack, and then at the scorch on the wall. He
+was counting.
+
+"Two again!" He was pleased. Then he frowned. "It's always the third one, boss." He looked
+at the gun as if it were cheating him. "The third one goes off somewhere."
+
+"Don't look at it that way. It senses what you're thinking. It will bite you."
+
+Then:
+
+"But the reason is the recoil and the flinch are both throwing you off."
+
+Ollin went very still. He looked down at Last Word in his hands: the carnodon-tusk grip,
+the brass beast's head at the muzzle, *Ultima Verba* catching the lamplight along the
+barrel.
+
+Then, quietly and completely sincerely, he spoke to the pistol.
+
+"Sorry."
+
+He shifted his grip, gentler now, as if he were apologising with his hands too. Then he
+looked up, practical again.
+
+"Recoil and flinch." He thought about it. "How do I stop the flinch, boss?" A small,
+honest frown. "I know it's coming. That's the problem."
+
+"Focus on your breathing more than the shot itself. And time. Lots of time, till that goes
+away."
+
+Ollin nodded slowly, and then did what Ollin did with anything that mattered: he wrote it
+down. The slate came out, and under the kit count, in his small careful hand, he wrote:
+
+*Breathing. Time.*
+
+He underlined it twice.
+
+"Breathing. Time." He looked up. "Aye, boss."
+
+Then he set Last Word back down on its crate. He had no holster for it, so he laid it down
+very gently, the way you would put down something that might still be listening.
+
+"I'll not look at you funny again," he told it quietly.
+
+It was about 1840. Full dark had settled over Fourteen. The hooded lamps made small amber
+pools along the wall walk, and over the silos the first stars were out.
+
+---
+
+Brenner was still in the guardroom with the caster's handset on the table beside the
+codebook. His mask was pushed up, and a cold mug of something sat by his elbow.
+
+"Any word from the Valk?"
+
+"Twice, boss." He tapped the handset. "Mira checked in when she set down at the canyon,
+about seventeen-twenty. '*Ferro says the last tray's cool by nineteen-thirty.*'"
+
+"And again at eighteen-thirty." He very nearly smiled. "'*Still on the pad. The Magos is
+counting the vials. Twice.*'"
+
+He laid it out on his fingers.
+
+"So she lifts about nineteen-thirty, with the doses, the Magos, Ferro and Corvane. Into
+the Row about twenty-fifteen, before Hemmet lights his ovens. Back here about
+twenty-one-ten. The Magos goes to his Sister, and Ferro stays with us."
+
+A glance at the codebook.
+
+"And the Sixth's band's been dead quiet all evening. Not a peep."
+
+"Corv comes back down here too, right?"
+
+"Aye, boss. Out and back. He rides guard the whole run, door to door." Brenner tilted his
+head at Kell's rota on the guardroom door. "And the Lieutenant's put him on the third
+watch." A small grin. "After midnight. Straight off the Valk and onto the wall."
+
+"Got it."
+
+Tamsin went out and climbed the gatehouse stair, and took a place on the wall walk beside
+the first watch.
+
+The night was huge and quiet. Past the wall the fields ran away black to the north ridge,
+and the ridge was a black line against a sky full of stars. Somewhere out there a night
+bird was calling. The Sixth's banner over the gate hung limp. Morcant's stubber sat in its
+gap at the east corner, and Isk was still a lump under sacking on the silo top. Nobody
+talked much. Every so often the hooded lamp beside Tamsin ticked as it cooled.
+
+Brenner's voice came up over the bead from below, relaying the caster.
+
+At about 1932: "Valk's lifting. Mira says, '*Cargo aboard. The Magos is holding the box on
+his lap.*'"
+
+At about 2016: "At the Row. '*Dag and Pim have the doses. Hemmet's lighting the ovens.*'"
+A pause. "She says the bread smells good, boss."
+
+At about 2034: "Lifting for home."
+
+Then, at about 2110, engines came in low over the north ridge with no running lights, and
+the Valk settled on her pad in a hiss of dust.
+
+The Magos came down the ramp first, his red robes stirring in the downwash and his
+mechadendrites folded tight, and crossed the yard straight to Aldwyn's courier without a
+word. Ferro followed him down and turned the other way, into the fort, his servo-arm
+tucked in and his lens glowing faintly. Corvane came last. He stepped off and looked round
+the dark yard as if to check that everyone was where he had left them.
+
+Then Aldwyn came across the yard, her plate dull in the lamplight and the scar at her
+mouth a dark line. Behind her the courier's engines had started a low whine. Ivra stood at
+the top of its ramp with her helm under one arm, waiting.
+
+Aldwyn stopped at the foot of the gatehouse stair and looked up at him on the wall.
+
+"Interrogator." Flat. "My Magos is aboard."
+
+Tamsin came down the stair to her.
+
+"Alright, is that all you need of me? I have an ambush to command soon."
+
+"Almost."
+
+She did not waste words on it.
+
+"Ivra gave me your terms for the officer. He rides apart from the garden's lot. No harm
+beyond the Magos's needle. He comes back to you when Kesh says yes."
+
+A pause.
+
+"Kesh hears that from me. Word for word."
+
+Her eyes went past him to the dark wall. She took in the stubber in its gap and the lump
+of Isk on the silo top.
+
+"Finish the Sixth tomorrow, Interrogator. Then the girl can walk out of Kesh's front
+door."
+
+She held out her gauntlet for a soldier's grip, forearm to forearm.
+
+Up on the ramp, Ivra called across the yard.
+
+"Sister. The Magos is counting the vials again."
+
+Aldwyn did not look round. Her hand stayed out, waiting for his.
+
+Tamsin took her forearm. Her gauntlet closed on his hard enough that the plates ground
+together.
+
+"Thank you, Sister."
+
+"Don't thank me, Interrogator."
+
+She held the grip a moment longer.
+
+"Win."
+
+Then she let go, turned, and walked back across the yard to the courier without looking
+round. Her boots rang on the ramp. At the top she said something short to Ivra that was
+lost under the engines, and Ivra looked across the yard at Tamsin and lifted her chin,
+once. Then they both stepped inside.
+
+The ramp hissed up and sealed. The whine climbed to a roar, and the dust whipped across
+the yard and rattled the Sixth's limp banner over the gate, and the hooded lamps guttered.
+The courier came up off the rockcrete, blunt and black, with the prison hold slung under
+her belly like a coffin. She turned her nose north and went out low over the ridge with no
+running lights. For a few seconds she blotted out the stars. Then she was gone, and the
+sound of her faded to a mutter, and then to nothing.
+
+The Magos and his box of vials were gone with her, and Vosk, riding apart from the
+garden's lot on Tamsin's terms, and Halloran, and every prisoner the Light had held since
+the Mart. All of them were on their way to the Rest. It was about 2115.
+
+Fourteen went quiet again. A night bird started up somewhere past the wall. Over on her
+pad Mira was walking slowly round the Valk with a hand lamp, doing her checks. A crack of
+light showed under the door where Ferro and Corvane had gone in. Up on the wall the first
+watch had turned back to the dark fields. By the gatehouse door Brenner sat on his crate
+with the caster's handset in his lap.
+
+The Lamps were tomorrow.
+
+---
+
+Tamsin keyed the bead, and his voice went out into every earpiece in Fourteen at once.
+
+"Alright, Light, showtime. Are you ready to win no matter what?"
+
+For half a second there was only the hiss of the channel. Then Kell came back, flat and
+calm, from somewhere inside the fort.
+
+"You heard him. Sound off."
+
+From the east corner, loud enough that Tamsin heard it twice, once in his ear and once
+across the yard:
+
+"*THRONE*, boss, I've been ready since *breakfast!*"
+
+"Ready, boss," said Isk, low, from the silo top. "Fields are empty. For now."
+
+"Ready, boss," said Hollis. "String's on the gate. I checked the knots. Twice."
+
+"Ready," said Varga. "Mercy's been ready all day. Waiting on the rest of you."
+
+"Ready, brother," said Dace. "Shield's by the door."
+
+"I am ready, boss," said Corvane.
+
+"Lovely. Yes. Ready," said Nessa. A pause. "Ask me again when they land."
+
+"Ready, sir," said Sorel.
+
+"*READY, SIR!*" said Tey, much too loud. Then, smaller: "...Sorry. Ready."
+
+"R-ready, Interrogator!" said V. "Ready."
+
+"Ready, boss," said Ollin. "Every kit's full." A pause. "And I've not looked at it funny
+once."
+
+A short burst of binary hissed under Ferro's vox-grille before the words came.
+
+"Affirmative, Interrogator. Readiness confirmed. The flesh is tired. It will be there."
+
+Across the yard Mira did not stop her walk round the Valk. Tamsin saw her lamp bob as she
+touched her ear.
+
+"Bird's checked and fuelled. Ready when you call, boss."
+
+By the gatehouse door, Brenner already had the caster's handset up.
+
+"Ready, boss. Relaying to the canyon. Every word."
+
+He murmured into the handset. A few seconds passed. Then he gave Tamsin their answers one
+by one, in his steady relay voice.
+
+"Teo says, '*Ready, boss. She's warm, she's hidden, and she's itching.*'" A pause. "Sallow
+says, '*Ready. Bring them back in one piece, all of them. I mean it.*'" Another pause,
+with something close to a smile in it. "And Tavi says to tell Hollis to save him a bang."
+
+Out at the Row, past the reach of any caster, Dag and Pim were in the oven halls with
+Hemmet's bakers, and they did not hear it.
+
+The channel went quiet. The night bird was still calling out past the wall. Kell came back
+on, low.
+
+"That's the Light, brother. All of it."
+
+---
+
+Then they settled into the routine.
+
+The watches held the walls in the Sixth's cloaks, two hours a turn by Kell's rota on the
+gatehouse door, and the caster went up the stair with each new watch. Those off watch
+slept where they could, with their kit beside them. Corvane, straight off the Valk, lay
+down for a few hours before his turn after midnight. Down by the south wall the culvert
+sat dark and plugged, and nobody went near it.
+
+Away at Hearthgate the Row's ovens were burning, and two loaves in every three were baking
+with the Magos's cure in them.
+
+Fourteen kept its watch, and the fields lay black and empty under the stars all the way to
+the ridge.
+
 # Appendix: Session notes
 
 ### Session 8 (Season Two, mission 1: Ustrennos)
