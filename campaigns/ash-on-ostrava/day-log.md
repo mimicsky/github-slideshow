@@ -18,3 +18,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 
 - ~0258 The Tender sighted over the north ridge; 'Appointment' on the bead; the garden's set: 'Tender to Silo. Thorn.'
 - ~0322 'Success': the Tender fight, beat 1 (crew surprised): the master and his bodyguard dead, four Down, the turret destroyed (Ferro). Special teams never surrender (new rule): the reavers fight on. Teo coming in.
+- ~0323-0325 Beats 2-4: Tamsin's charge up the ramp (Action Surge; Shameholder); Hollis, Tey, Corvane and Dace under orders; Sorel and Ferro kill the drive; the Tender grounded (1/5 hull). Fight over: 10 dead, 3 prisoners (the pilot, the notched hellgun, the truncheon man). Teo still coming in.
