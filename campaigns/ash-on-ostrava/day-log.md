@@ -17,4 +17,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 55
 
 - ~0258 The Tender sighted over the north ridge; 'Appointment' on the bead; the garden's set: 'Tender to Silo. Thorn.'
-- ~0322 'Success': the Tender fight, beat 1 (crew surprised): the master and his bodyguard dead, four Down, the turret destroyed (Ferro); the crew surrender (break d20 10). Teo coming in.
+- ~0322 'Success': the Tender fight, beat 1 (crew surprised): the master and his bodyguard dead, four Down, the turret destroyed (Ferro). Special teams never surrender (new rule): the reavers fight on. Teo coming in.
