@@ -84,6 +84,10 @@ C14). A worn field generator. **Light hits** (anything carapace would shrug) are
 **3 a beat** (a 4th gets through and the field is down for the rest of that beat, back on the next); **heavy hits: a d6 5-6 and the field takes it.** Full
 rule: codex Part 8, Gear rules, Refractor field.
 
+**Salvaged refractor field ('flickers')** (a found item; the DM's ruling, Ash on Ostrava day 55): works as a refractor field,
+but **each time it would stop a hit, roll a d6: on a 1 it flickers out and the hit gets through.** **A tech-adept can tune
+the flicker out** (a bench job: a day, and a power cell; the crafter's roll, codex Part 8) and it becomes a plain refractor field.
+
 ## Conversion field
 
 **Conversion field** (rare; **intact 60 TV**, **damaged 35 TV**; Mechanicus, Free Traders; entry written day 47, audit
