@@ -441,6 +441,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Shock-coil kit](kit.md#shock-coil-kit)
 - [Psy-ward amulet](kit.md#psy-ward-amulet) (epic)
 - [Jump pack, Kasrkin pattern](kit.md#jump-pack-kasrkin-pattern)
+- [Grav-chute](kit.md#grav-chute) (day 55)
 - [Lift pack (heretek grav-chute)](kit.md#lift-pack-heretek-grav-chute) (unique, built)
 - [Gun-skull (armed servo-skull)](kit.md#gun-skull-armed-servo-skull)
 - [Scanners](kit.md#scanners): [hand scanner](kit.md#hand-scanner-ordo-pattern), [bio-scanner](kit.md#bio-scanner), [psy-occulus](kit.md#psy-occulus-warp-detector)

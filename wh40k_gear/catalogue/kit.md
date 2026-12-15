@@ -498,6 +498,17 @@ carry one.
 
 **Abilities:** [Dive](abilities.md#dive).
 
+## Grav-chute
+
+**Grav-chute** (uncommon, 6 TV; Munitorum, black market, Free Traders; entry written Ash on Ostrava day 55, the DM's draft: it
+was only in the pools). A **suspensor harness for dropping, not flying**: a backpack frame with suspensor plates that
+fight the fall. **A safe drop from any height** (a Valkyrie's ramp, a hive spire, orbit-to-ground from a lander):
+no falling damage, a controlled descent of a few metres a second, and the wearer can drift ~1 m sideways for every
+3 m dropped to pick a landing. **It can't climb or hover**: down only. **Airborne** while dropping (codex Part 8,
+Gear rules: the wearer's shots -2, traitor elites -1; shots at him -3). **Charge:** about 10 drops a power cell;
+recharges ~1 hour on a charging station. **Built into:** the frame of every jump pack and lift pack (the lift pack
+build: a grav-chute + 1 machine-core + 1 servo-motor + 4 power cells, 2 days: below).
+
 ## Lift pack (heretek grav-chute)
 
 **Lift pack** (unique; built, not sold). A boarders' grav-chute rebuilt **to the
