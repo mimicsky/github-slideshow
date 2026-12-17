@@ -1,0 +1,18 @@
+{"skill": "94bc71aa.d38fdb42", "harness": "1.1", 
+  "name": "Rank Tracker",
+  "prompt": "A widget that lists my ranks in the games I'm playing right now, a game tracker: For Honor Dominion Silver 3, For Honor Duels Silver 4, Overwatch DPS Emerald 3. I don't play ranked in Dawn of War 4.",
+  "look": {
+    "level": 4,
+    "style": "Tier metal plates",
+    "idea": "Your current rank in every ranked mode",
+    "hero": "each mode's rank on a plate in its tier metal",
+    "archetype": "color-coded list",
+    "palette": "near-black ground, tier metal plates: bronze, silver, gold, platinum, emerald, diamond",
+    "type": "default, rank 20 bold in large, rows 15 over 13"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }]
+}

@@ -1,0 +1,59 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "Current ranked tier and division for For Honor Dominion, For Honor Duels and Overwatch DPS, with buttons to move each up or down a division",
+  "asked": "",
+  "theme": true,
+  "build": "pingpong",
+  "things": ["rank emblem", "division pips", "tier ladder", "leaderboard", "metal medal plates", "battle banner"],
+  "ideas": [
+    {
+      "name": "Tier metal plates",
+      "body": "one flat plate per mode, filled in its tier metal: bronze, silver, gold, emerald; on a near-black ground",
+      "holds": "plate color = tier, big text = tier and division, 5 pips under it = division progress (div 5 is 1 pip, div 1 is 5)",
+      "detail": "no game logos, no RP numbers, no leaderboard spot",
+      "own": true,
+      "ground": "#14161B #2A2E37 #B9C0CC #3FBF8A #C98A4B, dark twin #0E0F13",
+      "type": "default",
+      "rows": "mode name small over tier word large, pips, then minus and plus",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Ladder rungs",
+      "body": "a vertical ladder per mode, rungs banded by tier color, current rung marked with a bright bar",
+      "holds": "rung height = position on the full ladder, label beside the marked rung = tier and division",
+      "detail": "only the 3 nearest tiers shown in small and medium",
+      "own": true,
+      "ground": "#101318 #1F2530 #8C96A8 #3FBF8A, dark twin #0B0D11",
+      "type": "default",
+      "rows": "mode label at the foot of each ladder",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Hanging banners",
+      "body": "three pennants hanging from a top rail, each in its tier color with a notch per division won",
+      "holds": "banner color = tier, notches = division, word on the banner = rank",
+      "detail": "no crests or heraldry",
+      "own": false,
+      "ground": "#1A1512 #3A2E25 #D9C7A8 #3FBF8A, dark twin #120E0C",
+      "type": "default",
+      "rows": "banner per mode, buttons under the rail",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain rank sheet",
+      "body": "white card, ink text, gray mode labels, one accent for the division pips",
+      "holds": "rank word leads each row, pips at the right",
+      "detail": "no tier colors except the accent",
+      "own": false,
+      "ground": "#FFFFFF #1C1C1E #8E8E93 #2F6FED, dark twin #1C1C1E",
+      "type": "default",
+      "rows": "mode label, rank, pips, minus and plus",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
