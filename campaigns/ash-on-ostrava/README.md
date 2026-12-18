@@ -16,7 +16,7 @@ Campaign branch: **`claude/ash-ostrava-campaign-closeout-ma000x`**; cleanup bran
 **⚠️ NO EXCEPTIONS (the player, day 53: 'every time you context reset you mess up more and more'):** do this even when the resume note says 'continue without asking' or 'pick up where you left off'. **The summary is not the rules:** it carries the story, not the kit rows, the fight card or the bestiary. Day 53's night ran without it and slipped on all three (allies' guns from memory, Vigil's string, a missed break check, enemy guns invented instead of rolled).
 
 Read these in order. Then open the first reply with one line ticking them off, e.g.
-`Checklist: README ✓ sheet ✓ DM notes ✓ codex Always ✓ voices ✓ last scene ✓`.
+`Checklist: README ✓ sheet ✓ DM notes ✓ slip log ✓ codex Always ✓ voices ✓ last scene ✓`.
 Don't say what's in the DM notes.
 
 1. **This README**, all of it.
@@ -114,6 +114,7 @@ Then roll.
   factions to keep fighting:** no easy folding; when they don't surrender they fall back to better ground and counterattack.
 - **Save:** `dm-notes.md` (the beat's line with every roll, then "After beat N"), the sheet ("Where we stopped",
   Full kit counts, reps) and the day log (day-log.md), then commit and push.
+- **ROLL CALL (the player, day 55):** every Light member present gets a line in the beat's math, **even 'holds', 'no shot' or 'moves'**. Nobody vanishes from a beat.
 - **Reply:** the math lines (full ally tags, enemy role tags, every bonus by name, each roll narrated in a few words),
   then "(saved)", then the scene (second person, detailed, no game terms, nothing done or felt for Tamsin), then the
   **still-up board**. Stop at the first decision point. **A new enemy role, rule or term the player hasn't met:** one line
@@ -164,6 +165,9 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 | The player asks for the full 5e rules (initiative, HP, spells) | [`../../codex-5e-reference.md`](../../codex-5e-reference.md): Parts 1-5 and the Quick Reference Card; codex Parts 6-8 override it |
 
 ## Every reply (the things that keep slipping)
+
+- **THE 'CHECKED:' LINE (the player, day 55):** on every reply with a roll, a ruling, a new person or a piece of kit, one short out-of-character line saying what was looked up first, e.g. `Checked: fight card §0, roles.md (bodyguard), Dag's kit row.` It goes before "(saved)". If a file you'd expect isn't on it, it wasn't read: go read it.
+- **THE SLIP LOG** (`dm-notes.md`, above the Live now entry): read at every reset and before every fight; add a line for every new catch.
 
 - **Ollin keeps the kit full (the player, day 50): between missions, back aboard, every pack is recharged, every magazine and shell belt topped up and every gun cleaned: that's the quartermaster's job, done without being asked.** Kit goes out FULL at the start of each mission unless stores have run out (then say what's short).
 - **⚠️ THE BIG ONE (the player, day 49: 'it's a big thing for me'): NOBODY IN THE WORLD TALKS LIKE A GAME.** No NPC or ally line, no narration of what a character thinks or says, ever mentions **crits, d20s, dice, rolls, rolling, numbers like 4.0 or 'Grazed', 'Badly hurt' as game states, wear, beats, bonuses or any other mechanic.** (Day 49 slips: Hollis's 'Emperor rolls the dice', Brenner's 'he crit Tey'.) In-world they say 'a round went through his plate', 'he's hurt bad', 'lucky shot'. **And everyone only says what they could plausibly know:** what they saw, heard, were told or would reasonably work out; never the DM's notes, hidden facts, other rooms they weren't in, or the player's own words they didn't hear. The math lines stay OUTSIDE the speech, in the DM's own voice.
