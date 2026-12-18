@@ -90,6 +90,7 @@ change any line and I play by the new version from then on.
 
 ### How the player likes to play
 
+- **Look it up before anything (set by the player, Ash on Ostrava day 55: 'the rules are there for a reason').** Before any reply, roll, ruling, scene or NPC line, even a stranger's hello, search the campaign's files and this codex for that topic and read what's written; take as long as it takes. Nothing written: say so, rule it once, write it down where the next search finds it. (Ash on Ostrava: the top of the campaign README, THE BIGGEST ONE.)
 - **Don't baby him (set by the player, Ash on Ostrava day 47).** When he stops to think, **wait.** Don't list tactical options, routes or plans he didn't ask for, and don't assess his odds for him. Answer exactly what he asks (a rule, a number, what his character can see or knows), then stop. He figures out the plan; his misjudgments are his own.
 Standing preferences, set during play. They apply to every campaign.
 
