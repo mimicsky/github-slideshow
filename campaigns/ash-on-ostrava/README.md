@@ -166,7 +166,7 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 
 ## Every reply (the things that keep slipping)
 
-- **THE 'CHECKED:' LINE (the player, day 55):** on every reply with a roll, a ruling, a new person or a piece of kit, one short out-of-character line saying what was looked up first, e.g. `Checked: fight card §0, roles.md (bodyguard), Dag's kit row.` It goes before "(saved)". If a file you'd expect isn't on it, it wasn't read: go read it.
+- **THE 'CHECKED:' LINE (the player, day 55):** on every reply with a roll, a ruling, a new person or a piece of kit, one short out-of-character line saying what was looked up first, e.g. `Checked: fight card §0, roles.md (bodyguard), Dag's kit row · Logged: none.` It goes before "(saved)". If a file you'd expect isn't on it, it wasn't read: go read it. **The `Logged:` part is required every time:** `Logged: none`, `Logged: slip → dm-calls.md` or `Logged: new call → dm-calls.md`. Writing it forces the question: did I just slip or make a call? If yes, the dm-calls.md line goes in before the reply ends. (A Stop hook in `.claude/` also flags new ruling/fix markers in dm-notes.md when dm-calls.md wasn't touched.)
 - **THE SLIP AND CALL LOG** (`dm-calls.md`): keyword-tagged so a topic search finds it; **add a line for every new catch and every new table call**, with the words you'd search next time.
 
 - **Ollin keeps the kit full (the player, day 50): between missions, back aboard, every pack is recharged, every magazine and shell belt topped up and every gun cleaned: that's the quartermaster's job, done without being asked.** Kit goes out FULL at the start of each mission unless stores have run out (then say what's short).

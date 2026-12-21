@@ -6,7 +6,7 @@ It is steps 6-9 of the campaign README's Fight checklist in short; steps 1-5 (wh
 ## 0. Before anything: size the force (the player, day 55)
 - **Mission type first, hidden in `dm-notes.md`; the COUNT from the codex table (Part 8, Enemy numbers and tactics, rule 1): whole-Light 19 / regular 15 / kill-team 7 / small 2, x the league: poor x4-5 (cultists, raiders, militia), middle x3-4 (traitor Guard, pirates, the half-and-half cults), rich x1.5-2 (traitor elites).** Vehicles by mission type (vehicles.md); **a complication for every big fight** (rule 4). Then `roll_enemy.py`. **Never a homemade count.**
 
-- **Before the first die: search `dm-calls.md` for the fight's topics (slips and calls).** **Every beat: ROLL CALL** (every Light member present gets a line, even 'holds'). **Every reply: a `Checked:` line** (what was looked up).
+- **Before the first die: search `dm-calls.md` for the fight's topics (slips and calls).** **Every beat: ROLL CALL** (every Light member present gets a line, even 'holds'). **Every reply: a `Checked: … · Logged: …` line** (what was looked up; any slip or new call logged to dm-calls.md).
 
 ## 1. The beat
 - One **main thing** + a **short move** (**5 m**, or to cover inside that; **+1 m per plus Handling**; day 48): a shot string, a throw (throwing knives: a string of 2; catalogue melee.md, Knife strings; day 47) or one launcher shot, a melee chain, or a patch, reload, vent, jam clear, item, lift-pack hop or sprint (codex, A beat).
