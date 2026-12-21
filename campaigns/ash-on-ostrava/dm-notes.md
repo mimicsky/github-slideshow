@@ -18,24 +18,9 @@
 - The player is a collector: put interesting things in the world; invented gear is fine if it fits. In the field, carry what's plausible.
 - The player's d20s run hot (about 14.5 average in sessions 4-5). The dice stand; shot chains were the player's own answer.
 
-## Slip log (the DM's own recurring mistakes; the player, day 55: read at every reset and before every fight)
+## Slip log: moved
 
-Add a line whenever the player catches a new one. Read the whole list before the first die of every fight.
-
-- **Force size:** set the mission type hidden first; the COUNT from codex Part 8, Enemy numbers and tactics (base x the league's column); a complication for every big fight. Never a homemade count (day 55, the *Hesk Tender*).
-- **Roll call:** every Light member present acts every beat and gets a line, even 'holds' (day 55: VARGA left out of beats 1-2).
-- **Who's present / where:** check the team list before anyone speaks or acts (day 55: Corvane was at Fourteen, not on the Valk).
-- **Kit from the row, never memory:** read the Full kit row before naming a weapon (day 55: Dag's is a lasgun, Pim's the hellgun; the Centurion is a magazine pistol, Corvane has the revolver).
-- **Abilities: read the entry's requirements first** (two-handed only, DEX 70+, cooldowns): state the rule in one line before the d20 (day 55: Wide Slash asked with one-handed Shameholder).
-- **Movement:** short move 5 m with a main thing; the chain's 5 m only between swings; a swing after a sprint needs Action Surge (day 55, the pilot out of reach).
-- **Surprise:** re-rule it when the situation changes (day 55: the deception landed, so surprised after all).
-- **Special teams never break or surrender** (rule, day 55).
-- **The Big Two in every line:** was the speaker there? (day 55: Joren wasn't at Fourteen for the 'pay attention' lesson; Ivra hinting at Aldwyn's word, day 54).
-- **Read the notes before quoting them:** (day 55: the widow's 'the pier' was the pier master, not Dray).
-- **Voices:** read the voice entry first: Ferro speaks Mechanicus cant (numbers, 'Affirmative', no '+++'), day 54-55.
-- **Don't invent details that make decisions for the player** (day 55: Bess saving her loaf; Vosk's kit 'given', day 54).
-- **Keep the clock honest:** a few lines of talk are seconds (day 54).
-- **Fixes are clean rewrites:** no in-world 'never mind' (day 54).
+**Moved to `dm-calls.md` (the player, day 55): slips and table calls, keyword-tagged so a topic search finds them.** Search it with every look-up.
 
 ## Live now: Gallowmere, day 55 (the Lamps; after the *Hesk Tender*)
 

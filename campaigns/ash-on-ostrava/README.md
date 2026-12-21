@@ -5,7 +5,7 @@ Campaign branch: **`claude/ash-ostrava-campaign-closeout-ma000x`**; cleanup bran
 
 ---
 
-**⚠️ THE BIGGEST ONE (the player, day 55): LOOK IT UP BEFORE YOU DO ANYTHING. ANYTHING.** Before any reply, any roll, any ruling, any scene, any NPC line, even a stranger saying hello: **search the files for that topic first** (the rule, the person, the item, the place, the last time it came up) and read what's there. **Time doesn't matter; it can take as long as it takes.** The rules are written down for a reason, and we keep hitting the same wall: *it was there, it just wasn't read* (day 55: the Tender's numbers sized by a homemade roll when the codex table was right there). **Where to look:** this README (the checklists), the campaign sheet (people, kit, owed), `dm-notes.md` (the live entry and the index), the codex (the map at its top), `fight-card.md`, `world.md` (people, voices, places), the bestiary (`roles.md`, the teams), the gear catalogue (each item's entry), `inventory.md`, and the books for anything from before. **Search, read, then act.** If nothing is written, say so and rule it once, and write the ruling down where the next search will find it.
+**⚠️ THE BIGGEST ONE (the player, day 55): LOOK IT UP BEFORE YOU DO ANYTHING. ANYTHING.** Before any reply, any roll, any ruling, any scene, any NPC line, even a stranger saying hello: **search the files for that topic first** (the rule, the person, the item, the place, the last time it came up) and read what's there. **Time doesn't matter; it can take as long as it takes.** The rules are written down for a reason, and we keep hitting the same wall: *it was there, it just wasn't read* (day 55: the Tender's numbers sized by a homemade roll when the codex table was right there). **How: `grep -rn -i "TOPIC" campaigns/ash-on-ostrava DND_CODEX.md wh40k_gear`** (it also hits `dm-calls.md`, the keyword-tagged slips and table calls). **Where to look:** this README (the checklists), **`dm-calls.md` (slips and calls),** the campaign sheet (people, kit, owed), `dm-notes.md` (the live entry and the index), the codex (the map at its top), `fight-card.md`, `world.md` (people, voices, places), the bestiary (`roles.md`, the teams), the gear catalogue (each item's entry), `inventory.md`, and the books for anything from before. **Search, read, then act.** If nothing is written, say so and rule it once, and write the ruling down where the next search will find it.
 
 **⚠️ THE BIG ONE (the player, day 49: 'it's a big thing for me'): NOBODY IN THE WORLD TALKS LIKE A GAME.** No NPC or ally line, no narration of what a character thinks or says, ever mentions **crits, d20s, dice, rolls, rolling, numbers like 4.0 or 'Grazed', 'Badly hurt' as game states, wear, beats, bonuses or any other mechanic.** (Day 49 slips: Hollis's 'Emperor rolls the dice', Brenner's 'he crit Tey'.) In-world they say 'a round went through his plate', 'he's hurt bad', 'lucky shot'. **And everyone only says what they could plausibly know:** what they saw, heard, were told or would reasonably work out; never the DM's notes, hidden facts, other rooms they weren't in, or the player's own words they didn't hear. The math lines stay OUTSIDE the speech, in the DM's own voice.
 
@@ -16,7 +16,7 @@ Campaign branch: **`claude/ash-ostrava-campaign-closeout-ma000x`**; cleanup bran
 **⚠️ NO EXCEPTIONS (the player, day 53: 'every time you context reset you mess up more and more'):** do this even when the resume note says 'continue without asking' or 'pick up where you left off'. **The summary is not the rules:** it carries the story, not the kit rows, the fight card or the bestiary. Day 53's night ran without it and slipped on all three (allies' guns from memory, Vigil's string, a missed break check, enemy guns invented instead of rolled).
 
 Read these in order. Then open the first reply with one line ticking them off, e.g.
-`Checklist: README ✓ sheet ✓ DM notes ✓ slip log ✓ codex Always ✓ voices ✓ last scene ✓`.
+`Checklist: README ✓ sheet ✓ DM notes ✓ calls log ✓ codex Always ✓ voices ✓ last scene ✓`.
 Don't say what's in the DM notes.
 
 1. **This README**, all of it.
@@ -167,7 +167,7 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 ## Every reply (the things that keep slipping)
 
 - **THE 'CHECKED:' LINE (the player, day 55):** on every reply with a roll, a ruling, a new person or a piece of kit, one short out-of-character line saying what was looked up first, e.g. `Checked: fight card §0, roles.md (bodyguard), Dag's kit row.` It goes before "(saved)". If a file you'd expect isn't on it, it wasn't read: go read it.
-- **THE SLIP LOG** (`dm-notes.md`, above the Live now entry): read at every reset and before every fight; add a line for every new catch.
+- **THE SLIP AND CALL LOG** (`dm-calls.md`): keyword-tagged so a topic search finds it; **add a line for every new catch and every new table call**, with the words you'd search next time.
 
 - **Ollin keeps the kit full (the player, day 50): between missions, back aboard, every pack is recharged, every magazine and shell belt topped up and every gun cleaned: that's the quartermaster's job, done without being asked.** Kit goes out FULL at the start of each mission unless stores have run out (then say what's short).
 - **⚠️ THE BIG ONE (the player, day 49: 'it's a big thing for me'): NOBODY IN THE WORLD TALKS LIKE A GAME.** No NPC or ally line, no narration of what a character thinks or says, ever mentions **crits, d20s, dice, rolls, rolling, numbers like 4.0 or 'Grazed', 'Badly hurt' as game states, wear, beats, bonuses or any other mechanic.** (Day 49 slips: Hollis's 'Emperor rolls the dice', Brenner's 'he crit Tey'.) In-world they say 'a round went through his plate', 'he's hurt bad', 'lucky shot'. **And everyone only says what they could plausibly know:** what they saw, heard, were told or would reasonably work out; never the DM's notes, hidden facts, other rooms they weren't in, or the player's own words they didn't hear. The math lines stay OUTSIDE the speech, in the DM's own voice.
@@ -257,6 +257,7 @@ Award XP (the sheet's XP table), check the book is up to date with every day pla
 | [`dm-notes.md`](dm-notes.md) | Hidden: how the campaign runs, live secrets, nemeses, pre-rolls (top part every resume; entries on demand) |
 | [`day-log.md`](day-log.md) | The day log: one bullet per timestamp; written up as chapters and cleared at day end |
 | [`schematics.md`](schematics.md) | The 18 schematics, one section each |
+| [`dm-calls.md`](dm-calls.md) | Slips and table calls, keyword-tagged: a topic search finds them (day 55) |
 | [`fight-card.md`](fight-card.md) | The fight rules on one screen, every line anchored to the codex, roles.md or the sheet; derived: the sources win |
 | [`archive.md`](archive.md) | Closed history; never read on resume |
 | [`book-season-2.md`](book-season-2.md) | Season Two as a novel (the only story file) |
