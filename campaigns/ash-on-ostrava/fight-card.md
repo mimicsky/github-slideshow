@@ -3,7 +3,7 @@
 The fight rules on one screen (12 sections), copied short from `DND_CODEX.md` Parts 6 and 8, `wh40k_gear/bestiary/roles.md` and the campaign sheet (`ash-on-ostrava-campaign-sheet.md`); every line ends with where the full text lives.
 **The codex, roles.md and the sheet win.** When this card and they disagree, they are right: change them first, then this card. Nothing goes on this card that is not already written there, and no rulings' history: that stays in the codex.
 It is steps 6-9 of the campaign README's Fight checklist in short; steps 1-5 (where we are, the enemy, each person's kit and traits, each weapon's own entry) still get read first.
-## 0. Before anything: size the force (the player, day 55)
+## 0. Before anything: size the force (run the `fight-setup` skill: it does this with a script) (the player, day 55)
 - **Mission type first, hidden in `dm-notes.md`; the COUNT from the codex table (Part 8, Enemy numbers and tactics, rule 1): whole-Light 19 / regular 15 / kill-team 7 / small 2, x the league: poor x4-5 (cultists, raiders, militia), middle x3-4 (traitor Guard, pirates, the half-and-half cults), rich x1.5-2 (traitor elites).** Vehicles by mission type (vehicles.md); **a complication for every big fight** (rule 4). Then `roll_enemy.py`. **Never a homemade count.**
 
 - **Before the first die: search `dm-calls.md` for the fight's topics (slips and calls).** **Every beat: ROLL CALL** (every Light member present gets a line, even 'holds'). **Every reply: a `Checked: … · Logged: …` line** (what was looked up; any slip or new call logged to dm-calls.md).

@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Size an enemy force by the book (codex Part 8, Enemy numbers and tactics, rules 1 and 4;
+bestiary vehicles.md; bestiary bosses.md, The boss meter). Prints every die it rolls.
+
+Usage: python3 size_force.py MISSION LEAGUE [BOSS_METER_%]
+  MISSION: whole | regular | kill | small
+  LEAGUE:  cultist | raider | commoner | pirate | traitor | halfcult | traitor_elite
+           (halfcult = the half-and-half soldier-cults: Moebian 6th, Volscani, Blood Pact...)
+  BOSS_METER_%: the meter's current value from dm-notes.md (omit to skip the boss roll)
+"""
+import random, sys
+
+BASE = {"whole": 19, "regular": 15, "kill": 7, "small": 2}
+NAME = {"whole": "Whole-Light fight", "regular": "Regular battle",
+        "kill": "Kill-team mission", "small": "Stealth or small mission"}
+COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor",
+          "pirate": "middle", "traitor": "middle", "halfcult": "middle",
+          "traitor_elite": "rich"}
+VEHICLE_KIND = {
+    "poor": "technicals/buggies/scrap walkers; APC = armoured hauler; tank = scrap crawler",
+    "middle": "Sentinels, Tauroxes, Chimeras, the odd Leman Russ",
+    "rich": "Taurox Primes, Chimeras, Leman Russ; in a whole-Light fight, air (a gunship)",
+}
+COMPLICATION = {1: "reinforcements (a d6 each beat)", 2: "a second force arriving",
+                3: "a flank", 4: "a fallback plan already in place"}
+
+def d(n): return random.randint(1, n)
+
+if len(sys.argv) < 3 or sys.argv[1] not in BASE or sys.argv[2] not in COLUMN:
+    sys.exit(__doc__)
+mission, league = sys.argv[1], sys.argv[2]
+col, base = COLUMN[league], BASE[mission]
+
+r = d(2)
+if col == "poor":   mult = r + 3
+elif col == "middle": mult = r + 2
+else:               mult = 1.5 if r == 1 else 2
+count = int(base * mult)
+print(f"MISSION TYPE: {NAME[mission]} (base {base}) | LEAGUE: {league} ({col} column)")
+print(f"COUNT: d2 {r} -> x{mult} -> {base} x {mult} = {count}")
+if league == "halfcult":
+    te = count // 2
+    print(f"  half-and-half: roll_enemy.py traitor_elite {te} ...  +  roll_enemy.py cultist {count - te} ...  (all play as cultists)")
+else:
+    print(f"  then: python3 wh40k_gear/roll_enemy.py {league} {count} WEALTH [GOD] [team=NAME]")
+print("  named people placed by hand and an APC's squad count INSIDE this number.")
+
+v = d(6)
+if mission == "small":   veh = "none, unless the story puts one there"
+elif mission == "kill":  veh = "one light" if v == 6 else "none"
+elif mission == "regular": veh = {6: "an APC"}.get(v, "one light" if v >= 4 else "none")
+else: veh = "one light" if v <= 2 else ("an APC and one light" if v <= 4 else "an APC and a TANK")
+print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND[col]}]" if not veh.startswith("none") else ""))
+
+if mission in ("regular", "whole"):
+    c = d(4)
+    print(f"COMPLICATION (required, big fight): d4 {c} -> {COMPLICATION[c]}  (a story reason beats the die)")
+elif mission == "kill":
+    c = d(4)
+    print(f"COMPLICATION (DM's call for a kill-team job; if used): d4 {c} -> {COMPLICATION[c]}")
+else:
+    print("COMPLICATION: none needed (small job)")
+
+if len(sys.argv) > 3:
+    meter = float(sys.argv[3])
+    b = d(100)
+    print(f"BOSS METER (hidden): d100 {b} vs {meter:g}% -> " +
+          ("BOSS SPAWNS (pick from bosses.md for this league; meter back to 1%)" if b <= meter else "no boss"))
+else:
+    print("BOSS METER: not rolled (pass the meter %)")

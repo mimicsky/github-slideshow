@@ -34,6 +34,8 @@ Then pick up exactly where we stopped.
 
 ## Fight checklist: START HERE
 
+**RUN THE `fight-setup` SKILL FIRST (the player, day 55):** it is steps 1-5 below in one pass, plus the story questions (what has to happen, who is named, what must be on a body, who knows Tamsin), the force sized by its script (`.claude/skills/fight-setup/scripts/size_force.py`: mission type x league, vehicles, complication, boss meter), and the hidden setup block in `dm-notes.md`. If the skill isn't listed, read `.claude/skills/fight-setup/SKILL.md` and follow it. Then steps 6-10 here, beat by beat.
+
 **Just cleared context? Resuming mid-fight? Reading this from a new entry? A fight starting?**
 Start at step 1 and go through every step, in order, before rolling a single die. Don't skip a
 step because it "probably doesn't apply": open it and check. (Set by the player day 34, after
@@ -135,7 +137,7 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 
 | When this comes up | Open |
 | --- | --- |
-| A fight starts or is on | **The Fight checklist above, every step** (it lists every file and section), with [`fight-card.md`](fight-card.md) open |
+| A fight starts or is on | **The `fight-setup` skill first** (`.claude/skills/fight-setup/SKILL.md`), then **the Fight checklist above, every step** (it lists every file and section), with [`fight-card.md`](fight-card.md) open |
 | A fight beat: to hit, strings, the exchange, armour, heat, gun condition, roles | [`fight-card.md`](fight-card.md) first (one screen, every line anchored); then the codex section the line names when it's unclear |
 | A match, a bout or a knife bout on the mat | Codex Part 6, Matches, bouts and knife bouts |
 | Someone is hit, goes Down or gets healed | Codex Part 6: Shots and hits, Breaking and Down; Part 8: Armour, the refractor field (Gear rules); `roles.md`: Medic (the patch roll); the catalogue's `drugs.md` (stimm, SCIHU) |
