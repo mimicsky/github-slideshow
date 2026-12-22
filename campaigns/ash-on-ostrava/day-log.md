@@ -38,3 +38,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1536 Okonjo given the signs to look for (thorns, wrapped sores, the sweet smell, cloudy jars) and told everyone should eat the bread.
 - ~1600 The Lower Quay, ~100 m from the Lamps pier; Agna's cart unloads.
 - ~1603 The Lamps pier: Tamsin, Nessa and Tey walk straight up to the pier master.
+- ~1604 Nessa leans on the pier master with the widow's keys; it goes wrong and he gets his whistle to his lips.
