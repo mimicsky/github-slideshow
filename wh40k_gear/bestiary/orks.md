@@ -29,6 +29,46 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Looks:** green hide like old leather, tusks, red eyes, a jaw like a bucket. Iron plates, checks, glyphs, trophies wired on.
   They laugh when they're hit.
 
+## How they got here
+
+(The player, day 55: orks can be on a world every way there is, and **unlike the bugs, you might not know.** The numbers are the DM's.) The sector roll picks with a d6; the story beats the die.
+
+| d6 | How | What's there | What people know |
+| --- | --- | --- | --- |
+| **1-2** | **Wild** | **Caveman orks.** An old war was fought here, or a ship left some behind, and the spores grew. Years later they walk out of the woods: a tribe in the caves, no ships, no Meks | **Nobody knows** (hidden: the DM notes). Missing herders, a farm pulled apart, drums at night |
+| **3-5** | **Invasion** | A Waaagh! come down from orbit, with a clan, vehicles and Roks | **Everyone.** It's in the briefing |
+| **6** | **Ork home** | They live here and have for a long time. Scrap towns, slaves, a boss, and a landed Rok in the middle of it | **Everyone.** It's on the charts, and ships go round it |
+
+- **Wild orks:** `../roll_enemy.py ork COUNT wild`. The same orks (60 HP, STR 35-55) with **spears, cleavers and hides,** a Slugga here and there, squigs and a Weirdboy. No clan, no Mek, no vehicles: light = two Squig riders, APC = four, tank = **a Squiggoth** (bosses.md).
+  They're not a special team: the ordinary ork rules on breaking.
+- **A wild tribe is smaller: x3, not x4-5** (small 6, kill-team 21, regular 45, whole-Light 57), one in four still a gretchin (`size_force.py MISSION wildork`).
+- **They know the ground, so they ambush. They start hidden,** and the Light lose their first beat if nobody spots them (Perception vs 13; drums, smoke and the smell all give them away). **But an ork can't help bellowing first: it's sprung at ~40 m, never closer.**
+- **The clue is an old war.** Someone who looks in a world's records for one finds it. No roll, they only have to look.
+- **Left alone, they grow:** first a farm, then a village, then a boss gets the tribes together and it isn't a secret any more.
+- **Burn the dead.** After any ork fight, bodies left lying seed the ground, and in a few years there are wild orks. Fire settles it.
+- **An ally on the card who's here for the orks means people know,** so it isn't the wild kind.
+
+**The test (NOT CANON, day 55; the ork test's seven of the Light, 400 fights a line, the DM's script):**
+
+| Wild orks | The Light wins | Of our 7 put Down |
+| --- | --- | --- |
+| 28, seen coming, 40 m | 100% | 0.1 |
+| **21, they ambush at 40 m** | **92%** | **2.3** |
+| 24, they ambush at 40 m | 80% | 3.2 |
+| 28, they ambush at 40 m | 46% | 5.4 |
+| 28, they ambush at 20 m | 1% | 7.0 |
+
+The first draft was the last line: hidden, full size and any distance. That's why they're x3 and why they bellow first. Roks, squig riders and the Squiggoth weren't in it.
+
+### Roks
+
+**An asteroid, hollowed out, with engines and guns bolted on. Some are kilometres across.** It can't cross the warp by itself; something bigger brings it. **They crash it on purpose,** and where it lands it's a fort.
+
+- **One comes down near you:** a light in the sky that gets bigger. **d6 + 2 beats of warning,** then a d6 for how close: **1-2 near (~300 m):** DEX vs 13, or knocked flat, 2d6 + 5 and a beat lost. **3-6 far (~1 km):** the ground jumps, and everyone is -2 for a beat.
+- **Then it opens, d6 minutes later.** The first wave is a kill-team fight's worth, with a regular battle's worth behind it. Its own guns and walls are nothing to fight from outside: **get in and set charges, or be gone before the door drops.**
+- **One goes for a ship** (their favourite trick): the auspex sees it **d6 x 10 minutes** out. The pilot rolls **d20 + his DEX against 13** to get clear. **Missed by 1-4: clipped and hooked,** and a kill-team fight's worth of orks comes aboard. **Missed by 5 or more: rammed.** The hull's open and there are **d6 x 5 minutes** to get everyone off.
+  A warship can take the hit. **A docked ship with nobody at the helm can't dodge.**
+
 ## Pockets
 
 (The player asked for them, day 55; the table is the DM's.) **One d12 an ork, after his gear, as anyone's random item** (the codex, Random item): **the die gives the type, the DM picks the thing.** The examples are only examples.

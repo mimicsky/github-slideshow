@@ -5,7 +5,8 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
   TYPE:  cultist, raider, pirate, traitor (renegade Guard), traitor_elite
          (traitor storm troopers, renegade Inquisition teams), commoner (a militia of
          ordinary people; Poor, Steady, or Good in rich places), ork (day 55; bestiary orks.md: poor column, big and
-         strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks),
+         strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks; add wild for
+         the caveman kind: spears, hides, no tech),
          tyranid (day 55; bestiary tyranids.md; tyranids.py: broods of bugs, no wealth, kit or loot)
          tau (day 55; bestiary tau.md; tau.py: teams of 5, issue kit, no wealth; add kroot or farsight)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
@@ -128,6 +129,24 @@ given = [a.lower() for a in sys.argv[3:] if a.lower() in LEVELS]
 level = given[0] if given else ("good" if kind.startswith("traitor") else "steady")
 if kind.startswith("traitor") and LEVELS.index(level) < 2: level = "good"  # traitors are Good and up
 if kind == "commoner" and LEVELS.index(level) > 2: level = "good"  # commoners are never past Good
+wild = kind == "ork" and "wild" in [a.lower() for a in rest]  # wild orks (the player, day 55: 'caveman style'; orks.md, How they got here)
+if wild:
+    rest, level = [a for a in rest if a.lower() != "wild"], "poor"
+    O = E["ork"]
+    keep = lambda rows, *names: [r for r in rows if any(x in r[0] for x in names)]
+    hide = "Flak 'Ide, layers of it (reinforced flak), bone and tusks sewn on"
+    E["ork"] = dict(O, weapon=[["Ork throwing spear 'Stikka'", "C"], ["Ork hand cannon 'Slugga'", "U"]], sidearm=[["Ork throwing spear 'Stikka'", "C"]],
+                    melee=keep(O["melee"], "'Stabba'", "Lil Choppa", "cleaver 'Choppa'", "Slasha", "Head-smasha", "Big Choppa", "Smasha'", "Grabba Stikk", "Uge Choppa"),
+                    armour=keep(O["armour"], "Rags", "Studded", "Flak 'Ide"), extra=keep(O["extra"], "Nothing", "teef", "beer", "Squig on", "Angry squig"),
+                    found=[["Lucky skull (an ork takes one headshot on it, then it splits)", "U"], ["Frag grenade, ork 'Stikkbomb' (older than he is)", "U"]],
+                    class_armour={"Nob": hide, "Banner Nob": hide, "Skarboy": hide, "Big Skarboy": hide, "Runtherd": hide, "Beast Snagga": hide, "Weirdboy": O["class_armour"]["Weirdboy"]},
+                    specialists={"leader": [["Nob: ork two-handed axe 'Big Choppa' + ork throwing spear 'Stikka'", "C"]],
+                                 "brute": [["Skarboy: ork great axe 'Uge Choppa'", "C"], ["Big Skarboy: ork two-handed hammer 'Smasha'", "C"]],
+                                 "icon bearer": [["Banner Nob: Waaagh! banner on a pole (skulls and feathers) + ork cleaver 'Choppa'", "C"]],
+                                 "psyker": [["Weirdboy: copper staff hung with bells", "C"]],
+                                 "beast handler": [["Runtherd with 4 squig hounds + ork two-handed claw-pole 'Grabba Stikk'", "C"]],
+                                 "beast snagga": [["Beast Snagga Boy: ork throwing spear 'Stikka' (a harpoon on a chain) + ork cleaver 'Choppa'", "C"]]})
+    print("WILD ORKS: no clan, no Mek, no bombs worth the name, no vehicles; always poor (orks.md, How they got here)")
 god_given = bool(rest)
 god = (rest[0].lower() if rest else random.choice(["khorne", "nurgle", "slaanesh", "tzeentch", "undivided"]))
 STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirate": ((15, 35), (20, 35)),
@@ -163,7 +182,7 @@ if forced_team:  # the story says who they are (day 47)
     team = next((f for f in named if f["type"] == kind), named[0] if named else None)  # this league's team first (day 55)
     if team is None: sys.exit(f"no team matching {forced_team[0]!r} in factions.py")
     if team.get("god"): god = team["god"]
-elif team_roll >= 31 and any(f["type"] == kind for f in F):  # commoners have no named teams
+elif team_roll >= 31 and not wild and any(f["type"] == kind for f in F):  # commoners have no named teams
     opts = [f for f in F if f["type"] == kind and (kind != "cultist" or not god_given or f.get("god") == god)] or [f for f in F if f["type"] == kind]
     team = random.choice(opts)
     if team.get("god"): god = team["god"]

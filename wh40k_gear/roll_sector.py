@@ -83,6 +83,13 @@ def ally(card, leagues):
     return who, league, f"here for d{len(leagues)} {r} {LABEL[league]}, d6 {x}"
 
 
+def ork_way(known):
+    """How the orks got here (the player, day 55; orks.md): wild orks are a secret, unless an ally is already here for them."""
+    x = d(6)
+    if x <= 2 and known: return f"d6 {x}, but an ally is here for them, so people know: an INVASION"
+    return f"d6 {x}: " + ("WILD, no clan: NOBODY KNOWS (roll_enemy.py ork N wild)" if x <= 2 else "an INVASION: everyone knows" if x <= 5 else "an ORK HOME: everyone knows, it's on the charts")
+
+
 def fresh(roll, taken, *a):
     """Roll until it's something new on the card; say what was rerolled. After 40 tries the repeat stands: they're here in strength."""
     again = []
@@ -119,4 +126,6 @@ for i, side in enumerate(sides):
     name, league, line = got[i]
     tail = f"[{LABEL[league]}]" if side == "enemy" else f"[here for the {LABEL[league]}]"
     print(f"{i + 1}. {side.upper():5} ({why[i]}): {name} {tail}  ({line})")
+    if side == "enemy" and league == "ork":
+        print("   HOW THEY GOT HERE: " + ork_way(any(got[k][1] == "ork" for k, x in enumerate(sides) if x == "ally")))
 print(f"TOTAL: {sides.count('enemy')} enemy forces, {sides.count('ally')} allies. Leagues in play: {', '.join(LABEL[x] for x in play)}")
