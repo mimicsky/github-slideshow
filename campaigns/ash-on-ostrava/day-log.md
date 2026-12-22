@@ -28,3 +28,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1322-1332 The bunk room and the briefing room: the Dray team picked (Tamsin, Nessa, Tey), as dockhands, quiet, from the widow's bonded store on the Lamps pier. Kell ordered to sleep.
 - ~1336-1341 Ferro in the Tender's drive room: doses for half the last third by ~1745; the cleansing rite tomorrow; his own line to Kesh.
 - ~1345 Tamsin at Ollin's cage; Teo back with the Valk.
+- ~1350 Tamsin into the quiet kit (mesh, dockhand's coat, cap, refractor, silenced pistol, kukri); the Centurion racked; Nessa has binders. Teo asks where to put them down.
