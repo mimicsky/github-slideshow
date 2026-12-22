@@ -34,8 +34,20 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 | **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight.** One of them has a rail rifle or an ion rifle. Two drones |
 | **Kroot Carnivores** | C | 50 | 0 | Kroot rifle (C) or Kroot carbine (U) | Through the cover, then blades. On a d6 of 4-6 one has a tanglebomb launcher |
 | **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, and two hounds run with them |
-| **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first |
+| **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first. **A d6 for each team, 5-6: proven** (below) |
 | **Vespid Stingwings** | R | 50 | 4 | Neutron blaster (C) | Insects in crystal armour. **Fly, ~40 m a beat,** shoot, and are gone again |
+
+**Gue'vesa can climb (the player, day 55: outperform, and they get a real shot at a place in the Empire).** T'au rank goes by merit, and theirs does too. The rank names follow the T'au's own:
+
+| Rank | Who | Kit |
+| --- | --- | --- |
+| **Gue'vesa'la** | New. Nobody trusts them yet | Lasgun or pulse carbine, AL 2 |
+| **Gue'vesa'ui** | Leads a team of his own kind | The same, and the say |
+| **Gue'vesa'vre** | **Proven.** Leads a proven team | **The whole team in Fire Warrior plates (AL 4) with pulse rifles; he has the markerlight** |
+
+- **The ceiling:** the Fire Caste is born, not joined. A human can earn the kit, the rank and a home, but never a suit. Some of them don't know that yet.
+- **No -2 in melee:** they're human. A proven team is the one with pulse rifles that can also fight up close.
+- **They want to be seen winning.** New ones take risks a Fire Warrior wouldn't. It's also the way to talk to one: what was he promised, and has he got it?
 
 **Drones:** every T'au team of 3 or more brings one (Pathfinders two), **on top of the count.**
 

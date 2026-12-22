@@ -99,6 +99,8 @@ def team(name, places):
     gun = pick(guns, lambda r: r[1])[0]
     n = places * per
     special = []
+    if name == "Gue'vesa" and random.randint(1, 6) >= 5:  # they've earned it (the player, day 55)
+        gun, al, leader, note = "Pulse rifle", 4, "Gue'vesa'vre, with a markerlight", "PROVEN: humans in Fire Warrior kit, with something to show"
     if name == "Pathfinder Team" and n >= 3:
         special = [random.choice(("Rail rifle", "Ion rifle"))]
     elif name == "Kroot Carnivores" and n >= 5:
