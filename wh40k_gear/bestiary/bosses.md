@@ -223,6 +223,15 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
   **Phase 2:** she laughs, and stops holding back: 6 swings. **Beat her fairly and the raid goes home,** and leaves who it took.
 - **A master Haemonculus.** Monster template with **110 HP, AL 4,** four arms too many, 15 HP back a beat. Every Down person within ~10 m counts twice for Pain. **Killing him doesn't take:** there's a finger of him in a jar somewhere, and he'll be back in a year, and he'll have been thinking about you. **The best returning villain there is.**
 
+### Genestealer Cults
+
+(DM's, day 55; [genestealers.md](genestealers.md).)
+
+- **The Patriarch.** Three metres of old, fat, clever Genestealer on a throne of drill parts. Monster template with **90 HP, armour class heavy carapace (AL 7),** five claws a beat (AP 11, 3d6 + 7; a raw 15+ goes through anything). **Ranged threat:** its stare (~40 m, WIS vs 15 or lose the beat). Comes with 6 Purestrains, and they take hits for it, one each a beat. **It's in charge:** while it's up, nobody of theirs feels anything.
+  **Phase 2:** it goes up the wall and into the dark, and every person on your side who's been kissed stops, and turns round. **Dead:** all of them scream, everywhere on the world, and lose two beats. The lamp's out.
+- **A Magus the whole city loves.** A psyker who runs the free kitchen. Human boss template with **90 HP, AL 3,** a force stave, and a crowd who'll stand in front (commoners, and they mean it). **Two of you a beat: WIS vs 15, or you lose it, listening.** **Phase 2:** the voice stops being kind. Anyone who fails shoots at whoever's nearest.
+- **A Primus with your battle plan.** Human boss template with **90 HP, AL 6,** a bonesword and a toxin claw. **2 orders a beat, as a commander,** and one step of your plan went wrong before you arrived. **Phase 2:** he drops the roof. Half the room's under it, his half too.
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no

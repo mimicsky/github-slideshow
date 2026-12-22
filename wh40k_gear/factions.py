@@ -74,6 +74,14 @@ F = [
  {"name":"The Szarekhan Dynasty","type":"necron","favoured":[]},
  {"name":"A Necron dynasty with no name in the records","type":"necron","favoured":[]},
  {"name":"A Destroyer cult (Necrons gone mad)","type":"necron","favoured":[]},
+ # The Genestealer Cults (day 55): these rows are only for the sector threat roll. Bestiary genestealers.md, Whose cult it is.
+ {"name":"The Cult of the Four-Armed Emperor (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"The Rusted Claw (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"The Twisted Helix (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"The Bladed Cog (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"The Hivecult (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"The Pauper Princes (Genestealer cult)","type":"genestealer","favoured":[]},
+ {"name":"A miners' union with no name yet (Genestealer cult)","type":"genestealer","favoured":[]},
  # The Dark Eldar (day 55): these rows are only for the sector threat roll. Bestiary drukhari.md, Whose raid it is.
  {"name":"Kabal of the Black Heart (Dark Eldar)","type":"drukhari","favoured":[]},
  {"name":"Kabal of the Poisoned Tongue (Dark Eldar)","type":"drukhari","favoured":[]},

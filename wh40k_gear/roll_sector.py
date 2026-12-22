@@ -11,7 +11,7 @@ WHAT KIND OF SECTOR (the player, day 55: 'just all cultists', 'an Imperium contr
   1-11 CONTESTED  the nine rolls as below
   12-15 IMPERIUM  the Imperium holds it: 7-9 allies (6 + a d3), 0-2 enemies, always 3 open slots, and what comes in is an enemy
   16-17 GAME      the Great Game: every enemy is a cult, one for each god first, at war with each other. 2 allies, 4 cults, 3 at 70/30
-  18-20 HELD      one enemy's ground: every enemy roll is the same league (cultists make it the Great Game; never Necrons or either Eldar). 2, 4, 3 at 70/30
+  18-20 HELD      one enemy's ground: every enemy roll is the same league (cultists make it the Great Game; never Necrons, either Eldar or a Genestealer cult). 2, 4, 3 at 70/30
 NINE ROLLS (contested): 1-3 are always ALLIES, 4-6 are always ENEMIES, 7-9 roll a d100 each: 1-70 an enemy, 71-100 an ally.
 On top of the nine, free: cultists and commoners (always there) and whoever the story already named (sectors.json "story").
 An ENEMY roll: a d100 on the sector's league weights, then the named team inside that league (factions.py). Cultists roll
@@ -23,7 +23,7 @@ SPACE MARINES are rare and they ANSWER things (the player, day 55): with orks (n
 An ALLY roll: which enemy on the card they're here for (an even roll across the leagues in play, the always-there ones
   included), then a d6 on that league's ally table. The enemies are settled first, so the allies have someone to be here for.
 OPEN SLOTS (the player, day 55): a d3 more, left undecided. The story fills them: orks come in, Space Marines arrive. They count for nothing until then.
-  A DOUBLE: a d6 when an enemy comes in, a 6 (4-6 where the Imperium holds) and two forces of it come at once. Never Necrons or either Eldar.
+  A DOUBLE: a d6 when an enemy comes in, a 6 (4-6 where the Imperium holds) and two forces of it come at once. Never Necrons, either Eldar or a Genestealer cult.
 Anything already on the card is rolled again. A new sector: add its key to sectors.json from its lore (leagues and gods add up to 100).
 Hidden: the card goes in the DM notes; the player learns it in play.
 """
@@ -46,7 +46,7 @@ for n in list(s["cults"]) + s["story"]:
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
          "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons", "eldar": "the Eldar",
-         "drukhari": "the Dark Eldar"}
+         "drukhari": "the Dark Eldar", "genestealer": "the Genestealer Cults"}
 ALLIES = {  # d6: (top number, who)
     "cultist": [(3, "an Ordo Hereticus cell (an Inquisitor's team)"), (5, "a Sisters of Battle mission"),
                 (6, "an Ecclesiarchy war-crusade (Frateris militia and a preacher)")],
@@ -55,6 +55,7 @@ ALLIES = {  # d6: (top number, who)
     "ork": [(5, "a Militarum front line"), (6, "a Space Marine strike force (rare, big)")],
     "tau": [(4, "a Militarum regiment holding the border"), (6, "an Ordo Xenos team or a Deathwatch kill-team")],
     "necron": [(2, "a Mechanicus explorator fleet (it wants what they have)"), (6, "an Ordo Xenos team or a Deathwatch kill-team")],
+    "genestealer": [(3, "an Ordo Xenos team or a Deathwatch kill-team, watching somebody"), (5, "an Arbites precinct that's noticed something"), (6, "a PDF garrison (and some of it is theirs)")],
     "drukhari": [(3, "a Militarum garrison that's already lost a town"), (5, "a Navy patrol hunting the raiders"), (6, "an Ordo Xenos team or a Deathwatch kill-team")],
     "eldar": [(4, "an Ordo Xenos team or a Deathwatch kill-team"), (5, "a Militarum regiment holding the border"), (6, "a Rogue Trader (who trades with them, and won't say so)")],
     "tyranid": [(3, "a Militarum army, dug in and losing"), (5, "an Ordo Xenos team or a Deathwatch kill-team"),
@@ -146,6 +147,12 @@ def drukhari_way(known):
     return f"d6 {x}: " + ("UNSEEN, a webway gate nobody's found, small raids at night: NOBODY KNOWS, people just go missing" + ("; the ally here for them suspects" if known else "") if x <= 4 else "RAIDING in the open, whole towns: everyone knows")
 
 
+def genestealer_way(known):
+    """How far a Genestealer cult has got (day 55; genestealers.md): it looks like good people until the night it rises."""
+    x = d(6)
+    return f"d6 {x}: " + ("UNSEEN, a young NEST, a few families in a cellar: NOBODY KNOWS" if x <= 2 else "UNSEEN, GROWN: a mine, a parish, half a garrison: NOBODY KNOWS, the locals say they're the best workers on the world" if x <= 5 else "RISING, in the streets, in one night: everyone knows, and the Tyranids are on their way") + ("; the ally here for them suspects" if known and x <= 5 else "")
+
+
 def fresh(roll, taken, *a):
     """Roll until it's something new on the card; say what was rerolled. After 40 tries the repeat stands: they're here in strength."""
     again = []
@@ -161,7 +168,7 @@ def fresh(roll, taken, *a):
 
 
 def how(name, league, known):
-    way = {"ork": ork_way, "necron": necron_way, "eldar": eldar_way, "drukhari": drukhari_way}.get(league)
+    way = {"ork": ork_way, "necron": necron_way, "eldar": eldar_way, "drukhari": drukhari_way, "genestealer": genestealer_way}.get(league)
     return ["   HOW THEY GOT HERE: " + way(known)] if way else []
 
 
@@ -175,7 +182,7 @@ def new_card():
     x = d(20)
     kind = KIND or s.get("kind") or next(k for k, (top, _) in KINDS.items() if x <= top)
     only = None
-    while kind == "held" and only in (None, "necron", "eldar", "drukhari"):
+    while kind == "held" and only in (None, "necron", "eldar", "drukhari", "genestealer"):
         only = table(s["leagues"])[1]
     if only == "cultist":
         kind = "game"
@@ -268,11 +275,11 @@ def arrive(path, want, double=False):
         if want:
             s["leagues"] = {want: 100}
         got = fresh(enemy, taken)
-        extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else ["     HOW THEY GOT HERE: they were here all along, and they've just WOKEN: the story says who has noticed"] if got[1] == "necron" else ["     HOW THEY GOT HERE: UNSEEN, they've just come through a webway gate: the story says who has noticed"] if got[1] in ("eldar", "drukhari") else []
+        extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else ["     HOW THEY GOT HERE: they were here all along, and they've just WOKEN: the story says who has noticed"] if got[1] == "necron" else ["     HOW THEY GOT HERE: UNSEEN, they've just come through a webway gate: the story says who has noticed"] if got[1] in ("eldar", "drukhari") else ["     HOW THEY GOT HERE: they were here all along, for years, and it's started: RISING, everyone knows, and the Tyranids are on their way"] if got[1] == "genestealer" else []
     else:
         got, extra = fresh(ally, taken, play), []
     x = d(6)
-    double = side == "enemy" and got[1] not in ("necron", "eldar", "drukhari") and (double or x >= (4 if held else 6))
+    double = side == "enemy" and got[1] not in ("necron", "eldar", "drukhari", "genestealer") and (double or x >= (4 if held else 6))
     n = 1 + max(int(x[1]) for l in lines[a:z] if (x := re.match(r"\s*(\d+)\. ", l)))
     if not marines:
         lines[slot] = lines[slot].replace(m[0], f"OPEN SLOTS: {int(m[1]) - 1} of {m[2]}")
