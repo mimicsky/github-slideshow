@@ -513,6 +513,8 @@ data-slate) **is in a cult's hands, and the Light must recover it.** What it is 
 played, within the player's frame: **from the Old Ones' age or near it** ("not old old, but still": Old Ones-touched, or
 Dark Age of Technology work that studied them). **It has to make sense:** who has it, why the cult wants it, why Kesh
 (Ordo Hereticus) is the one going for it. Not told to the player before the briefing.
+**WHY IT CHANGED (the player, day 55, OOC):** two other ships have been there all this time, and they wouldn't be in a stalemate with cultists: they'd have done their job, and more. So Kesh says it straight at the briefing: you were
+meant to do the ten, I sent you elsewhere, it's been a while, here's what's left. **How many are left is the DM's, hidden till she says it.** 'But something else happened, and this is a new twist': the slate, above.
 **SCALE (the player, day 54: 'not a big big schematic... that's Space Marine territory, bigger than me'):** keep it
 **Interrogator-sized.** A **fragment**, not a world-changer: a scholar's half-burned research slate, notes from a dig on
 an old ruin, a partial study of something the Old Ones left. **Dangerous in a cult's hands and important to Kesh, but

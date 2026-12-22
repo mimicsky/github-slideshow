@@ -351,6 +351,8 @@ Rolled openly for confirmed (11+) or rumoured, session 8.
 
 ### Later mission: Vhal Korrin, Spire Vane (briefed session 9; after Aldwyn's hand-off)
 
+- **THIS IS THE OLD BRIEF (what Tamsin knows today). It changes: the player's rewrite, day 54.** Kesh gives the new one at the Rest: clean-up, and a new main job. **Don't run or quote the ten below as the mission**
+  (`dm-notes.md`, Vhal Korrin: the changed brief). In the fiction, nobody in the Light knows yet.
 - **Briefing (Tamsin):** Vhal Korrin is the sector's cult supply hub; hit it and cults like Thask's have nothing to trade or recruit from. The Light's job: **destroy 10 cult compounds in Spire Vane**, on different levels; other teams take the other spires. Intel on some, none on others.
 - **Terminal: Brutal** (Nightmare if tried in one push). Tweaks: ten targets means several drops over days; **with two other teams hitting the other spires and civilians rising against the cult, the whole hive is already at alert from day one, so a single hit doesn't add much warning (player's point, accepted); but while the dead vox-hub stands, Spire Vane's compounds can call each other for help;** civilian uprisings mean some crowds fight the cult and some panic or turn on anyone armed; a hive's levels mean tight ground, crowds, collapsing structure and long climbs; hive gangs and civilians everywhere; the slave pens hold captives; the gun market and the relic trade are where something like an Exitus round would pass through. Rumour: something old and holy is being sold out of the Reliquary.
 - **Compounds (intel rolled, 11+ known):**
