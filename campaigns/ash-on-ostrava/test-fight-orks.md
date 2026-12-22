@@ -18,7 +18,7 @@ The Light: Tamsin, Kell, Corvane, Dace, Morcant, Isk, Sallow. The DM rolled Tams
 - **About two thirds of ork hits do nothing to the Light's plate.** What hurts: the Heavy Shoota (over a quarter of our Downs up close), then Boyz of STR 50+.
 - **Squads work:** never two specialists in one; a squad that loses its leader on a 1-3 stands and argues for a beat.
 - **Found: a Boy can roll out with no blade** when it doesn't fit his carry: 13% of Boyz over 871 rolled, 6 of 24 here. With every blade kept, the 40 m fight drops from 57% to
-  22% for the Light. **Open: the player's call.**
+  22% for the Light. **Settled (the player, day 55): an ork always keeps his blade,** and the roller does it now. The roster below was rolled before that.
 - Tried and not needed: taking the hit bonuses off the Heavy Shoota's string (57% to 61%).
 - **Left out of the script:** grenades and most gear abilities on both sides, doorways, falling back. The Bangstikk never got used. A player who uses the ground does better than this up close.
 

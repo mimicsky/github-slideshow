@@ -507,6 +507,11 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
             where.append(f"{c['name']}: {group(got)}")
     loader = [d for d in dropped if two_man and "feed" in d["tags"]]
     dropped = [d for d in dropped if not any(d is x for x in loader)]
+    if league == "ork":  # an ork always keeps his blade (the player, day 55): no slot for it, it goes through his belt
+        blades = [d for d in dropped if any(d is w for w in wl) and not d["tags"] & {"gun", "shield"}]
+        dropped = [d for d in dropped if not any(d is b for b in blades)]
+        if blades:
+            where.append(f"shoved through his belt: {group(blades)}")
     fit_line = "   ++ FIT: " + " · ".join(where)
     if any(p == "Shield strap" for p in pieces) and PACKS & set(pieces):
         fit_line += " (the shield on the arm: slung on the back it blocks the pack)"

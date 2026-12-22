@@ -8,12 +8,11 @@ the ork's, not the gun's.**
 spares, nothing runs dry, whatever gun he's holding, looted ones too. **There's no reload to rush him on.** Two things do run out:
 bombs, and a rokkit bolted on another gun (a Kombi-shoota's).
 
-**In human hands an ork gun doesn't work (the player, day 55).** Open one up and there's nothing in it that should fire: loose springs, a
-bent pipe, a nail. It's the orks round it, all sure it works, that make it work (the Mechanicus has argued over it for centuries). So:
+**An ork gun only works for an ork (the player, day 55).** Open one up and there's nothing in it that should fire: loose springs, a
+bent pipe, a nail. It works because the ork holding it is sure it does (the Mechanicus has argued over it for centuries). So:
 
-- **No orks near: dead metal.** Click.
-- **In the middle of a mob (10 or more orks up in the fight; gretchin don't count): it fires for anyone,** at **-2**, and **jams on a
-  natural 1-3.** It never runs dry either. Under 10 it dies in your hands.
+- **Anyone else picks it up: dead metal.** Click. Human, Astartes, any other race, however many orks are standing round. No roll.
+- **An ork picks it up again and it fires.** Gretchin count as orks for this.
 - **A looted human gun works as it always did,** with what was really left in it: **a d6, 1-3 it's been empty for weeks, 4-6 that
   many shots.**
 - **Blades, clubs and bombs work for anyone:** sharp is sharp, and a bomb is only powder and a fuse. **Ork blades need STR 40+** (under it, -2).
@@ -74,7 +73,8 @@ One use each. A Boy may have one on his belt; a Stikkbomma always has more.
 ## The Boys' melee (drafted for the player, day 55)
 
 What a Boy rolls, by rarity, as the guns. Light weapons swing up to 3 times a beat, medium and heavy up to 2 (codex, Melee chains).
-**An ork of STR 50+ hits at +2 AP with any of these** (Strength behind the blow). Melee never needs the Waaagh!: it's only iron.
+**An ork of STR 50+ hits at +2 AP with any of these** (Strength behind the blow). Melee never needs the Waaagh!: it's only iron. **An ork always keeps his blade (the player, day 55):**
+when it doesn't fit his carry it's shoved through his belt, never dropped (the roller does it).
 
 | Weapon | Rarity | What it is | AP | Damage (+ STR) | Notes |
 | --- | --- | --- | --- | --- | --- |
