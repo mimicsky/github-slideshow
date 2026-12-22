@@ -4846,15 +4846,7 @@
   ],
   "melee": [
    [
-    "Ork cleaver 'Choppa'",
-    "C"
-   ],
-   [
     "Ork knife 'Stabba'",
-    "C"
-   ],
-   [
-    "Ork spiked club 'Head-smasha'",
     "C"
    ],
    [
@@ -4862,11 +4854,23 @@
     "C"
    ],
    [
-    "Ork club (an iron bar with a cog on it)",
+    "Ork cleaver 'Choppa'",
     "C"
    ],
    [
-    "Ork two-handed axe 'Big Choppa'",
+    "Ork sword 'Slasha'",
+    "C"
+   ],
+   [
+    "Ork spiked club 'Head-smasha'",
+    "C"
+   ],
+   [
+    "Ork chain-flail 'Whirla'",
+    "C"
+   ],
+   [
+    "Ork chainsword 'Rippa'",
     "U"
    ],
    [
@@ -4874,23 +4878,35 @@
     "U"
    ],
    [
+    "Ork two-handed axe 'Big Choppa'",
+    "U"
+   ],
+   [
     "Ork two-handed hammer 'Smasha'",
     "U"
    ],
    [
-    "Ork shock prod 'Grabba Stick'",
+    "Ork shock prod 'Grot-Prod'",
     "U"
    ],
    [
-    "Chainsword (looted)",
+    "Ork two-handed claw-pole 'Grabba Stikk'",
     "U"
-   ],
-   [
-    "Ork power fist 'Klaw'",
-    "R"
    ],
    [
     "Ork great axe 'Uge Choppa'",
+    "R"
+   ],
+   [
+    "Ork power knife 'Power Stabba'",
+    "R"
+   ],
+   [
+    "Ork power fist 'Power Klaw'",
+    "R"
+   ],
+   [
+    "Ork two-handed power blade 'Killsaw' (a spinning saw)",
     "R"
    ]
   ],
@@ -5025,7 +5041,7 @@
      "U"
     ],
     [
-     "Nob: ork power fist 'Klaw' + ork hand cannon 'Slugga'",
+     "Nob: ork power fist 'Power Klaw' + ork hand cannon 'Slugga'",
      "R"
     ]
    ],
@@ -5179,11 +5195,11 @@
    ],
    "beast handler": [
     [
-     "Runtherd with 4 squig hounds + ork shock prod 'Grabba Stick' + ork hand cannon 'Slugga'",
+     "Runtherd with 4 squig hounds + ork two-handed claw-pole 'Grabba Stikk' + ork hand cannon 'Slugga'",
      "C"
     ],
     [
-     "Runtherd driving 10 gretchin + ork shock prod 'Grabba Stick'",
+     "Runtherd driving 10 gretchin + ork shock prod 'Grot-Prod'",
      "C"
     ]
    ],

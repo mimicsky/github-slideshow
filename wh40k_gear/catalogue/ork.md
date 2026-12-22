@@ -71,14 +71,29 @@ One use each. A Boy may have one on his belt; a Stikkbomma always has more.
 
 **Smoka** (smoke): Kommandos only.
 
-## Blades and clubs
+## The Boys' melee (drafted for the player, day 55)
 
-| Weapon | AP | Damage | Notes |
-| --- | --- | --- | --- |
-| **Stabba** (knife) | 4 | 2d6 + 1 + STR | Light |
-| **Choppa**, **Lil Choppa**, **iron-bar club**, **Head-smasha** | 4 | 2d6 + 3 + STR | Medium |
-| **Big Choppa**, **Uge Choppa**, **Smasha** (two hands) | 5 | 2d6 + 6 + STR | Heavy. The Uge Choppa: +2 damage, -1 to strike first |
-| **Chain-choppa** | 6 | 2d6 + 5 + STR | Medium, chain |
-| **Grabba Stick** (shock prod) | 4 | 2d6 + 1 + STR | A solid hit and they lose their next move |
-| **Klaw** (power fist) | 13 | 3d6 + 4 + STR | **-3 to strike first**: slow to open, slower to close |
-| **Tankhammer** | 14, once | 4d6 + 8 | A rokkit on a stick. The first hit sets it off: **he takes 10 HP too.** After that it's a Smasha |
+What a Boy rolls, by rarity, as the guns. Light weapons swing up to 3 times a beat, medium and heavy up to 2 (codex, Melee chains).
+**An ork of STR 50+ hits at +2 AP with any of these** (Strength behind the blow). Melee never needs the Waaagh!: it's only iron.
+
+| Weapon | Rarity | What it is | AP | Damage (+ STR) | Notes |
+| --- | --- | --- | --- | --- | --- |
+| **Stabba** | C | knife | 4 | 2d6 + 1 | Light |
+| **Lil Choppa** | C | hatchet | 4 | 2d6 + 1 | Light. **He can throw it,** ~10 m, once |
+| **Choppa** | C | cleaver or axe | 4 | 2d6 + 3 | Medium. **Blocked? His next swing is +1** (any axe) |
+| **Slasha** | C | sword | 4 | 2d6 + 3 | Medium. **+1 to parry** |
+| **Head-smasha** | C | spiked club | 4 | 2d6 + 3 | Medium. A solid hit staggers: -1 on their next roll |
+| **Whirla** | C | chain with a lump of engine on it | 4 | 2d6 + 3 | Medium. Blocked or parried, it wraps: his next swing is +1. **A raw 17+ can take the weapon out of your hand instead** |
+| **Rippa** | U | chainsword | 6 | 2d6 + 5 | Medium. **+1 to parry** |
+| **Chain-choppa** | U | chain axe | 6 | 2d6 + 5 | Medium. **Blocked? His next swing is +1** |
+| **Big Choppa** | U | two-handed axe | 5 | 2d6 + 6 | Heavy. Blocked? His next swing is +1 |
+| **Smasha** | U | two-handed hammer | 5 | 2d6 + 6 | Heavy. **A solid hit knocks you flat:** getting up is your short move |
+| **Grot-Prod** | U | electric prod | 4 | 2d6 + 1 | Medium. **A hit: CON 13 or stunned (lose the next beat).** Nothing through power armour or a sealed suit |
+| **Grabba Stikk** | U | long pole with a barbed claw on the end | 4 | 2d6 + 1 | Two hands, **+1 to strike first. A hit and he's got you:** you can't move off till you break it (d20 + STR against his, your main thing) |
+| **'Uge Choppa** | R | great axe as tall as he is | 5 | 2d6 + 8 | Heavy. **Defenders +1 to block or parry it** |
+| **Power Stabba** | R | power knife, a Nob's | 13 | 3d6 + 4 | Light |
+| **Power Klaw** | R | powered pincer on the arm | 13 | 3d6 + 4 | Heavy. **Defenders +2 to block or parry it. A solid hit and it closes:** you're held, as the Grabba Stikk. Opens doors and light vehicles |
+| **Killsaw** | R | a Mek's power saw, two hands | 14 | 3d6 + 6 | Heavy. **-1 on every swing:** it pulls. Cuts anything, a tank's side too (1 hull point) |
+
+**Tankbustas only: the Tankhammer,** a rokkit on a stick. AP 14, 4d6 + 8, once: the first hit sets it off, and **he takes 10 HP too.**
+After that it's a Smasha.
