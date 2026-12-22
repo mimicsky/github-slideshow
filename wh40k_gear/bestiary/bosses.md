@@ -171,14 +171,15 @@ one is a real boss fight: las can't touch him, and hellguns only hurt on a crit 
 
 ### Tyranids
 
-(DM's, day 55; [tyranids.md](tyranids.md).) Each is **synapse** except the Carnifex. None can be talked to, and killing one is what slows an invasion.
+(DM's, day 55; [tyranids.md](tyranids.md).) The Hive Tyrant and the Broodlord are **synapse**. None can be talked to, and killing one is what slows an invasion. **Any
+monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Maleceptor): its own HP, AL and weapons, plus phase 2 at half: +2 on its attacks.
 
-- **Carnifex.** A living battering ram, ten tonnes of it. Monster template; **armour class heavy carapace**; **ranged threat:** a scream of
-  burning bile (~20 m, hits as a flamer). It goes through walls, not round them; a charge takes a hull point off a vehicle. **Phase 2:** it
+- **Carnifex.** A living battering ram, ten tonnes of it. Monster template (90 HP as a boss, 80 in the ranks); **armour class ceramite**; crushing claws (AP 12, 3d6 + 8);
+  **ranged threat:** bio-plasma (~20 m, hits as a flamer). It goes through walls, not round them; a charge takes a hull point off a vehicle. **Phase 2:** it
   stops turning: +2 on its attacks, and it runs in a straight line at whatever hurt it.
 - **Hive Tyrant.** The swarm's general. Monster template; **armour class ceramite**; boneswords (AP 13) and **ranged threat:** a heavy venom
-  cannon. **2 orders a beat, as a commander.** Comes with **2-3 Tyrant Guard** (Hive Guard with rending claws for the cannon) who take hits
-  for it. **Phase 2:** it opens its wings and fights from the air.
+  cannon. **2 orders a beat, as a commander.** Comes with **2-3 Tyrant Guard** (60 HP, AL 7) who take hits
+  for it, one each a beat. **Phase 2:** it opens its wings and fights from the air.
 - **Broodlord.** The first Genestealer, and the cleverest. Monster template at **7.0 health; armour class carapace**; rending claws, 4 attacks.
   **Ranged threat:** its stare (~20 m, WIS vs 13 or lose the beat). Comes with 6-10 Genestealers and starts hidden. **Phase 2:** it leaves,
   and comes back for whoever is alone.

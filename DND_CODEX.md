@@ -380,7 +380,7 @@ hits that get through.
 - **Who rolls damage:** **the DM, openly, on the roll line, for everyone, Tamsin included** (the player, day 54: 'you do the
   d6, I'll do the d20'). The player still rolls Tamsin's d20s.
 - **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
-  bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). **Tyranids 10-60 by the bug, no state penalties** (bestiary tyranids.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
+  bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). **Tyranids 10-70 by the bug, their monsters 80-110, no state penalties, and they fight to 0: no Down** (bestiary tyranids.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
 
 **The old health number (kept for the record; read it ×10):**
 
@@ -1103,7 +1103,7 @@ What the DM has always done, written down so anyone can run it.
   League shades it: **cultists** rarely surrender, so for them only **1-5 surrenders** (6-16 fight on), unless
   their **leader** has just fallen, when the normal 1-10 applies (bestiary roles, Leader: 'more likely to
   surrender, even fanatics'). Pirates and traitors fall back to better ground rather than give up early. **Commoners are brittle:** they check at **a third Down** (or their leader's fall) and **break on 1-10** (run or surrender; **while their preacher, a zealot, stands they don't break at all**: bestiary commoners.md; roles.md, Zealot). **A role's ability beats a league's rule where the two clash** (the player, day 48).
-  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Orks** don't check at all while 10 or more are up, and never surrender: 1-10 they run, 11-20 they fight on (bestiary orks.md, day 55). **Tyranids never check:** when their last synapse creature is Down, each brood goes by instinct (bestiary tyranids.md, day 55). **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
+  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Orks** don't check at all while 10 or more are up, and never surrender: 1-10 they run, 11-20 they fight on (bestiary orks.md, day 55). **Tyranids never check (the player, day 55)** and never run: when their last synapse creature is dead, each brood goes by instinct (bestiary tyranids.md). **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
   checked again the next time its losses jump (another quarter Down).
 - **Brave and Jumpy on a break check (settled by the player, day 48): one roll for the whole group, then the +1 or -1
   applies to that person only.** A **Brave** member reads the roll **one closer to fighting on**: his fight-on band is one

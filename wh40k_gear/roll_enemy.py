@@ -96,7 +96,7 @@ if "tyranid" in [a.lower() for a in sys.argv[1:3]]:  # the swarm carries nothing
     sys.path.insert(0, here)
     import tyranids
     if sys.argv[1].lower() == "wealth": sys.exit("tyranids have no wealth: they carry nothing")
-    tyranids.main(int(sys.argv[2]) if len(sys.argv) > 2 else 10, "scouts" in [a.lower() for a in sys.argv[3:]])
+    tyranids.main(sys.argv[2:])
     sys.exit()
 WEIGHTS = {"poor": {"C": 80, "U": 20, "R": 0}, "steady": {"C": 70, "U": 25, "R": 5}, "good": {"C": 55, "U": 35, "R": 10},
            "rich": {"C": 40, "U": 45, "R": 15}, "wealthy": {"C": 25, "U": 50, "R": 25}}

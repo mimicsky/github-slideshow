@@ -72,11 +72,11 @@ Greenskins (the player, day 55): big, strong, bad shots, brave in a crowd. Their
 
 ## [Tyranids](tyranids.md)
 
-The swarm (the player, day 55): **twice the army, low HP by the bug, and what you meet is only a small part of what's on the world.** No teams, wealth or loot; the roller builds broods of 10. The bugs, their guns and claws, synapse and the four stages of an invasion are on their page; their monsters are in [bosses.md](bosses.md#tyranids).
+The swarm (the player, day 55): **twice the army, low HP by the bug, and what you meet is only a small part of what's on the world.** No teams, wealth or loot, and **never a break check (the player)**; the roller builds broods of 10. The bugs, the monsters (Carnifex, Exocrine, Haruspex, Trygon, Mawloc, Maleceptor), the pods and the Hierophant, their guns and claws, synapse and the four stages of an invasion (only the scouts are a secret: the player) are on their page; the bosses are in [bosses.md](bosses.md#tyranids).
 
 ## Races to build (the player's queue, day 55)
 
-**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted, day 55.** **Then:** T'au (with their Kroot) ·
+**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted and tested, day 55.** **Then:** T'au (with their Kroot) ·
 Necrons · Eldar · Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
 gear by rarity, a page here, and a line in the sector threat roll.
 

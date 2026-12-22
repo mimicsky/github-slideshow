@@ -21,6 +21,8 @@ tactics), unless the story already puts one there (a truck in a yard, a patrol b
   armoured hauler, their "tank" a scrap-plated crawler with a heavy weapon welded on.
 - **Orks** (day 55; poor): warbikes, buggies, a deffkopta, a deff dread; a trukk (hull 4, open top, carries 10); a battlewagon for a
   tank (orks.md, Vehicles and bosses).
+- **Tyranids** (day 55): no vehicles. **Monsters, on the same d6** (tyranids.md, The monsters): kill-team 6 one; regular 4-6 one; whole-Light 1-4 one, 5-6 two; a
+  Tyrannocyte landing 10 of the count on a regular 6 or a whole-Light 3-6. A Hierophant is hull 18, tank armour all round.
 - **Middle** (traitor Guard, pirates): Sentinels, Tauroxes, Chimeras, the odd Leman Russ.
 - **Rich** (traitor elites): Taurox Primes, Chimeras, Leman Russ, and in a whole-Light fight **air** (a
   gunship).

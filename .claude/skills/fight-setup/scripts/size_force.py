@@ -44,7 +44,7 @@ if league == "halfcult":
     print(f"  half-and-half: roll_enemy.py traitor_elite {te} ...  +  roll_enemy.py cultist {count - te} ...  (all play as cultists)")
 elif league == "tyranid":
     print(f"  then: python3 wh40k_gear/roll_enemy.py tyranid {count}   (no wealth, no team; add scouts for stage 1)")
-    print("  ONLY THIS AREA'S SHARE: there are more on this world (tyranids.md, Never just a few). Write down how far the invasion has got.")
+    print("  ONLY THIS AREA'S SHARE: there are more on this world (tyranids.md, Never just a few). Set the stage: only 1, the scouts, is secret; from 2 on everyone knows, so tell the player.")
 elif league == "ork":
     grots = count // 4
     print(f"  one in four is a gretchin (20 HP; orks.md): {grots} gretchin  +  roll_enemy.py ork {count - grots} WEALTH [team=NAME]")
@@ -53,12 +53,16 @@ else:
 print("  named people placed by hand and an APC's squad count INSIDE this number.")
 
 v = d(6)
-if league == "tyranid":  veh = "none: bugs have no vehicles (their monsters: tyranids.md)"
-elif mission == "small":   veh = "none, unless the story puts one there"
+if mission == "small":   veh = "none, unless the story puts one there"
 elif mission == "kill":  veh = "one light" if v == 6 else "none"
 elif mission == "regular": veh = {6: "an APC"}.get(v, "one light" if v >= 4 else "none")
 else: veh = "one light" if v <= 2 else ("an APC and one light" if v <= 4 else "an APC and a TANK")
-print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league, VEHICLE_KIND[col])}]" if not veh.startswith("none") else ""))
+if league == "tyranid":  # monsters in place of vehicles, on the same d6 (the player's bugs, day 55; never doubled)
+    n = {"small": 0, "kill": int(v == 6), "regular": int(v >= 4), "whole": 2 if v >= 5 else 1}[mission]
+    pod = {"regular": v == 6, "whole": v >= 3}.get(mission, False)
+    veh = f"{n} monster{'s' if n > 1 else ''}: add monsters={n} to the roll" if n else "no monster"
+    print(f"MONSTERS (bugs have no vehicles): d6 {v} -> {veh}" + ("; and a Tyrannocyte lands 10 of the count in the middle of it" if pod else ""))
+else: print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league, VEHICLE_KIND[col])}]" if not veh.startswith("none") else ""))
 
 if mission in ("regular", "whole"):
     c = 1 if league == "tyranid" else d(4)  # there are always more of them
