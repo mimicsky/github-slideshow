@@ -22,3 +22,9 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0325-0430 Teo down outside the north wall; Sallow on the three prisoners; the Tender and the bodies searched (inventory.md, Haul day 55: 868 Thrones, widow darts, 2 grav-chutes, a brute stubber, the master's captain's pistol, his locked slate, the log).
 - ~0555-0705 Mire Cross at sunrise: Bess Wellan told Hal's doing better; 40 dosed loaves, the children and old first (Dunstan's men stood aside); back to the Row for 40 more; the promise kept in full.
 - ~0842-1235 Tamsin turns his kit in and sleeps. ~1045 the Tender's pilot goes for Joren at the cell door (Joren grazed; Dannel clubs him down); two on the cells door from now. Brenner has the captain's slate open.
+- ~1236-1300 Cell 1: the pilot, HALDER BRIX, broken by talk alone; the penal legion for his life; the Hand's codes and Dray the lighterman; Joren and Dannel spoken to on the stair.
+- ~1305-1318 Brenner's desk: the slate read; the message to Kesh drafted (Seraphine sends it tonight); the board for the rest of the day.
+- ~1320 Ollin, Morcant and V off with Teo for the bakers' flour and coal (350 Thrones).
+- ~1322-1332 The bunk room and the briefing room: the Dray team picked (Tamsin, Nessa, Tey), as dockhands, quiet, from the widow's bonded store on the Lamps pier. Kell ordered to sleep.
+- ~1336-1341 Ferro in the Tender's drive room: doses for half the last third by ~1745; the cleansing rite tomorrow; his own line to Kesh.
+- ~1345 Tamsin at Ollin's cage; Teo back with the Valk.

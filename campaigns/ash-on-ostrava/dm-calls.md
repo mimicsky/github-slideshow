@@ -32,7 +32,7 @@ Hidden facts stay in `dm-notes.md`; this file holds the rule side only.
 - **SLIP: don't invent details that decide things for the player.** Keywords: invent, detail, made up, gave, issued, saved, Bess, Vosk's kit. **The fix:** a detail that creates a new problem or a choice is the player's, not the DM's. (Day 55: Bess 'saving her loaf'; day 54: Vosk's kit 'given'.)
 - **SLIP: the clock.** Keywords: time, clock, minutes, how long, timestamp. **The fix:** a few lines of talk are seconds; only change the stamp when real time passes. (Day 54.)
 - **SLIP: clean rewrites.** Keywords: fix, retcon, rewind, correction, never mind, walk back. **The fix:** say the fix in one line and give the scene as if it was always right. (Day 54.)
-- **SLIP: the sheet's 'Where we stopped'.** Keywords: where we stopped, save, sheet, stale, day log. **The fix:** update it in the same save as any big scene. (Day 55: it still said day 53.)
+- **SLIP: the sheet's 'Where we stopped'.** Keywords: where we stopped, save, sheet, stale, day log. **The fix:** update it in the same save as any big scene. (Day 55: it still said day 53; and again at ~1346, still on ~0300.)
 - **SLIP: the day-end before the next scene.** Keywords: midnight, end of day, tally, chapters, character pass, new day. **The fix:** the tally is shown before the next scene; chapters and the character pass by helpers. (Day 54-55.)
 
 ## Calls (rulings made at the table)
