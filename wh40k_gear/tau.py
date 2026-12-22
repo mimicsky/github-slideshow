@@ -114,7 +114,7 @@ def team(name, places):
     if name == "Gue'vesa":  # who they are, a d6 a team (the player, day 55): said no and were taken, said yes, or earned it
         d6 = random.randint(1, 6)
         if d6 <= 2:
-            gun, al, worn, leader, note = "Lasgun", 0, "a grey work coat", "Gue'vesa'ui, in flak (AL 2): he said yes, and he's watching them", "PENITENTS: they said no and were captured; break check 1-10 they drop their guns and come over to you"
+            gun, al, worn, leader, note = "Lasgun", 0, "a grey work coat", "Gue'vesa'ui, in flak (AL 2): he said yes, and he's watching them", "PENITENTS: they said no and were captured; break check 1-10 they drop their guns and come over to you; they can be called over mid-fight (tau.md: 10 winning, 13 a real chance, 17 losing; +2 while their overseer's up)"
         elif d6 >= 5:
             gun, al, worn, leader, note = "Pulse rifle", 4, "combat armour cut for a human", "Gue'vesa'vre, with a markerlight", "PROVEN: humans in Fire Warrior kit, with something to show"
     if name == "Pathfinder Team" and n >= 3:

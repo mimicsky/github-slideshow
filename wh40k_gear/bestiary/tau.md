@@ -46,11 +46,35 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 | **Gue'vesa'ui** | Leads a team of his own kind | The same, and the say |
 | **Gue'vesa'vre** | **Proven.** Leads a proven team | **The whole team in Fire Warrior plates (AL 4) with pulse rifles; he has the markerlight** |
 
-- **Penitents don't want to be there.** Break check: 1-10 they drop their guns and **come over to you.** Tell them they can go home and they check on the spot. What the Imperium does with them after is another matter.
+- **Penitents don't want to be there.** Break check: 1-10 they drop their guns and **come over to you.** An Ethereal doesn't hold them: that's a T'au thing. **And they can be called over in the middle of a fight** (next).
 - **It's what happens to anyone who turns the offer down and lives.** You too.
 - **The ceiling:** the Fire Caste is born, not joined. A human can earn the kit, the rank and a home, but never a suit. Some of them don't know that yet.
 - **No -2 in melee:** they're human. A proven team is the one with pulse rifles that can also fight up close.
 - **They want to be seen winning.** New ones take risks a Fire Warrior wouldn't. It's also the way to talk to one: what was he promised, and has he got it?
+
+### Calling the penitents over
+
+(The player's idea, day 55: they said no, they still believe, so they'll swap sides if we're winning, or even if we're not, as long as we've got a chance. The numbers are the DM's.)
+
+**Shout to them, in words, where they can hear it** (~50 m, or on a hailer). It counts as one of the two orders a beat. The player rolls **d20 + his bonus,** and the words pick the skill:
+- **Win them over (Persuasion; Deception if it's a lie): they change sides and fight for you.**
+- **Threaten them (Intimidation): the most it gets is guns down and hands up.**
+
+| How the fight looks to them | Number |
+| --- | --- |
+| You're winning (their overseer Down, or half the T'au side) | 10 |
+| **Not winning, but you've got a real chance** | **13** |
+| You're losing | 17 |
+| It's hopeless | No roll. They won't die for nothing |
+
+- **Their overseer is up and watching: +2 to the number.** Drop him first.
+- **A line that gets in: +2 on the roll.** The Emperor, home, their world's name, what the T'au did to them. Not only "surrender".
+- **Beat it by 5 or more:** they turn right then and shoot this beat. **Made it:** they turn next beat. **1-2 short:** they shoot high for a beat, thinking about it. **Worse:** nothing, and the overseer heard you.
+- **One try a team,** and one more only if something changes: the overseer falls, the fight swings, a new thing to say.
+- **When they turn,** the T'au don't see it coming: **their first volley is a surprise.** After that they're allies with lasguns and no armour, and the T'au will shoot them first.
+- **How to spot them:** grey coats, no plates, put out in front, one man in flak behind them, and a lot of shots going high.
+- **The joined and the proven don't turn like this.** They said yes. Take them alive and use Will.
+- **After the fight** they still carried a gun for xenos, and the Imperium will want them for it. **What he promised them is on him.** Break it, and the next lot will have heard.
 
 **Drones:** every T'au team of 3 or more brings one (Pathfinders two), **on top of the count.**
 
