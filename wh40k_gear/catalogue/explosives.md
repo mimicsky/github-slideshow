@@ -211,6 +211,9 @@ Set by the player, Ash on Ostrava session 10.
 - **Smoke:** a cloud **~8 m** wide for **2-3 beats**. No aimed shots through it, only blind ones.
 - **Photon flash:** everyone within **~8 m** is blinded **1 beat (-3 on shots)**. A weaker spec flash, no flares.
 - **Choke gas:** a cloud for **3 beats**. Anyone without a mask, rebreather or void-mask is at **-2** and coughing.
+- **Haywire** (rare; DM's rule, Ash on Ostrava day 55: it was on the rolls with nothing written): a burst that kills machines,
+  **~3 m** wide. **Nothing to flesh.** **A vehicle: 1 hull point whatever its armour, and it loses its next beat.** **Powered armour, a
+  servitor, a turret, power fields, augmetics:** dead for a beat; **an ork's Mega Armour stays dead** (catalogue ork.md).
 
 ## Grenades and explosives in launchers
 

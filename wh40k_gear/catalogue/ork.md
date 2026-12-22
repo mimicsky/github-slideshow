@@ -79,7 +79,7 @@ What a Boy rolls, by rarity, as the guns. Light weapons swing up to 3 times a be
 | Weapon | Rarity | What it is | AP | Damage (+ STR) | Notes |
 | --- | --- | --- | --- | --- | --- |
 | **Stabba** | C | knife | 4 | 2d6 + 1 | Light |
-| **Lil Choppa** | C | hatchet | 4 | 2d6 + 1 | Light. **He can throw it,** ~10 m, once |
+| **Lil Choppa** | C | hatchets, **always a pair** | 4 | 2d6 + 1 | Light. **One in each hand: up to 4 swings a beat, +1 on every one, nothing extra on defence** (codex, Dual-wielding) |
 | **Choppa** | C | cleaver or axe | 4 | 2d6 + 3 | Medium. **Blocked? His next swing is +1** (any axe) |
 | **Slasha** | C | sword | 4 | 2d6 + 3 | Medium. **+1 to parry** |
 | **Head-smasha** | C | spiked club | 4 | 2d6 + 3 | Medium. A solid hit staggers: -1 on their next roll |
@@ -97,3 +97,19 @@ What a Boy rolls, by rarity, as the guns. Light weapons swing up to 3 times a be
 
 **Tankbustas only: the Tankhammer,** a rokkit on a stick. AP 14, 4d6 + 8, once: the first hit sets it off, and **he takes 10 HP too.**
 After that it's a Smasha.
+
+## The Boys' armour (drafted for the player, day 55)
+
+What a Boy rolls, by rarity. AL is the Armour Level (codex Part 8, Armour).
+
+| Armour | Rarity | What it is | AL | Notes |
+| --- | --- | --- | --- | --- |
+| **'Ide an' Rags** | C | his own skin and not much else | 0 | |
+| **Studded 'Ide** | C | tanned squig hide with bits of metal hammered in; what most Boyz wear | 2 | |
+| **Nicked Flak** | C | a Guardsman's vest on something twice his size | 2 | **It doesn't meet at the sides: AL 0 from the side or behind** |
+| **Flak 'Ide** | U | three or four hides thick, nuts, bolts and plate | 3 | |
+| **'Eavy Plates** | U | iron plates chained over the chest and shoulders | 4 | Arms and legs are bare |
+| **'Eavy Armour** | R | plate bolted on all over, sometimes to him; an 'Ard Boy's | 6 | **-1 to dodge, and you hear him coming:** he can't sneak |
+| **Mega Armour** | leader roll | a motor-driven suit of plate as thick as a door; Nobs and bosses | 7, all over, no gaps | **He hits as STR 60 (+6, and +2 AP). He can't sprint or dodge.** **A haywire grenade stops the motors:** he's stuck where he stands till he climbs out (a beat, and he's in his 'Ide). Double-plated (a second leader roll): AL 8 |
+
+**Who gets Mega Armour:** any ork who rolls 'Eavy Armour rolls a d20, as every league's best armour does: 17+ and it's Mega Armour, **and he's a Nob: 70 HP.**

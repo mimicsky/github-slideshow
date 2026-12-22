@@ -4850,7 +4850,7 @@
     "C"
    ],
    [
-    "Ork hatchet axe 'Lil Choppa'",
+    "Ork hatchet axe pair 'Lil Choppa'",
     "C"
    ],
    [
@@ -4912,32 +4912,32 @@
   ],
   "armour": [
    [
-    "Hide and rags, no armour",
+    "'Ide an' Rags, no armour",
     "C",
     0
    ],
    [
-    "Scrap plates on hide (flak)",
+    "Studded 'Ide (flak)",
     "C",
     1
    ],
    [
-    "Looted Guard flak",
+    "Nicked Flak off a dead Guardsman (flak; bare at the sides)",
     "C",
     1
    ],
    [
-    "Bolted iron plates (reinforced flak)",
+    "Flak 'Ide, layers of it (reinforced flak)",
     "U",
     2
    ],
    [
-    "'Eavy plates (carapace inplate)",
+    "'Eavy Plates (carapace inplate)",
     "U",
     3
    ],
    [
-    "'Ard Boy plate (carapace)",
+    "'Eavy Armour (carapace)",
     "R",
     4
    ]
