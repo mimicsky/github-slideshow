@@ -72,7 +72,7 @@ Greenskins (the player, day 55): big, strong, bad shots, brave in a crowd. Their
 
 ## Races to build (the player's queue, day 55)
 
-**Orks first, piece by piece with the player** (the Boys and their guns done, day 55). **Then:** Tyranids · T'au (with their Kroot) ·
+**Orks first, piece by piece with the player** (the Boys, their guns and their bombs done, day 55; melee next). **Then:** Tyranids · T'au (with their Kroot) ·
 Necrons · Eldar · Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
 gear by rarity, a page here, and a line in the sector threat roll.
 

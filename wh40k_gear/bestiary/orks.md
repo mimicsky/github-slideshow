@@ -11,7 +11,8 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Big and hard to put down: 60 HP** (Fine 41-60, then the usual states). A **Nob** (their leaders, commanders, icon
   bearers) and a **brute: 70**. A **gretchin: 20.**
 - **Strong: STR 35-55, DEX 10-25.** From STR 50 they have Strength behind the blow (codex Part 8, Armour).
-- **Can't shoot straight: -2 on every shot past ~20 m** (a Long Shoota fired standing still is spared). They make up for it in noise. Guns are **Dirty**.
+- **Can't shoot straight: -2 on every shot past ~20 m** (a few guns are spared: catalogue ork.md). They make up for it in noise. Guns are **Dirty**.
+- **They never reload (the player, day 55): the Waaagh! does it.** Nothing runs dry, so there's no gap to rush them in (catalogue ork.md).
 - **Waaagh! Once a fight,** when a Nob bellows for it: **that beat every ork who can hear moves twice, straight at the
   enemy, and has +2 in melee.** Put the Nobs Down first and it never comes.
 - **Brave in a crowd: no break check while 10 or more orks (gretchin don't count) are still up.** Under 10, the ordinary check, but **orks don't
@@ -42,7 +43,7 @@ An ork specialist **always has the preset kit**. Each plays by its role in [role
 | Grenadier | **Stikkbomma** | Throws two a beat; the second is -2 |
 | Heavy gunner | **Heavy Shoota Boy / Loota** | Won't take cover while firing |
 | Mortar team | **Lobba krew** | Three gretchin and a tube (counts as one ork); first round at a new spot is -4, not -2 |
-| Flamer | **Burna Boy** | As the role; the burna also cuts doors and armour up close |
+| Flamer | **Burna Boy** | As the role, but it never runs out; the burna also cuts doors and armour up close |
 | Demolitions | **Tankbusta / Bomb-squig Boy** | Goes for the biggest vehicle, whatever else is happening |
 | Plasma gunner | **Flash Git / Mega-blasta Boy** | Shows off: shoots at whoever looks most important |
 | Gunslinger | **Two-gun Boy** | |
@@ -82,7 +83,7 @@ An **angry squig in a sack** lands on someone and costs them their next beat unl
 ### The Bad Moons
 `team="bad moons"`. The rich ones: their teef grow fast. **Gear rolls one wealth level richer.**
 - **Look:** yellow and black, gold teef, the shiniest guns on the field.
-- **Units:** Flash Git, ammo runt (a gretchin; **while it's up its Flash Git never reloads**). **Tactics:** the only orks who'd rather
+- **Units:** Flash Git, ammo runt (a gretchin; **while it's up its Flash Git has +1 on his shots**). **Tactics:** the only orks who'd rather
   shoot. Expect heavy fire at bad angles.
 
 ### The Deathskulls

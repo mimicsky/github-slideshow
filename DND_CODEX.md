@@ -2139,7 +2139,7 @@ SMGs and machine pistols, box-fed shotguns, box-fed heavy belt stubbers and LMGs
 packs (they recharge), not belts, and not guns loaded round by round (revolvers, tube-fed shotguns, lever-actions:
 they top up as A beat says).
 - **Every gun comes with one magazine.** Spare magazines are bought or looted, and carried on the Full kit table.
-- **A reload in a fight needs a loaded spare magazine** (the swap is the beat's main thing, as above).
+- **A reload in a fight needs a loaded spare magazine** (the swap is the beat's main thing, as above). **Orks never reload** (the player, day 55: the Waaagh!; catalogue ork.md).
 - **Refilling an empty magazine from loose rounds takes the whole beat** (no shot, no move), in a fight or out of it;
   between fights, the Light refill theirs as a matter of course.
 - **Prices (empty; the player's, day 48; 11-19 filled by the DM):**

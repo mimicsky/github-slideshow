@@ -482,11 +482,15 @@ def clashes(a, have):
     return bool(EXCLUDES.get(a[0], set()) & have) or any(a[0] in v for k, v in EXCLUDES.items() if k in have)
 
 
+RELOAD_SLOTS = {"mag", "stockmag", "feeder", "saddle"}  # no use on an ork gun: orks never reload (the player, day 55)
+
+
 def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
     cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
              and all(slots_needed(a) <= ok for rx, ok in SLOTLIMIT if rx.search(src))
              and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
+             and not (a[3] in RELOAD_SLOTS and re.search(r"\bork\b", src))
              and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken) and not clashes(a, have)]
     tiers = [t for t in weights if weights[t] and any(a[2] == t for a in cands)]
     if not tiers:

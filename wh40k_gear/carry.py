@@ -245,8 +245,6 @@ def ammo_for(it, t):
     if t in ("lp", "lr") or re.search(r"\blas|hellgun|hellpistol|long-las", low):
         s = "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
         return s, s + "s", {"ammo"}, 0
-    if "zappa" in low:  # the ork beam gun (day 55)
-        return "sparky battery", "sparky batteries", {"ammo"}, 0
     if t in ("pp", "pg") or "plasma" in low:
         return "plasma cell", "plasma cells", {"ammo"}, 0
     if t == "mg" or "melta" in low or "inferno" in low:
@@ -471,7 +469,7 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
         head += " | named in the kit: " + ", ".join(named)
     # ammo: d4 spares a gun
     ammo, notes = [], []
-    for w, t, k in guns:
+    for w, t, k in guns if league != "ork" else []:  # orks never reload (the player, day 55: the Waaagh!)
         a = ammo_for(w, t)
         for i in range(k):
             name = w["label"] + (f" #{i + 1}" if k > 1 else "")
@@ -483,7 +481,7 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
             got = [item("M", s, *tags, plural=pl, shells=shells) for _ in range(r)]
             ammo += got
             notes.append(f"{name} d4 {r} = {group(got)}")
-    ammo_line = "   ++ AMMO (d4 spares a gun, each a mini; shells 30 to a mini): " + ("; ".join(notes) if notes else "no guns")
+    ammo_line = "   ++ AMMO (d4 spares a gun, each a mini; shells 30 to a mini): " + ("; ".join(notes) if notes else "none: orks never reload (the Waaagh!)" if league == "ork" and guns else "no guns")
     # the random item: the type only; the DM picks the item
     d10 = random.randint(1, 12)  # a d12 from day 54: 11-12 are food
     item_line = (f"   ++ RANDOM ITEM (d12 {d10}): {RANDOM_ITEM[d10]}; the DM picks the item to fit the person (usually logical, "

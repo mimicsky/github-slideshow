@@ -4796,6 +4796,22 @@
     "U"
    ],
    [
+    "Ork autogun 'Kustom Shoota'",
+    "U"
+   ],
+   [
+    "Ork shotgun 'Boomstikk'",
+    "U"
+   ],
+   [
+    "Ork grenade launcher 'Thump Gun'",
+    "U"
+   ],
+   [
+    "Ork flamer 'Skorcha'",
+    "U"
+   ],
+   [
     "Ork twin heavy stubber 'Dakkagun'",
     "R"
    ],
@@ -4805,6 +4821,26 @@
    ],
    [
     "Ork beam gun 'Zappa'",
+    "R"
+   ],
+   [
+    "Ork heavy stubber 'Supa Shoota'",
+    "R"
+   ],
+   [
+    "Ork heavy stubber 'Scoped Big Shoota' (scoped)",
+    "R"
+   ],
+   [
+    "Ork rotary heavy stubber 'Blitz Gatler'",
+    "R"
+   ],
+   [
+    "Ork heavy flamer 'Supa Skorcha'",
+    "R"
+   ],
+   [
+    "Ork rocket launcher 'Rokkit Launcha'",
     "R"
    ]
   ],
@@ -4920,11 +4956,19 @@
     "U"
    ],
    [
-    "Smoke grenade, ork 'Smoka'",
+    "Angry squig in a sack (thrown; bites)",
     "U"
    ],
    [
-    "Angry squig in a sack (thrown; bites)",
+    "Fire bottle, ork 'Burna Bottle'",
+    "U"
+   ],
+   [
+    "Stun grenade, ork 'Stun Bomb'",
+    "U"
+   ],
+   [
+    "Krak charge on a pole strapped to his back, ork 'Bangstikk'",
     "U"
    ],
    [
@@ -5025,39 +5069,39 @@
      "C"
     ],
     [
-     "Stikkbomma: ork grenade launcher 'Stikkbomb Launcha' + 6 rounds + ork knife 'Stabba'",
+     "Stikkbomma: ork grenade launcher 'Thump Gun' + ork knife 'Stabba'",
      "U"
     ]
    ],
    "heavy gunner": [
     [
-     "Heavy Shoota Boy: ork heavy stubber 'Heavy Shoota' + 2 belts",
+     "Heavy Shoota Boy: ork heavy stubber 'Heavy Shoota'",
      "C"
     ],
     [
-     "Loota: ork autocannon 'Deffgun' + 1 spare belt",
+     "Loota: ork autocannon 'Deffgun'",
      "U"
     ]
    ],
    "mortar team": [
     [
-     "Ork mortar 'Lobba' with 6 rounds + three gretchin to load it",
+     "Ork mortar 'Lobba' + three gretchin to work it",
      "C"
     ],
     [
-     "Ork mortar 'Lobba' with 6 rounds and a krak round + three gretchin to load it",
+     "Ork mortar 'Lobba' with a krak round + three gretchin to work it",
      "U"
     ]
    ],
    "flamer": [
     [
-     "Burna Boy: ork flamer 'Burna' + 2 canisters",
+     "Burna Boy: ork flamer 'Burna'",
      "C"
     ]
    ],
    "demolitions": [
     [
-     "Tankbusta: ork rocket launcher 'Rokkit Launcha' + 3 missiles",
+     "Tankbusta: ork rocket launcher 'Rokkit Launcha'",
      "C"
     ],
     [
