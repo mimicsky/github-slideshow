@@ -2,7 +2,25 @@
 
 (The player, day 55: 'generate a fight', to try the ork rules out. DM's reading: a test. **Nothing here happened.** No haul, XP, wounds, ammo or
 boss meter carries over; the game still waits at Ollin's cage, ~1345 day 55.) Played with everyone at full health and the kit on the
-sheet's Full kit table, Tamsin with all his guns. Delete this file when the test is done.
+sheet's Full kit table, Tamsin with all his guns.
+
+## RESULTS (run by the DM with a script, day 55: 'just run it yourself like test phase')
+
+The Light: Tamsin, Kell, Corvane, Dace, Morcant, Isk, Sallow. The DM rolled Tamsin's dice too, for the test only. 1,000 fights each:
+
+| Start | The Light wins | Of ours put Down, a fight | Orks who reached melee |
+| --- | --- | --- | --- |
+| On the ridge, 120 m, orks surprised | 100% | 0.7 | 2 of 27 |
+| 40 m, orks awake, open ground | 57% | 4.8 of 7 | 15 of 27 |
+| 20 m, orks awake, open ground | 0% | all 7 | 16 of 27 |
+
+- **Range decides it.** At 120 m the Nob is Down before he calls the Waaagh! in 9 fights of 10.
+- **About two thirds of ork hits do nothing to the Light's plate.** What hurts: the Heavy Shoota (over a quarter of our Downs up close), then Boyz of STR 50+.
+- **Squads work:** never two specialists in one; a squad that loses its leader on a 1-3 stands and argues for a beat.
+- **Found: a Boy can roll out with no blade** when it doesn't fit his carry: 13% of Boyz over 871 rolled, 6 of 24 here. With every blade kept, the 40 m fight drops from 57% to
+  22% for the Light. **Open: the player's call.**
+- Tried and not needed: taking the hit bonuses off the Heavy Shoota's string (57% to 61%).
+- **Left out of the script:** grenades and most gear abilities on both sides, doorways, falling back. The Bangstikk never got used. A player who uses the ground does better than this up close.
 
 - **FIGHT SETUP: THE SCRAPYARD (hidden parts marked; fight-setup skill).**
   - Story: why: a mob is stripping a crashed lander and the Light is sent to break it up; the orks want the scrap and a good scrap | must happen: none (no

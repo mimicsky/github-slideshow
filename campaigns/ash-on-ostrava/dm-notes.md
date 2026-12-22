@@ -26,7 +26,7 @@
 
 **The live entry is `## Day 55` (near the end of this file), its last lines.** (The day-53 pointer below is history.)
 
-**A TEST FIGHT is set up in [test-fight-orks.md](test-fight-orks.md): not canon,** the player's try-out of the ork rules. The story still waits at Ollin's cage.
+**A TEST FIGHT was run by script in [test-fight-orks.md](test-fight-orks.md): not canon,** the player's try-out of the ork rules; results at the top, one open question (Boyz with no blade). The story still waits at Ollin's cage.
 
 ## Was live: Gallowmere, day 53 night (the chapels)
 
