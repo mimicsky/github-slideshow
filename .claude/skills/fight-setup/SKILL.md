@@ -47,7 +47,7 @@ Set the **mission type first**, from the situation (codex Part 8, Enemy numbers 
 Size it for what the place or the enemy is, **not for who the player brought**. An ambush the enemy planned is sized for what they mean to kill.
 
 League and wealth:
-- League: the story. If it's open, pick from the **sector's threat card** (dm-notes, "Sector threat card"; codex Part 8, The sector threat roll). No card for this sector yet: roll one first (`python3 wh40k_gear/roll_sector.py SECTOR`).
+- League: the story. If it's open, it's what this world rolled: `python3 wh40k_gear/roll_world.py "WORLD"` (only off the **sector's threat card**, dm-notes; codex Part 8, The world roll). **Never a league that isn't on the card,** unless the story named it. No card for this sector yet: roll one first (`python3 wh40k_gear/roll_sector.py SECTOR`).
 - Wealth: `python3 wh40k_gear/roll_enemy.py wealth TYPE`.
 - The boss meter's current %: `grep -n -i "boss meter" campaigns/ash-on-ostrava/dm-notes.md | tail -2`.
 

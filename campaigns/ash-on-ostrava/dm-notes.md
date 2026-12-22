@@ -412,6 +412,7 @@ knows is in world.md, The sector. **Give each force a place, a name and a reason
   7. ENEMY (d100 36: enemy): The Gift-Bearers (Death Guard cult) [cultists]  (league d100 28 cultists, god d100 24 Nurgle, team d5 4)
   8. ENEMY (d100 34: enemy): The Green Hell deserters, Catachan (fallen company) [traitor elites]  (league d100 95 traitor elites, team d6 5)
   9. ENEMY (d100 47: enemy): The Unburied, Death Korps of Krieg (fallen company) [traitor elites]  (league d100 91 traitor elites, team d6 2)
+- OPEN SLOTS: 1 of 1 left (undecided: the story fills them)
 - TOTAL: 6 enemy forces, 3 allies. Leagues in play: cultists, commoners, pirates, raiders, traitor elites
 
 ## For later (hidden; trigger: the Light arrives at the Rest)

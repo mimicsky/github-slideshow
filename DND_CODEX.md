@@ -42,7 +42,8 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Loot (incl. the two rare rolls, coin on a body, special teams, enemy stats) | Rolling enemies; a fight ends |
 | Part 8: The quartermaster's stock, Shop size by market, The Void Exchange | Shopping, selling, ordering |
 | Part 8: Leaving a world: the warp roll | The ship leaves a world or is about to go into the warp |
-| Part 8: The sector threat roll (`wh40k_gear/roll_sector.py`) | A game starts in a sector or the Light enters a new one; a world's or mission's enemy isn't set yet |
+| Part 8: The sector threat roll (`wh40k_gear/roll_sector.py`) | A game starts in a sector or the Light enters a new one |
+| Part 8: The world roll (`wh40k_gear/roll_world.py`) | A world's or mission's enemy isn't set yet: only from the sector's card |
 | Part 8: Food at markets (`wh40k_gear/food.py`; catalogue `food.md`) | A market with food; the first visit to a world's market (roll what it grows); buying, selling or cooking food |
 | Part 8: Renown | Walking into a new place |
 | Part 8: Power rating | The player asks for ratings, or the Full kit changes |
@@ -148,7 +149,7 @@ Standing preferences, set during play. They apply to every campaign.
 
     | d20 | What happened |
     | --- | --- |
-    | 1 | **A major attack.** An enemy force hits the Light's position in strength (the ship, the base, a post, a convoy). The dice decide there's an attack; **who attacks and why is the DM's call, and it has to make sense** (the mission's enemies, someone the Light has wronged, a faction with a reason). The DM picks the moment inside the gap: the character is called in on the bead or vox, or arrives into it, and it's **played as a fight** (rolled with `roll_enemy.py`). A rolled attack is the dice's doing, not a twist from the mission's budget. |
+    | 1 | **A major attack.** An enemy force hits the Light's position in strength (the ship, the base, a post, a convoy). The dice decide there's an attack; **who attacks and why is the DM's call, and it has to make sense** (the mission's enemies, someone the Light has wronged, a faction with a reason; **off the sector's card or already named by the story: the world roll, Part 8**). The DM picks the moment inside the gap: the character is called in on the bead or vox, or arrives into it, and it's **played as a fight** (rolled with `roll_enemy.py`). A rolled attack is the dice's doing, not a twist from the mission's budget. |
     | 2-4 | **Something big, bad.** The DM lists 3-6 complications built from what's going on and rolls among them: a prisoner's move, raiders, protesters, a fire, a breakdown, a supply shortfall. |
     | 5-7 | **Something big, story.** The DM lists 3-6 story moves built from what's going on and rolls among them: a message, news, a thread moving, someone arriving. |
     | 8-14 | **Nothing big.** |
@@ -1924,7 +1925,7 @@ Maelstrom's edge (the campaign's world file, The sector), so the space lanes are
 
 | d20 | What happens |
 | --- | --- |
-| **1-3** | **Attacked.** **A ship was waiting for them** (the player, day 54): in orbit, or at the port and lifting with them, and it comes after them between the world and the jump point: pirates, raiders out of the storm, a Chaos warband, the hunters someone sent; **who and why are the DM's call, and it has to make sense.** Roll **the size (d20) and the plan (d10)** from the off-screen major attack tables (Part 6, The world moves off-screen), and roll the force with `roll_enemy.py`. **Run it as a fight:** a boarding action aboard (the usual fight rules), or a run for the jump point under fire (the pilot's rolls; the ship's turret and the Valk's guns as the fight's heavy weapons). |
+| **1-3** | **Attacked.** **A ship was waiting for them** (the player, day 54): in orbit, or at the port and lifting with them, and it comes after them between the world and the jump point: pirates, raiders out of the storm, a Chaos warband, the hunters someone sent; **who and why are the DM's call, and it has to make sense** (**off the sector's card, or someone the story already named or sent**: The world roll). Roll **the size (d20) and the plan (d10)** from the off-screen major attack tables (Part 6, The world moves off-screen), and roll the force with `roll_enemy.py`. **Run it as a fight:** a boarding action aboard (the usual fight rules), or a run for the jump point under fire (the pilot's rolls; the ship's turret and the Valk's guns as the fight's heavy weapons). |
 | **4-5** | **A storm in the lanes.** The passage takes **a d6 of days longer.** **Ferro holds the Geller field: d20 + INT + 2 (his rites) against 13;** a fail and **something gets close** (the DM's call: a scare, a voice, a short fight in the dark). Anyone **Warp-sick** suffers it as written. |
 | **6-20** | **A clean passage.** |
 
@@ -1933,7 +1934,7 @@ Maelstrom's edge (the campaign's world file, The sector), so the space lanes are
 ### The sector threat roll (set by the player, Ash on Ostrava day 55)
 
 **Every sector gets a threat card: who's out there, enemies and allies.** Rolled when a game starts in a sector and when the
-party enters a new one: `python3 wh40k_gear/roll_sector.py SECTOR` (it shows every die). Every world and mission there uses
+party enters a new one: `python3 wh40k_gear/roll_sector.py SECTOR`. **The whole roll is hidden (the player, day 55): it saves itself in the DM notes and shows nothing, dice included.** Every world and mission there uses
 the card until the story changes it (a force wiped out, a new one arriving).
 
 **Nine rolls (the player's numbers):**
@@ -1943,6 +1944,7 @@ the card until the story changes it (a force wiped out, a new one arriving).
 | **1-3** | **An ally**, guaranteed |
 | **4-6** | **An enemy**, guaranteed |
 | **7-9** | A d100 each: **1-70 an enemy, 71-100 an ally** |
+| **Open slots** | **A d3 more, left undecided (the player, day 55: 'we'll see where the story takes it').** The story fills them, below |
 
 **Free, on top of the nine:** **cultists and commoners** (always there: small local cults, gangs, militias, mobs) and **whoever
 the story has already named** (enemies and allies).
@@ -1963,15 +1965,34 @@ the story has already named** (enemies and allies).
 | **Commoners** | 1-3 a PDF garrison · 4-6 an Arbites precinct |
 
 - **Already on the card: roll again.**
+- **Open slots: how a sector changes.** Orks come in, Space Marines arrive, something happens. **The story fills a slot** when it gives a reason: `roll_sector.py SECTOR arrive=ork` (or any league, or `arrive=ally`). **If the story hasn't, a hidden d6 each time a mission closes: on a 6 something arrives,** and the dice say who
+  (`roll_sector.py SECTOR arrive`, the same 70/30). (The d6 is the DM's.) From then on it's on the card and worlds can roll it. **The player learns it the way anyone would:** vox traffic, refugees, a ship that doesn't answer. No slots left: the sector is full till something in it is wiped out.
 - **A new sector:** add it to `wh40k_gear/sectors.json` first, from its lore (league and god weights add up to 100; which cults are
   common; who the story named), then roll it. No lore yet: `default`.
 
 **The card is hidden** (the DM notes). The player learns it in play; what the character already knows goes in the campaign's
 world file.
 
-**Using it:** when a mission's or a world's enemy isn't set by the story, pick it from the card. **When a group's 2d20 comes up a
+**Using it:** when a world's or a mission's enemy isn't set by the story, it comes off the card (the world roll, next). **When a group's 2d20 comes up a
 special team, it's one from the card** (`team=NAME`), if the card has one for that league. Allies on the card can be found,
 asked for help, or turn up; they have their own orders.
+
+### The world roll (set by the player, Ash on Ostrava day 55)
+
+**Sector first, then world. The sector roll sets the list, and a world only rolls from that list. A race the sector didn't roll isn't on any world in it.**
+`python3 wh40k_gear/roll_world.py "WORLD" [card=FILE]` reads the saved card and saves the world's roll under it, **hidden too.** (How many, and the odds, are the DM's.)
+
+| Roll | What it is |
+| --- | --- |
+| **Main enemy** | An even roll across the card's enemies, the story's named ones included |
+| **A second enemy** | A d6: 5-6, one more off the card |
+| **An ally** | A d6: 4-6, one of the card's allies who is here for someone on this world |
+
+- **Cultists and commoners are on every world,** as they're on every card.
+- **When:** the first time a world matters and the story hasn't already settled who's on it. **The story beats the dice,** and a world keeps its roll.
+- **A mission there** takes its enemy from the world's roll; a second mission can use the second enemy.
+- **The same block holds everywhere else a die brings an enemy:** a major attack, and a ship waiting when the party leaves. They come **off the sector's card,** or they're someone the story has already named or sent.
+- **How something new gets in:** through one of the sector's open slots. **The card changes first,** and then worlds can roll it.
 
 ### The mission terminal
 

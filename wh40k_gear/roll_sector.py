@@ -1,6 +1,10 @@
 """Roll a sector's threat card (the player, Ash on Ostrava day 55; DND_CODEX Part 8, The sector threat roll).
 
-Usage: python3 roll_sector.py SECTOR      (a key in sectors.json: ostrava, default...)
+Usage: python3 roll_sector.py SECTOR              roll the card and SAVE IT HIDDEN in the DM notes; nothing on it is printed
+       python3 roll_sector.py SECTOR arrive       an open slot fills: the dice say who (70/30, as below)
+       python3 roll_sector.py SECTOR arrive=ork   an open slot fills: the story says which league (or arrive=ally)
+  notes=FILE  where the card is kept (default: the Ostrava campaign's dm-notes.md)      show  print it instead, save nothing (tests only)
+  SECTOR is a key in sectors.json: ostrava, default...
 
 NINE ROLLS: 1-3 are always ALLIES, 4-6 are always ENEMIES, 7-9 roll a d100 each: 1-70 an enemy, 71-100 an ally.
 On top of the nine, free: cultists and commoners (always there) and whoever the story already named (sectors.json "story").
@@ -9,10 +13,11 @@ An ENEMY roll: a d100 on the sector's league weights, then the named team inside
   1 rare or not listed).
 An ALLY roll: which enemy on the card they're here for (an even roll across the leagues in play, the always-there ones
   included), then a d6 on that league's ally table. The enemies are settled first, so the allies have someone to be here for.
+OPEN SLOTS (the player, day 55): a d3 more, left undecided. The story fills them: orks come in, Space Marines arrive. They count for nothing until then.
 Anything already on the card is rolled again. A new sector: add its key to sectors.json from its lore (leagues and gods add up to 100).
 Hidden: the card goes in the DM notes; the player learns it in play.
 """
-import json, os, random, sys
+import json, os, random, re, sys
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 from factions import F
@@ -102,30 +107,113 @@ def fresh(roll, taken, *a):
     return name + " AGAIN (in strength)", league, line
 
 
-print(f"SECTOR THREAT CARD: {s['name']}")
-print("FREE, always there: cultists (small local cults); commoners (gangs, militias, mobs)")
-story = [f for n in s["story"] for f in F if f["name"].startswith(n)]
-if story:
-    print("FREE, the story's enemies: " + "; ".join(f["name"] for f in story))
-if s["story_allies"]:
-    print("FREE, the story's allies: " + "; ".join(s["story_allies"]))
-sides = ["ally"] * 3 + ["enemy"] * 3
-why = ["guaranteed ally"] * 3 + ["guaranteed enemy"] * 3
-for _ in range(3):
-    r = d(100)
-    sides.append("enemy" if r <= 70 else "ally")
-    why.append(f"d100 {r}: {sides[-1]}")
-taken = {f["name"] for f in story}
-got = {i: fresh(enemy, taken) for i, side in enumerate(sides) if side == "enemy"}
-play = ["cultist", "commoner"]
-for league in [f["type"] for f in story] + [got[i][1] for i in got]:
-    if league not in play:
-        play.append(league)
-got.update({i: fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally"})
-for i, side in enumerate(sides):
-    name, league, line = got[i]
+def how(name, league, known):
+    return ["   HOW THEY GOT HERE: " + ork_way(known)] if league == "ork" else []
+
+
+def row(i, side, why, got):
+    name, league, line = got
     tail = f"[{LABEL[league]}]" if side == "enemy" else f"[here for the {LABEL[league]}]"
-    print(f"{i + 1}. {side.upper():5} ({why[i]}): {name} {tail}  ({line})")
-    if side == "enemy" and league == "ork":
-        print("   HOW THEY GOT HERE: " + ork_way(any(got[k][1] == "ork" for k, x in enumerate(sides) if x == "ally")))
-print(f"TOTAL: {sides.count('enemy')} enemy forces, {sides.count('ally')} allies. Leagues in play: {', '.join(LABEL[x] for x in play)}")
+    return f"{i}. {side.upper():5} ({why}): {name} {tail}  ({line})"
+
+
+def new_card():
+    out = [f"SECTOR THREAT CARD: {s['name']}", "FREE, always there: cultists (small local cults); commoners (gangs, militias, mobs)"]
+    story = [f for n in s["story"] for f in F if f["name"].startswith(n)]
+    if story:
+        out.append("FREE, the story's enemies: " + "; ".join(f["name"] for f in story))
+    if s["story_allies"]:
+        out.append("FREE, the story's allies: " + "; ".join(s["story_allies"]))
+    sides = ["ally"] * 3 + ["enemy"] * 3
+    why = ["guaranteed ally"] * 3 + ["guaranteed enemy"] * 3
+    for _ in range(3):
+        r = d(100)
+        sides.append("enemy" if r <= 70 else "ally")
+        why.append(f"d100 {r}: {sides[-1]}")
+    taken = {f["name"] for f in story}
+    got = {i: fresh(enemy, taken) for i, side in enumerate(sides) if side == "enemy"}
+    play = ["cultist", "commoner"]
+    for league in [f["type"] for f in story] + [got[i][1] for i in got]:
+        if league not in play:
+            play.append(league)
+    got.update({i: fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally"})
+    for i, side in enumerate(sides):
+        out.append(row(i + 1, side, why[i], got[i]))
+        if side == "enemy":
+            out += how(*got[i][:2], any(got[k][1] == "ork" for k, x in enumerate(sides) if x == "ally"))
+    x = d(3)
+    out.append(f"OPEN SLOTS: {x} of {x} left (undecided: the story fills them)")
+    out.append(f"TOTAL: {sides.count('enemy')} enemy forces, {sides.count('ally')} allies. Leagues in play: {', '.join(LABEL[x] for x in play)}")
+    return out
+
+
+def find(lines):
+    """(first, last) line of this sector's card in the notes, or None."""
+    a = next((i for i in range(len(lines) - 1, -1, -1) if re.match(r"[\s\-*]*SECTOR THREAT CARD: " + re.escape(s["name"]), lines[i])), None)
+    return None if a is None else (a, next(i for i in range(a, len(lines)) if re.match(r"[\s\-*]*TOTAL:", lines[i])))
+
+
+def save_new(path):
+    lines = open(path, encoding="utf-8").read().split("\n")
+    if find(lines):
+        sys.exit(f"{s['name']} already has a card in {path}: it stands (use arrive to fill an open slot)")
+    title = f"Sector threat card: {s['name']}"
+    block = [f"## {title}", "", "Hidden (codex Part 8, The sector threat roll). World rolls go under it.", ""] + [("- " if not re.match(r"\s|\d", l) else "  ") + l for l in new_card()] + [""]
+    heads = [i for i, l in enumerate(lines) if l.startswith("## Sector threat card")]
+    at = next((i for i in range(heads[-1] + 1, len(lines)) if lines[i].startswith("## ")), len(lines)) if heads else len(lines)
+    lines[at:at] = block
+    toc = [i for i, l in enumerate(lines) if l.startswith("| [Sector threat card")]
+    if toc:
+        slug = re.sub(r"[^a-z0-9 _-]", "", title.lower()).replace(" ", "-")
+        lines.insert(toc[-1] + 1, f"| [{title}](#{slug}) | who is out there, enemies and allies (hidden) |")
+    open(path, "w", encoding="utf-8").write("\n".join(lines))
+    print(f"SECTOR ROLLED, HIDDEN: {s['name']}. Saved in the DM notes; nothing on it is shown.")
+
+
+def arrive(path, want):
+    from roll_world import read_card, bare
+    lines = open(path, encoding="utf-8").read().split("\n")
+    if not find(lines):
+        sys.exit(f"no card for {s['name']} in {path}: roll the sector first")
+    a, z = find(lines)
+    slot = next((i for i in range(a, z) if "OPEN SLOTS:" in lines[i]), None)
+    m = re.search(r"OPEN SLOTS: (\d+) of (\d+)", lines[slot]) if slot is not None else None
+    if not m or int(m[1]) < 1:
+        sys.exit("no open slot left on this card: the sector is full (something has to be wiped out first)")
+    _, enemies, allies, _ = read_card(path, s["name"])
+    taken = {n for n, _ in enemies + allies}
+    back = {v: k for k, v in LABEL.items()} | {bare(v): k for k, v in LABEL.items()}
+    play = list(dict.fromkeys(["cultist", "commoner"] + [back[l] for _, l in enemies if l in back]))
+    if want and want not in LABEL and want != "ally" or want == "commoner":
+        sys.exit(f"arrive= one of: ally, {', '.join(k for k in LABEL if k != 'commoner')}")
+    r = d(100)
+    side = "ally" if want == "ally" or not want and r > 70 else "enemy"
+    why = f"ARRIVED, {'the story' if want else f'd100 {r}'}"
+    if side == "enemy":
+        if want:
+            s["leagues"] = {want: 100}
+        got = fresh(enemy, taken)
+        extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else []
+    else:
+        got, extra = fresh(ally, taken, play), []
+    n = 1 + max(int(x[1]) for l in lines[a:z] if (x := re.match(r"\s*(\d+)\. ", l)))
+    lines[slot] = lines[slot].replace(m[0], f"OPEN SLOTS: {int(m[1]) - 1} of {m[2]}")
+    t = re.search(r"(\d+) enemy forces, (\d+) allies", lines[z])
+    lines[z] = lines[z].replace(t[0], f"{int(t[1]) + (side == 'enemy')} enemy forces, {int(t[2]) + (side == 'ally')} allies")
+    if side == "enemy" and LABEL[got[1]] not in lines[z]:
+        lines[z] += ", " + LABEL[got[1]]
+    lines[slot:slot] = ["  " + row(n, side, why, got)] + extra
+    open(path, "w", encoding="utf-8").write("\n".join(lines))
+    print("SOMETHING ARRIVED, HIDDEN: an open slot is filled in the DM notes. Read it there, then let the story show it.")
+
+
+if __name__ == "__main__":
+    opts = sys.argv[2:]
+    notes = next((a.split("=", 1)[1] for a in opts if a.startswith("notes=")), os.path.join(here, "..", "campaigns", "ash-on-ostrava", "dm-notes.md"))
+    came = next((a for a in opts if a == "arrive" or a.startswith("arrive=")), None)
+    if "show" in opts:
+        print("\n".join(new_card()))
+    elif came:
+        arrive(notes, came.partition("=")[2].lower())
+    else:
+        save_new(notes)
