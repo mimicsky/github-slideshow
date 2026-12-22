@@ -29,6 +29,16 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Looks:** green hide like old leather, tusks, red eyes, a jaw like a bucket. Iron plates, checks, glyphs, trophies wired on.
   They laugh when they're hit.
 
+## Squads
+
+**(The player, day 55.) One specialist at most for every full 5 orks, and he runs that 5 as his squad:** him and four Boyz. 20 orks, 4 squads,
+up to 4 specialists. **Not guaranteed:** each ork in the five rolls the usual d20, the first 16+ is the specialist, any more are Boyz.
+Orks left over (under 5) have none. Gretchin don't count. A clan's class units take the squad's one place too.
+
+- **The squad does his job with him:** a Tankbusta's Boyz go for the vehicle, a Kommando's Boyz creep (badly), a Nob's Boyz charge.
+- **He's Down: that squad rolls the boss's d6** (above): 1-3 they lose the next beat arguing, 4-6 the biggest Boy takes over.
+- **No specialist:** five Boyz going where the noise is.
+
 ## The classes
 
 (The player's list, day 55; the numbers are the DM's.) **Each class has its own armour and always wears it.** An ork specialist always has

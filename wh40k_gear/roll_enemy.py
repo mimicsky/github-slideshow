@@ -5,7 +5,7 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
   TYPE:  cultist, raider, pirate, traitor (renegade Guard), traitor_elite
          (traitor storm troopers, renegade Inquisition teams), commoner (a militia of
          ordinary people; Poor, Steady, or Good in rich places), ork (day 55; bestiary orks.md: poor column, big and
-         strong, bad shots; its specialists always take their preset kit)
+         strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
@@ -237,12 +237,29 @@ if team and team.get("gear"):  # half-and-half teams (the player, day 48): half 
 print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): " + ("+10" if team.get("crew") else "+5") + " STR/DEX levels, +1 other rolls, armour one step better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") + crew_note if team else f"(2d20 {team_roll}: a basic group)")
 print(f"{kind} x{count}, wealth {level.upper()}" + ("" if given else " (default; roll it: roll_enemy.py wealth TYPE)") + (f", god {god}" if kind == "cultist" else "") + f", group d20: {raw} (+{3 if team else 0} = {d20})" + ("  ELITE TEAM" if elite else f"  better-armed: {better}") + ("  + RARE GEAR IN USE (natural 20)" if raw == 20 else "") + f"  Icon: d100 1-{ICON} on the main weapon")
 lucky = set(random.sample(range(count), better))
+SQUAD = 5  # orks (the player, day 55): one specialist at most for every full 5 orks, and he runs that 5 as his squad
+def ork_class(unit):
+    """True if a clan's unit is a specialist class (it takes the squad's one place), not a Boy or a gretchin."""
+    return unit.startswith(tuple(c for c in E["ork"]["class_armour"] if c != "Ammo runt") + ("Loota",))
 for n in range(count):
     mk = kind  # this member's league for gear, stats and guns
     if half is not None:
         mk = team["gear"] if n in half else kind
         P = E[mk]; sidearms = sidearms_for(P, mk); stat_kind = mk
     role_d20 = random.randint(1, 20)
+    shown = role_d20  # the die as printed
+    squads = mk == "ork" and not forced_role
+    if squads:
+        if n % SQUAD == 0:
+            dice = [random.randint(1, 20) for _ in range(min(SQUAD, count - n))]
+            led = len(dice) == SQUAD and max(dice) >= 16
+            text = ", ".join(map(str, dice))
+            print(f"== SQUAD {n // SQUAD + 1} (d20s {text}; 16+ is a specialist, one a squad): " +
+                  ("led by the first ork here" if led else "no specialist" if len(dice) == SQUAD else f"{len(dice)} left over, no specialist"))
+            if led:  # the first 16+ is the specialist and goes first; any more are Boyz
+                dice.insert(0, dice.pop(next(i for i, d in enumerate(dice) if d >= 16)))
+        shown = dice[n % SQUAD]
+        role_d20 = shown if led and n % SQUAD == 0 else min(shown, 15)
     role = None
     blessed = False
     main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
@@ -326,18 +343,25 @@ for n in range(count):
     elif random.random() < (1 - team["melee"] if team and team.get("melee") else 0.75 if mk.startswith("traitor") else 0.5):  # a team's own melee share (day 55)
         gun = pick(P['weapon'])
         main_pick = (gun, P['weapon'])
-        head = f"grunt, ranged (d20 {role_d20}): {gun} | {pick(P['melee'])}"
+        head = f"grunt, ranged (d20 {shown}): {gun} | {pick(P['melee'])}"
     else:
         side = pick(sidearms) if random.random() < 0.5 else "no sidearm"
         blade = pick(P['melee'])
         main_pick = (blade, P['melee'])
-        head = f"grunt, melee (d20 {role_d20}): {blade} | {side}"
+        head = f"grunt, melee (d20 {shown}): {blade} | {side}"
     if team and team.get("units") and head.startswith("grunt"):  # team units (day 47)
         u6 = random.randint(1, 6)
         if u6 <= 2:
-            unit = pick(team['units'])
-            main_pick = (unit, team['units'])
-            head = f"TEAM UNIT (d20 {role_d20}, d6 {u6}): {unit}"
+            rows = team['units']
+            if squads and (led or len(dice) < SQUAD):  # the squad's one place is taken (or there's none): Boyz only
+                rows = [r for r in rows if not ork_class(r[0])]
+            if rows:
+                unit = pick(rows)
+                main_pick = (unit, rows)
+                head = f"TEAM UNIT (d20 {shown}, d6 {u6}): {unit}"
+                if squads and ork_class(unit):
+                    led = True
+                    main_pick = (unit, [r for r in rows if ork_class(r[0])])
     if team and head.startswith("grunt, ranged") and random.random() < 0.5:
         g = random.choice(team["favoured"])
         main_pick = (g, [(f, "C") for f in team["favoured"]])
