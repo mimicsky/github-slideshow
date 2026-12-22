@@ -5,7 +5,8 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
   TYPE:  cultist, raider, pirate, traitor (renegade Guard), traitor_elite
          (traitor storm troopers, renegade Inquisition teams), commoner (a militia of
          ordinary people; Poor, Steady, or Good in rich places), ork (day 55; bestiary orks.md: poor column, big and
-         strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks)
+         strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks),
+         tyranid (day 55; bestiary tyranids.md; tyranids.py: broods of bugs, no wealth, kit or loot)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
@@ -91,6 +92,12 @@ team's favoured weapons. Their look and tactics are in the bestiary.
 import json, random, re, sys, os
 here = os.path.dirname(os.path.abspath(__file__))
 LEVELS = ["poor", "steady", "good", "rich", "wealthy"]
+if "tyranid" in [a.lower() for a in sys.argv[1:3]]:  # the swarm carries nothing: its own roller (the player, day 55)
+    sys.path.insert(0, here)
+    import tyranids
+    if sys.argv[1].lower() == "wealth": sys.exit("tyranids have no wealth: they carry nothing")
+    tyranids.main(int(sys.argv[2]) if len(sys.argv) > 2 else 10, "scouts" in [a.lower() for a in sys.argv[3:]])
+    sys.exit()
 WEIGHTS = {"poor": {"C": 80, "U": 20, "R": 0}, "steady": {"C": 70, "U": 25, "R": 5}, "good": {"C": 55, "U": 35, "R": 10},
            "rich": {"C": 40, "U": 45, "R": 15}, "wealthy": {"C": 25, "U": 50, "R": 25}}
 if len(sys.argv) > 1 and sys.argv[1].lower() == "wealth":  # roll a faction's wealth at mission start

@@ -380,7 +380,7 @@ hits that get through.
 - **Who rolls damage:** **the DM, openly, on the roll line, for everyone, Tamsin included** (the player, day 54: 'you do the
   d6, I'll do the d20'). The player still rolls Tamsin's d20s.
 - **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
-  bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
+  bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). **Tyranids 10-60 by the bug, no state penalties** (bestiary tyranids.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
 
 **The old health number (kept for the record; read it ×10):**
 
@@ -1103,7 +1103,7 @@ What the DM has always done, written down so anyone can run it.
   League shades it: **cultists** rarely surrender, so for them only **1-5 surrenders** (6-16 fight on), unless
   their **leader** has just fallen, when the normal 1-10 applies (bestiary roles, Leader: 'more likely to
   surrender, even fanatics'). Pirates and traitors fall back to better ground rather than give up early. **Commoners are brittle:** they check at **a third Down** (or their leader's fall) and **break on 1-10** (run or surrender; **while their preacher, a zealot, stands they don't break at all**: bestiary commoners.md; roles.md, Zealot). **A role's ability beats a league's rule where the two clash** (the player, day 48).
-  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Orks** don't check at all while 10 or more are up, and never surrender: 1-10 they run, 11-20 they fight on (bestiary orks.md, day 55). **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
+  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Orks** don't check at all while 10 or more are up, and never surrender: 1-10 they run, 11-20 they fight on (bestiary orks.md, day 55). **Tyranids never check:** when their last synapse creature is Down, each brood goes by instinct (bestiary tyranids.md, day 55). **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
   checked again the next time its losses jump (another quarter Down).
 - **Brave and Jumpy on a break check (settled by the player, day 48): one roll for the whole group, then the +1 or -1
   applies to that person only.** A **Brave** member reads the roll **one closer to fighting on**: his fight-on band is one
@@ -1531,7 +1531,7 @@ The Light had been walking through everything: Fourteen fell in a few beats and 
 | **Kill-team mission** (a squad's job: a strike, a cell, a convoy) | 7 | **28-35** | **21-28** | **10-14** |
 | **Stealth or small mission** (in and out: a few guards, a patrol) | 2 | **8-10** | **6-8** | **3-4** |
 
-Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia, **orks** (one in four of them a gretchin: bestiary orks.md; day 55); middle = traitor soldiers (renegade Guard), pirates, **and the half-and-half soldier-cults** (the Moebian 6th, the Volscani Cataphracts, the Blood Pact, the Sons of Sek, the Prospero Spireguard: half of each group is rolled as traitor elites and half as cultists, and all of them play as cultists: bestiary cultists.md; the player, day 48); rich = traitor elites (traitor storm troopers, renegade kill-teams). Spread the total across the roller's roles (grunts, specialists, a leader), plus their assets (beasts, walkers, heavy weapons, vehicles).
+Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia, **orks** (one in four of them a gretchin: bestiary orks.md; day 55), **and Tyranids, whose count is then doubled** (the player, day 55: kill-team 56-70, regular 120-150, whole-Light 152-190, small 16-20; and that is only one area's share: bestiary tyranids.md); middle = traitor soldiers (renegade Guard), pirates, **and the half-and-half soldier-cults** (the Moebian 6th, the Volscani Cataphracts, the Blood Pact, the Sons of Sek, the Prospero Spireguard: half of each group is rolled as traitor elites and half as cultists, and all of them play as cultists: bestiary cultists.md; the player, day 48); rich = traitor elites (traitor storm troopers, renegade kill-teams). Spread the total across the roller's roles (grunts, specialists, a leader), plus their assets (beasts, walkers, heavy weapons, vehicles).
 
 **Places keep their mission type.** A place (a compound, a hive block, a ship) is set as one mission type and keeps it whoever comes: going into a regular-battle compound alone doesn't empty it; that's a stealth or assassination job, not a stand-up fight. **Encounters away from a place** (a patrol on the road, a pursuit, an ambush) get their own mission type from the situation (a patrol is usually small; an ambush the enemy planned is sized for what they mean to kill).
 
@@ -1682,7 +1682,7 @@ An **elite team** (natural 19-20 on the group d20) is **one level richer** than 
 faction. Epic items are drawn from the exotic tier (Astartes trophies, xenos guns, archeotech;
 never Assassinorum gear). Named special teams keep their own rules and carry no scrap. **Each enemy also rolls STR and DEX levels** in its league's range
 (cultist STR 10-30 / DEX 10-25; raider 15-35 / 15-30; pirate 15-35 / 20-35; traitor
-20-35 / 25-40; traitor elite 25-45 / 35-50; commoner 10-30 / 10-25; **ork 35-55 / 10-25**), +1 per full 10 levels to their rolls; a
+20-35 / 25-40; traitor elite 25-45 / 35-50; commoner 10-30 / 10-25; **ork 35-55 / 10-25**; Tyranids by the bug: `tyranids.py`), +1 per full 10 levels to their rolls; a
 specialist adds +5 levels to the stat its role uses, a special team +5 to both; other
 rolls +1. **No per-book bonuses** (removed by the player, session 9): later books bring
 more enemies and smarter tactics, not bigger numbers. Other enemies (xenos,
@@ -1957,6 +1957,7 @@ the story has already named** (enemies and allies).
 | **Traitors, traitor elites** | 1-3 a Militarum regiment's garrison · 4-5 a Militarum fortress or firebase · 6 a Tempestus Scions company |
 | **Pirates, raiders** | 1-4 a Navy patrol squadron · 5 a naval station · 6 a Rogue Trader |
 | **Orks** | 1-4 a Militarum front line · 5-6 a Space Marine strike force (rare, big) |
+| **Tyranids** | 1-3 a Militarum army, dug in and losing · 4-5 an Ordo Xenos team or a Deathwatch kill-team · 6 a Space Marine strike force (rare, big) |
 | **Commoners** | 1-3 a PDF garrison · 4-6 an Arbites precinct |
 
 - **Already on the card: roll again.**

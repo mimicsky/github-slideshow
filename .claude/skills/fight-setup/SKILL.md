@@ -57,7 +57,7 @@ Then run:
 python3 .claude/skills/fight-setup/scripts/size_force.py MISSION LEAGUE METER
 ```
 
-Leagues: cultist, raider, commoner, ork, pirate, traitor, halfcult (the half-and-half soldier-cults), traitor_elite. The script rolls the multiplier, vehicles (d6 by mission type), the complication (required for regular and whole fights; a story reason beats its die) and the boss d100. Copy its output into the setup block word for word. If a boss spawns, pick it from `wh40k_gear/bestiary/bosses.md` and set the meter back to 1%.
+Leagues: cultist, raider, commoner, ork, tyranid (doubled; no wealth roll), pirate, traitor, halfcult (the half-and-half soldier-cults), traitor_elite. The script rolls the multiplier, vehicles (d6 by mission type), the complication (required for regular and whole fights; a story reason beats its die) and the boss d100. Copy its output into the setup block word for word. If a boss spawns, pick it from `wh40k_gear/bestiary/bosses.md` and set the meter back to 1%.
 
 ## Step 3: roll the roster
 

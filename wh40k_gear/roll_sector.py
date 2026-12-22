@@ -30,13 +30,15 @@ for n in list(s["cults"]) + s["story"]:
         sys.exit(f"{key}: no team called {n!r} in factions.py")
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
-         "traitor_elite": "traitor elites", "ork": "orks"}
+         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids"}
 ALLIES = {  # d6: (top number, who)
     "cultist": [(3, "an Ordo Hereticus cell (an Inquisitor's team)"), (5, "a Sisters of Battle mission"),
                 (6, "an Ecclesiarchy war-crusade (Frateris militia and a preacher)")],
     "traitor": [(3, "a Militarum regiment's garrison"), (5, "a Militarum fortress or firebase"), (6, "a Tempestus Scions company")],
     "pirate": [(4, "a Navy patrol squadron"), (5, "a naval station"), (6, "a Rogue Trader")],
     "ork": [(4, "a Militarum front line"), (6, "a Space Marine strike force (rare, big)")],
+    "tyranid": [(3, "a Militarum army, dug in and losing"), (5, "an Ordo Xenos team or a Deathwatch kill-team"),
+                (6, "a Space Marine strike force (rare, big)")],
     "commoner": [(3, "a PDF garrison"), (6, "an Arbites precinct")],
 }
 ALLIES["traitor_elite"], ALLIES["raider"] = ALLIES["traitor"], ALLIES["pirate"]

@@ -4,7 +4,7 @@ Enemy forces the Light can meet. For the DM: read this index; open a team's entr
 when it shows up.
 
 **How enemies are rolled** (`../roll_enemy.py TYPE COUNT [WEALTH] [GOD]`; roll the faction's wealth first with `../roll_enemy.py wealth TYPE`, codex Part 8): every group
-is one of seven **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
+is one of eight **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league and the Tyranid league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
 traitor elites, orks, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
 **named special team** of that league (below), about 1 fight in 7. **A special team never breaks or surrenders: no break checks (the player, day 55).** A special team
 gets **+5 STR and DEX levels** (+1 on other rolls), **armour one step better**, **+3 to their
@@ -70,9 +70,13 @@ Ordinary people under arms: Poor, Steady, or Good in rich places. Brittle; can b
 
 Greenskins (the player, day 55): big, strong, bad shots, brave in a crowd. Their own page has the league's rules, the ork names for each role, and the clans: [Goffs](orks.md#the-goffs) · [Evil Sunz](orks.md#the-evil-sunz) · [Bad Moons](orks.md#the-bad-moons) · [Deathskulls](orks.md#the-deathskulls) · [Snakebites](orks.md#the-snakebites) · [Blood Axes](orks.md#the-blood-axes) · [Freebooterz](orks.md#the-freebooterz). Gear: [ork.md](../catalogue/ork.md).
 
+## [Tyranids](tyranids.md)
+
+The swarm (the player, day 55): **twice the army, low HP by the bug, and what you meet is only a small part of what's on the world.** No teams, wealth or loot; the roller builds broods of 10. The bugs, their guns and claws, synapse and the four stages of an invasion are on their page; their monsters are in [bosses.md](bosses.md#tyranids).
+
 ## Races to build (the player's queue, day 55)
 
-**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Then:** Tyranids · T'au (with their Kroot) ·
+**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted, day 55.** **Then:** T'au (with their Kroot) ·
 Necrons · Eldar · Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
 gear by rarity, a page here, and a line in the sector threat roll.
 

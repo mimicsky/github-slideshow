@@ -9,7 +9,7 @@
  },
  "default": {
   "name": "An ordinary sector (no lore yet)",
-  "leagues": {"cultist": 25, "pirate": 15, "raider": 15, "traitor": 20, "traitor_elite": 10, "ork": 15},
+  "leagues": {"cultist": 25, "pirate": 15, "raider": 15, "traitor": 20, "traitor_elite": 10, "ork": 12, "tyranid": 3},
   "gods": {"nurgle": 20, "undivided": 20, "khorne": 20, "slaanesh": 20, "tzeentch": 20},
   "cults": {},
   "story": [],

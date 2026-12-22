@@ -4,7 +4,7 @@ bestiary vehicles.md; bestiary bosses.md, The boss meter). Prints every die it r
 
 Usage: python3 size_force.py MISSION LEAGUE [BOSS_METER_%]
   MISSION: whole | regular | kill | small
-  LEAGUE:  cultist | raider | commoner | ork | pirate | traitor | halfcult | traitor_elite
+  LEAGUE:  cultist | raider | commoner | ork | tyranid (the count is doubled) | pirate | traitor | halfcult | traitor_elite
            (halfcult = the half-and-half soldier-cults: Moebian 6th, Volscani, Blood Pact...)
   BOSS_METER_%: the meter's current value from dm-notes.md (omit to skip the boss roll)
 """
@@ -13,7 +13,7 @@ import random, sys
 BASE = {"whole": 19, "regular": 15, "kill": 7, "small": 2}
 NAME = {"whole": "Whole-Light fight", "regular": "Regular battle",
         "kill": "Kill-team mission", "small": "Stealth or small mission"}
-COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor", "ork": "poor",
+COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor", "ork": "poor", "tyranid": "poor",
           "pirate": "middle", "traitor": "middle", "halfcult": "middle",
           "traitor_elite": "rich"}
 VEHICLE_KIND = {
@@ -36,12 +36,15 @@ r = d(2)
 if col == "poor":   mult = r + 3
 elif col == "middle": mult = r + 2
 else:               mult = 1.5 if r == 1 else 2
-count = int(base * mult)
+count = int(base * mult) * (2 if league == "tyranid" else 1)  # Tyranids: twice the army (the player, day 55)
 print(f"MISSION TYPE: {NAME[mission]} (base {base}) | LEAGUE: {league} ({col} column)")
-print(f"COUNT: d2 {r} -> x{mult} -> {base} x {mult} = {count}")
+print(f"COUNT: d2 {r} -> x{mult} -> {base} x {mult}{" x 2 (Tyranids: twice the army)" if league == "tyranid" else ""} = {count}")
 if league == "halfcult":
     te = count // 2
     print(f"  half-and-half: roll_enemy.py traitor_elite {te} ...  +  roll_enemy.py cultist {count - te} ...  (all play as cultists)")
+elif league == "tyranid":
+    print(f"  then: python3 wh40k_gear/roll_enemy.py tyranid {count}   (no wealth, no team; add scouts for stage 1)")
+    print("  ONLY THIS AREA'S SHARE: there are more on this world (tyranids.md, Never just a few). Write down how far the invasion has got.")
 elif league == "ork":
     grots = count // 4
     print(f"  one in four is a gretchin (20 HP; orks.md): {grots} gretchin  +  roll_enemy.py ork {count - grots} WEALTH [team=NAME]")
@@ -50,14 +53,15 @@ else:
 print("  named people placed by hand and an APC's squad count INSIDE this number.")
 
 v = d(6)
-if mission == "small":   veh = "none, unless the story puts one there"
+if league == "tyranid":  veh = "none: bugs have no vehicles (their monsters: tyranids.md)"
+elif mission == "small":   veh = "none, unless the story puts one there"
 elif mission == "kill":  veh = "one light" if v == 6 else "none"
 elif mission == "regular": veh = {6: "an APC"}.get(v, "one light" if v >= 4 else "none")
 else: veh = "one light" if v <= 2 else ("an APC and one light" if v <= 4 else "an APC and a TANK")
 print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league, VEHICLE_KIND[col])}]" if not veh.startswith("none") else ""))
 
 if mission in ("regular", "whole"):
-    c = d(4)
+    c = 1 if league == "tyranid" else d(4)  # there are always more of them
     print(f"COMPLICATION (required, big fight): d4 {c} -> {COMPLICATION[c]}  (a story reason beats the die)")
 elif mission == "kill":
     c = d(4)
