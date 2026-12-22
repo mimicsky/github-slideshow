@@ -26,6 +26,8 @@
 
 **The live entry is `## Day 55` (near the end of this file), its last lines.** (The day-53 pointer below is history.)
 
+**A TEST FIGHT is set up in [test-fight-orks.md](test-fight-orks.md): not canon,** the player's try-out of the ork rules. The story still waits at Ollin's cage.
+
 ## Was live: Gallowmere, day 53 night (the chapels)
 
 **The live entry is `## Day 53` (near the end of this file), its last lines** (Saddlehill and Mire Cross; the AUDIT line lists tonight's prisoners' Will, breaking points and traits; the boss meter floor 13%). (Updated day 53 ~2257 after the player's 'lock in'. The day-47 pointer below is history.)
