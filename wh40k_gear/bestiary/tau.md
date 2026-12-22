@@ -1,0 +1,164 @@
+# The T'au
+
+(The player's queue, Ash on Ostrava day 55, 'T'au' and their Kroot; a draft. The units, guns and lore are 40k's, sized off the models' own datasheets where
+they could be found; the numbers here are the DM's.) The ninth **league**: a young, clever alien empire that wants you to join it. **They ask first. Then they shoot you from very far away.**
+Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, `farsight` for the Enclaves).
+
+## How the league works
+
+- **Few of them, well armed: the rich column** (x1.5-2). Kill-team 10-14, regular 22-30, whole-Light 28-38. **A Kroot kinband on its own: x2.5-3** (17-21, 37-45, 47-57).
+- **HP 50, like people,** and the usual states. Suits, 60 HP to 130; drones 20. Suits and drones have no state penalties and no gaps to shoot for. **Shots at anything of 80 HP or more: +2.**
+- **Weak and careful.** T'au STR 10-25, DEX 25-35. **In melee they're at -2, and hit for nothing.** Kroot are the other way round (STR 35-45, DEX 35-45).
+- **Get in their faces: a T'au, suit or drone with an enemy within ~15 m is -3 on every shot** (Breachers aside). They back off ~10 m a beat, and shoot at -2 when they do.
+- **They won't fire into a melee with one of their own in it.** So the safest place in a fight with the T'au is toe to toe with one.
+- **Markerlights.** A soldier with one paints a person instead of shooting (d20 + DEX, counted one band nearer, cover counts). **Painted: every T'au, Kroot and drone is +2 to hit him till the beat ends.**
+  They pick one person and pour it on. Smoke stops it. Break the line of sight, or put the marker Down first.
+- **Teams of 5,** led by a Shas'ui (the Kroot by one of their own). A d20 for each full team: 11+ and one place is **support**. The first team is always T'au.
+- **Breaking:** the ordinary check, but **they don't rout and they don't surrender: 1-10 they pull back together, covering each other, with their wounded.** There's no shame in it for them: a life is worth
+  more than a hill. 11-20 they fight on. Kroot: 1-10 they melt into the cover.
+- **An Ethereal up: no checks at all. An Ethereal Down, a d6: 1-3** every T'au loses the next beat, stunned · **4-6 rage:** +2 to hit, no more checks, and nobody pulls back.
+- **You can talk to them.** If there's time, a voice offers terms first, and **the offer is real:** lay down your arms, live, work for the Greater Good. They keep their word, mostly. They take prisoners and treat them well.
+- **No psykers.** They hardly understand the warp, and barely show up in it.
+- **Traits:** the leader gets the usual roll; reroll one that only fits a human.
+- **Tactics: two plans.** **Kauyon,** the patient hunter: a lure, a trap, everyone hidden till you're in it. **Mont'ka,** the killing blow: suits and Breachers straight at your commander, then gone.
+  The DM picks one before the fight.
+- **Looks:** blue-grey skin, flat faces with a slit where the nose should be, four fingers, hooves. Shorter than a man. Smooth ochre or white plates, a helmet with one lens and no face. They work in silence and hand signs.
+  **Kroot:** tall, lean, a beak and a crest of quills, green-grey hide, hung with trophies. **They eat the dead.** It's how they learn.
+
+## The teams
+
+| Team | Rarity | HP | AL | Gun | What they do |
+| --- | --- | --- | --- | --- | --- |
+| **Strike Team** | C | 50 | 4 | Pulse rifle (C) or Pulse carbine (U) | **The firing line.** They stand off, mark one person and all shoot at him |
+| **Breacher Team** | U | 50 | 4 | Pulse blaster (C) | **The only T'au who come to you.** Doors, ships, tunnels |
+| **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight.** One of them has a rail rifle or an ion rifle. Two drones |
+| **Kroot Carnivores** | C | 50 | 0 | Kroot rifle (C) or Kroot carbine (U) | Through the cover, then blades. On a d6 of 4-6 one has a tanglebomb launcher |
+| **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, and two hounds run with them |
+| **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first |
+| **Vespid Stingwings** | R | 50 | 4 | Neutron blaster (C) | Insects in crystal armour. **Fly, ~40 m a beat,** shoot, and are gone again |
+
+**Drones:** every T'au team of 3 or more brings one (Pathfinders two), **on top of the count.**
+
+| Drone | Rarity | HP | AL | What it does |
+| --- | --- | --- | --- | --- |
+| **Gun drone** | C | 20 | 4 | Shoots at -2 |
+| **Marker drone** | C | 20 | 4 | One markerlight a beat |
+| **Shield drone** | U | 20 | 4 | **Takes one hit a beat for its team, no roll** |
+
+## Support
+
+| With T'au, gue'vesa or Vespid | Rarity | HP | AL | Weapons | What it does |
+| --- | --- | --- | --- | --- | --- |
+| **Crisis Battlesuit** | C | 80 | 7 | 2 x Burst cannon (C) or Burst cannon + Missile pod (C) or 2 x T'au plasma rifle (U) or 2 x Fusion blaster (U) | The Fire Caste's veterans in a ~3 m suit. **Jumps ~40 m a beat** (-2 to shoot that beat) and **fires both guns.** Can drop in from the sky |
+| **Cadre Fireblade** | U | 60 | 4 | Pulse rifle (C) | The old sergeant who said no to a suit. A markerlight **and** his shots. **His team fires one more shot each while he's up** |
+| **Broadside Battlesuit** | U | 90 | 8 | Heavy rail rifle (C) or High-yield missile pods (C) | A tank killer on legs. ~10 m a beat, never pulls back |
+| **Stealth Battlesuit** | U | 60 | 7 | Burst cannon (C) or Fusion blaster (U) | Three of them. **Start hidden. +4 to the number to hit one past ~15 m** (a field bends the light) |
+| **Ghostkeel Battlesuit** | R | 110 | 8 | Fusion collider (C) or Cyclic ion raker (C) | The same field on something twice the size. **Starts hidden, +4 past ~15 m** |
+| **Ethereal** | R | 50 | 0 | Honour blade (C) | The one they obey. No armour, a staff-blade (AP 5, 2d6 + 3, 3 swings). **Nobody who sees him breaks.** Down: see Breaking |
+
+| With Kroot | Rarity | HP | AL | Weapons | What it does |
+| --- | --- | --- | --- | --- | --- |
+| **Kroot hound** | C | 30 | 0 | Bite (C) | Four. **~50 m a beat, and they smell anyone hidden** within ~30 m. Bite: AP 4, 2d6 + 3, 2 attacks |
+| **Krootox Rider** | C | 80 | 2 | Repeater cannon (C) | A gun on a great ape. Up close, the fists |
+| **Kroot Shaper** | U | 60 | 2 | Ritual blades (C) | Their chief. **d6: 1-2 War** (+1 to the Kroot who hear him) **· 3-4 Trail** (his team starts hidden) **· 5-6 Flesh** (a beat on a body gives a Kroot 10 HP back) |
+| **Krootox Rampager** | U | 80 | 2 | Krootox fists (C) | **Charges ~35 m a beat** and doesn't stop |
+| **Kroot Lone-spear** | R | 80 | 2 | Kroot long gun (C) | A sniper on a Kalamandra. **Starts hidden,** shoots, moves, shoots |
+
+## Vehicles and the big suits
+
+The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no wheels, no tracks, no mud.
+
+- **Light: a Piranha.** Hull 3, two crew, a burst cannon or a fusion blaster.
+- **APC: a Devilfish.** Hull 5, carries 10, a burst cannon and two gun drones that detach.
+- **Tank, d6 1-4: a Hammerhead.** Hull 8, tank armour. **Railgun: one target, past a kilometre, AP 14, 4 hull points; a person it hits is Down.** Or an ion cannon: ~8 m, AP 11, 3d6 + 6.
+- **Tank, d6 5-6: a Riptide Battlesuit** instead. **130 HP, AL 9,** ~6 m tall, 2 actions a beat, jumps ~40 m. A heavy burst cannon (AP 6, 2d6 + 5, 9 shots, twice) or an ion accelerator (AP 11, 3d6 + 6, two people, twice).
+- **A Stormsurge** (hull 14, tank armour): the story only. A walking gun platform. Not a fight for the Light.
+- **A kinband has no vehicles.** Light: one Krootox. APC: two. Tank: three.
+
+## The guns
+
+| Gun | AP | Damage | Shots | Notes |
+| --- | --- | --- | --- | --- |
+| **Pulse rifle** | 7 | 2d6 + 5 | 2 | counts the distance one band nearer |
+| **Pulse carbine** | 6 | 2d6 + 5 | 3 | past ~60 m: -4 |
+| **Pulse blaster** | 9 | 3d6 + 4 | 2 | inside ~10 m; to ~30 m AP 6, 2d6 + 5; nothing past it |
+| **Pulse pistol** | 6 | 2d6 + 3 | 2 | one-handed |
+| **Rail rifle** | 13 | 3d6 + 6 | 1 | one band nearer |
+| **Ion rifle** | 8 | 2d6 + 5 | 3 | overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10 |
+| **Neutron blaster** | 9 | 2d6 + 5 | 2 | past ~60 m: -4 |
+
+**The suits' guns:**
+
+| Gun | AP | Damage | Shots | Notes |
+| --- | --- | --- | --- | --- |
+| **Burst cannon** | 6 | 2d6 + 5 | 5 | -2 on the shots of whoever it's firing at |
+| **Missile pod** | 8 | 2d6 + 5 | 2 | ~3 m round it |
+| **T'au plasma rifle** | 11 | 3d6 + 4 | 2 | never overheats |
+| **Fusion blaster** | 14 | 4d6 + 8 | 1 | nothing past ~40 m |
+| **Cyclic ion blaster** | 8 | 2d6 + 5 | 4 | overcharge as an ion rifle |
+| **High-yield missile pods** | 8 | 2d6 + 5 | 4 | ~3 m round each |
+| **Heavy rail rifle** | 14 | 4d6 + 8 | 1 | two bands nearer; 2 hull points |
+| **Fusion collider** | 14 | 4d6 + 8 | 2 | nothing past ~40 m |
+| **Cyclic ion raker** | 8 | 2d6 + 5 | 6 | overcharge as an ion rifle |
+
+**The Kroot's, and the gue'vesa's:**
+
+| Gun | AP | Damage | Shots | Notes |
+| --- | --- | --- | --- | --- |
+| **Kroot rifle** | 4 | 2d6 + 3 | 2 | bladed stock |
+| **Kroot carbine** | 4 | 2d6 + 3 | 3 | past ~60 m: -4 |
+| **Tanglebomb launcher** | 4 | 2d6 + 3 | 1 | ~5 m; DEX vs 13 or stuck fast for a beat |
+| **Farstalker firearm** | 4 | 2d6 + 5 | 2 | one band nearer if he hasn't moved |
+| **Dvorgite skinner** | 6 | 2d6 + 5 | 1 | ~15 m cone, cover doesn't count |
+| **Londaxi tribalest** | 8 | 3d6 + 4 | 1 | - |
+| **Repeater cannon** | 8 | 2d6 + 5 | 3 | - |
+| **Kroot long gun** | 8 | 3d6 + 4 | 1 | one band nearer |
+| **Lasgun** | 3 | 2d6 + 3 | 4 | - |
+
+| Up close | AP | Damage | Swings | Notes |
+| --- | --- | --- | --- | --- |
+| **T'au rifle butt** | 1 | 2d6 | 1, at -2 | They'd rather not |
+| **Suit's fists** | 8 | 2d6 + 6 (+STR) | 2 | The STR's AP is already in it |
+| **Kroot bladed stock** | 5 | 2d6 + 3 (+STR) | 2 | **They go for the joints** (the codex, Shooting for the gaps): -1, against what covers that spot |
+| **Ritual blades** (Shaper) | 6 | 2d6 + 5 (+STR) | 3 | |
+| **Krootox fists** | 8 | 2d6 + 8 (+STR) | 2 | The STR's AP is already in it |
+
+**Grenades** (one each, the Shas'ui and the Kroot leaders two): **photon** (a flash: CON vs 13 or -2 for a beat) (C) · **pulse** (AP 5, 2d6 + 5, ~5 m) (U) · **EMP** (as a haywire grenade) (R, Pathfinders).
+
+## If you pick one up
+
+- **It works for anyone:** the gue'vesa carry them. A pulse rifle holds **36 shots.** **No Imperial pack or coupling charges it,** so what's in it is what there is: a d6, 1-3 a third of it, 4-6 two thirds.
+- **It's xenos tech.** The Mechanicus calls it heresy, and most of the Imperium would hang a man for it. The Ordo Xenos wants to know where it came from.
+- **No human can drive a suit.** A drone taken whole is worth more to a tech-adept than to a gunner.
+
+## Who they are
+
+- **A sept's cadre** (T'au, Vior'la, Dal'yth...): as rolled. **Vior'la** hits harder: a Strike Team can be read as Breachers.
+- **The Farsight Enclaves** (`farsight`): rebels who left their Ethereals. **Support on 8+, no Ethereal ever,** red armour, and they like it close.
+- **A Kroot kinband** (`kroot`): hired hands. **They'll work for anyone who pays,** and leave when the pay stops.
+
+## The test (NOT CANON, day 55)
+
+Run by the DM with a script, off this page and the roller's own forces: Tamsin, Kell, Isk, Morcant, Sallow, Corvane and Dace, all Fine. The DM rolled Tamsin's dice too, for the test only.
+400 fights a line. Everyone's awake unless it says so. A win counts the times they pulled back (about half).
+
+| Fight | The Light wins | Of our 7 put Down |
+| --- | --- | --- |
+| 10, any distance | 92-100% | 0.6-2.2 |
+| 14, from 120 m, surprised | 94% | 1.6 |
+| 14, trading shots at 120 m | 84% | 2.8 |
+| 14, trading shots at 80 m | 82% | 3.1 |
+| 14, trading shots at 40 m | 62% | 4.7 |
+| **14, running at them from 60 m in the open** | **50%** | **5.4** |
+| 14, starting close (25 m) and going in | 70% | 4.2 |
+| 17 Kroot, 40 m | 95% | 1.1 |
+| 21 Kroot, 40 m | 67% | 3.9 |
+| 21 Kroot, 20 m | 32% | 5.9 |
+| 10 and a Crisis suit or a Broadside, 80 m | 88% | 2.7-2.9 |
+| 10 and a Ghostkeel, 80 m | 82% | 3.2 |
+| 10 and a Riptide, 80 m | 46% | 5.5 |
+
+- **Get close without being seen, or stay far. Never cross open ground at them.** Kroot are the opposite: keep them off you.
+- **In the first tries** Kroot counted two for one, and a kill-team fight was 20 bodies: a massacre. One body, one place now.
+- **A Riptide only comes when a tank rolls,** in a whole-Light fight. Seven people shouldn't meet one.
+- **Left out of the script:** grenades, smoke, doorways, terms, the two plans, vehicles, and the regular and whole-Light sizes.

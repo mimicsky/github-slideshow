@@ -1,0 +1,185 @@
+"""The T'au Empire (the player's queue, Ash on Ostrava day 55; bestiary/tau.md). Called by roll_enemy.py:
+
+  python3 roll_enemy.py tau COUNT [kroot | farsight]
+  python3 roll_enemy.py tau N role=NAME      (N of one unit, any on the page: a Riptide, Kroot hounds, a shield drone...)
+
+  kroot:    a Kroot kinband on its own, no T'au.        farsight: the Enclaves: more suits, no Ethereal.
+They come in TEAMS of 5 places, by rarity (common 70, uncommon 25, rare 5). The
+first team is always T'au (except kroot). A d20 for each full team: 11+ and one place is SUPPORT (a suit, a Fireblade, a Krootox...).
+Drones come on top. Issue kit, so no wealth and no carry roll. COUNT is size_force.py's (the rich column: few of them, well armed).
+"""
+import os
+import random
+import sys
+
+# name: (AP, damage, shots, note)
+GUNS = {
+    "Pulse rifle": (7, "2d6 + 5", 2, "counts the distance one band nearer"),
+    "Pulse carbine": (6, "2d6 + 5", 3, "past ~60 m: -4"),
+    "Pulse blaster": (9, "3d6 + 4", 2, "inside ~10 m; to ~30 m AP 6, 2d6 + 5; nothing past it"),
+    "Pulse pistol": (6, "2d6 + 3", 2, "one-handed"),
+    "Rail rifle": (13, "3d6 + 6", 1, "one band nearer"),
+    "Ion rifle": (8, "2d6 + 5", 3, "overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10"),
+    "Neutron blaster": (9, "2d6 + 5", 2, "past ~60 m: -4"),
+    "Burst cannon": (6, "2d6 + 5", 5, "-2 on the shots of whoever it's firing at"),
+    "T'au plasma rifle": (11, "3d6 + 4", 2, "never overheats"),
+    "Fusion blaster": (14, "4d6 + 8", 1, "nothing past ~40 m"),
+    "Missile pod": (8, "2d6 + 5", 2, "~3 m round it"),
+    "Cyclic ion blaster": (8, "2d6 + 5", 4, "overcharge as an ion rifle"),
+    "Heavy rail rifle": (14, "4d6 + 8", 1, "two bands nearer; 2 hull points"),
+    "High-yield missile pods": (8, "2d6 + 5", 4, "~3 m round each"),
+    "Fusion collider": (14, "4d6 + 8", 2, "nothing past ~40 m"),
+    "Cyclic ion raker": (8, "2d6 + 5", 6, "overcharge as an ion rifle"),
+    "Lasgun": (3, "2d6 + 3", 4, ""),
+    "Kroot rifle": (4, "2d6 + 3", 2, "bladed stock"),
+    "Kroot carbine": (4, "2d6 + 3", 3, "past ~60 m: -4"),
+    "Tanglebomb launcher": (4, "2d6 + 3", 1, "~5 m; DEX vs 13 or stuck fast for a beat"),
+    "Farstalker firearm": (4, "2d6 + 5", 2, "one band nearer if he hasn't moved"),
+    "Dvorgite skinner": (6, "2d6 + 5", 1, "~15 m cone, cover doesn't count"),
+    "Londaxi tribalest": (8, "3d6 + 4", 1, ""),
+    "Repeater cannon": (8, "2d6 + 5", 3, ""),
+    "Kroot long gun": (8, "3d6 + 4", 1, "one band nearer"),
+}
+# name: (rarity, places a team, bodies a place, HP, AL, STR range, DEX range, [(gun, rarity)], leader, note)
+TEAMS = {
+    "Strike Team": ("C", 1, 50, 4, (10, 20), (25, 35), [("Pulse rifle", "C"), ("Pulse carbine", "U")], "Shas'ui, with a markerlight", "the firing line"),
+    "Breacher Team": ("U", 1, 50, 4, (15, 25), (25, 35), [("Pulse blaster", "C")], "Shas'ui, with a markerlight", "the only T'au who come to you"),
+    "Pathfinder Team": ("U", 1, 50, 3, (10, 20), (30, 40), [("Pulse carbine", "C")], "Shas'ui", "scouts: every one has a markerlight"),
+    "Kroot Carnivores": ("C", 1, 50, 0, (35, 45), (35, 45), [("Kroot rifle", "C"), ("Kroot carbine", "U")], "Long-quill", "through the cover, then blades"),
+    "Kroot Farstalkers": ("U", 1, 50, 2, (35, 45), (40, 50), [("Farstalker firearm", "C")], "Kill-broker", "start hidden; two hounds with them"),
+    "Gue'vesa": ("U", 1, 50, 2, (20, 35), (20, 35), [("Lasgun", "C"), ("Pulse carbine", "U")], "Gue'vesa'ui", "humans who joined; talk like it"),
+    "Vespid Stingwings": ("R", 1, 50, 4, (30, 40), (40, 50), [("Neutron blaster", "C")], "Strain leader", "fly, ~40 m a beat"),
+}
+FIRE = ("Strike Team", "Breacher Team", "Pathfinder Team")
+KROOT = ("Kroot Carnivores", "Kroot Farstalkers")
+# name: (rarity, bodies, HP, AL, STR range, DEX range, [(weapons, rarity)], note)
+SUPPORT = {
+    "Crisis Battlesuit": ("C", 1, 80, 7, (70, 80), (30, 40), [("2 x Burst cannon", "C"), ("Burst cannon + Missile pod", "C"), ("2 x T'au plasma rifle", "U"), ("2 x Fusion blaster", "U")], "jumps ~40 m a beat; fires both guns"),
+    "Cadre Fireblade": ("U", 1, 60, 4, (20, 30), (40, 50), [("Pulse rifle", "C")], "markerlight; his team fires one more shot each"),
+    "Broadside Battlesuit": ("U", 1, 90, 8, (75, 85), (25, 35), [("Heavy rail rifle", "C"), ("High-yield missile pods", "C")], "~10 m a beat; long range"),
+    "Stealth Battlesuit": ("U", 3, 60, 7, (45, 55), (35, 45), [("Burst cannon", "C"), ("Fusion blaster", "U")], "start hidden; +4 to hit past ~15 m"),
+    "Ghostkeel Battlesuit": ("R", 1, 110, 8, (85, 95), (35, 45), [("Fusion collider", "C"), ("Cyclic ion raker", "C")], "starts hidden; +4 to hit past ~15 m"),
+    "Ethereal": ("R", 1, 50, 0, (15, 25), (40, 50), [("Honour blade", "C")], "nobody who sees him breaks; Down, a d6 (the page)"),
+}
+KSUPPORT = {
+    "Kroot hound": ("C", 4, 30, 0, (35, 45), (45, 55), [("Bite", "C")], "~50 m a beat; smells what's hidden"),
+    "Krootox Rider": ("C", 1, 80, 2, (75, 85), (20, 30), [("Repeater cannon", "C")], "a gun on an ape; fists up close"),
+    "Kroot Shaper": ("U", 1, 60, 2, (45, 55), (45, 55), [("Ritual blades", "C")], "d6: 1-2 War, 3-4 Trail, 5-6 Flesh Shaper"),
+    "Krootox Rampager": ("U", 1, 80, 2, (80, 90), (25, 35), [("Krootox fists", "C")], "charges, ~35 m a beat"),
+    "Kroot Lone-spear": ("R", 1, 80, 2, (50, 60), (45, 55), [("Kroot long gun", "C")], "starts hidden; rides a Kalamandra"),
+}
+DRONES = {
+    "Gun drone": ("C", 1, 20, 4, (0, 0), (20, 20), [("Pulse carbine", "C")], "floats"),
+    "Marker drone": ("C", 1, 20, 4, (0, 0), (30, 30), [("Markerlight", "C")], "floats"),
+    "Shield drone": ("U", 1, 20, 4, (0, 0), (20, 20), [("No weapon", "C")], "takes one hit a beat for its team, no roll"),
+}
+PLACED = {  # the vehicle d6, or the story
+    "Riptide Battlesuit": ("-", 1, 130, 9, (95, 100), (30, 40), [("Heavy burst cannon", "C"), ("Ion accelerator", "C")], "the 5-6 when a tank rolls; 2 actions a beat"),
+    "Stormsurge": ("-", 1, "hull 14", "tank", (100, 100), (20, 20), [("Pulse blast cannon", "C")], "story only"),
+}
+OTHER = {**SUPPORT, **KSUPPORT, **DRONES, **PLACED}
+WEIGHTS = {"C": 70, "U": 25, "R": 5}
+TEAM = 5
+
+
+def pick(rows, key):
+    tier = random.choices(list(WEIGHTS), weights=list(WEIGHTS.values()))[0]
+    opts = [r for r in rows if key(r) == tier] or [r for r in rows if key(r) == "C"] or list(rows)
+    return random.choice(opts)
+
+
+def one(name):
+    _, n, hp, al, st, dx, weapons, note = OTHER[name]
+    return {"name": name, "n": n, "hp": hp, "al": al, "str": random.randint(*st), "dex": random.randint(*dx),
+            "weapon": pick(weapons, lambda r: r[1])[0], "note": note}
+
+
+def team(name, places):
+    _, per, hp, al, st, dx, guns, leader, note = TEAMS[name]
+    gun = pick(guns, lambda r: r[1])[0]
+    n = places * per
+    special = []
+    if name == "Pathfinder Team" and n >= 3:
+        special = [random.choice(("Rail rifle", "Ion rifle"))]
+    elif name == "Kroot Carnivores" and n >= 5:
+        special = ["Tanglebomb launcher"] if random.randint(1, 6) >= 4 else []
+    elif name == "Kroot Farstalkers" and n >= 3:
+        special = [random.choice(("Dvorgite skinner", "Londaxi tribalest"))]
+    drones = []
+    if name in FIRE and places >= 3:
+        drones = [one(pick(list(DRONES), lambda k: DRONES[k][0])) for _ in range(2 if name == "Pathfinder Team" else 1)]
+    pets = [dict(one("Kroot hound"), n=2)] if name == "Kroot Farstalkers" and n >= 3 else []
+    return {"name": name, "n": n, "hp": hp, "al": al, "str": random.randint(*st), "dex": random.randint(*dx), "gun": gun, "special": special,
+            "leader": leader if n >= 3 else "none", "note": note, "drones": drones + pets, "support": None, "d20": None}
+
+
+def cadre(count, mode=""):
+    """[team] for this many places."""
+    out, left = [], count
+    while left > 0:
+        size = min(TEAM, left)
+        left -= size
+        names = KROOT if mode == "kroot" else FIRE if not out else tuple(TEAMS)
+        name = pick(list(names), lambda k: TEAMS[k][0])
+        roll = random.randint(1, 20) if size == TEAM else 0
+        need = 8 if mode == "farsight" else 11
+        support = None
+        if roll >= need:
+            size -= 1
+            table = KSUPPORT if name in KROOT else SUPPORT
+            opts = [k for k in table if not (mode == "farsight" and k == "Ethereal") and not (k == "Ethereal" and any(t["support"] and t["support"]["name"] == k for t in out))]
+            support = one(pick(opts, lambda k: table[k][0]))
+        t = team(name, size)
+        t["support"], t["d20"] = support, roll
+        out.append(t)
+    return out
+
+
+def gun_line(name):
+    parts = [p.replace("2 x ", "") for p in name.split(" + ")]
+    return "; ".join(f"{p} AP {GUNS[p][0]}, {GUNS[p][1]}, {GUNS[p][2]} shot{'s' if GUNS[p][2] > 1 else ''}" + (f" ({GUNS[p][3]})" if GUNS[p][3] else "")
+                     for p in parts if p in GUNS)
+
+
+def show(u, n=None):
+    n = n or u["n"]
+    line = f"   {n} x {u['name'].upper()}: {u['weapon']} | HP {u['hp']}{' each' if n > 1 else ''} | AL {u['al']} | STR {u['str']} (+{u['str'] // 10}) DEX {u['dex']} (+{u['dex'] // 10}) | {u['note']}"
+    print(line + (f"\n      {gun_line(u['weapon'])}" if gun_line(u["weapon"]) else ""))
+
+
+def main(args):
+    if not args or not args[0].isdigit() or int(args[0]) < 1:
+        sys.exit(__doc__)
+    count = int(args[0])
+    want = next((a.split("=", 1)[1].lower().replace("_", " ") for a in args[1:] if a.startswith("role=")), None)
+    if want:
+        name = next((k for k in OTHER if want in k.lower()), None)
+        if name:
+            return show(one(name), count)
+        name = next((k for k in TEAMS if want in k.lower()), None)
+        if not name:
+            sys.exit(f"no unit called {want!r}: " + ", ".join(list(TEAMS) + list(OTHER)))
+        t = team(name, 1)
+        return show(dict(t, weapon=t["gun"]), count)
+    mode = next((a for a in ("kroot", "farsight") if a in [x.lower() for x in args[1:]]), "")
+    teams = cadre(count, mode)
+    print(f"T'AU {'KINBAND (Kroot only)' if mode == 'kroot' else 'CADRE' + (', Farsight Enclaves' if mode else '')}: {count} places, {len(teams)} teams of up to {TEAM} places")
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from roll_ally import show_traits
+    for i, t in enumerate(teams, 1):
+        why = f"d20 {t['d20']}" if t["d20"] else "a short team, no support"
+        print(f"== TEAM {i}: {t['n']} x {t['name'].upper()} ({why}) | led by: {t['leader']} | {t['note']}")
+        print(f"   {t['gun']} | HP {t['hp']} each | AL {t['al']} | STR {t['str']} (+{t['str'] // 10}) DEX {t['dex']} (+{t['dex'] // 10})\n      {gun_line(t['gun'])}")
+        for g in t["special"]:
+            print(f"   one of them has a {g} instead: {gun_line(g)}")
+        if t["leader"] != "none":
+            show_traits(2, False, False)
+        for x in t["drones"]:
+            show(x)
+        if t["support"]:
+            print("   SUPPORT:")
+            show(t["support"])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

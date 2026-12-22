@@ -4,7 +4,7 @@ bestiary vehicles.md; bestiary bosses.md, The boss meter). Prints every die it r
 
 Usage: python3 size_force.py MISSION LEAGUE [BOSS_METER_%]
   MISSION: whole | regular | kill | small
-  LEAGUE:  cultist | raider | commoner | ork | tyranid (the count is doubled) | pirate | traitor | halfcult | traitor_elite
+  LEAGUE:  cultist | raider | commoner | ork | tyranid (the count is doubled) | tau | kroot (a kinband alone) | pirate | traitor | halfcult | traitor_elite
            (halfcult = the half-and-half soldier-cults: Moebian 6th, Volscani, Blood Pact...)
   BOSS_METER_%: the meter's current value from dm-notes.md (omit to skip the boss roll)
 """
@@ -15,13 +15,15 @@ NAME = {"whole": "Whole-Light fight", "regular": "Regular battle",
         "kill": "Kill-team mission", "small": "Stealth or small mission"}
 COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor", "ork": "poor", "tyranid": "poor",
           "pirate": "middle", "traitor": "middle", "halfcult": "middle",
-          "traitor_elite": "rich"}
+          "traitor_elite": "rich", "tau": "rich", "kroot": "kinband"}
 VEHICLE_KIND = {
     "poor": "technicals/buggies/scrap walkers; APC = armoured hauler; tank = scrap crawler",
     "middle": "Sentinels, Tauroxes, Chimeras, the odd Leman Russ",
     "rich": "Taurox Primes, Chimeras, Leman Russ; in a whole-Light fight, air (a gunship)",
 }
 VEHICLE_KIND["ork"] = "warbike, buggy, deffkopta or deff dread; APC = a trukk; tank = a battlewagon (orks.md)"
+VEHICLE_KIND["tau"] = "a Piranha; APC = a Devilfish; tank = d6 1-4 a Hammerhead, 5-6 a Riptide: roll_enemy.py tau 1 role=riptide (tau.md)"
+VEHICLE_KIND["kroot"] = "no vehicles: light = one Krootox, APC = two, tank = three: roll_enemy.py tau N role=krootox_rider or role=krootox_rampager"
 COMPLICATION = {1: "reinforcements (a d6 each beat)", 2: "a second force arriving",
                 3: "a flank", 4: "a fallback plan already in place"}
 
@@ -35,6 +37,7 @@ col, base = COLUMN[league], BASE[mission]
 r = d(2)
 if col == "poor":   mult = r + 3
 elif col == "middle": mult = r + 2
+elif col == "kinband": mult = 2.5 if r == 1 else 3  # Kroot on their own (tested day 55)
 else:               mult = 1.5 if r == 1 else 2
 count = int(base * mult) * (2 if league == "tyranid" else 1)  # Tyranids: twice the army (the player, day 55)
 print(f"MISSION TYPE: {NAME[mission]} (base {base}) | LEAGUE: {league} ({col} column)")
@@ -45,6 +48,9 @@ if league == "halfcult":
 elif league == "tyranid":
     print(f"  then: python3 wh40k_gear/roll_enemy.py tyranid {count}   (no wealth, no team; add scouts for stage 1)")
     print("  ONLY THIS AREA'S SHARE: there are more on this world (tyranids.md, Never just a few). Set the stage: only 1, the scouts, is secret; from 2 on everyone knows, so tell the player.")
+elif league in ("tau", "kroot"):
+    print(f"  then: python3 wh40k_gear/roll_enemy.py tau {count}" + (" kroot" if league == "kroot" else "   (add farsight for the Enclaves; no wealth, no team)"))
+    if league == "tau": print("  pick the plan now: Kauyon (the trap) or Mont'ka (the killing blow); and do they offer terms first? (tau.md)")
 elif league == "ork":
     grots = count // 4
     print(f"  one in four is a gretchin (20 HP; orks.md): {grots} gretchin  +  roll_enemy.py ork {count - grots} WEALTH [team=NAME]")
@@ -62,7 +68,7 @@ if league == "tyranid":  # monsters in place of vehicles, on the same d6 (the pl
     pod = {"regular": v == 6, "whole": v >= 3}.get(mission, False)
     veh = f"{n} monster{'s' if n > 1 else ''}: add monsters={n} to the roll" if n else "no monster"
     print(f"MONSTERS (bugs have no vehicles): d6 {v} -> {veh}" + ("; and a Tyrannocyte lands 10 of the count in the middle of it" if pod else ""))
-else: print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league, VEHICLE_KIND[col])}]" if not veh.startswith("none") else ""))
+else: print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league) or VEHICLE_KIND[col]}]" if not veh.startswith("none") else ""))
 
 if mission in ("regular", "whole"):
     c = 1 if league == "tyranid" else d(4)  # there are always more of them

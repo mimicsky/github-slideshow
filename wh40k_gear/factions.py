@@ -61,6 +61,10 @@ F = [
  {"name":"The Broken Badge, renegade Arbites (fallen precinct)","type":"traitor_elite","favoured":["Arbites combat shotgun (shock shells)","Combat shotgun, semi-auto","Web pistol, Arbites pattern"]},
  # Tyranids (the player, day 55): no named teams; this row is only for the sector threat roll. Bestiary tyranids.md.
  {"name":"A Tyranid splinter fleet","type":"tyranid","favoured":[]},
+ # The T'au (day 55): these rows are only for the sector threat roll. Bestiary tau.md.
+ {"name":"A T'au sept's cadre","type":"tau","favoured":[]},
+ {"name":"The Farsight Enclaves (T'au rebels)","type":"tau","favoured":[]},
+ {"name":"A Kroot kinband","type":"tau","favoured":[]},
  # Orks (the player, day 55): the clans. Bestiary orks.md.
  {"name":"The Goffs","type":"ork","melee":0.75,"favoured":["Ork hand cannon 'Slugga'","Ork autogun 'Shoota'"],
   "units":[["Skarboy: ork two-handed axe 'Big Choppa' (orks.md, The Goffs)","C"],["'Ard Boy: door-shield + ork cleaver 'Choppa' (orks.md, 'Ard Boy)","U"]]},

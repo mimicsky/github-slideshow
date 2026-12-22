@@ -184,6 +184,16 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
   **Ranged threat:** its stare (~20 m, WIS vs 13 or lose the beat). Comes with 6-10 Genestealers and starts hidden. **Phase 2:** it leaves,
   and comes back for whoever is alone.
 
+### T'au
+
+(DM's, day 55; [tau.md](tau.md).)
+
+- **Commander.** The best pilot in the cadre, in a suit built for him. Monster template (90 HP); **armour class ceramite**; it jumps ~40 m a beat and fires two guns (a T'au plasma rifle and a missile pod, or two
+  fusion blasters). **Ranged threat:** all of it. **2 orders a beat, as a commander.** Two shield drones, each takes a hit a beat for him. **He offers terms first, and will talk again at half.** **Phase 2:** he goes up
+  and stays up, ~40 m over your heads, until his cadre is out; then he leaves. Saving them is the win he wants.
+- **Kroot War Shaper.** An old hunter who has eaten better men than you. Human boss template with **90 HP**, AL 2, bladestaff (AP 6, 2d6 + 5, 4 swings); six hounds and a Krootox Rampager. **Starts hidden. Ranged threat:**
+  a dart-bow (AP 4, 2d6 + 3, CON vs 13 or sickened). **Phase 2:** he drops back and eats: 20 HP if nobody stops him that beat.
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no

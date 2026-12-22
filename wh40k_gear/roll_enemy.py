@@ -7,6 +7,7 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
          ordinary people; Poor, Steady, or Good in rich places), ork (day 55; bestiary orks.md: poor column, big and
          strong, bad shots; its specialists always take their preset kit and their class's armour, one at most for every 5 orks),
          tyranid (day 55; bestiary tyranids.md; tyranids.py: broods of bugs, no wealth, kit or loot)
+         tau (day 55; bestiary tau.md; tau.py: teams of 5, issue kit, no wealth; add kroot or farsight)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
@@ -97,6 +98,12 @@ if "tyranid" in [a.lower() for a in sys.argv[1:3]]:  # the swarm carries nothing
     import tyranids
     if sys.argv[1].lower() == "wealth": sys.exit("tyranids have no wealth: they carry nothing")
     tyranids.main(sys.argv[2:])
+    sys.exit()
+if "tau" in [a.lower().replace("'", "") for a in sys.argv[1:3]]:  # issue kit, teams of 5: its own roller (day 55)
+    sys.path.insert(0, here)
+    import tau
+    if sys.argv[1].lower() == "wealth": sys.exit("the T'au have no wealth roll: everyone is issued the same good kit")
+    tau.main(sys.argv[2:])
     sys.exit()
 WEIGHTS = {"poor": {"C": 80, "U": 20, "R": 0}, "steady": {"C": 70, "U": 25, "R": 5}, "good": {"C": 55, "U": 35, "R": 10},
            "rich": {"C": 40, "U": 45, "R": 15}, "wealthy": {"C": 25, "U": 50, "R": 25}}
