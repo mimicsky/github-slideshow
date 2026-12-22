@@ -181,8 +181,6 @@ EPICS = [i["name"] for i in json.load(open(os.path.join(here, "pools.json"))) if
 TIER_SETS = {1: "Flak armour set", 2: "Reinforced flak set", 3: "Carapace inplate", 4: "Carapace armour set (carapace / plasteel tier)",
              5: "Heavy carapace set (heavy carapace / heavy plasteel tier)", 6: "Ceramite plate set", 7: "Ceramite-forged set", 8: "Adamantium plate set",
              9: "Heavy adamantium set"}
-ORK_TIERS = {5: "MEGA ARMOUR (heavy carapace / heavy plasteel tier, all over, no gaps)",
-             6: "MEGA ARMOUR, double-plated (ceramite tier, all over, no gaps)"}  # an ork's leader roll (day 55): it stops here
 # A chem-doctor's doses (the player, day 48): the first six are the d6 for a kit that names none.
 DRUGS = {"Frenzon": "+2 melee, -2 to block or parry", "Slaught": "+2 strike first and dodge, +1 STR",
          "Quicksilver": "+2 Athletics and moving", "Dead Shot": "+2 shooting", "Adrenaline": "+4 Perception, +1 shooting",
@@ -361,7 +359,7 @@ for n in range(count):
     # The leader roll (the player, day 48): the league's best armour tier rolls a d20 for a tier better.
     tiers = {r[0]: (r[2] if len(r) > 2 else 0) for r in P['armour']}
     top, at, lead = max(tiers.values()), tiers.get(armour, 0), []
-    while at and at >= top and at < (6 if mk == "ork" else 9):
+    while at and at >= top and at < 9 and mk != "ork":  # orks: armour goes with the class (the player, day 55)
         ld = random.randint(1, 20)
         lead.append(str(ld))
         if ld < 17: break
@@ -369,11 +367,13 @@ for n in range(count):
         if ld < 20: break
     if lead:
         if at > tiers[armour]:
-            armour = f"{(ORK_TIERS if mk == 'ork' else TIER_SETS)[at]} ** LEADER ROLL (d20 {', '.join(lead)}): up from {armour}"
+            armour = f"{TIER_SETS[at]} ** LEADER ROLL (d20 {', '.join(lead)}): up from {armour}"
         else:
             armour += f" (leader roll d20 {lead[0]}: keeps it)"
     # Skin armour (the player, day 48): a base armour class under whatever is worn; a gap shot still meets the skin.
     kit_text = head.split("): ", 1)[-1].replace("PRESET: ", "")
+    linked = next((a for c, a in P.get("class_armour", {}).items() if kit_text.startswith(c)), None)  # orks (day 55)
+    if linked: armour = f"{linked} [class]"
     if "SKITARIUS" in head:  # fully armoured: plate and limbs are heavy plasteel, no gaps
         armour = "Skitarii war plate: HEAVY PLASTEEL all over, arms and legs too (the heavy carapace / heavy plasteel tier; no gaps to shoot for)"
     elif OGRYN_KIT.search(kit_text) or (role_d20 >= 16 and role == "ogryn"):

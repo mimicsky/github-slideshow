@@ -29,37 +29,60 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Looks:** green hide like old leather, tusks, red eyes, a jaw like a bucket. Iron plates, checks, glyphs, trophies wired on.
   They laugh when they're hit.
 
-## Roles (the ork names)
+## The classes
 
-An ork specialist **always has the preset kit**. Each plays by its role in [roles.md](roles.md), plus this:
+(The player's list, day 55; the numbers are the DM's.) **Each class has its own armour and always wears it.** An ork specialist always has
+his class's kit. "Role" is what the roller calls him and the page he plays by ([roles.md](roles.md)). Armour: [catalogue](../catalogue/ork.md#ork-armour-drafted-for-the-player-day-55).
 
-| Role (the roller) | The ork | What's different |
-| --- | --- | --- |
-| Grunt | **Boy** | **Nothing special (the player, day 55): rolled and played as any grunt**, off the Boys' gun list (catalogue ork.md) |
-| Leader | **Nob** | 70 HP. Calls the Waaagh! |
-| Commander | **Kunnin' Nob** | 70 HP. A plan, and orders the others half follow: **one order a beat, and a d6 1-2 the ork does what he likes** |
-| Bodyguard | **'Ard Boy** | A door for a shield. **Takes hits for the Nob, and grins** |
-| Brute | **Skarboy** | 70 HP, the thickest hide (skin: flak) |
-| Grenadier | **Stikkbomma** | Throws two a beat; the second is -2 |
-| Heavy gunner | **Heavy Shoota Boy / Loota** | Won't take cover while firing |
-| Mortar team | **Lobba krew** | Three gretchin and a tube (counts as one ork); first round at a new spot is -4, not -2 |
-| Flamer | **Burna Boy** | As the role, but it never runs out; the burna also cuts doors and armour up close |
-| Demolitions | **Tankbusta / Bomb-squig Boy** | Goes for the biggest vehicle, whatever else is happening |
-| Plasma gunner | **Flash Git / Mega-blasta Boy** | Shows off: shoots at whoever looks most important |
-| Gunslinger | **Two-gun Boy** | |
-| Infiltrator | **Kommando** | **Quiet, for an ork.** No -2 past 20 m. Purple face paint (nobody ever saw a purple ork) |
-| Jumper | **Stormboy** | Jumps into melee; **a natural 1 on the jump and the pack goes off** (10 HP, he lands anywhere) |
-| Icon bearer | **Banner Nob** | 70 HP |
-| Psyker | **Weirdboy** | **+1 to his powers for every 10 orks up; Perils trigger 1-5.** Going Down with 20+ orks up, his head bursts: everyone within ~5 m takes a blast (2d6 + 3) |
-| Medic | **Painboy** | His patch gives 10 HP, **and a d6 1 takes 10 instead** |
-| Tech-adept | **Mek** | A dakka turret, a mega-blasta or a force field (as a refractor, ~5 m round him) |
-| Beast handler | **Runtherd** | **4 squig hounds** (HP 20 each, bite and hang on) or **10 gretchin** |
-| Fighter pilot | **Deffkopta pilot** | A light vehicle if the ground suits it (vehicles.md) |
+| Class | Role | HP | Armour (AL) | Carries | What he does |
+| --- | --- | --- | --- | --- | --- |
+| **Boy** | grunt | 60 | rolls it | rolls it | **Nothing special (the player)** |
+| **Warboss** | boss | 90 | **Mega Armour (7)** | Power Klaw or 'Uge Choppa, Heavy Shoota | [bosses.md, Orks](bosses.md#orks). Waaagh! twice, always takes a challenge |
+| **Nob** | leader | 70 | **'Eavy Armour (6)** | Big Choppa, Kustom Shoota, now and then a Power Klaw | +1 to his Boyz. Calls the Waaagh! |
+| **Meganob** | leader (rare) | 70 | **Mega Armour (7)** | Power Klaw and Kustom Shoota, or a Killsaw | A Nob who walks through fire. **~10 m a beat, never runs** |
+| **Mekboy** | tech-adept | 60 | **'Eavy Plates (4)** | a dakka turret, a Mega-blasta or a force field | **The field:** as a refractor, everyone within ~5 m of him. Fixes a vehicle 1 hull point a beat |
+| **Painboy** | medic | 60 | **Studded 'Ide (2)** | 'Urty Syringe, saw-cleaver, rarely a Power Klaw | A patch gives 10 HP, **and a d6 1 takes 10.** The syringe: a hit and CON 13 or sickened |
+| **Weirdboy** | psyker | 60 | **'Ide an' Rags (0)** | copper staff | **+1 to his powers for every 10 orks up; Perils on 1-5.** Going Down with 20+ up, his head bursts: ~5 m, 2d6 + 3 |
+| **Runtherd** | beast handler | 60 | **Flak 'Ide (3)** | Grabba Stikk or Grot-Prod | **4 squig hounds or 10 gretchin,** and always **one swarm of snotlings.** Down, they all scatter |
+| **Kommando** | infiltrator | 60 | **Studded 'Ide (2)**, painted | silenced Slugga and Stabba, Big Choppa and Stun Bomb, or a Scoped Big Shoota | **The only quiet orks.** No -2 past ~20 m |
+| **Stormboy** | jumper | 60 | **Studded 'Ide (2)**, a uniform | rokkit pack, Choppa, Slugga | Jumps into melee. **A natural 1 and the pack goes off:** 10 HP, he lands anywhere |
+| **Burna Boy** | flamer | 60 | **Flak 'Ide (3)** and a mask | Burna | Never runs out. **Fire can't set him alight** |
+| **Tankbusta** | demolitions | 60 | **'Eavy Plates (4)** | Rokkit Launcha, a Tankhammer or 2 bomb squigs | Goes for the biggest vehicle, whatever else is happening |
+| **Flash Git** | plasma gunner | 70 | **'Eavy Armour (6)**, gold on it | Snazzgun with a gitfinda | **No -2 past ~20 m.** Shoots whoever looks most important |
+| **Beast Snagga Boy** | beast snagga | 60 | **Flak 'Ide (3)**, monster hide | Choppa and Slugga, a harpoon (Stikka) or a Thump Gun | **No Hurt or Badly hurt penalty. +2 against anything bigger than a man** (vehicles, Ogryns, monsters, a mount) |
+
+**The rest of the mob** (not on the player's list; kept so every role has someone in it):
+
+- **'Eavy Armour (6):** the **Kunnin' Nob** (commander, 70 HP: **one order a beat, and a d6 1-2 the ork does what he likes**), the **Banner Nob**
+  (icon bearer, 70 HP), the **'Ard Boy** (bodyguard: a door for a shield, takes hits for the Nob, and grins).
+- **'Eavy Plates (4):** the **Skarboy** (brute, 70 HP, skin: flak).
+- **Studded 'Ide (2):** the **Deffkopta pilot** (a light vehicle if the ground suits it: vehicles.md).
+- **Boyz with a special gun, who roll armour like any Boy:** the **Stikkbomma** (grenadier: throws two a beat, the second -2), the **Heavy
+  Shoota Boy** and the **Loota** (heavy gunners: won't take cover while firing), the **Mega-blasta Boy,** the **Two-gun Boy,** the **Lobba krew** (three
+  gretchin and a tube, counts as one ork; first round at a new spot is -4).
 
 **Orks have no** snipers, vox men, assassins, blademasters, chem-doctors, veterans or bomb zealots.
 
-**Gretchin:** knee-high, sneaky, cowardly. **20 HP, no state penalties, DEX +2, a pipe gun or a knife.** They run as soon as
-their Runtherd is Down. They steal: anything dropped near one is gone next beat.
+### Gretchin
+
+Waist-high, sneaky, cowardly, and cleverer than the orks who kick them. **One in four of any ork force.** They do the work, crew the
+big guns and go in first when somebody has to find the mines.
+
+- **20 HP, no state penalties, DEX +2, no armour (AL 0).** STR 10.
+- **Grot Blasta:** a pistol that's mostly rust: AP 1, 2d6 + 2, 2 shots, no -2 past ~20 m (they aim). Or a knife (AP 4, 2d6 + 1).
+- **They hide first.** In cover they're -2 to hit.
+- **They steal:** anything dropped near one is gone next beat.
+- **They run when their Runtherd is Down,** or when half of them are. They'll surrender, and they talk.
+
+### Snotlings
+
+Knee-high, not very bright, delighted by everything. **Not soldiers: they come with a Runtherd, one swarm each, on top of the count.**
+
+- **A swarm is about ten of them: 20 HP for the lot, AL 0.** ~10 m a beat.
+- **They pile on.** No damage through any armour (AP 0, 2d6 on bare skin). **Anyone they reach is -2 on everything and can't sprint** till they're
+  off: they're in his boots, up his back, pulling his pins.
+- **A shot or a cut only gets one or two (5 HP). A blast, a flame or a kick (your move, STR) clears them.**
+- **On a d6 of 1 each beat, they find something shinier** and leave.
 
 **Squigs:** a mouth on legs. A **hound** is 20 HP, ~30 m a beat, bites as a light melee weapon and hangs on (the pinned rule:
 roles.md, Beast handler). A **bomb squig** is 10 HP, runs ~30 m a beat at the nearest vehicle or crowd and goes off as a krak.

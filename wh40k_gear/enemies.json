@@ -5037,11 +5037,23 @@
      "C"
     ],
     [
+     "Nob: ork autogun 'Kustom Shoota' + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
      "Nob: ork chain axe 'Chain-choppa' + ork autogun 'Twin Shoota'",
      "U"
     ],
     [
      "Nob: ork power fist 'Power Klaw' + ork hand cannon 'Slugga'",
+     "R"
+    ],
+    [
+     "Meganob: ork power fist 'Power Klaw' + ork autogun 'Kustom Shoota'",
+     "R"
+    ],
+    [
+     "Meganob: ork two-handed power blade 'Killsaw' (a spinning saw)",
      "R"
     ]
    ],
@@ -5131,7 +5143,7 @@
    ],
    "plasma gunner": [
     [
-     "Flash Git: ork battle rifle 'Snazzgun' + ork cleaver 'Choppa'",
+     "Flash Git: ork battle rifle 'Snazzgun' (gitfinda sight) + ork cleaver 'Choppa'",
      "C"
     ],
     [
@@ -5151,8 +5163,12 @@
      "C"
     ],
     [
-     "Kommando: ork two-handed axe 'Big Choppa' + 2 frag grenades 'Stikkbomb' + face paint",
+     "Kommando: ork two-handed axe 'Big Choppa' + stun grenade 'Stun Bomb' + face paint",
      "U"
+    ],
+    [
+     "Kommando: ork heavy stubber 'Scoped Big Shoota' (scoped) + ork knife 'Stabba'",
+     "R"
     ]
    ],
    "jumper": [
@@ -5175,8 +5191,12 @@
    ],
    "medic": [
     [
-     "Painboy: med-kit of pliers and staples + syringe spike full of something green + saw-cleaver",
+     "Painboy: med-kit of pliers and staples + syringe spike 'Urty Syringe' + saw-cleaver",
      "C"
+    ],
+    [
+     "Painboy: med-kit of pliers and staples + syringe spike 'Urty Syringe' + ork power fist 'Power Klaw'",
+     "R"
     ]
    ],
    "tech-adept": [
@@ -5208,6 +5228,20 @@
      "Deffkopta pilot: goggles + ork hand cannon 'Slugga'",
      "U"
     ]
+   ],
+   "beast snagga": [
+    [
+     "Beast Snagga Boy: ork cleaver 'Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Beast Snagga Boy: ork throwing spear 'Stikka' (a harpoon on a chain) + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "Beast Snagga Boy: ork grenade launcher 'Thump Gun' + ork knife 'Stabba'",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -5223,6 +5257,31 @@
     "Ork revolver 'Six Shoota'",
     "C"
    ]
-  ]
+  ],
+  "class_armour": {
+   "Meganob": "MEGA ARMOUR (heavy carapace tier, all over, no gaps)",
+   "Nob": "'Eavy Armour (carapace)",
+   "Kunnin' Nob": "'Eavy Armour (carapace)",
+   "Banner Nob": "'Eavy Armour (carapace)",
+   "'Ard Boy": "'Eavy Armour (carapace)",
+   "Flash Git": "'Eavy Armour (carapace), gold plate and teef",
+   "Hired Flash Git": "'Eavy Armour (carapace), gold plate and teef",
+   "Mek": "'Eavy Plates (carapace inplate), welding mask",
+   "Tankbusta": "'Eavy Plates (carapace inplate), a blast-plate",
+   "Bomb-squig Boy": "'Eavy Plates (carapace inplate), a blast-plate",
+   "Skarboy": "'Eavy Plates (carapace inplate)",
+   "Big Skarboy": "'Eavy Plates (carapace inplate)",
+   "Burna Boy": "Flak 'Ide, layers of it (reinforced flak), welding mask: fire can't set him alight",
+   "Runtherd": "Flak 'Ide, layers of it (reinforced flak), bitten through and mended",
+   "Beast Snagga": "Flak 'Ide, layers of it (reinforced flak), off something enormous",
+   "Kommando": "Studded 'Ide (flak), painted and muffled",
+   "Stormboy": "Studded 'Ide (flak), a uniform with real buttons",
+   "Deffkopta pilot": "Studded 'Ide (flak), goggles",
+   "Painboy": "Studded 'Ide (flak), a butcher's apron",
+   "Weirdboy": "'Ide an' Rags, no armour; bells and copper",
+   "Squig rider": "Flak 'Ide, layers of it (reinforced flak)",
+   "Warbiker": "Studded 'Ide (flak), goggles",
+   "Ammo runt": "No armour (a gretchin: 20 HP)"
+  }
  }
 }

@@ -12,7 +12,7 @@ the same point does it change that one point (the basic sniper moves after two
 shots; a cultist sniper doesn't move); everything else in the main entry still
 applies.
 
-**Orks** (day 55) have their own list of who has which role, their names and what's different: [orks.md, Roles](orks.md#roles-the-ork-names).
+**Orks** (day 55) have their own list of who has which role, their names and what's different: [orks.md, The classes](orks.md#the-classes).
 The "Who has it" lines here are for the human leagues.
 
 **A role's ability beats a league's rule where the two clash** (settled by the player, Ash on Ostrava day 48): a

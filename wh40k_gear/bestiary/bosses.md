@@ -163,7 +163,7 @@ one is a real boss fight: las can't touch him, and hellguns only hurt on a crit 
 ### Orks
 
 - **Warboss** (a human boss, greener). The biggest ork there is: human boss template with **90 HP**, an honour guard of Nobs, and
-  **mega armour** (heavy carapace all over; he can't sprint). A power klaw and the loudest gun. **Calls the Waaagh! twice a
+  **Mega Armour** (AL 7 all over, hits as STR 60, can't sprint or dodge: catalogue ork.md). A Power Klaw or an 'Uge Choppa, and a Heavy Shoota. **Calls the Waaagh! twice a
   fight. He always takes a challenge.** Kill him and the band brawls for **2** beats (no d6), then half of it goes home.
 - **Squiggoth.** A walking hill of teeth with a howdah on its back. Monster template; **armour class carapace**; **ranged
   threat:** the four orks and the heavy shoota up top. **Phase 2:** the howdah breaks loose and it charges whatever hurt it,
