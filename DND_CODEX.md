@@ -1942,11 +1942,11 @@ the card until the story changes it (a force wiped out, a new one arriving).
 | d20 | Kind | The nine rolls |
 | --- | --- | --- |
 | **1-11** | **Contested** | As in the next table |
-| **12-15** | **The Imperium holds it** | 7-9 allies and 0-2 enemies. Allies roll a d20 for who holds it (garrisons, precincts, a naval station, a forge). Most worlds are quiet. **Always 3 open slots, and whatever comes in is an enemy** |
+| **12-15** | **The Imperium holds it** | 7-9 allies and 0-2 enemies. Allies roll a d100 for who holds it (garrisons, precincts, a naval station, a forge). Most worlds are quiet. **Always 3 open slots, and whatever comes in is an enemy** |
 | **16-17** | **The Great Game** | **Every enemy is a cult:** one for each god first, then more. They're at war with each other as much as with you. 2 allies, 4 cults, 3 at 70/30 |
 | **18-20** | **One enemy's ground** | Every enemy roll is the same league (its different teams; cultists make it the Great Game; never Necrons). 2 allies, 4 enemies, 3 at 70/30 |
 
-**How rare each one is (the player, day 55):** on each enemy roll, a d100: cultists 26, traitor soldiers 22, pirates 17, raiders 15, traitor elites 9, T'au 6, **orks 3, Tyranids 1, Necrons 1.** Orks end sectors and Tyranids end worlds: **if one's there, it's a story of its own.** The T'au are a border war, so they turn up more. (A sector with its own lore keeps its own weights.)
+**How rare each one is (the player, day 55):** on each enemy roll, a d100: **cultists 40** ('there's a bunch of different ones and they're almost all there'), traitor soldiers 17, pirates 13, raiders 12, traitor elites 7, T'au 6, **orks 3, Tyranids 1, Necrons 1.** Orks end sectors and Tyranids end worlds: **if one's there, it's a story of its own.** The T'au are a border war, so they turn up more. (A sector with its own lore keeps its own weights.)
 
 **Nine rolls in a contested sector (the player's numbers):**
 
@@ -1964,6 +1964,7 @@ the story has already named** (enemies and allies).
   roll their **god** first (the sector's god weights), then a cult of that god.
 - **Orks also roll how they got here, a d6** (the player, day 55; bestiary orks.md): 1-2 wild orks grown from an old war's spores, and nobody knows; 3-5 an invasion; 6 an ork home. The last two everyone knows about.
 - **Necrons roll whether anyone knows, a d6** (the player, day 55; bestiary necrons.md): 1-4 a hidden dynasty, asleep under one of the worlds, and nobody knows; 5-6 a known one, awake. **An ally who's here for a hidden one is looking for it, and won't say why.**
+- **The first ally is always the Militarum** (the player, day 55: 'basically everywhere'), a d6: 1-3 a regiment's garrison, 4-5 a fortress or firebase, 6 a Tempestus Scions company. It can turn up on any world.
 - **An ally roll:** **roll again for which enemy they're here for** (an even roll across the leagues in play), then a d6:
 
 | Here for | d6 |
@@ -1971,13 +1972,14 @@ the story has already named** (enemies and allies).
 | **Cultists** | 1-3 an Ordo Hereticus cell (an Inquisitor's team) · 4-5 a Sisters of Battle mission · 6 an Ecclesiarchy war-crusade |
 | **Traitors, traitor elites** | 1-3 a Militarum regiment's garrison · 4-5 a Militarum fortress or firebase · 6 a Tempestus Scions company |
 | **Pirates, raiders** | 1-4 a Navy patrol squadron · 5 a naval station · 6 a Rogue Trader |
-| **Orks** | 1-4 a Militarum front line · 5-6 a Space Marine strike force (rare, big) |
-| **The T'au** | 1-3 a Militarum regiment holding the border · 4-5 an Ordo Xenos team or a Deathwatch kill-team · 6 a Space Marine strike force (rare, big) |
-| **Necrons** | 1-2 a Mechanicus explorator fleet (it wants what they have) · 3-5 an Ordo Xenos team or a Deathwatch kill-team · 6 a Space Marine strike force (rare, big) |
+| **Orks** | 1-5 a Militarum front line · 6 a Space Marine strike force (rare, big) |
+| **The T'au** | 1-4 a Militarum regiment holding the border · 5-6 an Ordo Xenos team or a Deathwatch kill-team |
+| **Necrons** | 1-2 a Mechanicus explorator fleet (it wants what they have) · 3-6 an Ordo Xenos team or a Deathwatch kill-team |
 | **Tyranids** | 1-3 a Militarum army, dug in and losing · 4-5 an Ordo Xenos team or a Deathwatch kill-team · 6 a Space Marine strike force (rare, big) |
 | **Commoners** | 1-3 a PDF garrison · 4-6 an Arbites precinct |
 
 - **Already on the card: roll again.**
+- **Space Marines are rare, and they answer things (the player, day 55: 'if there's an ork invasion or a Tyranid invasion, the Space Marines would come out').** With orks (not wild ones nobody knows about), Tyranids or woken Necrons on the card and no Marines yet: the mission-closing d6 brings something on a **5-6** instead of a 6, and what comes is **a Space Marine strike force on a d6 of 4-6.** They don't use up an open slot, and they come even if there's none left. The story can call them: `arrive=marines`. (The dice are the DM's.)
 - **A double (the player, day 55: 'a fat double orc invasion comes out of nowhere'):** when an enemy comes in, a hidden d6: a **6** (**4-6 where the Imperium holds the sector**) and **two forces of it arrive at once.** The story can call it: `arrive=ork double`. Never Necrons.
 - **Open slots: how a sector changes.** Orks come in, Space Marines arrive, something happens. **The story fills a slot** when it gives a reason: `roll_sector.py SECTOR arrive=ork` (or any league, or `arrive=ally`). **If the story hasn't, a hidden d6 each time a mission closes: on a 6 something arrives,** and the dice say who
   (`roll_sector.py SECTOR arrive`, the same 70/30). (The d6 is the DM's.) From then on it's on the card and worlds can roll it. **The player learns it the way anyone would:** vox traffic, refugees, a ship that doesn't answer. No slots left: the sector is full till something in it is wiped out.

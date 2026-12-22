@@ -17,6 +17,9 @@ On top of the nine, free: cultists and commoners (always there) and whoever the 
 An ENEMY roll: a d100 on the sector's league weights, then the named team inside that league (factions.py). Cultists roll
   their god first (the sector's god weights), then a cult of that god (weighted by the sector's "cults": 4 common, 2 uncommon,
   1 rare or not listed).
+THE FIRST ALLY is always the Militarum (the player, day 55: 'basically everywhere'), a d6 for what kind, and it can be on any world.
+SPACE MARINES are rare and they ANSWER things (the player, day 55): with orks (not wild ones), Tyranids or woken Necrons on the card and no Marines yet, an arrival is a
+  Space Marine strike force on a d6 of 4-6, and it needs no open slot. arrive=marines when the story says so.
 An ALLY roll: which enemy on the card they're here for (an even roll across the leagues in play, the always-there ones
   included), then a d6 on that league's ally table. The enemies are settled first, so the allies have someone to be here for.
 OPEN SLOTS (the player, day 55): a d3 more, left undecided. The story fills them: orks come in, Space Marines arrive. They count for nothing until then.
@@ -48,15 +51,17 @@ ALLIES = {  # d6: (top number, who)
                 (6, "an Ecclesiarchy war-crusade (Frateris militia and a preacher)")],
     "traitor": [(3, "a Militarum regiment's garrison"), (5, "a Militarum fortress or firebase"), (6, "a Tempestus Scions company")],
     "pirate": [(4, "a Navy patrol squadron"), (5, "a naval station"), (6, "a Rogue Trader")],
-    "ork": [(4, "a Militarum front line"), (6, "a Space Marine strike force (rare, big)")],
-    "tau": [(3, "a Militarum regiment holding the border"), (5, "an Ordo Xenos team or a Deathwatch kill-team"), (6, "a Space Marine strike force (rare, big)")],
-    "necron": [(2, "a Mechanicus explorator fleet (it wants what they have)"), (5, "an Ordo Xenos team or a Deathwatch kill-team"), (6, "a Space Marine strike force (rare, big)")],
+    "ork": [(5, "a Militarum front line"), (6, "a Space Marine strike force (rare, big)")],
+    "tau": [(4, "a Militarum regiment holding the border"), (6, "an Ordo Xenos team or a Deathwatch kill-team")],
+    "necron": [(2, "a Mechanicus explorator fleet (it wants what they have)"), (6, "an Ordo Xenos team or a Deathwatch kill-team")],
     "tyranid": [(3, "a Militarum army, dug in and losing"), (5, "an Ordo Xenos team or a Deathwatch kill-team"),
                 (6, "a Space Marine strike force (rare, big)")],
     "commoner": [(3, "a PDF garrison"), (6, "an Arbites precinct")],
 }
-HOLD = [(4, "a Militarum regiment's garrison"), (6, "a Militarum fortress or firebase"), (9, "a PDF garrison"), (11, "an Arbites precinct"), (13, "a Navy patrol squadron"), (14, "a naval station"),
-        (16, "a Sisters of Battle mission"), (17, "an Ordo Hereticus cell (an Inquisitor's team)"), (18, "a Mechanicus forge"), (19, "a Rogue Trader"), (20, "a Space Marine outpost (rare, big)")]  # d20: who holds an Imperium sector
+HOLD = [(20, "a Militarum regiment's garrison"), (32, "a Militarum fortress or firebase"), (47, "a PDF garrison"), (59, "an Arbites precinct"), (70, "a Navy patrol squadron"), (77, "a naval station"),
+        (85, "a Sisters of Battle mission"), (90, "an Ordo Hereticus cell (an Inquisitor's team)"), (95, "a Mechanicus forge"), (99, "a Rogue Trader"), (100, "a Space Marine outpost (rare, big)")]  # d100: who holds an Imperium sector
+GUARD = [(3, "a Militarum regiment's garrison"), (5, "a Militarum fortress or firebase"), (6, "a Tempestus Scions company")]  # d6: the first ally, always
+MARINES = "a Space Marine strike force (rare, big)"
 KINDS = {"contested": (11, "contested: a bit of everyone"), "imperium": (15, "the Imperium holds it"), "game": (17, "the Great Game: the gods' cults are at war over it"), "held": (20, "one enemy's ground")}
 KIND = None  # the story's word on it (kind=NAME)
 ALLIES["traitor_elite"], ALLIES["raider"] = ALLIES["traitor"], ALLIES["pirate"]
@@ -104,8 +109,13 @@ def ally(card, leagues):
 
 
 def holder(card):
-    x = d(20)
-    return next(n for top, n in HOLD if x <= top), "imperium", f"d20 {x}"
+    x = d(100)
+    return next(n for top, n in HOLD if x <= top), "imperium", f"d100 {x}"
+
+
+def guard(card):
+    x = d(6)
+    return next(n for top, n in GUARD if x <= top), "imperium", f"the Militarum is everywhere, d6 {x}"
 
 
 def ork_way(known):
@@ -176,7 +186,8 @@ def new_card():
     for league in [f["type"] for f in story] + [got[i][1] for i in got]:
         if league not in play:
             play.append(league)
-    got.update({i: fresh(holder, taken) if kind == "imperium" else fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally"})
+    got[0] = fresh(guard, taken)
+    got.update({i: fresh(holder, taken) if kind == "imperium" else fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally" and i})
     for i, side in enumerate(sides):
         out.append(row(i + 1, side, why[i], got[i]))
         if side == "enemy":
@@ -218,19 +229,27 @@ def arrive(path, want, double=False):
     a, z = find(lines)
     slot = next((i for i in range(a, z) if "OPEN SLOTS:" in lines[i]), None)
     m = re.search(r"OPEN SLOTS: (\d+) of (\d+)", lines[slot]) if slot is not None else None
-    if not m or int(m[1]) < 1:
+    _, enemies, allies, ways, kind = read_card(path, s["name"])
+    big = [bare(l) for n, l in enemies if bare(l) == "Tyranids" or bare(l) == "orks" and "WILD" not in ways.get(n, "") or bare(l) == "Necrons" and "HIDDEN" not in ways.get(n, "")]
+    call = big and not any("Space Marine" in n for n, _ in allies)  # something big enough to bring the Marines, and none here yet
+    full = not m or int(m[1]) < 1
+    if full and want != "marines" and not (call and not want):
         sys.exit("no open slot left on this card: the sector is full (something has to be wiped out first)")
-    _, enemies, allies, _, kind = read_card(path, s["name"])
+    x = d(6)
+    marines = want == "marines" or call and not want and (x >= 4 or full)
     taken = {n for n, _ in enemies + allies}
     back = {v: k for k, v in LABEL.items()} | {bare(v): k for k, v in LABEL.items()}
     play = list(dict.fromkeys(["cultist", "commoner"] + [back[l] for _, l in enemies if l in back]))
-    if want and want not in LABEL and want != "ally" or want == "commoner":
-        sys.exit(f"arrive= one of: ally, {', '.join(k for k in LABEL if k != 'commoner')}")
+    if want and want not in LABEL and want not in ("ally", "marines") or want == "commoner":
+        sys.exit(f"arrive= one of: ally, marines, {', '.join(k for k in LABEL if k != 'commoner')}")
     r = d(100)
     held = "Imperium holds" in kind
-    side = "ally" if want == "ally" or not want and r > 70 and not held else "enemy"
+    side = "ally" if marines or want == "ally" or not want and r > 70 and not held else "enemy"
     why = f"ARRIVED, {'the story' if want else 'the Imperium holds it, so an enemy' if held else f'd100 {r}'}"
-    if side == "enemy":
+    if marines:
+        why = "ARRIVED, " + ("the story" if want else f"d6 {x}: the Marines answer")
+        got, extra = (MARINES, back.get(big[0], "imperium") if big else "imperium", "no open slot used"), []
+    elif side == "enemy":
         if want:
             s["leagues"] = {want: 100}
         got = fresh(enemy, taken)
@@ -240,7 +259,8 @@ def arrive(path, want, double=False):
     x = d(6)
     double = side == "enemy" and got[1] != "necron" and (double or x >= (4 if held else 6))
     n = 1 + max(int(x[1]) for l in lines[a:z] if (x := re.match(r"\s*(\d+)\. ", l)))
-    lines[slot] = lines[slot].replace(m[0], f"OPEN SLOTS: {int(m[1]) - 1} of {m[2]}")
+    if not marines:
+        lines[slot] = lines[slot].replace(m[0], f"OPEN SLOTS: {int(m[1]) - 1} of {m[2]}")
     t = re.search(r"(\d+) enemy forces, (\d+) allies", lines[z])
     lines[z] = lines[z].replace(t[0], f"{int(t[1]) + (side == 'enemy') + double} enemy forces, {int(t[2]) + (side == 'ally')} allies")
     if side == "enemy" and LABEL[got[1]] not in lines[z]:
