@@ -35,3 +35,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1530 Hearthgate's north gate, the blight check: Sergeant Okonjo knows Tamsin's face and tells him to step down.
 - ~1531 Tamsin takes Okonjo aside; the sergeant says his piece and asks if there's trouble coming.
 - ~1532-1534 The old toll room: Okonjo told of the heretics and of Dray; he'll search everyone at the north gate and call it the blight.
+- ~1536 Okonjo given the signs to look for (thorns, wrapped sores, the sweet smell, cloudy jars) and told everyone should eat the bread.
+- ~1600 The Lower Quay, ~100 m from the Lamps pier; Agna's cart unloads.
