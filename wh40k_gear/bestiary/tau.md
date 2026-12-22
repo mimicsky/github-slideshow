@@ -129,7 +129,12 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 
 - **It works for anyone:** the gue'vesa carry them. A pulse rifle holds **36 shots.** **No Imperial pack or coupling charges it,** so what's in it is what there is: a d6, 1-3 a third of it, 4-6 two thirds.
 - **It's xenos tech.** The Mechanicus calls it heresy, and most of the Imperium would hang a man for it. The Ordo Xenos wants to know where it came from.
-- **No human can drive a suit.** A drone taken whole is worth more to a tech-adept than to a gunner.
+- **Can you steal a battlesuit? (The player asked, day 55; the DM's call.) Steal it, yes. Drive it, no.**
+  - **Taking it whole:** a haywire or EMP grenade kills it for a beat; get to it in that beat and pull the pilot out (STR vs 15). Shot to pieces first, it's a wreck: a d6, 5-6 it's whole enough to matter.
+  - **Getting in:** it's built round a T'au body and wired to its own pilot. **Anyone else, it cooks: straight to Down.** (One telling of the Brightsword killing has an Imperial saboteur burnt to a crisp that way.)
+  - **Moving it:** a Crisis suit is ~2.5 tonnes. A lifter, a Valkyrie's hold, or not at all.
+  - **Its guns** come off for a tech-adept, a day's work each. Too heavy to carry: they need a vehicle's mount. No Imperial power charges them either.
+- A drone taken whole is worth more to a tech-adept than to a gunner.
 
 ## Who they are
 
