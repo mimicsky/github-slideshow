@@ -1937,7 +1937,18 @@ Maelstrom's edge (the campaign's world file, The sector), so the space lanes are
 party enters a new one: `python3 wh40k_gear/roll_sector.py SECTOR`. **The whole roll is hidden (the player, day 55): it saves itself in the DM notes and shows nothing, dice included.** Every world and mission there uses
 the card until the story changes it (a force wiped out, a new one arriving).
 
-**Nine rolls (the player's numbers):**
+**First, a d20: what kind of sector it is** (the player, day 55: 'it's just all cultists', 'this is an Imperium controlled sector'; the odds are the DM's). Hidden like the rest. The story can say instead (`kind=NAME`).
+
+| d20 | Kind | The nine rolls |
+| --- | --- | --- |
+| **1-11** | **Contested** | As in the next table |
+| **12-15** | **The Imperium holds it** | 7-9 allies and 0-2 enemies. Allies roll a d20 for who holds it (garrisons, precincts, a naval station, a forge). Most worlds are quiet. **Always 3 open slots, and whatever comes in is an enemy** |
+| **16-17** | **The Great Game** | **Every enemy is a cult:** one for each god first, then more. They're at war with each other as much as with you. 2 allies, 4 cults, 3 at 70/30 |
+| **18-20** | **One enemy's ground** | Every enemy roll is the same league (its different teams; cultists make it the Great Game; never Necrons). 2 allies, 4 enemies, 3 at 70/30 |
+
+**How rare each one is (the player, day 55):** on each enemy roll, a d100: cultists 26, traitor soldiers 22, pirates 17, raiders 15, traitor elites 9, T'au 6, **orks 3, Tyranids 1, Necrons 1.** Orks end sectors and Tyranids end worlds: **if one's there, it's a story of its own.** The T'au are a border war, so they turn up more. (A sector with its own lore keeps its own weights.)
+
+**Nine rolls in a contested sector (the player's numbers):**
 
 | Roll | What it is |
 | --- | --- |
@@ -1967,6 +1978,7 @@ the story has already named** (enemies and allies).
 | **Commoners** | 1-3 a PDF garrison · 4-6 an Arbites precinct |
 
 - **Already on the card: roll again.**
+- **A double (the player, day 55: 'a fat double orc invasion comes out of nowhere'):** when an enemy comes in, a hidden d6: a **6** (**4-6 where the Imperium holds the sector**) and **two forces of it arrive at once.** The story can call it: `arrive=ork double`. Never Necrons.
 - **Open slots: how a sector changes.** Orks come in, Space Marines arrive, something happens. **The story fills a slot** when it gives a reason: `roll_sector.py SECTOR arrive=ork` (or any league, or `arrive=ally`). **If the story hasn't, a hidden d6 each time a mission closes: on a 6 something arrives,** and the dice say who
   (`roll_sector.py SECTOR arrive`, the same 70/30). (The d6 is the DM's.) From then on it's on the card and worlds can roll it. **The player learns it the way anyone would:** vox traffic, refugees, a ship that doesn't answer. No slots left: the sector is full till something in it is wiped out.
 - **A new sector:** add it to `wh40k_gear/sectors.json` first, from its lore (league and god weights add up to 100; which cults are
@@ -1986,12 +1998,13 @@ asked for help, or turn up; they have their own orders.
 
 | Roll | What it is |
 | --- | --- |
-| **Main enemy** | An even roll across the card's enemies, the story's named ones included |
+| **Main enemy** | One of the card's enemies, the story's named ones included. **Not an even roll (the player, day 55):** most leagues have 4 tickets, traitor elites and the T'au 3, orks and Tyranids 2, Necrons 1 |
 | **A second enemy** | A d6: 5-6, one more off the card |
 | **An ally** | A d6: 4-6, one of the card's allies who is here for someone on this world |
 
 - **Cultists and commoners are on every world,** as they're on every card.
-- **A hidden Necron tomb is never the only enemy there.** Nobody knows about it, so the second enemy, the trouble everyone can see, is certain.
+- **A hidden Necron tomb is never the only enemy there.** Nobody knows about it, so the second enemy, the trouble everyone can see, is certain. And it's under **one** world: once a world has it, no other world rolls it.
+- **Where the Imperium holds the sector,** a d6 first: 1-4 and it's a quiet world, only the local cults and gangs. An ally is there on 2-6. **In the Great Game** a second cult is there on 3-6, and the two are already fighting when you arrive.
 - **When:** the first time a world matters and the story hasn't already settled who's on it. **The story beats the dice,** and a world keeps its roll.
 - **A mission there** takes its enemy from the world's roll; a second mission can use the second enemy.
 - **The same block holds everywhere else a die brings an enemy:** a major attack, and a ship waiting when the party leaves. They come **off the sector's card,** or they're someone the story has already named or sent.

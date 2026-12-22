@@ -6,10 +6,14 @@ Usage: python3 roll_world.py "WORLD" [card=FILE] [sector=NAME] [show]
   sector=NAME  which card, if the file holds more than one (default: the last one in it)
 
 The sector roll sets the list; a world only rolls from it. A race the sector didn't roll can't be on a world in it.
-  MAIN ENEMY    an even roll across the card's enemies (the story's named ones included)
+  MAIN ENEMY    one of the card's enemies (the story's named ones included), by tickets, not evenly (the player, day 55: 'some of them should be more or less'):
+                most leagues 4, traitor elites and the T'au 3, orks and Tyranids 2, Necrons 1
   SECOND ENEMY  a d6, 5-6: one more, a different one
   AN ALLY       a d6, 4-6: one of the card's allies who is here for someone on this world
 A HIDDEN NECRON TOMB  is never the only enemy: nobody knows it's there, so the second enemy, the one everybody sees, is certain.
+  And it's under ONE world: once a world has it, no other world rolls it.
+WHERE THE IMPERIUM HOLDS THE SECTOR  a d6 first: 1-4 a quiet world, only the local cults and gangs; an ally on 2-6.
+THE GREAT GAME  a second cult on 3-6, and the two are fighting each other when you get there.
 Cultists and commoners are on every world, as on every card. The story beats the dice: a world it has already settled isn't rolled.
 Hidden: the result goes in the DM notes under the card.
 """
@@ -22,6 +26,9 @@ LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "r
          "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons"}
 
 
+TICKETS = {"traitor elites": 3, "T'au": 3, "orks": 2, "Tyranids": 2, "Necrons": 1}  # everyone else 4
+
+
 def d(n):
     return random.randint(1, n)
 
@@ -32,15 +39,18 @@ def league_of(name):
 
 
 def read_card(path, sector=""):
-    """(sector name, [(enemy, league)], [(ally, here for)], {ork group: how they got here}) off the last card in the file (or the named one)."""
+    """(sector name, [(enemy, league)], [(ally, here for)], {group: how they got here}, the kind of sector) off the last card in the file (or the named one)."""
     lines = [re.sub(r"^[\s\-*]+", "", l.rstrip("\n")) for l in open(path, encoding="utf-8")]
     starts = [i for i, l in enumerate(lines) if l.startswith("SECTOR THREAT CARD:") and sector.lower() in l.lower()]
     if not starts:
         sys.exit(f"no threat card{' for ' + sector if sector else ''} in {path}: roll the sector first (roll_sector.py SECTOR)")
     name, enemies, allies, orks = lines[starts[-1]].split(":", 1)[1].strip(), [], [], {}
+    kind = ""
     for l in lines[starts[-1] + 1:]:
         if l.startswith(("TOTAL:", "SECTOR THREAT CARD:", "## ")):
             break
+        if l.startswith("KIND:"):
+            kind = l.split(":", 1)[1].strip()
         if l.startswith("FREE, the story's enemies:"):
             enemies += [(n.strip(), league_of(n.strip())) for n in l.split(":", 1)[1].split(";") if n.strip()]
         m = re.match(r"\d+\. (ENEMY|ALLY)\s*\(.*?\): (.*?) \[(?:here for (?:the )?)?(.*?)\]", l)
@@ -48,29 +58,42 @@ def read_card(path, sector=""):
             (enemies if m[1] == "ENEMY" else allies).append((m[2].strip(), m[3].strip()))
         if l.startswith("HOW THEY GOT HERE:") and enemies:  # the line under an ork group on the card
             orks[enemies[-1][0]] = l.split(":", 1)[1].strip()
-    return name, enemies, allies, orks
+    return name, enemies, allies, orks, kind
 
 
 def bare(label):
     return re.sub(r"^the ", "", label)
 
 
+def pick(groups):
+    """One group, by its league's tickets: (the group, the die)."""
+    w = [TICKETS.get(bare(l), 4) for _, l in groups]
+    at = r = d(sum(w))
+    for g, x in zip(groups, w):
+        if at <= x:
+            return g, f"d{sum(w)} {r}"
+        at -= x
+
+
 def world(card):
     """The rolls: (who's here [(name, league, line)], the ally or None, the ally's line)."""
-    _, enemies, allies, how = card
-    r = d(len(enemies))
-    on = [(*enemies[r - 1], f"d{len(enemies)} {r}")]
-    x = d(6)
-    rest = [e for e in enemies if e != enemies[r - 1]]
-    tomb = "HIDDEN" in how.get(on[0][0], "")  # nobody knows it's there: there's always someone else they can see
-    if (x >= 5 or tomb) and rest:
-        r = d(len(rest))
-        on.append((*rest[r - 1], f"d6 {x}{', but the tomb is hidden' if tomb and x < 5 else ''}, then d{len(rest)} {r}"))
-    second = f"d6 {x}"
-    here_for = {"cultists", "commoners"} | {bare(l) for _, l, _ in on}
+    _, enemies, allies, how, kind = card
+    held, game = "Imperium holds" in kind, "Great Game" in kind
+    q, on, rest, x = d(6), [], [], 0
+    if enemies and not (held and q <= 4):
+        g, die = pick(enemies)
+        on = [(*g, die)]
+        x = d(6)
+        rest = [e for e in enemies if e != g]
+    tomb = bool(on) and "HIDDEN" in how.get(on[0][0], "")  # nobody knows it's there: there's always someone else they can see
+    if (x >= (3 if game else 5) or tomb) and rest:
+        g, die = pick(rest)
+        on.append((*g, f"d6 {x}{', but the tomb is hidden' if tomb and x < 5 else ''}, then {die}"))
+    second = f"d6 {x}" if on else f"a quiet world, d6 {q}"
+    here_for = {"cultists", "commoners", "Imperium"} | {bare(l) for _, l, _ in on}
     x = d(6)
     fit = [a for a in allies if bare(a[1]) in here_for]
-    if x >= 4 and fit:
+    if x >= (2 if held else 4) and fit:
         r = d(len(fit))
         return on, second, (*fit[r - 1], f"d6 {x}, then d{len(fit)} {r}")
     return on, second, (None, None, f"d6 {x}" + (", but nobody on the card is here for them" if x >= 4 else ""))
@@ -83,15 +106,23 @@ def main():
         sys.exit(__doc__)
     path = opt.get("card", os.path.join(here, "..", "campaigns", "ash-on-ostrava", "dm-notes.md"))
     card = read_card(path, opt.get("sector", ""))
-    if not card[1]:
+    if not card[1] and "Imperium holds" not in card[4]:
         sys.exit("the card has no enemies on it: check how it's written (roll_sector.py's own lines)")
+    text = open(path, encoding="utf-8").read().split("SECTOR THREAT CARD: " + card[0])[-1]
+    text = re.split(r"\n## |SECTOR THREAT CARD:", text)[0]
+    gone = [n for n, _ in card[1] if "HIDDEN" in card[3].get(n, "") and any(f"{n} [Necrons]" in l for l in text.split("\n") if "WORLD ROLL:" in l)]
+    card = (card[0], [e for e in card[1] if e[0] not in gone], *card[2:])  # a tomb is under one world: it's been found a place already
     on, second, (ally, why, line) = world(card)
     out = [f"WORLD ROLL: {names[0]} (off the card: {card[0]}; nothing that isn't on it; cultists and commoners always)"]
     print = out.append
-    print(f"MAIN ENEMY ({on[0][2]}): {on[0][0]} [{on[0][1]}]")
+    print(f"MAIN ENEMY ({on[0][2]}): {on[0][0]} [{on[0][1]}]" if on else f"MAIN ENEMY ({second}): nobody off the card, only the local cults and gangs")
     print(f"SECOND ENEMY ({on[1][2]}): {on[1][0]} [{on[1][1]}]" if len(on) > 1 else f"SECOND ENEMY ({second}): none")
     print(f"ALLY ({line}): {ally} [here for the {bare(why)}]" if ally else f"ALLY ({line}): none")
     leagues = {bare(l) for _, l, _ in on}
+    if len(on) > 1 and "Great Game" in card[4]:
+        print("  THE GREAT GAME: the two are at war with each other. They fight you and each other")
+    if len(on) == 1 and "HIDDEN" in card[3].get(on[0][0], ""):
+        print("  WHAT EVERYONE SEES: the local cults and gangs. Nobody knows about the tomb")
     for group in [n for n, l, _ in on if bare(l) == "orks"]:
         x = d(6)
         known = ally and why and bare(why) == "orks"

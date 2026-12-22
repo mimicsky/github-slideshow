@@ -2,11 +2,17 @@
 
 Usage: python3 roll_sector.py SECTOR              roll the card and SAVE IT HIDDEN in the DM notes; nothing on it is printed
        python3 roll_sector.py SECTOR arrive       an open slot fills: the dice say who (70/30, as below)
-       python3 roll_sector.py SECTOR arrive=ork   an open slot fills: the story says which league (or arrive=ally)
+       python3 roll_sector.py SECTOR arrive=ork   an open slot fills: the story says which league (or arrive=ally); add double for two forces at once
+  kind=NAME   the story says what kind of sector it is (contested, imperium, game, held); without it a d20 does
   notes=FILE  where the card is kept (default: the Ostrava campaign's dm-notes.md)      show  print it instead, save nothing (tests only)
   SECTOR is a key in sectors.json: ostrava, default...
 
-NINE ROLLS: 1-3 are always ALLIES, 4-6 are always ENEMIES, 7-9 roll a d100 each: 1-70 an enemy, 71-100 an ally.
+WHAT KIND OF SECTOR (the player, day 55: 'just all cultists', 'an Imperium controlled sector'), a d20 first (the odds are the DM's):
+  1-11 CONTESTED  the nine rolls as below
+  12-15 IMPERIUM  the Imperium holds it: 7-9 allies (6 + a d3), 0-2 enemies, always 3 open slots, and what comes in is an enemy
+  16-17 GAME      the Great Game: every enemy is a cult, one for each god first, at war with each other. 2 allies, 4 cults, 3 at 70/30
+  18-20 HELD      one enemy's ground: every enemy roll is the same league (cultists make it the Great Game; never Necrons). 2, 4, 3 at 70/30
+NINE ROLLS (contested): 1-3 are always ALLIES, 4-6 are always ENEMIES, 7-9 roll a d100 each: 1-70 an enemy, 71-100 an ally.
 On top of the nine, free: cultists and commoners (always there) and whoever the story already named (sectors.json "story").
 An ENEMY roll: a d100 on the sector's league weights, then the named team inside that league (factions.py). Cultists roll
   their god first (the sector's god weights), then a cult of that god (weighted by the sector's "cults": 4 common, 2 uncommon,
@@ -14,6 +20,7 @@ An ENEMY roll: a d100 on the sector's league weights, then the named team inside
 An ALLY roll: which enemy on the card they're here for (an even roll across the leagues in play, the always-there ones
   included), then a d6 on that league's ally table. The enemies are settled first, so the allies have someone to be here for.
 OPEN SLOTS (the player, day 55): a d3 more, left undecided. The story fills them: orks come in, Space Marines arrive. They count for nothing until then.
+  A DOUBLE: a d6 when an enemy comes in, a 6 (4-6 where the Imperium holds) and two forces of it come at once. Never Necrons.
 Anything already on the card is rolled again. A new sector: add its key to sectors.json from its lore (leagues and gods add up to 100).
 Hidden: the card goes in the DM notes; the player learns it in play.
 """
@@ -48,6 +55,10 @@ ALLIES = {  # d6: (top number, who)
                 (6, "a Space Marine strike force (rare, big)")],
     "commoner": [(3, "a PDF garrison"), (6, "an Arbites precinct")],
 }
+HOLD = [(4, "a Militarum regiment's garrison"), (6, "a Militarum fortress or firebase"), (9, "a PDF garrison"), (11, "an Arbites precinct"), (13, "a Navy patrol squadron"), (14, "a naval station"),
+        (16, "a Sisters of Battle mission"), (17, "an Ordo Hereticus cell (an Inquisitor's team)"), (18, "a Mechanicus forge"), (19, "a Rogue Trader"), (20, "a Space Marine outpost (rare, big)")]  # d20: who holds an Imperium sector
+KINDS = {"contested": (11, "contested: a bit of everyone"), "imperium": (15, "the Imperium holds it"), "game": (17, "the Great Game: the gods' cults are at war over it"), "held": (20, "one enemy's ground")}
+KIND = None  # the story's word on it (kind=NAME)
 ALLIES["traitor_elite"], ALLIES["raider"] = ALLIES["traitor"], ALLIES["pirate"]
 
 
@@ -64,13 +75,16 @@ def table(weights):
         at -= w
 
 
-def enemy(card):
-    r, league = table(s["leagues"])
-    line = f"league d100 {r} {LABEL[league]}"
+def enemy(card, only=None, god=None):
+    r, league = (0, only) if only else table(s["leagues"])
+    line = LABEL[league] if only else f"league d100 {r} {LABEL[league]}"
     pool = [f for f in F if f["type"] == league and not f.get("crew")]
     if league == "cultist":
-        r, god = table(s["gods"])
-        line += f", god d100 {r} {god.capitalize()}"
+        if god:
+            line += f", {god.capitalize()}'s"
+        else:
+            r, god = table(s["gods"])
+            line += f", god d100 {r} {god.capitalize()}"
         pool = [f for f in pool if f["god"] == god]
     w = [next((v for k, v in s["cults"].items() if f["name"].startswith(k)), 1) if league == "cultist" else 1 for f in pool]
     at = r = d(sum(w))
@@ -87,6 +101,11 @@ def ally(card, leagues):
     x = d(6)
     who = next(n for top, n in ALLIES[league] if x <= top)
     return who, league, f"here for d{len(leagues)} {r} {LABEL[league]}, d6 {x}"
+
+
+def holder(card):
+    x = d(20)
+    return next(n for top, n in HOLD if x <= top), "imperium", f"d20 {x}"
 
 
 def ork_way(known):
@@ -111,7 +130,9 @@ def fresh(roll, taken, *a):
             taken.add(name)
             return name, league, line + (f" (rerolled, already here: {', '.join(dict.fromkeys(again))})" if again else "")
         again.append(name)
-    return name + " AGAIN (in strength)", league, line
+    name += f" (force {1 + sum(t.startswith(name) for t in taken)})"
+    taken.add(name)
+    return name, league, line
 
 
 def how(name, league, known):
@@ -121,35 +142,46 @@ def how(name, league, known):
 
 def row(i, side, why, got):
     name, league, line = got
-    tail = f"[{LABEL[league]}]" if side == "enemy" else f"[here for the {LABEL[league]}]"
+    tail = f"[{LABEL[league]}]" if side == "enemy" else f"[here for the {LABEL.get(league, 'Imperium')}]"
     return f"{i}. {side.upper():5} ({why}): {name} {tail}  ({line})"
 
 
 def new_card():
-    out = [f"SECTOR THREAT CARD: {s['name']}", "FREE, always there: cultists (small local cults); commoners (gangs, militias, mobs)"]
+    x = d(20)
+    kind = KIND or s.get("kind") or next(k for k, (top, _) in KINDS.items() if x <= top)
+    only = None
+    while kind == "held" and only in (None, "necron"):
+        only = table(s["leagues"])[1]
+    if only == "cultist":
+        kind = "game"
+    out = [f"SECTOR THREAT CARD: {s['name']}", f"KIND: {KINDS[kind][1]}{': ' + LABEL[only] if kind == 'held' else ''} ({'the story' if KIND or s.get('kind') else f'd20 {x}'})", "FREE, always there: cultists (small local cults); commoners (gangs, militias, mobs)"]
     story = [f for n in s["story"] for f in F if f["name"].startswith(n)]
     if story:
         out.append("FREE, the story's enemies: " + "; ".join(f["name"] for f in story))
     if s["story_allies"]:
         out.append("FREE, the story's allies: " + "; ".join(s["story_allies"]))
-    sides = ["ally"] * 3 + ["enemy"] * 3
-    why = ["guaranteed ally"] * 3 + ["guaranteed enemy"] * 3
-    for _ in range(3):
+    a = 6 + d(3) if kind == "imperium" else 3 if kind == "contested" else 2
+    e = 9 - a if kind == "imperium" else 6 - a
+    sides = ["ally"] * a + ["enemy"] * e
+    why = ["guaranteed ally"] * a + ["guaranteed enemy"] * e
+    for _ in range(9 - a - e):
         r = d(100)
         sides.append("enemy" if r <= 70 else "ally")
         why.append(f"d100 {r}: {sides[-1]}")
     taken = {f["name"] for f in story}
-    got = {i: fresh(enemy, taken) for i, side in enumerate(sides) if side == "enemy"}
+    foes = [i for i, side in enumerate(sides) if side == "enemy"]
+    gods = random.sample(["khorne", "nurgle", "slaanesh", "tzeentch"], 4)
+    got = {i: fresh(enemy, taken, *(("cultist", gods[n] if n < 4 else None) if kind == "game" else (only,))) for n, i in enumerate(foes)}
     play = ["cultist", "commoner"]
     for league in [f["type"] for f in story] + [got[i][1] for i in got]:
         if league not in play:
             play.append(league)
-    got.update({i: fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally"})
+    got.update({i: fresh(holder, taken) if kind == "imperium" else fresh(ally, taken, play) for i, side in enumerate(sides) if side == "ally"})
     for i, side in enumerate(sides):
         out.append(row(i + 1, side, why[i], got[i]))
         if side == "enemy":
             out += how(*got[i][:2], any(got[k][1] == got[i][1] for k, x in enumerate(sides) if x == "ally"))
-    x = d(3)
+    x = 3 if kind == "imperium" else d(3)
     out.append(f"OPEN SLOTS: {x} of {x} left (undecided: the story fills them)")
     out.append(f"TOTAL: {sides.count('enemy')} enemy forces, {sides.count('ally')} allies. Leagues in play: {', '.join(LABEL[x] for x in play)}")
     return out
@@ -178,7 +210,7 @@ def save_new(path):
     print(f"SECTOR ROLLED, HIDDEN: {s['name']}. Saved in the DM notes; nothing on it is shown.")
 
 
-def arrive(path, want):
+def arrive(path, want, double=False):
     from roll_world import read_card, bare
     lines = open(path, encoding="utf-8").read().split("\n")
     if not find(lines):
@@ -188,15 +220,16 @@ def arrive(path, want):
     m = re.search(r"OPEN SLOTS: (\d+) of (\d+)", lines[slot]) if slot is not None else None
     if not m or int(m[1]) < 1:
         sys.exit("no open slot left on this card: the sector is full (something has to be wiped out first)")
-    _, enemies, allies, _ = read_card(path, s["name"])
+    _, enemies, allies, _, kind = read_card(path, s["name"])
     taken = {n for n, _ in enemies + allies}
     back = {v: k for k, v in LABEL.items()} | {bare(v): k for k, v in LABEL.items()}
     play = list(dict.fromkeys(["cultist", "commoner"] + [back[l] for _, l in enemies if l in back]))
     if want and want not in LABEL and want != "ally" or want == "commoner":
         sys.exit(f"arrive= one of: ally, {', '.join(k for k in LABEL if k != 'commoner')}")
     r = d(100)
-    side = "ally" if want == "ally" or not want and r > 70 else "enemy"
-    why = f"ARRIVED, {'the story' if want else f'd100 {r}'}"
+    held = "Imperium holds" in kind
+    side = "ally" if want == "ally" or not want and r > 70 and not held else "enemy"
+    why = f"ARRIVED, {'the story' if want else 'the Imperium holds it, so an enemy' if held else f'd100 {r}'}"
     if side == "enemy":
         if want:
             s["leagues"] = {want: 100}
@@ -204,13 +237,18 @@ def arrive(path, want):
         extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else ["     HOW THEY GOT HERE: they were here all along, and they've just WOKEN: the story says who has noticed"] if got[1] == "necron" else []
     else:
         got, extra = fresh(ally, taken, play), []
+    x = d(6)
+    double = side == "enemy" and got[1] != "necron" and (double or x >= (4 if held else 6))
     n = 1 + max(int(x[1]) for l in lines[a:z] if (x := re.match(r"\s*(\d+)\. ", l)))
     lines[slot] = lines[slot].replace(m[0], f"OPEN SLOTS: {int(m[1]) - 1} of {m[2]}")
     t = re.search(r"(\d+) enemy forces, (\d+) allies", lines[z])
-    lines[z] = lines[z].replace(t[0], f"{int(t[1]) + (side == 'enemy')} enemy forces, {int(t[2]) + (side == 'ally')} allies")
+    lines[z] = lines[z].replace(t[0], f"{int(t[1]) + (side == 'enemy') + double} enemy forces, {int(t[2]) + (side == 'ally')} allies")
     if side == "enemy" and LABEL[got[1]] not in lines[z]:
         lines[z] += ", " + LABEL[got[1]]
-    lines[slot:slot] = ["  " + row(n, side, why, got)] + extra
+    new = ["  " + row(n, side, why, got)] + extra
+    if double:
+        new += ["  " + row(n + 1, side, f"A DOUBLE, d6 {x}: both at once", fresh(enemy, taken, got[1]))] + extra
+    lines[slot:slot] = new
     open(path, "w", encoding="utf-8").write("\n".join(lines))
     print("SOMETHING ARRIVED, HIDDEN: an open slot is filled in the DM notes. Read it there, then let the story show it.")
 
@@ -219,9 +257,12 @@ if __name__ == "__main__":
     opts = sys.argv[2:]
     notes = next((a.split("=", 1)[1] for a in opts if a.startswith("notes=")), os.path.join(here, "..", "campaigns", "ash-on-ostrava", "dm-notes.md"))
     came = next((a for a in opts if a == "arrive" or a.startswith("arrive=")), None)
+    KIND = next((a.split("=", 1)[1].lower() for a in opts if a.startswith("kind=")), None)
+    if KIND and KIND not in KINDS:
+        sys.exit(f"kind= one of: {', '.join(KINDS)}")
     if "show" in opts:
         print("\n".join(new_card()))
     elif came:
-        arrive(notes, came.partition("=")[2].lower())
+        arrive(notes, came.partition("=")[2].lower(), "double" in opts)
     else:
         save_new(notes)
