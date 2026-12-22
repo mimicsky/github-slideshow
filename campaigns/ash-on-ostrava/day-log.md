@@ -31,3 +31,5 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1350 Tamsin into the quiet kit (mesh, dockhand's coat, cap, refractor, silenced pistol, kukri); the Centurion racked; Nessa has binders. Teo asks where to put them down.
 - ~1355-1455 Teo flies Tamsin, Nessa and Tey to an orchard ~2 km north of Hearthgate; the Valk hidden there.
 - ~1505 On the high road on foot as dockhands; Agna Marrin's lantern cart offers a lift.
+- ~1506 Onto Agna Marrin's cart ('Grain barge. We're headed to the Lamps pier.').
+- ~1530 Hearthgate's north gate, the blight check: Sergeant Okonjo knows Tamsin's face and tells him to step down.
