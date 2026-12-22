@@ -35,7 +35,7 @@ for n in list(s["cults"]) + s["story"]:
         sys.exit(f"{key}: no team called {n!r} in factions.py")
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
-         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au"}
+         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons"}
 ALLIES = {  # d6: (top number, who)
     "cultist": [(3, "an Ordo Hereticus cell (an Inquisitor's team)"), (5, "a Sisters of Battle mission"),
                 (6, "an Ecclesiarchy war-crusade (Frateris militia and a preacher)")],
@@ -43,6 +43,7 @@ ALLIES = {  # d6: (top number, who)
     "pirate": [(4, "a Navy patrol squadron"), (5, "a naval station"), (6, "a Rogue Trader")],
     "ork": [(4, "a Militarum front line"), (6, "a Space Marine strike force (rare, big)")],
     "tau": [(3, "a Militarum regiment holding the border"), (5, "an Ordo Xenos team or a Deathwatch kill-team"), (6, "a Space Marine strike force (rare, big)")],
+    "necron": [(2, "a Mechanicus explorator fleet (it wants what they have)"), (5, "an Ordo Xenos team or a Deathwatch kill-team"), (6, "a Space Marine strike force (rare, big)")],
     "tyranid": [(3, "a Militarum army, dug in and losing"), (5, "an Ordo Xenos team or a Deathwatch kill-team"),
                 (6, "a Space Marine strike force (rare, big)")],
     "commoner": [(3, "a PDF garrison"), (6, "an Arbites precinct")],
@@ -95,6 +96,12 @@ def ork_way(known):
     return f"d6 {x}: " + ("WILD, no clan: NOBODY KNOWS (roll_enemy.py ork N wild)" if x <= 2 else "an INVASION: everyone knows" if x <= 5 else "an ORK HOME: everyone knows, it's on the charts")
 
 
+def necron_way(known):
+    """Whether anyone knows (the player, day 55; necrons.md): a dynasty can sleep under a world with nobody the wiser."""
+    x = d(6)
+    return f"d6 {x}: " + ("HIDDEN, asleep under one of the worlds: NOBODY KNOWS (roll_enemy.py necron N asleep, till something wakes them)" + ("; the ally here for them is looking for it, and won't say why" if known else "") if x <= 4 else "KNOWN, and awake: everyone who matters knows")
+
+
 def fresh(roll, taken, *a):
     """Roll until it's something new on the card; say what was rerolled. After 40 tries the repeat stands: they're here in strength."""
     again = []
@@ -108,7 +115,8 @@ def fresh(roll, taken, *a):
 
 
 def how(name, league, known):
-    return ["   HOW THEY GOT HERE: " + ork_way(known)] if league == "ork" else []
+    way = {"ork": ork_way, "necron": necron_way}.get(league)
+    return ["   HOW THEY GOT HERE: " + way(known)] if way else []
 
 
 def row(i, side, why, got):
@@ -140,7 +148,7 @@ def new_card():
     for i, side in enumerate(sides):
         out.append(row(i + 1, side, why[i], got[i]))
         if side == "enemy":
-            out += how(*got[i][:2], any(got[k][1] == "ork" for k, x in enumerate(sides) if x == "ally"))
+            out += how(*got[i][:2], any(got[k][1] == got[i][1] for k, x in enumerate(sides) if x == "ally"))
     x = d(3)
     out.append(f"OPEN SLOTS: {x} of {x} left (undecided: the story fills them)")
     out.append(f"TOTAL: {sides.count('enemy')} enemy forces, {sides.count('ally')} allies. Leagues in play: {', '.join(LABEL[x] for x in play)}")
@@ -193,7 +201,7 @@ def arrive(path, want):
         if want:
             s["leagues"] = {want: 100}
         got = fresh(enemy, taken)
-        extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else []
+        extra = ["     HOW THEY GOT HERE: they've just come: an INVASION, everyone knows"] if got[1] == "ork" else ["     HOW THEY GOT HERE: they were here all along, and they've just WOKEN: the story says who has noticed"] if got[1] == "necron" else []
     else:
         got, extra = fresh(ally, taken, play), []
     n = 1 + max(int(x[1]) for l in lines[a:z] if (x := re.match(r"\s*(\d+)\. ", l)))

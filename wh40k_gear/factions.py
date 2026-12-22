@@ -65,6 +65,15 @@ F = [
  {"name":"A T'au sept's cadre","type":"tau","favoured":[]},
  {"name":"The Farsight Enclaves (T'au rebels)","type":"tau","favoured":[]},
  {"name":"A Kroot kinband","type":"tau","favoured":[]},
+ # The Necrons (day 55): these rows are only for the sector threat roll. Bestiary necrons.md, The dynasties.
+ {"name":"The Sautekh Dynasty","type":"necron","favoured":[]},
+ {"name":"The Nihilakh Dynasty","type":"necron","favoured":[]},
+ {"name":"The Mephrit Dynasty","type":"necron","favoured":[]},
+ {"name":"The Novokh Dynasty","type":"necron","favoured":[]},
+ {"name":"The Nephrekh Dynasty","type":"necron","favoured":[]},
+ {"name":"The Szarekhan Dynasty","type":"necron","favoured":[]},
+ {"name":"A Necron dynasty with no name in the records","type":"necron","favoured":[]},
+ {"name":"A Destroyer cult (Necrons gone mad)","type":"necron","favoured":[]},
  # Orks (the player, day 55): the clans. Bestiary orks.md.
  {"name":"The Goffs","type":"ork","melee":0.75,"favoured":["Ork hand cannon 'Slugga'","Ork autogun 'Shoota'"],
   "units":[["Skarboy: ork two-handed axe 'Big Choppa' (orks.md, The Goffs)","C"],["'Ard Boy: door-shield + ork cleaver 'Choppa' (orks.md, 'Ard Boy)","U"]]},

@@ -194,6 +194,15 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
 - **Kroot War Shaper.** An old hunter who has eaten better men than you. Human boss template with **90 HP**, AL 2, bladestaff (AP 6, 2d6 + 5, 4 swings); six hounds and a Krootox Rampager. **Starts hidden. Ranged threat:**
   a dart-bow (AP 4, 2d6 + 3, CON vs 13 or sickened). **Phase 2:** he drops back and eats: 20 HP if nobody stops him that beat.
 
+### Necrons
+
+(DM's, day 55; [necrons.md](necrons.md).)
+
+- **Overlord.** The lord of the tomb, sixty million years old and furious to be awake. Monster template with **160 HP, AL 9,** and living metal like the rest (20 HP a beat). A voidscythe (AP 14, 4d6 + 10, 3 swings: a solid hit is straight to Down).
+  **Ranged threat:** a tachyon arrow, once a fight (AP 14, any distance he can see; a person it hits is Down, a vehicle loses 4 hull points). **2 orders a beat, as a commander.** Two Lychguard, each takes a hit a beat for him.
+  **Phase 2:** he lifts the resurrection orb, and **every Necron on the floor that isn't gone stands up at once.** Beaten, he phases out. **He isn't dead, and he knows your face:** write him down as a nemesis. He'll talk, for about a minute, if you have something he wants.
+- **A C'tan shard.** A piece of a dead star-god on a leash. The story only, and not a fight: getting out alive is the win.
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no

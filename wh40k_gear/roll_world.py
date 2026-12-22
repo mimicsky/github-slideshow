@@ -9,6 +9,7 @@ The sector roll sets the list; a world only rolls from it. A race the sector did
   MAIN ENEMY    an even roll across the card's enemies (the story's named ones included)
   SECOND ENEMY  a d6, 5-6: one more, a different one
   AN ALLY       a d6, 4-6: one of the card's allies who is here for someone on this world
+A HIDDEN NECRON TOMB  is never the only enemy: nobody knows it's there, so the second enemy, the one everybody sees, is certain.
 Cultists and commoners are on every world, as on every card. The story beats the dice: a world it has already settled isn't rolled.
 Hidden: the result goes in the DM notes under the card.
 """
@@ -18,7 +19,7 @@ sys.path.insert(0, here)
 from factions import F
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
-         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au"}
+         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons"}
 
 
 def d(n):
@@ -56,14 +57,15 @@ def bare(label):
 
 def world(card):
     """The rolls: (who's here [(name, league, line)], the ally or None, the ally's line)."""
-    _, enemies, allies, _ = card
+    _, enemies, allies, how = card
     r = d(len(enemies))
     on = [(*enemies[r - 1], f"d{len(enemies)} {r}")]
     x = d(6)
     rest = [e for e in enemies if e != enemies[r - 1]]
-    if x >= 5 and rest:
+    tomb = "HIDDEN" in how.get(on[0][0], "")  # nobody knows it's there: there's always someone else they can see
+    if (x >= 5 or tomb) and rest:
         r = d(len(rest))
-        on.append((*rest[r - 1], f"d6 {x}, then d{len(rest)} {r}"))
+        on.append((*rest[r - 1], f"d6 {x}{', but the tomb is hidden' if tomb and x < 5 else ''}, then d{len(rest)} {r}"))
     second = f"d6 {x}"
     here_for = {"cultists", "commoners"} | {bare(l) for _, l, _ in on}
     x = d(6)
@@ -95,6 +97,8 @@ def main():
         known = ally and why and bare(why) == "orks"
         print(f"  HOW {group} GOT HERE: " + (f"the card says: {card[3][group]}" if group in card[3] else f"d6 {x}: " + (
             "WILD: NOBODY KNOWS (roll_enemy.py ork N wild; size_force.py MISSION wildork)" if x <= 2 and not known else "an INVASION: everyone knows" if x <= 5 else "an ORK HOME: everyone knows")))
+    for group in [n for n, l, _ in on if bare(l) == "Necrons"]:
+        print(f"  {group}: " + card[3].get(group, "the story says who knows") + ". Set the stage (necrons.md, The tomb)")
     if "Tyranids" in leagues:
         print("  TYRANIDS: set the stage (tyranids.md): the scouts, which nobody knows about, or a landing or worse, which everyone does")
     if "show" in sys.argv[1:]:

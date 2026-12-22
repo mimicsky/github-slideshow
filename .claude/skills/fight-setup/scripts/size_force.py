@@ -4,7 +4,7 @@ bestiary vehicles.md; bestiary bosses.md, The boss meter). Prints every die it r
 
 Usage: python3 size_force.py MISSION LEAGUE [BOSS_METER_%]
   MISSION: whole | regular | kill | small
-  LEAGUE:  cultist | raider | commoner | ork | wildork (caveman orks, x3) | tyranid (the count is doubled) | tau | kroot (a kinband alone) | pirate | traitor | halfcult | traitor_elite
+  LEAGUE:  cultist | raider | commoner | ork | wildork (caveman orks, x3) | tyranid (the count is doubled) | tau | kroot (a kinband alone) | necron (HALF the count) | pirate | traitor | halfcult | traitor_elite
            (halfcult = the half-and-half soldier-cults: Moebian 6th, Volscani, Blood Pact...)
   BOSS_METER_%: the meter's current value from dm-notes.md (omit to skip the boss roll)
 """
@@ -15,7 +15,7 @@ NAME = {"whole": "Whole-Light fight", "regular": "Regular battle",
         "kill": "Kill-team mission", "small": "Stealth or small mission"}
 COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor", "ork": "poor", "tyranid": "poor",
           "pirate": "middle", "traitor": "middle", "halfcult": "middle",
-          "traitor_elite": "rich", "tau": "rich", "kroot": "kinband", "wildork": "tribe"}
+          "traitor_elite": "rich", "tau": "rich", "kroot": "kinband", "wildork": "tribe", "necron": "tomb"}
 VEHICLE_KIND = {
     "poor": "technicals/buggies/scrap walkers; APC = armoured hauler; tank = scrap crawler",
     "middle": "Sentinels, Tauroxes, Chimeras, the odd Leman Russ",
@@ -24,6 +24,7 @@ VEHICLE_KIND = {
 VEHICLE_KIND["ork"] = "warbike, buggy, deffkopta or deff dread; APC = a trukk; tank = a battlewagon (orks.md)"
 VEHICLE_KIND["tau"] = "a Piranha; APC = a Devilfish; tank = d6 1-4 a Hammerhead, 5-6 a Riptide: roll_enemy.py tau 1 role=riptide (tau.md)"
 VEHICLE_KIND["kroot"] = "no vehicles: light = one Krootox, APC = two, tank = three: roll_enemy.py tau N role=krootox_rider or role=krootox_rampager"
+VEHICLE_KIND["necron"] = "a Tomb Blade; APC = a Ghost Ark; tank = d6 1-4 a Doomsday Ark, 5-6 a Canoptek Doomstalker (necrons.md)"
 VEHICLE_KIND["wildork"] = "no vehicles: light = 2 Squig riders, APC = 4, tank = a Squiggoth (orks.md, How they got here)"
 COMPLICATION = {1: "reinforcements (a d6 each beat)", 2: "a second force arriving",
                 3: "a flank", 4: "a fallback plan already in place"}
@@ -40,8 +41,9 @@ if col == "poor":   mult = r + 3
 elif col == "middle": mult = r + 2
 elif col == "tribe": mult = 3  # wild orks: smaller than an invasion (tested day 55)
 elif col == "kinband": mult = 2.5 if r == 1 else 3  # Kroot on their own (tested day 55)
+elif col == "tomb": mult = 0.5  # Necrons: half numbers, rounded up (the player, day 55)
 else:               mult = 1.5 if r == 1 else 2
-count = int(base * mult) * (2 if league == "tyranid" else 1)  # Tyranids: twice the army (the player, day 55)
+count = int(base * mult + (0.5 if col == "tomb" else 0)) * (2 if league == "tyranid" else 1)  # Tyranids: twice the army (the player, day 55)
 print(f"MISSION TYPE: {NAME[mission]} (base {base}) | LEAGUE: {league} ({col} column)")
 print(f"COUNT: d2 {r} -> x{mult} -> {base} x {mult}{" x 2 (Tyranids: twice the army)" if league == "tyranid" else ""} = {count}")
 if league == "halfcult":
@@ -53,6 +55,9 @@ elif league == "tyranid":
 elif league in ("tau", "kroot"):
     print(f"  then: python3 wh40k_gear/roll_enemy.py tau {count}" + (" kroot" if league == "kroot" else "   (add farsight for the Enclaves; no wealth, no team)"))
     if league == "tau": print("  pick the plan now: Kauyon (the trap) or Mont'ka (the killing blow); and do they offer terms first? (tau.md)")
+elif league == "necron":
+    print(f"  then: python3 wh40k_gear/roll_enemy.py necron {count}   (add asleep if the tomb hasn't woken; no wealth, no team)")
+    print("  gauss: a solid hit on a person is straight to Down. Set the stage: asleep, stirring or awake; asleep is secret (necrons.md, The tomb). Leave them a way out.")
 elif league == "wildork":
     grots = count // 4
     print(f"  one in four is a gretchin: {grots} gretchin  +  roll_enemy.py ork {count - grots} wild; they start hidden, and an ambush is sprung at ~40 m, never closer (orks.md)")
