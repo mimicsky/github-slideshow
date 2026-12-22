@@ -74,6 +74,15 @@ F = [
  {"name":"The Szarekhan Dynasty","type":"necron","favoured":[]},
  {"name":"A Necron dynasty with no name in the records","type":"necron","favoured":[]},
  {"name":"A Destroyer cult (Necrons gone mad)","type":"necron","favoured":[]},
+ # The Dark Eldar (day 55): these rows are only for the sector threat roll. Bestiary drukhari.md, Whose raid it is.
+ {"name":"Kabal of the Black Heart (Dark Eldar)","type":"drukhari","favoured":[]},
+ {"name":"Kabal of the Poisoned Tongue (Dark Eldar)","type":"drukhari","favoured":[]},
+ {"name":"Kabal of the Flayed Skull (Dark Eldar)","type":"drukhari","favoured":[]},
+ {"name":"Kabal of the Obsidian Rose (Dark Eldar)","type":"drukhari","favoured":[]},
+ {"name":"The Cult of Strife (Dark Eldar gladiators)","type":"drukhari","favoured":[]},
+ {"name":"The Cult of the Red Grief (Dark Eldar gladiators)","type":"drukhari","favoured":[]},
+ {"name":"The Prophets of Flesh (Dark Eldar surgeons)","type":"drukhari","favoured":[]},
+ {"name":"A Dark Eldar kabal nobody's heard of","type":"drukhari","favoured":[]},
  # The Eldar (day 55): these rows are only for the sector threat roll. Bestiary eldar.md, The craftworlds.
  {"name":"Craftworld Ulthwé (Eldar)","type":"eldar","favoured":[]},
  {"name":"Craftworld Saim-Hann (Eldar)","type":"eldar","favoured":[]},

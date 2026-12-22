@@ -213,6 +213,16 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
   Fire and melta do nothing to it. **Every Eldar who can see it stays to the end:** no leaving at half. **Phase 2:** it burns hotter: anyone within ~5 m takes 2d6 a beat. **It goes out, and they're finished with this world.** Never as a surprise: the ground is warm for an hour before.
 - **A Farseer who saw you coming.** Not a fight. HP 60, five fate dice and a door behind him. **He's the best nemesis there is:** he already knows how you end, and he needs something from you first.
 
+### Dark Eldar
+
+(DM's, day 55; [drukhari.md](drukhari.md).)
+
+- **An Archon who's never lost.** Human boss template with **90 HP, AL 6,** +4 on every roll, a huskblade and a blast pistol. **The shadowfield:** a d6 for each hit, a 2-6 never landed, and the first 1 breaks it for good. **2 orders a beat, as a commander.** Two Sslyth who don't leave him.
+  **Phase 2, when the field goes:** he's frightened for the first time in a thousand years. +2 more on everything, and he'll throw his own people at you to reach the skiff. **He runs.** Let him, and he's a nemesis.
+- **The star of the arena.** A Succubus the whole city bets on (the story can say it's Lelith Hesperax). Human boss template with **90 HP, AL 2,** +5 on every roll in melee, two blades (AP 11, 3d6 + 6, 5 swings). **She wants one of you, alone.** Anyone who joins in, she cuts, and doesn't kill.
+  **Phase 2:** she laughs, and stops holding back: 6 swings. **Beat her fairly and the raid goes home,** and leaves who it took.
+- **A master Haemonculus.** Monster template with **110 HP, AL 4,** four arms too many, 15 HP back a beat. Every Down person within ~10 m counts twice for Pain. **Killing him doesn't take:** there's a finger of him in a jar somewhere, and he'll be back in a year, and he'll have been thinking about you. **The best returning villain there is.**
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no

@@ -34,6 +34,7 @@ Expert looters, addicts of every chem there is.
 
 ## Red Corsair reavers
 
+(Nothing to do with the Eldar corsairs, eldar.md, or the Dark Eldar's Reavers, drukhari.md.)
 The human crews that serve Huron Blackheart's Red Corsairs, the renegade Space
 Marines. Not Astartes themselves, but trained, armed and terrified of their masters.
 - **Look:** red-and-black armour with the clawed-hand sigil, tattooed faces, chains.

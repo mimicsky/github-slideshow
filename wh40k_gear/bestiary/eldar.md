@@ -49,7 +49,7 @@ Rolled with `../roll_enemy.py eldar COUNT` (add `corsair` for the pirates).
 | **Wraithblades** | R | 90 | 8 | Ghostswords (C) or Ghostaxe (C) | **The dead, angry.** ~20 m a beat. The axe comes with a forceshield: 2 harder to hit |
 | **Harlequins** | R | 50 | 2 | Shuriken pistol + Harlequin's blade (C) or Shuriken pistol + Harlequin's kiss (U) | **Dancers in masks,** who serve the Laughing God. ~40 m a beat. **4 harder to hit, not 2** |
 
-**The corsairs** (`corsair` rolls these, with Rangers and Harlequins as the rest): Eldar who got sick of the craftworld's rules and turned pirate. Their support is only a platform, a jetbike or a Warlock.
+**The corsairs** (nothing to do with the Red Corsairs, who are Space Marines: pirates.md. `corsair` rolls these, with Rangers and Harlequins as the rest): Eldar who got sick of the craftworld's rules and turned pirate. Their support is only a platform, a jetbike or a Warlock.
 
 | Team | Rarity | HP | AL | Weapon | What they do |
 | --- | --- | --- | --- | --- | --- |
