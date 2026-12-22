@@ -4,7 +4,7 @@ Enemy forces the Light can meet. For the DM: read this index; open a team's entr
 when it shows up.
 
 **How enemies are rolled** (`../roll_enemy.py TYPE COUNT [WEALTH] [GOD]`; roll the faction's wealth first with `../roll_enemy.py wealth TYPE`, codex Part 8): every group
-is one of ten **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league, the Tyranid league, the T'au league and the Necron league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
+is one of eleven **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league, the Tyranid league, the T'au league, the Necron league and the Eldar league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
 traitor elites, orks, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
 **named special team** of that league (below), about 1 fight in 7. **A special team never breaks or surrenders: no break checks (the player, day 55).** A special team
 gets **+5 STR and DEX levels** (+1 on other rolls), **armour one step better**, **+3 to their
@@ -84,10 +84,15 @@ fire into a melee with their own in it. `farsight` for the Enclaves, `kroot` for
 Half the Light's own number (the player: x0.5), and each one is a monster: living metal that heals 20 HP a beat, gets back up off the floor, and carries guns that drop a person in one solid hit (day 55, a draft). A dynasty can be known, or
 asleep under a world nobody suspects (`asleep`: only the tomb's machines). They never check, never surrender and leave no loot. If you meet them, leave. Bosses: [bosses.md](bosses.md#necrons).
 
+## [The Eldar](eldar.md)
+
+Ancient, dying out and rare (the player), so there are only about as many as the Light. They act first, never stand still, go through armour on an 18, and leave when half are Down, with their dead (day 55, a draft). Aspect Warriors, Rangers, seers who
+read the fight in advance, the dead walking in wraithbone; `corsair` for the pirates. Surprise is the whole fight. Keeping anything of theirs is a trial. Bosses: [bosses.md](bosses.md#eldar).
+
 ## Races to build (the player's queue, day 55)
 
-**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted and tested, day 55.** **T'au and Kroot drafted and tested, day 55.** **Necrons drafted and tested, day 55.** **Then:**
-Eldar · Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
+**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted and tested, day 55.** **T'au and Kroot drafted and tested, day 55.** **Necrons drafted and tested, day 55.** **Eldar drafted and tested, day 55.** **Then:**
+Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
 gear by rarity, a page here, and a line in the sector threat roll.
 
 ## [Traitor soldiers](traitors.md)

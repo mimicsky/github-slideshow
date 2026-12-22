@@ -74,6 +74,15 @@ F = [
  {"name":"The Szarekhan Dynasty","type":"necron","favoured":[]},
  {"name":"A Necron dynasty with no name in the records","type":"necron","favoured":[]},
  {"name":"A Destroyer cult (Necrons gone mad)","type":"necron","favoured":[]},
+ # The Eldar (day 55): these rows are only for the sector threat roll. Bestiary eldar.md, The craftworlds.
+ {"name":"Craftworld Ulthwé (Eldar)","type":"eldar","favoured":[]},
+ {"name":"Craftworld Saim-Hann (Eldar)","type":"eldar","favoured":[]},
+ {"name":"Craftworld Biel-Tan (Eldar)","type":"eldar","favoured":[]},
+ {"name":"Craftworld Iyanden (Eldar)","type":"eldar","favoured":[]},
+ {"name":"Craftworld Alaitoc (Eldar)","type":"eldar","favoured":[]},
+ {"name":"An Eldar craftworld nobody can name","type":"eldar","favoured":[]},
+ {"name":"Eldar corsairs (pirates)","type":"eldar","favoured":[]},
+ {"name":"A Harlequin masque (Eldar)","type":"eldar","favoured":[]},
  # Orks (the player, day 55): the clans. Bestiary orks.md.
  {"name":"The Goffs","type":"ork","melee":0.75,"favoured":["Ork hand cannon 'Slugga'","Ork autogun 'Shoota'"],
   "units":[["Skarboy: ork two-handed axe 'Big Choppa' (orks.md, The Goffs)","C"],["'Ard Boy: door-shield + ork cleaver 'Choppa' (orks.md, 'Ard Boy)","U"]]},

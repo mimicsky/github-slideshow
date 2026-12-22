@@ -9,6 +9,7 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
          the caveman kind: spears, hides, no tech),
          tyranid (day 55; bestiary tyranids.md; tyranids.py: broods of bugs, no wealth, kit or loot)
          necron (day 55; bestiary necrons.md; necrons.py: half numbers, living metal, no wealth or loot; add asleep for a tomb that hasn't woken)
+         eldar (day 55; bestiary eldar.md; eldar.py: few, fast, teams of 5, no wealth; add corsair for the pirates)
          tau (day 55; bestiary tau.md; tau.py: teams of 5, issue kit, no wealth; add kroot or farsight)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
          start; default steady, traitors good)
@@ -100,6 +101,12 @@ if "tyranid" in [a.lower() for a in sys.argv[1:3]]:  # the swarm carries nothing
     import tyranids
     if sys.argv[1].lower() == "wealth": sys.exit("tyranids have no wealth: they carry nothing")
     tyranids.main(sys.argv[2:])
+    sys.exit()
+if "eldar" in [a.lower() for a in sys.argv[1:3]]:  # few, fast, gone: its own roller (the player, day 55)
+    sys.path.insert(0, here)
+    import eldar
+    if sys.argv[1].lower() == "wealth": sys.exit("eldar have no wealth roll: everything they carry is good")
+    eldar.main(sys.argv[2:])
     sys.exit()
 if any(a.lower() in ("necron", "necrons") for a in sys.argv[1:3]):  # living metal, half numbers: its own roller (the player, day 55)
     sys.path.insert(0, here)

@@ -23,6 +23,7 @@ tactics), unless the story already puts one there (a truck in a yard, a patrol b
   tank (orks.md, Vehicles and bosses).
 - **T'au** (day 55; rich): a Piranha, a Devilfish, a Hammerhead or a Riptide (tau.md, Vehicles and the big suits). A Kroot kinband: Krootox instead.
 - **Necrons** (day 55): a pair of Tomb Blades, a Ghost Ark, a Doomsday Ark or a Canoptek Doomstalker, and they mend themselves (necrons.md, Vehicles). **Any gauss gun's solid hit takes a hull point off a vehicle, whatever its armour.**
+- **Eldar** (day 55): a Vyper or a War Walker, a Wave Serpent, a Falcon, a Fire Prism or a Wraithlord (eldar.md, Vehicles). They float, they fire first, and fields turn some hits away.
 - **Tyranids** (day 55): no vehicles. **Monsters, on the same d6** (tyranids.md, The monsters): kill-team 6 one; regular 4-6 one; whole-Light 1-4 one, 5-6 two; a
   Tyrannocyte landing 10 of the count on a regular 6 or a whole-Light 3-6. A Hierophant is hull 18, tank armour all round.
 - **Middle** (traitor Guard, pirates): Sentinels, Tauroxes, Chimeras, the odd Leman Russ.

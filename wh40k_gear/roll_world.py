@@ -7,11 +7,12 @@ Usage: python3 roll_world.py "WORLD" [card=FILE] [sector=NAME] [show]
 
 The sector roll sets the list; a world only rolls from it. A race the sector didn't roll can't be on a world in it.
   MAIN ENEMY    one of the card's enemies (the story's named ones included), by tickets, not evenly (the player, day 55: 'some of them should be more or less'):
-                most leagues 4, traitor elites and the T'au 3, orks and Tyranids 2, Necrons 1
+                most leagues 4, traitor elites and the T'au 3, orks, Tyranids and the Eldar 2, Necrons 1
   SECOND ENEMY  a d6, 5-6: one more, a different one
   AN ALLY       a d6, 4-6: one of the card's allies who is here for someone on this world
 A HIDDEN NECRON TOMB  is never the only enemy: nobody knows it's there, so the second enemy, the one everybody sees, is certain.
   And it's under ONE world: once a world has it, no other world rolls it.
+ELDAR NOBODY HAS SEEN  the same: the second enemy is certain. But they can turn up on any world with a gate.
 WHERE THE IMPERIUM HOLDS THE SECTOR  a d6 first: 1-4 a quiet world, only the local cults and gangs; an ally on 2-6.
 THE GREAT GAME  a second cult on 3-6, and the two are fighting each other when you get there.
 Cultists and commoners are on every world, as on every card. The story beats the dice: a world it has already settled isn't rolled.
@@ -23,10 +24,10 @@ sys.path.insert(0, here)
 from factions import F
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
-         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons"}
+         "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons", "eldar": "the Eldar"}
 
 
-TICKETS = {"traitor elites": 3, "T'au": 3, "orks": 2, "Tyranids": 2, "Necrons": 1}  # everyone else 4
+TICKETS = {"traitor elites": 3, "T'au": 3, "orks": 2, "Tyranids": 2, "Eldar": 2, "Necrons": 1}  # everyone else 4
 
 
 def d(n):
@@ -85,10 +86,10 @@ def world(card):
         on = [(*g, die)]
         x = d(6)
         rest = [e for e in enemies if e != g]
-    tomb = bool(on) and "HIDDEN" in how.get(on[0][0], "")  # nobody knows it's there: there's always someone else they can see
+    tomb = bool(on) and any(w in how.get(on[0][0], "") for w in ("HIDDEN", "UNSEEN"))  # nobody knows it's there: there's always someone else they can see
     if (x >= (3 if game else 5) or tomb) and rest:
         g, die = pick(rest)
-        on.append((*g, f"d6 {x}{', but the tomb is hidden' if tomb and x < 5 else ''}, then {die}"))
+        on.append((*g, f"d6 {x}{', but nobody knows about the first' if tomb and x < 5 else ''}, then {die}"))
     second = f"d6 {x}" if on else f"a quiet world, d6 {q}"
     here_for = {"cultists", "commoners", "Imperium"} | {bare(l) for _, l, _ in on}
     x = d(6)
@@ -123,6 +124,8 @@ def main():
         print("  THE GREAT GAME: the two are at war with each other. They fight you and each other")
     if len(on) == 1 and "HIDDEN" in card[3].get(on[0][0], ""):
         print("  WHAT EVERYONE SEES: the local cults and gangs. Nobody knows about the tomb")
+    if len(on) == 1 and "UNSEEN" in card[3].get(on[0][0], ""):
+        print("  WHAT EVERYONE SEES: the local cults and gangs. Nobody knows about the Eldar")
     for group in [n for n, l, _ in on if bare(l) == "orks"]:
         x = d(6)
         known = ally and why and bare(why) == "orks"
@@ -130,6 +133,8 @@ def main():
             "WILD: NOBODY KNOWS (roll_enemy.py ork N wild; size_force.py MISSION wildork)" if x <= 2 and not known else "an INVASION: everyone knows" if x <= 5 else "an ORK HOME: everyone knows")))
     for group in [n for n, l, _ in on if bare(l) == "Necrons"]:
         print(f"  {group}: " + card[3].get(group, "the story says who knows") + ". Set the stage (necrons.md, The tomb)")
+    for group in [n for n, l, _ in on if bare(l) == "Eldar"]:
+        print(f"  {group}: " + card[3].get(group, "the story says who knows") + ". Pick why they're here (eldar.md, How they got here, and why)")
     if "Tyranids" in leagues:
         print("  TYRANIDS: set the stage (tyranids.md): the scouts, which nobody knows about, or a landing or worse, which everyone does")
     if "show" in sys.argv[1:]:

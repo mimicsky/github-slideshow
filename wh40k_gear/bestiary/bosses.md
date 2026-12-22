@@ -203,6 +203,16 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
   **Phase 2:** he lifts the resurrection orb, and **every Necron on the floor that isn't gone stands up at once.** Beaten, he phases out. **He isn't dead, and he knows your face:** write him down as a nemesis. He'll talk, for about a minute, if you have something he wants.
 - **A C'tan shard.** A piece of a dead star-god on a leash. The story only, and not a fight: getting out alive is the win.
 
+### Eldar
+
+(DM's, day 55; [eldar.md](eldar.md).)
+
+- **A Phoenix Lord.** The first of an Aspect, ten thousand years old, and whoever wears the armour is him. Human boss template with **90 HP, AL 8,** +4 on every roll, and his Aspect's weapon at its best (Jain Zar's thrown blade, Fuegan's axe, Maugan Ra's scythe that shoots).
+  **2 orders a beat, as a commander.** **Phase 2:** he stops talking and gets a second go each beat. **He doesn't die:** the armour falls empty, and they'll do anything to get it back.
+- **The Avatar of Khaine.** Their murdered god of war, a piece of him, iron and fire, four metres tall. It takes one of their own, willing, to wake it. Monster template with **160 HP, AL 9.** The Wailing Doom (AP 14, 4d6 + 10, 3 swings, or thrown ~30 m).
+  Fire and melta do nothing to it. **Every Eldar who can see it stays to the end:** no leaving at half. **Phase 2:** it burns hotter: anyone within ~5 m takes 2d6 a beat. **It goes out, and they're finished with this world.** Never as a surprise: the ground is warm for an hour before.
+- **A Farseer who saw you coming.** Not a fight. HP 60, five fate dice and a door behind him. **He's the best nemesis there is:** he already knows how you end, and he needs something from you first.
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no
