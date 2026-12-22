@@ -21,6 +21,8 @@ out to the player) stays out, so those finds stay a surprise.
 **General rules** that apply to many items (hot-shot conversion, plasma heat,
 drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in DND_CODEX Part 8, **Gear rules**.
 
+**[Ork gear](ork.md)** (day 55): every ork gun, bomb and blade in two tables, and what happens when a human picks one up.
+
 ## [Las weapons](las.md)
 
 - [Las bullpup SMG, 'Kasr Volt' pattern](las.md#las-bullpup-smg-kasr-volt-pattern) (lasgun punch, heat sink)

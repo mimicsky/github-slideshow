@@ -4760,5 +4760,429 @@
     "R"
    ]
   ]
+ },
+ "ork": {
+  "weapon": [
+   [
+    "Ork autogun 'Shoota'",
+    "C"
+   ],
+   [
+    "Ork hand cannon 'Slugga'",
+    "C"
+   ],
+   [
+    "Ork autogun 'Twin Shoota'",
+    "C"
+   ],
+   [
+    "Ork shotgun 'Scatta'",
+    "C"
+   ],
+   [
+    "Lasgun, Kantrael M36 (looted)",
+    "C"
+   ],
+   [
+    "Autogun, Agripinaa (looted)",
+    "C"
+   ],
+   [
+    "Ork throwing spear 'Stikka'",
+    "C"
+   ],
+   [
+    "Ork heavy stubber 'Big Shoota'",
+    "U"
+   ],
+   [
+    "Ork autogun 'Kombi-shoota' (one rokkit under it)",
+    "U"
+   ],
+   [
+    "Ork flamer 'Burna'",
+    "U"
+   ],
+   [
+    "Combat shotgun, pump (looted)",
+    "U"
+   ],
+   [
+    "Hellgun, Ryza pattern (looted)",
+    "U"
+   ],
+   [
+    "Ork battle rifle 'Snazzgun'",
+    "R"
+   ],
+   [
+    "Ork autocannon 'Deffgun'",
+    "R"
+   ],
+   [
+    "Ork plasma gun 'Mega-blasta'",
+    "R"
+   ]
+  ],
+  "melee": [
+   [
+    "Ork cleaver 'Choppa'",
+    "C"
+   ],
+   [
+    "Ork knife 'Stabba'",
+    "C"
+   ],
+   [
+    "Ork spiked club 'Head-smasha'",
+    "C"
+   ],
+   [
+    "Ork hatchet axe 'Lil Choppa'",
+    "C"
+   ],
+   [
+    "Ork club (an iron bar with a cog on it)",
+    "C"
+   ],
+   [
+    "Ork two-handed axe 'Big Choppa'",
+    "U"
+   ],
+   [
+    "Ork chain axe 'Chain-choppa'",
+    "U"
+   ],
+   [
+    "Ork two-handed hammer 'Smasha'",
+    "U"
+   ],
+   [
+    "Ork shock prod 'Grabba Stick'",
+    "U"
+   ],
+   [
+    "Chainsword (looted)",
+    "U"
+   ],
+   [
+    "Ork power fist 'Klaw'",
+    "R"
+   ],
+   [
+    "Ork great axe 'Uge Choppa'",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Hide and rags, no armour",
+    "C",
+    0
+   ],
+   [
+    "Scrap plates on hide (flak)",
+    "C",
+    1
+   ],
+   [
+    "Looted Guard flak",
+    "C",
+    1
+   ],
+   [
+    "Bolted iron plates (reinforced flak)",
+    "U",
+    2
+   ],
+   [
+    "'Eavy plates (carapace inplate)",
+    "U",
+    3
+   ],
+   [
+    "'Ard Boy plate (carapace)",
+    "R",
+    4
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade, ork 'Stikkbomb'",
+    "C"
+   ],
+   [
+    "Bag of teef (ork money)",
+    "C"
+   ],
+   [
+    "Fungus beer (skin)",
+    "C"
+   ],
+   [
+    "Squig on a string (lunch, alive)",
+    "C"
+   ],
+   [
+    "Trophy helmet off a dead trooper",
+    "C"
+   ],
+   [
+    "2 frag grenades, ork 'Stikkbomb'",
+    "U"
+   ],
+   [
+    "Smoke grenade, ork 'Smoka'",
+    "U"
+   ],
+   [
+    "Angry squig in a sack (thrown; bites)",
+    "U"
+   ],
+   [
+    "Krak grenade, ork 'Tankbusta Bomb'",
+    "R"
+   ],
+   [
+    "Gubbinz: a working part off a looted machine (salvage)",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Ork autogun 'More Dakka' (far too many barrels; +1 suppression, -1 from the hip)",
+    "U"
+   ],
+   [
+    "Red-painted chainsword (a dead sergeant's)",
+    "U"
+   ],
+   [
+    "Stub pistol with a rokkit wired on (one krak shot)",
+    "U"
+   ],
+   [
+    "Lucky helmet (an ork takes one headshot on it, then it splits)",
+    "U"
+   ],
+   [
+    "Looted Guard frag grenades x3",
+    "U"
+   ],
+   [
+    "Kustom force field, sputtering (as a salvaged refractor)",
+    "R"
+   ],
+   [
+    "Bolt pistol with teef glued on (looted)",
+    "R"
+   ],
+   [
+    "Melta bomb (looted, upside down)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "leader": [
+    [
+     "Nob: ork two-handed axe 'Big Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Nob: ork chain axe 'Chain-choppa' + ork autogun 'Twin Shoota'",
+     "U"
+    ],
+    [
+     "Nob: ork power fist 'Klaw' + ork hand cannon 'Slugga'",
+     "R"
+    ]
+   ],
+   "commander": [
+    [
+     "Kunnin' Nob: ork autogun 'Kombi-shoota' (one rokkit under it) + ork cleaver 'Choppa' + looted magnoculars",
+     "U"
+    ],
+    [
+     "Kunnin' Nob: ork autogun 'Twin Shoota' + ork cleaver 'Choppa' + a map scratched on a hide",
+     "C"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "'Ard Boy: door-shield + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "'Ard Boy: door-shield + ork spiked club 'Head-smasha' + ork hand cannon 'Slugga'",
+     "U"
+    ]
+   ],
+   "brute": [
+    [
+     "Skarboy: ork great axe 'Uge Choppa'",
+     "C"
+    ],
+    [
+     "Big Skarboy: ork two-handed hammer 'Smasha'",
+     "C"
+    ],
+    [
+     "Big Skarboy: ork chain axe 'Chain-choppa' + ork chain axe 'Chain-choppa'",
+     "U"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Stikkbomma: 5 frag grenades 'Stikkbomb' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Stikkbomma: ork grenade launcher 'Stikkbomb Launcha' + 6 rounds + ork knife 'Stabba'",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Big shoota Boy: ork heavy stubber 'Big Shoota' + 2 belts",
+     "C"
+    ],
+    [
+     "Loota: ork autocannon 'Deffgun' + 1 spare belt",
+     "U"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Ork mortar 'Lobba' with 6 rounds + three gretchin to load it",
+     "C"
+    ],
+    [
+     "Ork mortar 'Lobba' with 6 rounds and a krak round + three gretchin to load it",
+     "U"
+    ]
+   ],
+   "flamer": [
+    [
+     "Burna Boy: ork flamer 'Burna' + 2 canisters",
+     "C"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Tankbusta: ork rocket launcher 'Rokkit Launcha' + 3 missiles",
+     "C"
+    ],
+    [
+     "Tankbusta: ork two-handed hammer 'Tankhammer' (a rokkit on the head) + 2 krak grenades 'Tankbusta Bomb'",
+     "U"
+    ],
+    [
+     "Bomb-squig Boy: 2 bomb squigs on leads + ork hand cannon 'Slugga'",
+     "C"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Flash Git: ork battle rifle 'Snazzgun' + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "Mega-blasta Boy: ork plasma gun 'Mega-blasta'",
+     "U"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Two-gun Boy: two ork hand cannons 'Slugga'",
+     "C"
+    ]
+   ],
+   "infiltrator": [
+    [
+     "Kommando: ork hand cannon 'Slugga' with a rag silencer + ork knife 'Stabba' + smoke grenade 'Smoka'",
+     "C"
+    ],
+    [
+     "Kommando: ork two-handed axe 'Big Choppa' + 2 frag grenades 'Stikkbomb' + face paint",
+     "U"
+    ]
+   ],
+   "jumper": [
+    [
+     "Stormboy: rokkit pack (jump pack) + ork cleaver 'Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Banner Nob: Waaagh! banner on a pole + ork cleaver 'Choppa'",
+     "C"
+    ]
+   ],
+   "psyker": [
+    [
+     "Weirdboy: copper staff hung with bells",
+     "C"
+    ]
+   ],
+   "medic": [
+    [
+     "Painboy: med-kit of pliers and staples + syringe spike full of something green + saw-cleaver",
+     "C"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Mek: dakka turret (auto-turret) + spanner club + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Mek: ork plasma gun 'Mega-blasta' + repair kit",
+     "U"
+    ],
+    [
+     "Mek: kustom force field generator + ork cleaver 'Choppa'",
+     "R"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Runtherd with 4 squig hounds + ork shock prod 'Grabba Stick' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Runtherd driving 10 gretchin + ork shock prod 'Grabba Stick'",
+     "C"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Deffkopta pilot: goggles + ork hand cannon 'Slugga'",
+     "U"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Ork hand cannon 'Slugga'",
+    "C"
+   ],
+   [
+    "Stub revolver (looted)",
+    "C"
+   ],
+   [
+    "Laspistol (looted)",
+    "U"
+   ],
+   [
+    "Ork hand cannon 'Twin Slugga'",
+    "U"
+   ]
+  ]
  }
 }

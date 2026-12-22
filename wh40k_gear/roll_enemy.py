@@ -4,7 +4,8 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
        python3 roll_enemy.py wealth TYPE   (roll a faction's wealth at mission start)
   TYPE:  cultist, raider, pirate, traitor (renegade Guard), traitor_elite
          (traitor storm troopers, renegade Inquisition teams), commoner (a militia of
-         ordinary people; Poor, Steady, or Good in rich places)
+         ordinary people; Poor, Steady, or Good in rich places), ork (day 55; bestiary orks.md: poor column, big and
+         strong, bad shots; its specialists always take their preset kit)
   WEALTH: poor, steady, good, rich, wealthy (the faction's level, rolled d100 at mission
          start; default steady, traitors good)
   COUNT: how many enemies in the group (a named enemy alone: 1)
@@ -44,7 +45,7 @@ Fight stats (player-set, session 9): each enemy rolls STR and DEX levels (1-100)
 its type's range; +1 to rolls per full 10. A specialist gets +5 levels in the stat
 its role uses; a special team gets +5 levels to both.
 Faction wealth (player-set, session 9): rolled d100 once per mission or world (or the
-first meeting with that faction there). Cultists, raiders, pirates: 1-30 Poor, 31-60
+first meeting with that faction there). Cultists, raiders, pirates, orks: 1-30 Poor, 31-60
 Steady, 61-80 Good, 81-95 Rich, 96-100 Wealthy. Traitors and traitor elites (Good and up):
 1-50 Good, 51-85 Rich, 86-100 Wealthy. Commoners (player-set, day 45; never past Good): 1-50 Poor, 51-90 Steady,
 91-100 Good. Gear C/U/R: Poor 80/20/0 (found items never rare,
@@ -52,7 +53,7 @@ lots of scrap guns), Steady 70/25/5 (some scrap), Good 55/35/10, Rich 40/45/15 a
 Wealthy 25/50/25 (armour one step better). Epic items: each enemy of a Rich faction has a
 2% chance, of a Wealthy faction 5%, to carry one (no Assassinorum gear). An elite team is
 one level richer.
-Gun condition (player-set, session 9): cultists and raiders Dirty or Neglected, pirates Dirty,
+Gun condition (player-set, session 9): cultists and raiders Dirty or Neglected, pirates and orks Dirty,
 traitors Clean (codex Part 8, Gun condition and jams).
 Skitarii (player-set, session 9): a traitor or traitor-elite tech-adept rolls a second d20;
 18-20 makes it a corrupted Skitarius (kind d6: 1-3 Ranger, 4-5 Vanguard, 6 Sicarian).
@@ -117,7 +118,7 @@ god_given = bool(rest)
 god = (rest[0].lower() if rest else random.choice(["khorne", "nurgle", "slaanesh", "tzeentch", "undivided"]))
 STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirate": ((15, 35), (20, 35)),
          "traitor": ((20, 35), (25, 40)), "traitor_elite": ((25, 45), (35, 50)),
-         "commoner": ((10, 30), (10, 25))}
+         "commoner": ((10, 30), (10, 25)), "ork": ((35, 55), (10, 25))}  # orks: day 55
 STR_ROLES = {"brute", "berserker", "breacher", "bodyguard", "enforcer", "duelist", "zealot", "bomb zealot", "arbitrator",
              "shield trooper", "mauler", "mutant charger"}
 DEX_ROLES = {"sniper", "grenadier", "assassin", "flamer", "demolitions", "jumper", "spotter", "tracker", "fighter pilot",
@@ -144,7 +145,8 @@ from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
 team = None
 if forced_team:  # the story says who they are (day 47)
-    team = next((f for f in F if forced_team[0] in f["name"].lower()), None)
+    named = [f for f in F if forced_team[0].replace("_", " ") in f["name"].lower()]
+    team = next((f for f in named if f["type"] == kind), named[0] if named else None)  # this league's team first (day 55)
     if team is None: sys.exit(f"no team matching {forced_team[0]!r} in factions.py")
     if team.get("god"): god = team["god"]
 elif team_roll >= 31 and any(f["type"] == kind for f in F):  # commoners have no named teams
@@ -212,6 +214,8 @@ GRENADES = {
  "traitor": [("Frag grenade","C"),("Smoke grenade","C"),("Krak grenade","U"),("Photon flash grenade","U"),("Choke gas grenade","U"),
              ("Incendiary grenade","U"),("Air-frag 'blender' grenade","U"),
              ("Melta bomb","R"),("Plasma grenade","R"),("Haywire grenade (machine-killer)","R")],
+ "ork": [("Frag grenade, ork 'Stikkbomb'","C"),("2 frag grenades, ork 'Stikkbomb'","C"),("Smoke grenade, ork 'Smoka'","U"),
+         ("Angry squig in a sack (thrown; bites)","U"),("Fire bottle, ork 'Burna Bottle'","U"),("Krak grenade, ork 'Tankbusta Bomb'","R")],
  "commoner": [("Fire bottle (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Tin-can bomb (scrap)","C"),
               ("Frag grenade (old PDF stock)","U"),("Smoke grenade (old PDF stock)","U"),("Mining charge (farm demolition)","R")],
  "traitor_elite": [("Frag grenade","C"),("Krak grenade","C"),("Photon flash grenade","U"),("Choke gas grenade","U"),
@@ -259,7 +263,7 @@ for n in range(count):
     if role_d20 >= 16:
         bk = pick(P['melee']) if random.random() < 0.25 else None  # 25% carry a melee backup
         backup = f" | {bk}" if bk else ""
-        random_kit = role not in ALWAYS_PRESET and random.random() < 0.5  # day 47: 50/50 preset or random kit
+        random_kit = role not in ALWAYS_PRESET and mk != "ork" and random.random() < 0.5  # day 47: 50/50 preset or random kit (orks: always preset, day 55)
         skit = None
         if role == "tech-adept" and kind.startswith("traitor"):
             sk = random.randint(1, 20)
@@ -319,7 +323,7 @@ for n in range(count):
                     "tzeentch": f"{n_d} PINK HORRORS (lesser daemons of Tzeentch)"}.get(god, f"{n_d} FURIES (lesser daemons, undivided)")
             kit += f" [HERD: {herd}; kill the herder and the herd loses its march]"
         head = f"SPECIALIST {role.upper()} ({'forced: role=' if forced_role else 'd20 '}{'' if forced_role else role_d20}{forced_role[0] if forced_role else ''}): {kit}{backup}"
-    elif random.random() < (0.75 if mk.startswith("traitor") else 0.5):
+    elif random.random() < (1 - team["melee"] if team and team.get("melee") else 0.75 if mk.startswith("traitor") else 0.5):  # a team's own melee share (day 55)
         gun = pick(P['weapon'])
         main_pick = (gun, P['weapon'])
         head = f"grunt, ranged (d20 {role_d20}): {gun} | {pick(P['melee'])}"
@@ -377,7 +381,7 @@ for n in range(count):
     extra = pick(P['extra'])
     if head.startswith("SPECIALIST BOMB ZEALOT"):
         extra = "STRAPPED ON: " + ", ".join(pick(BOMBS) for _ in range(random.randint(3, 5)))
-    cond = random.choice(["Dirty", "Neglected"]) if mk in ("cultist", "raider") else "Dirty" if mk == "pirate" else "Clean"  # commoners: Clean (they barely fire them and have time to clean)
+    cond = random.choice(["Dirty", "Neglected"]) if mk in ("cultist", "raider") else "Dirty" if mk in ("pirate", "ork") else "Clean"  # commoners: Clean (they barely fire them and have time to clean)
     if role_d20 >= 16 and role == "veteran": cond = "Clean (a veteran: never Dirty)"
     if team and team.get("crew"): cond = "Clean (a hunter keeps their tools)"
     line = f"{n+1}. {head} | {armour} | {extra} | {stats(role if role_d20 >= 16 else None, "SKITARIUS" in head, bool(OGRYN_KIT.search(head.split("): ", 1)[-1].replace("PRESET: ", ""))))} | guns {cond}"

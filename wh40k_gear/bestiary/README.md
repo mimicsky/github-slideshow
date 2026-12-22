@@ -4,8 +4,8 @@ Enemy forces the Light can meet. For the DM: read this index; open a team's entr
 when it shows up.
 
 **How enemies are rolled** (`../roll_enemy.py TYPE COUNT [WEALTH] [GOD]`; roll the faction's wealth first with `../roll_enemy.py wealth TYPE`, codex Part 8): every group
-is one of six **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
-traitor elites, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
+is one of seven **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
+traitor elites, orks, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
 **named special team** of that league (below), about 1 fight in 7. **A special team never breaks or surrenders: no break checks (the player, day 55).** A special team
 gets **+5 STR and DEX levels** (+1 on other rolls), **armour one step better**, **+3 to their
 better-armed d20**, and half their guns are the team's favoured weapons. Their
@@ -14,7 +14,7 @@ also rolls its own STR and DEX (ranges in `DND_CODEX.md` Part 8); no per-book bo
 
 **Team units (set by the player, day 47).** A special team has its own units. **When one of its members rolls grunt, roll a d6: 1-2 makes them one of the team's units instead** (listed in `factions.py` and in the team's entry); **3-6 a regular grunt.** The roller does it. A team with no units listed yet gets its list the first time it shows up. **When the story already says who they are** (the 6th at a place of theirs), force the team: `../roll_enemy.py TYPE COUNT [WEALTH] team=moebian`.
 
-**Special teams fit the mission (set by the player, day 47).** When the mission's enemy is a named team (the 6th on Gallowmere), **every group of theirs rolls as that team** (`team=NAME`: its bonuses and its units), never a random one. When the 2d20 rolls a special team that doesn't fit the mission (e.g. the Urdeshi Deserter Storm Troops turning up in the 6th's own compound, as happened at Fourteen), **reroll the pick until it fits** (same type, and for cultists the same god), **or make a story of it** (never just ignore the tag). **A story** means the team is there for a reason, written in the DM notes: a rival warband hunting the main faction (Khorne berserkers in a Nurgle sector, come to take skulls off the plague-cult), mercenaries someone hired, a schism inside the faction, an ally of convenience, a third party with its own aims. **The DM's call; if unsure, a d6: 1-3 reroll, 4-6 a story.** A mission can also be built around a special team from the start, because of what the mission is.
+**Special teams fit the mission (set by the player, day 47).** When the mission's enemy is a named team (the 6th on Gallowmere), **every group of theirs rolls as that team** (`team=NAME`: its bonuses and its units), never a random one. When the 2d20 rolls a special team that doesn't fit the mission (e.g. the Urdeshi Deserter Storm Troops turning up in the 6th's own compound, as happened at Fourteen), **reroll the pick until it fits** (same type, and for cultists the same god; **from the sector's threat card first**: codex Part 8, The sector threat roll), **or make a story of it** (never just ignore the tag). **A story** means the team is there for a reason, written in the DM notes: a rival warband hunting the main faction (Khorne berserkers in a Nurgle sector, come to take skulls off the plague-cult), mercenaries someone hired, a schism inside the faction, an ally of convenience, a third party with its own aims. **The DM's call; if unsure, a d6: 1-3 reroll, 4-6 a story.** A mission can also be built around a special team from the start, because of what the mission is.
 
 ## [Enemy roles: personalities and tendencies](roles.md)
 
@@ -54,6 +54,21 @@ Ordinary people under arms: Poor, Steady, or Good in rich places. Brittle; can b
 - [The Prospero Spireguard](cultists.md#the-prospero-spireguard) (Tzeentch)
 - [The Adorned](cultists.md#the-adorned) (Slaanesh)
 - [The Cohort of the Enraptured](cultists.md#the-cohort-of-the-enraptured) (Slaanesh)
+
+**[The Legion cults](cultists.md#the-legion-cults)** (the player, day 55; one for each Traitor Legion):
+- [The Eye-Sworn](cultists.md#the-eye-sworn) (Undivided; Black Legion)
+- [The Choir of Excess](cultists.md#the-choir-of-excess) (Slaanesh; Emperor's Children)
+- [The Iron-Bound](cultists.md#the-iron-bound) (Undivided; Iron Warriors)
+- [The Night Kin](cultists.md#the-night-kin) (Undivided; Night Lords)
+- [The Butcher's Brood](cultists.md#the-butchers-brood) (Khorne; World Eaters)
+- [The Gift-Bearers](cultists.md#the-gift-bearers) (Nurgle; Death Guard)
+- [The Scarab Occult](cultists.md#the-scarab-occult) (Tzeentch; Thousand Sons)
+- [The Dark Congregation](cultists.md#the-dark-congregation) (Undivided; Word Bearers)
+- [The Hydra Cells](cultists.md#the-hydra-cells) (Undivided; Alpha Legion)
+
+## [Orks](orks.md)
+
+Greenskins (the player, day 55): big, strong, bad shots, brave in a crowd. Their own page has the league's rules, the ork names for each role, and the clans: [Goffs](orks.md#the-goffs) · [Evil Sunz](orks.md#the-evil-sunz) · [Bad Moons](orks.md#the-bad-moons) · [Deathskulls](orks.md#the-deathskulls) · [Snakebites](orks.md#the-snakebites) · [Blood Axes](orks.md#the-blood-axes) · [Freebooterz](orks.md#the-freebooterz). Gear: [ork.md](../catalogue/ork.md).
 
 ## [Traitor soldiers](traitors.md)
 

@@ -1,0 +1,43 @@
+# Ork gear
+
+(Ash on Ostrava day 55; the numbers are the DM's.) What the ork league carries (bestiary [orks.md](../bestiary/orks.md)). Built out
+of scrap, teef and belief. AP and damage read on the codex tables (Part 8, Armour; house rule 4, HP). **An ork's -2 past ~20 m is
+the ork's, not the gun's.**
+
+**In human hands: -2 on every shot, and it jams on a natural 1-3.** Nobody, a Magos included, can say why it works at all. **Ork
+blades and clubs work for anyone with STR 40+** (under it, -2). Sold as curios or scrap: a quarter of the like-for-like price; the
+Ordo Xenos and the Mechanicus both want to know where it came from.
+
+## Guns
+
+| Gun | AP | Damage | Notes |
+| --- | --- | --- | --- |
+| **Slugga** (hand cannon) | 2 | 2d6 + 5 | String 2, one-handed |
+| **Twin Slugga** | 2 | 2d6 + 5 | String 3, -1 |
+| **Shoota** (autogun) | 4 | 2d6 + 3 | String 4 |
+| **Twin Shoota** | 4 | 2d6 + 3 | String 6, -1 |
+| **Kombi-shoota** | 4 | 2d6 + 3 | A shoota with **one rokkit** (below), once a fight |
+| **More Dakka** (found) | 4 | 2d6 + 3 | String 8, -2; +1 suppression, -1 from the hip |
+| **Scatta** (shotgun) | 5 inside ~15 m, 1 past it | 2d6 + 3 | The close blast's +10 inside ~15 m, as any shotgun |
+| **Big Shoota** (heavy stubber) | 6 | 2d6 + 5 | As a heavy belt stubber; an ork fires it standing |
+| **Snazzgun** (battle rifle) | **a d6 each beat: 1-2 AP 4, 3-4 AP 6, 5-6 AP 11** | 2d6 + 5 | String 3. The owner is as surprised as you |
+| **Deffgun** (autocannon) | 8 | 2d6 + 5, **+10** (an autocannon's shells: heavy.md) | **A d3 shots a beat**, rolled when he pulls the trigger |
+| **Burna** (flamer) | as a flamer (scrap.md) | as a flamer | In melee it's a cutter: AP 6, 2d6 + 5 |
+| **Mega-blasta** (plasma gun) | 11 | 3d6 + 6 | One shot a beat; **a natural 1-3 burns him for 10 HP** |
+| **Rokkit Launcha** | 14 | 4d6 + 8 | One a beat, **-2 always**: it goes where it wants. Blast ~3 m |
+| **Lobba** (mortar) | as a mortar | as a mortar | roles.md, Mortar team; first round -4 |
+| **Stikka** (throwing spear) | 4 | 2d6 + 3 + STR | One throw, ~20 m, no -2 for an ork inside it |
+
+**Bombs:** **Stikkbomb:** a frag. **Smoka:** smoke. **Burna Bottle:** a fire bottle. **Tankbusta Bomb:** a krak.
+
+## Blades and clubs
+
+| Weapon | AP | Damage | Notes |
+| --- | --- | --- | --- |
+| **Stabba** (knife) | 4 | 2d6 + 1 + STR | Light |
+| **Choppa**, **Lil Choppa**, **iron-bar club**, **Head-smasha** | 4 | 2d6 + 3 + STR | Medium |
+| **Big Choppa**, **Uge Choppa**, **Smasha** (two hands) | 5 | 2d6 + 6 + STR | Heavy. The Uge Choppa: +2 damage, -1 to strike first |
+| **Chain-choppa** | 6 | 2d6 + 5 + STR | Medium, chain |
+| **Grabba Stick** (shock prod) | 4 | 2d6 + 1 + STR | A solid hit and they lose their next move |
+| **Klaw** (power fist) | 13 | 3d6 + 4 + STR | **-3 to strike first**: slow to open, slower to close |
+| **Tankhammer** | 14, once | 4d6 + 8 | A rokkit on a stick. The first hit sets it off: **he takes 10 HP too.** After that it's a Smasha |

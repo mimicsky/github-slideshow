@@ -4,7 +4,7 @@ bestiary vehicles.md; bestiary bosses.md, The boss meter). Prints every die it r
 
 Usage: python3 size_force.py MISSION LEAGUE [BOSS_METER_%]
   MISSION: whole | regular | kill | small
-  LEAGUE:  cultist | raider | commoner | pirate | traitor | halfcult | traitor_elite
+  LEAGUE:  cultist | raider | commoner | ork | pirate | traitor | halfcult | traitor_elite
            (halfcult = the half-and-half soldier-cults: Moebian 6th, Volscani, Blood Pact...)
   BOSS_METER_%: the meter's current value from dm-notes.md (omit to skip the boss roll)
 """
@@ -13,7 +13,7 @@ import random, sys
 BASE = {"whole": 19, "regular": 15, "kill": 7, "small": 2}
 NAME = {"whole": "Whole-Light fight", "regular": "Regular battle",
         "kill": "Kill-team mission", "small": "Stealth or small mission"}
-COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor",
+COLUMN = {"cultist": "poor", "raider": "poor", "commoner": "poor", "ork": "poor",
           "pirate": "middle", "traitor": "middle", "halfcult": "middle",
           "traitor_elite": "rich"}
 VEHICLE_KIND = {
@@ -21,6 +21,7 @@ VEHICLE_KIND = {
     "middle": "Sentinels, Tauroxes, Chimeras, the odd Leman Russ",
     "rich": "Taurox Primes, Chimeras, Leman Russ; in a whole-Light fight, air (a gunship)",
 }
+VEHICLE_KIND["ork"] = "warbike, buggy, deffkopta or deff dread; APC = a trukk; tank = a battlewagon (orks.md)"
 COMPLICATION = {1: "reinforcements (a d6 each beat)", 2: "a second force arriving",
                 3: "a flank", 4: "a fallback plan already in place"}
 
@@ -41,6 +42,9 @@ print(f"COUNT: d2 {r} -> x{mult} -> {base} x {mult} = {count}")
 if league == "halfcult":
     te = count // 2
     print(f"  half-and-half: roll_enemy.py traitor_elite {te} ...  +  roll_enemy.py cultist {count - te} ...  (all play as cultists)")
+elif league == "ork":
+    grots = count // 4
+    print(f"  one in four is a gretchin (20 HP; orks.md): {grots} gretchin  +  roll_enemy.py ork {count - grots} WEALTH [team=NAME]")
 else:
     print(f"  then: python3 wh40k_gear/roll_enemy.py {league} {count} WEALTH [GOD] [team=NAME]")
 print("  named people placed by hand and an APC's squad count INSIDE this number.")
@@ -50,7 +54,7 @@ if mission == "small":   veh = "none, unless the story puts one there"
 elif mission == "kill":  veh = "one light" if v == 6 else "none"
 elif mission == "regular": veh = {6: "an APC"}.get(v, "one light" if v >= 4 else "none")
 else: veh = "one light" if v <= 2 else ("an APC and one light" if v <= 4 else "an APC and a TANK")
-print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND[col]}]" if not veh.startswith("none") else ""))
+print(f"VEHICLES: d6 {v} -> {veh}" + (f"  [{VEHICLE_KIND.get(league, VEHICLE_KIND[col])}]" if not veh.startswith("none") else ""))
 
 if mission in ("regular", "whole"):
     c = d(4)

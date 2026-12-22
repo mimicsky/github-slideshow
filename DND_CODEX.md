@@ -42,6 +42,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Loot (incl. the two rare rolls, coin on a body, special teams, enemy stats) | Rolling enemies; a fight ends |
 | Part 8: The quartermaster's stock, Shop size by market, The Void Exchange | Shopping, selling, ordering |
 | Part 8: Leaving a world: the warp roll | The ship leaves a world or is about to go into the warp |
+| Part 8: The sector threat roll (`wh40k_gear/roll_sector.py`) | A game starts in a sector or the Light enters a new one; a world's or mission's enemy isn't set yet |
 | Part 8: Food at markets (`wh40k_gear/food.py`; catalogue `food.md`) | A market with food; the first visit to a world's market (roll what it grows); buying, selling or cooking food |
 | Part 8: Renown | Walking into a new place |
 | Part 8: Power rating | The player asks for ratings, or the Full kit changes |
@@ -379,7 +380,7 @@ hits that get through.
 - **Who rolls damage:** **the DM, openly, on the roll line, for everyone, Tamsin included** (the player, day 54: 'you do the
   d6, I'll do the d20'). The player still rolls Tamsin's d20s.
 - **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
-  bosses **90**. Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
+  bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
 
 **The old health number (kept for the record; read it ×10):**
 
@@ -1100,7 +1101,7 @@ What the DM has always done, written down so anyone can run it.
   League shades it: **cultists** rarely surrender, so for them only **1-5 surrenders** (6-16 fight on), unless
   their **leader** has just fallen, when the normal 1-10 applies (bestiary roles, Leader: 'more likely to
   surrender, even fanatics'). Pirates and traitors fall back to better ground rather than give up early. **Commoners are brittle:** they check at **a third Down** (or their leader's fall) and **break on 1-10** (run or surrender; **while their preacher, a zealot, stands they don't break at all**: bestiary commoners.md; roles.md, Zealot). **A role's ability beats a league's rule where the two clash** (the player, day 48).
-  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
+  (An enforcer still stops breaking while it stands: bestiary roles.) **Special teams never break or surrender** (set by the player, Ash on Ostrava day 55): a league's named special team (bestiary README) makes **no break checks** and fights on to the end. **Orks** don't check at all while 10 or more are up, and never surrender: 1-10 they run, 11-20 they fight on (bestiary orks.md, day 55). **Mutants never surrender or run** (set by the player, Ash on Ostrava day 49: 'they don't have half their brains'): mutant chargers and every other mutant fight on whatever the group rolls, to the death. A group that keeps fighting can be
   checked again the next time its losses jump (another quarter Down).
 - **Brave and Jumpy on a break check (settled by the player, day 48): one roll for the whole group, then the +1 or -1
   applies to that person only.** A **Brave** member reads the roll **one closer to fighting on**: his fight-on band is one
@@ -1528,7 +1529,7 @@ The Light had been walking through everything: Fourteen fell in a few beats and 
 | **Kill-team mission** (a squad's job: a strike, a cell, a convoy) | 7 | **28-35** | **21-28** | **10-14** |
 | **Stealth or small mission** (in and out: a few guards, a patrol) | 2 | **8-10** | **6-8** | **3-4** |
 
-Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia; middle = traitor soldiers (renegade Guard), pirates, **and the half-and-half soldier-cults** (the Moebian 6th, the Volscani Cataphracts, the Blood Pact, the Sons of Sek, the Prospero Spireguard: half of each group is rolled as traitor elites and half as cultists, and all of them play as cultists: bestiary cultists.md; the player, day 48); rich = traitor elites (traitor storm troopers, renegade kill-teams). Spread the total across the roller's roles (grunts, specialists, a leader), plus their assets (beasts, walkers, heavy weapons, vehicles).
+Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia, **orks** (one in four of them a gretchin: bestiary orks.md; day 55); middle = traitor soldiers (renegade Guard), pirates, **and the half-and-half soldier-cults** (the Moebian 6th, the Volscani Cataphracts, the Blood Pact, the Sons of Sek, the Prospero Spireguard: half of each group is rolled as traitor elites and half as cultists, and all of them play as cultists: bestiary cultists.md; the player, day 48); rich = traitor elites (traitor storm troopers, renegade kill-teams). Spread the total across the roller's roles (grunts, specialists, a leader), plus their assets (beasts, walkers, heavy weapons, vehicles).
 
 **Places keep their mission type.** A place (a compound, a hive block, a ship) is set as one mission type and keeps it whoever comes: going into a regular-battle compound alone doesn't empty it; that's a stealth or assassination job, not a stand-up fight. **Encounters away from a place** (a patrol on the road, a pursuit, an ambush) get their own mission type from the situation (a patrol is usually small; an ambush the enemy planned is sized for what they mean to kill).
 
@@ -1625,7 +1626,7 @@ teams' lore, look, weapons and tactics are in
 contents; open only the team that shows up). The roller does the 2d20.
 
 **Enemy loot pools (set by the player, Ash on Ostrava session 8).** Cultists,
-raiders, pirates, traitor soldiers (renegade Guard) and traitor elites (traitor
+raiders, pirates, orks, traitor soldiers (renegade Guard) and traitor elites (traitor
 storm troopers, renegade Inquisition kill-teams, always rolled at elite weights) carry gear rolled from their own pools in
 [`wh40k_gear/enemies.json`](wh40k_gear/enemies.json) with
 `python3 wh40k_gear/roll_enemy.py TYPE COUNT [WEALTH] [GOD]` (TYPE is the **league**: the player renamed the types 'leagues', day 48), weighted to common. **Each enemy
@@ -1641,7 +1642,7 @@ crash (berserkers, chem-doctors) follow **Doses** in Gear rules below. Every ene
 cultist specialist type; see the catalogue, Heretic and cult items. **Faction wealth** (set by the player, session 9). **Rolled d100 once per mission or
 world** (or at the first meeting with that faction there) with
 `python3 wh40k_gear/roll_enemy.py wealth TYPE`, then passed to every group from that
-faction (`roll_enemy.py TYPE COUNT WEALTH`). **Cultists, raiders, pirates:** 1-30 Poor,
+faction (`roll_enemy.py TYPE COUNT WEALTH`). **Cultists, raiders, pirates, orks:** 1-30 Poor,
 31-60 Steady, 61-80 Good, 81-95 Rich, 96-100 Wealthy. **Traitors and traitor elites**
 (Good and up): 1-50 Good, 51-85 Rich, 86-100 Wealthy. **Commoners:** 1-50 Poor, 51-90 Steady, 91-100 Good, never past Good (bestiary commoners.md).
 
@@ -1679,7 +1680,7 @@ An **elite team** (natural 19-20 on the group d20) is **one level richer** than 
 faction. Epic items are drawn from the exotic tier (Astartes trophies, xenos guns, archeotech;
 never Assassinorum gear). Named special teams keep their own rules and carry no scrap. **Each enemy also rolls STR and DEX levels** in its league's range
 (cultist STR 10-30 / DEX 10-25; raider 15-35 / 15-30; pirate 15-35 / 20-35; traitor
-20-35 / 25-40; traitor elite 25-45 / 35-50; commoner 10-30 / 10-25), +1 per full 10 levels to their rolls; a
+20-35 / 25-40; traitor elite 25-45 / 35-50; commoner 10-30 / 10-25; **ork 35-55 / 10-25**), +1 per full 10 levels to their rolls; a
 specialist adds +5 levels to the stat its role uses, a special team +5 to both; other
 rolls +1. **No per-book bonuses** (removed by the player, session 9): later books bring
 more enemies and smarter tactics, not bigger numbers. Other enemies (xenos,
@@ -1927,6 +1928,46 @@ Maelstrom's edge (the campaign's world file, The sector), so the space lanes are
 
 **In the warp itself** nothing finds you (orders go by astropath: Gear rules, vox); the danger is getting in and out.
 
+### The sector threat roll (set by the player, Ash on Ostrava day 55)
+
+**Every sector gets a threat card: who's out there, enemies and allies.** Rolled when a game starts in a sector and when the
+party enters a new one: `python3 wh40k_gear/roll_sector.py SECTOR` (it shows every die). Every world and mission there uses
+the card until the story changes it (a force wiped out, a new one arriving).
+
+**Nine rolls (the player's numbers):**
+
+| Roll | What it is |
+| --- | --- |
+| **1-3** | **An ally**, guaranteed |
+| **4-6** | **An enemy**, guaranteed |
+| **7-9** | A d100 each: **1-70 an enemy, 71-100 an ally** |
+
+**Free, on top of the nine:** **cultists and commoners** (always there: small local cults, gangs, militias, mobs) and **whoever
+the story has already named** (enemies and allies).
+
+- **An enemy roll:** a d100 on the sector's league weights, then a **named team** of that league (bestiary README). Cultists
+  roll their **god** first (the sector's god weights), then a cult of that god.
+- **An ally roll:** **roll again for which enemy they're here for** (an even roll across the leagues in play), then a d6:
+
+| Here for | d6 |
+| --- | --- |
+| **Cultists** | 1-3 an Ordo Hereticus cell (an Inquisitor's team) · 4-5 a Sisters of Battle mission · 6 an Ecclesiarchy war-crusade |
+| **Traitors, traitor elites** | 1-3 a Militarum regiment's garrison · 4-5 a Militarum fortress or firebase · 6 a Tempestus Scions company |
+| **Pirates, raiders** | 1-4 a Navy patrol squadron · 5 a naval station · 6 a Rogue Trader |
+| **Orks** | 1-4 a Militarum front line · 5-6 a Space Marine strike force (rare, big) |
+| **Commoners** | 1-3 a PDF garrison · 4-6 an Arbites precinct |
+
+- **Already on the card: roll again.**
+- **A new sector:** add it to `wh40k_gear/sectors.json` first, from its lore (league and god weights add up to 100; which cults are
+  common; who the story named), then roll it. No lore yet: `default`.
+
+**The card is hidden** (the DM notes). The player learns it in play; what the character already knows goes in the campaign's
+world file.
+
+**Using it:** when a mission's or a world's enemy isn't set by the story, pick it from the card. **When a group's 2d20 comes up a
+special team, it's one from the card** (`team=NAME`), if the card has one for that league. Allies on the card can be found,
+asked for help, or turn up; they have their own orders.
+
 ### The mission terminal
 
 Set by the player for Ash on Ostrava, Season Two; usable in any 40k campaign. Like
@@ -2082,7 +2123,7 @@ changed by the player, session 10; or ~3 days of use): **a natural 1 jams it**; 
 guns count one step cleaner.** Never-jam guns (the 'Ironside Frontier') ignore all this,
 and the smith crew post ignores the first jam each fight. **Cleaning:** ~30 minutes a
 gun (DEX training, +0.1 an hour). **Enemies:** cultists and raiders roll **Dirty or
-Neglected** (even chance); pirates **Dirty**; traitors and traitor elites **Clean**; commoners **Clean** (they barely fire them); **a veteran's guns are always Clean** (bestiary roles, Veteran).
+Neglected** (even chance); pirates and orks **Dirty**; traitors and traitor elites **Clean**; commoners **Clean** (they barely fire them); **a veteran's guns are always Clean** (bestiary roles, Veteran).
 The roller prints it. The Light's gun condition is tracked on the campaign sheet (one line under the Full kit:
 only the exceptions are written). **Aboard ship the Light's guns are cleaned routinely, mostly by the
 quartermaster: people hand their guns in to him and he cleans them.**

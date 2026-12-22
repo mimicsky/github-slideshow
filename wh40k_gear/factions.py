@@ -1,5 +1,5 @@
 # Named special teams (player-set, session 8). Rolled by roll_enemy.py on 2d20 of 31+.
-# type: which enemy pool they use. god: cultists only. favoured: their usual guns.
+# type: which enemy pool they use. god: cultists only. favoured: their usual guns. melee: the share of grunts who roll melee (else 50/50).
 F = [
  # Cultists (by god)
  # Half and half (the player, day 48): a soldier-cult. "gear" names the other league: HALF the group rolls as it (gear, stats, guns),
@@ -15,6 +15,26 @@ F = [
  {"name":"The Prospero Spireguard","type":"cultist","gear":"traitor_elite","god":"tzeentch","favoured":["Lasgun, Lucius No.98 (blue-lacquered)","Hellgun, Ryza pattern (stolen)","Plasma pistol, Ryza pattern"]},
  {"name":"The Adorned","type":"cultist","god":"slaanesh","favoured":["Needle rifle","Duelling laspistol, noble-house pattern","Las-scattergun 'shotlas'"]},
  {"name":"The Cohort of the Enraptured","type":"cultist","god":"slaanesh","favoured":["Las-scattergun 'shotlas'","Lascarbine, Accatran Mk IV","Hand flamer"]},
+ # The nine Legion cults (the player, day 55, from the Nine Traitor Legions): human cultists who serve one Traitor Legion each.
+ # "melee": the share of grunts who roll melee (a coin flip for everyone else).
+ {"name":"The Eye-Sworn (Black Legion cult)","type":"cultist","god":"undivided","favoured":["Autogun, Agripinaa","Lasgun, Kantrael M36 (stolen)","Heavy belt stubber"],
+  "units":[["Sworn veteran: stolen hellgun + chainsword (roles.md, Veteran)","U"],["Eye-bearer: the Eye banner on a pole + autopistol (roles.md, Icon bearer)","U"],["Oath-zealot: chain axe + stub revolver (roles.md, Zealot)","C"]]},
+ {"name":"The Choir of Excess (Emperor's Children cult)","type":"cultist","god":"slaanesh","favoured":["Las-scattergun 'shotlas'","Needle rifle","Lascarbine, Accatran Mk IV"],
+  "units":[["Screamer: howling horn rig + autopistol (cultists.md, Screamers)","C"],["Duellist: duelling sabre + laspistol (roles.md, Duelist)","C"],["Dose-giver: 3 combat drugs + laspistol (roles.md, Chem-doctor)","U"]]},
+ {"name":"The Iron-Bound (Iron Warriors cult)","type":"cultist","god":"undivided","favoured":["Heavy belt stubber","Autogun, Agripinaa","Pump shotgun, 'Breach Mainstay' pattern"],
+  "units":[["Siege-shield man: boarding shield + pump shotgun (roles.md, Shield trooper)","C"],["Sapper: 2 mines + breaching charge + autopistol (roles.md, Demolitions)","C"],["Mortar man: mortar with 6 rounds (two-man team) (roles.md, Mortar team)","U"]]},
+ {"name":"The Night Kin (Night Lords cult)","type":"cultist","god":"undivided","favoured":["Stamped submachine gun, 'Munitorum Mk I' pattern","Autopistol","Crossbow, 'Hunter Windlass' pattern"],
+  "units":[["Flayer: flensing knife + chain knife (roles.md, Blademaster)","C"],["Shadow: silenced stub pistol + combat knife (roles.md, Assassin)","U"],["Vox-wailer: vox-caster + autopistol (cultists.md, Vox-wailers)","U"]]},
+ {"name":"The Butcher's Brood (World Eaters cult)","type":"cultist","god":"khorne","melee":0.75,"favoured":["Sawn-off shotgun","Autopistol","Stub revolver"],
+  "units":[["Nailed one: chain axe + machete (cultists.md, Nailed ones)","C"],["Skull-taker: heavy axe (roles.md, Brute)","U"],["Berserker: chainsword + 3 doses of Frenzon (roles.md, Berserker)","C"]]},
+ {"name":"The Gift-Bearers (Death Guard cult)","type":"cultist","god":"nurgle","favoured":["Autogun, Agripinaa","Hand flamer","Combat shotgun, pump"],
+  "units":[["Censer-bearer: smoking censer flail + autopistol (cultists.md, Censer-bearers)","C"],["Plague-knife: rusted machete, wet with rot + stub revolver (cultists.md, Plague-knives)","C"],["Poxwalker pack (creature): d6 + 4 poxwalkers in this man's place (cultists.md, Poxwalkers)","U"]]},
+ {"name":"The Scarab Occult (Thousand Sons cult)","type":"cultist","god":"tzeentch","favoured":["Lasgun, Lucius No.98 (stolen)","Lascarbine, Accatran Mk IV","Plasma pistol, Ryza pattern"],
+  "units":[["Scarab adept: psyker's staff + knife (roles.md, Rogue psyker)","C"],["Seer: scrying glass + laspistol (roles.md, Spotter)","C"],["Dust-sworn: sealed plate + combat blade + lasgun (roles.md, Zealot)","U"]]},
+ {"name":"The Dark Congregation (Word Bearers cult)","type":"cultist","god":"undivided","favoured":["Autogun, Agripinaa","Flamer, Ryza pattern (stolen)","Stub revolver"],
+  "units":[["Preacher: vox-horn + spiked mace + laspistol (roles.md, Zealot)","C"],["Bomb zealot: vest of mining charges + a dead-man's grip (roles.md, Bomb zealot)","U"],["POSSESSED: a man with a daemon in them, claws and teeth (cultists.md, The Possessed; one a fight, a second one is a Preacher)","R"]]},
+ {"name":"The Hydra Cells (Alpha Legion cult)","type":"cultist","god":"undivided","favoured":["Lasgun, Kantrael M36 (stolen)","Autopistol","Semi-auto carbine, 'Solid Stripper' pattern"],
+  "units":[["Sleeper: hidden autopistol + combat knife, dressed as a local (cultists.md, The Hydra Cells)","C"],["Saboteur: demo charge + detonator + autopistol (roles.md, Demolitions)","U"],["Infiltrator: silenced stub pistol + mono-knife (roles.md, Infiltrator)","U"]]},
  # Traitor soldiers
  {"name":"The Vraksian Renegade Militia","type":"traitor","favoured":["Lasgun, Kantrael M36","Autogun, Agripinaa","Heavy belt stubber"]},
  {"name":"The Renegade 14th Volpone 'Bluebloods'","type":"traitor","favoured":["Lasgun, Accatran Mk XIV","Hellgun, Ryza pattern","Long-las, Mezoa"]},
@@ -39,4 +59,19 @@ F = [
  {"name":"The Disowned, Vostroyan Firstborn (fallen company)","type":"traitor_elite","richer":1,"favoured":["Lasgun, Kantrael M36 (heirloom)","Boltgun, Godwyn pattern","Hellgun, Ryza pattern"]},
  {"name":"The Green Hell deserters, Catachan (fallen company)","type":"traitor_elite","favoured":["Lasgun, Kantrael M36","Flamer, Ryza pattern","Heavy belt stubber","Catachan shotgun"]},
  {"name":"The Broken Badge, renegade Arbites (fallen precinct)","type":"traitor_elite","favoured":["Arbites combat shotgun (shock shells)","Combat shotgun, semi-auto","Web pistol, Arbites pattern"]},
+ # Orks (the player, day 55): the clans. Bestiary orks.md.
+ {"name":"The Goffs","type":"ork","melee":0.75,"favoured":["Ork hand cannon 'Slugga'","Ork autogun 'Shoota'"],
+  "units":[["Skarboy: ork two-handed axe 'Big Choppa' (orks.md, The Goffs)","C"],["'Ard Boy: door-shield + ork cleaver 'Choppa' (orks.md, 'Ard Boy)","U"]]},
+ {"name":"The Evil Sunz","type":"ork","favoured":["Ork autogun 'Twin Shoota'","Ork flamer 'Burna'","Ork hand cannon 'Slugga'"],
+  "units":[["Warbiker: warbike with twin guns on the front + ork cleaver 'Choppa' (orks.md, The Evil Sunz)","U"],["Speed freek: ork autogun 'Twin Shoota' + ork knife 'Stabba', riding a trukk (orks.md, The Evil Sunz)","C"]]},
+ {"name":"The Bad Moons","type":"ork","richer":1,"favoured":["Ork battle rifle 'Snazzgun'","Ork heavy stubber 'Big Shoota'","Ork autogun 'Kombi-shoota' (one rokkit under it)"],
+  "units":[["Flash Git: ork battle rifle 'Snazzgun' + ork cleaver 'Choppa' (orks.md, The Bad Moons)","C"],["Ammo runt: a gretchin with a sack of belts, trailing a Flash Git (orks.md, Gretchin)","C"]]},
+ {"name":"The Deathskulls","type":"ork","favoured":["Ork heavy stubber 'Big Shoota'","Ork autocannon 'Deffgun'","Lasgun, Kantrael M36 (looted)"],
+  "units":[["Loota: ork autocannon 'Deffgun' (orks.md, The Deathskulls)","U"],["Scrap-picker: looted lasgun + spanner club (orks.md, The Deathskulls)","C"]]},
+ {"name":"The Snakebites","type":"ork","melee":0.75,"favoured":["Ork hand cannon 'Slugga'","Ork throwing spear 'Stikka'","Ork autogun 'Shoota'"],
+  "units":[["Squig rider: a war-squig under them + ork throwing spear 'Stikka' (orks.md, The Snakebites)","U"],["Beast Snagga: ork two-handed axe 'Big Choppa' + a trophy cloak (orks.md, The Snakebites)","C"]]},
+ {"name":"The Blood Axes","type":"ork","favoured":["Ork autogun 'Shoota'","Lasgun, Lucius No.98 (looted)","Ork hand cannon 'Slugga'"],
+  "units":[["Kommando: ork hand cannon 'Slugga' with a rag silencer + ork knife 'Stabba' (orks.md, Kommando)","C"],["Kaptin's Boy: ork autogun 'Shoota' + a stolen Guard helmet (orks.md, The Blood Axes)","C"]]},
+ {"name":"The Freebooterz","type":"ork","favoured":["Ork hand cannon 'Slugga'","Ork autogun 'Twin Shoota'","Ork autogun 'Kombi-shoota' (one rokkit under it)"],
+  "units":[["Boarding Boy: ork cleaver 'Choppa' + ork hand cannon 'Slugga' + grapple hook (orks.md, The Freebooterz)","C"],["Hired Flash Git: ork battle rifle 'Snazzgun' (orks.md, The Bad Moons)","U"]]},
 ]

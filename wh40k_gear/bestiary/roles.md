@@ -12,6 +12,9 @@ the same point does it change that one point (the basic sniper moves after two
 shots; a cultist sniper doesn't move); everything else in the main entry still
 applies.
 
+**Orks** (day 55) have their own list of who has which role, their names and what's different: [orks.md, Roles](orks.md#roles-the-ork-names).
+The "Who has it" lines here are for the human leagues.
+
 **A role's ability beats a league's rule where the two clash** (settled by the player, Ash on Ostrava day 48): a
 zealot's grunts don't flee while he stands, even brittle commoners with their preacher.
 
@@ -33,7 +36,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Grunt (ranged)
 
-**Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
+**Who has it:** all six human leagues (a grunt is anyone who rolls 1-15).
 
 **Look:** Work clothes or their league's uniform gone shabby, a cap or a rag tied over the head, a pouch or two on the belt. Keeps low, and keeps glancing at whoever's in charge.
 
@@ -47,7 +50,7 @@ surrender while the leader stands (fanatics and fallen professionals).*
 
 ## Grunt (melee)
 
-**Who has it:** all six leagues (a grunt is anyone who rolls 1-15).
+**Who has it:** all six human leagues (a grunt is anyone who rolls 1-15).
 
 **Look:** Sleeves rolled or torn off for swinging, taped knuckles, a scarf over the face; often the scrappiest-looking of the lot. Moves in a crouch, cover to cover.
 
@@ -65,7 +68,7 @@ to cover far better than the rest.*
 
 ## Sniper
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** A hood, a cloak or a draped sheet of scrap and cloth strips to break their shape; mud to the knees from crawling into position; a cord round the neck for a scope cap or magnoculars. Still for hours.
 
@@ -87,7 +90,7 @@ shooting** on his shooting lines (changed with the player, day 36 cleanup).*
 
 ## Grenadier
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** Scorched sleeves, singed eyebrows, burn scars on the hands, something stuffed in the ears; spare pins and fuses tucked in a hatband. Counts grenades on their fingers.
 
@@ -110,7 +113,7 @@ shots) (changed with the player, day 36 cleanup).*
 
 ## Heavy gunner
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** Big and broad (they carry the gun); padded shoulders on the coat where it rides; wraps in the ears, or none and half deaf; sweat-dark from hauling. Walks heavy.
 
@@ -202,7 +205,7 @@ run into you and blow themselves up.*
 
 ## Medic
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** A red rag or a cross tied on the arm so their side knows who to call; blood to the wrists, sleeves pushed up. Moves crouched from body to body.
 
@@ -250,7 +253,7 @@ prisoners. **Their bag is loot, and a crime to keep.**
 
 ## Leader
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** Often the oldest of them, or whoever carries the biggest, baddest gun (the Ork way). Something marks them out: a better coat, a sash, a badge or a feather in the hat, a preacher's stole, an officer's cap. Stands where they can be seen; a loud voice and a pointing hand.
 
@@ -356,7 +359,7 @@ their team starts to lose, they panic and push it more: -1 to their Perils trigg
 
 ## Vox / auspex
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** A headset or an earpiece with a mic on a cord, cables taped down the arm, a wrist readout lighting the face. Head stuck to the screen, always muttering into it, staying low near the back; waves people away when they try to talk: busy, always busy.
 
@@ -492,7 +495,7 @@ sometimes ignores orders.
 
 ## Beast handler
 
-**Who has it:** all six leagues.
+**Who has it:** all six human leagues.
 
 **Look:** Bite scars on the forearms, a whistle on a cord, leashes and a pouch of meat on the belt; smells of animal. Talks to the beasts more than to people.
 
@@ -634,7 +637,7 @@ cover counts for +2 more against shots at them** (the player's "+10%", as a d20 
 
 ## Blademaster
 
-**Who has it:** **all six leagues** (the player, Ash on Ostrava day 54; was 'Dual melee' for a few minutes). A melee
+**Who has it:** **all six human leagues** (the player, Ash on Ostrava day 54; was 'Dual melee' for a few minutes). A melee
 specialist. **A d2 first** (the roller rolls it): **1, they dual-wield: two weapons, light or medium** (you can't
 dual-wield heavy); **2, one weapon: light, medium or heavy.** Rolled from their league's melee list, and often more on them.
 
@@ -720,7 +723,7 @@ the marked target becomes everyone's highest-value target.*
 
 ## Tracker
 
-**Who has it:** all six leagues. (Player pick, session 9.)
+**Who has it:** all six human leagues. (Player pick, session 9.)
 
 **Look:** A weathered outdoor face and a hunting cloak, mud to the knee. Kneels to touch the ground and sniffs the air; quiet, eyes on the trail.
 
@@ -759,7 +762,7 @@ a bow, who feeds their family off it.
 
 ## Zealot
 
-**Who has it:** all six leagues. (Player pick, session 9.)
+**Who has it:** all six human leagues. (Player pick, session 9.)
 
 **Look:** Robes, a holy book or a string of beads, scripture painted on the skin, burning eyes. Shouts sermons the whole fight, and the crowd hangs on every word. **A loud, commanding presence: usually harsh, and does whatever it takes to win.**
 

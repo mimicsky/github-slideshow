@@ -47,7 +47,7 @@ Set the **mission type first**, from the situation (codex Part 8, Enemy numbers 
 Size it for what the place or the enemy is, **not for who the player brought**. An ambush the enemy planned is sized for what they mean to kill.
 
 League and wealth:
-- League: the story, or a d6 if it's open.
+- League: the story. If it's open, pick from the **sector's threat card** (dm-notes, "Sector threat card"; codex Part 8, The sector threat roll). No card for this sector yet: roll one first (`python3 wh40k_gear/roll_sector.py SECTOR`).
 - Wealth: `python3 wh40k_gear/roll_enemy.py wealth TYPE`.
 - The boss meter's current %: `grep -n -i "boss meter" campaigns/ash-on-ostrava/dm-notes.md | tail -2`.
 
@@ -57,7 +57,7 @@ Then run:
 python3 .claude/skills/fight-setup/scripts/size_force.py MISSION LEAGUE METER
 ```
 
-Leagues: cultist, raider, commoner, pirate, traitor, halfcult (the half-and-half soldier-cults), traitor_elite. The script rolls the multiplier, vehicles (d6 by mission type), the complication (required for regular and whole fights; a story reason beats its die) and the boss d100. Copy its output into the setup block word for word. If a boss spawns, pick it from `wh40k_gear/bestiary/bosses.md` and set the meter back to 1%.
+Leagues: cultist, raider, commoner, ork, pirate, traitor, halfcult (the half-and-half soldier-cults), traitor_elite. The script rolls the multiplier, vehicles (d6 by mission type), the complication (required for regular and whole fights; a story reason beats its die) and the boss d100. Copy its output into the setup block word for word. If a boss spawns, pick it from `wh40k_gear/bestiary/bosses.md` and set the meter back to 1%.
 
 ## Step 3: roll the roster
 
@@ -66,7 +66,7 @@ python3 wh40k_gear/roll_enemy.py TYPE COUNT WEALTH [GOD] [team=NAME] [role=NAME]
 ```
 
 - COUNT is the script's number **minus** the people placed by hand (and an APC's squad if one rolled).
-- `team=NAME` when the story says who they are. A random special team that doesn't fit: a d6, 1-3 reroll, 4-6 a story (bestiary README).
+- `team=NAME` when the story says who they are. **A 2d20 that comes up a special team is one from the threat card** if the card has one for that league (reroll with `team=NAME`). A random special team that doesn't fit: a d6, 1-3 reroll, 4-6 a story (bestiary README).
 - For a large count, roll in groups (squads of ~5-10). Spread the total across grunts, specialists and a leader.
 
 For each enemy, write in the roster:

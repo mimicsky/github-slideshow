@@ -390,6 +390,27 @@ Torvane's Mart mission.)
 | [Vhal Korrin: the changed brief (the slate)](#vhal-korrin-the-changed-brief-the-slate) | **Briefed at the Rest for the hive world** |
 | [Ferro-Ashe's heresy](#ferro-ashes-heresy) | Ferro's workshop, the sealed case, the Mechanicus |
 | [Varsaine](#varsaine) | Varsaine appears |
+| [Sector threat card: Ostrava](#sector-threat-card-ostrava-hidden-never-read-out) | A world's, a mission's or a warp roll's enemy or ally isn't set by the story |
+
+## Sector threat card: Ostrava (hidden; never read out)
+
+Rolled day 55 (codex Part 8, The sector threat roll). Used from here on for any enemy or ally the story hasn't set. What the Light
+knows is in world.md, The sector. **Give each force a place, a name and a reason the first time it's used, and write it here.**
+
+- SECTOR THREAT CARD: The Ostrava Sector (Segmentum Obscurus, on the Maelstrom's edge)
+- FREE, always there: cultists (small local cults); commoners (gangs, militias, mobs)
+- FREE, the story's enemies: The Moebian 6th; Red Corsair reavers; The Fallen Maelstrom Wardens
+- FREE, the story's allies: Ostrava's garrison and the 31st Ostravan Rifles (Militarum); the Ustrennos fleet (Navy); Kesh's Ordo Hereticus; the Sisters of Battle
+  1. ALLY  (guaranteed ally): a Navy patrol squadron [here for the raiders]  (here for d5 4 raiders, d6 4)
+  2. ALLY  (guaranteed ally): a PDF garrison [here for the commoners]  (here for d5 2 commoners, d6 1)
+  3. ALLY  (guaranteed ally): a Sisters of Battle mission [here for the cultists]  (here for d5 1 cultists, d6 5)
+  4. ENEMY (guaranteed enemy): Renegade Privateers [pirates]  (league d100 37 pirates, team d4 1)
+  5. ENEMY (guaranteed enemy): Chaos Cultist Scavengers [raiders]  (league d100 59 raiders, team d4 4)
+  6. ENEMY (guaranteed enemy): The Scarab Occult (Thousand Sons cult) [cultists]  (league d100 11 cultists, god d100 98 Tzeentch, team d2 2 (rerolled, already here: Red Corsair reavers))
+  7. ENEMY (d100 36: enemy): The Gift-Bearers (Death Guard cult) [cultists]  (league d100 28 cultists, god d100 24 Nurgle, team d5 4)
+  8. ENEMY (d100 34: enemy): The Green Hell deserters, Catachan (fallen company) [traitor elites]  (league d100 95 traitor elites, team d6 5)
+  9. ENEMY (d100 47: enemy): The Unburied, Death Korps of Krieg (fallen company) [traitor elites]  (league d100 91 traitor elites, team d6 2)
+- TOTAL: 6 enemy forces, 3 allies. Leagues in play: cultists, commoners, pirates, raiders, traitor elites
 
 ## For later (hidden; trigger: the Light arrives at the Rest)
 

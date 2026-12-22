@@ -32,6 +32,10 @@ keeps watch on the storm's edge; some of the watchers went over (the Fallen Mael
 - **What it's like: heretic turf.** Cults on every kind of world, traitor regiments (the Moebian 6th), pirates and
   raiders out of the storm, supply markets for Chaos (Torvane's Mart), a Nurgle seed in a breadbasket's grain
   (Gallowmere). **Good hunting for the Ordo Hereticus.**
+- **Who's out there, as far as the Light knows (day 55):** cults everywhere, most of them Nurgle's; what's left of the Moebian
+  6th; pirates and raiders out of the Maelstrom, the Red Corsairs the worst; the Fallen Maelstrom Wardens. **On our side:**
+  Ostrava's garrison and the 31st, the fleet at Ustrennos, Kesh's Ordo, the Sisters. Anything past that, the Light hasn't met
+  yet (the full card is the DM's: codex Part 8, The sector threat roll).
 - **Xenos are rare here,** mostly at the edges: an Ork band drifting in, Eldar raiders, something waking on a dead world.
   A big xenos threat is the Ordo Xenos's, unless it's in the Light's way.
 - **Places the Light knows:** Ostrava (the capital), Ustrennos Station (the fleet anchorage), Torvane's Mart, Gallowmere,
