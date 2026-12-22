@@ -85,11 +85,13 @@ They come in **groups of 4 places.** The first is always Warriors or Immortals. 
 
 ## Vehicles
 
-The vehicle d6, as any league ([vehicles.md](vehicles.md)). They float, and they mend: a d6 a beat, 5-6 and one hull point is back.
+The vehicle d6, as any league ([vehicles.md](vehicles.md)). (Tested and filled in on day 55, the player's ask; the numbers are the DM's.)
 
-- **Light: a Tomb Blade.** Hull 3, one rider, two gauss blasters or tesla carbines, and it flies like nothing alive could.
-- **APC: a Ghost Ark.** Hull 5, carries 10, five gauss flayers down each side. **Near it the fallen get up on a 4-6.**
-- **Tank, d6 1-4: a Doomsday Ark.** Hull 8, tank armour. **The doomsday cannon: AP 14, ~5 m across, 4 hull points; a person in it is Down.** One shot every other beat, and never while it's moving. **5-6: a Canoptek Doomstalker.** Hull 6, on tall legs, a smaller one of the same.
+- **They mend:** a d6 at the start of each beat, 5-6 and one hull point is back and any fire is out. **Hurt one slowly and you've done nothing.** When the rest of the force phases out, the vehicles go with them.
+- **Light: a pair of Tomb Blades.** Hull 3 each, light armour, two gauss blasters or tesla carbines each. One-man flyers that move like nothing alive could: **they come in from out of sight on the second beat,** and shots at them take -3 (airborne) and +2 (big target). The rider is part of the machine: nobody shoots him off it.
+- **APC: a Ghost Ark.** Hull 5, APC armour, carries 10, **five gauss flayers down each side,** so five on you every beat and ten if you're on both sides of it. ~25 m a beat, and it stops ~30 m off. **Near it the fallen get up on a 4-6.**
+- **Tank, d6 1-4: a Doomsday Ark.** Hull 8, tank armour, the same five flayers a side. **The doomsday cannon: AP 14, ~5 m across, no help from cover, 4 hull points; a person in it is Down** (a field still gets its roll). One shot every other beat, and never while it's moving.
+- **Tank, d6 5-6: a Canoptek Doomstalker.** Hull 6, **APC armour,** on tall legs, two gauss flayers, and a smaller cannon on the same clock: ~3 m across, 3 hull points.
 - **A Monolith** (hull 18, tank armour all round): the story only. Not a fight for the Light. More of them keep walking out of it.
 
 ## The guns
@@ -183,7 +185,37 @@ Run by the DM with a script, off this page and the roller's own forces: Tamsin, 
 | 8 places, asleep, at 40 m | 58% | 3.5 |
 | 8 places, asleep, at 20 m | 56% | 3.8 |
 
-- **Four is what a kill-team can beat, and it costs three or four people.** Eight is a massacre. **That's the point: see eight, leave.**
+- **Four is what a kill-team can beat, and it costs three or four people.** Eight against seven is a massacre: **leave.** Eight against the whole Light is a fight you can win (below).
 - **About three people a fight are one-tapped by four of them.** Stay past ~60 m and it's rarer; inside ~30 m it's most of what happens.
 - **In the first try** they had a person's health and four of them died in a beat. Half numbers only work if each one is a monster.
-- **Left out of the script:** running away, hitting the fallen again, grenades and haywire, the tomb's clock, the dynasties, vehicles, and Tamsin's whole Light against ten.
+- **Left out of the script:** running away, hitting the fallen again, grenades and haywire, the tomb's clock and the dynasties.
+
+### The vehicles (NOT CANON, day 55)
+
+1,000 fights a line, at 80 m / at 40 m. **The whole Light** is 17 on foot: the seven, Tavi, Varga, Hollis, Brenner, Nessa, Tey, Sorel, Ferro, V and Pim. No Valkyrie, no ship. Tavi has his 8 kraks and 2 breaching charges. **Had to leave:** nobody left standing had anything that could hurt it.
+
+| Fight | Who | The Light wins | Had to leave | Put Down |
+| --- | --- | --- | --- | --- |
+| A pair of Tomb Blades, alone | the seven | 100% / 100% | 0% / 0% | 0.8 / 0.8 |
+| A Ghost Ark, alone | the seven | 31% / 22% | 65% / 70% | 3.3 / 3.9 |
+| A Ghost Ark, alone | the seven and Tavi | 82% / 68% | 15% / 28% | 2.6 / 3.7 |
+| A Doomstalker, alone | the seven | 33% / 37% | 66% / 62% | 2.2 / 2.8 |
+| A Doomstalker, alone | the seven and Tavi | 91% / 89% | 8% / 10% | 1.7 / 2.1 |
+| A Doomsday Ark, alone | the seven | 1% / 1% | 90% / 84% | 4.3 / 4.7 |
+| A Doomsday Ark, alone | the seven and Tavi | 8% / 4% | 75% / 66% | 6.6 / 7.2 |
+| 4 Necrons | the seven | 66% / 63% | 0% / 0% | 3.5 / 4.0 |
+| 4 and a pair of Tomb Blades | the seven | 58% / 51% | 0% / 0% | 4.6 / 5.0 |
+| 4 and a pair of Tomb Blades | the seven and Tavi | 66% / 62% | 0% / 0% | 4.5 / 4.9 |
+| 8 Necrons | the whole Light | 87% / 84% | 0% / 0% | 4.9 / 5.9 |
+| 8 and a pair of Tomb Blades | the whole Light | 83% / 78% | 0% / 0% | 6.8 / 7.3 |
+| 8 and a Ghost Ark | the whole Light | 77% / 63% | 0% / 0% | 8.3 / 10.7 |
+| 10 Necrons | the whole Light | 86% / 77% | 0% / 0% | 6.1 / 7.9 |
+| 10 and a pair of Tomb Blades | the whole Light | 76% / 68% | 0% / 0% | 8.7 / 9.9 |
+| 10, a Ghost Ark and a pair of Tomb Blades | the whole Light | 49% / 31% | 0% / 0% | 13.1 / 14.8 |
+| 10, a Ghost Ark and a Doomstalker | the whole Light | 43% / 21% | 0% / 0% | 13.9 / 16.0 |
+| 10, a Ghost Ark and a Doomsday Ark | the whole Light | 24% / 10% | 1% / 0% | 16.0 / 16.9 |
+
+- **Without Tavi, the seven have one gun that can hurt an Ark:** Kell's plasma pistol. With him, a Ghost Ark or a Doomstalker is a fair fight.
+- **A Doomsday Ark isn't a fight.** Kraks and plasma only work from the side or behind, and it mends. Bring melta, charges set by hand or the Valk's rockets, or don't be there.
+- **It's the flayers, not the cannon.** The cannon hits about once a fight. Five gauss shots every beat do the rest.
+- **The Tomb Blade was one at first,** and it was shot down before it fired, every time. So they come in pairs, from out of sight.

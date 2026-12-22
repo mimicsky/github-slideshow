@@ -24,7 +24,7 @@ VEHICLE_KIND = {
 VEHICLE_KIND["ork"] = "warbike, buggy, deffkopta or deff dread; APC = a trukk; tank = a battlewagon (orks.md)"
 VEHICLE_KIND["tau"] = "a Piranha; APC = a Devilfish; tank = d6 1-4 a Hammerhead, 5-6 a Riptide: roll_enemy.py tau 1 role=riptide (tau.md)"
 VEHICLE_KIND["kroot"] = "no vehicles: light = one Krootox, APC = two, tank = three: roll_enemy.py tau N role=krootox_rider or role=krootox_rampager"
-VEHICLE_KIND["necron"] = "a Tomb Blade; APC = a Ghost Ark; tank = d6 1-4 a Doomsday Ark, 5-6 a Canoptek Doomstalker (necrons.md)"
+VEHICLE_KIND["necron"] = "a pair of Tomb Blades (in from out of sight on beat 2); APC = a Ghost Ark; tank = d6 1-4 a Doomsday Ark, 5-6 a Canoptek Doomstalker (necrons.md)"
 VEHICLE_KIND["wildork"] = "no vehicles: light = 2 Squig riders, APC = 4, tank = a Squiggoth (orks.md, How they got here)"
 COMPLICATION = {1: "reinforcements (a d6 each beat)", 2: "a second force arriving",
                 3: "a flank", 4: "a fallback plan already in place"}

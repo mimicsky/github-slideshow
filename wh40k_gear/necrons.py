@@ -78,7 +78,7 @@ SUPPORT = {
 TSUPPORT = {"Canoptek Spyder": ("C",) + SUPPORT["Canoptek Spyder"][1:], "Canoptek Reanimator": ("U",) + SUPPORT["Canoptek Reanimator"][1:]}
 PLACED = {  # the vehicle d6, or the story
     "Cryptothralls": ("-", 2, 80, 6, (45, 55), (25, 35), [("Scythed limbs", "C")], "a Cryptek's two slaves; each takes a hit a beat for him"),
-    "Tomb Blade": ("-", 1, "hull 3", "light", (50, 60), (40, 50), [("Gauss blaster", "C"), ("Tesla carbine", "C")], "the light vehicle"),
+    "Tomb Blade": ("-", 1, "hull 3", "light", (50, 60), (40, 50), [("Gauss blaster", "C"), ("Tesla carbine", "C")], "the light vehicle: they come in pairs, from out of sight on beat 2"),
 }
 OTHER = {**UNITS, **TOMB, **SUPPORT, **PLACED}
 WEIGHTS = {"C": 70, "U": 25, "R": 5}
