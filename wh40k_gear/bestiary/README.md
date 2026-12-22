@@ -4,7 +4,7 @@ Enemy forces the Light can meet. For the DM: read this index; open a team's entr
 when it shows up.
 
 **How enemies are rolled** (`../roll_enemy.py TYPE COUNT [WEALTH] [GOD]`; roll the faction's wealth first with `../roll_enemy.py wealth TYPE`, codex Part 8): every group
-is one of thirteen **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league, the Tyranid league, the T'au league, the Necron league, the Eldar league, the Dark Eldar league and the Genestealer league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
+is one of fourteen **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league, the Tyranid league, the T'au league, the Necron league, the Eldar league, the Dark Eldar league, the Genestealer league and the Votann league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
 traitor elites, orks, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
 **named special team** of that league (below), about 1 fight in 7. **A special team never breaks or surrenders: no break checks (the player, day 55).** A special team
 gets **+5 STR and DEX levels** (+1 on other rolls), **armour one step better**, **+3 to their
@@ -99,10 +99,15 @@ The Eldar who never said sorry (day 55, a draft). They live on other people's pa
 The one that lives next door (day 55, a draft). Miners, clerks and enforcers with an alien for a father, and it looks exactly like a Chaos cult until you count the arms. Bad soldiers, very good at being underneath you. `nest` for a young one, `garrison` for one inside the barracks.
 Never leave anyone Down alone with one: **the kiss.** It's won with questions. Bosses: [bosses.md](bosses.md#genestealer-cults).
 
+## [The Leagues of Votann](votann.md)
+
+The Kin (day 55, a draft): short, tough, slow, and better armed than you are. They'd rather do business, so **they talk first.** Drop one of theirs and your name goes on a list. Half of them Down and they stop, and there's a bill. `prospect` for the scouts, `guild` for a mine.
+The one league here you can pay. Bosses: [bosses.md](bosses.md#leagues-of-votann).
+
 ## Races to build (the player's queue, day 55)
 
-**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted and tested, day 55.** **T'au and Kroot drafted and tested, day 55.** **Necrons drafted and tested, day 55.** **Eldar drafted and tested, day 55.** **Dark Eldar drafted and tested, day 55.** **Genestealer Cults drafted and tested, day 55.** **Then:**
-Leagues of Votann. Each gets what the orks got: a league in the roller, its own
+**Orks first, piece by piece with the player** (guns, bombs, melee, armour, the classes, gretchin and snotlings done, day 55). **Tyranids drafted and tested, day 55.** **T'au and Kroot drafted and tested, day 55.** **Necrons drafted and tested, day 55.** **Eldar drafted and tested, day 55.** **Dark Eldar drafted and tested, day 55.** **Genestealer Cults drafted and tested, day 55.** **Leagues of Votann drafted and tested, day 55. That was the last one on the list.**
+Each got what the orks got: a league in the roller, its own
 gear by rarity, a page here, and a line in the sector threat roll.
 
 ## [Traitor soldiers](traitors.md)

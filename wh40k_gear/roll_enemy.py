@@ -9,6 +9,7 @@ Usage: python3 roll_enemy.py TYPE COUNT [WEALTH] [GOD] [team=NAME]
          the caveman kind: spears, hides, no tech),
          tyranid (day 55; bestiary tyranids.md; tyranids.py: broods of bugs, no wealth, kit or loot)
          necron (day 55; bestiary necrons.md; necrons.py: half numbers, living metal, no wealth or loot; add asleep for a tomb that hasn't woken)
+         votann (the Leagues of Votann, the Kin, day 55; bestiary votann.md; votann.py: teams of 5, they talk first, they keep a grudge, no wealth; add prospect or guild)
          genestealer (the Genestealer Cults, day 55; bestiary genestealers.md; genestealers.py: teams of 5, half of them under the floor, no wealth; add nest or garrison)
          drukhari (the Dark Eldar, day 55; bestiary drukhari.md; drukhari.py: raids for captives, teams of 5, no wealth; add cult or coven)
          eldar (day 55; bestiary eldar.md; eldar.py: few, fast, teams of 5, no wealth; add corsair for the pirates)
@@ -103,6 +104,12 @@ if "tyranid" in [a.lower() for a in sys.argv[1:3]]:  # the swarm carries nothing
     import tyranids
     if sys.argv[1].lower() == "wealth": sys.exit("tyranids have no wealth: they carry nothing")
     tyranids.main(sys.argv[2:])
+    sys.exit()
+if any(a.lower() in ("votann", "kin") for a in sys.argv[1:3]):  # they talk first, and they keep a list: their own roller (day 55)
+    sys.path.insert(0, here)
+    import votann
+    if sys.argv[1].lower() == "wealth": sys.exit("the Leagues of Votann have no wealth roll: they all carry good gear")
+    votann.main(sys.argv[2:])
     sys.exit()
 if any(a.lower() in ("genestealer", "genestealers", "gsc") for a in sys.argv[1:3]):  # one mind, under your feet: their own roller (day 55)
     sys.path.insert(0, here)

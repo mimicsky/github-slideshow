@@ -7,7 +7,7 @@ Usage: python3 roll_world.py "WORLD" [card=FILE] [sector=NAME] [show]
 
 The sector roll sets the list; a world only rolls from it. A race the sector didn't roll can't be on a world in it.
   MAIN ENEMY    one of the card's enemies (the story's named ones included), by tickets, not evenly (the player, day 55: 'some of them should be more or less'):
-                most leagues 4, traitor elites, the T'au and Genestealer cults 3, orks, Tyranids and both kinds of Eldar 2, Necrons 1
+                most leagues 4, traitor elites, the T'au, Genestealer cults and the Votann 3, orks, Tyranids and both kinds of Eldar 2, Necrons 1
   SECOND ENEMY  a d6, 5-6: one more, a different one
   AN ALLY       a d6, 4-6: one of the card's allies who is here for someone on this world
 A HIDDEN NECRON TOMB  is never the only enemy: nobody knows it's there, so the second enemy, the one everybody sees, is certain.
@@ -26,10 +26,10 @@ from factions import F
 
 LABEL = {"cultist": "cultists", "commoner": "commoners", "pirate": "pirates", "raider": "raiders", "traitor": "traitor soldiers",
          "traitor_elite": "traitor elites", "ork": "orks", "tyranid": "Tyranids", "tau": "the T'au", "necron": "Necrons", "eldar": "the Eldar",
-         "drukhari": "the Dark Eldar", "genestealer": "the Genestealer Cults"}
+         "drukhari": "the Dark Eldar", "genestealer": "the Genestealer Cults", "votann": "the Leagues of Votann"}
 
 
-TICKETS = {"traitor elites": 3, "T'au": 3, "Genestealer Cults": 3, "orks": 2, "Tyranids": 2, "Eldar": 2, "Dark Eldar": 2, "Necrons": 1}  # everyone else 4
+TICKETS = {"traitor elites": 3, "T'au": 3, "Genestealer Cults": 3, "Leagues of Votann": 3, "orks": 2, "Tyranids": 2, "Eldar": 2, "Dark Eldar": 2, "Necrons": 1}  # everyone else 4
 
 
 def d(n):
@@ -135,6 +135,8 @@ def main():
             "WILD: NOBODY KNOWS (roll_enemy.py ork N wild; size_force.py MISSION wildork)" if x <= 2 and not known else "an INVASION: everyone knows" if x <= 5 else "an ORK HOME: everyone knows")))
     for group in [n for n, l, _ in on if bare(l) == "Necrons"]:
         print(f"  {group}: " + card[3].get(group, "the story says who knows") + ". Set the stage (necrons.md, The tomb)")
+    for group in [n for n, l, _ in on if bare(l) == "Leagues of Votann"]:
+        print(f"  {group}: " + card[3].get(group, "the story says what they're doing here") + ". What they want: a d6 (votann.md, They talk first)")
     for group in [n for n, l, _ in on if bare(l) == "Genestealer Cults"]:
         x = d(6)
         print(f"  {group}: " + card[3].get(group, "the story says how far it's got") + ". Pick why it's come up now (genestealers.md, How they got here, and why)" + (f". THE ALLY, d6 {x}: " + ("somebody high up in it is THEIRS" if x == 6 else "clean") if ally and "UNSEEN" in card[3].get(group, "") else ""))

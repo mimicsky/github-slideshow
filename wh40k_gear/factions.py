@@ -74,6 +74,13 @@ F = [
  {"name":"The Szarekhan Dynasty","type":"necron","favoured":[]},
  {"name":"A Necron dynasty with no name in the records","type":"necron","favoured":[]},
  {"name":"A Destroyer cult (Necrons gone mad)","type":"necron","favoured":[]},
+ # The Leagues of Votann (day 55): these rows are only for the sector threat roll. Bestiary votann.md, Which League.
+ {"name":"The Greater Thurian League (Votann)","type":"votann","favoured":[]},
+ {"name":"The Trans-Hyperian Alliance (Votann)","type":"votann","favoured":[]},
+ {"name":"The Kronus Hegemony (Votann)","type":"votann","favoured":[]},
+ {"name":"The Ymyr Conglomerate (Votann)","type":"votann","favoured":[]},
+ {"name":"The Urani-Surtr Regulates (Votann)","type":"votann","favoured":[]},
+ {"name":"A Kindred nobody's heard of (Votann)","type":"votann","favoured":[]},
  # The Genestealer Cults (day 55): these rows are only for the sector threat roll. Bestiary genestealers.md, Whose cult it is.
  {"name":"The Cult of the Four-Armed Emperor (Genestealer cult)","type":"genestealer","favoured":[]},
  {"name":"The Rusted Claw (Genestealer cult)","type":"genestealer","favoured":[]},

@@ -232,6 +232,14 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
 - **A Magus the whole city loves.** A psyker who runs the free kitchen. Human boss template with **90 HP, AL 3,** a force stave, and a crowd who'll stand in front (commoners, and they mean it). **Two of you a beat: WIS vs 15, or you lose it, listening.** **Phase 2:** the voice stops being kind. Anyone who fails shoots at whoever's nearest.
 - **A Primus with your battle plan.** Human boss template with **90 HP, AL 6,** a bonesword and a toxin claw. **2 orders a beat, as a commander,** and one step of your plan went wrong before you arrived. **Phase 2:** he drops the roof. Half the room's under it, his half too.
 
+### Leagues of Votann
+
+(DM's, day 55; [votann.md](votann.md).)
+
+- **A High Kahl with your name in his book.** Human boss template with **90 HP, AL 8,** a volkanite disintegrator, a forgewrought plasma axe, and a crest that stops shots (a d6 for each hit, 5-6 it stops). **2 orders a beat, as a commander. Everyone in your team starts with a mark.** **Phase 2:** he sits down on a crate, bleeding, and asks what it'd take to finish this. He means it, and his guns stay up while you think.
+- **An Einhyr Champion who'll settle it alone.** Human boss template with **90 HP, AL 8,** and a mass hammer (AP 13, 4d6 + 8). **One of yours against one of theirs, in front of everybody,** and both sides go by the result. Send two and it's off, with a mark for all of you. **Phase 2:** the armour locks up. No more dodging for either of you.
+- **The Land Fortress *Paid In Full*,** and the three who've driven it for ninety years. Hull 8 and 2 more, tank armour. **It has a plan for you, and it's read out over the loudspeaker.** **Phase 2:** the back opens, and they come out swinging, because you've scratched it.
+
 ### Commoners
 
 - **Militia captain** (a human boss, lightly): the honour guard is his best men in whatever they have; **no

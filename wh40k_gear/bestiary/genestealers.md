@@ -220,7 +220,7 @@ The sector card rolls one. (The names and what each is known for are 40k's. The 
 
 ## The test (NOT CANON, day 55)
 
-Run by the DM with a script, off this page and the roller's own forces: Tamsin, Kell, Isk, Morcant, Sallow, Corvane and Dace, all Fine. The DM rolled Tamsin's dice too, for the test only. 200-500 fights a line, and **we act first,** except where they ambush.
+Run by the DM with a script, off this page and the roller's own forces: Tamsin, Kell, Isk, Morcant, Sallow, Corvane and Dace, all Fine. The DM rolled Tamsin's dice too, for the test only. 100-500 fights a line, and **we act first,** except where they ambush.
 **A win is 'they went under' or all of them Down.** Where the Light didn't win, all seven were Down.
 
 | Fight | The Light wins | Of our 7 put Down |
@@ -236,7 +236,7 @@ Run by the DM with a script, off this page and the roller's own forces: Tamsin, 
 | A garrison's 28, their ambush | 88% | 2.6 |
 | Two full teams of any one kind, even their ambush | 100% | 0.0-0.8 |
 
-The bigger fights, and the vehicles (100-200 fights a line). **The whole Light** is the 17 on foot of the Necron test (necrons.md, The vehicles). **A truck or a Rockgrinder takes the place of 10 of them.**
+The bigger fights, and the vehicles (90-200 fights a line). **The whole Light** is the 17 on foot of the Necron test (necrons.md, The vehicles). **A truck or a Rockgrinder takes the place of 10 of them.**
 
 | Fight, at 80 m / at 40 m | Who | The Light wins | Put Down |
 | --- | --- | --- | --- |

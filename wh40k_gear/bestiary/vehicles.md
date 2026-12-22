@@ -23,6 +23,7 @@ tactics), unless the story already puts one there (a truck in a yard, a patrol b
   tank (orks.md, Vehicles and bosses).
 - **T'au** (day 55; rich): a Piranha, a Devilfish, a Hammerhead or a Riptide (tau.md, Vehicles and the big suits). A Kroot kinband: Krootox instead.
 - **Necrons** (day 55): a pair of Tomb Blades, a Ghost Ark, a Doomsday Ark or a Canoptek Doomstalker, and they mend themselves (necrons.md, Vehicles). **Any gauss gun's solid hit takes a hull point off a vehicle, whatever its armour.**
+- **The Kin** (Votann, day 55): a Kapricus, a Sagitaur or a Hekaton Land Fortress (votann.md, Vehicles). A Sagitaur or a Land Fortress takes the place of 5 of them.
 - **Genestealer cults** (day 55): a Ridgerunner, a Goliath truck, a Rockgrinder or the garrison's own Leman Russ (genestealers.md, Vehicles). Mining machines. A truck or a tank takes the place of 10 of them.
 - **Dark Eldar** (day 55): a Venom, a Raider, a Ravager or a Talos (drukhari.md, Vehicles). Open skiffs: fast, silent, thin. The Raider is what takes your people away.
 - **Eldar** (day 55): a Vyper or a War Walker, a Wave Serpent, a Falcon, a Fire Prism or a Wraithlord (eldar.md, Vehicles). They float, they fire first, and fields turn some hits away.
