@@ -6,7 +6,7 @@
   kroot:    a Kroot kinband on its own, no T'au.        farsight: the Enclaves: more suits, no Ethereal.
 They come in TEAMS of 5 places, by rarity (common 70, uncommon 25, rare 5). The
 first team is always T'au (except kroot). A d20 for each full team: 11+ and one place is SUPPORT (a suit, a Fireblade, a Krootox...).
-Drones come on top. Issue kit, so no wealth and no carry roll. COUNT is size_force.py's (the rich column: few of them, well armed).
+Drones come on top. Issue kit, so no wealth and no carry roll; a d12 pocket item each (type only, the DM picks). COUNT is size_force.py's (the rich column: few of them, well armed).
 """
 import os
 import random
@@ -78,6 +78,17 @@ PLACED = {  # the vehicle d6, or the story
     "Stormsurge": ("-", 1, "hull 14", "tank", (100, 100), (20, 20), [("Pulse blast cannon", "C")], "story only"),
 }
 OTHER = {**SUPPORT, **KSUPPORT, **DRONES, **PLACED}
+# Worn (the player, day 55: armour for the T'au; the page, The armour)
+ARMOUR = {"Strike Team": "combat armour", "Breacher Team": "combat armour", "Pathfinder Team": "recon armour", "Kroot Carnivores": "hide and harness",
+          "Kroot Farstalkers": "scavenged leathers", "Gue'vesa": "flak", "Vespid Stingwings": "crystal plates", "Crisis Battlesuit": "XV8",
+          "Cadre Fireblade": "combat armour", "Broadside Battlesuit": "XV88", "Stealth Battlesuit": "XV25", "Ghostkeel Battlesuit": "XV95",
+          "Ethereal": "robes", "Kroot Shaper": "scavenged leathers", "Krootox Rider": "the beast's hide", "Krootox Rampager": "the beast's hide", "Kroot Lone-spear": "the beast's hide", "Riptide Battlesuit": "XV104"}
+# Pockets (the player, day 55): one d12 a person, the TYPE only; the DM picks the item (codex Part 8, Random item). Gue'vesa roll the human table.
+TAU_ITEM = {1: "junk", 2: "keepsake", 3: "FULL CELL for his gun", 4: "part-used cell (a d6: 1-3 a third, 4-6 two thirds)", 5: "trade goods", 6: "valuable",
+            7: "heirloom", 8: "consumable", 9: "trinket or tool", 10: "STORY INFO (threads already in play only)", 11: "food, 1 portion", 12: "food, 2 portions"}
+KROOT_ITEM = {**TAU_ITEM, 2: "trophy", 3: "full pouch of Kroot rounds", 4: "loose Kroot rounds", 5: "his pay so far"}
+HUMAN_ITEM = {**TAU_ITEM, 3: "spare pack or cell for his gun", 4: "loose rounds or a part-used pack", 5: "extra money"}
+PEOPLE = ("Crisis Battlesuit", "Cadre Fireblade", "Broadside Battlesuit", "Stealth Battlesuit", "Ghostkeel Battlesuit", "Ethereal", "Krootox Rider", "Kroot Shaper", "Kroot Lone-spear")
 WEIGHTS = {"C": 70, "U": 25, "R": 5}
 TEAM = 5
 
@@ -99,8 +110,13 @@ def team(name, places):
     gun = pick(guns, lambda r: r[1])[0]
     n = places * per
     special = []
-    if name == "Gue'vesa" and random.randint(1, 6) >= 5:  # they've earned it (the player, day 55)
-        gun, al, leader, note = "Pulse rifle", 4, "Gue'vesa'vre, with a markerlight", "PROVEN: humans in Fire Warrior kit, with something to show"
+    worn = ARMOUR[name]
+    if name == "Gue'vesa":  # who they are, a d6 a team (the player, day 55): said no and were taken, said yes, or earned it
+        d6 = random.randint(1, 6)
+        if d6 <= 2:
+            gun, al, worn, leader, note = "Lasgun", 0, "a grey work coat", "Gue'vesa'ui, in flak (AL 2): he said yes, and he's watching them", "PENITENTS: they said no and were captured; break check 1-10 they drop their guns and come over to you"
+        elif d6 >= 5:
+            gun, al, worn, leader, note = "Pulse rifle", 4, "combat armour cut for a human", "Gue'vesa'vre, with a markerlight", "PROVEN: humans in Fire Warrior kit, with something to show"
     if name == "Pathfinder Team" and n >= 3:
         special = [random.choice(("Rail rifle", "Ion rifle"))]
     elif name == "Kroot Carnivores" and n >= 5:
@@ -111,7 +127,7 @@ def team(name, places):
     if name in FIRE and places >= 3:
         drones = [one(pick(list(DRONES), lambda k: DRONES[k][0])) for _ in range(2 if name == "Pathfinder Team" else 1)]
     pets = [dict(one("Kroot hound"), n=2)] if name == "Kroot Farstalkers" and n >= 3 else []
-    return {"name": name, "n": n, "hp": hp, "al": al, "str": random.randint(*st), "dex": random.randint(*dx), "gun": gun, "special": special,
+    return {"name": name, "n": n, "hp": hp, "al": al, "str": random.randint(*st), "dex": random.randint(*dx), "gun": gun, "special": special, "worn": worn,
             "leader": leader if n >= 3 else "none", "note": note, "drones": drones + pets, "support": None, "d20": None}
 
 
@@ -143,10 +159,17 @@ def gun_line(name):
                      for p in parts if p in GUNS)
 
 
+def pockets(name, n):
+    table = HUMAN_ITEM if name == "Gue'vesa" else KROOT_ITEM if name.startswith("Kroot") else TAU_ITEM
+    return " · ".join(f"{d} {table[d]}" for d in (random.randint(1, 12) for _ in range(n)))
+
+
 def show(u, n=None):
     n = n or u["n"]
-    line = f"   {n} x {u['name'].upper()}: {u['weapon']} | HP {u['hp']}{' each' if n > 1 else ''} | AL {u['al']} | STR {u['str']} (+{u['str'] // 10}) DEX {u['dex']} (+{u['dex'] // 10}) | {u['note']}"
+    line = f"   {n} x {u['name'].upper()}: {u['weapon']} | HP {u['hp']}{' each' if n > 1 else ''} | AL {u['al']}{' (' + (u.get('worn') or ARMOUR[u['name']]) + ')' if u.get('worn') or u['name'] in ARMOUR else ''} | STR {u['str']} (+{u['str'] // 10}) DEX {u['dex']} (+{u['dex'] // 10}) | {u['note']}"
     print(line + (f"\n      {gun_line(u['weapon'])}" if gun_line(u["weapon"]) else ""))
+    if u["name"] in PEOPLE or u["name"] in TEAMS:
+        print(f"      pockets (d12 each; the DM picks the thing): {pockets(u['name'], n)}")
 
 
 def main(args):
@@ -171,11 +194,12 @@ def main(args):
     for i, t in enumerate(teams, 1):
         why = f"d20 {t['d20']}" if t["d20"] else "a short team, no support"
         print(f"== TEAM {i}: {t['n']} x {t['name'].upper()} ({why}) | led by: {t['leader']} | {t['note']}")
-        print(f"   {t['gun']} | HP {t['hp']} each | AL {t['al']} | STR {t['str']} (+{t['str'] // 10}) DEX {t['dex']} (+{t['dex'] // 10})\n      {gun_line(t['gun'])}")
+        print(f"   {t['gun']} | HP {t['hp']} each | AL {t['al']} ({t['worn']}) | STR {t['str']} (+{t['str'] // 10}) DEX {t['dex']} (+{t['dex'] // 10})\n      {gun_line(t['gun'])}")
         for g in t["special"]:
             print(f"   one of them has a {g} instead: {gun_line(g)}")
         if t["leader"] != "none":
             show_traits(2, False, False)
+        print(f"   pockets (d12 each; the DM picks the thing): {pockets(t['name'], t['n'])}")
         for x in t["drones"]:
             show(x)
         if t["support"]:

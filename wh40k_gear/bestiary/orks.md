@@ -29,6 +29,25 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Looks:** green hide like old leather, tusks, red eyes, a jaw like a bucket. Iron plates, checks, glyphs, trophies wired on.
   They laugh when they're hit.
 
+## Pockets
+
+(The player asked for them, day 55; the table is the DM's.) **One d12 an ork, after his gear, as anyone's random item** (the codex, Random item): **the die gives the type, the DM picks the thing.** The examples are only examples.
+
+| d12 | Type | For example |
+| --- | --- | --- |
+| 1 | Shiny junk | a door handle, a cracked lens, a spoon he thinks is a weapon |
+| 2 | Trophy | a trooper's tags, a helmet badge, a finger with the ring still on |
+| 3 | Bitz | cogs, wire, half a machine. Real salvage |
+| 4 | Someone else's rounds | a las pack, a box of autogun rounds. **They work in our guns** |
+| 5 | Teef | a bag of them, and a few looted Thrones |
+| 6 | Loot | a watch, a gold tooth, an officer's ring |
+| 7 | Heirloom | a dead sergeant's knife, a famous warboss's tooth |
+| 8 | Consumable | fungus beer, a dok's needle. **A human who tries it: CON vs 13, or he's sick, -1 till he's slept** |
+| 9 | Trinket or tool | a hammer, dice made of knuckles, a whistle nobody can stand |
+| 10 | Story info | a map or a letter off a body. He can't read it. Threads already in play only |
+| 11 | Food: one portion | a squig (alive), a lump of fungus. **Cook it and it's only meat** |
+| 12 | Food: two portions | two squigs, now fighting each other |
+
 ## Squads
 
 **(The player, day 55.) One specialist at most for every full 5 orks, and he runs that 5 as his squad:** him and four Boyz. 20 orks, 4 squads,

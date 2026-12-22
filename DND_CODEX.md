@@ -2252,6 +2252,8 @@ examples only; the roller never draws from a list.
 | 11 | **Food: one portion** (day 54) | a ration bar, a heel of bread, a tin, dried meat or fish; **a cultist's is untested** (Loot, Food on a body) |
 | 12 | **Food: two portions** (day 54) | two meals in one pocket; **a cultist's is untested** |
 
+**Orks, T'au and Kroot have their own d12** (the player, day 55), the same shape and the same rule, types only: bestiary orks.md and tau.md, Pockets.
+
 - **It's carried:** it takes **1 mini, or none if it's tiny** like a picture (DM's call), and it goes through the fit
   like everything else.
 - **Story info only comes from threads already in play.** It never adds a new twist: **the mission's twist budget still

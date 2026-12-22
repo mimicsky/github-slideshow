@@ -34,17 +34,20 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 | **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight.** One of them has a rail rifle or an ion rifle. Two drones |
 | **Kroot Carnivores** | C | 50 | 0 | Kroot rifle (C) or Kroot carbine (U) | Through the cover, then blades. On a d6 of 4-6 one has a tanglebomb launcher |
 | **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, and two hounds run with them |
-| **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first. **A d6 for each team, 5-6: proven** (below) |
+| **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first. **A d6 for each team: 1-2 penitents, 3-4 joined, 5-6 proven** (below) |
 | **Vespid Stingwings** | R | 50 | 4 | Neutron blaster (C) | Insects in crystal armour. **Fly, ~40 m a beat,** shoot, and are gone again |
 
-**Gue'vesa can climb (the player, day 55: outperform, and they get a real shot at a place in the Empire).** T'au rank goes by merit, and theirs does too. The rank names follow the T'au's own:
+**Who the gue'vesa are (the player, day 55): the ones who said no are captured penitents; the ones who said yes really join, and can climb.** T'au rank goes by merit, and theirs does too. The rank names follow the T'au's own:
 
 | Rank | Who | Kit |
 | --- | --- | --- |
-| **Gue'vesa'la** | New. Nobody trusts them yet | Lasgun or pulse carbine, AL 2 |
+| **Penitent** | **Said no, and was taken.** Schooled in the Greater Good till he says yes, or till he's earned his way out | Lasgun, a grey work coat, AL 0 |
+| **Gue'vesa'la** | Said yes. New, and nobody trusts them yet | Lasgun or pulse carbine, AL 2 |
 | **Gue'vesa'ui** | Leads a team of his own kind | The same, and the say |
 | **Gue'vesa'vre** | **Proven.** Leads a proven team | **The whole team in Fire Warrior plates (AL 4) with pulse rifles; he has the markerlight** |
 
+- **Penitents don't want to be there.** Break check: 1-10 they drop their guns and **come over to you.** Tell them they can go home and they check on the spot. What the Imperium does with them after is another matter.
+- **It's what happens to anyone who turns the offer down and lives.** You too.
 - **The ceiling:** the Fire Caste is born, not joined. A human can earn the kit, the rank and a home, but never a suit. Some of them don't know that yet.
 - **No -2 in melee:** they're human. A proven team is the one with pulse rifles that can also fight up close.
 - **They want to be seen winning.** New ones take risks a Fire Warrior wouldn't. It's also the way to talk to one: what was he promised, and has he got it?
@@ -137,15 +140,65 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 
 **Grenades** (one each, the Shas'ui and the Kroot leaders two): **photon** (a flash: CON vs 13 or -2 for a beat) (C) · **pulse** (AP 5, 2d6 + 5, ~5 m) (U) · **EMP** (as a haywire grenade) (R, Pathfinders).
 
+## The armour
+
+(The player asked, day 55. Names and looks are 40k's; the numbers are the DM's.)
+
+| Armour | AL | Who | What it does |
+| --- | --- | --- | --- |
+| **Combat armour** | 4 | Strike and Breacher Teams, the Fireblade | Light plates over a tough undersuit (flak in the gaps). **The big left shoulder plate is a shield:** kneeling and shooting in the open, he counts as in light cover from the front. The closed helmet **sees in the dark** and shares what it sees with the whole cadre |
+| **Recon armour** | 3 | Pathfinders | Thinner, over cloth that swallows sound: **+2 to stay hidden.** The same helmet |
+| **Combat armour, cut for a human** | 4 | Proven gue'vesa | The same plates and helmet. **The only set that fits you** |
+| **Flak** | 2 | Gue'vesa | Their old Guard kit, repainted |
+| **Grey work coat** | 0 | Penitents | Nothing |
+| **Hide and harness** | 0 | Kroot Carnivores | Bare hide, straps and trophies |
+| **Scavenged leathers** | 2 | Farstalkers, Shapers | Bits of everyone they've beaten. A Krootox or a Kalamandra has the same off its own thick hide |
+| **Crystal plates** | 4 | Vespid | Grown, not made |
+| **Robes** | 0 | Ethereals | They have you to stand in front of them |
+
+| Battlesuit | AL | What it is |
+| --- | --- | --- |
+| **XV25 Stealth** | 7 | Close to a man's size. The field that bends the light |
+| **XV8 Crisis** | 7 | ~3 m, jump jets, two guns |
+| **XV88 Broadside** | 8 | No jets, all gun |
+| **XV95 Ghostkeel** | 8 | The stealth field, twice the size |
+| **XV104 Riptide** | 9 | ~6 m |
+
+**Every suit is sealed** (gas and bad air do nothing) and has no gaps to shoot for.
+
+## Pockets
+
+(The player asked, day 55; the table is the DM's.) **One d12 a person, as anyone's random item** (the codex, Random item): **the die gives the type, the DM picks the thing.** The examples are only examples. Gue'vesa roll the human table.
+Suit pilots, Ethereals and Shapers have pockets too. Drones, hounds and Krootox don't.
+
+| d12 | T'au | Kroot |
+| --- | --- | --- |
+| 1 | Junk: a dead cell, a cleaning cloth | Junk: string, a cracked bone |
+| 2 | Keepsake: a dead teammate's name on a tag | **Trophy:** a tooth, a badge, an ear |
+| 3 | **A full cell for his gun** | A full pouch of Kroot rounds |
+| 4 | A part-used cell (a d6: 1-3 a third, 4-6 two thirds) | Loose Kroot rounds |
+| 5 | Trade goods, for making friends: sweets, medicine, leaflets that promise a better life | His pay so far, in whatever he was paid in |
+| 6 | Valuable: a lens, a tiny projector a tech-adept would want | Valuable: something off a body |
+| 7 | Heirloom: a bonding knife, shared with a team that swore to die for each other | Heirloom: a quill off a famous Shaper |
+| 8 | Consumable: a healing gel, a water tablet | Consumable: war paint, a bitter root |
+| 9 | Trinket or tool: a folding tool, a game with too many rules | Trinket or tool: a skinning knife, a bird call |
+| 10 | Story info: a slate, in T'au. Threads already in play only | Story info: a map scratched on hide |
+| 11 | Food, one portion: a neat grey bar. A human can eat it | Food, one portion: dried meat. **Nobody asks whose** |
+| 12 | Food, two portions | Food, two portions |
+
 ## If you pick one up
 
-- **It works for anyone:** the gue'vesa carry them. A pulse rifle holds **36 shots.** **No Imperial pack or coupling charges it,** so what's in it is what there is: a d6, 1-3 a third of it, 4-6 two thirds.
+- **It works for anyone:** the gue'vesa carry them. A pulse rifle holds **36 shots.** **No Imperial pack or coupling charges it,** so what's in it is what there is: a d6, 1-3 a third of it, 4-6 two thirds. **A full cell out of a T'au's pocket fits the same kind of gun,** so go through them.
 - **It's xenos tech.** The Mechanicus calls it heresy, and most of the Imperium would hang a man for it. The Ordo Xenos wants to know where it came from.
 - **Can you steal a battlesuit? (The player asked, day 55; the DM's call.) Steal it, yes. Drive it, no.**
   - **Taking it whole:** a haywire or EMP grenade kills it for a beat; get to it in that beat and pull the pilot out (STR vs 15). Shot to pieces first, it's a wreck: a d6, 5-6 it's whole enough to matter.
   - **Getting in:** it's built round a T'au body and wired to its own pilot. **Anyone else, it cooks: straight to Down.** (One telling of the Brightsword killing has an Imperial saboteur burnt to a crisp that way.)
   - **Moving it:** a Crisis suit is ~2.5 tonnes. A lifter, a Valkyrie's hold, or not at all.
   - **Its guns** come off for a tech-adept, a day's work each. Too heavy to carry: they need a vehicle's mount. No Imperial power charges them either.
+- **Could the Imperium rebuild one for a human? (The player asked, day 55; the DM's call.) A few would try, in secret, and it's heresy.**
+  - **The law:** alien machines are unclean, and a tech-priest who builds his own ideas without blessing is already in trouble. Doing both is the stake.
+  - **Who'd do it anyway:** the **Xenarites** of Stygies VIII, tech-priests who study alien machines and swear they don't. The Deathwatch raided them for it once.
+  - **What it takes:** one of them, a forge and years. What comes out is an Imperial walker with T'au parts in it, not a suit. **Found out, everyone who touched it answers for it.**
 - A drone taken whole is worth more to a tech-adept than to a gunner.
 
 ## Who they are
@@ -178,4 +231,5 @@ Run by the DM with a script, off this page and the roller's own forces: Tamsin, 
 - **Get close without being seen, or stay far. Never cross open ground at them.** Kroot are the opposite: keep them off you.
 - **In the first tries** Kroot counted two for one, and a kill-team fight was 20 bodies: a massacre. One body, one place now.
 - **A Riptide only comes when a tank rolls,** in a whole-Light fight. Seven people shouldn't meet one.
+- **Run again after the penitents and proven teams went in:** every line checked came out within 5 points of the table. Penitents giving up isn't in the script.
 - **Left out of the script:** grenades, smoke, doorways, terms, the two plans, vehicles, and the regular and whole-Light sizes.

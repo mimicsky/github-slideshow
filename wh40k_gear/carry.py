@@ -50,6 +50,13 @@ RANDOM_ITEM = {1: "JUNK", 2: "KEEPSAKE", 3: "SPARE MAGS (extra for his gun)", 4:
                10: "STORY INFO (only from threads already in play: never a new twist; the twist budget rules, codex Part 8, 5)",
                11: "FOOD: ONE PORTION (a meal for one: a ration bar, a heel of bread, a tin, dried meat or fish)",
                12: "FOOD: TWO PORTIONS (two meals, one pocket)"}
+# Orks have their own d12 (the player, day 55: pockets for the orks; bestiary/orks.md, Pockets). Same shape, types only. No spare mags: they never reload.
+ORK_ITEM = {1: "SHINY JUNK", 2: "TROPHY (off someone he killed)", 3: "BITZ (scrap and parts; salvage)",
+            4: "SOMEONE ELSE'S ROUNDS (looted: real ammo, works in a human's gun)", 5: "TEEF (and a few looted Thrones)",
+            6: "LOOT (worth something, off a dead man)", 7: "HEIRLOOM (a dead man's, or a famous ork's tooth)",
+            8: "CONSUMABLE (ork-made: read orks.md, Pockets, before a human tries it)", 9: "TRINKET OR TOOL",
+            10: "STORY INFO (off a body: he can't read it; only from threads already in play, the twist budget rules, codex Part 8, 5)",
+            11: "FOOD: ONE PORTION (squig or fungus; it may still be alive)", 12: "FOOD: TWO PORTIONS (two meals, one pocket; one may bite)"}
 # Food on a body (the player, Ash on Ostrava day 54): the random item's 11-12, in a pocket like any random item. A
 # cultist's food is UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
 BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
@@ -484,7 +491,7 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
     ammo_line = "   ++ AMMO (d4 spares a gun, each a mini; shells 30 to a mini): " + ("; ".join(notes) if notes else "none: orks never reload (the Waaagh!)" if league == "ork" and guns else "no guns")
     # the random item: the type only; the DM picks the item
     d10 = random.randint(1, 12)  # a d12 from day 54: 11-12 are food
-    item_line = (f"   ++ RANDOM ITEM (d12 {d10}): {RANDOM_ITEM[d10]}; the DM picks the item to fit the person (usually logical, "
+    item_line = (f"   ++ RANDOM ITEM (d12 {d10}): {(ORK_ITEM if league == 'ork' else RANDOM_ITEM)[d10]}; the DM picks the item to fit the person (usually logical, "
                  f"sometimes odd on purpose); 1 mini in the fit, none if it's tiny (DM's call)")
     extra_item = item("M", "random item", "kit", "random")
     # fit: weapons biggest first (kit order within a size), then the gear, then the ammo, then the random item (the roll order)
