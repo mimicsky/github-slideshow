@@ -21,6 +21,10 @@ says it's Tyranids in the briefing. The DM sets how far it's got, from the story
 - **Every fight shows the rest:** a treeline that moves, a sky with spores in it, a sound under the ground.
 - **Winning buys time, not the world:** the area stays clear **d6 hours**, then a new brood walks in.
 - **It moves up a stage every d10 days** unless something big stops it (a Hive Tyrant dead, the nest burned, the fleet driven off).
+- **Can the world be saved? (The player asked, day 55; the lore's answer.) Yes, up to stage 3, and it's won in orbit, not on the ground.**
+  **Stage 1:** kill the scouts before they call the fleet in (the DM's reading). **Stages 2 and 3:** the hive ships have to die or be driven off; then nothing new lands,
+  and what's left on the ground is hunted down over years, with the cities already wrecked (Macragge; Ichar IV; Tarsis Ultra, held through weeks of siege).
+  **Stage 4: no.** The Inquisition burns the world so the fleet gets nothing from it (Inquisitor Kryptman's cordon).
 - **Reinforcements are always the complication** in a regular or whole-Light fight: a d6 each beat, **on a 6 one more brood of 10.**
 - **It's bigger than the Light.** The job is to hold, to get people out, or to kill what's leading them. The Ordo Xenos and the
   Militarum have to be told.
