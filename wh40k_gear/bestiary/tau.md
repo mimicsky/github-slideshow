@@ -29,11 +29,11 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 
 | Team | Rarity | HP | AL | Gun | What they do |
 | --- | --- | --- | --- | --- | --- |
-| **Strike Team** | C | 50 | 4 | Pulse rifle (C) or Pulse carbine (U) | **The firing line.** They stand off, mark one person and all shoot at him |
+| **Strike Team** | C | 50 | 4 | Pulse rifle (C) or Pulse carbine (U) | **The firing line.** They stand off, mark one person and all shoot at him. The Shas'ui has a markerlight and a pulse pistol |
 | **Breacher Team** | U | 50 | 4 | Pulse blaster (C) | **The only T'au who come to you.** Doors, ships, tunnels |
-| **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight.** One of them has a rail rifle or an ion rifle. Two drones |
+| **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight** and a pulse pistol. One of them has a rail rifle or an ion rifle. Two drones |
 | **Kroot Carnivores** | C | 50 | 0 | Kroot rifle (C) or Kroot carbine (U) | Through the cover, then blades. On a d6 of 4-6 one has a tanglebomb launcher |
-| **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, and two hounds run with them |
+| **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, **one has the hunting rifle,** on a d6 of 5-6 one has a scattergun, and two hounds run with them |
 | **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first. **A d6 for each team: 1-2 penitents, 3-4 joined, 5-6 proven** (below) |
 | **Vespid Stingwings** | R | 50 | 4 | Neutron blaster (C) | Insects in crystal armour. **Fly, ~40 m a beat,** shoot, and are gone again |
 
@@ -76,13 +76,35 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 - **The joined and the proven don't turn like this.** They said yes. Take them alive and use Will.
 - **After the fight** they still carried a gun for xenos, and the Imperium will want them for it. **What he promised them is on him.** Break it, and the next lot will have heard.
 
-**Drones:** every T'au team of 3 or more brings one (Pathfinders two), **on top of the count.**
+## Drones
 
-| Drone | Rarity | HP | AL | What it does |
-| --- | --- | --- | --- | --- |
-| **Gun drone** | C | 20 | 4 | Shoots at -2 |
-| **Marker drone** | C | 20 | 4 | One markerlight a beat |
-| **Shield drone** | U | 20 | 4 | **Takes one hit a beat for its team, no roll** |
+(The player asked how they work here, day 55. The drones and what each does are 40k's; the numbers and rules are the DM's.) **A drone is a thinking machine the size of a dustbin lid that floats and takes orders.** One alone is about as clever as
+a trained dog. **Linked together they get smarter,** and a big enough group fights on its own. To the Imperium a machine that thinks for itself is about the worst heresy there is.
+
+- **Who has them:** every Strike, Breacher or Pathfinder team of 3 or more brings one (Pathfinders two, the second off the special list). **They're on top of the count,** and they don't count for the break check.
+- **Each one acts for itself,** right after its team, and is its own target: **HP 20, AL 4** (the recon drone 30), no gaps. At 0 it's scrap. No Down, no states, no pockets.
+- **It floats ~30 m a beat,** over walls and gaps and up to a roof, and stays within ~10 m of its team. It hums: you can hear one coming in a quiet corridor.
+- **Up close it's useless:** -3 on its shots with an enemy within ~15 m, like any T'au. All it can do in melee is ram (the T'au rifle butt).
+- **Its whole team Down:** it loses a beat, then joins the nearest T'au and works for them. **No T'au left standing: it flies home with everything it saw.** Shoot it down if you don't want that.
+- **Haywire or EMP drops it dead for a beat.** Bag it in that beat and it's yours, switched off for good. It never works for you.
+
+| Drone | Rarity | HP | AL | What it does | How to beat it |
+| --- | --- | --- | --- | --- | --- |
+| **Gun drone** | C | 20 | 4 | A pulse carbine under a disc. Shoots at -2 | Get close, or one good hit |
+| **Marker drone** | C | 20 | 4 | No gun. **One markerlight a beat:** whoever it paints, the whole team is +2 to hit | Shoot it first, or smoke |
+| **Shield drone** | U | 20 | 4 | No gun. **Jumps in front: takes one hit a beat for its team, no roll** | Two hits in a beat. The first is the drone's |
+
+**The special ones (a Pathfinder team's second drone):**
+
+| Drone | Rarity | HP | AL | What it does | How to beat it |
+| --- | --- | --- | --- | --- | --- |
+| **Pulse accelerator drone** | C | 20 | 4 | No gun. **Its team's pulse guns count the distance one band nearer still,** and carbines lose the -4 past ~60 m | Shoot it, or close in |
+| **Grav-inhibitor drone** | C | 20 | 4 | No gun. **Pushes back anyone who comes at its team:** nobody can sprint within ~15 m of it, and -2 in melee against its team | Shoot it before you go in |
+| **Recon drone** | U | 30 | 4 | A burst cannon, at -2. **Finds anyone hidden within ~30 m,** and your cover counts one step lighter against its team | The first target if you're sneaking |
+| **Guardian drone** | U | 20 | 4 | No gun. A thin field over its team: **a d6 for each hit on one of them, a 6 stops it** | Shoot it, or shoot more |
+
+- **Sniper drones** come three at a time with a **Firesight Marksman** (Support, below).
+- **A squadron:** 4-8 gun drones linked up with no T'au near, on patrol or guarding a place. Linked, they lose the -2. Two of them count as one place. The story only (`roll_enemy.py tau 6 role="gun drone"`), and not tested.
 
 ## Support
 
@@ -90,6 +112,7 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 | --- | --- | --- | --- | --- | --- |
 | **Crisis Battlesuit** | C | 80 | 7 | 2 x Burst cannon (C) or Burst cannon + Missile pod (C) or 2 x T'au plasma rifle (U) or 2 x Fusion blaster (U) | The Fire Caste's veterans in a ~3 m suit. **Jumps ~40 m a beat** (-2 to shoot that beat) and **fires both guns.** Can drop in from the sky |
 | **Cadre Fireblade** | U | 60 | 4 | Pulse rifle (C) | The old sergeant who said no to a suit. A markerlight **and** his shots. **His team fires one more shot each while he's up** |
+| **Firesight Marksman** | U | 60 | 4 | Pulse pistol (C) | **A sniper who never fires the rifle: three sniper drones do.** All four start hidden, ~40 m behind the team. He has a markerlight. Each drone: HP 20, AL 4, a longshot pulse rifle. **They shoot off his eyes: put him Down and all three are -4** |
 | **Broadside Battlesuit** | U | 90 | 8 | Heavy rail rifle (C) or High-yield missile pods (C) | A tank killer on legs. ~10 m a beat, never pulls back |
 | **Stealth Battlesuit** | U | 60 | 7 | Burst cannon (C) or Fusion blaster (U) | Three of them. **Start hidden. +4 to the number to hit one past ~15 m** (a field bends the light) |
 | **Ghostkeel Battlesuit** | R | 110 | 8 | Fusion collider (C) or Cyclic ion raker (C) | The same field on something twice the size. **Starts hidden, +4 past ~15 m** |
@@ -99,7 +122,7 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 | --- | --- | --- | --- | --- | --- |
 | **Kroot hound** | C | 30 | 0 | Bite (C) | Four. **~50 m a beat, and they smell anyone hidden** within ~30 m. Bite: AP 4, 2d6 + 3, 2 attacks |
 | **Krootox Rider** | C | 80 | 2 | Repeater cannon (C) | A gun on a great ape. Up close, the fists |
-| **Kroot Shaper** | U | 60 | 2 | Ritual blades (C) | Their chief. **d6: 1-2 War** (+1 to the Kroot who hear him) **· 3-4 Trail** (his team starts hidden) **· 5-6 Flesh** (a beat on a body gives a Kroot 10 HP back) |
+| **Kroot Shaper** | U | 60 | 2 | Ritual blades (C) | Their chief. **d6: 1-2 War** (+1 to the Kroot who hear him) **· 3-4 Trail** (his team starts hidden) **· 5-6 Flesh** (a beat on a body gives a Kroot 10 HP back, and a Kroot scattergun) |
 | **Krootox Rampager** | U | 80 | 2 | Krootox fists (C) | **Charges ~35 m a beat** and doesn't stop |
 | **Kroot Lone-spear** | R | 80 | 2 | Kroot long gun (C) | A sniper on a Kalamandra. **Starts hidden,** shoots, moves, shoots |
 
@@ -124,6 +147,7 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 | **Pulse pistol** | 6 | 2d6 + 3 | 2 | one-handed |
 | **Rail rifle** | 13 | 3d6 + 6 | 1 | one band nearer |
 | **Ion rifle** | 8 | 2d6 + 5 | 3 | overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10 |
+| **Longshot pulse rifle** | 8 | 3d6 + 4 | 1 | two bands nearer; picks its man out of a crowd. Sniper drones |
 | **Neutron blaster** | 9 | 2d6 + 5 | 2 | past ~60 m: -4 |
 
 **The suits' guns:**
@@ -148,6 +172,8 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 | **Kroot carbine** | 4 | 2d6 + 3 | 3 | past ~60 m: -4 |
 | **Tanglebomb launcher** | 4 | 2d6 + 3 | 1 | ~5 m; DEX vs 13 or stuck fast for a beat |
 | **Farstalker firearm** | 4 | 2d6 + 5 | 2 | one band nearer if he hasn't moved |
+| **Kroot hunting rifle** | 6 | 2d6 + 5 | 1 | scoped: two bands nearer if he hasn't moved. He'll lie up for days for one shot |
+| **Kroot scattergun** | 5 | 2d6 + 3 | 2 | inside ~15 m; to ~30 m AP 1; nothing past it |
 | **Dvorgite skinner** | 6 | 2d6 + 5 | 1 | ~15 m cone, cover doesn't count |
 | **Londaxi tribalest** | 8 | 3d6 + 4 | 1 | - |
 | **Repeater cannon** | 8 | 2d6 + 5 | 3 | - |
@@ -193,7 +219,7 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 ## Pockets
 
 (The player asked, day 55; the table is the DM's.) **One d12 a person, as anyone's random item** (the codex, Random item): **the die gives the type, the DM picks the thing.** The examples are only examples. Gue'vesa roll the human table.
-Suit pilots, Ethereals and Shapers have pockets too. Drones, hounds and Krootox don't.
+Suit pilots, Marksmen, Ethereals and Shapers have pockets too. Drones, hounds and Krootox don't.
 
 | d12 | T'au | Kroot |
 | --- | --- | --- |
@@ -223,7 +249,7 @@ Suit pilots, Ethereals and Shapers have pockets too. Drones, hounds and Krootox 
   - **The law:** alien machines are unclean, and a tech-priest who builds his own ideas without blessing is already in trouble. Doing both is the stake.
   - **Who'd do it anyway:** the **Xenarites** of Stygies VIII, tech-priests who study alien machines and swear they don't. The Deathwatch raided them for it once.
   - **What it takes:** one of them, a forge and years. What comes out is an Imperial walker with T'au parts in it, not a suit. **Found out, everyone who touched it answers for it.**
-- A drone taken whole is worth more to a tech-adept than to a gunner.
+- **A drone taken whole** (Drones, above) is worth more to a tech-adept than to a gunner, and it's a thinking machine: worse heresy than the guns.
 
 ## Who they are
 
@@ -234,26 +260,28 @@ Suit pilots, Ethereals and Shapers have pockets too. Drones, hounds and Krootox 
 ## The test (NOT CANON, day 55)
 
 Run by the DM with a script, off this page and the roller's own forces: Tamsin, Kell, Isk, Morcant, Sallow, Corvane and Dace, all Fine. The DM rolled Tamsin's dice too, for the test only.
-400 fights a line. Everyone's awake unless it says so. A win counts the times they pulled back (about half).
+800 fights a line, run again with every drone and the new guns in. Everyone's awake unless it says so. A win counts the times they pulled back (about half).
 
 | Fight | The Light wins | Of our 7 put Down |
 | --- | --- | --- |
-| 10, any distance | 92-100% | 0.6-2.2 |
+| 10, any distance | 91-99% | 0.6-2.3 |
 | 14, from 120 m, surprised | 94% | 1.6 |
-| 14, trading shots at 120 m | 84% | 2.8 |
-| 14, trading shots at 80 m | 82% | 3.1 |
-| 14, trading shots at 40 m | 62% | 4.7 |
-| **14, running at them from 60 m in the open** | **50%** | **5.4** |
-| 14, starting close (25 m) and going in | 70% | 4.2 |
-| 17 Kroot, 40 m | 95% | 1.1 |
-| 21 Kroot, 40 m | 67% | 3.9 |
-| 21 Kroot, 20 m | 32% | 5.9 |
-| 10 and a Crisis suit or a Broadside, 80 m | 88% | 2.7-2.9 |
-| 10 and a Ghostkeel, 80 m | 82% | 3.2 |
+| 14, trading shots at 120 m | 85% | 2.7 |
+| 14, trading shots at 80 m | 76% | 3.4 |
+| 14, trading shots at 40 m | 57% | 4.9 |
+| **14, running at them from 60 m in the open** | **50%** | **5.5** |
+| 14, starting close (25 m) and going in | 68% | 4.6 |
+| 17 Kroot, 40 m | 93% | 1.5 |
+| 21 Kroot, 40 m | 57% | 4.6 |
+| 21 Kroot, 20 m | 24% | 6.3 |
+| 10 and a Crisis suit or a Broadside, 80 m | 84-85% | 2.9-3.0 |
+| 10 and a Firesight Marksman, 80 m | 82% | 3.3 |
+| 10 and a Ghostkeel, 80 m | 79% | 3.4 |
 | 10 and a Riptide, 80 m | 46% | 5.5 |
 
 - **Get close without being seen, or stay far. Never cross open ground at them.** Kroot are the opposite: keep them off you.
 - **In the first tries** Kroot counted two for one, and a kill-team fight was 20 bodies: a massacre. One body, one place now.
+- **What the drones are worth:** the same 14 with every drone taken away, and the Light wins 8-21 points more often against them awake (80 m: 90%, not 76%). **Shooting the drones first is worth it.**
 - **A Riptide only comes when a tank rolls,** in a whole-Light fight. Seven people shouldn't meet one.
-- **Run again after the penitents and proven teams went in:** every line checked came out within 5 points of the table. Penitents giving up isn't in the script.
+- **Penitents giving up** isn't in the script.
 - **Left out of the script:** grenades, smoke, doorways, terms, the two plans, vehicles, and the regular and whole-Light sizes.
