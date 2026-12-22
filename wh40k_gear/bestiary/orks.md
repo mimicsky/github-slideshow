@@ -23,7 +23,7 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
   1-4 he takes it,** and the mob stops to watch: nobody joins in until one of the two is Down (or someone cheats).
 - **No vox and no vox man.** Nothing to jam, nothing to listen to. Help comes only if the fight's complication says so.
 - **Loot:** they pay in teef, no use in a human market; what they took off the dead is real (**coin d20 Thrones**, the poor
-  row). Ork guns barely work in human hands (the catalogue page).
+  row). **Ork guns don't work for humans** unless there's a mob of orks round them (the catalogue page).
 - **Tactics:** forward. The shooty ones make noise, the choppy ones run in under it, the Nobs shove from behind. The clever
   ones (Kommandos, a Kunnin' Nob) are the dangerous ones, because nobody expects them.
 - **Looks:** green hide like old leather, tusks, red eyes, a jaw like a bucket. Iron plates, checks, glyphs, trophies wired on.
