@@ -70,6 +70,12 @@ Ordinary people under arms: Poor, Steady, or Good in rich places. Brittle; can b
 
 Greenskins (the player, day 55): big, strong, bad shots, brave in a crowd. Their own page has the league's rules, the ork names for each role, and the clans: [Goffs](orks.md#the-goffs) · [Evil Sunz](orks.md#the-evil-sunz) · [Bad Moons](orks.md#the-bad-moons) · [Deathskulls](orks.md#the-deathskulls) · [Snakebites](orks.md#the-snakebites) · [Blood Axes](orks.md#the-blood-axes) · [Freebooterz](orks.md#the-freebooterz). Gear: [ork.md](../catalogue/ork.md).
 
+## Races to build (the player's queue, day 55)
+
+**Orks first, piece by piece with the player** (the Boys and their guns done, day 55). **Then:** Tyranids · T'au (with their Kroot) ·
+Necrons · Eldar · Dark Eldar · Genestealer Cults · Leagues of Votann. Each gets what the orks got: a league in the roller, its own
+gear by rarity, a page here, and a line in the sector threat roll.
+
 ## [Traitor soldiers](traitors.md)
 
 - [The Vraksian Renegade Militia](traitors.md#the-vraksian-renegade-militia)

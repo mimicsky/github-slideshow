@@ -245,6 +245,8 @@ def ammo_for(it, t):
     if t in ("lp", "lr") or re.search(r"\blas|hellgun|hellpistol|long-las", low):
         s = "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
         return s, s + "s", {"ammo"}, 0
+    if "zappa" in low:  # the ork beam gun (day 55)
+        return "sparky battery", "sparky batteries", {"ammo"}, 0
     if t in ("pp", "pg") or "plasma" in low:
         return "plasma cell", "plasma cells", {"ammo"}, 0
     if t == "mg" or "melta" in low or "inferno" in low:

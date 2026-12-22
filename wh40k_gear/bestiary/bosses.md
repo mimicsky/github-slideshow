@@ -166,7 +166,7 @@ one is a real boss fight: las can't touch him, and hellguns only hurt on a crit 
   **mega armour** (heavy carapace all over; he can't sprint). A power klaw and the loudest gun. **Calls the Waaagh! twice a
   fight. He always takes a challenge.** Kill him and the band brawls for **2** beats (no d6), then half of it goes home.
 - **Squiggoth.** A walking hill of teeth with a howdah on its back. Monster template; **armour class carapace**; **ranged
-  threat:** the four orks and the big shoota up top. **Phase 2:** the howdah breaks loose and it charges whatever hurt it,
+  threat:** the four orks and the heavy shoota up top. **Phase 2:** the howdah breaks loose and it charges whatever hurt it,
   through walls, friend or foe.
 
 ### Commoners

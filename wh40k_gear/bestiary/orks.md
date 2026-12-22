@@ -11,7 +11,7 @@ Their guns and blades: [catalogue, Ork gear](../catalogue/ork.md).
 - **Big and hard to put down: 60 HP** (Fine 41-60, then the usual states). A **Nob** (their leaders, commanders, icon
   bearers) and a **brute: 70**. A **gretchin: 20.**
 - **Strong: STR 35-55, DEX 10-25.** From STR 50 they have Strength behind the blow (codex Part 8, Armour).
-- **Can't shoot straight: -2 on every shot past ~20 m.** They make up for it in noise. Guns are **Dirty**.
+- **Can't shoot straight: -2 on every shot past ~20 m** (a Long Shoota fired standing still is spared). They make up for it in noise. Guns are **Dirty**.
 - **Waaagh! Once a fight,** when a Nob bellows for it: **that beat every ork who can hear moves twice, straight at the
   enemy, and has +2 in melee.** Put the Nobs Down first and it never comes.
 - **Brave in a crowd: no break check while 10 or more orks (gretchin don't count) are still up.** Under 10, the ordinary check, but **orks don't
@@ -34,12 +34,13 @@ An ork specialist **always has the preset kit**. Each plays by its role in [role
 
 | Role (the roller) | The ork | What's different |
 | --- | --- | --- |
+| Grunt | **Boy** | **Nothing special (the player, day 55): rolled and played as any grunt**, off the Boys' gun list (catalogue ork.md) |
 | Leader | **Nob** | 70 HP. Calls the Waaagh! |
 | Commander | **Kunnin' Nob** | 70 HP. A plan, and orders the others half follow: **one order a beat, and a d6 1-2 the ork does what he likes** |
 | Bodyguard | **'Ard Boy** | A door for a shield. **Takes hits for the Nob, and grins** |
 | Brute | **Skarboy** | 70 HP, the thickest hide (skin: flak) |
 | Grenadier | **Stikkbomma** | Throws two a beat; the second is -2 |
-| Heavy gunner | **Big Shoota Boy / Loota** | Won't take cover while firing |
+| Heavy gunner | **Heavy Shoota Boy / Loota** | Won't take cover while firing |
 | Mortar team | **Lobba krew** | Three gretchin and a tube (counts as one ork); first round at a new spot is -4, not -2 |
 | Flamer | **Burna Boy** | As the role; the burna also cuts doors and armour up close |
 | Demolitions | **Tankbusta / Bomb-squig Boy** | Goes for the biggest vehicle, whatever else is happening |

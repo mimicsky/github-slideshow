@@ -4764,7 +4764,7 @@
  "ork": {
   "weapon": [
    [
-    "Ork autogun 'Shoota'",
+    "Ork autopistol 'Light Shoota'",
     "C"
    ],
    [
@@ -4772,31 +4772,23 @@
     "C"
    ],
    [
+    "Ork revolver 'Six Shoota'",
+    "C"
+   ],
+   [
+    "Ork autogun 'Shoota'",
+    "C"
+   ],
+   [
     "Ork autogun 'Twin Shoota'",
-    "C"
-   ],
-   [
-    "Ork shotgun 'Scatta'",
-    "C"
-   ],
-   [
-    "Lasgun, Kantrael M36 (looted)",
-    "C"
-   ],
-   [
-    "Autogun, Agripinaa (looted)",
-    "C"
-   ],
-   [
-    "Ork throwing spear 'Stikka'",
-    "C"
-   ],
-   [
-    "Ork heavy stubber 'Big Shoota'",
     "U"
    ],
    [
-    "Ork autogun 'Kombi-shoota' (one rokkit under it)",
+    "Ork heavy stubber 'Heavy Shoota'",
+    "U"
+   ],
+   [
+    "Ork sniper rifle 'Long Shoota' (scoped)",
     "U"
    ],
    [
@@ -4804,15 +4796,7 @@
     "U"
    ],
    [
-    "Combat shotgun, pump (looted)",
-    "U"
-   ],
-   [
-    "Hellgun, Ryza pattern (looted)",
-    "U"
-   ],
-   [
-    "Ork battle rifle 'Snazzgun'",
+    "Ork twin heavy stubber 'Dakkagun'",
     "R"
    ],
    [
@@ -4820,7 +4804,7 @@
     "R"
    ],
    [
-    "Ork plasma gun 'Mega-blasta'",
+    "Ork beam gun 'Zappa'",
     "R"
    ]
   ],
@@ -4954,7 +4938,7 @@
   ],
   "found": [
    [
-    "Ork autogun 'More Dakka' (far too many barrels; +1 suppression, -1 from the hip)",
+    "Ork twin heavy stubber 'Dakkagun'",
     "U"
    ],
    [
@@ -5047,7 +5031,7 @@
    ],
    "heavy gunner": [
     [
-     "Big shoota Boy: ork heavy stubber 'Big Shoota' + 2 belts",
+     "Heavy Shoota Boy: ork heavy stubber 'Heavy Shoota' + 2 belts",
      "C"
     ],
     [
@@ -5168,20 +5152,16 @@
   },
   "sidearm": [
    [
+    "Ork autopistol 'Light Shoota'",
+    "C"
+   ],
+   [
     "Ork hand cannon 'Slugga'",
     "C"
    ],
    [
-    "Stub revolver (looted)",
+    "Ork revolver 'Six Shoota'",
     "C"
-   ],
-   [
-    "Laspistol (looted)",
-    "U"
-   ],
-   [
-    "Ork hand cannon 'Twin Slugga'",
-    "U"
    ]
   ]
  }

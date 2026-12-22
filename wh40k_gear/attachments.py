@@ -426,7 +426,7 @@ BUILTIN = [("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exe
 # Guns and blades that take no attachments (the SKIP guns, and blades the melee types miss): no slots, but each can be an
 # Icon or take a finish (the player, day 52). guns_in(text, odd=True) lists them, as type None.
 ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|trident|"
-                 r"entrenching tool|\bjian\b")
+                 r"entrenching tool|\bjian\b|zappa")
 
 
 def guns_in(text, odd=False):
