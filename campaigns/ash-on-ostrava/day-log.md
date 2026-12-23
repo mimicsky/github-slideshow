@@ -61,3 +61,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1909-1925 Kell speaks to the square, rough and true ('We are the light'); the first lamp's lit; the river lights up behind Korren's lantern. Tamsin's team back to the black store to wait for Dray.
 - ~1926-1932 The plan for Dray: Tamsin on the landing as Sculley's old friend 'Tey'; Nessa and Tey up on the beams behind the boat.
 - ~0002 (day 56) The *Marsh Hen* comes in half an hour late; Dray doesn't like the look of Sculley's 'old friend'.
+- ~0010 (day 56) The snatch: Tamsin takes Dray's gun hand off; the pistol goes off and hits Sculley in the leg; Nessa darts the rifleman; Tey drops on a poleman. Two shots, and the quay heard.
