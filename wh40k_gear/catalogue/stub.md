@@ -1088,7 +1088,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Stub pistol, 'Ironside Ratcatcher' gang pattern
 
-**Stub pistol, 'Ironside Ratcatcher' gang pattern** (uncommon, 3 TV; after the Rat King in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Made for a pack: +1 for every other person on his side within ~10 m who has one, up to +3.** Strings of 4, recoil 2; 18 rounds.
+**Stub pistol, 'Ironside Ratcatcher' gang pattern** (rare, 9 TV; after the Rat King in Destiny 2; the player's list, Ash on Ostrava day 56, redone the same day: the first one only worked if his friends had one; numbers the DM's). **Kill, and vanish.** Every magazine has a smoke capsule in its base. **The beat he puts somebody Down with it, he can reload for free:** the capsule cracks and black smoke rolls off him (~3 m, till the end of his next beat). **He gets a free short move in it, and nobody can aim at him.** If he's behind cover when it clears, they've lost him: their best watcher has to find him again (d20 + WIS against his d20 + DEX and Stealth, a tie to him). Once a beat, and it takes a loaded spare. **It gnaws:** each hit in a row on the same person in a string gets through one armour level more than the last (AP 1, 2, 3, 4, 5); a miss or a new target starts it over. **The pack:** +1 for every friend within ~10 m who has one, up to +3. Strings of 5, recoil 2; one-handed; 14 rounds.
 
 ### Four-barrel autogun, 'Solid Kennel' pattern
 

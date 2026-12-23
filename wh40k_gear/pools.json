@@ -5950,11 +5950,11 @@
   "sellers": "BF"
  },
  {
-  "name": "Stub pistol, 'Ironside Ratcatcher' gang pattern (+1 for each friend nearby with one, up to +3)",
-  "tv": 3,
+  "name": "Stub pistol, 'Ironside Ratcatcher' gang pattern (a kill gives a free reload and a cloud of smoke to vanish in; each hit in a row goes one armour level further; +1 for each friend nearby with one)",
+  "tv": 9,
   "cat": "stub",
-  "rarity": "U",
-  "sellers": "MBF"
+  "rarity": "R",
+  "sellers": "BF"
  },
  {
   "name": "Four-barrel autogun, 'Solid Kennel' pattern (four barrels: damage twice inside ~10 m; strings of 2)",
