@@ -88,6 +88,18 @@ will run but will take a close fight.*
 *Side note: the Light's sniper (Isk) counts as a traitor elite and **adds the +1 to
 shooting** on his shooting lines (changed with the player, day 36 cleanup).*
 
+**Settled in (the player, Ash on Ostrava day 56; for Isk, and enemy elite snipers the same: traitor elites and special
+teams).** A sniper who **stays put for a whole beat** (standing still, lying down or the rifle rested; no short move) is
+settled from the next beat. One already in position and set before the fight starts settled.
+- **+2 on all his shots** while he's settled.
+- **His first shot after settling crits on a natural 18-20.** After that shot his crits are normal again until he moves and
+  settles anew.
+- **He goes for heads** (the normal headshot: +5 to the number, damage + 10, against the helmet's AL), unless the target's
+  wanted alive or the head can't be seen.
+- **It breaks** when he moves or takes a hit that hurts him: he has to settle in again.
+- **After two beats of shooting from one spot, they know where he is** (no longer hidden; they can shoot back, lob or flank).
+- It beats 'moves quickly after every shot' above: he holds the spot while it's safe and moves once they've found him.
+
 ## Grenadier
 
 **Who has it:** all six human leagues.

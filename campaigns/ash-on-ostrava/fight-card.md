@@ -26,7 +26,7 @@ It is steps 6-9 of the campaign README's Fight checklist in short; steps 1-5 (wh
 2. **Specialty:** **+2** (or its drilled level), only on its kind of roll (codex, Roll checklist 2; sheet, Specialty table).
 3. **Role and orders:** the roller's role rules; an ordered ally **+2 and acts first**; Kell's **+1** to the whole Light when he is present (codex, Roll checklist 3; section 11 below).
 4. **Surprise:** **+2** on a surprised group (codex, Roll checklist 4).
-5. **Gear:** every attachment by slot and every eye (optic and HUD eye stack), blessings, the gun's entry; crits on a **natural 20; Tamsin 19-20; Vigil 17-20** (codex, Roll checklist 5; Shots and hits).
+5. **Gear:** every attachment by slot and every eye (optic and HUD eye stack), blessings, the gun's entry; crits on a **natural 20; Tamsin 19-20; Vigil 17-20; Isk's first settled shot 18-20** (codex, Roll checklist 5; Shots and hits).
 6. **The string:** chain, swap and Handling, recoil, drum (-1 quick-draw), string limit, dual pistols: section 4 (codex, Roll checklist 6).
 7. **Movement:** airborne (own shots -2, the Light -1; shots at them -3), run and gun -2, from cover free, **peek and duck: the first shot -1** (codex, Roll checklist 7; Cover).
 8. **Standing bonuses:** traits, finished books, armour and fields (codex, Roll checklist 8; sheet, Tamsin's and the Light's standing modifiers).
@@ -132,7 +132,7 @@ It is steps 6-9 of the campaign README's Fight checklist in short; steps 1-5 (wh
 - **Tey, Gunslinger:** **+3** with one-handed guns only (pistols, machine pistols) (roles.md, Gunslinger; sheet, Roles).
 - **Corvane, Duelist:** a shot **and** a swing in the same beat; **+1** if he does only one of them; **+2 DEX** moving between cover (roles.md, Duelist).
 - **Morcant, Heavy gunner:** whoever he fires at takes **-2** on their shots (suppression), once; his specialty is braced fire +2, not a second -2 (roles.md, Heavy gunner; sheet, Specialty table).
-- **Isk, Sniper:** **+1** on his shooting lines (roles.md, Sniper).
+- **Isk, Sniper:** **+1** on his shooting lines (roles.md, Sniper). **Settled in (day 56):** no move for a whole beat (or set before the fight): **+2 on all his shots, the first one crits on 18-20, and he goes for heads** (+5 to the number, damage + 10). Breaks when he moves or is hurt; after two beats of shooting from one spot they know where he is. Enemy elite snipers the same.
 - **Hollis, Grenadier:** a grenade or launcher shot that misses by 1-2 still does **half effect: half a step (0.5) where the full hit drops a step** (roles.md, Grenadier; sheet, Roles). **Flush them out (day 56):** whoever dives clear of his blast is in the open: no cover, the Light +2 against them until the end of the next beat (enemy grenadiers the same).
 - **Tavi, Demolitions (day 56, play style):** if he has a krak or a charge, he'll spend it on what they're hiding behind: lands, that cover's gone for the fight, both sides; miss by 1-2, one kind worse (roles.md, Demolitions).
 - **Dace, Bodyguard:** once a beat, takes a hit aimed at the one he guards (roles.md, Bodyguard).

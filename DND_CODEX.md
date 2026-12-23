@@ -1143,7 +1143,7 @@ What the DM has always done, written down so anyone can run it.
 - **Damage:** a hit drops the target **one health step, 1.0** (5.0 Fine → 4.0 Grazed → 3.0 Hurt → 2.0 Badly hurt → 1.0 Down; house rule 4),
   **unless their armour stops that kind of weapon** (Part 8, Armour: "shrugs off" means no step for that hit, but **shrugged hits wear them down**: every 6 drop a step, 8 for heavy adamantium, 10 for the two power armours; day 47, tiers day 48).
   Bigger tracks (zealots, Skitarii, Ogryns, brutes, bosses) start above 5.0; a half step is 0.5 (house rule 4).
-- **Crit:** drops **one extra step: it adds 1.0 to whatever the hit does** (a half-step hit becomes 1.5; against armour that would have shrugged it, 1.0 flat: Part 8, Armour) (crit ranges: a natural 20 for most; Tamsin 19-20; Vigil 17-20 with heat).
+- **Crit:** drops **one extra step: it adds 1.0 to whatever the hit does** (a half-step hit becomes 1.5; against armour that would have shrugged it, 1.0 flat: Part 8, Armour) (crit ranges: a natural 20 for most; Tamsin 19-20; Vigil 17-20 with heat; **a settled sniper's first shot 18-20**: roles.md, Sniper, Settled in; day 56).
 - **"Solid hit"** (wording some gear uses): the total **beats the hidden number by 3 or more**.
 - **Example:** a cultist behind crates (+2) at mid range, 31-60 m (15): target 17. Tamsin rolls 12 + 8 DEX + 4 proficiency = 24:
   a hit and a solid hit; flak doesn't stop Vigil, so the cultist drops a step (5.0 to 4.0, Grazed).
