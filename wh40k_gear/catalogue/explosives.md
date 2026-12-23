@@ -23,6 +23,18 @@ dust).
 
 **Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It makes fences.** It still fires ordinary grenades. One shot a beat. Mechanicus. **Built in, for good:** **Arc-stake rack** (under-barrel): 6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack.
 
+## Grenade launcher, 'Highcrag' flat-shot pattern
+
+**Grenade launcher, 'Highcrag' flat-shot pattern** (rare, 20 TV; after The Mountaintop in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots a grenade like a bullet.** Ordinary frags. One shot a beat; one grenade, and the short move to load the next. **Perk:** He's quick with it in his hands: 2 m more on the short move. **Built in, for good:** **Flat-shot tube** (barrel): the grenade flies flat and fast, like a bullet: roll it like a shot, and the dive is 17, not 15; it bursts ~2 m wide, not ~5.
+
+## Grenade launcher, 'Blightmother' pattern
+
+**Grenade launcher, 'Blightmother' pattern** (rare, 22 TV; after the Witherhoard in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **What it hits keeps rotting.** Ordinary frags, ~2 m blast each. Nurgle's gun. The Inquisition burns it, and whoever's holding it. One shot a beat; one grenade, and the short move to load the next. **Perk:** While it's his, he never catches an ordinary sickness. The people who sleep near him do. **Built in, for good:** **Blight cradle** (feed): heretical, Nurgle's; where the grenade bursts it leaves a pool of rot ~3 m wide for 3 beats: anybody in it takes 5 HP a beat, whatever he's wearing (a CON save against 13 stops it for that beat), and somebody who goes Down in it leaves another; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).
+
+## Pistol grenade launcher, 'Handful' pattern
+
+**Pistol grenade launcher, 'Handful' pattern** (uncommon, 5 TV; after the GONNE-6 in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **One grenade, one hand.** It rides in a holster (a sidearm). One shot, then the beat's main thing to load the next. **Perk:** It shoots flat and straight: +2 at anything that doesn't move, like a turret, a camera, a ward or a planted shield. **Built in, for good:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club.
+
 ## Traps (day 56)
 
 (The player's ideas, Ash on Ostrava day 56: approved, 'make most of them rare'; numbers the DM's.) **The same for every trap:**

@@ -232,6 +232,10 @@ asleep, alive). Nessa's (campaign sheet).
 **Combat axe** (common, 1 TV): fast and light. When your swing is blocked, the
 next swing in the exchange is at +1. Weak against carapace.
 
+## Two-handed chainsword, 'Requiem' pattern
+
+**Two-handed chainsword, 'Requiem' pattern** (rare, 18 TV; after The Lament in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A chainsword as long as a man, and it screams.** Heavy (two-handed): chains of 2; STR 25+, or -2 on every swing. A chain weapon: 2d6 + 8 + STR, through carapace. **Perk:** It goes through a wooden or a plasteel door in two beats, lock and all. **Built in, for good:** **Rev trigger** (second trigger): every swing that lands winds it up, to 3 at the most; he can spend them all on one swing: +1 to hit for each, and a shield gives no bonus against it; a beat without a hit and it winds down. **Cautery guard** (motor guard): once a fight, for the short move, he presses the hot guard to a wound: 10 HP back, never above 40, and it stops bleeding; -1 on his next roll.
+
 ## Great chain axe, 'Butcher' pattern
 
 **Great chain axe, 'Butcher' pattern** (player design, Ash on Ostrava day 45; rare, ~18 TV; black market,

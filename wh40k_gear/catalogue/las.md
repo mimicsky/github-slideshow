@@ -166,6 +166,14 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: strings of 2 on the first beat, then strings of 6.** Hot-shot packs. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers).
 
+### Las-SMG, 'Kasr Crowbar' pattern
+
+**Las-SMG, 'Kasr Crowbar' pattern** (uncommon, 5 TV; after the Erad in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **A las hose with a shotgun under it.** Strings of 7. Lasgun punch; a regular las pack; -2 past ~30 m. **Perk:** The shotgun opens doors: one blast at a lock or a hinge, no roll. **Built in, for good:** **Underslung shotgun (masterkey)** (under-barrel): one or two shotgun blasts; -1 aimed.
+
+### Las-LMG, 'Kasr Wellspring' pattern
+
+**Las-LMG, 'Kasr Wellspring' pattern** (rare, 14 TV; after the R.A.W. in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **It never runs out. It just needs a minute.** Strings of 8. Lasgun punch; a 100-shot pack; Handling -2. **Pinned Fire.** **Perk:** The squad's charger: leave it alone overnight and three dead packs are full by morning. **Built in, for good:** **Trickle charger** (inside the gun): the pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat.
+
 ### Lasgun, 'Kasr Sentinel' pattern
 
 **Lasgun, 'Kasr Sentinel' pattern** (uncommon, 3 TV; based on the G36; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in scope:** +1 on aimed shots (it fills the optic slot). **Its flaw, as the real one's: after 12 shots in a fight it runs hot: -1 on aimed shots until it vents a beat.** A regular las pack.

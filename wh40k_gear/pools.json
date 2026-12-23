@@ -5908,6 +5908,272 @@
   "sellers": "MBF"
  },
  {
+  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (the grenade flies flat: dive 17; 2 m more on the short move)",
+  "tv": 20,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sniper rifle, 'Siege Burden' pattern (.50: folds its whole magazine into one shot; 4 rounds)",
+  "tv": 38,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; +1 on everything when he is the last one up)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Redhand' burst pattern (heretical, Khorne: a Down gives him 5 HP; being hurt costs him nothing; it whispers)",
+  "tv": 17,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Bramble' pattern (heretical, Slaanesh: the third hit on one person sets off every thorn; it whispers)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Stampede' pattern (strings of 6, 9, then 12 as he keeps firing; 2 shots longer after a Down)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Squall' pattern (a Down reloads his other gun; +1 aimed)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Two-handed chainsword, 'Requiem' pattern (heavy; winds up as it hits; its hot guard closes a wound once a fight)",
+  "tv": 18,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Galvan' pattern (shocks do him half; then its hits jump to the next man)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Glutton' pattern (counts hits; at 6 its strings run 4 longer with no recoil for 2 beats)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Wake' pattern (each headshot makes the next cost 1 less; Handling +2)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Firstborn' pattern (every seventh round bounces; parts swap in ten minutes; +25% to roll attachments)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grenade launcher, 'Blightmother' pattern (heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
+  "tv": 22,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Solid Garrison' pattern (Howa Type 89: strings of 7, a bipod; cleans in ten minutes)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a 3.5x scope; two shells)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Valhalla' heavy-barrel pattern (Colt Canada C7: a heavy barrel; weather never fouls it)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: short barrel; +1 in the first beat of a fight)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Leftarm' folding pattern (FN FAL Para: folding stock, a gas regulator; strings of 4)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Plunge' pattern (a KRISS Vector in heavy auto: recoil 1, 50 rounds)",
+  "tv": 13,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: hand-made, never jams from dirt; few slots)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Hermit' frame pattern (CAA RONI: a pistol in a carbine frame; quick reloads)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol grenade launcher, 'Handful' pattern (one-handed, one grenade; +2 at things that do not move)",
+  "tv": 5,
+  "cat": "launcher",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Tiptoe' pattern (Beretta M12: recoil 1; +1 Stealth in hand; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Carom' pattern (banks shots off walls round cover, at -3; strings of 3)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2; an Administratum seal)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; known in every joy-house)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Smart stub pistol, 'Ironside Argus' pattern (marks four people: no penalty switching between them; remembers faces)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Foreman' rifle-frame pattern (an autogun that fires shells: strings of 4, 15 rounds)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Lunchbox' folding pattern (Magpul FDC-9: folds into a box, +4 to hide; strings of 12)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Fishhawk' twin-barrel pattern (a twin receiver: both barrels at once; two magazines)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Hipshot' light pattern (a laser and a 1-6x scope; run and gun at -1; Handling +2)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
+  "tv": 5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-LMG, 'Kasr Wellspring' pattern (its pack fills itself; strings of 8; 100 shots)",
+  "tv": 14,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Stutter' burst pattern (3-round bursts on one roll; strings of 2 pulls)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Ruckus' pattern (an MSMC: strings of 8, recoil 4, a compensator)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autopistol, 'Solid Quickstep' burst pattern (FN Five-seveN: 3-round bursts on one roll; autogun rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Encore' pattern (a KRISS Kard: strings of 9 at recoil 2; fits a holster)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
   "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical, Nurgle: a hit costs 5 more HP next beat; it whispers)",
   "tv": 12,
   "cat": "stub",
@@ -7614,5 +7880,26 @@
   "cat": "mod",
   "rarity": "C",
   "sellers": "MB"
+ },
+ {
+  "name": "Quick pins (any part on the gun goes on or comes off in ten minutes, anywhere, with no bench)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Gas regulator (turned up for a fight, a Dirty gun fires as if it were Clean and a Neglected one as if it were Dirty; +1 recoil while it's up)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Carbine frame (a pistol clips into it or out of it as the short move: in it, +1 on aimed shots, it takes a rifle's optic and a foregrip, and Handling -1; out of it, it's a plain sidearm again)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
  }
 ]
