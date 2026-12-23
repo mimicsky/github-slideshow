@@ -811,6 +811,22 @@ Hunter. Reads ground, blood, dust and air vents. **+2 to find hidden enemies, tr
 and traps** (a spotted trap can be avoided or used); **an enemy can't break contact
 or slip away while a tracker is on them**; follows anyone who flees.
 
+**The hunt (the player, Ash on Ostrava day 56: 'prediction man, a mind game man'; Sorel, and enemy trackers the same).** A
+tracker picks **one person** he can see and reads them like an animal's trail: how they move, when they peek, what they are.
+- **The read: one beat of watching.** He still shoots that beat, without the bonus. **From the next beat he's +2 to hit that
+  person, only him, only them.** (A spotter marks for the whole team; this isn't that.)
+- **He still takes orders.** Sent at someone else, he goes; the +2 is lost until he's read the new one for a beat.
+- **Shaking him:** a real move to new cover breaks the read (not a shuffle along the same wall); he needs another beat.
+- **The bait, once per target, a free shout on his turn:** by then he knows their role and one trait, as things he's seen ("he
+  wants an audience", "he jumps at every bang"). **If there's something to pull on, he uses it:** a duelist, gunslinger or blademaster
+  gets called out; a berserker or a Hothead gets mocked; an icon bearer hears a threat to the banner; Greedy sees something
+  shiny; Jumpy hears a noise. Nothing to pull on: no bait. **His d20 + WIS against their d20 + WIS** (a plain check, no Will lost;
+  Strong will, Iron will, Weak minded apply). **He wins: they step out of cover, none until the end of their next beat.**
+  He loses by 1-2: they lean out, one kind less cover. Loses by more: they stay put and know what he's doing. A tie goes to the target.
+- **Never on the mindless** (walkers, beasts, servitors) or anyone who can't hear or see it.
+- **Baiting Tamsin:** the player rolls Tamsin's d20 + 6. If the bait wins it never moves him: he's -1 on everything until he
+  answers it or the fight ends, as a callout. What he does is the player's.
+
 *Side note: cultist trackers hunt with their god: they "sense" the target and follow
 that sense. **+3 on tracking rolls** (instead of +2).*
 
