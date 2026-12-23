@@ -2636,7 +2636,8 @@ Set by the player, Ash on Ostrava session 8. Two ways to make your own gear:
      +2 for the crafter at their shoulder, +2 more if it's their own trade** (a vox man on a vox part). **Success:** 'yes',
      blessed, done. **Near miss (1-2 under):** he puts it right with them, an extra hour. **Fail:** 'no': do it over.
      **Natural 1:** a part's burnt, find another. **Natural 20:** that piece comes out better than drawn (the DM says how). The
-     crafter's own work carries on at half speed meanwhile. **INT +0.2 an hour** for the helpers (coached), WIS +0.1 for him.
+     crafter's own work carries on at half speed meanwhile. **Two helpers on one piece, checking each other: both roll, the
+     better one counts (a natural 1 only burns the part if it's the better one), and it takes about an hour and a half.** **INT +0.2 an hour** for the helpers (coached), WIS +0.1 for him.
 
 ### Purity seals
 
