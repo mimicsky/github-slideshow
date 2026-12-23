@@ -123,7 +123,7 @@ def sisters(count, wealth, join, vows):
     sys.path.insert(0, here)
     from role_weapons import ROLE_WEAPONS
     from carry import roll as carry_roll
-    from attachments import describe, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
+    from attachments import describe, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes, may_carry
     E = json.load(open(os.path.join(here, "enemies.json")))
     roles = sorted(E["traitor_elite"]["specialists"])
     level = wealth or "rich"
@@ -131,6 +131,7 @@ def sisters(count, wealth, join, vows):
     icon_chance = ICON_CHANCE[level]  # Icon weapons (the player, day 52)
     own_rows = ROLE_WEAPONS["sister novitiate"]
     def pick(rows):
+        rows = [r for r in rows if may_carry(r[0])] or rows  # never a heretic's gun (day 56)
         tier = random.choices(list(w), weights=list(w.values()))[0]
         opts = [r for r in rows if r[1] == tier] or rows
         return random.choice(opts)[0]

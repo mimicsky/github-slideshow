@@ -957,14 +957,14 @@ list): one per slot.
   some shock absorption: **+1 on swings, +1 to parry, +1 on his disarm attempts.** Jack of all trades, master of none.
 
 **Custom (special-made)**
-- **Chain-linked cord** (uncommon; anything one-handed with a pommel; pommel): **+1 on the first swing**; the weapon
+- **Chain-linked cord** (uncommon, regular since day 56; anything one-handed with a pommel; pommel): **+1 on the first swing**; the weapon
   can be **thrown on its chain ~5 m** and is **back in his hand next beat**. **The chain caps every throw at 5 m**
   (a throwing balance's 10 m too; the player, day 48).
 - **Smith-balanced blade** (uncommon; blades; balance): **+1 on every swing.**
-- **Leather wrist-sheath, hidden blade** (uncommon; knives only; rig): **can't be disarmed**; **+5 to keep it
+- **Leather wrist-sheath, hidden blade** (uncommon, regular since day 56; knives only; rig): **can't be disarmed**; **+5 to keep it
   hidden** (searches, a pat-down); **+3 on the first swing against each target** (the surprise), even mid-melee
   (DM's reading of 'the first swing of any attack': once per target).
-- **Chain guard** (uncommon; chain weapons; chain-guard slot, `chguard`): **+1 to parry**, and **his chain can't be jammed by a lost Saw Lock** (abilities.md, Saw Lock).
+- **Chain guard** (uncommon, regular since day 56; chain weapons; chain-guard slot, `chguard`): **+1 to parry**, and **his chain can't be jammed by a lost Saw Lock** (abilities.md, Saw Lock).
 - **Triangle-tipped point** (uncommon; pointed blades and power blades; point): **a hit that lands: -1 on their next
   swing**; anyone **taken Down by it: -3 on the survival d6.**
 - **Tuned field** (uncommon; power weapons; field, so not with the tuning kit): **its cell holds +5 power-mode swings.**
@@ -1203,3 +1203,10 @@ helps (less kick), +recoil hurts (more kick).** None of these change damage: the
   - **After the fight, only if it reached heat 2 and was fired again after that, roll a d6:** **1-2 broken** (a day at
     a bench before it fires again); **3 minor adjustments** (30 minutes at a bench, or -1 on shots next fight until
     it's done); **4-6 fine.**
+
+## Laser designator and spoof-tag (day 56)
+
+Rules written day 56: they were in the shops with nothing behind them. Numbers the DM's.
+
+- **Laser designator** (uncommon, 3 TV): a spotter's tool, held or on a tripod. **As the beat's main thing he paints one target he can see: the next mortar, launcher, rocket or Valkyrie shot at it is +2.**
+- **Spoof-tag** (uncommon, 6 TV): a false transponder code for a ship or a vehicle. **A hail or an auspex reads the wrong name;** somebody who's checking sees through it on an INT roll of 15.

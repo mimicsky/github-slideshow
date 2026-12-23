@@ -148,7 +148,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Prophet' burst pattern
 
-**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Burst cam** (switch): every pull is a burst on one roll: a hit rolls its damage twice, a solid hit three times; 2 pulls a beat at most.
+**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Three-round burst with its tower grip** (switch): a string is 2 bursts, each one roll of 3 bolts: a hit drops a step, one armour tier harder, 3 hits toward wear-down; 3 pack a burst.
 
 ### Lasgun, 'Kasr Plotter' marksman pattern
 
@@ -156,7 +156,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Las-SMG, 'Kasr Current' pattern
 
-**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack. **Built in, for good:** **Long-throw lens** (barrel): no range penalty until past ~60 m.
+**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack. **Built in, for good:** **Mechanicus focusing lens** (barrel): +1 aimed, and no -2 until past ~60 m.
 
 ### Las-LMG, 'Kasr Crescendo' pattern
 

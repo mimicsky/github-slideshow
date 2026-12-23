@@ -35,7 +35,7 @@ ROLE_WEAPONS = {
                 ("Two Hammerfall auto-revolvers", "U"), ("Two hellpistols", "U"), ("Two heavy laspistols", "U"),
                 ("Two burst pistols, 'Ironside Trice' pattern", "U"), ("Bolt pistol and a duelling laspistol", "R"),
                 ("Two plasma pistols", "R"), ("Two shot-revolvers, 'Breach Magistrate' officer's pattern", "R"), ("Las-scattergun 'shotlas' and a stub revolver", "U"), ("Twin-barrel autopistol, 'Ironside Hydra' pattern", "U"), ("Combi-pistol, 'Ironside Trident' pattern", "R"), ("Shredder autopistol, Ius pattern", "U"), ("Machine pistol, 'Solid Hornet' pattern", "U"), ("Submachine gun, 'Ironside Scorpion' pattern", "R"), ("Heavy belt stubber pistol, 'Siege Ping' pattern", "R"), ("Heavy stub pistol, 'Magnum Universal' pattern", "U")],
- "grenadier": [("Grenade launcher, 'Brood' crawler pattern", "R"), ("Grenade launcher, 'Voltaic Snare' pattern", "R"),
+ "grenadier": [("Grenade launcher, 'Ninefold' false-light pattern", "R"), ("Grenade launcher, 'Voltaic Snare' pattern", "R"),
              ("Bag of 4 frags", "C"), ("Bandolier of 4 frags and 2 smoke", "C"), ("Tin-can bombs x4", "C"),
                ("Cracker bundles x3 and 2 frags", "C"), ("Grenade launcher + 6 rounds", "U"),
                ("Grenade launcher with krak and frag", "R"), ("Grenade launcher, stand-alone", "U"), ("Grenade launcher, revolver-drum", "U"), ("Thumper (Catachan grenade launcher)", "U"), ("Grenade launcher, 'Thumper' pattern", "U")],

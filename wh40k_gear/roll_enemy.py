@@ -257,6 +257,7 @@ DRUGS = {"Frenzon": "+2 melee, -2 to block or parry", "Slaught": "+2 strike firs
          "Forbidden tonic": "heals a step, +1 on all rolls; the crash is to Down", "Spur": "+1 to everything; crashes a beat early",
          "Blood-stimm": "+3 melee; must attack the nearest body"}
 def pick(rows):
+    rows = [r for r in rows if attachments.may_carry(r[0])] or rows  # a heretic's gun only for heretics, and only for its own god's (day 56)
     if not team and rows is P.get("weapon") and random.random() < {"poor": 0.45, "steady": 0.15}.get(level, 0):  # Poor (and some Steady) keep their scrap guns, now the lists are long (day 56)
         rows = [r for r in rows if "(scrap" in r[0]] or rows
     if team or level not in ("poor", "steady") or (level == "steady" and random.random() < 0.5):
@@ -354,6 +355,7 @@ for n in range(count):
                 dice.insert(0, dice.pop(next(i for i, d in enumerate(dice) if d >= 16)))
         shown = dice[n % SQUAD]
         role_d20 = shown if led and n % SQUAD == 0 else min(shown, 15)
+    attachments.LEAGUE, attachments.GODNOW = mk, god if mk == "cultist" or (team and team.get("god")) else None  # who may have heretical things (day 56)
     role = None
     blessed = False
     main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
@@ -533,7 +535,6 @@ for n in range(count):
     print(line)
     if icon:  # Icon weapons (the player, day 52): the roller names nothing; the DM does
         print(icon_note(icon_d, ICON, icon, icon_was))
-    attachments.LEAGUE = mk  # heretical parts: cultists and traitors only (day 56)
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon fills every slot (day 52)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon every slot' if icon else ''}): {att}")

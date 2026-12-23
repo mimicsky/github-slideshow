@@ -15,9 +15,9 @@ carapace, power armour on a solid hit. Setting it takes a beat (a natural 1 whil
 setting it sets it off). The beam can be spotted (Perception; easier in smoke or
 dust).
 
-## Grenade launcher, 'Brood' crawler pattern
+## Grenade launcher, 'Ninefold' false-light pattern
 
-**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its grenades get up and run after people.** Ordinary frags, ~2 m blast each. Out of legs, it's a plain launcher. One shot a beat; 5 in the drum. The Mechanicus calls it heresy. **Built in, for good:** **Crawler cradle** (feed): clamps legs onto an ordinary frag as it's loaded: it runs after its target, so the dive is 18 and cover doesn't help, out to ~40 m; 5 sets of legs a fight.
+**Grenade launcher, 'Ninefold' false-light pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **You see it land over there. It didn't.** Ordinary frags, ~2 m blast each. One shot a beat; 5 in the drum. Tzeentch's gun. The Inquisition burns it, and whoever's holding it. **Built in, for good:** **False-light cradle** (feed): heretical, Tzeentch's; everybody near sees the grenade land where it isn't: a CON save against 13 (a purity seal helps), or he dives right onto it and takes the whole blast; pass it and he can dive clear as normal; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).
 
 ## Grenade launcher, 'Voltaic Snare' pattern
 
@@ -44,6 +44,14 @@ dust).
   he drops a step). **The ground burns 2 beats.** Dive 13. It closes a doorway more than it kills.
 - **Melta trap** (rare, 8 TV; Mechanicus, black market). **One person, ~1 m: 4d6 + 8, through any armour.** A vehicle: 3 hull points. Dive 15 halves it.
   **Never two in one place.**
+
+## Plasma grenade, det-tape and phosphex (day 56)
+
+Rules written day 56: they were in the shops and on the enemy rolls with nothing behind them. Numbers the DM's.
+
+- **Plasma grenade** (rare, 6 TV): a ball of blue-white fire **~3 m** wide. Everyone in it is hit **as by a plasma gun (AP 11, 3d6 + 6)**; the dive is 15, as for any grenade.
+- **Det-tape** (uncommon, 1 TV for 5 m): cut to length and stuck on (the beat's main thing), then fired by a wire or a remote detonator. **A door, a lock, a window frame or a thin wall comes out in one piece, no roll.** Anybody within ~1 m of it on the far side is hit as by a frag.
+- **Phosphex canister** (rare, 15 TV; forbidden): **~5 m of white-green fire that creeps ~3 m a beat toward whatever moves, for 5 beats.** Anyone in it takes 3d6 + 4 a beat (AP 7). Nothing but vacuum puts it out, and the ground is poisoned for good. Using it is a burning matter.
 
 ## Nightmare gas grenade
 
