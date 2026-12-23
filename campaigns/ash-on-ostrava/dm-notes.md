@@ -3549,3 +3549,11 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - **#8** (flak vest, pry-bar): surprised, no action this beat; acts from beat 2. NESSA straight above him.
   - **LOUD: two shots.** THE QUAY, d20 8: they stop and stare at the pier. OLLIN's five (~100 m): heard it, on the bead, holding for Tamsin's word. TEO and MIRA on the bead at the orchard.
   - Break check: none yet (one Down of four; Dray still up). Next: beat 2. Dray can scream, fight or bolt; #6 and #8 act. Stopped on Tamsin.
+- **BEAT 2 (~0010). Tamsin covers DRAY's mouth and slams him down on the planks: 'That's what happens when you point a pistol at me. You lose the pistol and the hand.'** ('Arm' put right to 'hand', told to him.)
+  - **TAMSIN on DRAY** (the grab ruling): Dray 10 + 2 - 1 = 11; no d20 of Tamsin's could lose: none asked. Bare-handed 1d6 + 3 [4] = 7: **DRAY 27 (Hurt), pinned, gagged by the hand; no scream.** Bleeding: beat 2 of 3 (tied off by the end of beat 3 or he goes Down).
+  - **NESSA** (first, 17 + 9 = 26 vs #8 10 + 1 = 11): dart in #8's neck: 2d6 + 2 [5, 1] + 10 = 18: #8 32; CON 9 vs 15: **#8 DOWN, paralysed, alive**, before the pry-bar's out. 8 darts left.
+  - **TEY** on #6: 16 + 5 = 21 vs 7 + 2 = 9: pommel again, 2d6 + 2 [6, 1] = 9: **#6 30 (Hurt)**; CON 18: still up. #6's club: 4 + 2 = 6 vs 4 + 5 = 9: parried.
+  - **BREAK CHECK (their leader's down on the planks): d20 1: #6 SURRENDERS.**
+  - **DACE on the quay (his own call): 13 + 1 = 14 vs 10: keeps the crowd off the pier** ('a drunk and a duck gun').
+  - **THE FIGHT IS OVER: nobody dead. PRISONERS: DRAY (27, Hurt, the right hand off, bleeding), #5 and #8 (paralysed till it wears off), #6 (Hurt, giving up).** SCULLEY 36 (Grazed), the leg bleeding slowly. The Light: unhurt. **BOSS METER 14% -> 15%** (+1, a small one).
+  - NOT DONE YET: tie off Dray's arm and Sculley's leg; binders (Nessa has a pair); search the four and the *Marsh Hen* (looting d20); SCULLEY's DEAL to deliver (his 300 and whatever Dray has for him: +1 to Tamsin's word); MIRA's Valk; Dray's Will 65, breaking point 40 (Weak minded: +1 to intimidate him). Stopped on Tamsin.

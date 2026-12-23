@@ -62,3 +62,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1926-1932 The plan for Dray: Tamsin on the landing as Sculley's old friend 'Tey'; Nessa and Tey up on the beams behind the boat.
 - ~0002 (day 56) The *Marsh Hen* comes in half an hour late; Dray doesn't like the look of Sculley's 'old friend'.
 - ~0010 (day 56) The snatch: Tamsin takes Dray's gun hand off; the pistol goes off and hits Sculley in the leg; Nessa darts the rifleman; Tey drops on a poleman. Two shots, and the quay heard.
+- ~0010 (day 56) Dray and his three taken alive under the Lamps pier; Dace keeps the crowd off.
