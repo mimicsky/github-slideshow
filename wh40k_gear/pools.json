@@ -5908,7 +5908,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (the grenade flies flat: dive 17; 2 m more on the short move)",
+  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (the grenade flies flat: dive 17; Handling +1)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
@@ -5922,7 +5922,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; +1 on everything when he is the last one up)",
+  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; +1 aimed past ~60 m; 5 rounds)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
@@ -5943,14 +5943,14 @@
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Ironside Stampede' pattern (strings of 6, 9, then 12 as he keeps firing; 2 shots longer after a Down)",
+  "name": "Submachine gun, 'Ironside Stampede' pattern (strings of 6, 9, then 12 as he keeps firing)",
   "tv": 9,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Squall' pattern (a Down reloads his other gun; +1 aimed)",
+  "name": "Heavy stub pistol, 'Magnum Squall' pattern (+1 aimed; a clip that reloads his other pistol)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -5971,21 +5971,21 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Glutton' pattern (counts hits; at 6 its strings run 4 longer with no recoil for 2 beats)",
+  "name": "Submachine gun, 'Ironside Glutton' pattern (a machine spirit that wakes up after 6 hits)",
   "tv": 9,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Wake' pattern (each headshot makes the next cost 1 less; Handling +2)",
+  "name": "Marksman rifle, 'Rampart Wake' pattern (a sight that corrects itself after each headshot; Handling +2)",
   "tv": 12,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Autogun, 'Solid Firstborn' pattern (every seventh round bounces; parts swap in ten minutes; +25% to roll attachments)",
+  "name": "Autogun, 'Solid Firstborn' pattern (parts swap in ten minutes; +25% to roll attachments; strings of 7)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6006,7 +6006,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a 3.5x scope; two shells)",
+  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a 3.5x scope; a different slug in each barrel)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -6020,7 +6020,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: short barrel; +1 in the first beat of a fight)",
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: a 7-inch barrel; strings of 8; Handling +1; recoil 4)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6055,7 +6055,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Pistol grenade launcher, 'Handful' pattern (one-handed, one grenade; +2 at things that do not move)",
+  "name": "Pistol grenade launcher, 'Handful' pattern (one-handed, one grenade; rides in a holster)",
   "tv": 5,
   "cat": "launcher",
   "rarity": "U",
@@ -6083,14 +6083,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2; an Administratum seal)",
+  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2)",
   "tv": 11,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; known in every joy-house)",
+  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; Handling -1)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6118,7 +6118,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Fishhawk' twin-barrel pattern (a twin receiver: both barrels at once; two magazines)",
+  "name": "Autogun, 'Solid Fishhawk' twin-barrel pattern (a twin receiver: both barrels at once; two magazines; Handling -1)",
   "tv": 11,
   "cat": "stub",
   "rarity": "R",
