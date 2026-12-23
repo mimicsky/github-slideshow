@@ -1112,7 +1112,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Battle rifle, 'Rampart Rapier' burst pattern
 
-**Battle rifle, 'Rampart Rapier' burst pattern** (uncommon, 7 TV; after the Redrix's Estoc in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It speeds up when it's winning.** Strings of 3, recoil 2; 24 rounds. **Built in, for good:** **Victory sear** (trigger): the beat after he puts somebody Down, his string is 2 shots longer.
+**Battle rifle, 'Rampart Rapier' burst pattern** (uncommon, 7 TV; after the Redrix's Estoc in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It's all in the trigger.** The bolt's light and only has a short way to go, so it's quicker than most rifles that fire heavy rounds: strings of 4. A light bolt soaks up less of the kick, though: recoil 3. Strings of 4, recoil 3; 24 rounds. **Built in, for good:** **Hair trigger** (trigger): +1 on the first shot of every string; drop-prone.
 
 ### Heavy stub revolver, 'Magnum Rosary' pattern
 
