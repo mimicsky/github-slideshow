@@ -215,6 +215,8 @@ keeps watch on the storm's edge; some of the watchers went over (the Fallen Mael
 
 ### Gallowmere (days 46-47)
 
+**The Harvest Lamps, the lanterns (day 55):** coloured paper lanterns hang along the river; every family also has one plain white one with a name on it, for somebody who isn't coming home. At the first lamp the whole river lights up, and the white ones are put on the water.
+
 | Who | What | Status |
 | --- | --- | --- |
 | **Seraphine Wenlock** | The eldest of the five astropaths freed from Gallowmere's choir-house (day 47); aboard the *Bright Light* | Sends and receives for Tamsin (Kesh's reply, ~0250 day 48); drained by each sending (nosebleeds; Sallow watches her). Voice: thin, very formal, speaks the message flat as it came, then is herself again: tired, polite, grateful; dry humour. ~70, sixty-one years soul-bound, senior of Hearthgate's choir; her four are young (the youngest 19) and need the Telepathica's healers. **Day 50: offered herself as the Light's own voice ('I would rather be useful than warm'): Kesh's decision (and the Telepathica's).** Traits (rolled day 50): Handy, Glass jaw, Raider Hater. **Day 51:** sent and took Kesh's messages all day and was drained by night; agreed at once to listen at the noon test from the ramp, and felt the drop stir at the word: "It turned over, the way a sleeper does when someone says their name... There was nothing for it to wake *into*, Interrogator." |
