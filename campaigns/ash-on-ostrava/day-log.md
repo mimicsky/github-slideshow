@@ -31,3 +31,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0232 The bridge: Kesh's answer, two lines lost: 'Tender well taken... The tithe flour does not lift. Three sacks for the Magos. The rest: your judgement... Then come home. You still owe me the noon.'
 - ~0236 Tamsin takes Brenner down to Ferro's bench; Ferro's in, on Kell's refractor.
 - ~0241-0340 Ferro's bench: 'You are asking me *how*.' Tamsin winds Sorel's burst (a natural 20: better than the drawing), Brenner counting.
+- ~0345-0430 The counter: a second natural 20 (trigger to pack to relay to bead).
