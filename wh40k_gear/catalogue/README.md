@@ -264,7 +264,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Heavy stub pistol, 'Magnum Legend' pattern](stub.md#heavy-stub-pistol-magnum-legend-pattern) (M6D, Halo)
 - [Battle rifle, 'Rampart Triad' burst pattern](stub.md#battle-rifle-rampart-triad-burst-pattern) (BR55, Halo)
 - [Submachine gun, 'Ironside Mirage' pattern](stub.md#submachine-gun-ironside-mirage-pattern) (Veiled Precision SMG, Fortnite)
-- [Breaching pistol, 'Magnum Wedge' heavy stub pattern](stub.md#breaching-pistol-magnum-wedge-heavy-stub-pattern) (Lancehead Pistol, Fortnite)
+- [Smart heavy stub pistol, 'Magnum Wedge' xenos pattern](stub.md#smart-heavy-stub-pistol-magnum-wedge-xenos-pattern) (epic; bends shots round cover; Lancehead Pistol, Fortnite)
 - [Pump shotgun, 'Breach Thunderclap' double pattern](stub.md#pump-shotgun-breach-thunderclap-double-pattern) (Thunder Shotgun, Fortnite)
 - [Combat shotgun, 'Breach Hush' suppressed pattern](stub.md#combat-shotgun-breach-hush-suppressed-pattern) (UTS-15)
 - [Combat shotgun, 'Breach Squire' bullpup pattern](stub.md#combat-shotgun-breach-squire-bullpup-pattern) (Escort BTS)

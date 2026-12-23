@@ -6258,10 +6258,10 @@
   "sellers": "BF"
  },
  {
-  "name": "Breaching pistol, 'Magnum Wedge' heavy stub pattern (breaks cover and locks; strings of 2)",
-  "tv": 8,
+  "name": "Smart heavy stub pistol, 'Magnum Wedge' xenos pattern (xenos tech: 6 shots a day curve round cover, shields and friends; round a corner at -3; hits like any heavy stub)",
+  "tv": 45,
   "cat": "stub",
-  "rarity": "R",
+  "rarity": "X",
   "sellers": "BF"
  },
  {

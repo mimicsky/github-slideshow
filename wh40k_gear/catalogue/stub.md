@@ -1228,9 +1228,9 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 **Submachine gun, 'Ironside Mirage' pattern** (rare, 10 TV; after the Veiled Precision SMG in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A strip of chameleoline runs up the sling and over his shoulders: when he sprints with it, he blurs: +3 to the number for shots at him that beat.** Strings of 7, recoil 2; 21 rounds.
 
-### Breaching pistol, 'Magnum Wedge' heavy stub pattern
+### Smart heavy stub pistol, 'Magnum Wedge' xenos pattern
 
-**Breaching pistol, 'Magnum Wedge' heavy stub pattern** (rare, 8 TV; after the Lancehead Pistol in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A pistol for doors: any hit on light cover breaks it, two hits break half cover, and it blows a lock in a shot.** On people, heavy stub. Strings of 2, recoil 4; 12 rounds.
+**Smart heavy stub pistol, 'Magnum Wedge' xenos pattern** (epic, 45 TV; black market, Free Traders; after the Lancehead Pistol in Fortnite; the player's list, Ash on Ostrava day 56, redone the same day to his idea; numbers the DM's). **It bends the shot.** A good human pistol with something alien bolted under the barrel: a wedge of grey metal that hums, and a small lens on top that watches whoever he looks at. The wedge drags the bullet sideways as it leaves. **The bullet's still only a heavy stub round: it hits no harder than any other. It just gets there.** **A bent shot ignores light, half and heavy cover, shields, and anybody standing in the way,** as long as there's a gap to come round. **Somebody right round a corner (full cover) can be hit at -3,** if he knows where they are: he saw them duck in, a spotter's on them, or an auspex is. A sealed room is still a sealed room. **6 bent shots, one at a time or together; then the wedge goes quiet till the next day,** and it's a plain heavy pistol. No bending inside ~5 m: the bullet needs room to turn. Strings of 2, recoil 3; 12 rounds. The lens and the wedge fill the optic, laser, barrel and under-barrel slots. **It's xenos tech:** the Mechanicus calls it heresy, most of the Imperium would hang him for it, and nobody knows how to fix it.
 
 ### Pump shotgun, 'Breach Thunderclap' double pattern
 
