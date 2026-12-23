@@ -50,3 +50,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1617 The deal: Sculley pays Dray on the landing tonight as bait, and Tamsin's team takes him.
 - ~1618-1625 Sculley sends his three men and five dogs home for the Lamps; the black store is empty.
 - ~1636 Seven hours to kill: Tamsin asks Nessa and Tey if they want to go shopping at the Lamps.
+- ~1638-1645 Out into the Lamps with Sculley to haggle for them; Tey buys the fish.
