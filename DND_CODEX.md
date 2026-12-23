@@ -1131,7 +1131,7 @@ What the DM has always done, written down so anyone can run it.
   - **The throw decides where it lands:** **beats it by 3+ (solid):** on the spot, and **a frag gets through carapace**;
     **a hit:** on the spot, full effect; **a miss by 1-2:** close, **half effect** (house rule 1); **a miss by 3+:** off
     target, where the DM places it.
-  - **After it lands:** not cooked, anyone near it can **dive clear (DEX) or throw it back**; cooked ([Cook Off](wh40k_gear/catalogue/abilities.md#cook-off)),
+  - **After it lands:** not cooked, anyone near it can **dive clear (d20 + DEX vs 15, unless the item gives its own number; set day 56, it was never written) or throw it back**; **a grenadier's blast leaves the ones who dive in the open, +2 to hit** (roles.md, Grenadier, Flush them out); cooked ([Cook Off](wh40k_gear/catalogue/abilities.md#cook-off)),
     it bursts on landing (and a natural 1-2 goes off in his hand). A tin-can bomb has a fuse, not a pin: its own d6
     for timing (catalogue explosives.md).
   - **A crit (his normal crit range: a natural 20 for most; Tamsin 19-20):** it lands perfectly: **the one it lands on

@@ -99,6 +99,11 @@ the cluster; throws to **flush people out of cover** for the shooters; and goes 
 a target caught in a **cramped space**. Throws into doorways before anyone goes
 through.
 
+**Flush them out (the player, Ash on Ostrava day 56; for Hollis, and enemy grenadiers the same).** Anyone who **dives
+clear** of a grenadier's blast (thrown or launched; the dive is d20 + DEX vs 15) lands **out in the open: no cover, and
+the grenadier's side is +2 on attacks against them until the end of the next beat.** Caught in it: hurt as normal. No dive
+allowed (cooked, impact, no warning): nobody to flush.
+
 **One extra grenade (the player, Ash on Ostrava day 48):** whatever their kit (preset or random), every
 grenadier also carries **one more random grenade, found or made**, from their league's list, by wealth
 (the roller adds it: `EXTRA GRENADE (grenadier; found/made)`).
@@ -198,6 +203,13 @@ Mines the approach, rigs doors, blows cover out from under the party. **Their tr
 can be spotted with a Perception check.** Prefers to fight before the fight: traps
 set in advance. Will blow something in a panic rather than be taken. **If surprised
 before they can set up, they're more prone to surrender once they start losing.**
+
+**How they play it: blow their cover (the player, Ash on Ostrava day 56; a play style, not an ability; Tavi, and enemy
+demolitions the same).** Before they think about the man, they think about what he's hiding behind. **If they've got a krak
+or a charge on them,** they'll spend it on the cover, on an order or by their own choice: a normal throw at the spot (codex, Throwing
+grenades) or a charge set by hand as usual. **Lands: that cover's gone for the rest of the fight, for both sides.** Miss by
+1-2: it's one kind worse (heavy to half, half to light, light to none). Too big to go: a bunker wall, a bulkhead, a building.
+Tavi never throws one near something Tamsin wants whole (evidence, prisoners, the bakers) or a thing held for his word.
 
 *Side note: cultist demolitions rig the whole area, but their traps are easier to
 spot. They rig themselves too as a last resort: they won't surrender, and will
