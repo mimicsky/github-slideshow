@@ -73827,6 +73827,4830 @@ with the Magos's cure in them.
 Fourteen kept its watch, and the fields lay black and empty under the stars all the way to
 the ridge.
 
+## Chapter 209: Bloom
+
+At about 2300 Varga and Tey came up the gatehouse stair and took the wall from Hollis and
+Sorel, and at about 0100 Corvane and Dace took it from them. The caster went up with each
+watch. Nothing moved in the fields.
+
+The only trouble of the night was a ladder. At the one o'clock change Isk came down off
+the silo top to hand the high ground over to Sorel, and one of the rungs was slick with
+dew. He went down the last couple of metres on his back. Sorel strapped his left wrist for
+him by the light of a hooded lamp, and told him his hip would be black by morning. Isk
+said it was nothing, and went to lie down with his kit on.
+
+Tamsin slept in the Sixth's officer's room, on a hard cot, with a borrowed greatcoat over
+him and the trooper's helmet on the floor by his boot.
+
+A voice in his ear pulled him out of it.
+
+"Appointment."
+
+It was Corvane, low and even over the bead. Just the one word.
+
+The room was black except for a thin grey line under the shutter. Somewhere down the
+passage boots hit the floor, one pair at a time, and a cot creaked.
+
+"Up," said Kell. "Quiet. Kit on, to your posts. Nobody shows a light."
+
+The bead hissed. Then it was Brenner, thick with sleep for half a word and then fully
+awake.
+
+"Appointment's gone to the canyon, boss. Teo's spinning up." A pause and a click. "And the
+garden's set just woke up. The old one, Aske's, on the Silo channel. They're hailing."
+
+Another click. His voice went flat and careful, reading it back word for word.
+
+"*Tender to Silo. Thorn.* Twice now. Then nothing. They're waiting on an answer, boss."
+
+Up on the gate wall Dace came on, quiet.
+
+"North, brother. Over the ridge. Lights, coming down slow."
+
+Tamsin could see them himself through the gap in the shutter, past the black line of the
+wall. Three small lights, red and green and white, hung high above the north ridge. They
+were dropping slowly, and as he watched they slid a little to the east. A low drone came
+with them, and he felt it in the slats of the shutter more than he heard it. She was too
+far off and it was too dark to show any shape.
+
+Out in the yard the Valk's cockpit glowed dim red for a second as Mira woke her panels,
+and then went dark again. Somewhere on the stair Morcant whispered something rude about
+the hour, and Nessa shushed him.
+
+It was about 0258 on the morning of the Harvest Lamps.
+
+"Send it back, Brenner."
+
+Tamsin pulled the Sixth's greatcoat on over his plate, jammed the trooper's helmet down,
+and took the gatehouse stair two steps at a time in the dark.
+
+"Sending," said Brenner.
+
+Through the guardroom's half-open door Tamsin heard him lean in to the old set from Aske's
+vestry. His voice changed. It went flatter, and bored, like a man who had answered this
+call a hundred times.
+
+"Silo to Tender. Bloom."
+
+Tamsin came out onto the wall walk. The night air was cold enough to bite. Corvane and
+Dace were still at the parapet, past the end of their watch and not leaving it, and Dace's
+shield leaned on the stone by his knee. Morcant had dropped in behind the stubber at the
+east corner, and the belt clinked softly as he checked it. Nessa stood a little apart in
+Ilsabet's long coat with her hands in the pockets, watching the sky as if she were waiting
+for a late cart. Over on the silo top a dark shape was climbing back up onto the sacking,
+slowly, favouring one arm.
+
+To the north the three lights were lower now, still drifting east along the ridge. The
+drone had grown. It was in the stones under his boots.
+
+The bead clicked, and Brenner read it to him as it came in, low and steady.
+
+"*Tender to Silo. Bloom heard.*" A pause. "*Silo, the lanes are empty and your choir's
+been dead for weeks.*" Another pause. "*Put the Spire man on.*"
+
+Down in the guardroom the set hissed and waited.
+
+"Corlis, boss," said Corvane softly, without taking his eyes off the lights. "They want
+Corlis."
+
+Corlis was in the prison hold under Aldwyn's courier, six hours gone.
+
+Tamsin went back down the stair and ducked into the guardroom. Brenner was hunched over
+the garden's set on the table, a battered thing with its case scratched and dented and a
+single dim dial glowing green. He saw Tamsin, lifted the handset off his ear without a
+word, and held it out.
+
+Tamsin keyed it.
+
+"Corlis is not here. We have heard no word from him for a while. We sent a man to go scout
+and find out... no word back. Land now, so we can decide the plans for this world."
+
+He let go of the key. The set hissed. Brenner sat very still beside him with one finger
+resting on the dial, and did not breathe.
+
+Then the speaker crackled, and a man's voice came through, tinny and tired. It was the
+voice of somebody who had flown a long way to an empty sky.
+
+"Understood, Silo. Bad business."
+
+Static rolled under it for a second.
+
+"We come down. The Ninth's yard, as always?"
+
+The Ninth's yard was ash. The Light had burned Silo Complex IX to the ground themselves,
+eight nights ago, and nobody aboard the *Hesk Tender* knew it. Through the guardroom door,
+past the wall, the three lights hung over the ridge. They had started to lean toward the
+north-east.
+
+Tamsin keyed the set.
+
+"No change of plans. We are at Fourteen. We came together and figured it'd be easier to
+hold one location than all the others, since some people are starting to poke around."
+
+The hiss ran on for a few seconds.
+
+"Fourteen. Understood."
+
+There was a pause, and the sound of somebody speaking off the handset at their end, too
+muffled to make out.
+
+"Light us a yard. We're down in ten."
+
+The set clicked off to carrier hiss. Through the door Tamsin watched the three lights stop
+leaning north-east, and swing back, and come on. The drone began to build again in the
+stones.
+
+Brenner was already on the caster, his voice barely above a breath.
+
+"Teo. Hold off south. Low and dark. Wait for the word." He listened. "He's holding, boss.
+Lights out."
+
+Up on the wall Kell's voice came over the bead, flat and calm.
+
+"Ten minutes, Light. Places."
+
+The yard outside was dark. Every hooded lamp in Fourteen was still shuttered.
+
+---
+
+Tamsin came down into the yard with the Sixth's cloak hanging off his shoulders and the
+gas-masked helmet over his face. Nessa fell in at his left without a word. In Ilsabet's
+long dark coat, with her hair pinned tight and borrowed rings on both hands, she walked as
+if she owned the fort. Tey took his right, one hand resting near his holster. Dace settled
+a pace behind him with his shield on his arm under a trooper's cloak.
+
+The rest were where the plan had put them. Kell was on the gate wall above, with Corvane
+and Varga, and Hollis beside his string of frags. Morcant had the stubber in the east
+corner and Isk had the silo top. Sorel was on the south wall by the silos. Ferro stood in
+the dark of the barn doorway with V beside him, and Ollin was at the mouth of the vault.
+Brenner had the guardroom and his sets. Out to the west Mira sat in the Valk with every
+panel dark.
+
+Kell did not wait to be told about the lamps. Four of them unshuttered one after another
+round the open middle of the yard, and suddenly there was a ring of yellow light on the
+dust with the dark pressing in all round it.
+
+The drone turned into a roar.
+
+She came in over the north wall, so low that the Sixth's banner over the gate whipped
+straight out. She was squat and ugly, about forty metres of scarred void hull, red under a
+crust of grime and black soot. Her landing claws unfolded with a grind. On her flank,
+under the lamplight, somebody had tried to scrape off a painted sigil and given up
+halfway. It was a clawed hand, red on black. A twin-barrelled gun turret sat on her spine
+and swung lazily from wall to wall as she came down, and the four booster bells at her
+stern glowed a dull orange.
+
+Dust hammered across the yard. Then the claws bit, and the engines spooled down to a
+whine, and she sat in the middle of the lamplight ticking as she cooled, nose to the
+north, with her stern and those four glowing bells pointed south at the silos.
+
+A ramp dropped on her port side with a clang.
+
+Two men came down it first and walked straight out toward Tamsin.
+
+The one in front was about fifty, with a shaved head. A clawed hand was tattooed across
+his scalp and down over one cheek, so that the fingers seemed to be gripping his face. He
+wore a long coat of oiled black leather over armour lacquered a dull, chipped red, and
+rings of brass chain were looped at his belt. A short, ugly shotgun with a bayonet hung
+from a strap at his side, and an axe rode his hip. Pushed through the sash at his waist
+was a pistol that did not belong on a man like him, an old, ornate las pistol made to look
+like a flintlock, built out of the parts of three different guns. He was chewing
+something. The smell of it got to Tamsin before he did, sharp and sweet, like clove. He
+walked slowly, and his eyes went over the walls and the lamps and the officer in front of
+him without any hurry at all.
+
+A step off his shoulder came a big, still man in a patched Navy void-suit with red cloth
+sewn over the patches. His nose had been broken more than once. He had a heavy boarding
+shield on one arm and a maul hanging from the other hand. His eyes never came near Tamsin.
+They stayed on the walls, and the towers, and the dark.
+
+Behind them three more spread out in a loose fan at the edge of the light, tattooed men in
+red and black. One carried a boltgun gilded and engraved like an officer's prize. One had
+a hellgun with notches cut all down the stock. One was in heavy plate, with a bandolier of
+slim throwing knives across his chest. Four more came down the ramp in pairs, hauling two
+long crates, and set them down in the dust at the foot of it and straightened up with
+their hands drifting to their belts. One of those had a boarding shield slung across his
+back, and another had a cutlass at his hip.
+
+At the top of the ramp two more stayed back in the hatch. One had a long-barrelled machine
+gun propped on the rail. The other held a stubby lasgun, and the air round him shimmered
+faint blue-white, flickering on and off like a bad lumen. Up on the spine the turret had
+stopped swinging. It was pointed at nothing in particular, which was to say at the whole
+yard.
+
+The master stopped about ten metres from Tamsin, and his big shadow stopped with him. He
+looked at the Sixth's officer's cloak, and then at Nessa in her fine coat and rings, and
+he let his gaze rest on her a moment. He kept chewing.
+
+"Long way to come to an empty sky."
+
+He spat clove-brown juice into the dust.
+
+"So. Which of you speaks for the garden?"
+
+Tamsin took a pace forward into the lamplight. The Sixth's cloak dragged in the dust, and
+the gas mask turned his breath into a slow hiss.
+
+"Ilsabet would, but I'm the captain of this fort, so I will."
+
+Beside him Nessa did not move a muscle. Ilsabet's ringed hands stayed folded in front of
+her coat, and her chin stayed up. She let the captain do the talking as if it bored her.
+
+Tamsin let his eyes move, and in the space of a breath he saw all of it.
+
+The three in the fan were not standing loose. Each of them was spaced so that he covered
+the next man and the wall above him at the same time. The gilded boltgun pointed at the
+dust, but its owner's eyes kept going to the gatehouse. The man with the notched hellgun
+had shifted half a step so that the crates were not between him and the barn. The porters
+stood with their thumbs hooked in their belts, right by the grips of whatever they carried
+there. And the turret was not pointed at nothing after all. Its twin barrels were laid
+level on the gatehouse, on Tamsin and on the wall walk above him.
+
+Up in the hatch the machine gunner was not watching the yard at all. His barrel was angled
+off to the west, at the dark shape of the Valk on her pad, and he had not taken his eye
+off her.
+
+And the master was counting. Each time his eyes went up to the wall walk, his jaw stopped.
+It held still while his gaze moved along the parapet from figure to figure, and it started
+working again when he looked back down.
+
+He looked back down now.
+
+"Captain."
+
+He chewed a moment.
+
+"Then, Captain. Your Spire man's gone, your choir's dead, and you've moved house." He
+tipped his head toward the crates in the dust behind him without looking at them. "Two for
+the garden, as promised."
+
+His eyes went to Nessa, in Ilsabet's coat, and then back to Tamsin.
+
+"And the passenger. Where is she?"
+
+"Down in the vault, kept safe. Ilsabet brought her."
+
+Tamsin let it hang a moment.
+
+"Are you ready for your appointment with the girl?"
+
+Nessa turned her head a fraction toward the master. It was Ilsabet's look, cool and
+faintly impatient, the look of a woman who had crossed the void to deliver something and
+wanted it off her hands. Behind him Tamsin heard Dace shift his weight once and go still.
+
+The master's jaw had stopped working. He did not answer right away. His eyes rested on
+Tamsin a moment longer, and then slid sideways to the big man at his shoulder. It was only
+a flick, there and gone.
+
+Then he smiled, and nothing behind it moved.
+
+"Then she can wait in the vault a little longer."
+
+He spat a stream of clove-brown juice into the dust between them.
+
+"Bring her out. To the ramp." A small nod back at his ship. "We'll wait aboard."
+
+He stepped backward. He did not turn round. The bodyguard lifted his shield a hand's width
+higher and backed up with him, half in front of him, with his eyes on the walls the whole
+time. Behind them the fan began to fold. The gilded boltgun and the notched hellgun and
+the man in heavy plate all drifted back toward the ramp at the same unhurried pace, with
+their guns still pointed at the dust. The four porters left the two long crates where they
+sat and stepped back up onto the ramp. In the hatch the machine gun stayed on the Valk,
+and the turret had not moved off the gatehouse at all.
+
+The master was about ten metres from the foot of his ramp and still walking backward, with
+his eyes on Tamsin's.
+
+Tamsin tilted his masked head and looked past him, at his ship. He took his time over it.
+His eyes went slowly along the scabbed red hull to the half-scraped hand on her flank, and
+then back to the hand that gripped the man's face, and he looked at it the way a man looks
+at a smell he does not like.
+
+"You wear the marks of a pirate ship. Not the Grandfather's."
+
+He took one step after him.
+
+"Who are you really?"
+
+The master stopped walking.
+
+He was about eight metres short of his ramp and twelve from Tamsin, and when he stopped,
+every man of his stopped with him. The fan froze at the edge of the lamplight. The porters
+froze on the ramp. For a moment he only looked. Then he laughed once through his nose,
+short, with no humour in it, and started chewing again.
+
+"The garden's flowers don't fly the Maelstrom, Captain."
+
+He lifted a hand and tapped two fingers on the tattooed claw across his cheek.
+
+"The Hand does."
+
+He chewed.
+
+"Your Grandfather pays the Hand's toll like every other soul on this edge of the dark, and
+we carry what he pays for. Jars out. Beds in. Years of it."
+
+His eyes did not leave Tamsin's.
+
+"And never once has a garden man asked me whose mark was on my hull."
+
+The smile came back, thin as wire.
+
+"So I'll ask you the same. Who are you really, Captain?"
+
+Beside him the bodyguard's grip had tightened on his maul. Behind him the man with the
+notched hellgun had let the muzzle come up off the dust by a finger's width.
+
+Tamsin did not give him an inch.
+
+"A captain holding a fort, with all the information and the rest of the plan here. There
+are other problems going on around here."
+
+He let his eyes go, slowly and pointedly, to the muzzle of the notched hellgun, and then
+to the bodyguard's hand on the maul.
+
+"Let us not pry with our teeth at our necks."
+
+He looked back at the master.
+
+"Are we on the same team or not?"
+
+The yard was very quiet. The Tender's engines ticked as they cooled. Up on the wall walk
+nobody moved.
+
+The master looked at him for a long moment. Then his jaw started working again, slow and
+thoughtful, and he lifted two fingers from his side without looking back. Behind him the
+notched hellgun dipped to point at the dust, and the bodyguard lowered his shield a hand's
+width. The turret stayed exactly where it was.
+
+"Same team, Captain."
+
+A pause.
+
+"For now."
+
+He tipped his head at the two long crates.
+
+"Your jars. Yours to sign for."
+
+Then he hooked his thumbs in his belt, beside the ornate pistol, and planted his feet. He
+was eight metres short of his ramp and twelve from Tamsin, and he was not going any closer
+to either.
+
+"The girl comes to my ramp. You bring her out, I lift, and you keep your other problems."
+
+He spat again.
+
+"She's aboard before the first Lamp's lit, Captain. Or I go without her, and the Hand
+hears why."
+
+"Good," said Tamsin. "I'm glad we can come to an agreement. That's a success in my book."
+
+## Chapter 210: A Success in My Book
+
+"...A success," said the master.
+
+He was still saying it back, turning the word over in his mouth with the clove, when
+Tamsin's hand went in under the Sixth's cloak. It was about 0322.
+
+The Centurion was out before he finished. The first round took him in the forehead, just
+under the knuckles of the claw, and snapped his head back, and the second took him again
+before he was done falling. He went down in a heap of black leather, and he was still
+chewing when he hit the dust, and then he was not. Tamsin's sights swung onto the gilded
+boltgun, and two more cracks put the man holding it flat on his back with the engraved gun
+spinning away into the lamplight.
+
+Then the whole fort opened up.
+
+"Plate man's mine," said Kell.
+
+Two bolts of white-blue plasma came down off the wall walk and slammed into the heavy red
+plate. The man inside it staggered back smoking, with his shotgun swinging wild.
+
+"Hello, sweetheart," said Nessa.
+
+Ilsabet's coat swung open and the short pump came up from under it. Two blasts at twelve
+metres hammered the bodyguard back a full step, and red cloth and void-suit patching blew
+off his chest. The third went wide, and she was already racking the next.
+
+"Behind the shield, brother!"
+
+Dace's shield slammed down in front of Tamsin. His autopistol barked through the slot, and
+the bodyguard's head jerked once. He folded over his maul and did not get up. Two more
+shots went on past him at the hatch and rang off the hull.
+
+"Notches is DOWN, boss!" yelled Tey. "Down down down!"
+
+Three fast hellpistol cracks had walked up the hellgun man's chest. He sat down hard in
+the dust and slid over.
+
+In the east corner the stubber roared out a long ragged burst. Most of it sparked off the
+hull, but two rounds caught the machine gunner on the rail and spun him half round.
+
+"HATCH IS OPEN, LADS!" bellowed Morcant. "WIPE YOUR FEET!"
+
+"Hatch, left man," said Isk. "Hit." A thin crack, and then another. The second beam
+splashed into a bright sheet of blue-white light a hand's width from the man's face, and
+was gone. "...His field ate one."
+
+From the south wall Sorel's hellgun spoke three times, slow and even. The man in the heavy
+plate finally went over backward. The machine gunner jerked and slumped across his own
+gun. The shimmering man took a beam through the shoulder and dropped to his knees.
+
+"Plate's down. Gunner's down, sir."
+
+Two blinding bolts of plasma lanced out of the barn doorway, across the yard and into the
+Tender's spine. The second went straight into the turret ring. There was a flash, and a
+bang, and a gout of black smoke, and the twin barrels drooped down toward the dust and
+stayed there.
+
+"Turret neutralised," said Ferro. A burst of binary ran under his grille. "Probability of
+further fire from it: zero."
+
+"I-I got him!" V's voice cracked. "I hit him! Twice!"
+
+On the ramp one of the porters, a man with a mace and a shield, had staggered back against
+the crates clutching his side.
+
+"Bell's long!" called Hollis. His grenade had clipped the ramp rail, sailed over it, and
+burst harmlessly in the dark on the far side of the hull. "That one's on me!"
+
+Down in the guardroom Brenner was shouting into the caster.
+
+"Success! Success! Teo, come in!"
+
+Out on her pad the Valk's engines coughed and started to scream.
+
+"Bird's waking up!" said Mira. "Give me a few seconds!"
+
+Corvane came off the bottom of the gatehouse stair at a dead run and landed at Tamsin's
+left shoulder with his sword out.
+
+"On you, boss."
+
+It had been about four seconds since the first shot. The yard was full of smoke and
+echoes. The master was dead, and the bodyguard with him, and four more were down. Then the
+shock wore off the rest of the Tender's crew, all at once, and nobody threw anything down.
+
+The cutlass man ripped a heavy stub pistol out of his belt and dropped flat behind the
+nearer crate. The man with the shield across his back swung it onto his arm in one
+practised move, with a cosh in his other fist. The one beside him threw himself down with
+a truncheon in his hand. The mace man dragged himself in behind his own shield against the
+second crate. Up in the hatch the shimmering man had rolled in behind the frame with the
+blue-white light flickering round him, and was reaching one-handed for the gun he had
+dropped.
+
+And under the smoke from the ruined turret the whine was starting again. It climbed,
+higher and higher, and the four bells at her stern began to glow a brighter orange against
+the silos. Somebody in there meant to lift.
+
+The Centurion went back into the rig under Tamsin's cloak. For a second he had Vigil in
+his hands, warm and humming.
+
+"LIGHT, FIRE!" His voice filled the yard. "HOLLIS, LOB THEM IN! TEY, GIVE 'EM HELL!"
+
+Then he let Vigil drop back on its sling. If she went up, he meant to be on her. He
+reached over his shoulder and drew Shameholder, and he ran.
+
+"At your back, boss," said Corvane, and ran with him.
+
+The chainsword's teeth caught on the first pull and howled into life.
+
+"FERRO, NEUTRALISE THE BOOSTERS!"
+
+Ahead of him Hollis's next round dropped right in among the crates with a flat *crump*.
+Three of the porters threw themselves clear, one off each side of the ramp and one face
+first into the dust. The mace man was not fast enough. The blast slammed him back against
+the second crate, and his shield sagged on his arm.
+
+"Giving 'em HELL, boss!"
+
+Tey's hellpistol cracked three times from behind him and chased the cutlass man as he
+rolled. He came up on one knee, bleeding, with the heavy stub pistol still in his fist.
+
+Tamsin covered the eighteen metres in a few breaths, with the engines climbing to a scream
+above him, and came up onto the foot of the ramp. The planking shuddered under his boots.
+Corvane landed beside him.
+
+The mace man was right in front of him behind his shield, dazed, with the mace coming up.
+
+Shameholder came down over Tamsin's head in a screaming arc. The man got his shield
+halfway up, too slow and too late. The teeth bit in over the rim of it and through the
+flak at his shoulder, and the chainsword bucked in Tamsin's hands as it chewed, and a
+spray of red went across the crate behind. The man was slammed down onto the planking and
+lay there twitching with one hand pawing at his shoulder, alive, but only just.
+
+Shameholder howled. It was hungry.
+
+On the right the cosh man was coming in low and fast behind his boarding shield. Tamsin
+pushed up the ramp a step and turned on him. The shield came up to meet him, and it did
+not matter. Shameholder went round under the rim and caught the man across the ribs below
+his shield arm, and the teeth ripped through his flak in a shower of sparks and cloth and
+blood. He staggered sideways off the edge of the ramp with the shield hanging off his arm
+at a bad angle, still standing, gone white.
+
+The truncheon man was on the left with his club going up. Tamsin swept round and brought
+Shameholder up from low, a screaming uppercut that caught him across the belly plate. The
+teeth skated, and sparked, and ripped a long red line up into his ribs. He reeled back a
+step, and kept his feet.
+
+"Hatch man's shielded," said Kell in his ear. He had gone back to Officer, and his beams
+were going in over Tamsin's head, one bursting in blue light and the next getting through.
+"Working him."
+
+The short pump boomed twice behind.
+
+"Cutlass is done," said Nessa. "Lovely."
+
+The cutlass man had been thrown flat on his back in the dust, and he did not move again.
+
+The stubber roared once, short and controlled, and the shimmering man in the hatch finally
+came apart in his flickering blue light and went down behind the frame.
+
+"HATCH IS SHUT, BOSS!" roared Morcant. "Permanently!"
+
+Two thin cracks from the silo put the cosh man face down in the dust. A third smacked into
+the truncheon man's shoulder, right beside Tamsin.
+
+"Shield man on the edge, down," said Isk. "Your club man's got one in him, boss."
+
+From behind the Tender's stern a hellgun cracked three times, slow and patient. Sorel had
+been on the south wall when he heard the shout for the boosters, and they were right in
+front of him. Then Rite Maker's white-blue bolt slammed straight up into the bells from
+below. There was a cough, and a shudder through the whole hull under Tamsin's boots, and a
+gout of black smoke from the stern, and the engines' scream dropped away into a dying
+whine.
+
+"Her boosters are out, sir," said Sorel.
+
+"Drive neutralised," said Ferro. A short burst of binary. "Further damage is waste.
+Holding."
+
+The Valk swung in low round the stern with her nose gun tracking the hatch, and pulled off
+again.
+
+"Bells are cooked already," said Mira. "I'm on the hatch, boss."
+
+Dace came pounding up the yard and slammed his shield down at Tamsin's back.
+
+"Behind you, brother!"
+
+Somewhere forward, inside the hull, boots rang on deck plating, and a man was shouting in
+a language Tamsin did not know. The ship lurched once as somebody threw the lift, and
+settled back with a groan. She was not going anywhere.
+
+And the truncheon man, bleeding from the belly and the shoulder, screamed in Tamsin's face
+and swung the club at his head.
+
+Tamsin was not there. He slipped in under it and forward, inside the swing, so close that
+he could smell the blood and the clove. The arm went past his ear, and the man's own
+weight carried him round, off balance and wide open.
+
+"FINISH IT, CORV!"
+
+Corvane was already there. The power sword came alive in his hand with a crack and a
+blue-white crawl of light along the blade. One clean cut took the truncheon man across the
+chest plate in a spray of sparks, and he dropped on the planking beside the mace man and
+lay there gasping.
+
+"Finished, boss."
+
+The faintest pause.
+
+"...Thank you."
+
+"ISK, PICK THEM OFF!"
+
+"Nothing standing, boss," said Isk. "Watching the hatch."
+
+For a moment the ramp was quiet. Men lay round it in the dust and on the planking,
+groaning or still. Smoke poured off the ruined turret and out of the dead bells, and above
+the hatch the hull groaned as she settled on her claws. From inside came the clatter of
+boots, getting closer. It was two men by the sound of it, and one of them was still
+shouting in that language. Then came the heavy, oiled *clack-clack* of a boltgun being
+made ready.
+
+The hatch was about six metres up the ramp. The hold behind it was dark.
+
+"Let's go, Corv." Tamsin yelled down over his shoulder. "Dace, come on! There might be
+more inside!"
+
+---
+
+He went up the ramp at a run with Shameholder howling, Corvane at his left and Dace's
+boots pounding behind, and through the hatch into the hold.
+
+It was long and low, perhaps twelve metres from front to back, and lit a dull blood red by
+emergency lumens in the ceiling. Drums and crates were lashed along both walls under cargo
+netting. A ladder climbed to a hatch in the roof, where black smoke from the wrecked
+turret curled down. At the far end there was an iron cage bolted to the deck, big enough
+for a dozen people. Its door hung open and it was empty, with straw on the floor and a
+slop bucket. Beside the cage a narrow passage ran forward into the dark toward the
+cockpit.
+
+A man in a patched void-suit stood in the mouth of that passage, half behind its frame,
+with a heavy boltgun at his shoulder. It was the pilot.
+
+He fired.
+
+The first bolt howled past Tamsin's helmet and blew a crater in the hatch frame behind
+him. The second hit him square, and the air in front of his chest blazed blue-white as the
+refractor field took it. The bolt burst against nothing a hand's width from his plate,
+close enough that he felt the heat come through. The third went high and screamed off the
+ceiling in a shower of sparks.
+
+And out of the red gloom came the turret gunner, smoke-blackened, his face all tattoos,
+bellowing, with a boarding axe raised in both hands. He was two metres away and still
+coming.
+
+Behind them on the ramp Varga came down on her lift pack in a hiss of jets. She had been
+up on the gate wall with Kell since the start.
+
+"On the hatch, boss. Say the word."
+
+"DACE, DEAL WITH THE PILOT! CORV, DEAL WITH THE PILOT!"
+
+"Engaging," said Corvane.
+
+The shotlas came up one-handed in his off hand, with the power sword still crackling in
+the other, and roared twice down the hold. The first sheet of red light smashed into the
+passage frame and the man behind it and ripped his void-suit open across the shoulder. The
+second caught him full in the chest and threw him back against the bulkhead. He stayed on
+his feet, barely, with the boltgun sagging.
+
+"Coming for you, pilot!"
+
+Dace pushed up the hold behind his shield, step by step, with his autopistol barking
+through the slot. Three rounds sparked off the passage frame and the deck plating, and
+none of them found the man behind it.
+
+And the axe man was right on top of Tamsin.
+
+Tamsin met him with a rising cut from low, in under his raised arms. The teeth caught him
+across the ribs and ripped upward through his flak in sparks and smoke and red. He reeled,
+roaring, with the axe still up over his head. Shameholder came back across flat and hard,
+right to left, and took him across the chest under the arms he still had raised. It bit,
+and caught, and ripped, and the screech of it filled the hold. He staggered back a full
+step into the cargo netting with his flak torn open from armpit to armpit and blood
+running down his belly. The axe wavered. His teeth were bared, and his eyes were wild in
+his tattooed face, and he brought it down.
+
+It never got there. Shameholder went in sideways under his jaw, and the teeth did the
+rest. The screech changed pitch, and then it stopped. His body took one more step without
+him and went down into the netting, and the axe clanged off the deck plating beside
+Tamsin's boot. Something rolled away into the red dark under the drums.
+
+Shameholder idled in Tamsin's hands, dripping, purring low.
+
+Down the hold the pilot pushed himself off the bulkhead and dragged the boltgun up
+one-handed toward Dace's shield. A single crack came from outside the hatch. The beam hit
+him in the chest, and he folded down onto the deck in the mouth of the passage and stayed
+there.
+
+"Got your pilot, boss," said Varga.
+
+Then it was quiet. There was only the hiss of the dead bells cooling, and the creak of the
+hull, and somebody groaning down on the ramp.
+
+Corvane lowered his shotlas, and the field on the power sword crackled out. Dace stood
+over the pilot with his shield still up and kicked the boltgun away down the deck.
+
+"Clear forward, brother. He's breathing. Just."
+
+Outside, Kell had come down off the wall and set Hollis and Nessa to the men on the
+ground, to kick their guns clear and cuff whoever was left to cuff. They called to each
+other as they worked down the ramp and out through the dust.
+
+"This one's gone," said Nessa.
+
+"So's this one," said Hollis.
+
+"...This one's breathing."
+
+From the south the *Bright Light*'s engines were a rising roar over the silos. Brenner's
+voice cut through all of it.
+
+"Boss. Teo's thirty seconds out and coming in hot. He's still on *Success*." A pause.
+"What do I tell him?"
+
+Tamsin flicked the blood off Shameholder.
+
+"Tell him the fight's over, and our work is done at Fourteen. Everyone else, search the
+ship and the bodies. The captain is dead, but his stuff might not be gone. Make it
+happen."
+
+It was about 0325. There had been thirteen of them aboard the *Hesk Tender*. Ten were
+dead, and three were still breathing: the pilot, and the man with the notched hellgun, and
+the man with the truncheon. Not one of the Light had a scratch.
+
+## Chapter 211: The Ugly Ship
+
+"Teo. Stand down," Brenner told the caster. "Fight's over. The boss says the work's done."
+A pause. "He says, *Aw.* He's setting her down outside the north wall."
+
+The *Bright Light* came in over the silos low and slow with her landing lights blazing,
+and settled beyond the wall in a long roll of dust. Her ramp was barely down before Sallow
+came off it at a dead run with the Bag on her shoulder. She was through the gate before
+anybody could tell her anything.
+
+"Who's mine? Who's hit?"
+
+"Nobody, Sergeant," said Kell.
+
+She stopped dead in the lamplight and looked round at the Light, all of them standing, all
+of them whole. Something went out of her shoulders.
+
+"...Nobody."
+
+Then she saw the three living prisoners laid out in the dust and on the ramp, and she was
+already pulling her gloves on.
+
+"Fine. Then these three. Someone bring me light."
+
+It took about an hour. Nessa, Hollis, Kell and Varga went over the bodies one by one.
+Ferro took the ship, with Brenner, Corvane, Dace, Tey and V. Ollin came out of the mouth
+of the vault with Last Word still held carefully away from himself, set himself up on a
+crate at the foot of the ramp with his slate, and counted every piece as it came down.
+
+Nessa came out of the hold with a small oiled case open in her hands, staring into it.
+
+"Widow." She sounded almost reverent. "Ten loads of widow." She snapped the case shut and
+held it to her chest. "Lovely."
+
+Ferro climbed down from the wrecked turret with his augmetics clicking, and stopped with
+one hand flat on the Tender's scorched hull.
+
+"Status of the drive: dead. Status of the spirit: not." A soft burst of binary. "Wounded,
+Interrogator. Not killed."
+
+Teo had wandered in from the north wall. He was walking slowly round the Tender's claws,
+looking up at her ugly red hull like a man in love.
+
+"Boss." Very quietly. "Boss, she's *hideous*."
+
+Brenner came down the ramp last, with a heavy locked slate under one arm, a cogitator's
+data-spool in his other hand, and grease on his face.
+
+"The captain's slate, boss. It was under his bunk, locked. And her log, out of the
+cockpit." He weighed them. "It'll take me time."
+
+By about half past four it was all laid out on tarps in the lamplight, guns and blades and
+armour and boxes, and the two long crates stood by themselves, unopened, because those
+were for Kesh. In the master's coat there had been a pouch of clove and a scrimshaw tooth
+carved with a clawed hand, and among the rest of what the dead had carried were a child's
+tooth, a locket, and a pict of a woman. Ollin was still writing.
+
+He finished a line, looked up at the sky going grey over the east ridge, and swallowed.
+
+"Boss." He was nervous, but he said it. "It's near five. Mire Cross. You told them first
+light, with the bread."
+
+"Heard. Ready to go, then? Make sure the haul is tallied up so I can distribute it out."
+
+"Every piece, boss. It'll be on your desk when you're back." Ollin hesitated, and tapped
+his stylus on the slate. "Only, the bread. Nobody set any aside for Mire Cross. It's all
+at the Row, in Hemmet's ovens from last night." A swallow. "The good loaves. The ones with
+the cure in."
+
+Over on her pad Mira was already walking round the Valk in the grey light, slapping the
+hull.
+
+"Row first, then the fens. Thirty-five minutes to the Row, same as last night. We'll be
+over Mire Cross just about sun-up, boss."
+
+"I'll fly with Mira. Who is going with me?"
+
+Tey did not even let him finish the question.
+
+"Me, boss."
+
+Dace was already shouldering his shield. "Not without me, brother."
+
+Nessa tucked the case of widow darts inside Ilsabet's coat and started unpinning her hair.
+
+"I was there last time. Somebody has to tell them the posh woman isn't real."
+
+Sorel checked his hellgun's pack and nodded once.
+
+"I'll come, sir. No cleaver at the door this time."
+
+Old Gorse and his cleaver had parted company two nights ago. Old Gorse was in Sallow's
+medicae.
+
+At the edge of the lamplight V had gone very still, with the sling of his pa's old rifle
+clutched in both hands. When he spoke, it came out small.
+
+"C-can I come, Interrogator?" A breath. "It's... home. Was."
+
+Kell looked round the yard: the Tender on her claws, Sallow on her knees over the three
+prisoners, Ferro with his hand on the hull, Brenner with the slate.
+
+"I'll hold here, brother. Somebody has to watch the ugly ship."
+
+"Go," said Sallow, without looking up from the pilot's chest. "These three will keep. And
+I've got eleven of my own back on the ship. Second dose at two."
+
+"Alright, on the Valk, you lot."
+
+They went. Tey was first up the ramp, two steps at a time. Dace followed him with his
+shield, and then Nessa, pulling the last pins out of her hair, and then Sorel. V went
+last, with Stubborn hugged across his chest, looking back once at the fort.
+
+"Heard you, Lieutenant," Tamsin told Kell. "Hold it good."
+
+"Held, brother."
+
+Ferro was still at the Tender's flank with one augmetic hand flat on the scorched red
+hull.
+
+"Anything in particular you want to do with the *Hesk*?"
+
+Ferro took a moment to answer. A soft stream of binary ran on under his vox-grille, as if
+he were finishing a sentence to somebody else first.
+
+"Probability that she flies again, Interrogator: high. Probability that she flies today:
+zero."
+
+His lens clicked as he looked along her.
+
+"Damage inventory. Booster bells: cracked. Drive coil: burned. Turret ring: slagged. Hull:
+holed. Keel: sound." He went down it flat, like a shopping list. "Requirement: one drive
+coil, from a Mechanicus shrine or from the Rest. Requirement: plasteel for the hull. That
+is the smith's work. The turret can wait. Estimate, at the bench with Sergeant Dace, once
+the parts are acquired: seven days."
+
+He paused, and his hand stayed where it was.
+
+"Query, first. A request. Permission to commune with her before anyone strips her or moves
+her."
+
+His voice did not change, but he said the next part very carefully.
+
+"She has lost her whole crew tonight. She should be told by someone who listens."
+
+From under the landing claws, where he was lying on his back staring up at her belly
+plates, Teo spoke up.
+
+"Boss." Very innocently. "If she does fly again... who flies her?"
+
+"Fly her again?" Tamsin looked at him as if he had grown a second head. "I say we turn her
+in to the Inquisition, so they can repurpose her and find some use for her. And we can
+cash in."
+
+Under the claws Teo went very quiet for a second.
+
+"Cash in. Right." A pause. "Yeah. Good. Great."
+
+He lay back in the dust and patted one of them.
+
+"Bye, ugly."
+
+"Someone would have to pick her up, or fly her through the warp. We'll see about that,
+though."
+
+"Affirmative," said Ferro. He inclined his head, and his augmetics clicked. "The
+Inquisitor will want her whole. I will keep her so."
+
+He did not take his hand off the hull, and he did not ask again. He only stood there with
+her, with the soft binary running under his grille.
+
+Mira leaned out of the Valk's open door and waved one arm over the scream of the engines.
+
+"Boss! Wheels up when you're aboard!"
+
+The sky over the ridge had gone from gold to pink. Tamsin set off across the yard, and on
+his way past the Tender he glanced down at the pilot lying under her.
+
+"Who knows, Teo. Maybe I have you fly her back to the Rest for me. That would pay nicely
+for the new Light ship!"
+
+Teo sat up so fast that he cracked his head on a landing claw.
+
+"Ow. Boss." He was rubbing his skull and grinning like an idiot. "Don't say it if you
+don't mean it. I'd fly her through a warp storm with one engine and Ferro singing at her."
+
+"Correction," said Ferro. "I do not sing."
+
+---
+
+The ramp had not finished closing before Mira lifted off. Fourteen dropped away below
+them, the red Tender in her ring of lamplight and the tarps and the small figures, and the
+*Bright Light* hunched outside the north wall. Then the fields opened out pink and gold
+under the sunrise, and the river shone like a ribbon of brass.
+
+At about 0512 the Valk came down in the yard behind Silo Row's oven halls.
+
+The smell got to them before the ramp was down. It was fresh bread, warm and yeasty, so
+much of it that the air was thick. Every hall door stood open, and through them there were
+racks and racks of loaves cooling, golden brown and steaming in the cold of the morning.
+Bakers in floury aprons moved between them, slow and tired. Smoke from the oven chimneys
+trailed up into the dawn.
+
+Dag Holloway stood in the door of the first hall with his lasgun across his chest, big and
+still. His eyes went over the Valk, and then over each of them as they came down the ramp,
+the way they went over everything.
+
+"Interrogator."
+
+Pim came stumbling out from behind him with flour on his face and his hair standing up,
+very wide awake, and trying hard to look as if he had been awake all night. He glanced
+sideways at Dag, quick and odd, and looked away.
+
+"Boss! You came! Is it done? Did they come? The Tender?"
+
+Past them Master Baker Hemmet came out of the hall wiping his hands on his apron. He was
+grey from a night at the ovens, and he stopped at the sight of Tamsin.
+
+Tamsin came down the ramp into the warm smell of bread and stopped in front of Pim. He let
+his face go flat and heavy.
+
+"No... it is not."
+
+He let that sit.
+
+"We fled."
+
+Pim's mouth fell open. Behind Tamsin on the ramp Nessa looked at the sky with no
+expression at all. Tey had gone very, very still.
+
+All the colour drained out of Pim's face, flour and all.
+
+"F-fled?" He looked past Tamsin at the others coming down the ramp, and back at him. "But,
+sir... the bread, sir. The whole city's bread is in there. And if they're..."
+
+Then something set in his jaw, and his hands closed tight on his hellgun.
+
+"Then we hold the Row, sir! Nobody touches the bread! *Nobody!*"
+
+Dag did not say anything at first. He turned the word over, the way he did.
+
+"Fled."
+
+His eyes went along the Light on the ramp, one by one. Dace's shield. Sorel, quiet. Nessa,
+studying the sky. Something flickered across his cold face and was gone. Then he did what
+Dag did, and went straight to the next thing.
+
+"Then they come here next."
+
+He stepped back into the hall door with the lasgun up and his eyes on the yard gate, and
+spoke over his shoulder without turning.
+
+"Baker. Your people inside. Now."
+
+Hemmet had gone the colour of old dough.
+
+"Throne..." He clutched his apron. "Throne preserve us..."
+
+Up on the ramp Tey had bitten down on his lip so hard that his eyes were watering. V was
+looking from Tamsin to Pim and back again, completely lost.
+
+Tamsin let out a long sigh. He drew the Centurion from under his cloak, dropped the
+near-empty magazine into his palm, and slapped a fresh one home with a clean *clack*.
+
+"I'm messing."
+
+He looked back over his shoulder at Tey.
+
+"I know you saw that sweet shooting I did with this."
+
+He waved the Centurion at him, and Tey's lip finally gave, and the laugh burst out of him.
+
+"*Saw* it? Boss, two in his head before he'd finished the *word!*"
+
+Tamsin turned back to Pim and Dag with the muzzle pointed at the sky.
+
+"I always win... remember that."
+
+Pim went red to the ears.
+
+"Sir! That's not... you can't just..."
+
+Then he was laughing too, helplessly, and he sat down hard on a flour sack by the door
+with his hellgun across his knees.
+
+Dag lowered the lasgun. He looked at Tamsin for a long moment. Then the corner of his
+mouth moved, once.
+
+"Interrogator."
+
+Hemmet sagged against the door frame with a hand over his heart and let out a breath that
+seemed to go on for ever.
+
+"Now," said Tamsin. "Bread timeeee."
+
+Hemmet pulled himself together and wiped his hands on his apron, a working man getting
+back to work.
+
+"Bread, Interrogator?" He glanced back at the racks steaming in the hall behind him. "For
+where? And how many?"
+
+"First I hand out some to some people. Then we try and feed the rest of Gallow."
+
+Hemmet looked at him, and then at the racks, with a baker's need for a number written all
+over his face. It was Sorel who gave him one, quietly, from the foot of the ramp.
+
+"Mire Cross is about thirty houses, sir. Forty loaves covers Dunstan's lot as well."
+
+"Forty." Hemmet nodded, relieved to have it. "From the dosed racks, then. The ones with
+the Magos's draught in." He was already turning to shout into the hall. "Coll! Forty off
+rack three, sacked!"
+
+Within minutes the bakers were coming out with the loaves in grain sacks, still warm. Dag
+took two at once without being asked and carried them up the Valk's ramp. Pim scrambled
+after him with one, and came back for another, and did not look at Dag at all. Dag waited
+for him at the top of the ramp anyway.
+
+Hemmet stood beside Tamsin and watched them go.
+
+"And the rest of the city, Interrogator." He nodded back at the halls. "Two racks in three
+have the draught in. The third is clean flour, honest bread, but there's no cure in it."
+He rubbed his face and left a streak of flour down it. "It'll want another bake for that
+third. More of the draught. And coal."
+
+Behind them Mira leaned out of the cockpit door.
+
+"Bread's aboard, boss. Mire Cross is twenty-five minutes. Sun'll be well up."
+
+"So more cure, flour and coal?"
+
+"All three, Interrogator." Hemmet counted it off on floury fingers. "Flour first. A third
+of the bake wants about a hundred and thirty sacks. I've sixty in the bins. That's half,
+near enough." A second finger. "Coal. Every cart you sent went into last night's ovens.
+The bunkers are scraped. For a third-sized bake, seven or eight carts, I'd reckon." At the
+third finger he hesitated. "And the draught. That's not mine to make, Interrogator. That's
+your tech-priest's work, and the Magos's. I only bake what comes in the box."
+
+He looked at the halls full of cooling bread, and back at Tamsin.
+
+"Get me those three, and I'll have the last third out of the ovens in a night."
+
+Behind them Mira gave the Valk's engines a meaningful little rev.
+
+Tamsin sighed. "I thought we bought more than enough... I even bought a little extra."
+
+"You did, Interrogator," said Hemmet quickly, almost as if he were apologising. "Every
+sack you sent went into the ovens, and the whole bake's done. Every rack's full. The sixty
+in my bins *are* your extra." He nodded at the hall. "It's the draught that ran short. The
+box only had enough for two racks in three. That last third is honest bread. Clean flour,
+no seed in it, no harm in it. It'll feed anyone who eats it. It just won't mend the
+touched. To put the cure into that third, it has to be baked again."
+
+"So you really need more cure first, then?"
+
+"First and foremost, Interrogator. Without the draught, another bake is just more bread."
+He looked toward his bins, working it out. "Bring me the draught, and with the sixty sacks
+I've got and four carts of coal, I can do half that third tonight. The other half wants
+about seventy sacks more. But the draught first. Everything waits on that."
+
+Mira leaned out of the cockpit and tapped her wrist.
+
+"Boss. The sun."
+
+"Okay." Tamsin turned and walked up the ramp. "Alright, alright, I'm coming. Five-minute
+talk, geez."
+
+"Fifteen, boss." She did not even look round from her panels. "I counted."
+
+## Chapter 212: Forty Loaves
+
+Behind them Pim and Dag stood side by side in the door of the hall and got smaller. Then
+there were only the fens, mile after mile of flat water and reed beds, gold and silver
+under the rising sun, with mist lying in the hollows and herons lifting off the channels
+as the Valk's shadow passed. V had his face almost pressed to the viewport in the door. He
+did not say a word the whole way.
+
+At about 0555 Mire Cross came up out of the mist: the old chapel on its mound, the huddle
+of thatched cottages, the causeway and the sluice and the pump-house. There was smoke on
+the mound. As Mira swung round to land they saw why.
+
+They were all there.
+
+The chapel yard had been swept bare. Where the garden's banners and bonfire had been two
+nights ago there was a fresh fire of reed bundles, ringed with stones, and round it stood
+what had to be the whole of Mire Cross, eighty souls or more. The fen men had their long
+guns pointed at the ground. Their wives and children were with them, and the old folk were
+wrapped in blankets against the cold. Big Dunstan stood at the front with his arms folded,
+and Old Orme leaned on a stick beside him. On the chapel's threshold, where Brother Amsel
+had lain cuffed, somebody had scrubbed the stones white.
+
+The Valk settled in the wet grass at the foot of the mound, and the ramp dropped.
+
+Before anybody else could move a woman pushed out of the front of the crowd and came down
+the mound. She was small and worn thin, with a shawl pulled tight round her shoulders and
+eyes red from no sleep. Tamsin knew her. She was Hal Wellan's wife, and two nights ago she
+had stood at the foot of this ramp with a lamp and watched him go up it on a door. Her
+name was Bess.
+
+She stopped at the bottom of the ramp, as she had then, and did not come up it.
+
+"My lord." Her voice cracked. "Hal?"
+
+"He's doing better. But I bring cure and bread for you all. Hal, and the others I took,
+will be released once they are better."
+
+For a second Bess Wellan did not seem to understand. Then her face crumpled and her knees
+started to go. Old Orme was already there, the way he had been two nights ago, with a
+gnarled hand on her shoulder to hold her up.
+
+"Thank you." It came out in pieces. "Thank you, my lord. Thank you."
+
+Up on the mound the fen men let their long guns down, slowly, until the barrels rested in
+the wet grass. Dunstan unfolded his arms.
+
+"Said we'd be here, Interrogator." He jerked his chin at the crowd behind him. "All of
+us."
+
+Old Orme was peering past Tamsin up the ramp, where Dace and Sorel were coming down with
+the first sacks over their shoulders. The warm smell of bread rolled out of the Valk and
+over the cold fens.
+
+"Well." He shook his head slowly. "My old mam's turning in her grave, Interrogator. Bread
+from the Inquisition."
+
+Then a woman near the front of the crowd pointed.
+
+"That's the Varsalona boy!"
+
+Every head turned. V was halfway down the ramp with a sack of bread in his arms, in the
+Light's grey plate, with half a black line on his shoulder and his pa's rifle on his back.
+He went red to the roots of his hair and nearly dropped the sack.
+
+"Keep walking, famous," said Nessa, passing him without a look.
+
+The sacks came down onto the grass at the foot of the ramp, and Tey cut the first one
+open. Slowly, not quite sure of itself, Mire Cross began to make a line down the mound:
+mothers with children by the hand, and old men, and fen men with their guns slung. Bess
+Wellan stood at the very front with both her hands clasped.
+
+Tamsin lifted out the first loaf. It was still warm, and the crust crackled under his
+fingers.
+
+"Hand this out. Make sure everyone eats one. It will make sure you're safe from that
+plague." He looked at the loaf. "And it's delicious."
+
+A ripple went down the line, half of it a laugh. He put the loaf into Bess Wellan's hands.
+She held it to her chest in both arms, the way she might have held a baby.
+
+Then the Light got to work. Tey and Nessa pulled loaves out of the sacks, and Dace and V
+passed them down the line. Children grabbed theirs and bit in at once, and there were
+crumbs everywhere. An old woman kissed the crust before she ate it. One of Dunstan's hard
+men stood turning his loaf over in his hands as if he had never seen one before. Then he
+tore off a piece, and chewed, and his eyes closed.
+
+About halfway down the line Sorel straightened up from the second sack and stepped in
+close, and kept his voice low.
+
+"Sir. I counted it by houses at the Row." He nodded at the line, which still stretched up
+the mound. "Forty loaves. That's near twice as many mouths."
+
+About twenty loaves were gone, and about twenty were left. The line ran all the way up to
+the chapel door.
+
+"Then we'll be back with more bread. The cure is one per loaf. We can't do half, or else
+it'll do nothing."
+
+Sorel nodded once and went back to the sack.
+
+Word went up the line faster than the bread did. It travelled from face to face: *not
+enough*. A few of the men near the back shifted their feet. A woman pulled her children
+closer.
+
+Then Dunstan stepped out of the line. He did not raise his voice, but it carried up the
+whole mound.
+
+"My lads'll wait, Interrogator."
+
+He looked round at his fifteen, and one by one they stepped out after him and stood aside
+in the wet grass with their guns slung.
+
+"Feed the bairns and the old first."
+
+The families shuffled up to close the gap. Halfway up the line Old Orme took his loaf from
+Dace, and looked at it a moment, and turned, and put it into the hands of the little girl
+behind him. He patted her head and stepped out to stand with Dunstan's men.
+
+At about 0605 Tey shook the last crumbs out of the fourth sack.
+
+"That's the lot, boss."
+
+About forty of them were eating warm bread in the sunshine: the children, and the old, and
+most of the women, and Bess Wellan. About forty more stood waiting. Nobody grumbled. They
+only watched the Valk. The sun was clear of the fens now, and the mist was burning off the
+water.
+
+Tamsin waved the Light back up the ramp.
+
+"Give us a few. We'll be right back."
+
+The door rumbled shut and the Valk lifted. In the bay he took a handhold next to Sorel.
+
+"I would've over-grabbed the bread, just in case. But you *knew* how many, exactly." He
+laughed. "I suppose you were slightly off."
+
+Sorel took it without blinking, the way he took everything.
+
+"I counted chimneys, sir. Should have counted mouths."
+
+There was the faintest twitch at the corner of his grey moustache.
+
+"In Valhalla you count the stoves. Everyone crowds round one."
+
+Across the bay Nessa snorted.
+
+It took about an hour, there and back. At the Row Hemmet did not argue. Forty more loaves
+came off the dosed racks and into sacks, and Dag and Pim carried them up the ramp. At the
+top Pim set his sack down next to Dag's and said, low, without looking at him:
+
+"Hemmet says you stood my watch."
+
+"You were asleep," said Dag.
+
+That was all either of them said. Pim went back down the ramp for another sack.
+
+At about 0658 the Valk dropped back onto the mound at Mire Cross. Nobody had left. The
+second forty went down the line of waiting men, a loaf each, until the last one was in
+Dunstan's hands. He was last, as he had said he would be. He ate it standing up, slowly,
+looking out over the fens, and when it was gone he brushed the crumbs off his coat and
+came down the mound.
+
+"You came, Interrogator." He looked at the empty sacks, and then at Tamsin. "Twice."
+
+"Did and done. Stay guard, and make sure you heed my words. Understood?"
+
+Dunstan straightened a little. He was a big man, and he did not often have to look up at
+anyone.
+
+"Understood, Interrogator." He looked back over his shoulder at the swept yard, and the
+scrubbed threshold, and the fire. "No thorn in these fens while I'm standing." A pause.
+"And when Hal comes home, we'll be here for that too."
+
+Up on the mound Old Orme lifted his stick. Bess Wellan stood beside him with her loaf half
+eaten in her hands. She nodded to Tamsin, once, and did not trust herself to say anything.
+
+---
+
+"Fourteen, Mira."
+
+"Fourteen. Forty minutes, boss."
+
+The last thing they saw was the small figures on the hill, still eating, and one of them
+waving a stick. Then it was only the fens again.
+
+In the bay everybody had finally sat down. Helmets came off, and somebody passed a
+canteen. Tamsin leaned back against the bulkhead.
+
+"Fastest fight we've had in a while."
+
+"Four seconds of fight, boss," said Nessa. She did not open her eyes. "Then an hour of
+carrying things."
+
+"Did anyone see that head come off? That was more Shame's doing than mine. It did that,
+not me."
+
+Tey sat bolt upright.
+
+"I SAW it. Boss, it rolled under the *drums*." He mimed it with his hand, his eyes huge.
+"Just... *rolled*."
+
+Dace was quietly cleaning the slot of his shield with his thumb. He did not look up, but
+he sounded pleased.
+
+"Through the slot, brother. One shot."
+
+"Under a minute for most of it, sir," said Sorel.
+
+"Kell almost shot me in the back." Tamsin lowered his voice. "Don't tell him I said that,
+though."
+
+Tey's grin went from ear to ear.
+
+"I'm telling Kell."
+
+"Oh, I'm *definitely* telling Kell," said Nessa.
+
+"Telling Kell what?" said Mira from the cockpit.
+
+The laughter went round the bay, round everybody but V. He was sitting at the very end of
+the bench with Stubborn across his knees, and he had not said a word since Mire Cross.
+While the others laughed he looked down at his hands. When the noise died he spoke to
+Tamsin, not loud.
+
+"The one with the shield, Interrogator. On the ramp. The one I hit."
+
+He swallowed.
+
+"He's dead. Isn't he."
+
+"Post-fight thoughts, V?"
+
+V looked up at him.
+
+"Look, I know it's a lot to take in. Taking the lives of people. But... they stood in the
+wrong path, taking the wrong ones by their side. And they happened to fall into the path
+that met us. Good for us, bad for them." Tamsin held his eye. "Don't think about it too
+hard. The more you do, the worse you feel."
+
+V was quiet for a moment. His thumb moved along Stubborn's stock, over the brass cap
+badge.
+
+"Good for us." He tried the words out. "Bad for them."
+
+He breathed out, long and slow.
+
+"I'll try, Interrogator."
+
+Then his hands needed something to do, and he started working at Stubborn's action with
+the cuff of his sleeve. Without a word Sorel leaned over and handed him a proper rag.
+
+Tamsin turned to Dace.
+
+"Now, brother... tell me. How did you fire three shots at someone standing six metres from
+you, and miss all of them..."
+
+Dace stopped cleaning and looked at him with perfect, earnest seriousness.
+
+"He was behind a frame, brother. I was behind a shield." He tapped the viewing slot with
+one sooty finger. "Two walls and a very small hole."
+
+Then, quieter, and pleased with himself:
+
+"I got the one that counted, though."
+
+Tey lost it.
+
+"Through the *slot!*"
+
+"Very small hole," said Nessa, with her eyes still shut.
+
+Even V almost smiled.
+
+"How about this," said Tamsin. "Dace. Tey. Nessa. Sorel. You all remember your first kill.
+How'd it feel?" He nodded at V. "Be honest with him."
+
+For a moment nobody spoke. The engines hummed. Then Dace set his shield down against his
+knees.
+
+"Cadia." Very quiet. "The door I held. I don't remember his face. It was dark, and loud."
+He looked at his hands. "I remember after. I was sick on my own boots. And then I held the
+door anyway."
+
+Tey had stopped grinning.
+
+"The Mart. The catwalk, forty metres up. I *shouted*, V. I was so happy I hit him." He
+rubbed the back of his neck. "And then that night I couldn't sleep. Kept seeing him fall.
+Over and over." He shrugged, helpless. "Both. It was both."
+
+Nessa opened her eyes for the first time since Mire Cross.
+
+"Sixteen. A dock ring. A man came at my uncle's cargo with a knife." She said it flat, as
+if she were reading a manifest. "I didn't feel anything." She looked at V. "That's the
+part that kept me up."
+
+Sorel was last. He folded his long hands together.
+
+"Nineteen. On the ice, with the Forty-ninth. An ork." A pause. "Eleven shots. I was cold,
+first. Then proud. Then I wrote to my mother and didn't tell her."
+
+V had listened to every word with his hands still on Stubborn. When Sorel finished he
+looked round at them all, one by one.
+
+"So it's..." His voice was small. "It's alright. To feel it."
+
+"It's alright to feel it," said Dace.
+
+At about 0748 the Valk banked, and slowed, and settled on her pad at Fourteen with a soft
+bump.
+
+Tamsin was still looking at Sorel.
+
+"AN ORK? You never told us you fought orks before?"
+
+Sorel looked back at him, perfectly mild.
+
+"You never asked, sir."
+
+The whole bay turned to look at him.
+
+"The Forty-ninth. My first years. A greenskin landing on an ice world." A pause. "Big.
+Loud. They laugh when you shoot them."
+
+He held up his left hand and wiggled the fingers.
+
+"One took two fingers off my glove with a cleaver. Not the fingers. The glove."
+
+"You fought *ORKS?*" said Tey.
+
+"He's Valhallan." Nessa closed her eyes again. "Of course he fought orks."
+
+Dace leaned forward, completely sincere. "What are they like?"
+
+Sorel gave it serious thought.
+
+"Like Morcant." He considered it. "If Morcant were green, and wanted to eat you."
+
+The bay fell apart. Even Mira's laugh came back over the cockpit speaker.
+
+Kell had come across the yard to meet them. He stood at the foot of the ramp with his arms
+folded, looking up at all of them laughing, with the very dry look of a man who suspected
+that he was the joke.
+
+"Boss." A pause. "Everyone fed?"
+
+"Yep, everyone's fed." Tamsin walked down past him and clapped him on the back as he went.
+"Oh, and good shooting back there."
+
+He chuckled under his breath and kept walking.
+
+"Thanks, boss," said Kell.
+
+Behind him Tey was grinning so hard that it must have hurt, and Nessa had a hand clamped
+over her mouth.
+
+"...What?" said Kell.
+
+## Chapter 213: Mine to Keep
+
+Ollin was still on his crate at the foot of the Tender's ramp, with the haul laid out
+round him on tarps in neat rows. His slate was so full of writing that it was nearly
+black, and there were dark rings under his eyes. He saw Tamsin coming and stood up a
+little too fast.
+
+"Boss! Counted. Every piece. Twice."
+
+He read it off, proud and tired, with a tap of the stylus for every line. There were
+nineteen guns, twelve off the bodies and seven out of the hold. There were seventeen
+blades and clubs, three boarding shields, and eleven sets of armour, most of it shot
+through, though the captain's carapace was whole. There were frags and a breaching charge,
+and magazines and shells and packs. There were eight hundred and sixty-eight Thrones,
+which made twenty thousand, seven hundred and forty-four in the box.
+
+"And ten loads of widow darts." He glanced toward Nessa and lowered his voice. "She's been
+*looking* at them, boss."
+
+Tap.
+
+"The crates, the captain's slate, the log and the witch-knife I kept apart. They're
+Kesh's, I reckon." He swallowed. "The hold's lot alone is better than eleven thousand at
+book, boss. The darts are near half of it." He looked up with his stylus ready. "Where do
+you want it? The container, or out to people?"
+
+"Grav-chute? Mag kit? Folding stock? What's all that do?"
+
+Ollin brightened. This was the part of the job he liked.
+
+"The grav-chutes, boss." He nudged one of two scuffed backpack frames with his boot. Each
+had a pair of flat metal plates folded against it like wings. "For jumping off things.
+High things. Out of a Valk's door, off a spire. The plates fight the fall, so you come
+down slow and soft instead of in pieces." He scratched his head. "Only down, mind. It
+won't take you up. Isk says the jump packs are built on one of these."
+
+He held up a curved metal box, longer than a magazine had any right to be.
+
+"Mag kit. For stub guns and autoguns. Bigger magazines. Half as many rounds again before
+you've got to change."
+
+Then a skeletal metal stock, hinged in the middle.
+
+"And this folds flat against the gun. Gets it out of a holster or off your chest quicker.
+But it's not as steady on your shoulder for a long shot."
+
+"The field. Is it broken? It shouldn't be, but who knows."
+
+It was the one the shimmering man had worn, a battered box the size of a ration tin on a
+belt clip, with a ring of little emitters round its face. Ollin turned it over doubtfully.
+Then he did what a dockhand would do, and thumbed the switch. It hummed, and the air round
+his hand went faintly blue and shivery, like heat over a road. Then it cut out with a
+little *pop*. A second later it came back.
+
+"Works, boss." He watched it flicker off and on again. "Mostly."
+
+He switched it off quickly, as if it might bite.
+
+"Ferro would know how to make it stop doing that."
+
+"Put it up for Kell to have. But have Ferro fix it first. Give Nessa the darts. Have the
+folding stock go onto Corv's shotlas."
+
+Ollin scribbled, nodding along. "Field to the lieutenant, Ferro first. Stock to Corvane,
+I'll have Dace fit it." He picked up the small oiled case. "And these..."
+
+He walked them across the yard himself, holding the case out in both hands like an
+offering. Nessa took it from him and opened it, and her face did something that it rarely
+did.
+
+"Ollin." Very softly. "I could kiss you."
+
+Ollin went scarlet to his hairline.
+
+"Please don't." He backed away. "Boss's orders."
+
+There were not any. He hurried back to his crate all the same.
+
+"What else made the highlights that we got?"
+
+"The captain's pistol, boss. That fancy one, the flintlock style." It lay gleaming on its
+tarp. "It's made out of three different guns, but it shoots straight. Steadier on a single
+shot." He moved along. "Two boltguns, Godwyn pattern. Stolen, the both of them, and one's
+all gilded and engraved like an officer's." A low whistle. "And that big ugly stubber out
+of the hold. It says on it it's for brutes only, boss." He considered. "Morcant's near
+enough a brute." There was the machine gun off the hatch, the Reaper, and a power knife,
+and six throwing knives, the good plasteel kind, like Nessa's. There were three
+spoof-tags. "Teo'll want those." There was the breaching charge. "Tavi'll want that." And
+there was a double-ended chainsword. "The rest is honest kit, boss. Good to sell, or for
+the crate."
+
+"The Reaper?" Tamsin held out a hand. "Let me see that, and the laspistol."
+
+Ollin staggered a little under the machine gun, and laid it across Tamsin's forearms like
+a sleeping child. It was a real squad gun, old and black and scarred, with the claw
+scratched crudely into its side plate and half filled with red paint. The barrel was
+newer, long and thick, with a cone at the end of it to hide the flash, and a stubby
+grenade tube was clamped underneath. Half the furniture had plainly come off other guns. A
+long brass belt hung out of the feed. It had not fired a round all night, and the action
+was gritty with salt.
+
+Then Ollin set the pistol on top of it, carefully. It was beautiful, in a gaudy way, with
+a long eight-sided barrel in blued steel chased with brass, and a walnut grip inlaid with
+silver off some other, older gun, pinned on with screws that did not match. Somebody had
+engraved a few words along the barrel in a script Tamsin did not read. It still smelled
+faintly of clove.
+
+"Didn't look like much till I wiped it, boss." Ollin hovered. "Somebody loved that pistol.
+More than one somebody, by the bits on it."
+
+"Take the underbarrel launcher off the thing and give it to Hollis, so he can have it on
+his hellgun. Then give the Reaper to Morcant."
+
+Ollin borrowed a spanner from somebody. A few minutes of swearing and scraped knuckles
+later the tube came free, and he carried it across to Hollis, who was sitting on a crate
+by the gate cleaning Six Bells. Hollis turned it over, and looked down its empty barrel,
+and at his hellgun, and back at the tube. A slow smile spread across his face.
+
+"Seven bells, then."
+
+He tapped his frag tin twice, the way he did.
+
+Morcant was coming back from the east corner with his stubber over one shoulder when he
+saw what Ollin was holding, and he came the last ten metres at a jog. He lifted the Reaper
+as if it weighed nothing. He turned it this way and that in the morning light, and sighted
+down the long barrel, and ran a thumb along the belt.
+
+"*Boss.*"
+
+It was only that, for a moment. Then the practical side of him caught up.
+
+"So." He hefted one gun, and then the other. "Does my stubber go in the crate? Or do I
+carry both?"
+
+"You've got three guns now. You pull them out for the mission. That's your call. But the
+las LMG you have goes back, though. Unless you really want it."
+
+Morcant glanced across at the container, where the multi-laser had sat on the bench since
+before the Mart. For a second his face was honestly torn. Then he shrugged, and the grin
+came back.
+
+"Crate. Three's plenty, boss." He patted the Reaper. "Four's showing off." He grinned down
+at it like an old friend. "And this one's got a *name* already."
+
+"Reaper, Morcant," said Ollin, writing. "Multi-laser, container."
+
+"Hand out the rest accordingly. You know what everyone uses."
+
+Ollin straightened up as if he had been handed a medal.
+
+"Aye, boss."
+
+He went down the tarps with his slate, and the yard turned into a quartermaster's dream.
+The captain's red carapace went to Kell, who took it without a word and gave Ollin a short
+nod that made him stand an inch taller. Hollis got the frags, and filled Six Bells' drum
+on the spot, counting each one in under his breath. Tavi had not even been in the fight,
+but he heard *breaching charge* from all the way over by the *Bright Light* and came
+running with his arm still in its sling. Teo got the three spoof-tags and held them up to
+the light, and his face did something complicated about the Tender. Sallow took a stimm
+and a dressing without looking up from the pilot.
+
+Ollin came back to Tamsin last, with the magazine kit in one hand and the captain's ornate
+pistol in the other.
+
+"The mag kit's for your Centurion, boss. Ten in a mag instead of seven. I'll fit it when
+we're aboard." He held out the pistol, grip first. "And this one I kept back." A small,
+nervous smile. "Didn't seem like mine to decide."
+
+Tamsin put the Centurion into Ollin's hand on top of the kit and closed his fingers round
+the lot. Then he held out his own hand, palm up.
+
+"No. Keep these both." He waited. "You're holding something of mine, yeah?"
+
+Ollin looked blank for a second. Then he went red and fumbled at his belt.
+
+"Oh! Aye, boss. Sorry, boss."
+
+He unbuckled Last Word, holster and all, and gave it back grip first, in both hands, as
+carefully as if it might go off. It probably might.
+
+"Didn't look at it funny once, boss. Like you said."
+
+Tamsin took it. Then it landed on Ollin that he had not taken the other one back.
+
+He looked down at the captain's pistol: the long brass-chased barrel, the walnut grip with
+its mismatched screws.
+
+"Mine?" It was barely a whisper. "To... keep?"
+
+He turned it over slowly, as if he were seeing it for the first time.
+
+"Nobody ever gave me a gun, boss." His voice had gone thick. "Just loaned."
+
+He held it to his chest with the slate and the Centurion, the way Bess Wellan had held her
+bread.
+
+"If you want it," said Tamsin. He grinned. "Not like you used it."
+
+Ollin looked up at him, scandalised and laughing at the same time.
+
+"You *told* me full cover, boss! Finger off it!" He drew himself up. "I was very good at
+full cover."
+
+Then he held the pistol a little tighter, quickly, as if Tamsin might change his mind.
+
+"I want it."
+
+He was already looking down at his belt, working out where on earth a quartermaster hung a
+pistol.
+
+"I told you, stay in cover and shoot. And shoot." Tamsin shrugged. "But you stood on the
+field. That's something."
+
+Ollin went quiet. For a moment he just stood there in the sun with all of it held to his
+chest.
+
+"I stood on the field."
+
+He said it slowly, turning the words over as if he were checking a crate count.
+
+"Wait till I write my da."
+
+He finally found a place on his belt and hung the pistol there. It was crooked, with the
+strap twisted. He did not fix it. He put his hand on it once, and left it there a second.
+
+---
+
+It was a little after eight. The sun was well up over the silos and warm on the dust.
+Sallow had finished with the three prisoners, and they lay bandaged on a tarp under Dace's
+eye. Brenner had disappeared into the guardroom with the captain's slate and the log.
+Ferro still had not taken his hand off the Tender's hull.
+
+Boots crunched up behind Tamsin, and Kell stopped beside him with the look of a man doing
+sums about everybody else's sleep.
+
+"Boss." He nodded round the yard. Tey was asleep sitting up against a crate, with a ration
+bar still in his hand. Morcant was snoring on a tarp with the Reaper across his chest. V
+was curled up on the Valk's ramp. "They're dropping where they sit. Nobody's slept since
+three."
+
+He looked at Tamsin.
+
+"Sleep in turns till noon? I'll keep a watch on the wall and the prisoners."
+
+"Wake everyone up and get them inside the ship. They can sleep there."
+
+"Heard."
+
+He went down the yard waking them one by one, with a boot to the sole or a hand on the
+shoulder. Tey jolted awake and dropped his ration bar in the dust. Morcant took two shakes
+and a third, louder one, and sat up hugging the Reaper. V was so deeply asleep that Dace
+simply picked him up and carried him, Stubborn and all. They straggled out through the
+north gate toward the *Bright Light* like a beaten army, yawning and dragging their kit.
+Sallow had the three prisoners carried aboard and put in the two cells below.
+
+"I want them where I can reach them."
+
+Kell left Sorel and Varga on the yard for the first two hours, one on the gate and one on
+the Tender. Ferro stayed where he was, and Kell did not even try to argue. From the
+guardroom Brenner called out that he would sleep "after this page", and nobody believed
+him. Ollin trotted off toward the armoury with the Centurion and the magazine kit under
+his arm.
+
+When the yard was nearly empty Kell came back, last of all, and stood beside Tamsin
+looking at the ugly red ship in the sun.
+
+"And you, brother?"
+
+"I suppose you'll tell me to go sleep now too?"
+
+Kell did not look away from the Tender.
+
+"Wouldn't dream of telling you, brother."
+
+There was a pause, long enough for a hawk to circle once over the silos.
+
+"Asking." He glanced sideways. "You got more sleep than most of us, so I can't say much.
+But a few hours."
+
+The corner of his mouth moved.
+
+"I'll wake you if Brenner's slate says anything worth it." He nodded at the red hull. "Or
+if the ugly ship tries to fly off."
+
+"Hmm," said Tamsin.
+
+He went up the Tender's ramp alone, and walked her through.
+
+The hold was as he had left it, red-lit, with the crates gone now and bare netting hanging
+off the walls. The body was gone too, and the worst of it had been scrubbed off the deck.
+He stopped at the cage at the far end. There was the straw, and the slop bucket. And on
+the bars there were scratches, some low down, at the height of a child, and some higher
+up, at the height of a man. There were tally marks in fours with a line through. There was
+a name, crudely cut: *ELLA*. There was another: *BRANN 9*. Some of them were so old that
+they had rusted almost smooth.
+
+The ladder went up to what was left of the turret, black slag and twisted metal, open to
+the sky where Ferro's bolt had burst it. The passage forward was tight and low, with pipes
+crowding overhead and just enough width for one man, and it pressed on him the way narrow
+places always did. Off it was the crew's bunkroom, twelve racks stripped bare by the
+search. A red clawed hand had been painted on the bulkhead there, large and proud, and
+under it somebody had kept a tally in grease pencil, dozens of short lines. They might
+have been runs. They might have been something worse. There was a galley with a single
+burner and a shelf of tins. The master's cabin was barely bigger than Tamsin's own, a bunk
+with a gap underneath where the slate had been, and the smell of clove still hanging in
+it.
+
+Pinned up over the bunk was a sector chart, creased and stained. It showed the rim. In one
+corner somebody had shaded in a great ragged storm-shape with red grease pencil, and
+Tamsin knew what that was. A route ran out of the edge of it in the same red pencil. It
+went to Gallowmere, and then on, to a dot labelled *Atoma Prime*.
+
+In the cockpit there were two worn seats, a cracked canopy, and an empty socket where
+Brenner had pulled the log.
+
+And at the stern was the drive room. It was hot in there, and it stank of burnt coil, and
+the cracked housings of her boosters loomed out of the dark like broken bells. Ferro must
+have come in by the service hatch. He was kneeling by the dead drive with both augmetic
+hands flat on the scorched casing and his head bowed, and a soft, low stream of binary ran
+on under his vox-grille, steady and unhurried, as if he were talking somebody through a
+long night.
+
+He had not noticed that he was not alone. Tamsin left him to it.
+
+He went back down the ramp into the sun. Sorel was on the gate with his hellgun across his
+knees, and nodded as he passed. Varga sat on the Tender's ramp with Mercy, chewing on
+something, and lifted two fingers. He went out through the north gate and across the
+trampled stubble and up into the *Bright Light*.
+
+The ship was quiet. Several kinds of snoring came from the bunk room, and one of them was
+definitely Morcant. In the medicae Sallow was at her bench, going over her eleven one by
+one. From below came the clank of a chain as one of the prisoners shifted.
+
+On the desk in his cabin, squared neatly to the edge, was Ollin's tally. Beside it lay the
+Centurion, cleaned and oiled, with the longer magazine seated in the grip, and under it
+was a scrap of paper in a small careful hand.
+
+*10 in. Cleaned. O.*
+
+Tamsin took the rest of it down to the armoury cage: Vigil, and Last Word, and Shameholder
+with the Tender still in its teeth, and the Kasr Holn knife. The cage door was open. Ollin
+was asleep on a crate inside it with his head back against the bars and his mouth open,
+and the captain's pistol was in his lap like a cat. He woke with a jolt at the sound of
+boots and nearly dropped it.
+
+"Boss! I'm up. I'm up."
+
+He took them one at a time, blinking, and laid them out on his bench.
+
+"Clean by the time you're up, boss. And charged."
+
+Back in the cabin the kukri and the Centurion went into the locker. Then Tamsin lay down,
+and he was gone almost before his head was.
+
+## Chapter 214: Different Chain
+
+Three short raps on the door woke him.
+
+The light through the high grille had moved across the ceiling. It was afternoon, and his
+mouth tasted like old ration bar.
+
+"Boss?" Brenner's voice came through the door, quiet and urgent. "Sorry, boss. It's half
+twelve. You'll want this."
+
+He was standing there red-eyed in yesterday's clothes, with the captain's heavy slate held
+to his chest in both arms. He very plainly had not slept after this page, or after any
+page.
+
+"Two things." He gave the facts first, quietly, the way he always gave bad news. "The
+pilot went for Joren at the cell door this morning, around eleven. Joren opened up to give
+him water on Sallow's round, and he went for his throat." A quick shake of the head.
+"Joren's alright. Bruised throat, split lip. Dannel put a rifle butt into the pilot's head
+from the doorway, and he's chained to his bunk now. Kell's put two on that door, and
+nobody opens it alone."
+
+He shifted the slate in his arms.
+
+"And the captain's slate. I got the lock open about an hour ago." He met Tamsin's eyes.
+"No cipher, boss. He wrote it all out plain."
+
+He held it out.
+
+"You'll want to read where she was going."
+
+"What? The pilot?..."
+
+Brenner nodded.
+
+"I'll see your cipher in a bit. Let me deal with something."
+
+"Boss."
+
+He stepped aside. Tamsin opened his locker. The kukri went into its frog at the small of
+his back, and the Centurion went into the rig under his arm, ten rounds now, and heavier
+than it used to be. Behind him Brenner settled down on the deck outside the door with the
+slate in his lap, to wait.
+
+Tamsin went down the main deck, past the snoring and the quiet galley, to the stair beside
+the hold, and down.
+
+The lower deck was close and warm. Dace's forge sat banked and ticking, and the charging
+racks hummed along the wall. At the end of the short passage were the two cell doors,
+barred grilles set in steel, and two men stood at Cell 1.
+
+One of them was Joren, and he should not have been there. His throat was a swollen purple
+band with the clear marks of fingers in it, and his lip was split and crusted. But he was
+on his feet with his lasgun held low, and his face said that he was not going anywhere.
+Beside him Dannel was as white as paper. The butt of his lasgun still had a dark smear on
+it that he had not noticed, or had not been able to make himself wipe off.
+
+"Interrogator." It came out as a rasp.
+
+Through the grille was the pilot.
+
+He was somewhere in his middle thirties, wiry and narrow, with a pilot's long, careful
+hands. His head was shaved, and Sallow had wrapped a fresh bandage round it, already
+spotted red over a split eyebrow. On the side of his neck was a tattoo, a red clawed hand
+whose fingers reached round his throat from behind, as if it were holding him there. He
+was in a sweat-dark undersuit, and one wrist was chained to the frame of the bunk. He was
+sitting up with his back to the wall. When he saw Tamsin at the grille his eyes went cold
+and flat, but his chained hand closed into a fist on his knee, and it did not open.
+
+Tamsin looked at Joren, and then at Dannel, and jerked his head toward the stair.
+
+"Out."
+
+Joren did not move for a heartbeat.
+
+"Lieutenant's rule, Interrogator. Nobody goes in alone."
+
+He said it once. Then he held out the cell key on its ring, and put it in Tamsin's hand,
+and went. Dannel followed him up the stair. He looked back once from the top, and then he
+was gone too.
+
+Tamsin turned the key. The lock clacked back, and the grille squealed open on its hinges,
+and he stepped inside.
+
+It was a small cell, three paces by two: a bunk bolted to the wall, a bucket, a single
+caged lumen overhead. It smelled of sweat and antiseptic and old blood. The chain gave the
+pilot about a metre from the bunk, and Tamsin stopped at two.
+
+The pilot did not get up. He looked Tamsin over slowly, from his boots to the handle of
+the kukri at his back and the bulge of the pistol under his arm. Then he looked at his
+face.
+
+"Captain." It was flat, without any hope in it. "Come to finish it yourself?"
+
+"Interrogator. Let's understand that first."
+
+Tamsin let the word sit in the little cell.
+
+"You watched me kill your entire crew, and still tried that." He looked down at him.
+"Pathetic."
+
+The word went into the man, and it showed. The colour left his face under the tattoo all
+at once, so that the red claw stood out on his neck like a fresh wound. The cold, flat
+look slipped. For a moment he was only a frightened man in a sweaty undersuit, chained to
+a bunk.
+
+"Inquisition."
+
+He breathed out slowly through his nose.
+
+"Then I'm dead, whichever way it goes."
+
+His fist opened at last on his knee. He looked at his own open hand as if it belonged to
+somebody else.
+
+"The Hand skins men who come home without the ship, *Interrogator*." He said the title
+carefully, as if it might cut him. "I'd have tried that door if it was the Emperor Himself
+standing on it."
+
+"Trying to say you'd swap sides, if you saw it with your own eyes?"
+
+The pilot laughed. It was short and ugly, and it plainly hurt his head, because he winced
+and put his free hand to the bandage.
+
+"Sides." He shook his head, with care. "Out past the rim there's two sides, Interrogator.
+The Hand's side." A pause. "And the dead."
+
+He looked down at the deck between his boots.
+
+"I'm saying the Hand scares me worse than your Emperor does. The Emperor never skinned a
+man I knew."
+
+He was quiet a moment. Then, low, before he could stop it:
+
+"Somewhere the Hand can't reach..."
+
+He shut his mouth on the rest of it, hard, and did not look up.
+
+"So you're pathetic, then. Scared of a bunch of savages." Tamsin leaned down a little.
+"I'll march right in and kill them all."
+
+The fear went out of the man's face, but it was not because Tamsin had won. Something else
+came up over it that was almost pity and almost contempt. He looked up properly for the
+first time.
+
+"Savages."
+
+He said it as if he had been told a joke in bad taste.
+
+"The Hand aren't savages, Interrogator." His voice was very quiet. "They're *Astartes*.
+Your Emperor's own angels, gone over."
+
+He lifted his free hand high above his head, and held it there.
+
+"Taller than that door. Plate like a tank." He lowered the hand. "I've watched one tear a
+man in half to make a point. And he wasn't even angry."
+
+A thin smile.
+
+"March in, then. I'll pray to whoever's listening that I'm there to watch."
+
+"Savage Astartes, then. You know the disadvantage they're at? They have no resources. They
+get what they can take, and hide in the warp." Tamsin let that sit. "But right now they
+don't care about you, or this ship. They only care about the money. So to them, you're one
+less loose end."
+
+The pilot's jaw tightened.
+
+"Right now you're on the side of nothing. Alone. But you already know that." Tamsin tilted
+his head. "And even if you got out, where would you go? There'd be a hit on you from the
+Inquisition, and you'd be a dead man anywhere you went."
+
+He straightened up.
+
+"So sit down and die like the dog you are."
+
+The pilot did not answer for a long time. He sagged back until his chained arm hung from
+the bunk frame, and stared up at the caged lumen. The chain clinked once and went still.
+The Hand, the rim, the Inquisition, nowhere: it was a small circle, and he looked as if he
+had been walking round it since three that morning.
+
+"Dogs get fed."
+
+He said it to the ceiling. Then his eyes came down, tired and red-rimmed and suddenly
+sharp.
+
+"And if I'm already dead, Interrogator..." He tilted his bandaged head. "Why are you down
+here talking to me?"
+
+"To teach a dog a lesson." Tamsin held his eye. "You'll die after we drain you of all you
+know. But for now, you'll sit around and wait for that." He glanced down at the man's
+legs, stretched out on the bunk. "If you were out of this cage, I'd cut your legs off and
+make sure you couldn't run."
+
+He let the silence hang.
+
+"So. Sit around."
+
+The pilot looked at him for a long moment. There was nothing in his face now, no fear, no
+contempt. Then he turned it to the wall, and the chain clinked as his arm dragged across
+the bunk.
+
+"Then I'll sit."
+
+The lumen buzzed overhead. Faintly, from the top of the stair, came Joren's rasp and
+Dannel's quieter voice.
+
+"Now. Where are your dog friends at? Outside this world, waiting to drop on us?"
+
+The man did not turn round.
+
+"I got a tip from someone high up that you raiders are in town. So tell me." Tamsin leaned
+in. "When do I meet them?"
+
+For a long moment there was only the lumen. Then the pilot answered the wall, in a voice
+gone almost lazy.
+
+"You'll meet them when they decide, Interrogator."
+
+A pause.
+
+"Not before."
+
+He shifted his shoulders against the steel, settling in, and closed his eyes.
+
+"A very familiar route I saw on the board in there," said Tamsin. "One that leads to Atoma
+Prime."
+
+The eyes stayed closed.
+
+"You going to feed Wolfer this bread? Or what else are you doing over there?"
+
+At *Wolfer* the eyes opened. He turned his head slowly from the wall and looked at Tamsin,
+really looked, as if Tamsin had changed shape in front of him.
+
+"You know the Wolfer's name."
+
+It was not a question.
+
+"Then you know more than I'll tell you."
+
+He held Tamsin's eye a second longer. Then, bitter, and too fast to stop:
+
+"The Wolfer doesn't want *bread*, Interrogator."
+
+His mouth snapped shut. He turned his face back to the wall, harder than before, and the
+chain rattled on the frame.
+
+"I know what he wants. I just needed confirmation that's your buyer. Now I have that."
+Tamsin shrugged. "And yes. You know nothing I wouldn't already know."
+
+The pilot came round from the wall so fast that the chain jerked taut.
+
+"Not *everything*."
+
+He was breathing hard. He seemed to hear what he had just said, and then he seemed to
+decide to go on with it anyway.
+
+"You don't know the Hand's codes. The toll-marks they paint on a hull, so their ships let
+you pass. Which rocks out on the rim they water and fuel at."
+
+He stopped. His jaw worked. Then he made himself say the rest, low and rough.
+
+"What's that worth to you, Interrogator?"
+
+A pause.
+
+"...Somewhere they can't reach."
+
+"The Inquisition is not worried about the Hand. So your *leverage* means nothing." Tamsin
+let that land before he went on. "But if it means your life you want to save, then talk."
+
+The man went very still. For a moment he did not even seem to breathe.
+
+"My life."
+
+He licked his split lip. His eyes were moving fast now.
+
+"On whose word?" He searched Tamsin's face. "An Interrogator's?" He was leaning forward on
+the bunk with the chain gone slack, and all the laziness was gone out of him. "And alive
+*where?* A penal legion? A hole on some ice-rock?" He shook his bandaged head. "The Hand's
+ships go everywhere."
+
+"Let me ask you something. A personal one, if you will." Tamsin leaned back against the
+bars. "How did you get into this business?"
+
+The pilot had not been expecting that. He looked at Tamsin for a long moment, hunting for
+the trap in it. Then something in his shoulders gave a little.
+
+"Brix. Halder Brix." He said it as if he had not said it out loud in a long time. "My da
+flew an ore hauler off a rim station. Taught me on his knee. I was flying her myself by
+fifteen."
+
+He looked down at his long hands.
+
+"I was twenty-two when the Hand took her. Off the Maelstrom's edge, on a run we'd done a
+hundred times." His voice was flat, as if he were reading cargo off a manifest. "They
+killed the crew. Every one. Then they found out I could fly, so they kept me."
+
+He touched the claw round his throat without seeming to notice that he was doing it.
+
+"They put this on me the first week. Thirteen years at their stick, since."
+
+He was quiet for a moment.
+
+"Nobody *gets into* this business, Interrogator. The business gets into you."
+
+Then a dry, broken little laugh.
+
+"My da's hauler was the *Patient Ox*. They scrapped her for plate."
+
+"So you're a slave to them."
+
+Brix flinched as if he had been hit. His head jerked up, and for a second there was real
+anger in his eyes.
+
+"Nobody says that word on a Hand ship."
+
+Then the anger had nowhere to go. It drained out of him, and he sat there in the buzz of
+the lumen for a long time, looking at nothing.
+
+"...Yes."
+
+It was barely a whisper. He looked down at the chain on his wrist, and lifted it a little,
+so that the links clinked together, and let it fall.
+
+"Different chain."
+
+"Sure, different chain." Tamsin nodded at the links. "You mess up over there, and you die,
+or get tossed away. On the right side, you'd mess up, and have someone pick you up."
+
+Brix breathed out through his nose, half a laugh, as if he had been told something he
+could not afford to believe.
+
+"Pick me up."
+
+His eyes went past Tamsin, through the open door of the cell, to the foot of the stair.
+
+"The boy on your door this morning. With the water." Flat. "I near choked the life out of
+him for a cup of water and a key."
+
+There was a long pause. When he spoke again it was much quieter.
+
+"He'd pick me up, would he?"
+
+"Maybe he would. Maybe he wouldn't, now." Tamsin shrugged. "You'd have known, if you were
+on the right side."
+
+He folded his arms.
+
+"Let's say I send you over to an Inquisition penal legion. Tell them you're a solid man
+with nothing against the Imperium, and a modesty that needs some fixing. You work out your
+problems in the field. And they decide whether you get your life back. You'd have a second
+chance, and you start again." He let it sit. "Or you can sit in this cell, serve little
+purpose, and die." He spread his hands. "Sounds like a great deal, huh?"
+
+"A penal legion." It was almost a laugh. "They die in the first push, Interrogator.
+Everyone knows that. They send them in ahead of the real soldiers to find out where the
+guns are."
+
+But he did not look away while he said it. And then he looked down at his hands, the long
+careful hands that his da had taught to fly, and he looked at them for a long time.
+
+When he spoke again it barely carried over the lumen.
+
+"...But they die *Imperial*."
+
+He did not say yes. But he had not said no.
+
+"Does everyone know that? You think what you've been told is the truth?" Tamsin leaned on
+the bars. "I have three who can testify otherwise. Three of them did their time and made
+it out, and they had crimes worse than yours." He let that go in. "*Way* worse."
+
+Brix's eyes came up to his.
+
+"And one more on his way to the other side. When he shows me, I'll take his collar off
+myself."
+
+For a long moment nothing happened. Then Halder Brix let out a breath. It was a long,
+shaking one, the breath of a man setting down something he had carried so far that he had
+forgotten it was there. His head went down onto his chained wrist on his knee, and stayed
+there. His shoulders moved once, and were still.
+
+When he lifted his head his eyes were wet, and he did not bother to hide it.
+
+"Alright." It came out hoarse. "Alright, Interrogator." He swallowed. "Ask."
+
+---
+
+"Tell me everything you know."
+
+Tamsin pulled the bucket over, turned it upside down, and sat on it, eye to eye with him.
+
+"Then we can talk about your business."
+
+Brix nodded slowly. When he started, it came out in a pilot's order, flat and careful,
+like the checks before a flight.
+
+"The Hand first." He touched the claw at his throat. "They're Astartes. Gone over, out of
+the Maelstrom. They take a toll off every ship that runs the rim. Pay, and you fly. Don't,
+and you're plate. The *Tender* was one of theirs. Licensed. She ran the garden's trade,
+and the Hand took a cut of every run."
+
+He held up a finger.
+
+"The cut goes to one of *them*. The master called him the Collector. I never heard a name.
+He waits at the Drowned Bell, an old dead mining rock on the Maelstrom's edge. The Hand
+water and fuel there. There's another place, the Ashing, a moon round a gas giant, two
+jumps further rimward."
+
+A second finger.
+
+"Their marks. The toll-mark is a clawed hand painted on the hull over a tally number. A
+Hand ship sees that, and it lets you pass. Their vox challenge is *Claw*. You answer
+*Paid*."
+
+He hesitated, and put up a third.
+
+"Nobody's coming for her. For the *Tender*." He shook his head. "A Hand frigate meets her
+at the Drowned Bell after every run, to take the toll. If she's a month late, they write
+her off. They don't hunt for one little ship." A tired, crooked smile. "That's what I was
+to them, Interrogator."
+
+He looked down at his hands.
+
+"The trade. I've flown her four years. Jars out of here, to the Mart and to Atoma Prime.
+Beds in, people off the Mart's docks, to the Silo." His voice did not change, but his jaw
+did. "And not only here. Other runs, we dropped jars at Lowmere's grain stairs, and
+Saltbend's."
+
+He looked up.
+
+"At Hearthgate, the jars went down at night on a lighter. A lighterman called Dray met us
+at the pier, every time." A pause. "You haven't got him, have you. Or he'd have been in
+the yard."
+
+Then the last of it. He took a breath.
+
+"The girl. The old orders were to take her off the Mart from Thask's house and bring her
+here for the Lamps. When the Mart went dark, the orders changed. Thask's sister would
+bring her down to the Silo herself. We were to collect her by the first Lamp, and lift for
+Tertium." He met Tamsin's eyes. "Atoma Prime. To the Wolfer."
+
+Tamsin said nothing.
+
+"I've been to Tertium twice. His men take delivery at a landing field outside the hive. I
+saw the Wolfer once, from the cockpit. A big man in a long greatcoat. A rebreather that
+hissed when he breathed."
+
+He spread his free hand.
+
+"What he wants her for, I don't know. You don't ask about the Wolfer's cargo." He glanced
+up at the ceiling. "Those crates are jars, in cold boxes. Nobody aboard ever opened them.
+You don't open the Wolfer's jars, either."
+
+He sagged back against the wall. He looked emptied out.
+
+"That's all of it, Interrogator. That's everything I've got."
+
+"Most of that, I couldn't care less about." Tamsin shrugged from his upturned bucket. "The
+Hand is some good information I could pass on to another team. But it's not something I'm
+interested in."
+
+Brix took that without flinching. He was past flinching.
+
+"Well. You spoke. So." Tamsin leaned his elbows on his knees. "What do you want to bargain
+for?"
+
+He was ready for that one. He did not need to think.
+
+"Two things."
+
+He lifted his chained hand as far as the chain would let him, and the long fingers curled
+as if they were closing round a stick.
+
+"Let me fly. Whatever you send me into, wherever they put me." His voice was steady now.
+"If I'm to die in the first push, let it be at a stick. Not face-down in the mud with a
+lasgun I can't shoot straight."
+
+Then his free hand went to his throat and covered the red claw, fingers spread over its
+fingers.
+
+"And this off me." Low and hard. "Burn it. Cut it. I don't care how. But before I go
+anywhere." He held Tamsin's eye. "I won't wear their hand into the Emperor's service."
+
+Tamsin chuckled.
+
+"Sorry to tell you, but you're getting a lasgun and some armour." He shook his head. "They
+definitely wouldn't let you in a ship. That's insane."
+
+Brix took it on the chin. His raised hand went slowly back down to his knee, as if he had
+known all along.
+
+"The mark, though?" Tamsin glanced at the claw. "Maybe."
+
+Brix let out a breath that was half a laugh.
+
+"Worth asking."
+
+He looked at his long hands for a moment, turning them over.
+
+"A lasgun." The crooked smile came back, rueful. "I can't shoot straight, Interrogator."
+
+He closed the hands and opened them again.
+
+"I'll learn."
+
+About the *maybe* he said nothing at all. He only nodded, once. But his hand went back up
+and settled over the claw, and it stayed there.
+
+"Now, don't touch anyone any more, or the deal's off." Tamsin stood, and the bucket
+scraped on the deck. "Understood?"
+
+"Understood, Interrogator."
+
+There was no edge in it at all. Tamsin turned for the door.
+
+"The boy with the water," said Brix.
+
+Tamsin stopped.
+
+"Tell him I'm sorry about his throat."
+
+He lay back on the bunk with the chain slack across his chest and closed his eyes, and he
+looked, for the first time since Tamsin had come in, like a man who might actually sleep.
+
+## Chapter 215: Three Hundred and Forty-One
+
+The lock turned over with a heavy clack, and Tamsin put the key in his pocket and climbed
+the stair.
+
+At the top, by the hold, Joren and Dannel straightened up off the bulkhead. They had heard
+voices from below the whole time, but not the words.
+
+"Interrogator," said Joren. It was still a rasp. The bruises on his throat had gone
+darker.
+
+Dannel glanced past Tamsin down the stair. His knuckles were white on his lasgun, and the
+dark smear was still on the butt of it.
+
+"Is he... is it alright, sir?"
+
+"He's fine. Came to his senses."
+
+Then Tamsin turned to Joren, and stepped in close, right in front of him.
+
+"What did I tell you?"
+
+Before Joren could answer he had pulled the bayonet out of the sheath on Joren's belt.
+Joren went very still.
+
+"Pay attention? These people are not your friends. Or your family. Or another person I
+want, or am willing, to save." He turned the blade over in his hand. "Some, yes. I know
+that. But... it depends."
+
+He tapped the spine of the bayonet twice on the top of Joren's head. Then he slid it back
+into its sheath.
+
+"So. What are you going to do from now on?"
+
+Joren had not flinched, not even at the blade. He was quiet a moment. Then he lifted one
+hand and counted it off on his fingers, the way he did, rasping through the bruises.
+
+"Water through the bars, Interrogator. Never the door."
+
+A second finger.
+
+"Two on, back to the wall."
+
+A third.
+
+"The other one's gun up, not low."
+
+He lowered the hand and met Tamsin's eyes.
+
+"And I'll pay attention."
+
+Beside him Dannel nodded hard, as if it had been said to him too.
+
+"And if someone ever puts their fucking hands on you again..."
+
+Tamsin did not finish it. He did not have to.
+
+"You're glad he's still alive. Know that." His voice was low and hard. "I should've put a
+bullet in his eyes."
+
+Joren stared at him. For a second his gruff, tired face did not know what to do with
+itself.
+
+"...Interrogator."
+
+Dannel said nothing at all. His eyes were very wide.
+
+Tamsin walked off down the main deck with his boots loud on the plating. What Brix had
+said about being sorry he kept to himself.
+
+Brenner was where he had said he would be, on the deck outside the cabin with his back to
+the bulkhead and the captain's slate open on his knees. His head was nodding. He jerked
+awake at the boots and scrambled up and nearly dropped it.
+
+"Boss."
+
+He held it out in both hands, open at a page he had marked with a strip of wire.
+
+Tamsin let out a breath, and some of the anger went with it. He sat down on the deck with
+his back to the bulkhead.
+
+"Alright, Brenner. What's the scoop?"
+
+Brenner sat down again and settled the slate between them, so that they could both see it,
+and ran his finger down to the marker.
+
+"Four things, boss." He tapped an early page. "The old orders. Take the girl off the Mart
+from Thask's house, bring her here for the Lamps, with the two crates." He turned over.
+"Then, about day thirty-seven, after we took the Mart, new orders. Here."
+
+He read it out word for word.
+
+"*Thask's sister brings the Bloom down herself. Collect her at the Silo by the first Lamp,
+and lift for Tertium. The Hand's toll paid in full on delivery.*"
+
+He looked up.
+
+"Tertium's the hive on Atoma Prime, boss. The Sixth's."
+
+He turned a thicker wad of pages, and his voice went quieter still.
+
+"Six years of runs. Twenty-six of them. Jars out, beds in. Every run, the port and the
+count." He touched the bottom of the last column, where he had pencilled a total in his
+own small hand. "I added them up, boss. Three hundred and forty-one people."
+
+He did not say anything else about that.
+
+"The last lot was eleven, to the Silo, around day forty."
+
+And then the last page.
+
+"His last entry, about day fifty-three. *G's choir dark three weeks. Lanes empty. If the
+Silo's quiet at the Lamps, sink the crates and run.*"
+
+He closed the slate gently.
+
+"He didn't run, boss."
+
+A pause.
+
+"The cockpit log's only nav, but it matches the ports in here." He hesitated, and then he
+could not help himself. "Want it drafted for Kesh? Seraphine can send it tonight."
+
+"He knew, but came anyway? So he was onto us from the start?"
+
+Brenner thought about it properly before he answered. He was careful not to say more than
+he knew.
+
+"Wary, boss. Not onto us." He opened the slate again and laid his finger under the last
+line. "*If the Silo's quiet.* That was his rule. But it wasn't quiet. It answered him.
+That was us, boss. I gave him *Bloom*." He shut it. "He came down because the Silo talked
+back. Then once he was on the ground, something smelled wrong to him. I saw him start
+backing off toward his ramp, from the guardroom door." The ghost of a smile. "And then you
+talked him round."
+
+A pause.
+
+"He just didn't run soon enough, boss."
+
+"Interesting."
+
+Then Tamsin told him all of it: Brix's name, and how the Hand had taken his da's hauler;
+the Astartes out of the Maelstrom, which was what Aldwyn had called the Red Corsairs; the
+Collector at the Drowned Bell, and the Ashing two jumps rimward; the toll-mark and the
+words, *Claw* and *Paid*; that nobody was coming for the *Tender*; Lowmere, and Saltbend,
+and the lighterman Dray; the girl to Tertium, to the Wolfer. And he told him the deal: a
+penal legion, on foot, a lasgun and armour, and a *maybe* on the claw.
+
+Brenner did not interrupt once. He listened with the slate open on his knees, and as
+Tamsin talked his finger moved through the pages, checking, and every so often he gave a
+small nod.
+
+"It all matches, boss." He tapped a list of ports at the back. "Lowmere's in here. Five
+runs. Saltbend, four." He turned a page. "Dray's not named. Just *the lighter, Hearthgate
+pier*. But that's him."
+
+He let out a low whistle.
+
+"*Claw* and *Paid*. The Navy would pay in gold for that, boss." Then the facts, the way he
+always did it. "Two things it means. Dray's still out there on the river. And it isn't
+only Hearthgate that's had the Wolfer's jars. Lowmere and Saltbend have too."
+
+He got to his feet stiffly, with the slate under his arm.
+
+"I'll put the pilot's deal in the draft for Kesh." A pause. "In your words, boss. Not
+mine."
+
+"Tell her to get a proper team on that. They might have a chance at Wolfer. If a lowly
+pilot has seen Wolfer, a special ops team can definitely get Wolfer." Tamsin shook his
+head. "Not a task I want, or would want. Send it over to Kesh, for her to decide."
+
+"Aye, boss."
+
+Brenner already had his own slate out of his pocket. He sat back down and wrote for a few
+minutes in quick, neat capitals, crossing out once, and again. Then he turned it round.
+
+*ROOK TO KESH.* HESK TENDER *TAKEN AT FOURTEEN, 0325 DAY 55. CREW 13, HAND-LICENSED
+REAVERS OF THE RED CORSAIRS: 10 DEAD, 3 HELD. NO LOSSES. THE TENDER IS GROUNDED. DRIVE AND
+TURRET DEAD, OTHERWISE WHOLE. YOURS TO COLLECT.*
+
+*HER MASTER'S SLATE AND THE PILOT, BROKEN, AGREE: THE BLOOM WAS TO LIFT FOR TERTIUM, ATOMA
+PRIME, TO THE WOLFER. THE HAND'S TOLL ON DELIVERY. 26 RUNS IN SIX YEARS: 341 "BEDS". JARS
+ALSO TO LOWMERE AND SALTBEND. THE LIGHTERMAN DRAY AT LARGE ON THE RIVER.*
+
+*HAND CODES: CHALLENGE CLAW, ANSWER PAID. TOLL-MARKS. THEY WATER AT THE DROWNED BELL AND
+THE ASHING. THE PILOT HAS SEEN THE WOLFER, AT A LANDING FIELD OUTSIDE TERTIUM. RECOMMEND A
+PROPER TEAM FOR THE WOLFER. NOT OURS.*
+
+*PILOT PROMISED A PENAL LEGION FOR HIS LIFE: YOUR SEAL. MIRE CROSS FED. HEARTHGATE'S LAST
+THIRD WANTS MORE DRAUGHT. ROOK.*
+
+"Seraphine sends it tonight, boss. Sending takes it out of her, so better after she's
+eaten." He waited with the stylus hovering. "Anything to change?"
+
+"Put in: after we finish up soon, which we will, we'll be leaving. On the way to the
+Rest."
+
+Brenner scratched it in above the sign-off.
+
+*FINISHING ON GALLOWMERE SHORTLY. THEN FOR THE REST.*
+
+He looked at it a second longer than he needed to. Then he cleared his throat.
+
+"Boss. Before we go." He said it carefully. "The tithe." He held Tamsin's eye. "The Row
+Three flour's still sealed in the Munitorum depot. Nineteen hundred-odd sacks, all seeded.
+The lifter lands tomorrow morning and lifts the day after." A pause. "First port, Atoma
+Prime."
+
+He tapped the captain's slate under his arm.
+
+"Tertium again, boss."
+
+"We'll go there tomorrow and see if they're good or bad. And we'll burn the sacks too."
+Tamsin waited while he wrote it down. "But right now. What's left for us to do?"
+
+Brenner turned to a clean page and read it off like a vox log, plain and in order.
+Sallow's eleven had their second dose at two, and the third tomorrow, and Hal Wellan and
+Garth Bellis were the two she was worried about. The city's last third wanted more
+draught, about seventy more sacks of flour, and seven or eight carts of coal. "The Magos
+took his kit when he left. What Ferro can make on his own, you'd have to ask Ferro." Dray
+was still out on the river somewhere. The other two off the *Tender* were in Cell 2, the
+hellgun man and the truncheon man, and nobody had spoken to them yet. There was the
+message, tonight, through Seraphine. The *Tender* was Kesh's to collect. "Ferro wants to
+sit with her, and the lieutenant's new field needs tuning." And the Lamps were tonight in
+Hearthgate, and the bread went out at dusk.
+
+He looked up, and something almost like a grin crossed his tired face.
+
+"And the lieutenant has it written down that Nessa, Varga and Morcant owe you the mat.
+After the Lamps."
+
+"Dray?"
+
+Brenner flipped back through his own slate. He laid out only what they actually had.
+
+"Halloran gave us the name first, boss. The night we took the Row. *A lighterman. He
+brought the jars down from the* Hesk Tender *on his lighter to the grain stairs, at
+night.* Then the pilot today. Dray met them at the Lamps pier, every run." He turned
+another page. "The widow's book paid *the pier* every month. That was the Lamps pier
+master, she said, no name. Not Dray. But a pier master knows every lighterman on his pier.
+And Nessa's still got the deed and the keys to the widow's bonded store, on that same
+pier."
+
+He closed the slate.
+
+"No face. Nobody's ever seen him." He hesitated, and gave Tamsin the one *if* he would
+allow himself. "He was told the *Tender* comes at the Lamps, boss. She came early, to us.
+So if he's still working..."
+
+He glanced at the high grille, where the light was starting to slant.
+
+"...he'll be at the pier tonight with his lighter, waiting for a ship that isn't coming."
+
+"Alright. So what can we do." Tamsin counted it off. "First, I'll ask Ferro to make more
+cure. Then what? Supplies for the bakers. This Dray. And talking to the other men from the
+ship. That's what I can take care of."
+
+Brenner did not try to plan it for him. He only gave him what he had on the one part he
+knew.
+
+"The flour and the coal went through Ollin last time, boss. Flour from Greaves's mill.
+Coal from Sumner's yard. The depot's carts from Velloc." He shrugged. "Ollin knows all
+three of them by name." A tired smile. "And they know his purses."
+
+"Good point. I'll have Ollin do it." Tamsin pushed himself up off the deck. "Alright.
+Let's get to it. I'll set up for this Dray."
+
+---
+
+Ollin was in the armoury cage, very much awake now, with Vigil in neat pieces on his bench
+and a stiff brush halfway down Shameholder's teeth. The new pistol still hung crooked on
+his belt. Tamsin gave him the job: about seventy sacks of flour and seven or eight carts
+of coal, to Hemmet at the Row.
+
+"Aye, boss." The sums had started behind his eyes before he had even wiped his hands.
+"Flour's about three a sack, so two hundred and ten. Coal was twelve a cart at Sumner's,
+so near a hundred. Then the carts." He nodded. "Call it three hundred and fifty, with a
+bit spare."
+
+He would go to Greaves's mill first. "I don't know if he's got seventy left after we
+bought him out." A shrug. "He'll have *some*." Then Sumner's yard, and then Velloc's
+carts, to the Row by dusk. Then he looked up, suddenly a little nervous.
+
+"I'll need a purse out of the box, boss. And a pilot." He touched the pistol on his belt,
+as if to remind himself that it was there. "And somebody with a gun. Lieutenant's rule." A
+small, embarrassed pause. "A gun that isn't me, I mean."
+
+"Teo, Morcant, V. You, and whatever you think will do the trick." Tamsin held up a finger.
+"Make it in budget. Two to three a sack. Only four if you have to. Have Teo drop you off,
+and tell him to come back. I have business to set up for."
+
+Ollin wrote it on the back of his hand, because his slate was under Vigil. Then he stood
+there a second too long, as if he were waiting for more.
+
+"Come on now," said Tamsin. "I'll see you in a bit."
+
+"Aye, boss! Two to three. Four if I must."
+
+He was off down the deck at a trot with the pistol bouncing on his hip. A minute later
+Morcant's voice came roaring out of the bunk room, deeply wronged.
+
+"*Ollin, I've been asleep four HOURS...*"
+
+"Y-yes, Quartermaster," said V, somewhere behind it.
+
+Then the ramp clanged, and the Valk spun up outside.
+
+The bunk room was dim and warm and smelled of sweat and gun oil and too many people. Nessa
+was curled up on a top bunk with the case of widow darts tucked under her arm. Tey was
+face down with one arm hanging over the edge. Sorel lay flat on his back with his hands
+folded on his chest, and Varga had her face to the wall. Hollis was snoring gently.
+Corvane slept neatly, like a man on parade. Tavi had his arm propped on a rolled blanket,
+and Mira had her jacket over her head. On the bottom bunk nearest the door, still in his
+boots, was Kell. He had been up since three, and he was finally asleep.
+
+"HEY," said Tamsin.
+
+The whole room jolted. Bodies jerked upright, and somebody smacked their head on the bunk
+above, and a blanket hit the floor. Then there was a confused silence, with everybody
+blinking at him in the dim light.
+
+"Who wants to go kidnap someone with me?"
+
+Tey was upright before he had finished the sentence, with his hair sticking out at one
+side.
+
+"Me, boss!"
+
+Nessa opened one eye. She considered him for a moment, and then she sat up with the darts
+still under her arm.
+
+"Kidnap." The faintest smile. "Finally. Something I'm actually good at."
+
+"I'll come, sir," said Sorel.
+
+Corvane was already sitting up straight, as though he had never lain down.
+
+"I will come, boss."
+
+Varga did not turn over. She spoke to the wall.
+
+"Who are we kidnapping."
+
+Hollis rubbed his face. "Does he have friends?"
+
+Tavi waved his good arm. "I've still got the other arm, boss!"
+
+"Does a kidnapping need a bird?" said Mira, muffled, from under her jacket. "Because Teo's
+got mine."
+
+And on the bottom bunk Kell had swung his boots to the deck at the very first word. He was
+wide awake.
+
+"Who, and where, brother?"
+
+"Who's slept the longest? Or thinks they can push it a bit more?"
+
+They answered in a ragged chorus.
+
+"All night, boss!" said Tavi. "In the canyon!" He waved the arm in the sling, and winced.
+"And since!"
+
+"Five hours." Nessa stretched like a cat. "I can push."
+
+"Five! I'm fine, boss! I'm *so* fine!" said Tey.
+
+"Five," said Mira's jacket. "And no bird."
+
+"Three, sir." Sorel gave a small shrug. "Valhallans sleep short."
+
+"Three, boss," said Corvane. "It is enough."
+
+"Three," Varga told the wall. "Ask me again after recaf."
+
+Hollis lay back down and folded his arms over his eyes. "Three. And I'm forty-two, boss."
+
+Kell was tying his boot. He did not look up, and he did not dress it up either.
+
+"One, brother."
+
+He pulled the lace tight.
+
+"I'm coming anyway."
+
+"Nessa. Tey. Up, let's go." Then Tamsin looked down at Kell, sitting there with one boot
+laced. "Yeah, no. Sleep. If it was me, you'd tell me the same thing."
+
+He put on Kell's voice, flat and calm and very, very reasonable.
+
+"*No, brother. I can handle it. You get some sleep.*"
+
+Kell looked up at him. The corner of his mouth went, and he fought it, and lost. For a
+long moment he only looked, with the very dry expression of a man who had been beaten fair
+and square with his own words. Then he lay back down, boots and all, and folded his hands
+on his chest.
+
+"Heard, brother." He shut his eyes. "Wake me if it's on fire."
+
+"Bring us back something," mumbled Hollis from under his arms.
+
+Nessa dropped lightly off the top bunk with the case still under her arm like a treasure.
+
+"So." She raised an eyebrow. "Who's the lucky man?"
+
+Behind her Tey was hopping on one foot, trying to get a boot on, and finding out halfway
+that it was the wrong boot.
+
+---
+
+The briefing room was empty and cool, with the hololith dark on its table. Nessa dropped
+into a chair and put her boots up. Tey stayed standing, with both of his on now, the right
+way round.
+
+"Alright. Name's Dray. He's waiting for the *Tender*, but he won't be receiving the
+*Tender*." Tamsin leaned on the table. "I say we camp out and wait. When he arrives, we
+come out, snatch him up, and take him home." He looked between them. "Sound good?"
+
+Nessa took her boots off the table. Docks were her ground, and she was interested now.
+
+"Lightermen don't walk up to you, boss. They come by water." She drew a slow line across
+the tabletop with one finger, like a boat. "He'll come up the river and tie up at the
+pier, or the grain stairs." She tilted her head. "And it's Lamps night. Half of
+Hearthgate's going to be out on the river with lanterns. It'll be busy water."
+
+Then a slow, pleased smile spread across her face. She patted her coat pocket, and
+something in it jingled.
+
+"But we own a warehouse on that pier, boss. The widow's bonded store." She jingled it
+again. "I've got the keys. Best seat in the house."
+
+Tey had been nodding along. Then a frown crossed his face.
+
+"Boss, do we know what he *looks* like?"
+
+Nobody did. Nessa did not miss a beat.
+
+"He'll be the one looking up at the sky."
+
+"Not a clue," said Tamsin. "So it's more of a search and snatch, if you want to call it
+that. So should we dress up as commoners?"
+
+Nessa shook her head. This was her trade.
+
+"Not commoners. Dockhands. Nobody looks twice at a dockhand on a pier. They're furniture."
+She nodded at him. "And no plate that clanks, boss. Your mesh and a long coat, like we did
+on the widow's street." A glance at Tey. "Tey's carapace wrapped, or left behind. Mine's
+quiet already."
+
+"Do dockhands get lanterns?" said Tey. He caught himself. "Because it's Lamps night,
+and..."
+
+"Everyone gets a lantern on Lamps night, Tey."
+
+Tey looked absolutely delighted.
+
+"Good to me," said Tamsin. "I've got my kit on me already. But we take him quiet. No
+reason to disturb the Lamps. Get ready, and wait for Teo to come back. Then we'll be off."
+
+Nessa got up, and then she stopped, and looked pointedly at the bulge under his arm.
+
+"*Quiet*, boss?" One eyebrow went up. "That Centurion's a hand cannon. Half the river'll
+hear it." A pause. "Your silenced pistol's sitting in the cage."
+
+Tey was already halfway out of the door.
+
+"I'll go wrap my plate!"
+
+---
+
+Tamsin crossed the field again, through the north gate, past Dace and Isk on the yard, and
+went up the *Tender*'s ramp and aft to the drive room.
+
+Ferro was kneeling at the dead drive exactly as he had been that morning, with both hands
+flat on the casing and his head bowed. The binary was slower now, almost a murmur, and a
+thin film of dust had settled on his robes. He did not look up, but the binary stopped.
+
+"Interrogator."
+
+"Need cure for more people. And a question."
+
+Ferro took his hands off the casing slowly, as if he were setting something down. He rose,
+and his joints clicked one after another as he straightened, and dust slid off his robes.
+
+"Query acknowledged." His lens whirred. "Reagent inventory: sufficient for approximately
+fifty percent of the remaining third." A short burst of binary, like a man tutting. "The
+method is logged. The Magos's steps and mine. Recorded, and kept. Synthesis and
+cold-casting in my moulds: four point two hours. Completion at approximately seventeen
+forty-five. Within tolerance for the baker's ovens tonight."
+
+He spread his augmetic hands slightly.
+
+"The other fifty percent requires a binding agent. It must come from a forge-shrine, or
+the Magos's stores at the Rest." The faintest pause. "Probability of sourcing it on
+Gallowmere: low. Eleven percent."
+
+He folded his hands into his sleeves.
+
+"Commencing on your word, Interrogator. State your question."
+
+"What do you want to do about the ship? I want to turn her in, and have the Inquisition
+make use of her." Tamsin glanced at the dead drive. "The machine spirit, I think, would
+appreciate that?"
+
+He let it hang.
+
+"But?"
+
+Ferro turned his lens to the scorched casing for a long moment before he answered.
+
+"Communion duration: five hours, eleven minutes. Findings." He laid one hand back on it,
+almost gently. "Her spirit is wounded. Angry. Grieving. She did not choose her masters,
+Interrogator. She remembers every bed that was ever carried in her hold." A pause. "Her
+last memory of a master's hand is theirs."
+
+He looked back at Tamsin.
+
+"She wishes to fly. She does not wish to be broken down for plate. The Ordo making use of
+her is acceptable to her spirit, if *use* means flight. Probability they fly her: sixty
+percent. Probability they strip her for parts: forty."
+
+He raised one finger.
+
+"The *but*. Two requests. First. A rite of cleansing, before she is delivered. The Hand's
+mark burned from her flank, with Sergeant Dace's torch and my rite. One day." His
+vox-grille hissed. "She should not be handed to the Emperor's servants wearing it."
+
+A second finger.
+
+"Second. A line in the Interrogator's report. *Taken whole. Her spirit appeased.*" A
+precise, slight bow of the head. "The Ordo's enginseers read such lines. It moves the
+probability."
+
+"We can do the first one. But the second one's up to Kesh." Tamsin shrugged. "If you want,
+you can tell her yourself."
+
+Ferro went very still. His lens clicked once, and again.
+
+"Affirmative."
+
+A pause, longer than usual.
+
+"I have not addressed an Inquisitor directly since my excommunication." He said it as
+plain fact, and yet something in the flat voice was careful. "I will compose it. Brief.
+Inquisitors prefer brevity."
+
+Then he turned toward the passage.
+
+"Synthesis commencing. Doses ready at seventeen forty-five." In the doorway he looked back
+once at the dead drive. "The rite, tomorrow. Today, the doses."
+
+He went, and his steps clicked away up the passage toward the hold and the ramp, and the
+*Bright Light* beyond, where his moulds were waiting. Faint through the hull came the
+rising whine of the Valk. Teo was back.
+
+---
+
+"Bird's down, boss," said Nessa. "Teo's keeping her warm."
+
+She was leaning on the door of the armoury cage with three dockhands' coats out of the
+hauls over her arm. They smelled of river and old rope. Behind Tamsin, Vigil lay in pieces
+on Ollin's cloth, and Shameholder still had a rag caught in its teeth.
+
+Tey squeezed in beside her with his plate bound in strips of grey cloth at every joint. He
+looked like a badly wrapped parcel, and he was thrilled about it.
+
+"I wrapped it, sir! All of it. Listen." He hopped on the spot. There was a soft thump, and
+nothing rattled. "See? *Nothing.*"
+
+"Lovely," said Nessa. "Now do it without telling the whole pier."
+
+Tamsin changed into the quiet kit, the one from the widow's street. The mesh went on
+without a whisper. The refractor sat flat at his belt, and the silenced pistol settled
+under his arm, and the Centurion went up on Ollin's rack. The kukri stayed. Then came the
+coat. It was stiff with old salt, one of its pockets was torn, and it smelled as if
+something had died in a net.
+
+Tey looked him up and down, very seriously.
+
+"You look like you sell fish, sir."
+
+"That's the idea, Tey."
+
+Nessa threw the smallest coat at his head, and then she reached past Tamsin to the shelf
+and took a pair of binders out of Ollin's box. They vanished into her sleeve.
+
+"For our new friend."
+
+"Mine smells *worse*," said Tey, from inside the coat.
+
+## Chapter 216: He Just Smells
+
+The bead clicked, with engines humming behind it.
+
+"Boss, she's warm and I'm bored," said Teo. "Nessa says Hearthgate. That's about an hour."
+A switch flicked. "Thing is, she's a Valkyrie. She's not exactly shy. Where am I putting
+you down?"
+
+Tamsin walked out to the Valk and leaned in to the cockpit.
+
+"Set us down a little way outside. I want it to look like we're travelling into
+Hearthgate."
+
+Teo looked back at the three of them in their coats. His nose wrinkled.
+
+"Throne. You *smell* like you walked it." He was already flicking switches. "There's an
+old orchard north of the city, behind a rise. Nobody on the road'll see us land. I'll
+throw the nets over her and stay on the bead."
+
+An hour later he slid in low over cut fields and set her down between dead apple trees.
+Nessa's shotgun stayed aboard, and so did Tey's helm and his chain knives. The rest went
+under the coats.
+
+It was about three in the afternoon when they climbed out onto the high road. Hearthgate
+lay two kilometres ahead, brown roofs stepping down to the river, with the seven silos
+standing over the east bank. The road was busy with families, and handcarts, and children
+carrying paper lanterns on sticks. Nobody gave the three of them a second look.
+
+Tey was walking very carefully.
+
+"Tey," said Nessa, hardly moving her lips. "You're *sneaking*. Just walk."
+
+"I *am* walking."
+
+Wheels creaked up behind them. A farm cart slowed alongside, pulled by two fat ponies and
+stacked high with paper lanterns, with two children sitting on top of the pile. The driver
+was a broad old woman in a straw hat, and she squinted down at them.
+
+"You're going to the river, by the smell of you." She heard herself, and frowned. "That
+came out wrong. There's room on the back, if you don't sit on the lanterns. I'm for the
+Lower Quay."
+
+The little girl on top leaned over to stare at Tey.
+
+"Which boat are you lot off, then?"
+
+"Grain barge," said Tamsin. "We're headed to the Lamps pier."
+
+He swung himself up onto the back of the cart. Nessa landed beside him without a sound,
+and Tey landed with a grunt.
+
+"Grain barge. Well, there's not much grain moving, with the blight checks. No wonder
+you've time to stand about." The old woman clicked at the ponies. "Agna Marrin. That's
+Wilf up there, and that's Tilly. Don't let her sell you anything."
+
+Tilly was about six, and she was already holding a paper lantern out to Tey.
+
+"You haven't *got* one."
+
+Tey took it in both hands like a medal.
+
+"Told you," said Nessa, under her breath. "Everyone gets one."
+
+The road filled up as the city got closer. By half past three they were rolling up to the
+north gate, an old stone arch with a line of sandbags under it and a PDF Chimera parked to
+one side. Six troopers were going through the carts, poking under sacks and waving
+families along. A young one looked over Agna's lanterns, shrugged, and lifted his hand to
+wave them through.
+
+Then the sergeant behind him looked up from his slate. He was about thirty-five, square
+and steady, with tired eyes, and the eyes stopped on Tamsin's face.
+
+Tamsin knew him. Sergeant Bram Okonjo had held the Lamplighters' Tower, until Tamsin had
+walked down a ramp with his rosette up and sent the whole section packing.
+
+He did not shout. He walked round to the tail of the cart and rested one hand on the
+boards. His eyes went to the cap, and the coat, and then to Nessa, and then to Tey and his
+lantern.
+
+"You," he said, low. "In the cap." His jaw worked. "Step down a minute."
+
+Agna had twisted round on her seat to look, and so had the family on the cart behind.
+Somebody's pony snorted, and the line began to back up.
+
+Tamsin dropped off the back of the cart, walked straight past him, and stopped a few feet
+away on the grass by the sandbags. He waited.
+
+Okonjo watched him do it. For a second he stayed where he was, with his hand on the
+boards. Then he let out a breath through his nose, and raised his voice for the line.
+
+"Lanterns are clear. Pull it to the side, mother, and let the rest through."
+
+The carts started moving again. Behind him Nessa had already leaned up toward Agna's seat,
+as bright as anything.
+
+"So how much is one of these, then?"
+
+"To you? More, with that smell. Oh, that came out wrong."
+
+Tey sat very still on the back of the cart, holding his lantern and looking at nothing.
+
+Okonjo walked over. He stopped close, with his back to the road so that nobody could see
+his face, and kept his voice down.
+
+"My lord."
+
+He gave it a second.
+
+"You said Captain Fell could explain. Captain Fell said, *Ordo business*. That was all of
+it." His jaw worked again. "Next morning, my section's off the tower and out here,
+sticking bayonets in turnips. The week of the Lamps. My lads think *they* did something
+wrong, and I can't tell them they didn't, because I don't know."
+
+He glanced at the arch, and the families going under it.
+
+"I've not said one word about the Governor. Not to them, not to my wife. Six days." Now he
+looked at the coat, and the cap, and back at Tamsin. "And here you are on my gate, dressed
+like you gut fish. So I'll ask it straight. All these people are going down to that river
+tonight. Is something going to happen to them?"
+
+"Come. I can't talk about it in the open. Do we have anywhere secluded?"
+
+Okonjo looked at him a moment longer, and then tipped his head at the arch.
+
+"The old toll room." Then he raised his voice, flat and bored, for the whole road to hear.
+"Right. You. No papers, no talking. In here while I have a look at you."
+
+The young trooper by the sandbags snorted. The families in the line looked away, the way
+people did when somebody else was in trouble. As they passed the cart Tilly leaned out
+over the lanterns, wide-eyed.
+
+"Is he *arrested?*"
+
+"Every time we come to town, sweetheart," said Nessa.
+
+Under the arch there was a low door. Okonjo shouldered it open and let Tamsin go in first.
+It was a small stone room, cold and dim, with a table ringed with old tea stains and an
+iron stove that was barely lit. Six packs were lined up along the wall with six helmets on
+top of them. The only light came through a slit window on the road. The cart wheels and
+the children outside were muffled.
+
+Okonjo shut the door and dropped the latch. He took off his own helmet, set it on the
+table, and stood there with his hands resting on it.
+
+"Nobody can hear us in here, my lord." His eyes were steady. "So. That river."
+
+"So. You want info for what exact reason? So you can tell your men that everything is
+okay? Nothing is ever okay. That's why the Inquisition is here. So what exact answer do
+you want?"
+
+It landed. Okonjo's fingers tightened on the rim of the helmet, and the colour came up in
+his neck. But he did not look away, and he did not raise his voice.
+
+"A yes or a no, my lord. That's all."
+
+He nodded at the slit window. Outside a man was going past with a little boy on his
+shoulders, and the boy was waving a lantern like a sword.
+
+"I've put about four thousand through that arch since noon. One in three's a child. I'm
+the one who waves them in. So do I keep waving? If you say yes, I'll go back out there and
+wave. If you say no, I'll find a blight in every cart from here to dusk, and nobody will
+ever know why. I don't need the rest. I don't *want* the rest."
+
+He stopped there, and for a moment it seemed that he was done. Then he rubbed a thumb
+along a dent in the helmet, and his voice dropped.
+
+"And something I can tell my lads. It doesn't have to be the truth. Just that they didn't
+do anything wrong at that tower."
+
+"Alright. Well, we have a problem. *Problem* heretics, and a lot of them, trying to plague
+the festival. I'm here for a man named Dray. We've dealt with most of it, but some
+stragglers still walk amongst us. If you want to help, search everyone that comes in here.
+You'll know the bad when you see it. The Emperor will tell you Himself. Tell your men
+whatever you need. But I need to get to the Lamps pier to catch this man."
+
+Okonjo did not move for a long moment. Outside the children went by.
+
+"Plague," he said quietly.
+
+His eyes went to the slit window and stayed there.
+
+"My wife's bringing our girls down to the water at dusk. Six and nine."
+
+He did not ask Tamsin anything about it. He only breathed in, and out, and when he looked
+back the tightness had gone out of his jaw.
+
+"Thank you for telling me straight, my lord. I don't know any Dray. Never heard the name,
+and I won't have heard it when you leave this room, either."
+
+He picked the helmet up and put it on, and he stood differently with it on.
+
+"Everyone, then. Every cart, every coat. I'll say it's the blight. Nobody argues with the
+blight any more." He reached for the latch, and stopped with his hand on it. "Only... the
+Emperor's not usually that specific with me, my lord. Not on a road. I've got six lads out
+there, and the oldest is twenty-two."
+
+He turned back.
+
+"What do I tell them to look for? Something they can put a hand on."
+
+"Something with a thorn on it. Anyone who looks sick. Usually they wrap it and hide it.
+Sweaty, a sweet smell, a yellow sore of sorts. Jars with a cloud in them. But know this:
+some of them are true believers, and some are being used. That's for you to decide. But
+everyone needs to eat the bread. I had it baked, and I put something special in it."
+
+Okonjo's lips moved slightly as he went back over it. He wrote nothing down.
+
+"Thorns. Wraps. Sweet smell. Cloudy jars." He nodded. "The ones being used can sit in the
+shade by the Chimera with some water until somebody comes for them. The other kind..." He
+left it there. "And my girls will have two loaves each."
+
+He opened the door and shoved his voice back up to road level.
+
+"He's clean! He just *smells!*"
+
+The whole line laughed. Under it, for Tamsin alone:
+
+"Good hunting, my lord."
+
+"They let him *go?*" said Tilly.
+
+"They always do," said Nessa.
+
+---
+
+The city closed in round the cart, all brown stone and steep lanes, with paper lanterns
+strung from window to window that nobody had lit yet. By four o'clock the lane opened onto
+the river. Agna pulled up at a row of half-built stalls, and Tilly made Tey promise to
+look after his lantern.
+
+A few hundred people were on the Lower Quay already, putting up stalls and claiming their
+places by the rail. About a hundred metres downstream a long timber pier ran out into the
+river, with small boats tied up down both sides of it. A big-bellied man of about sixty
+sat outside a hut at the near end, with a brass whistle round his neck. Halfway along two
+dockhands were stacking empty crates. And on the pier itself stood a tall warehouse, black
+with tar, with a padlock on its big doors and one window high up over the water.
+
+Nessa leaned on a stall post and scratched her neck as if she had nowhere to be.
+
+"Black one's ours," she said, low. "And the whistle will be your pier master."
+
+Tey hugged his lantern.
+
+"Do we just... walk up, boss?"
+
+Tamsin looked at him.
+
+"Fuck it."
+
+"Oh," said Tey. "Okay. *Okay.*"
+
+## Chapter 217: The Pier Master
+
+They walked straight down the quay and out onto the pier. Nessa drifted along behind
+Tamsin's left shoulder with her hands in her pockets, and Tey came up on his right with
+his lantern. The planks creaked, and the river slapped underneath, and it all smelled of
+tar and frying fish.
+
+The man outside the hut got to his feet as they came up. He was big, with a sunburned
+face, grey stubble, and small bright eyes. A longbow leaned on the wall behind him next to
+a string of dead ducks.
+
+"Afternoon, lads!" It was a big, easy smile with a couple of teeth missing. "If it's hire
+you're after, you've picked the wrong day. Nothing moves on the Lamps but lanterns. Come
+back day after tomorrow and I'll see you right."
+
+Nessa stepped in close and picked a bit of straw off Tamsin's shoulder. Her lips barely
+moved.
+
+"He knows you, boss. Pier masters don't stand up for dockhands. He heeled that hut door
+shut when he did it, and he's sweating in the shade. He's not looked at me or Tey once.
+Just you."
+
+She flicked the straw into the river.
+
+Halfway down the pier the two dockhands had stopped stacking. One of them wiped his hands
+on his trousers, watching.
+
+The pier master was still smiling.
+
+"Who was it sent you down, anyhow?"
+
+"You take care of this, then," said Tamsin, low. "I've got watch."
+
+Nessa's mouth twitched. He stepped off to the side, slipped a hand inside his coat, and
+closed it round the grip of the silenced stub. To anybody on the quay he was a docker with
+cold hands.
+
+Nessa turned to the pier master with the warmest smile Tamsin had ever seen on her.
+
+"Nobody sent us, love. We own the place."
+
+She let a ring of keys drop and hang off one finger. The tag turned in the sun: *PIER.*
+
+"That's the black one behind you," she said, soft and friendly. "Madam Sallis's own set.
+She read us her book, you know. Every line. You're in it every month. So why don't you and
+me go and sit in your nice hut, and..."
+
+She saw it go wrong before she had finished, and so did Tamsin.
+
+It was the name that did it. The smile fell off the man's face, and the red went out of
+his cheeks until he was the colour of candle wax. He was not looking at the keys. He was
+looking at Tamsin.
+
+"Oh, Throne," he said, on hardly any breath at all. "You've got her."
+
+His hand jerked up, and the brass whistle was between his teeth.
+
+"*Don't*," said Nessa.
+
+He had not blown it. But his chest was filling. Past Nessa, Tey had stopped smiling, and
+his free hand had gone inside his coat. Down the pier one of the dockhands had started to
+walk up toward them, with a billhook on his belt and a padded jacket that was too heavy
+for the day. There were a few hundred people on the quay behind them, and not one of them
+was looking yet.
+
+Tamsin's thumb was on the stub. There was a brass whistle in front of him, and two fat
+cheeks filling up behind it, and a sweaty forehead.
+
+"Boss," said Nessa, fast and flat, already leaning out of his line. "He's the only one who
+knows Dray's face."
+
+Tey set his lantern down on the planks, very gently.
+
+Tamsin did not fire. There was a smarter way to do it.
+
+"Tey. Approaching us. Fire."
+
+He was moving before he had finished saying it. Two steps, and his shoulder drove the pier
+master back against the hut door. His left hand closed on the whistle and ripped. The cord
+snapped, and a tooth clicked on brass, and all of that breath came out of the man in one
+wet, useless huff.
+
+The stub was in his ribs, through the coat. He felt exactly what it was. He went up on his
+toes and did not make a sound. From the quay it was two dockers having a disagreement.
+
+Tey had turned his back to the crowd with the hellpistol out and low behind the flap of
+his coat. The dockhand had stopped dead about twenty-five metres off. He had seen the
+shove, but his billhook was still on his belt, and his hands were empty.
+
+"That's a hellpistol, boss," said Nessa, quick and quiet. "The whole quay's going to hear
+it."
+
+Tey's finger was on the trigger. His eyes flicked to Tamsin.
+
+"Boss?"
+
+Tamsin leaned in until the brim of his cap nearly touched the pier master's forehead. The
+man smelled of duck fat and fear.
+
+"If he comes close, I kill you and the other one. If he yells, I kill you both. Make him
+go away. Now."
+
+The man swallowed, and Tamsin felt it through the gun. Then his face changed. The big,
+easy smile climbed back onto it one side at a time, and he turned his head and bellowed
+down the pier.
+
+"It's all right, Lugg! It's my sister's lad! Drunk as a lord, and he wants money!"
+
+The dockhand squinted at them, weighing it up.
+
+"The one from Saltbend?"
+
+"The *other* one!"
+
+Lugg barked out a laugh, shook his head, and turned round.
+
+"Don't give him any!" he said over his shoulder, and strolled off. A few seconds later the
+crates were knocking together again.
+
+Tey let out a very long breath, and the hellpistol slid back under his coat. He picked his
+lantern up off the planks.
+
+"Oh, he's *good*," said Nessa, without moving her lips. "I'd have lent you money."
+
+The smile had dropped off the pier master's face the second Lugg's back was turned. There
+was sweat running into his collar. He kept both hands flat on the hut door, where they
+could see them.
+
+"He's gone," he whispered. "He's gone, my lord. I did it. Please."
+
+Nessa leaned on the wall beside him like an old friend, right in front of his longbow.
+
+"All yours, boss."
+
+"*My lord?*" said Tamsin. "Nice giveaway."
+
+The pier master opened his mouth. Then he heard it himself. His eyes closed, and his head
+went back against the door with a soft thump.
+
+"...Ah, *hell.*"
+
+"Twice, love," said Nessa. "You said it twice."
+
+He breathed through his nose for a moment. When he opened his eyes again the friendly old
+pier master was gone. What was left was tired, and scared, and a good bit sharper.
+
+"I was in the tower square. Six days back. I had a string of ducks to sell, and that great
+gunship of yours came down on the cobbles and scared off every customer I had." His eyes
+went to the brim of Tamsin's cap, and down to the coat. "You walked down the ramp with
+that seal held up, and a whole line of soldiers got out of your way. A man doesn't forget
+that face. I don't care what hat you put on it."
+
+"It *was* a good landing," said Tey quietly.
+
+The pier master did not even look at him.
+
+"I just keep the pier, my lord. I tie up boats. That's all I do."
+
+Nessa turned the widow's keys over once in her palm. She did not say a word.
+
+"What's your name."
+
+He looked at Tamsin as if he were checking the question for a trap, and did not find one.
+
+"Sculley. Obed Sculley." He tipped his chin at the quay. "No use lying about it. Half of
+them out there would shout it if you asked. Thirty-one years I've kept this pier."
+
+Out on the water somebody was testing a horn, and a bunch of children cheered at it.
+Sculley's eyes slid down to the little tag turning on the ring in Nessa's hand. He wet his
+lips.
+
+"Madam Sallis. Is she alive?"
+
+"You know a Dray? And don't lie to me. I know things you don't."
+
+It might have been a slap. Sculley's mouth came open, and for a second nothing worked
+behind his eyes at all.
+
+"Who gave you..."
+
+He stopped. He looked at Nessa, and at the keys, and at the front of Tamsin's coat where
+the gun was, and added it all up, and plainly hated the total.
+
+"Aye. I know him." It came out hoarse. "Lighterman. He ties up here. Black boat, tarred
+all over, the *Marsh Hen*. You'd know her if you saw her. She's the only one on this river
+that ugly."
+
+Tey glanced along the boats on both sides of the pier. There were painted hulls, and green
+ones, and a red one with a crooked mast. There was nothing black.
+
+Then Sculley's teeth came together, hard. He had said more than he meant to.
+
+"That's a boat, my lord. I tie up boats. There's no law against tying up a boat."
+
+"Where is he now."
+
+"I don't know." It came straight out, and he held Tamsin's eyes while he said it.
+"Throne's own truth, I don't. I've not laid eyes on him today. He's a lighterman, my lord.
+There's forty miles of river out there and he knows every ditch on it." He tried a shrug.
+It did not get far with a gun in his ribs. "You could stand here till the lamps go out. I
+can't tell you what I don't know."
+
+Nessa watched his face for a while. Then she lifted one shoulder, just barely. She had
+nothing.
+
+Behind them the quay was getting louder. A woman walked past the end of the pier with a
+tray of fried fish on her head, glanced at the four of them bunched up against the hut,
+and kept walking. The next one might not.
+
+"Very interesting," said Tamsin. "Because I have so many documents of people coming and
+going. And this Dray's due here right around... now."
+
+He had no such thing. He let it sit.
+
+"So. Try that again."
+
+"*Now?*" It was out of Sculley before he could think. "He never brings her in till close
+to midnight! Whoever wrote that down is a..."
+
+He stopped. His eyes went wide, and then they squeezed shut, and all the air left him. If
+he had not been pinned to the door he would have been sitting on the planks.
+
+"*Close to midnight*," said Nessa, delighted. "See, that wasn't so hard."
+
+"Thirty-one years," said Sculley, to nobody, with his eyes still shut. "Thirty-one years,
+and I can't keep my fat mouth shut for *five minutes.*"
+
+Tey leaned in toward Tamsin, and his lantern bumped on his knee.
+
+"Boss," he whispered, "that's nearly eight hours."
+
+Sculley's eyes opened. They were wet now. He looked past Tamsin's shoulder at the quay, at
+the families laying out blankets by the water, and back at him.
+
+"What happens to me?"
+
+"Talk, and I'll figure that out. Withhold from me, and I'll think you're a bad guy. That's
+my offer."
+
+Sculley looked at him for a long moment. Something behind the wet eyes went flat and
+careful, like a man counting his change.
+
+"*I'll figure that out*," he said, quietly. "I've been striking bargains on this pier
+since before you were born, my lord. I know what it means when a man won't name his
+price."
+
+His mouth closed. He turned his head and looked at the river, and this time it stayed
+closed.
+
+Down the pier the crates had stopped again. Lugg was sitting on one of them, eating
+something out of a cloth, facing their way. Nessa laughed out loud, as if Sculley had just
+told her a good one, and patted his big arm. Her eyes were not laughing.
+
+"That's a long family chat we're having, boss," she said through the smile. "People are
+starting to look."
+
+"Let's go inside, then."
+
+Tamsin backed off a step. His hand stayed close to his coat, and Sculley's eyes stayed on
+that hand the whole time as he felt behind him for the latch. Nessa hooked her arm through
+his like a favourite niece. On the way past she lifted his longbow off the wall and
+brought it in with her.
+
+"Wouldn't want anyone tripping on it."
+
+Down the pier Lugg watched the four of them go in, shrugged, and went back to his lunch.
+
+---
+
+It was one small room. There was an iron stove, a cot with a grey blanket, a table with
+one chair, and coils of rope and boathooks on pegs. A small, dirty window looked down the
+pier. It smelled of old smoke and duck.
+
+Tey came in last, left the door open a crack, and put his eye to it.
+
+"I've got the pier, boss. Lugg's just eating."
+
+Sculley had not sat down. He had edged round to the table instead, slow and casual,
+talking as he went.
+
+"There's tea, if you want it. It's not good tea."
+
+A thick, greasy book was lying open on the table with a pencil in the fold. His hand was
+already on the cover, easing it shut.
+
+"I don't want tea. I'm thinking. Keep pushing the tea and I'll think it's poison."
+
+Sculley's mouth snapped shut. The book closed under his palm with a soft *whump*, and his
+hand stayed there, flat on the cover.
+
+"No tea," he said, very small.
+
+"*Is* it poison?" said Tey, with his eye still at the crack.
+
+"It's just *bad*, lad."
+
+Nessa sat down on the edge of the cot, laid the longbow across her knees, and left Tamsin
+to it.
+
+The stove ticked. Through the dirty glass the light on the river was starting to turn
+gold. Somewhere out on the quay a fiddle started up, and stopped, and started again in a
+different key. Sculley's thumb was rubbing back and forth along the edge of the cover. He
+did not seem to know that he was doing it.
+
+"Open the book," said Tamsin. "I'm not dumb."
+
+The thumb stopped.
+
+"It's just the tally, my lord. It's boats and pennies, it's..."
+
+He looked at Tamsin's face and gave up. The pencil was still in the fold, so the book fell
+open right where it had been, and he took his hand away as if the page were hot.
+
+It was a neat, square hand, all in ink.
+
+*LAMPS DAY. Patient Annie, berth 3, noon, paid. Low Bell, berth 5, one o'clock, paid.
+Lantern boats, berths 1 to 8, dusk, no fee.*
+
+And underneath, squeezed in at the very bottom, in pencil:
+
+*M.H., low stairs, half past 11.*
+
+Nessa had got up off the cot to look over Tamsin's arm. She did not say anything. She only
+breathed out slowly through her nose. There were years of pages under that one.
+
+Sculley was looking at the floor.
+
+"M.H.," said Tamsin. He raised an eyebrow. "Hmm. I wonder what that could be."
+
+Sculley looked at the pencil line for a long time. Then his legs just stopped doing their
+job, and he sat down hard in the only chair with his big hands hanging between his knees.
+
+"It's the *Marsh Hen*." There was no fight left in it. "It's Dray. Half past eleven,
+tonight. I'm to have the last of his money ready, and then he's off downriver, and he's
+not coming back. He's scared out of his skin. He's been scared for a week."
+
+"And the low stairs?" said Nessa.
+
+"Under the pier. They go right down to the water, so nobody on the quay ever sees who's
+tied up there." He wiped his face with his sleeve. "There's a trapdoor. You get to it from
+inside the black store."
+
+Nessa slowly held up the ring of keys and looked at it.
+
+"*Our* store."
+
+"I had my own key cut. She never came down here, so I thought, where's the harm?" He could
+not look at any of them. "There's three of my men sleeping in it. With dogs."
+
+Tey finally took his eye off the door.
+
+"How many dogs?"
+
+"Five."
+
+Nobody said anything for a second. Outside the fiddle finally found its key.
+
+"Ask me whatever you like, my lord," said Sculley quietly. "I'm done."
+
+"You look scared. Let me guess. You don't have enough to cover him?"
+
+Sculley's head came up. For a second he looked at Tamsin as if he had reached into his
+pocket.
+
+"How in the hell..." He laughed, or something like it. It was an awful sound. "Five
+hundred, I owe him. It always came down from Madam Sallis. I never touched it, I just
+passed it along. Then four days back she's gone. Nobody at the house will say where, and
+nobody sends a penny."
+
+He nodded at the cot.
+
+"There's a tin under there with three hundred in it. That's mine. That's not the pier's,
+that's everything I've got."
+
+Nessa glanced under the cot and gave Tamsin a small nod. There was a tin.
+
+"I was going to tell him the rest was coming. But he's not right, my lord, not this last
+week. He jumps at gulls. He's got a revolver with a trigger you could *breathe* on, and an
+old army grenade on his belt, and he's bringing three men on that boat with him."
+
+He rubbed his face with both hands.
+
+"What do you think he does, when I hand him a tin that's two hundred short?"
+
+Tamsin looked at Nessa.
+
+"Sounds like great news for us. You know what I'm thinking?"
+
+Nessa looked at him, and then at the tin under the cot, and then at the pencil line in the
+book, and the corner of her mouth started to go up.
+
+"I ran docks for nine years, boss. You know what I learned about a man who's owed money?"
+She leaned the longbow on the wall. "You don't have to go looking for him. He comes to
+*you.*"
+
+Sculley looked from her to Tamsin and back again, trying to work out whether this was good
+news for him.
+
+"I don't know what you're thinking," said Tey from the door. He thought about it. "Is it
+the dogs? I was thinking about the dogs."
+
+"It's not the dogs, Tey."
+
+"It's a *lot* of dogs."
+
+Nessa folded her arms and tipped her head at Tamsin, grinning properly now.
+
+"Go on, then. You've got the face on. Let's hear it."
+
+"You pay in person, yeah?"
+
+"By hand," said Sculley. "Down on the landing, at the bottom of the low stairs. He steps
+off the boat and counts it, every last coin. His men stay aboard."
+
+"Then it's simple. He comes, you pay, and he gets a knife at his back and his men on the
+ground. Then you keep your money, and whatever he has for you, and he never bothers you
+again." Tamsin let him have a second with that one. "Or I stand there, and if you call, I
+act like I was just here for muscle. I let him break your face, and *then* I take him
+down. So which will it be?"
+
+Sculley did not need the second.
+
+"The first one." He nodded, and kept nodding. "The first one. Throne, the first one. I
+like my face."
+
+"I'm guessing I'm the knife," said Nessa.
+
+"You're always the knife," said Tey.
+
+Some colour had come back into Sculley's cheeks. He even sat up a bit. Then he looked at
+the wall, toward the black store on the other side of it, and it drained right out again.
+
+"My lads, though. In the store." He wet his lips. "They sleep right on top of that
+trapdoor, my lord. A mouse goes down those stairs and the dogs go off like bells. And
+they're not Dray's. They're just dock lads. They don't know a thing about any of this."
+
+"Then send them home for the night. Dogs too. If they ask, it's Dray's order for you. And
+don't worry about selling the act to Dray. If anything shows, it's that you're nervous and
+you're short his money, and that's good enough for me to hear. And I know the real plan.
+Now, will you do that?"
+
+"*Nervous*." Sculley got to his feet and pulled his vest straight over his belly. "Oh, I
+can do *nervous*, my lord."
+
+But his lads had never met Dray, he said, and the name would only make them ask. He had a
+better reason to hand. Nessa took his arm again, all sunshine, and out they went.
+
+Tamsin and Tey watched through the dirty little window. Sculley banged on the big black
+doors with his fist, and after a while one of them scraped open.
+
+"It's the Lamps, you lazy sods!" they heard him bellow. "Go home! Go and kiss somebody!
+And take those bloody animals with you!"
+
+Three men came out blinking with straw all over them. There was a wiry one with a big
+scarred dog on each hand, and a long-legged lad with three hounds winding round his knees,
+and a wide one, yawning, with a sawn-off shotgun under his arm like a loaf of bread. The
+scarred dogs both stopped and stared straight at the hut.
+
+"Nope," said Tey, not breathing. "Nope. Keep walking."
+
+The wiry one whistled, and they trotted off after him, up the pier and into the crowd.
+
+A few minutes later Nessa slipped back in with Sculley behind her. She had the widow's
+ring on one finger and a single bright new key on another.
+
+"Empty. Smells like a kennel, but it's all ours." She dropped the new key on top of the
+tally book. "It's not half past four yet, boss. He's not here till half eleven."
+
+Sculley sank back into his chair and blew out his cheeks.
+
+"Seven hours. Throne. I'm nervous *now.*"
+
+"So how do you know the widow?"
+
+"I didn't, really. I knew *him.*" His face changed a little when he said it. "Master
+Edric. Her husband. That black store was his. He'd come down himself to count his barrels,
+and he'd sit right there on that cot with a flask, and we'd do a duck between us. Biggest
+merchant on the river, and he'd lick his fingers like a boy."
+
+He looked at the cot for a second.
+
+"He's been dead eleven years. I never heard a word from the house after that. Then six
+years back, at harvest, *she* sends for me. Up to the big house on the Quay of Weights.
+It's the only time I ever set foot in it."
+
+Nessa had stopped spinning the keys.
+
+"She never even sat down. She said a boat would come in late, some nights, to the low
+stairs, and I wasn't to see it. I wasn't to write it down plain, either. Thirty Thrones a
+month. One of her carters brought it, first of the month, like clockwork."
+
+"And you never asked what was on the boat?" said Tey.
+
+"I told myself it was drink, lad. Somebody dodging the tithe. Half this river's dodging
+the tithe." His thumb found the edge of the tally book again. "There were always covers
+over it. And I never lifted one. Six years, and I never *once* lifted one."
+
+He looked up at Tamsin, and he was afraid of the answer before he had even asked.
+
+"It wasn't drink, was it?"
+
+"No. That's why she's in a cell."
+
+Sculley did not say anything. His hand came up slowly and covered his mouth, and it stayed
+there.
+
+It was quiet for a bit. Then the floorboards creaked, and it was Tey who moved. He left
+the door, and crouched down in front of the chair with his lantern on his knee, and did
+not seem to know what to do with his face.
+
+"I signed a pass once. I was on a gate. It was late, there was a line, and the man had the
+right stamp on it, so I just... signed it. I didn't look." He turned the lantern round by
+its stick. "He had poison on him. A man died in his cell that night."
+
+Sculley's eyes came up over his fingers.
+
+"Nobody told me to look, so I didn't. That's what I used to say about it." Tey shrugged
+one shoulder, going a bit red. "I look now. That's all you can do, I think. You can't go
+back and look. You just have to start."
+
+Nessa was staring at him as if he had grown a second head. When he glanced up at her she
+turned round and got very interested in the stove.
+
+Sculley lowered his hand. Out past the dirty window a little girl on her father's
+shoulders was trying to blow on a lantern that was not even lit yet.
+
+"What was it, my lord?" he said, hoarse. "Under the covers." He swallowed. "I want to
+look."
+
+"It's classified, that's what it is. You're a master with a big mouth. You'll find out
+like the rest of them."
+
+Sculley opened that big mouth. He closed it again. Then he gave one short, tired huff that
+was nearly a laugh.
+
+"No. That's fair. I'd have told the whole quay by supper."
+
+"By *tea*," said Nessa to the stove.
+
+Tey got up with his knees cracking and went back to his place at the door.
+
+Sculley sat there a while longer. Then he pulled the tally book toward him. He hunted
+round in a drawer, and came up with a bottle of ink and an old steel pen, and bent over
+that night's page. He wrote slowly, pressing hard, right over the top of the pencil, and
+turned it round so that Tamsin could see.
+
+*Marsh Hen. Dray, master. Low stairs. Half past 11.*
+
+"Six years she paid me not to write that down." He blew on the ink. "There. It's plain
+now."
+
+He capped the bottle. The light through the window had gone deep gold, and it laid long
+shadows down the pier. Lugg and the other dockhand had finished their crates and were
+sitting with their boots hanging over the water, passing a bottle back and forth.
+
+"Quay's filling up, boss," said Tey.
+
+"Widow knew about him?"
+
+"About Dray? She knew there was *a* man." Sculley set the pen down carefully and lined it
+up with the edge of the book. "She never wanted his name. I started to say it once, up at
+that house, and she put her hand up like I'd sworn at her." He tapped the table with one
+thick finger. "His money came in a packet, every time. Brown paper and string, and two
+words on the front in her handwriting. *The ferryman.* That's all he ever was to her."
+
+"So who found him?" said Nessa. "If it wasn't her, and it wasn't you."
+
+"I don't know. That's the truth, miss. First night, six years back, he just came up those
+stairs, dripping wet, and said the house had sent him. I'd never seen him before in my
+life, and I know every man who works this river." He frowned, as if it were the first time
+he had really heard himself say it. "I *thought* I knew every man on this river."
+
+Down on the pier Lugg laughed at something. A string of children went thundering past the
+hut with their lanterns bouncing.
+
+## Chapter 218: A Day Off Fish
+
+"Anyone got two hundred in Thrones on them?" said Tamsin.
+
+He had none himself. His purse and the coin box were both on the ship.
+
+Nessa patted down her coat, sighed, and pulled a fold of notes out of her boot.
+
+"Fifty. And I want it back, boss. I'll be counting."
+
+Tey went through every pocket he owned. He found a button, and a bit of string, and two
+coins, and he put the coins on the table next to hers.
+
+"Ten." He cleared his throat. "I was going to get a fish."
+
+It made a very small pile next to the tally book. Sculley looked at the money, and then at
+the three of them, and then at the money again. He could not make it go anywhere.
+
+"You're... you're putting in for *me?*"
+
+"You both took from the box?" said Tamsin. "Did Ollin okay it? I have no problem. But
+Ollin?"
+
+Nessa looked genuinely hurt.
+
+"From the *box?* Boss, I robbed customs houses for nine years, and I wouldn't touch that
+box. He'd know. He'd wake up in the night and *know.*" She tapped her fifty with one
+finger. "That's mine. I won it off Tavi at cards. He thinks he's good."
+
+"Mine's from the watch. It's the last of my pay from Ustrennos." Tey gave the two coins a
+little push, so that they were straight. "I kept it in case I ever got a day off."
+
+"And you were going to spend it on a *fish.*"
+
+"It's a day off *fish.*"
+
+Sculley leaned over and whispered to Tamsin, very seriously.
+
+"Who's Ollin?"
+
+The pile on the table was still sixty, and it was not getting any bigger.
+
+"Hmm, never mind," said Tamsin. "It was a plan, but the one we have is still better, and
+more foolproof than the one I was thinking of." He looked at Nessa and Tey. "It's a
+festival. With shops. You want to go shopping?"
+
+Tey turned round from the door so fast that his lantern swung.
+
+"*Really?*"
+
+"Seven hours before a snatch, and the boss wants to go *shopping.*" Nessa's fifty was
+already back in her boot. "I'm not complaining. I've had jobs where we sat in a drain."
+
+Tey scooped up his two coins and held them as if somebody might change their mind. He
+opened the door a bit wider, and the whole quay came in at once, fiddle music and frying
+fish and hot cider and burnt sugar. A knife-grinder was throwing sparks off her wheel for
+a ring of delighted children. Farther up stood a cart with paper lanterns hung all over
+it, and a very small girl was standing on top of it, shouting prices at people.
+
+"That's *Tilly!*"
+
+Nessa did not follow him to the door yet. She tipped her head back at the chair, where
+Sculley was sitting with his hands folded over his belly, trying to look like furniture.
+
+"What about him, boss?" she said quietly.
+
+"I could just stay here," said Sculley. "I'm good at staying here."
+
+"Or we can be friends for a couple of hours. You're a man of business, so you know how to
+bargain. So that's what you'll do."
+
+It took Sculley a second. Then he sat up, and something like his old self came back into
+his face.
+
+"*Bargain?* My lord, I could get you the river for half price."
+
+He locked the hut behind them, with his bow and his tin inside it. Nessa's coat was a bit
+squarer than it had been, right about where a tally book would go.
+
+"He get his money, then?" called Lugg from the end of the pier.
+
+"He's getting it in *fish!*" Sculley bellowed back.
+
+Then they were in it. The lanterns were strung from post to post over their heads, still
+unlit, and the low sun shone through the paper in red and gold and green. There were
+children everywhere. Tey went to the fish stall as if he were on a string.
+
+"Eight for the four, handsome," said the fishwife.
+
+Sculley leaned past him, and sniffed, and looked deeply sad.
+
+"Eight. Marta, I watched that fish come in. It was *yesterday.* Four."
+
+"Five, and you never say *yesterday* in front of my stall again."
+
+Tey paid, and passed them round, hot, in twists of paper. He put one in Tamsin's hand and
+gave one to Sculley too, without seeming to think about it. He had five Thrones left, and
+he had never looked so happy.
+
+"I hate that this is good," said Nessa with her mouth full. She licked her thumb and
+nodded at the crowd. "Where to, boss?"
+
+"I have no money. And Tey got his fish. So now it's up to you. But I might have to come
+back and buy... that." Tamsin pointed at the knife-grinder. "Dace's is the old kind of
+wheel. It's a pain, and it does a... solid job. Only because Dace is the one doing it. But
+look, that one is *electric.*"
+
+Sculley was already cracking his knuckles.
+
+"Leave it to me."
+
+He strolled over. They watched him smile, and pat the machine, and shake his head sadly,
+and hold up some fingers. The knife-grinder was a bony woman with no eyebrows, and she did
+not even switch it off. He came back a different colour.
+
+"Two hundred and fifty. She said a word I've not heard since my mother died." He cleared
+his throat. "It's yours after the Lamps, if you bring the coin. About midnight."
+
+"Dace would *cry*," said Tey.
+
+"He would. He'd say it was the dust." Nessa balled up her fish paper. "Right. My turn."
+
+She did not even look at the food. She went straight down to the quiet end, where a
+covered barrow stood by itself. The old man on it studied her, and studied Sculley, and
+folded back one corner of the canvas. There were mining charges under it, and a fat round
+grenade made to burst in the air, and a foregrip, and crates of field rations. There were
+a couple of shields hacked out of old doors, a receiver for a detonator, and some
+lho-sticks.
+
+Nessa ran a finger along the edge of one of the charges, and then looked over her shoulder
+at the quay, at all those children and lanterns.
+
+"Funny thing to bring to a festival, grandad," she said, very pleasantly.
+
+"Tree stumps, miss. Farmers buy 'em for the stumps."
+
+"An air-frag?" Tamsin leaned in over the barrow. "Where did you get all this?"
+
+The old man looked at Sculley first. Sculley gave him a nod, and his shoulders came down.
+
+"Off the bottom." He stuck out his chin at the river. "Quarry barge went down below the
+weir, two winters back. She had blasting stores aboard, and a couple of army crates for
+the lads guarding it. Nobody ever came for her. So me and my grandson have been hooking
+her up a box at a time."
+
+"It's been *underwater?*" said Tey.
+
+"Waxed crates, son. Dry as a priest's cellar." The old man pushed the heavy grenade across
+the canvas with one finger. "She's picked clean now. That's the last of it, there. When
+it's gone, I'm back to eels."
+
+Nessa picked it up, turned it over, and scratched at the seal with her thumbnail. For a
+second she was not on a day out at all.
+
+"Seal's good," she told Tamsin, low. "It's the real thing, boss. And he's not lying."
+
+She set it back down very gently.
+
+"Two hundred," said the barrow man. "And I'll not go under it for Obed, so he can put his
+face away."
+
+Sculley, who had just opened his mouth, closed it.
+
+"You're selling sunken gear for almost full Munitorum price?" said Tamsin. "Seriously.
+Half of this might not even work."
+
+The barrow man drew himself up. It did not take him very far.
+
+"Half of it might not *work?* I had my arm down a drowned hold in the middle of *winter*
+for that!"
+
+Sculley had gone very still, with his eyes moving back and forth between the two of them,
+like a man watching somebody else play his favourite game.
+
+"Is he allowed to do that?" Tey whispered to Nessa. "With no money?"
+
+"That's the best way to do it," Nessa whispered back.
+
+"When I come back to buy some stuff," said Tamsin, "you'll be glad you said... *sunken*,
+and not anything else."
+
+The barrow man's mouth opened to argue. Then he heard what had actually been said to him,
+and it stayed open. He looked at Tamsin's cap, and then at Nessa, and then at how Tey was
+standing, and he seemed to decide very quickly that he did not want to know.
+
+"...Third off. For cash."
+
+"Hold me the frag, the grip, the receiver, and two charges. I'll be back for them in a
+while. They better still be here."
+
+"Till the lamps go out." He was already tucking them under the canvas, and he was a lot
+more careful with them than he had been a minute before. "Nobody'll touch them. On my
+grandson."
+
+They were ten steps away before Sculley let his breath out.
+
+"Thirty-one years on this quay. I've *never* got a third off that man." He sounded almost
+hurt. "And you didn't have a penny on you."
+
+"He does that," said Tey.
+
+Nessa was counting on her fingers.
+
+"Four hundred and eighty-three for him, and two-fifty for Dace's wheel. That's seven
+hundred and thirty-three, boss, and it's all sitting in a box an hour away." She raised an
+eyebrow. "So who's fetching it?"
+
+"We're not done shopping. I got this one covered. Nessa, Tey. I feel like the kitchen
+could use a little more... ingredients."
+
+"Oh, thank the *Throne*," said Nessa. "If I eat one more bowl of oats, I'm defecting."
+
+She went through the stalls as if she were robbing them. It was pork first, and then leeks
+and mushrooms and herbs, and then a wedge of cheese that she made the man cut twice.
+Sculley tried the butcher.
+
+"Now, for a dozen, my friend, I'd have thought..."
+
+"It's Lamps night, Obed," said the butcher. "Think quieter."
+
+Tey reached for a fat brown loaf. Nessa moved his hand away without even looking.
+
+"Not the bread. Sallow would skin us."
+
+He bought strawberries instead. By the time they were back under the lanterns it was a
+quarter past five, and he had the whole sack over his shoulder with the leeks sticking out
+of the top. He looked more like a dockhand than he had all day.
+
+Nessa shook out her boot. Three coins and a half fell into her palm.
+
+"Forty-six and a half, boss. I'm writing that down." Then she stopped, and frowned at the
+sack. "Hang on. Who's going to *cook* all this?"
+
+"I can do eggs," said Tey.
+
+"We didn't *buy* eggs, Tey."
+
+They both looked at Tamsin.
+
+"Me? And Ollin? And anyone else who wants a lesson. Now, hold that thought."
+
+---
+
+He left them with the sack and slipped into a gap between two net sheds. It was dark in
+there and smelled of tar, and the fiddle dropped to a hum behind him. He tapped his bead.
+
+"Teo, Ollin, Light, can you hear me?"
+
+"Loud and clear, boss. I'm sat in an orchard eating somebody's apples. I'll patch you
+through to the ship."
+
+"Here, boss!" said Ollin, out of breath. "We're at the Row! Eighty sacks, three a piece,
+and eight carts of coal!" He paused. "That's the whole purse, though. I've not got a
+Throne left."
+
+"I'm *carrying* it, boss!" said Morcant, somewhere behind him. "Tell him I'm carrying it!"
+
+There was a click and a hiss, and then the ship came on.
+
+"Fourteen here, boss," said Brenner. "You're on everyone's bead."
+
+"Here, boss," said Dace.
+
+"Here, brother." Kell was rough with sleep. "Is it on fire?"
+
+"We can hear you too, boss," said Nessa. "We're *right here.*"
+
+He looked back. She was thirty paces off by the fish stall, and Tey was waving.
+
+"Two things while I've got you," said Brenner. "Captain Fell's been on from the palace.
+The Council wants you standing with them at the first lamp, at seven. And the truncheon
+man off the *Tender* is asking for you. *The one with the sword*, he says. He won't tell
+Joren why." His stylus clicked. "That's all from me. Go ahead, boss."
+
+"I need seven hundred and fifty Thrones. Ollin, Teo, and three people for muscle. Make
+yourselves look the part, if you know what I mean. Whenever you have time, just before the
+Lamps close. We're going to be here for a while, but we'll come back with the man. You're
+buying a knife wheel, and a hold order from an old man with some munitions he shouldn't
+have. And Ollin, carry some extra and buy more food for us. We'll be cooking every day in
+the warp back to the Rest."
+
+"Every *day?*" Ollin's stylus was going already. "Call it a thousand and fifty, boss.
+That's a fresh pot a night for everyone. And *proper* onions."
+
+There was a long pause, and then Dace.
+
+"What kind of wheel?"
+
+"Electric," said Nessa.
+
+The bead was quiet for a second.
+
+"I'll come," said Dace.
+
+"Morcant and V are already down there," said Kell. "Dace makes three. I'll count out the
+coin and find them some coats."
+
+"I'm *muscle?*" said V.
+
+"You're standing *next* to muscle," said Morcant. "It rubs off."
+
+"I'm up in five, boss," said Teo. "But if I'm out shopping, who's sat in the bird when
+you've got your man?"
+
+"Me," said Mira. "It's *my bird.*"
+
+"The wheel's not free till midnight, mind," said Nessa. "She's still using it."
+
+"And your man's due at half eleven, brother," said Kell. "That puts five more of ours on
+that quay right when he ties up."
+
+An engine started to whine on Teo's end.
+
+"The truncheon man'll keep, boss," said Brenner. "The Council won't. It's twenty past
+five, and Captain Fell's still waiting on an answer about seven. What do I tell him?"
+
+"Kell will go to the Council for me and speak on my behalf. How about that?"
+
+Nobody said anything for a moment.
+
+"*Speak*," said Kell.
+
+"Oh, I'd pay to see that," said Morcant.
+
+"Shut up, Morcant." Kell's boots hit the deck. "Heard, brother. They've seen my face
+before, at least. Hollis, you've got the ship."
+
+"I've got the ship," said Hollis. "Try smiling, Sarge."
+
+"Small problem," said Teo, with the engine climbing behind him. "It's fifty minutes there
+and fifty back, and that's with me being *rude* to her. I can have him on the palace pad
+at ten past. Not seven."
+
+"Give me a second," said Brenner. The line clicked over, and he could just be heard being
+very polite to somebody. Then he was back. "Captain Fell asked the Steward. They've lit
+that lamp at seven for two hundred years, and he wants you to know it. But they'll hold it
+ten minutes."
+
+"Then I'll be there." There were buckles, and something heavy going over Kell's shoulders.
+He was putting the good plate on. "I can stand next to them all night, brother. That's
+easy. But they'll want words, and the whole square will be listening."
+
+The Valk's whine turned into a roar on Teo's end. In a couple of minutes he would be too
+far off to carry them.
+
+"So what do you want them to hear?" said Kell.
+
+"That's for you to decide, Lieutenant. Tamsin out."
+
+He took his finger off the bead, and he left it in his ear. For a few seconds there was
+only engine noise.
+
+"...He's gone, hasn't he," said Kell.
+
+"He's gone, Sarge," said Hollis.
+
+"I asked him *one* question."
+
+"And he answered it. You just didn't like it."
+
+"I gave such speeches on the *Steadfast*," said Corvane. "Say what was done. Say what
+comes next. Then stop. The men are always grateful when you stop."
+
+"The bread's good. Sit down," said Varga. "There, I've written it for you."
+
+"And don't say *plague* to a square full of people holding bread, Kell," said Sallow.
+"They think their Governor's got a bad chest."
+
+"I wasn't going to say plague."
+
+"You had the face. I can *hear* the face."
+
+Somebody laughed, and then it went quiet. When Dace spoke it was so low that Tamsin had to
+press the bead in to catch it.
+
+"Say what he said to us. At the start."
+
+Nobody made a joke about that one.
+
+"...Yeah." Kell let a breath out. "Yeah, all right. He could've just told me what to say,
+you know. Anybody else would have. He didn't even..."
+
+The line crackled and dropped. Teo was too far out, and the ship was gone.
+
+The fiddle came back, and the children, and the smell of tar. The light through the gap
+had gone from gold to orange. Nessa was leaning on the corner of the net shed with her
+arms folded. She tapped her own ear.
+
+"*Tamsin out*," she said. "You're a terrible man, boss."
+
+She was trying hard not to smile.
+
+"Not a bad man. I wanted to see some growth in my main man."
+
+"*Main man.*" She pushed off the wall. "Don't ever say that where he can hear it. He'd go
+quiet for a week."
+
+She walked a few steps with him, back toward the noise.
+
+"He'll be fine. He's only bad at talking when he knows it matters." She thought about it.
+"So he'll be bad for about a minute, and then he'll forget they're there and be good." She
+glanced at him sideways. "You already knew that, though. Terrible man."
+
+"Don't have to," said Tamsin. "He always knows."
+
+Nessa opened her mouth, and then shut it again.
+
+## Chapter 219: Korren
+
+They came round the end of the net sheds, and Nessa stopped dead.
+
+Tey had a six-year-old on his shoulders. Tilly had a fistful of his hair in one hand and a
+red paper lantern in the other, and she was steering him down the quay rail like a pony.
+Her brother Wilf trotted along underneath, passing lanterns up. Sculley was sitting on an
+upturned crate with the sack of groceries in his lap, holding it with both arms.
+
+"*Left!*" said Tilly. "No, the *other* left!"
+
+"Boss!" said Tey. "I've got a job!"
+
+Agna Marrin looked up from her cart, pink in the face, with string in her teeth. She took
+it out when she saw them.
+
+"There's the rest of the grain barge! Your lad's an angel. I've forty still to hang before
+they light the first one, and my knees are done." She looked Tamsin up and down, all the
+way to the top of his cap. "You're tall."
+
+"Oh, *please* say yes," said Nessa, very quietly.
+
+"I'm not that tall."
+
+"You're *very* tall," said Tilly from up on Tey's shoulders.
+
+"Sure," said Tamsin.
+
+So they hung lanterns. Agna passed them down, and Wilf tied the string, and Tamsin did the
+high hooks. Nessa did the knots over again when she thought they were ugly, which was all
+of them. Sculley gave advice from his crate until Nessa looked at him. The sun went, and
+the sky turned dark blue, and somewhere around the thirtieth lantern the fiddle player
+gave up and went to find a drink.
+
+By five to seven it was done. They ran the whole length of the quay and out along the
+pier, hundreds of them, and not one of them was lit. People had started to come down to
+the water and stand at the rail. They were keeping their voices down without anybody
+telling them to, and they were all looking up the hill, at the palace.
+
+"Now we wait," said Agna. "They light theirs, then we light ours."
+
+Something bumped Tamsin's hand. Tilly was back on the ground, holding up one more lantern.
+It was plain white, with no colour on it at all, and she had a stub of charcoal in her
+other fist.
+
+"This one's yours. You have to put a name on it."
+
+"It's for somebody who's not coming home, love," said Agna. "Everyone does one. They go on
+the water." She winced. "I should've said that nicer. I did one for my Tom."
+
+Tey had gone quiet. Nessa was looking at the river.
+
+Tilly held the charcoal up higher, in case he had not seen it.
+
+"I see," said Tamsin.
+
+He took it, and wrote one word on the white paper.
+
+*KORREN.*
+
+"It's not *time* yet," said Tilly. "You have to wait for the..."
+
+"Let him, sweetheart." Agna was looking at Tamsin's face, not at the lantern. She struck a
+match and touched it to the wick. "Maybe that one's waited long enough."
+
+The water took it out of his hands. It wobbled, and turned round once, and then the
+current found it and it went. The whole river was black, and there was one small white
+light on it. All along the rail people saw it go by, and nobody told him that he was
+early. An old docker took his hat off.
+
+"Who's Korren?" said Tey, very quietly.
+
+"Vigil," said Nessa, just as quietly.
+
+"...Oh."
+
+Korren had been a storm trooper. He had put forty-one tallies on the stock of a hellgun,
+and he had died with it in his hands on an ice world with a dead sun, and years later the
+gun had come to Tamsin. Tamsin had never met him. He knew the man's copper wire, and his
+bad habits with a coupling, and that was nearly all. He stood at the rail and watched the
+light for a minute, the way he might have watched a brother go, one he had never known and
+felt so close to all the same. He watched it until it was under the bridge.
+
+Then the bells started, up in the city. It was seven. Everybody lifted their heads to the
+hill, and Tilly held her breath with her cheeks puffed out.
+
+Nothing happened.
+
+She let it out. A murmur went along the quay, and it was not a happy one.
+
+"It's never late." Sculley was standing up with the sack still in his arms. "Not once. Not
+in my *life.*"
+
+"It'll be the Governor," said Agna. "He's been so poorly."
+
+A minute went by, and then five. Somebody's baby started to cry. Then Tamsin's bead
+clicked.
+
+"Back in range, boss," said Teo, low. "Two minutes from the pad. Lots of people down
+there. *Lots.*"
+
+"Brother, you there?" said Kell. "I'm leaving my bead open. So you can hear it." There was
+a pause, with the wind roaring behind him. "Didn't want you finding out from Morcant."
+
+Tamsin looked at Nessa and Tey.
+
+"Showtime." He nodded to Sculley. "Let's get a move on."
+
+They walked. The crowd parted round them, all of it still looking up the hill, and Kell
+was in Tamsin's ear, and Nessa's, and Tey's. There were his boots on stone, and then the
+sound of a great many people going quiet at once.
+
+"I'm..." He coughed. "Lieutenant Kell. I'm not who you wanted. He's working."
+
+Nothing. Wind. Nessa shut her eyes.
+
+"It's been a bad few weeks. I know that. The bread's good tonight. My people carried the
+flour." There was a pause, and it was much too long. "I'm no good at this."
+
+Somebody in that square laughed, and it was not a mean laugh. They heard him breathe out.
+
+"There were four of us, when we started. In a cold room. One had a bad arm. That was me.
+And my brother stuck his fist out and said, *We are the light.*" He stopped. "Stupid thing
+to say. There were *four* of us." He stopped again. "It was true, though. So. Light your
+lamps."
+
+Up on the hill one gold light opened over the palace.
+
+Then the whole river went. It came down the bank toward them rail by rail, red and gold
+and green, until the water was full of it. Behind them Tilly was screaming with joy.
+
+Tamsin turned for one last look, down past the bridge, to where Korren had gone. The white
+ones were going in now, dozens and then hundreds, all following the same current. He could
+not tell any more which one was his. They had caught up with him.
+
+"...That was terrible, wasn't it," said Kell.
+
+"It's the *flour*," said Morcant, thickly, from the Row. "I've got flour in my eyes."
+
+---
+
+By twenty-five past seven they were in the black store with the door locked. It was one
+long, dark room, about twenty metres of bare floor with crates along the walls, and it
+smelled of tar and dog. A ladder went up to a loft, and coloured light came in through the
+loft's one window and moved on the ceiling. Tey set the groceries on a crate, and Sculley
+sat down next to them.
+
+Nessa put her boot on the iron ring of the trapdoor. The river was slapping at the low
+stairs underneath.
+
+"Four hours, boss. Where do you want us?"
+
+Tamsin looked round.
+
+"Where does he come in at?"
+
+Sculley pointed at Nessa's boot.
+
+She stepped back, hooked two fingers through the ring, and pulled. The trapdoor came up
+with a groan, and cold air came up with it. They all looked down.
+
+There was a steep set of plank steps, open at the back, about four metres to the bottom.
+The last few were green and wet. They ended on a landing hardly bigger than a cart, one
+hand above the water, with a post to tie up to. All round it were the legs of the pier,
+fat tarred trunks a couple of metres apart, going off into the dark.
+
+"He comes up from downstream, tight along the bank," said Sculley. "One lantern. He poles
+her in between the legs there, bow first, till she's snug up against the landing." He held
+his hands apart and pushed them together. "It's a squeeze. She's ten metres long. Can't
+turn her in there, so when he's done, they've got to push her out *backwards.*"
+
+"Slowly?" said Nessa.
+
+"Very." He rubbed his neck. "And I've got to be down there with a lit lantern. That's the
+sign. If he doesn't see me, he doesn't come in. He just goes on by."
+
+Tey was lying on his belly with his head through the hole.
+
+"It's sort of pretty."
+
+He was right, and Sculley did not look happy about it. Red and gold light was sliding in
+between the pier legs and moving on the water.
+
+"It's black as a boot under there, any other night. You can't see your own hand." Sculley
+swallowed. "I didn't think about the lamps."
+
+"I'll stand with Sculley," said Tamsin. "You both will be behind them. Silent, you hear?
+If you mess up, I'll have to get violent... more violent than usual."
+
+"There's a *more?*" said Tey.
+
+"There's always a more." Nessa crouched by the hole and looked for a long time, counting.
+Then she pointed at the crossbeams, up under the planks, where the legs disappeared into
+shadow. "Up there. One each side of his lane, near the back. He'll pole that boat in right
+underneath us, and nobody on a boat ever looks up. When she stops, we drop."
+
+She held out a hand to Tey without turning round, and he looked at it.
+
+"Those stay in their holsters. One shot from those things and the whole quay's down here."
+She took two plain throwing knives out of her sleeve and put them in his palm. "These are
+mine. Not the Sisters. You don't get the Sisters."
+
+Tey held them very carefully.
+
+"I won't mess up, boss."
+
+Sculley had put his hand up a little way, like a boy in a schoolroom.
+
+"My lord. It's only... I've done this six years, and I've always stood down there on my
+own. *Always.* He'll come around that corner with his lantern and see two of us." He
+licked his lips. "He's that jumpy as it is. First thing out of his mouth will be, *Who's
+that?*"
+
+He looked Tamsin up and down, the cap and the coat and the size of him.
+
+"So who are you?"
+
+"An old friend. Here for the Lamps." Tamsin let him think about it. "He'll think that
+means comfort, for when you tell him you're short."
+
+Sculley's mouth moved while he worked it through. Then he started to nod, slowly.
+
+"I'd *want* somebody, wouldn't I? If I was going to tell him that." He looked almost
+relieved. "I do want somebody. That's not even a lie."
+
+"Those are the best ones." Nessa stood up and dusted off her knees. "Right. Up. We're
+doing it."
+
+"Doing what?"
+
+She did not answer. She walked to the far end of the store and turned round, and when she
+came back she was somebody else. Her shoulders were up round her ears, and her hands would
+not keep still, and her eyes went everywhere except at him. She stopped two steps short
+and jerked her chin at Tamsin.
+
+"*Who's that?*"
+
+Sculley jumped about a foot.
+
+"Old friend! He's an old friend! He's here for the Lamps!"
+
+"You sound like I'm robbing you," said Nessa in her own voice. "Again."
+
+They did it again, and then again. The fourth time he put a hand on Tamsin's arm, tired
+and a bit ashamed, and said it as if he had said it a hundred times.
+
+"He's an old friend. Down for the Lamps. Leave him be."
+
+"Oh, that's *good*," said Tey from the floor.
+
+Nessa almost smiled. Then her shoulders went back up, and her eyes slid over to Tamsin.
+
+"Yeah? What's his name, then?"
+
+Sculley opened his mouth. Nothing came out. He turned his head, very slowly, and looked at
+Tamsin.
+
+"Tey," said Tamsin.
+
+It was quiet for a second.
+
+"Yes, boss?" said Tey from the floor.
+
+Nobody said anything. It took a moment to arrive.
+
+"...*Oh.* No. That's *mine.*" He sat up. "Boss, that's my *name!*"
+
+Nessa had turned her face to the wall. Her shoulders were shaking.
+
+"Tey," said Sculley, with great relief. "Old friend. Down for the Lamps." He tried it
+again, warmer, and patted Tamsin's arm. "This is Tey. Leave him be."
+
+"He's really *good* at it, too," said Tey.
+
+Nessa wiped her eyes with her thumb and got herself back under control.
+
+"Fine. But no names once we're down there. If somebody shouts *Tey* in the dark, I'm not
+having the wrong one duck." She rapped her knuckles on a crate, twice. "You hear that on
+the wood, it means we're up on the beams and we're set. After that, we're not there."
+
+Tey nodded. He held the two knives up to the coloured light and turned them over. Then, in
+the silence, his stomach made a noise like a door in an old house.
+
+Everybody looked at him.
+
+"It was a *small* fish."
+
+It had just gone half past seven. Outside somebody had found the fiddle player and made
+him come back.
+
+Sculley cleared his throat. He was looking at the sack on the crate next to him, with the
+leeks poking out of the top.
+
+"There's a stove in my hut. And a good pan." He glanced at Tamsin. "If your friend Tey
+wanted his supper."
+
+"We'll wait a while," said Tamsin. "After this."
+
+## Chapter 220: The Marsh Hen
+
+So they waited.
+
+Nessa and Tey went down the low stairs first. At about a quarter past eleven it came out
+of the dark over the water. *Tap, tap.*
+
+Tamsin went down after them with Sculley and stood on the landing beside him. Sculley's
+lantern was lit. The lamps on the river came in between the legs of the pier, red and gold
+and green, and slid about on the black water, and overhead there were feet, and a fiddle.
+
+Half past eleven came, and nobody was there. Then it was a quarter to. Sculley's lantern
+shook so badly that the light jumped on the water. The music stopped, and the feet over
+their heads started going home.
+
+"We're up by the barrow, boss," whispered Ollin in Tamsin's ear. "All five of us. We'll
+wait on you."
+
+It was past midnight when Sculley stopped breathing. There was a small yellow light coming
+up the bank.
+
+She was long and low and black, and she did not make a sound. Two men at the back were
+leaning on poles, one in an old flak vest and one with a spiked club hanging off his
+wrist. A third sat in the middle with a hunting rifle across his knees. The man in the bow
+was thin and bent and as brown as the river, with a grey braid down his back, a pistol in
+his belt, and a grenade next to it. His hands would not keep still.
+
+He saw two of them. One hand went up, and the poles bit, and the boat stopped with two
+metres of black water between her and the planks.
+
+"Who's that?"
+
+"He's an... he's old," said Sculley. "He's a friend. For the lamps."
+
+It was awful. Dray's hand came down on the pistol. He was missing his two front teeth, and
+it made him whistle.
+
+"Six years, Obed. You never had a *friend.*" His thumb found the hammer. The man with the
+rifle had stopped slouching.
+
+Behind them, up in the beams, nothing moved at all.
+
+Dray looked straight at Tamsin.
+
+"You. Friend. Let's hear you talk."
+
+"Pulling a gun on a man you've never met? Name's Tey. I just did what I was told. Or what
+*he* told." Tamsin nodded at Sculley. "Been a while since I was in Gallow."
+
+Sculley nodded along, too fast and too many times.
+
+Up in the dark one of the beams creaked. It was a very small sound, and it could have been
+the pier. The man in the flak vest shifted his grip on his pole and did not look up.
+
+Dray said nothing. His thumb was still on the hammer, rubbing back and forth, back and
+forth. He looked at Tamsin's cap. He looked at his boots, and his hands, and how he was
+standing. The water slapped between them.
+
+"Told you to do *what?*"
+
+"Told me to come with him to his... I don't know? *Meeting?* Sorry, man, I'm just an old
+friend. No need to be so untrusting."
+
+Tamsin put his hands up. Dray looked at them for a long time, with the breath whistling
+through the gap in his teeth.
+
+"Keep them there."
+
+The pistol came out of his belt.
+
+"Up by your ears. They come down, he shoots you." He jerked his head at the man in the
+middle of the boat, and the hunting rifle settled on Tamsin's chest. "Bring her in."
+
+The poles pushed. The black boat slid the last two metres and bumped against the planks,
+as snug as a drawer. Dray stepped off, and the landing dipped under him. He was close
+enough to smell, river mud and old smoke. The pistol was pointing at Tamsin's belly with
+the hammer back, and his finger was on the trigger.
+
+At the far end of the boat the other two leaned on their poles with both hands and waited.
+There was nothing over their heads but beams and shadow.
+
+"Five hundred, Obed. I'm counting it. *All* of it."
+
+Sculley held out the tin. It was rattling. Dray reached for it with his free hand, and his
+eyes went down to the lid. The gun did not.
+
+Tamsin held still, with his hands up by his ears.
+
+Dray got down on his knees on the planks and tipped the tin out. He counted with his lips
+moving, sliding the coins across the wood ten at a time. It took him four minutes, and the
+rifle did not move once. He got to the end. He looked inside the tin. Then he counted it
+all again.
+
+"Three hundred."
+
+"It's all there is," said Sculley. "It's mine, it's my own savings. The house never sent
+the..."
+
+"*Three hundred!*"
+
+He came up off his knees, and he had Sculley by the coat before the old man could step
+back. Coins went everywhere. One rolled off the edge and plopped into the river. Dray's
+face was an inch from Sculley's, and he shook him with every word.
+
+"Six *years!* Six years of your *stinking* stairs, and I'm a dead man if I'm on this river
+by morning, and you give me *three?!*"
+
+The lantern was swinging, and everybody's shadow swung with it. Dray was side-on to
+Tamsin, one step away, with his left hand in Sculley's collar. The pistol was hanging down
+in his right, pointed at the planks, with the hammer still back. He had forgotten that
+Tamsin was there. The man with the rifle had not. The two on the poles were leaning out to
+watch the shouting.
+
+Right above them something blotted out the light, very slowly, between two beams.
+
+Tamsin moved.
+
+His left arm went across Dray and pinned his grip to Sculley's coat. The kukri came out
+from under his own. Dray's eyes started to turn toward him, and then his hand was on the
+planks with the pistol still in it.
+
+The pistol went off. Half a second later so did the rifle, and the bullet passed Tamsin's
+ear and chewed a piece out of the pier. Then there was a small, flat *tick* from up in the
+beams, and the rifleman looked down at a dart in his neck, and folded over his gun as if
+he had fallen asleep.
+
+"One," said Nessa from the dark.
+
+Tey landed on the back of the boat with both boots, and the whole thing rocked. He cracked
+the man with the club across the skull with the butt of a knife. The man staggered, and
+shook his head, and turned round.
+
+"He's got a *really* hard head, boss!"
+
+The one in the flak vest was staring at Tey with his mouth open. He let go of his pole and
+reached for the pry-bar in his belt.
+
+Sculley had sat down hard on the landing, holding his shin. There was blood coming through
+his fingers.
+
+"He shot me. Obed, he *shot* you."
+
+Overhead all the feet had stopped.
+
+"Boss?" said Ollin, high and fast. "Boss, was that *you?* Everybody's looking at the
+pier!"
+
+Dray was staring at the end of his arm. He had not made a sound yet. Tamsin felt the chest
+fill up under his arm, and he clamped his palm over the man's mouth and drove him flat.
+The planks jumped. The scream went into his hand and stayed there, hot and wet.
+
+"That's what happens when you point a pistol at me. You lose the pistol *and* the hand."
+
+Dray's eyes were huge. He nodded against Tamsin's palm, over and over.
+
+On the boat the man in the flak vest got his fingers round the pry-bar. *Tick.* He sat
+down, and then he lay down.
+
+"Two," said Nessa.
+
+Tey cracked the last one across the skull again. The man swung his club, and Tey knocked
+it wide with the knife. Then the man looked round. He looked at his two friends, and at
+Dray, and at what was lying on the planks next to Dray, and the club dropped into the
+bottom of the boat.
+
+"I just push the pole! He pays me to push the *pole!*"
+
+"Finally," said Tey, breathing hard. "My hand hurts."
+
+"Nothing to see!" That was Dace, in their ears, and he was saying it to somebody else.
+"It's a drunk with a duck gun! Go home!" Then, quieter: "They're buying it, boss. Me,
+Morcant and V have got the stairs. Ollin's sitting on the barrow."
+
+Nessa dropped off the beam and landed beside Tamsin without a sound. She looked at Dray's
+wrist, and then at the dark puddle running between the planks.
+
+"Boss. Tie that off *now*, or he's not telling you anything."
+
+"Is it..." said Sculley, still sitting there with both hands round his shin. "Is it done?"
+
+---
+
+Tamsin shrugged off the dockhand's coat. Nessa's hand slid in over Dray's mouth the second
+that his left it.
+
+The kukri took a sleeve off at the shoulder. He looped it above Dray's elbow and knotted
+it, pushed the grip of the kukri through the knot, and twisted. Dray's heels drummed on
+the planks. He twisted again, and the dripping under the landing slowed down, and then it
+stopped. He tied it there and pulled the kukri free.
+
+"That'll hold," said Nessa, not looking up. "He needs Sallow tonight, though."
+
+Her other hand went to Dray's belt and came back with the old army grenade.
+
+"And I'll have *that.*"
+
+She hacked off the other sleeve and tossed it to Sculley, who wrapped his shin with
+shaking hands and hissed when he pulled it tight. Out on the boat Tey had the club man's
+wrists behind his back and was tying them with the boat's own mooring line.
+
+"Is this too tight?"
+
+"...A bit?" said the club man.
+
+"Good."
+
+Dray had stopped kicking. He was grey, and his forehead shone with sweat. Nessa lifted her
+hand an inch off his mouth and waited. He did not scream. He looked at the mesh that had
+been under the coat, and at the silenced pistol under Tamsin's arm. Then he looked at his
+two men asleep in the boat.
+
+"You're them." It came out as a croak. "You're the ones that emptied Halloran's."
+
+"I'm the man you don't cross. Watch who you put a gun to. It might be your last. In your
+case, it is."
+
+"He'd need a hand first, boss," said Tey from the boat.
+
+The club man made a small sick noise.
+
+Dray did not look at Tey. His mouth had gone slack. He had stopped breathing, and he was
+waiting for it.
+
+It did not come, and he started breathing again, quick and shallow. His eyes went down to
+his arm, to the sleeve and the knot in it, and stayed on that knot for a long time. When
+he looked back up he was still terrified, but he had started thinking.
+
+"Then why'd you tie it?"
+
+"Like she said. Dead men don't talk. And the Inquisition needs talkers."
+
+The club man made a noise as if he had been punched. Then he started praying, fast and
+under his breath, with the words in the wrong order.
+
+Dray just stared. What little colour he had left went out of his face.
+
+"Inquisition. Oh, Throne. Oh, *Throne.* I thought you were... I thought it was *her*
+people, come to tidy up."
+
+He tried to push himself up on an elbow, and it was the wrong arm. He made a thin sound
+through his teeth and lay back down.
+
+"Jars. It was jars. Six years, for the widow's house. The *Tender* would come in at night,
+and they'd put them down onto my boat, and I'd run them to the grain stairs. That's it. I
+never opened one. Not *one.* I didn't ask, and they liked that I didn't ask."
+
+"Six years," said Sculley quietly, to his own shin.
+
+Dray's eyes went to the knot, and to Nessa, and back to Tamsin. He licked his lips.
+
+"If I talk. All of it. What happens to me?"
+
+"I don't think you know anything I don't already know. So for now, you're less important.
+Unless you *make* yourself important."
+
+Dray opened his mouth, and shut it. He looked like a man going through his pockets in his
+head. And then he actually did it. His left hand started plucking at the front of his
+shirt.
+
+"I've got money. I've got four hundred. It's in a belt, it's right here, you can just
+*take* it. Four hundred Thrones. That's a year, that's more than a year for some of them
+up there."
+
+"Did he just try to bribe the *Inquisition?*" said Tey.
+
+The club man prayed louder.
+
+Sculley had lifted his head. He looked at Dray's shirt, and then at the three hundred
+Thrones of his own that were lying all over the planks.
+
+"You had four hundred. You had four hundred *on* you, and you were shaking me for two?"
+
+Dray did not even look at him. He was watching Tamsin, and his fingers were still pulling
+at the cloth.
+
+"Take it. *Please.* Just tell me that's enough."
+
+"Don't worry, I was going to take it already. So I guess thanks for letting me know it was
+there. But no, that won't do you any good. Anything else you can pull out of your ass, or
+can I shut you up now?"
+
+Nessa's hand came back down toward his mouth, slowly, and stopped an inch away.
+
+Dray's fingers went still on his shirt. Whatever he had been counting on, that had been
+it. His eyes ran over Tamsin's face, looking for the part of it that had a price, and did
+not find one. His chin started to shake.
+
+"It wasn't only jars."
+
+He said it so quietly that the water nearly covered it.
+
+"There were people. Off the *Tender*, same nights. They'd hand them down to me and I'd run
+them up to the Silo. Ten Thrones a head."
+
+Nobody said anything.
+
+"I didn't ask what for. I didn't *ask.* They were quiet, mostly. They'd been told to be
+quiet. Some of them..." His good hand came up off his chest, palm down, and stopped at
+about the height of Tamsin's belt. "Some of them weren't big."
+
+The praying in the boat had stopped.
+
+Tey was not smiling any more. Nessa had not moved. Her hand was still there, an inch over
+Dray's mouth, and she was looking at Tamsin.
+
+"So you come to ransack a man for some Thrones," said Tamsin. "You've been in business six
+years, and you're telling me you can't cover it one time? Or help the guy out *one* time?"
+
+He took Dray by the jaw and turned his face to what was lying on the planks.
+
+"*Look.* Look over there. That's your confidence, gone. All from one person. You mess with
+the wrong one and you're done for. Be glad I wanted you alive. If it was someone else,
+you'd be dead. Now, silence. I'll see what to do with you later."
+
+Dray looked. His throat worked, but he did not make a sound. Nessa's binders came out.
+There was only one wrist left to put them on, so Tamsin locked the other end to the back
+of the man's own belt, and hauled him up. He stayed up because Tamsin was holding him.
+
+"Let's go. To the ship." Tamsin looked at Sculley. "You too. Don't forget, you're not all
+good either. I won't cuff you, since you've seen I mean business. Now let's go."
+
+Sculley went white. He nodded anyway. Then he got down on his good knee and started
+picking his coins up off the planks, one by one.
+
+"Not up the stairs," said Nessa. "Not past all those people with *him* like that. We've
+got a boat, and two of them are already asleep in it. We drift down till it's dark, and
+Mira gets us off the bank."
+
+Tey patted the club man on the shoulder.
+
+"Good news. You still get to push the pole."
+
+Nessa had reached into Dray's shirt while Tamsin was holding him, and she came out with a
+cloth belt, heavy, that clinked. She did not put it away. She stepped in close, and
+dropped her voice so that only Tamsin could hear it.
+
+"Boss. In the hut, you told the old man he keeps his money *and* whatever Dray had for
+him." She turned the belt over in her hand. "This is what Dray had. So whose is it?"
+
+"We'll deal with that later. For now, let's just go before anyone comes."
+
+Nessa looked at the belt, and then at Sculley, and put it inside her coat.
+
+"Later, then."
+
+---
+
+It took five minutes. Pockets got turned out. On a cord round his neck Dray had a token
+for the *Hesk Tender*, the same as Corlis had carried, and there was a piece of smoked eel
+in waxed cloth in his coat. The rifleman had nineteen Thrones and a strip of the river
+drawn in pencil, with three stops for the night marked on it going down, and at the last
+of them, *other half here*. The man in the flak vest had a flask of plum brandy, half
+full. The club man had a cork with a bent fishhook in it. Nessa put the hand over the
+side. A bucket of river went over the planks, and another, and Tey ran back up the steps
+because he had forgotten the groceries.
+
+Then the *Marsh Hen* slid out backwards from under the pier with her lantern out. Tey had
+one pole and the club man had the other. The club man was very good at it.
+
+Behind them the last of the lamps went out.
+
+They let the river take her. Nessa went through the boat as they drifted, and turned up a
+tin of stub rounds and a long black oilskin coat, which was the best thing aboard her, and
+had both its sleeves. The two sleepers woke up on the way, tied together. One of them
+asked if they had got paid.
+
+Ollin's five were waiting on a dark bank past the last of the net sheds. They had walked
+down the towpath with everything they had been sent for. The barrow man had been paid, and
+so had the woman with no eyebrows, and there was a sack of onions, and potatoes and
+cabbages and hams, for five nights in the warp. Dace had the grinding wheel hugged to his
+chest. Morcant had offered to carry it twice, and Dace had said no twice.
+
+Mira put the Valk down on the mud. They left the *Marsh Hen* tied up on the bank behind
+them. At about one in the morning Mira came down again, on the palace pad, and Kell
+dropped into the seat across from Tamsin, still in full armour. He looked along the row:
+Dray's arm, Sculley's leg, three tied-up boatmen, a sack of onions.
+
+"So it went quiet, then."
+
+It was almost two when the ramp came down at Fourteen. Sallow was already at the bottom of
+it with her bag open. She took one look at the knot on Dray's arm.
+
+"Who tied this?" She turned the arm to the light. "...It's good. He's mine first."
+
 # Appendix: Session notes
 
 ### Session 8 (Season Two, mission 1: Ustrennos)
