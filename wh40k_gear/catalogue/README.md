@@ -603,6 +603,27 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Nemesii blade](assassinorum.md#adamus-temple-nemesii-blade) (legendary)
 - [Venenum toxin kit](assassinorum.md#venenum-temple-toxin-injectors-and-poison-globes) (legendary)
 
+## [Exotics: rare, alien and very old things](exotics.md)
+
+- [Eldar shuriken pistol](exotics.md#eldar-shuriken-pistol) (epic, 40 TV; one magazine)
+- [Eldar shuriken catapult](exotics.md#eldar-shuriken-catapult) (epic, 35 TV; no ammo)
+- [Dark Eldar splinter pistol](exotics.md#dark-eldar-splinter-pistol) (epic, 35 TV; one magazine)
+- [Necron gauss flayer fragment](exotics.md#necron-gauss-flayer-fragment) (epic, 50 TV; dead)
+- [Archeotech laspistol](exotics.md#archeotech-laspistol) (epic, 60 TV; Dark Age, unknown maker)
+- [Archeotech lasgun 'sunfire'](exotics.md#archeotech-lasgun-sunfire) (rare, 30 TV; worn, works)
+- [Digital weapon ring](exotics.md#digital-weapon-ring) (epic, 60 TV; Jokaero)
+- [Arc rifle](exotics.md#arc-rifle) (epic, 25 TV; Skitarii)
+- [Radium carbine](exotics.md#radium-carbine) (epic, 20 TV; Skitarii, toxic)
+- [Volkite serpenta](exotics.md#volkite-serpenta) (epic, 70 TV; Dark Age)
+- [Grav-pistol](exotics.md#grav-pistol) (epic, 55 TV; no charge)
+- [Genestealer cult mining laser](exotics.md#genestealer-cult-mining-laser) (epic, 15 TV; heavy)
+- [Hrud fusil](exotics.md#hrud-fusil) (epic, 50 TV; temporal, unstable)
+- [Squat plasma axe](exotics.md#squat-plasma-axe) (epic, 45 TV; an heirloom)
+- [Rosarius](exotics.md#rosarius) (rare, 30 TV; Ecclesiarchy)
+- [Mind-impulse link](exotics.md#mind-impulse-link) (rare, 22 TV; Mechanicus)
+- [Inquisitorial hexagrammic ward](exotics.md#inquisitorial-hexagrammic-ward) (epic, 25 TV)
+- [Xenos crystal shard](exotics.md#xenos-crystal-shard) (epic, 40 TV; Eldar, warm)
+
 ## [Heavy and vehicle weapons](heavy.md)
 
 - [Heavy bolter, Guard pattern](heavy.md#heavy-bolter-guard-pattern) (crew-served; strings of 6; heavy bolts +1 step)
