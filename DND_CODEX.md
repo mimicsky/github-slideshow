@@ -49,6 +49,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | Part 8: Power rating | The player asks for ratings, or the Full kit changes |
 | Part 8: Nemeses | A fight ends (log witnesses); a mission starts |
 | Part 8: Crew posts | A crew post matters (cook, smith, surgeon, quartermaster) |
+| Part 8, Enemy numbers and tactics, 6: the mission meter | A mission starts; a main objective moves; a new lead turns up; the day ends |
 | Part 8: The mission terminal | Briefing a new mission |
 | Part 8, Gear rules: Carry (sizes, base carry, carry gear, the d20 carry table, ammo, the random item, fitting); Icon weapons; Finish | Rolling anyone new; what someone can carry or pick up; an Icon or a finish comes up |
 | Part 8: Gear rules, the other headings (hot-shot, drop-prone, going Down drops weapons, plasma heat, ammo crates, shields, airborne, gear abilities, power cells, gun condition and jams, refractor and conversion fields, iron halo, doses) | Any of those comes up in play |
@@ -1600,6 +1601,13 @@ Who counts as **poor, middle or rich**: poor = cultists, raiders, poor militia, 
 **4. Every big fight has a complication:** at least one of reinforcements (a d6 each beat), a second force arriving, a flank, or a fallback plan already in place.
 
 **5. Mission twists are budgeted and set at the start (set by the player, Ash on Ostrava day 49: missions kept growing a new twist every scene).** When a mission starts, the DM sizes it and **writes its twists and add-ons down then, hidden, in the DM notes**: **short 0-2, mid 3-5, big 6-8** (an arc that spans several missions, like a whole world's plot, is sized the same way as one big mission). A twist is anything that changes or widens the job: a new player in the plot, a reveal that turns it, a second place or target, an ambush already set, a reinforcement or deadline that wasn't on the board. **Once the list is written, nothing new gets added.** The written twists come out in play when the story reaches them; the reinforcement d6s, a fight's complication and the enemy's own reactions are not twists. If the player skips the thing a twist hangs on, it may never come out at all.
+
+**6. The mission meter (the player's design, Ash on Ostrava day 56): presence and mission in one.** Missions kept dragging because nothing marked the end. Now each one has a single meter, 0 to 100%: how much of the job is done, which is also how much of the enemy's hold on the place is gone.
+- **Main objectives** are set when the mission starts, along with the twist list and by the same size: **short 1-2, mid 3-4, big 5-6** (the DM's numbers). They come from the orders and the briefing. Each gets a share of the 100 and a **'done when' line: how far is far enough** (the player: 'I only have to do it to a certain extent'). The player sees them, on the campaign sheet.
+- **The meter fills as they get done,** in parts where a part makes sense. The DM shows it when a main objective moves and at the day's end.
+- **Side objectives** are anything else worth doing there. Optional, listed apart, never on the meter.
+- **Nothing new becomes a main objective.** A new lead is a side objective, unless the written twist list (5) already holds it; then the shares are set again and the player is told. The meter never hints at how many twists are left.
+- **At 100% the mission is over:** the DM says so, and they can leave whenever they like. Sides left undone stay undone.
 
 ### Loot
 
