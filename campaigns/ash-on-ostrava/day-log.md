@@ -21,3 +21,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 56
 
 - ~0155 Fourteen, the Valk's ramp: Sallow takes Dray first; Joren asks where the five go (two cells, somebody in both).
+- ~0156 Sculley to Sallow, then Cell 1 with the flak-vest man and the club man; Dray to Sallow, then Cell 2. The rifleman still to be placed.
