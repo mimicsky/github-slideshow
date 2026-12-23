@@ -150,6 +150,22 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved: every pull is a burst, one roll; a hit lands two damage rolls, a solid hit three.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3.
 
+### Lasgun, 'Kasr Plotter' marksman pattern
+
+**Lasgun, 'Kasr Plotter' marksman pattern** (uncommon, 4 TV; after the Conspirator in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A light, handsome marksman lasgun: Handling +2, and +1 on aimed shots past ~30 m.** Strings of 3. A regular las pack.
+
+### Las-SMG, 'Kasr Current' pattern
+
+**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table: no penalty out to ~60 m,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack.
+
+### Las-LMG, 'Kasr Crescendo' pattern
+
+**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12, as long as he keeps firing every beat.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.**
+
+### Hellgun, 'Hell Warbrand' beam pattern
+
+**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: the first beat he fires, strings of 2. Keep the trigger down and the next beats are strings of 6.** Stop for a beat and it goes back to sleep. Hot-shot packs.
+
 ### Lasgun, 'Kasr Sentinel' pattern
 
 **Lasgun, 'Kasr Sentinel' pattern** (uncommon, 3 TV; based on the G36; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in scope:** +1 on aimed shots (it fills the optic slot). **Its flaw, as the real one's: after 12 shots in a fight it runs hot: -1 on aimed shots until it vents a beat.** A regular las pack.

@@ -520,6 +520,142 @@
    [
     "Lasgun, Agripinaa",
     "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Siege Murmur' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' caseless pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Spike autogun, 'Solid Barb' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
    ]
   ],
   "melee": [
@@ -1278,6 +1414,34 @@
    [
     "Burst pistol, 'Ironside Trice' pattern",
     "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Nettle' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Leech' burst pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Breaching pistol, 'Magnum Wedge' heavy stub pattern",
+    "R"
    ]
   ]
  },
@@ -1817,6 +1981,138 @@
    ],
    [
     "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' caseless pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Spike autogun, 'Solid Barb' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
     "U"
    ]
   ],
@@ -2599,6 +2895,26 @@
    [
     "Burst pistol, 'Ironside Trice' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Breaching pistol, 'Magnum Wedge' heavy stub pattern",
+    "R"
    ]
   ]
  },
@@ -3142,6 +3458,138 @@
    ],
    [
     "Boarding SMG, Navy 'Gyre' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' caseless pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Spike autogun, 'Solid Barb' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
     "U"
    ]
   ],
@@ -3849,6 +4297,26 @@
    [
     "Burst pistol, 'Ironside Trice' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Breaching pistol, 'Magnum Wedge' heavy stub pattern",
+    "R"
    ]
   ]
  },
@@ -4397,6 +4865,150 @@
    [
     "Lucius-pattern 'Ironclad' shotgun",
     "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Siege Murmur' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Anti-materiel rifle, 'Siege Judgement' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Warbrand' beam pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' caseless pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Spike autogun, 'Solid Barb' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
    ]
   ],
   "melee": [
@@ -5140,6 +5752,46 @@
    [
     "Burst pistol, 'Ironside Trice' pattern",
     "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Nettle' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Leech' burst pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "U"
+   ],
+   [
+    "Bolt pistol, 'Throne Herald' micro-rocket pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Legend' pattern",
+    "R"
+   ],
+   [
+    "Breaching pistol, 'Magnum Wedge' heavy stub pattern",
+    "R"
    ]
   ]
  },
@@ -5292,6 +5944,10 @@
    [
     "Hunting rifle, 'Siege Elephant' double pattern",
     "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
    ]
   ],
   "melee": [
@@ -6093,6 +6749,142 @@
    [
     "Lucius-pattern 'Ironclad' shotgun",
     "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Anti-materiel rifle, 'Siege Judgement' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Warbrand' beam pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' caseless pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Spike autogun, 'Solid Barb' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
    ]
   ],
   "melee": [
@@ -6766,6 +7558,34 @@
    [
     "Burst pistol, 'Ironside Trice' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "U"
+   ],
+   [
+    "Bolt pistol, 'Throne Herald' micro-rocket pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Legend' pattern",
+    "R"
+   ],
+   [
+    "Breaching pistol, 'Magnum Wedge' heavy stub pattern",
+    "R"
    ]
   ]
  },

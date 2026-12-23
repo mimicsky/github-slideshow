@@ -22,6 +22,19 @@ GUNS = {
     "Ion rifle": (8, "2d6 + 5", 3, "overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10"),
     "Longshot pulse rifle": (8, "3d6 + 4", 1, "two bands nearer; picks its man out of a crowd"),
     "Neutron blaster": (9, "2d6 + 5", 2, "past ~60 m: -4"),
+    # the player's Star Wars list, as T'au pulse guns (Ash on Ostrava day 56; tau.md, The newer pulse guns)
+    "Scout's pulse pistol": (6, "2d6 + 3", 2, "one-handed; +2 to hide"),
+    "Boarding pulse pistol": (6, "2d6 + 3", 3, "one-handed; past ~30 m: -4; won't hole a hull"),
+    "Duellist's pulse pistol": (8, "3d6 + 4", 1, "one-handed; a natural 1 and it's dead for a beat"),
+    "Heavy pulse pistol": (9, "3d6 + 4", 1, "one-handed at STR 25; past ~30 m: -4"),
+    "Rapid pulse carbine": (5, "2d6 + 3", 5, "past ~30 m: -4"),
+    "Folding pulse carbine": (6, "2d6 + 5", 3, "folds: one-handed at -1; past ~60 m: -4"),
+    "Hunter's pulse carbine": (7, "2d6 + 5", 3, "+1 on the first shot; past ~60 m: -4"),
+    "Long pulse rifle": (7, "2d6 + 5", 2, "two bands nearer if he's braced or hasn't moved"),
+    "Assault pulse carbine": (7, "2d6 + 5", 3, "past ~60 m: -2"),
+    "Marksman's pulse rifle": (8, "2d6 + 5", 2, "one band nearer; +1 aimed"),
+    "Heavy pulse repeater": (7, "2d6 + 5", 5, "braced or -2; -2 on the shots of whoever it's firing at"),
+    "Honour rifle": (7, "2d6 + 5", 3, "white and gold; one band nearer"),
     "Burst cannon": (6, "2d6 + 5", 5, "-2 on the shots of whoever it's firing at"),
     "T'au plasma rifle": (11, "3d6 + 4", 2, "never overheats"),
     "Fusion blaster": (14, "4d6 + 8", 1, "nothing past ~40 m"),
@@ -45,14 +58,15 @@ GUNS = {
 }
 # name: (rarity, places a team, bodies a place, HP, AL, STR range, DEX range, [(gun, rarity)], leader, note)
 TEAMS = {
-    "Strike Team": ("C", 1, 50, 4, (10, 20), (25, 35), [("Pulse rifle", "C"), ("Pulse carbine", "U")], "Shas'ui, with a markerlight and a pulse pistol", "the firing line"),
-    "Breacher Team": ("U", 1, 50, 4, (15, 25), (25, 35), [("Pulse blaster", "C")], "Shas'ui, with a markerlight and a pulse pistol", "the only T'au who come to you"),
-    "Pathfinder Team": ("U", 1, 50, 3, (10, 20), (30, 40), [("Pulse carbine", "C")], "Shas'ui", "scouts: every one has a markerlight and a pulse pistol"),
+    "Strike Team": ("C", 1, 50, 4, (10, 20), (25, 35), [("Pulse rifle", "C"), ("Pulse carbine", "U"), ("Long pulse rifle", "U"), ("Marksman's pulse rifle", "U"), ("Assault pulse carbine", "U"), ("Folding pulse carbine", "U")], "Shas'ui, with a markerlight and a pulse pistol", "the firing line"),
+    "Breacher Team": ("U", 1, 50, 4, (15, 25), (25, 35), [("Pulse blaster", "C"), ("Rapid pulse carbine", "U"), ("Boarding pulse pistol", "U")], "Shas'ui, with a markerlight and a pulse pistol", "the only T'au who come to you"),
+    "Pathfinder Team": ("U", 1, 50, 3, (10, 20), (30, 40), [("Pulse carbine", "C"), ("Hunter's pulse carbine", "U")], "Shas'ui", "scouts: every one has a markerlight and a scout's pulse pistol"),
     "Kroot Carnivores": ("C", 1, 50, 0, (35, 45), (35, 45), [("Kroot rifle", "C"), ("Kroot carbine", "U")], "Long-quill", "through the cover, then blades"),
     "Kroot Farstalkers": ("U", 1, 50, 2, (35, 45), (40, 50), [("Farstalker firearm", "C")], "Kill-broker", "start hidden; two hounds with them"),
-    "Gue'vesa": ("U", 1, 50, 2, (20, 35), (20, 35), [("Lasgun", "C"), ("Pulse carbine", "U")], "Gue'vesa'ui", "humans who joined; talk like it"),
+    "Gue'vesa": ("U", 1, 50, 2, (20, 35), (20, 35), [("Lasgun", "C"), ("Pulse carbine", "U"), ("Folding pulse carbine", "U")], "Gue'vesa'ui", "humans who joined; talk like it"),
     "Vespid Stingwings": ("R", 1, 50, 4, (30, 40), (40, 50), [("Neutron blaster", "C")], "Strain leader", "fly, ~40 m a beat"),
 }
+PISTOLS = [("Pulse pistol", "C"), ("Duellist's pulse pistol", "U"), ("Heavy pulse pistol", "U")]  # a leader's sidearm (day 56)
 FIRE = ("Strike Team", "Breacher Team", "Pathfinder Team")
 KROOT = ("Kroot Carnivores", "Kroot Farstalkers")
 # name: (rarity, bodies, HP, AL, STR range, DEX range, [(weapons, rarity)], note)
@@ -130,10 +144,15 @@ def team(name, places):
             gun, al, worn, leader, note = "Pulse rifle", 4, "combat armour cut for a human", "Gue'vesa'vre, with a markerlight", "PROVEN: humans in Fire Warrior kit, with something to show"
     if name == "Pathfinder Team" and n >= 3:
         special = [random.choice(("Rail rifle", "Ion rifle"))]
+    elif name == "Strike Team" and n >= 4:
+        special = ["Heavy pulse repeater"] if random.randint(1, 6) >= 5 else []
     elif name == "Kroot Carnivores" and n >= 5:
         special = ["Tanglebomb launcher"] if random.randint(1, 6) >= 4 else []
     elif name == "Kroot Farstalkers" and n >= 3:
         special = [random.choice(("Dvorgite skinner", "Londaxi tribalest")), "Kroot hunting rifle"] + (["Kroot scattergun"] if n >= 4 and random.randint(1, 6) >= 5 else [])
+    if "a pulse pistol" in leader:
+        side = pick(PISTOLS, lambda r: r[1])[0]
+        leader = leader.replace("a pulse pistol", f"a {side[0].lower() + side[1:]} (AP {GUNS[side][0]}, {GUNS[side][1]}, {GUNS[side][2]} shot{'s' if GUNS[side][2] > 1 else ''}; {GUNS[side][3]})")
     drones = []
     if name in FIRE and places >= 3:
         drones = [one(pick(list(DRONES), lambda k: DRONES[k][0]))]
@@ -162,6 +181,8 @@ def cadre(count, mode=""):
             support = one(pick(opts, lambda k: table[k][0]))
         t = team(name, size)
         t["support"], t["d20"] = support, roll
+        if support and support["name"] == "Ethereal" and size >= 2:
+            t["special"] = ["Honour rifle", "Honour rifle"]  # two of the team are his guard
         if support and support["name"] == "Firesight Marksman":
             t["drones"].append(dict(one("Sniper drone"), n=3))
         out.append(t)

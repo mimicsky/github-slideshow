@@ -61,6 +61,18 @@ ship's door (the Valkyrie's would take one). **Strings of 10, recoil 0, suppress
 belts). **It runs hot, counted by shots: every 30 shots the barrel must be swapped** (the player: a real swap, not a
 vent): **with the spare barrel it carries, a beat; with no spare, it has to cool for 2 beats.**
 
+## Missile launcher, 'Siege Dirge' pattern
+
+**Missile launcher, 'Siege Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **He fires it at the sky: the shell opens over them and comes down in pieces. Cover with no roof is no cover.** ~5 m, a frag's punch, + 10 at the middle. No good under a ceiling. One shot, a beat to reload; 4 shells.
+
+## Heavy belt stubber, 'Siege Firefly' pattern
+
+**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every round's a little bomb: each hit also catches anyone within ~2 m for half.** Slow: strings of 2, recoil 2. .50 explosive rounds, a 24-round belt. STR 40 on the move.
+
+## Heavy belt stubber, 'Siege Thunderhead' pattern
+
+**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12, as long as he keeps firing every beat.** When it puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3. A 60-round belt; braced, or STR 45.
+
 ## Heavy belt stubber belts, special
 
 (player design, Ash on Ostrava day 35; any heavy belt stubber; Morcant's twin feed lets him carry one

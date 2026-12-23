@@ -5915,6 +5915,363 @@
   "sellers": "MBF"
  },
  {
+  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical: a hit costs 5 more HP next beat)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Courier' pattern (short move 8 m, sprint 30 m; strings of 3)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Leech' burst pattern (heretical: a Down gives him 5 HP; bursts of 3)",
+  "tv": 15,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Slug shotgun, 'Breach Governess' lever pattern (slugs only; good to ~60 m; headshot +3, not +5)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Moonhare' pattern (two body hits, then a free headshot)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Ratcatcher' gang pattern (+1 for each friend nearby with one, up to +3)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Four-barrel autogun, 'Solid Kennel' pattern (four barrels: damage twice inside ~10 m; strings of 2)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Primer' pattern (recoil 2; strings of 6)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Gambler' bayonet pattern (bayonet fitted; a hit makes the next thrust +3)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Plotter' marksman pattern (Handling +2; +1 aimed past ~30 m; strings of 3)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (standing still, a solid hit does + 5; strings of 2)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grenade launcher, 'Brood' crawler pattern (brass spiders chase the target: dive 18; ~40 m)",
+  "tv": 18,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sniper rifle, 'Siege Murmur' pattern (heretical .50: three headshots refill it; it whispers)",
+  "tv": 35,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Missile launcher, 'Siege Dirge' pattern (bursts overhead: open-topped cover does not count)",
+  "tv": 30,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Firefly' pattern (explosive .50: hits splash ~2 m; strings of 2)",
+  "tv": 22,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grenade launcher, 'Voltaic Snare' pattern (two stakes make a shock fence for 4 beats)",
+  "tv": 20,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (strings of 6, 9, 12 while he keeps firing; a Down arcs to another)",
+  "tv": 28,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Bolt pistol, 'Throne Herald' micro-rocket pattern (micro-rockets: hits splash ~2 m; strings of 2)",
+  "tv": 20,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Rapier' burst pattern (after a Down, the next string is 2 longer)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Rosary' pattern (+2 quick-draw; first shot after running at no penalty)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Gilder' pattern (a solid hit snags: -1 and no sprint next beat)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Shrike' pattern (strings of 10, first 5 no recoil; 20 rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Beacon' pattern (recoil 1; strings of 5)",
+  "tv": 4.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Flatiron' pattern (full-auto heavy auto: strings of 5, recoil 3)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Starter' pattern (two at once: no off-hand penalty; 10 rounds)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Hound' pattern (hip: 3 abreast; aimed: + 5 into one)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (+ 10 damage; a headshot puts a person Down; one shot every other beat)",
+  "tv": 45,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Kettle' pattern (+1 a beat on the same target, up to +3; strings of 7)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Hemstitch' pattern (burst of 3 at recoil 1, or one shot at +2)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Twin-barrel SMG, 'Ironside Seesaw' pattern (a jam only stops one barrel; strings of 8)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Magpie' pattern (takes stub or heavy stub magazines; strings of 8)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shotgun pistol, 'Breach Triplet' pattern (a shotgun in a holster; strings of 3; -2 past ~10 m)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-SMG, 'Kasr Current' pattern (no penalty to ~60 m; strings of 6)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Rattlesnake' pattern (fits a holster; strings of 7)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-LMG, 'Kasr Crescendo' pattern (strings of 4, 8, 12 while he keeps firing)",
+  "tv": 13,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; +1 aimed past ~60 m)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Burst PDW, 'Ironside Lynx' SMG pattern (a 5-round burst on one roll; damage two or three times)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 0; strings of 3; 8-shell drum)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hellgun, 'Hell Warbrand' beam pattern (strings of 2, then 6 while he keeps firing)",
+  "tv": 10,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, Handling 0; strings of 8)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Flank' caseless pattern (60 rounds, leaves no brass; strings of 9)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (each shot on the same person +1 more; strings of 3)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern (not heard past ~10 m; +1 aimed; 12 rounds)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Shotgun pistol, 'Breach Bruiser' drum pattern (one-handed; a free blade swing after shooting)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Spike autogun, 'Solid Barb' pattern (a solid hit burns for 3 more next beat; blades fitted)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Adjutant' officer's pattern (2x sight: +1 aimed past ~15 m; chrome)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Legend' pattern (good to ~60 m; headshot +3, not +5; 12 rounds)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Triad' burst pattern (two hits make the third a headshot; strings of 3)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Mirage' pattern (sprinting, he blurs: +3 to hit him; strings of 7)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Breaching pistol, 'Magnum Wedge' heavy stub pattern (breaks cover and locks; strings of 2)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Pump shotgun, 'Breach Thunderclap' double pattern (two shells a pull: + 5 damage; strings of 2)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
   "name": "Autogun, 'Solid Serf' pattern (AKM; Dirty jams only on a 1; strings of 5)",
   "tv": 1.5,
   "cat": "stub",

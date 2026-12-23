@@ -15,6 +15,14 @@ carapace, power armour on a solid hit. Setting it takes a beat (a natural 1 whil
 setting it sets it off). The beam can be spotted (Perception; easier in smoke or
 dust).
 
+## Grenade launcher, 'Brood' crawler pattern
+
+**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It fires brass spiders that run after him: the dive is 18, not 15, and cover doesn't help.** ~2 m blast each, a frag's punch, no more than ~40 m. One shot a beat; 5 in the drum, 1 TV each. The Mechanicus calls them heresy.
+
+## Grenade launcher, 'Voltaic Snare' pattern
+
+**Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It fires sticky shock-stakes. Two within ~5 m of each other join up: the arc between them is a fence, and anyone who crosses it takes 2d6 + 3 and loses his short move.** The stakes last 4 beats. One shot a beat; 6 stakes. Mechanicus.
+
 ## Traps (day 56)
 
 (The player's ideas, Ash on Ostrava day 56: approved, 'make most of them rare'; numbers the DM's.) **The same for every trap:**

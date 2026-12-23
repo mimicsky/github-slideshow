@@ -29,9 +29,9 @@ Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, 
 
 | Team | Rarity | HP | AL | Gun | What they do |
 | --- | --- | --- | --- | --- | --- |
-| **Strike Team** | C | 50 | 4 | Pulse rifle (C) or Pulse carbine (U) | **The firing line.** They stand off, mark one person and all shoot at him. The Shas'ui has a markerlight and a pulse pistol |
-| **Breacher Team** | U | 50 | 4 | Pulse blaster (C) | **The only T'au who come to you.** Doors, ships, tunnels |
-| **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) | Scouts. **Every one has a markerlight** and a pulse pistol. One of them has a rail rifle or an ion rifle. Two drones |
+| **Strike Team** | C | 50 | 4 | Pulse rifle (C), Pulse carbine or a newer one (U) | **The firing line.** They stand off, mark one person and all shoot at him. The Shas'ui has a markerlight and a pulse pistol |
+| **Breacher Team** | U | 50 | 4 | Pulse blaster (C) or a newer one (U) | **The only T'au who come to you.** Doors, ships, tunnels |
+| **Pathfinder Team** | U | 50 | 3 | Pulse carbine (C) or Hunter's pulse carbine (U) | Scouts. **Every one has a markerlight** and a pulse pistol. One of them has a rail rifle or an ion rifle. Two drones |
 | **Kroot Carnivores** | C | 50 | 0 | Kroot rifle (C) or Kroot carbine (U) | Through the cover, then blades. On a d6 of 4-6 one has a tanglebomb launcher |
 | **Kroot Farstalkers** | U | 50 | 2 | Farstalker firearm (C) | **Start hidden.** Trackers. One has a Dvorgite skinner or a Londaxi tribalest, **one has the hunting rifle,** on a d6 of 5-6 one has a scattergun, and two hounds run with them |
 | **Gue'vesa** | U | 50 | 2 | Lasgun (C) or Pulse carbine (U) | **Humans who joined.** They talk like you, and the Imperium shoots them first. **A d6 for each team: 1-2 penitents, 3-4 joined, 5-6 proven** (below) |
@@ -149,6 +149,25 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 | **Ion rifle** | 8 | 2d6 + 5 | 3 | overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10 |
 | **Longshot pulse rifle** | 8 | 3d6 + 4 | 1 | two bands nearer; picks its man out of a crowd. Sniper drones |
 | **Neutron blaster** | 9 | 2d6 + 5 | 2 | past ~60 m: -4 |
+
+**The newer pulse guns** (the player's Star Wars list, done as T'au guns; Ash on Ostrava day 56; numbers the DM's). Issue kit: a whole team has the same one.
+
+| Gun | AP | Damage | Shots | Notes | Who has it | After |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Scout's pulse pistol** | 6 | 2d6 + 3 | 2 | one-handed; +2 to hide | Pathfinders | EC-17 |
+| **Boarding pulse pistol** | 6 | 2d6 + 3 | 3 | one-handed; past ~30 m: -4; won't hole a hull | Breachers | DH-17 |
+| **Duellist's pulse pistol** | 8 | 3d6 + 4 | 1 | one-handed; a natural 1 and it's dead for a beat | leaders | DL-44 |
+| **Heavy pulse pistol** | 9 | 3d6 + 4 | 1 | one-handed at STR 25; past ~30 m: -4 | leaders | T-6 Thunderer |
+| **Rapid pulse carbine** | 5 | 2d6 + 3 | 5 | past ~30 m: -4 | Breachers | CR-2 |
+| **Folding pulse carbine** | 6 | 2d6 + 5 | 3 | folds: one-handed at -1; past ~60 m: -4 | Strike and Gue'vesa | E-11 |
+| **Hunter's pulse carbine** | 7 | 2d6 + 5 | 3 | +1 on the first shot; past ~60 m: -4 | Pathfinders | EE-3 |
+| **Long pulse rifle** | 7 | 2d6 + 5 | 2 | two bands nearer if he's braced or hasn't moved | Strike | DC-15A |
+| **Assault pulse carbine** | 7 | 2d6 + 5 | 3 | past ~60 m: -2 | Strike | DC-15S |
+| **Marksman's pulse rifle** | 8 | 2d6 + 5 | 2 | one band nearer; +1 aimed | Strike | A280 |
+| **Heavy pulse repeater** | 7 | 2d6 + 5 | 5 | braced or -2; -2 on the shots of whoever it's firing at | one in a Strike Team | DLT-19 |
+| **Honour rifle** | 7 | 2d6 + 5 | 3 | white and gold; one band nearer | an Ethereal's guard | Mk II Paladin (the Senate Guard's ceremonial rifle) |
+
+How often: Strike, Breacher, Pathfinder and Gue'vesa teams carry a newer one on the uncommon roll. **On a d6 of 5-6 one of a Strike Team has the heavy repeater.** A Shas'ui's pistol is rolled too. **An Ethereal's team has two honour guards with honour rifles.**
 
 **The suits' guns:**
 
