@@ -463,6 +463,20 @@ A heretek may **jam the party's vox, making it unusable** (they cut it off but
 learn nothing from it). When their own side retreats, they make it harder for the
 party to follow. Protected by the others when possible.
 
+**Scrapcode (the player, Ash on Ostrava day 56; enemy tech-adepts and hereteks only).** Corrupted machine code, spat out by vox
+or data-spike at a machine spirit he can see. **Each beat, as his main thing, one powered thing in his line of sight: d20 + 4
+(his trade) against how well it's kept: Clean 14, Dirty 12, Neglected 10; a door, a turret or a servitor 14.** Miss by 1-2: it
+stutters (-2 on its next roll). It works:
+- **A powered gun** (las, hellgun, plasma, melta): dead until the end of its owner's next beat; they swap to something else.
+- **A power or chain weapon:** a plain blade for that long. **A field, an auspex or a vox set:** off for that long. **A jump or lift
+  pack:** loses its next burst (it still lands them safely).
+- **A door:** locks or opens. **A turret or a servitor:** his, until he's Down or someone takes it back (their beat, d20 + INT against his d20 + 4).
+- **Nothing to talk to, nothing happens:** stub guns, autoguns, shotguns, bolters, grenades, plain blades. Never augmetics in a
+  person's body. Never the same thing two beats running.
+- **Stopping him:** shoot him, get out of his sight, or put smoke between. How it shows: the gun whines, the light on the pack goes
+  red, a voice like grinding metal on the bead.
+- **Never Ferro-Ashe:** to a loyal tech-priest scrapcode is heresy.
+
 ## Breacher
 
 **Who has it:** every league except commoners.
