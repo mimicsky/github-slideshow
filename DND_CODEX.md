@@ -701,6 +701,33 @@ the player tries to break or win over.
     like Nessa. The DM still plays them as themselves.
 - **Will is only for questioning and converting (the player, Ash on Ostrava day 55).** Making someone do
   something right now under a threat, a plea or a lie is a plain skill check, the player's own d20, no Will lost.
+- **Their play (the player's design, Ash on Ostrava day 56).** Threats cost nothing, so with enough lines anybody broke.
+  Now everyone questioned has a way they're trying to get out of it, and it has to be beaten first.
+  1. **The play: a d10, hidden, when the questioning starts** (written in `dm-notes.md`; the DM never names it). Swap out
+     whatever doesn't fit the person (a fanatic offers no money). The counters are the DM's defaults: anything that
+     really answers the play works.
+
+     | d10 | Captured | What beats it | On the street | What beats it |
+     | --- | --- | --- | --- | --- |
+     | 1 | **Lie:** a clean false story | Proof, or reading them | **Walk away** | A reason to stay |
+     | 2 | **Half-truth:** true bits that hide the one that matters | Naming what's missing | **Charge for it** | Paying, or haggling |
+     | 3 | **Play dumb** | Showing they know | **Point to someone else** | Showing it's them that knows |
+     | 4 | **Bargain:** talk for a deal | A real deal, or refusing one | **Honest but wrong:** believes it, it's stale | Checking it |
+     | 5 | **Bribe** | Turning it down | **Lie:** out of fear, or for someone | Proof, or reading them |
+     | 6 | **Sell someone out,** true or not | Checking it, or already having it | **Ask a favour first** | Doing it, or something they want more |
+     | 7 | **Threaten:** 'my people will come' | Showing nobody's coming | **Call for help** | Calming them, or stopping them |
+     | 8 | **Say nothing** | Something they love, fear or believe | **Run** | Catching them |
+     | 9 | **Stall:** for a rescue or a way out | A deadline | **Tip off the target,** found out later | Keeping them close |
+     | 10 | **Offer to switch sides,** meant or not | Testing it | **Sell the player out,** found out later | Keeping them close |
+
+  2. **The wrong approach does nothing:** no will check, and they dig in.
+  3. **Catching it:** the right answer to it, or proof, or the player asks to read them: **his own d20 + Insight vs their
+     hidden d20 + CHA.** A catch shows a real tell, never the play's name. **A play caught gets in: a will check** (as a
+     lie caught out, below).
+  4. **Still above their breaking point: a d3, hidden. 1: the regular Will system from here,** no more plays: they give it
+     up in bits, only when they have to. **2: a new play** (not one already caught). **3: they double down** on the same one.
+  5. **Nobody breaks off the d3.** It goes on like this, play or no play, until their Will drops below the breaking point;
+     only that breaks them (the player). The ultimatum works at any point.
 - **Will checks: a real interrogation, in words (changed with the player, Ash on Ostrava day 37; replaces
   'one check per push, about an hour').** The player says what Tamsin says, line by line. **The DM decides
   whether each line gets in, by who the subject is:** what they fear, love, guard and believe. A line that
