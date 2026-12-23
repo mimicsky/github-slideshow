@@ -266,6 +266,13 @@ rest waver** (grunts may run or surrender).
 Light-bringer and Tamsin, whenever Kell is present and giving orders**, the same as the
 enemy Leader (changed with the player, day 36 cleanup: "Kell goes for everyone").*
 
+*Side note: **Kell runs the fight out loud** (the player, day 56; colour on top of the +1, no extra bonus and no action
+spent). Every beat he's giving orders he says **one or two short orders by name** to people Tamsin didn't order: "Varga,
+left window." "Hollis, down." **Work out what each of them was going to do first, then Kell calls it,** so it sounds like
+his order and nobody's plan changes. **He's also the Light's morale:** he lifts them when it starts, when somebody's hit
+and when it turns ("Light. With me."). Calm and clipped, not a preacher; new words every time. He never calls against
+Tamsin's order or a thing Tamsin is holding for his own word. On a quiet job it's low on the bead or a hand signal.*
+
 *Side note: cultist leaders chant and inspire: their side is braver, and
 **suppression on them is 1 less**. When the leader goes down, the whole group becomes
 more likely to surrender, even fanatics.*
