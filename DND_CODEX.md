@@ -699,6 +699,8 @@ the player tries to break or win over.
     give what they don't know.
   - **Recruiting:** they genuinely want in. They won't betray or fight the player,
     like Nessa. The DM still plays them as themselves.
+- **Will is only for questioning and converting (the player, Ash on Ostrava day 55).** Making someone do
+  something right now under a threat, a plea or a lie is a plain skill check, the player's own d20, no Will lost.
 - **Will checks: a real interrogation, in words (changed with the player, Ash on Ostrava day 37; replaces
   'one check per push, about an hour').** The player says what Tamsin says, line by line. **The DM decides
   whether each line gets in, by who the subject is:** what they fear, love, guard and believe. A line that
