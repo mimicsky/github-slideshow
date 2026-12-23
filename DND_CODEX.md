@@ -724,9 +724,13 @@ the player tries to break or win over.
   3. **Catching it:** the right answer to it, or proof, or the player asks to read them: **his own d20 + Insight vs their
      hidden d20 + CHA.** A catch shows a real tell, never the play's name. **A play caught gets in: a will check** (as a
      lie caught out, below).
-  4. **Still above their breaking point: a d3, hidden. 1: the regular Will system from here,** no more plays: they give it
-     up in bits, only when they have to. **2: a new play** (not one already caught). **3: they double down** on the same one.
-  5. **Nobody breaks off the d3.** It goes on like this, play or no play, until their Will drops below the breaking point;
+  4. **Still above their breaking point: a d6, hidden** (switching is the likeliest; the player). **1: the regular Will
+     system from here,** no more plays: they give it up in bits, only when they have to. **2-4: a new play** (not one
+     already caught). **5-6: they double down** on the same one.
+  5. **The player is never told they switched, or what to.** It only shows in how they act: the voice, the hands, what they
+     suddenly want to talk about. Put one clear sign of it in the scene, once. The old approach now does nothing (2), and
+     the math lines say only that it didn't get in, never why.
+  6. **Nobody breaks off the d6.** It goes on like this, play or no play, until their Will drops below the breaking point;
      only that breaks them (the player). The ultimatum works at any point.
 - **Will checks: a real interrogation, in words (changed with the player, Ash on Ostrava day 37; replaces
   'one check per push, about an hour').** The player says what Tamsin says, line by line. **The DM decides
