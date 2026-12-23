@@ -53,3 +53,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1638-1645 Out into the Lamps with Sculley to haggle for them; Tey buys the fish.
 - ~1650-1656 The stalls: an electric wheel for Dace (250 Thrones, after the Lamps); a frag, a grip, a receiver and 2 mining charges held on the barrow (483, a third off).
 - ~1657-1715 Groceries for the galley: Nessa and Tey pick them out.
+- ~1718 Tamsin calls the Light on the bead: Ollin has the flour and coal at the Row; the Council wants him at the first lamp; the truncheon man is asking for him.
