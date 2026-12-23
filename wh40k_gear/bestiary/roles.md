@@ -96,13 +96,16 @@ settled from the next beat. One already in position and set before the fight sta
   settles anew.
 - **He goes for heads** (the normal headshot: +5 to the number, damage + 10, against the helmet's AL), unless the target's
   wanted alive or the head can't be seen.
-- **It breaks** when he moves, takes a hit that hurts him or gets spotted: he has to move and settle in again.
+- **It breaks** when he moves or takes a hit that hurts him (a whole beat still and he's settled again), or when he's
+  spotted (below).
 - **Did they see the shot? (the player, day 56; replaces 'two beats in one spot').** At the end of every beat he shoots,
   one roll: the enemy's best watcher, **d20 + WIS (+ Perception bonuses), against his Stealth, d20 + DEX** (+ his stealth
   bonuses; his plate's noise doesn't count, he's lying still). A tie goes to him. **They fail: he's still hidden and still
   settled.** **They fail by 1-2:** they know roughly where (that roof, that ridge), not him, and are +2 on the next look.
-  **They win: spotted.** They know where he is and can shoot back, lob or flank.
-- It beats 'moves quickly after every shot' above: he holds the spot while he's unseen and moves once they've found him.
+  **They win: spotted.** They know where he is and can shoot back, lob or flank. **He doesn't have to move (the player, day
+  56): he keeps his spot and his cover and keeps shooting as normal, he just loses the Settled in bonuses.** To get them
+  back he needs a new spot they haven't seen him take, and a beat still there.
+- It beats 'moves quickly after every shot' above: he holds his spot, and moves only when he wants to.
 
 ## Grenadier
 
