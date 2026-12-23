@@ -4830,76 +4830,6 @@
   "sellers": "MBF"
  },
  {
-  "name": "Sandhawk rounds (a box of 50; for the Magnum Sandhawk)",
-  "tv": 1,
-  "cat": "ammo",
-  "rarity": "U",
-  "sellers": "MBF"
- },
- {
-  "name": "Grave rounds (a box of 24; for the Rampart Gravedigger)",
-  "tv": 2,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "B"
- },
- {
-  "name": "Blessed silver clip (a clip of 8; for the Rampart Relic)",
-  "tv": 2,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "BF"
- },
- {
-  "name": "Micro-rockets (8; for the Throne Herald)",
-  "tv": 2,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "AF"
- },
- {
-  "name": "Barb spikes (40; for the Solid Barb)",
-  "tv": 1,
-  "cat": "ammo",
-  "rarity": "U",
-  "sellers": "MBF"
- },
- {
-  "name": "Wire rounds (a box of 60; for the Solid Gilder)",
-  "tv": 1,
-  "cat": "ammo",
-  "rarity": "U",
-  "sellers": "MBF"
- },
- {
-  "name": "Brood spiders (each; for the Brood launcher)",
-  "tv": 1,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "AB"
- },
- {
-  "name": "Dirge shells (each; for the Siege Dirge)",
-  "tv": 2,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "MF"
- },
- {
-  "name": "Firefly belt (24 rounds; for the Siege Firefly)",
-  "tv": 5,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "MF"
- },
- {
-  "name": "Shock-stakes (6; for the Voltaic Snare)",
-  "tv": 3,
-  "cat": "ammo",
-  "rarity": "R",
-  "sellers": "AF"
- },
- {
   "name": "Reinforced flak helmet",
   "tv": 0.75,
   "cat": "armour",
@@ -5985,7 +5915,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical: a hit costs 5 more HP next beat)",
+  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical, rot gland fitted: a hit costs 5 more HP next beat)",
   "tv": 12,
   "cat": "stub",
   "rarity": "R",
@@ -6055,14 +5985,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (heretical: stand still, and a solid hit has dead hands hold them for a beat; every fifth Down costs him 10 HP)",
+  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (heretical, gravebone muzzle fitted: stand still, and a solid hit has dead hands hold them for a beat; every fifth Down costs him 10 HP)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
   "sellers": "B"
  },
  {
-  "name": "Grenade launcher, 'Brood' crawler pattern (brass spiders chase the target: dive 18; ~40 m)",
+  "name": "Grenade launcher, 'Brood' crawler pattern (crawler cradle fitted: ordinary frags chase the target, dive 18; ~40 m)",
   "tv": 18,
   "cat": "launcher",
   "rarity": "R",
@@ -6076,35 +6006,35 @@
   "sellers": "B"
  },
  {
-  "name": "Missile launcher, 'Siege Dirge' pattern (bursts overhead: open-topped cover does not count)",
+  "name": "Missile launcher, 'Siege Dirge' pattern (overhead fuse-setter fitted: frag missiles burst above, open-topped cover does not count)",
   "tv": 30,
   "cat": "heavy",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Heavy belt stubber, 'Siege Firefly' pattern (explosive .50: hits splash ~2 m; strings of 2)",
+  "name": "Heavy belt stubber, 'Siege Firefly' pattern (shatter crown fitted: hits splash ~2 m for half, AP 5; strings of 2)",
   "tv": 22,
   "cat": "heavy",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Grenade launcher, 'Voltaic Snare' pattern (two stakes make a shock fence for 4 beats)",
+  "name": "Grenade launcher, 'Voltaic Snare' pattern (arc-stake rack fitted: two stakes make a shock fence for 4 beats; stakes are picked up and used again)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (strings of 6, 9, 12 while he keeps firing; a Down arcs to another)",
+  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (strings of 6, 9, 12 while he keeps firing; arc coil fitted: a Down shocks another)",
   "tv": 28,
   "cat": "heavy",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Bolt pistol, 'Throne Herald' micro-rocket pattern (micro-rockets: hits splash ~2 m; strings of 2)",
+  "name": "Bolt pistol, 'Throne Herald' collared pattern (burst collar fitted: hits splash ~2 m for half, AP 11; strings of 2)",
   "tv": 20,
   "cat": "bolt",
   "rarity": "R",
@@ -6125,7 +6055,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Gilder' pattern (a solid hit snags: -1 and no sprint next beat)",
+  "name": "Autogun, 'Solid Gilder' pattern (snare spool fitted: a solid hit snags, -1 and no sprint next beat)",
   "tv": 7,
   "cat": "stub",
   "rarity": "R",
@@ -6167,7 +6097,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (+ 10 damage; a headshot puts a person Down; one shot every other beat)",
+  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat)",
   "tv": 45,
   "cat": "stub",
   "rarity": "R",
@@ -6293,7 +6223,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Spike autogun, 'Solid Barb' pattern (a solid hit burns for 3 more next beat; blades fitted)",
+  "name": "Autogun, 'Solid Barb' bladed pattern (furnace barrel fitted: a solid hit burns for 3 more next beat; blades fitted)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -6447,7 +6377,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (relic, gold and silver: blessed silver rounds; the empty clip rings like a bell, +1 for every friend near; reload is the short move)",
+  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (relic, gold and silver: silver-lined barrel (blessed against daemons) and a chapel bell (+1 for every friend near when it runs dry); reload is the short move)",
   "tv": 40,
   "cat": "stub",
   "rarity": "X",
@@ -6629,8 +6559,8 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (its own fat .50 round: AP 3; STR 35; 7 rounds)",
-  "tv": 8,
+  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (shot accelerator fitted: AP 3, + 10 inside ~15 m; STR 35; 7 rounds)",
+  "tv": 14,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"

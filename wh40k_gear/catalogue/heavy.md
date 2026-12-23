@@ -63,15 +63,15 @@ vent): **with the spare barrel it carries, a beat; with no spare, it has to cool
 
 ## Missile launcher, 'Siege Dirge' pattern
 
-**Missile launcher, 'Siege Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **He fires it at the sky: the shell opens over them and comes down in pieces. Cover with no roof is no cover.** ~5 m, a frag's punch, + 10 at the middle. No good under a ceiling. One shot, a beat to reload; 4 shells.
+**Missile launcher, 'Siege Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **He fires it at the sky.** Ordinary frag missiles, with an **overhead fuse-setter** on the sight (an attachment, arc slot): **the missile bursts over them and comes down in pieces, so cover with no roof is no cover.** ~5 m. No good under a ceiling. One shot, a beat to reload; 4 missiles.
 
 ## Heavy belt stubber, 'Siege Firefly' pattern
 
-**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every round's a little bomb: each hit also catches anyone within ~2 m for half.** Slow: strings of 2, recoil 4. .50 explosive rounds, a 24-round belt. STR 40 on the move. (The recoil is the real number: don't add 2.)
+**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every hit comes apart.** Ordinary heavy stubber belts go through a **shatter crown** (an attachment, muzzle slot) that scores each round: **it breaks up in whatever it hits, and anyone within ~2 m takes half. It gets through one level less: AP 5.** Slow: strings of 2, recoil 4. A 24-round box of belt. STR 40 on the move. (The recoil is the real number: don't add 2.)
 
 ## Heavy belt stubber, 'Siege Thunderhead' pattern
 
-**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12, as long as he keeps firing every beat.** When it puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3. A 60-round belt; braced, or STR 45.
+**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12, as long as he keeps firing every beat.** It fires ordinary belts, with an **arc coil** in the frame (an attachment, coil slot): **when it puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3.** A 60-round belt; braced, or STR 45.
 
 ## Heavy belt stubber belts, special
 

@@ -906,7 +906,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Battle rifle, 'Rampart Relic' clip-fed pattern
 
-**Battle rifle, 'Rampart Relic' clip-fed pattern** (epic, 40 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A holy relic that still shoots.** A gold eagle spreads its wings across the receiver, silver scrollwork runs down to the muzzle, and silver wire is set into dark, oiled wood. Cut small along the stock are the names of everybody who ever carried it. (The gold and silver are for looks: no bonus.) **Its rounds are silver-jacketed and blessed: against daemons they count as a blessed weapon** (daemon flesh can't shrug them). On anybody else they're heavy auto. Eight to a silver clip, 2 TV a clip; ordinary heavy auto fits too, without the blessing. **When the clip flies out empty it rings like a chapel bell: every friend within ~20 m gets +1 on his next roll, and +2 if it's a break check.** Everybody else within ~20 m knows he's empty. **The reload is the short move.** Semi-auto strings of 3, recoil 3. Nobody drills holes in a relic: no attachments.
+**Battle rifle, 'Rampart Relic' clip-fed pattern** (epic, 40 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A holy relic that still shoots.** A gold eagle spreads its wings across the receiver, silver scrollwork runs down to the muzzle, and silver wire is set into dark, oiled wood. Cut small along the stock are the names of everybody who ever carried it. (The gold and silver are for looks: no bonus.) It fires ordinary heavy auto, eight rounds to a clip. **Its barrel is lined with blessed silver** (a silver-lined barrel, barrel slot): **against daemons it counts as a blessed weapon** (daemon flesh can't shrug it). **And there's a chapel bell in the breech** (counter slot): **when the clip flies out empty it rings, and every friend within ~20 m gets +1 on his next roll, +2 if it's a break check.** Everybody else within ~20 m knows he's empty. **The reload is the short move.** Semi-auto strings of 3, recoil 3. Nobody drills holes in a relic: it takes nothing else.
 
 ### Battle rifle, 'Rampart Angel' jumper's pattern
 
@@ -1014,7 +1014,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Heavy stub pistol, 'Magnum Sandhawk' pattern
 
-**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 8 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A hand-breaker with a round of its own:** a fat .50 slug that no other pistol takes (1 TV a box). **It gets through one armour level more than heavy stub: AP 3.** Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1.
+**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 14 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A hand-breaker.** It fires ordinary heavy stub. What's different is the **shot accelerator** built into its long barrel (an attachment, barrel slot): **AP 3, not 2; its range penalties start half as far again; and inside ~15 m a hit that gets through does + 10.** It runs hot: +1 heat every 6 shots, vent at 3. Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1.
 
 ### Heavy stub revolver, 'Magnum Constrictor' pattern
 
@@ -1068,7 +1068,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Heavy stub revolver, 'Magnum Nettle' pattern
 
-**Heavy stub revolver, 'Magnum Nettle' pattern** (rare, 12 TV; after the Thorn in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A barbed thing that shoots rot: whoever it hits loses 5 more HP at the start of his next beat, once a beat** (antitoxin or a medic's patch stops it). Owning one is a burning matter: it's a heretic's gun. Strings of 3, recoil 3; 9 rounds.
+**Heavy stub revolver, 'Magnum Nettle' pattern** (rare, 12 TV; after the Thorn in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A barbed thing that wets its own bullets.** It fires ordinary heavy stub past a **rot gland** grown round the cylinder (an attachment, magazine slot): **whoever it hits loses 5 more HP at the start of his next beat, once a beat** (antitoxin or a medic's patch stops it). Owning one is a burning matter: it's a heretic's gun. Strings of 3, recoil 3; 9 rounds.
 
 ### Marksman rifle, 'Rampart Courier' pattern
 
@@ -1104,7 +1104,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Gravedigger' pattern
 
-**Marksman rifle, 'Rampart Gravedigger' pattern** (rare, 14 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A heretic's gun, and the dead do the work.** Its rounds are cast from coffin nails and packed with grave dirt; they hit like any heavy auto round, no harder. **But if he hasn't moved this beat, a solid hit wakes the ground: cold hands come up through it and hold whoever he hit.** They can't leave the spot until the end of their next beat (a STR roll of 15 tears loose, and takes the beat; Astartes and vehicles don't notice). It works on any floor, a ship's deck too. **It keeps count:** a notch cuts itself into the stock for everybody it puts Down, **and every fifth notch takes 10 HP out of him.** The Inquisition burns the gun and whoever's holding it. Handling -1. Strings of 2, recoil 3; 12 rounds (its own, 2 TV a box; ordinary heavy auto fits, and does nothing strange).
+**Marksman rifle, 'Rampart Gravedigger' pattern** (rare, 14 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A heretic's gun, and the dead do the work.** It fires ordinary heavy auto and hits no harder than any other. But it has a **gravebone muzzle** (an attachment, muzzle slot), carved out of finger bones: **if he hasn't moved this beat, a solid hit wakes the ground, and cold hands come up through it and hold whoever he hit.** They can't leave the spot until the end of their next beat (a STR roll of 15 tears loose, and takes the beat; Astartes and vehicles don't notice). It works on any floor, a ship's deck too. **It keeps count:** a notch cuts itself into the stock for everybody it puts Down, **and every fifth notch takes 10 HP out of him.** The Inquisition burns the gun and whoever's holding it. Handling -1. Strings of 2, recoil 3; 12 rounds.
 
 ### Sniper rifle, 'Siege Murmur' pattern
 
@@ -1120,7 +1120,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Autogun, 'Solid Gilder' pattern
 
-**Autogun, 'Solid Gilder' pattern** (rare, 7 TV; after the Auric Disabler in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Gold all over, and its rounds trail wire: a solid hit snags him: -1 on everything next beat, and no sprint.** Strings of 5, recoil 2; 30 rounds.
+**Autogun, 'Solid Gilder' pattern** (rare, 7 TV; after the Auric Disabler in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Gold all over, and every shot trails wire.** It fires ordinary autogun rounds through a **snare spool** (an attachment, muzzle slot): **a solid hit snags him: -1 on everything next beat, and no sprint.** A spool lasts one fight. Strings of 5, recoil 2; 30 rounds.
 
 **Apex Legends**
 
@@ -1146,7 +1146,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Anti-materiel rifle, 'Siege Judgement' pattern
 
-**Anti-materiel rifle, 'Siege Judgement' pattern** (rare, 45 TV; after the Kraber .50-Cal in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **One round, one man: + 10 damage, and a headshot that lands puts anybody on 50 HP or less Down.** Bosses and helmets it can't get through don't count. A bolt like a bank vault: one shot every other beat. 4 rounds; braced; STR 45; Handling -3.
+**Anti-materiel rifle, 'Siege Judgement' pattern** (rare, 45 TV; after the Kraber .50-Cal in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **One round, one man.** It fires ordinary .50, with a **charge coil** round the barrel (an attachment, coil slot): **a beat to charge, then the next shot does + 10 damage, and + 10 more on a headshot.** So it's one shot every other beat. A bolt like a bank vault. 4 rounds; braced; STR 45; Handling -3.
 
 ### Light machine gun, 'Solid Kettle' pattern
 
@@ -1206,9 +1206,9 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 **Shotgun pistol, 'Breach Bruiser' drum pattern** (uncommon, 3.5 TV; after the Mauler in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A drum shotgun for one hand with a blade under the grip: shoot and punch in one beat: one free swing with the blade (light) after a string.** Strings of 2, recoil 3; 5 shells; -2 past ~10 m.
 
-### Spike autogun, 'Solid Barb' pattern
+### Autogun, 'Solid Barb' bladed pattern
 
-**Spike autogun, 'Solid Barb' pattern** (uncommon, 5 TV; after the Spiker in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **It throws red-hot spikes: a solid hit stays in him: 3 more damage next beat, unless somebody pulls it out.** Two blades under the barrel (a medium blade). -2 past ~40 m. Strings of 5, recoil 3; 40 spikes (its own ammo).
+**Autogun, 'Solid Barb' bladed pattern** (uncommon, 5 TV; after the Spiker in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots red-hot bullets.** Ordinary autogun rounds go through a **furnace barrel** (an attachment, barrel slot) and come out glowing: **a solid hit burns on: 3 more damage at the start of their next beat, unless somebody digs it out.** Two blades under the barrel (a medium blade). Dirty after ~20 shots; -2 past ~40 m. Strings of 5, recoil 3; 40 rounds.
 
 ### Heavy stub pistol, 'Magnum Adjutant' officer's pattern
 
@@ -1235,21 +1235,6 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 ### Pump shotgun, 'Breach Thunderclap' double pattern
 
 **Pump shotgun, 'Breach Thunderclap' double pattern** (uncommon, 5 TV; after the Thunder Shotgun in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two shells at once, every pull: one roll, + 5 damage, recoil 5.** Strings of 2; 8 shells, loaded two at a time.
-
-## Ammo for the odd guns (day 56)
-
-Guns with a round of their own (Ash on Ostrava day 56; prices the DM's). Every other gun takes its family's ordinary rounds.
-
-- **Sandhawk rounds** (uncommon, 1 TV for a box of 50): A fat .50 slug for the Magnum Sandhawk, and nothing else takes it. AP 3; damage as heavy stub.
-- **Grave rounds** (rare, 2 TV for a box of 24): For the Rampart Gravedigger. Cast from coffin nails and packed with grave dirt: without them the gun is only a rifle. Heretical: a box of these is enough to get somebody burned.
-- **Blessed silver clip** (rare, 2 TV for a clip of 8): For the Rampart Relic. Silver-jacketed heavy auto, blessed: counts as a blessed weapon against daemons. The empty clip can be filled and blessed again by any priest.
-- **Micro-rockets** (rare, 2 TV for 8): For the Throne Herald. Each hit also catches anyone within ~2 m for half.
-- **Barb spikes** (uncommon, 1 TV for 40): For the Solid Barb. Red-hot spikes that stay in whoever they hit.
-- **Wire rounds** (uncommon, 1 TV for a box of 60): For the Solid Gilder. Autogun rounds that trail wire: a solid hit snags him.
-- **Brood spiders** (rare, 1 TV each): For the Brood launcher. A brass spider that chases somebody down and goes off. The Mechanicus calls them heresy.
-- **Dirge shells** (rare, 2 TV each): For the Siege Dirge. Bursts above them and comes down in pieces.
-- **Firefly belt** (rare, 5 TV for 24 rounds): For the Siege Firefly. Explosive .50 rounds: each hit also catches anyone within ~2 m for half.
-- **Shock-stakes** (rare, 3 TV for 6): For the Voltaic Snare. Two that land within ~5 m of each other make a fence for 4 beats.
 
 ## Shotgun shells (special loads)
 

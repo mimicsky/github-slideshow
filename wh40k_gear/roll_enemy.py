@@ -208,6 +208,7 @@ def stats(role, skitarius=False, ogryn=False):
 P = E[kind]
 sys.path.insert(0, here)
 from factions import F
+import attachments
 from attachments import describe as attach, CHANCE as ATT_CHANCE, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
 from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
@@ -532,6 +533,7 @@ for n in range(count):
     print(line)
     if icon:  # Icon weapons (the player, day 52): the roller names nothing; the DM does
         print(icon_note(icon_d, ICON, icon, icon_was))
+    attachments.LEAGUE = mk  # heretical parts: cultists and traitors only (day 56)
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon fills every slot (day 52)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon every slot' if icon else ''}): {att}")

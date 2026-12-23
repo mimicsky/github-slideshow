@@ -355,8 +355,25 @@ A = [
  ("c_supercharge", "Hot-shot supercharger", "R", "generator", {"lp", "lr"}, r"hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "two armour tiers harder (through ceramite plate at any range; through power armour / ceramite-forged inside ~15 m on a solid hit); every shot burns 2 charges (a 30-shot pack gives 15); its cooling loop: no extra heat (heat as normal); not with the Mechanicus pattern hot-shot pack (one or the other)", C + "the-players-designs-day-52"),
  ("c_autotarget", "Scan-lock targeter", "R", "optic", SIGHT | {"hs"}, None, None, 1, "takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing", C + "the-players-designs-day-52"),
  ("c_autosensor", "Auto-sensor", "R", "siderail", RIFLE | {"smg"}, None, None, 1, "an invisible scanner beam that beeps on a body (a friendly in a different tone); in use: no darkness or smoke penalty on its target; he shoots people he can't see behind smoke, darkness or light concealment (foliage, cloth, a thin plank wall) at normal odds, not through solid walls (brick, steel); never hits a friendly by mistake; one less shot in every string while he uses it", C + "the-players-designs-day-52"),
+ # day 56 (the player: 'no gun gets its own round; make a custom attachment for it'): what makes the odd guns odd. Each of
+ # those guns comes with its part fitted (BUILTIN); anybody else's gun can roll one.
+ ("c_chargecoil", "Charge coil", "R", "coil", {"sr"}, r"battle rifle|marksman|sniper|anti-materiel|hunting rifle", None, 1, "a beat to charge it (the main thing), then the next shot does + 10 damage, and + 10 more on a headshot; 5 charges a las pack", C + "the-odd-guns-parts-day-56"),
+ ("c_gravebone", "Gravebone muzzle", "R", "muzzle", {"sp", "smg", "sr", "sg"}, None, None, 1, "HERETICAL. if he hasn't moved this beat, a solid hit and dead hands hold the target till the end of their next beat (STR 15 tears loose, and takes the beat); every fifth person it puts Down costs him 10 HP", C + "the-odd-guns-parts-day-56"),
+ ("c_silverbarrel", "Silver-lined barrel", "R", "barrel", {"sp", "smg", "sr", "sg", "hs"}, None, None, 1, "ordinary bullets come out of it blessed: a blessed weapon against daemons (their flesh can't shrug it); a priest blesses the lining again after each mission", C + "the-odd-guns-parts-day-56"),
+ ("c_bell", "Chapel bell", "U", "counter", {"sp", "smg", "sr", "sg"}, None, None, 1, "rings when the gun runs dry: every friend within ~20 m gets +1 on his next roll (+2 on a break check); everybody else hears he's empty too", C + "the-odd-guns-parts-day-56"),
+ ("c_burstcollar", "Burst collar", "R", "muzzle", {"bp", "br"}, None, None, 1, "sets the bolt's fuse early: each hit also catches anyone within ~2 m for half; AP 1 less", C + "the-odd-guns-parts-day-56"),
+ ("c_furnace", "Furnace barrel", "U", "barrel", {"sp", "smg", "sr"}, None, None, 1, "bullets come out glowing: a solid hit burns on, 3 more damage at the start of their next beat unless somebody digs it out; Dirty after ~20 shots", C + "the-odd-guns-parts-day-56"),
+ ("c_snarespool", "Snare spool", "U", "muzzle", {"sp", "smg", "sr"}, None, None, 1, "every shot drags a line of wire: a solid hit snags them, -1 on everything next beat and no sprint; a spool lasts one fight", C + "the-odd-guns-parts-day-56"),
+ ("c_crawler", "Crawler cradle", "R", "feeder", {"gl"}, None, None, 1, "clamps legs onto an ordinary frag as it's loaded: it runs after its target, so the dive is 18 and cover doesn't help, out to ~40 m; 5 sets of legs a fight", C + "the-odd-guns-parts-day-56"),
+ ("c_overfuse", "Overhead fuse-setter", "R", "arc", {"gl"}, None, None, 1, "the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling", C + "the-odd-guns-parts-day-56"),
+ ("c_shatter", "Shatter crown", "R", "muzzle", {"hs"}, None, None, 1, "scores each round so it breaks up when it hits: anyone within ~2 m of the target takes half; AP 1 less", C + "the-odd-guns-parts-day-56"),
+ ("c_stakerack", "Arc-stake rack", "R", "under", {"gl"}, None, None, 1, "6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack", C + "the-odd-guns-parts-day-56"),
+ ("c_arccoil", "Arc coil", "R", "coil", {"smg", "sr", "hs"}, None, None, 1, "when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack", C + "the-odd-guns-parts-day-56"),
+ ("c_rotgland", "Rot gland", "R", "mag", {"sp", "smg", "sr"}, None, None, 1, "HERETICAL. it wets every bullet: a hit costs 5 more HP at the start of their next beat, once a beat (antitoxin or a medic's patch stops it)", C + "the-odd-guns-parts-day-56"),
 ]
 KEYS = {a[0] for a in A}
+# Heretical parts (day 56): only these leagues roll them. roll_enemy.py sets LEAGUE for each enemy; an ally never has one.
+HERETICAL, HERETICS, LEAGUE = {"c_gravebone", "c_rotgland"}, {"cultist", "traitor", "traitor_elite"}, None
 BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
           "tapedknife": {"bayonet"},  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
           "c_autotarget": {"laser"}}  # the scan-lock targeter takes the optic and the laser slot both (day 52)
@@ -417,7 +434,9 @@ MTYPES = [("sh", r"shield"), ("pw", r"power (sword|axe|maul|knife|fist|mace|blad
           ("bl", r"knife|machete|cutlass|sabre|sword|cleaver|axe|shank|blade|stiletto|shovel|dagger|dirk|kukri|karambit|gladius|ninjato|falchion|scimitar|tiger claws|billhook|sickle|\bkama\b|\bsai\b|tanto|katana|wakizashi|bardiche|glaive|zweihander"),
           ("bt", r"club|maul|mace|hammer|flail|baton|prod|knuckle|girder|pick\b|pry-bar|crowbar|truncheon|cosh|morning star|pernach|\bbat\b|quarterstaff|claw-pole"),
           ("st", r"^(?!.*goad).*(\bstaff\b|\bstave\b)")]
-BUILTIN = [("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|las luger|hell revolver"),
+BUILTIN = [("barrel", r"magnum sandhawk|solid barb|rampart relic"), ("coil", r"siege judgement|siege thunderhead"), ("counter", r"rampart relic"),  # the odd guns' own parts (day 56)
+           ("muzzle", r"rampart gravedigger|throne herald|solid gilder|siege firefly"), ("feeder", r"'brood'"), ("under", r"voltaic snare"), ("mag", r"magnum nettle"),
+           ("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|las luger|hell revolver"),
            ("laser", r"kasr tether|cognis"), ("counter", r"exemplar"),
            ("muzzle", r"silenced|suppressed|breach hush"), ("bayonet", r"bayonet|krieg"), ("tripod", r"tripod"),
            ("barrel", r"heavy barrel|long barrel|long-barrel|stub barrel"), ("stock", r"folding stock"),
@@ -493,6 +512,7 @@ def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
     cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
              and all(slots_needed(a) <= ok for rx, ok in SLOTLIMIT if rx.search(src))
+             and (a[0] not in HERETICAL or LEAGUE in HERETICS)
              and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
              and not (a[3] in RELOAD_SLOTS and re.search(r"\bork\b", src))
              and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken) and not clashes(a, have)]

@@ -17,11 +17,11 @@ dust).
 
 ## Grenade launcher, 'Brood' crawler pattern
 
-**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It fires brass spiders that run after him: the dive is 18, not 15, and cover doesn't help.** ~2 m blast each, a frag's punch, no more than ~40 m. One shot a beat; 5 in the drum, 1 TV each. The Mechanicus calls them heresy.
+**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its grenades get up and run after people.** Ordinary frags go through a **crawler cradle** (an attachment, feeder slot) that clamps brass legs onto them: **the dive is 18, not 15, and cover doesn't help.** ~2 m blast each, no more than ~40 m. 5 sets of legs a fight; after that it's a plain launcher. One shot a beat; 5 in the drum. The Mechanicus calls it heresy.
 
 ## Grenade launcher, 'Voltaic Snare' pattern
 
-**Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It fires sticky shock-stakes. Two within ~5 m of each other join up: the arc between them is a fence, and anyone who crosses it takes 2d6 + 3 and loses his short move.** The stakes last 4 beats. One shot a beat; 6 stakes. Mechanicus.
+**Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It makes fences.** An ordinary launcher with an **arc-stake rack** (an attachment, under-barrel slot): six steel stakes he fires off the muzzle in place of a grenade. **Two within ~5 m of each other join up, and anyone who crosses the arc takes 2d6 + 3 and loses his short move.** A fence lasts 4 beats. He picks the stakes up after the fight and charges them off a las pack. One shot a beat. It still fires ordinary grenades. Mechanicus.
 
 ## Traps (day 56)
 
