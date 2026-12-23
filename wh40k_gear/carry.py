@@ -27,6 +27,9 @@ GEAR = {
  "Sling pouch": (0, 0, 4, None),             # across the chest (day 56)
  "Dump pouch": (0, 0, 4, None),              # or 6 empty mags; bought, never rolled (day 56)
  "Arm pouch": (0, 0, 1, None),               # tied round the bicep: one an arm (day 56)
+ "Forearm band": (0, 0, 1, None),            # a mag on the forearm: one an arm (day 56)
+ "Calf wrap": (0, 0, 1, None),               # or a light blade or holdout pistol: one a leg (day 56)
+ "Helmet band": (0, 0, 1, None),             # something small and flat; one (day 56)
  "Thigh belt": (0, 0, 4, None),              # a strap round the thigh with four small pouches: one a leg (day 56)
  "Armour rig": (0, 1, 8, None),              # worn over armour; no armour, it's an ordinary rig (day 56)
  "Rig": (0, 1, 4, None),
@@ -68,9 +71,10 @@ ORK_ITEM = {1: "SHINY JUNK", 2: "TROPHY (off someone he killed)", 3: "BITZ (scra
 # Food on a body (the player, Ash on Ostrava day 54): the random item's 11-12, in a pocket like any random item. A
 # cultist's food is UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
 BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
-ONE_EACH = {"Belt", "Rig", "Shoulder rig", "Sling pouch", "Armour rig"}  # one to a body: a second is rolled again (DM default, day 52)
+ONE_EACH = {"Belt", "Rig", "Shoulder rig", "Sling pouch", "Armour rig", "Helmet band"}  # one to a body: a second is rolled again (DM default, day 52)
+SMALL_KIND = {1: "Arm pouch", 2: "Forearm band", 3: "Calf wrap", 4: "Helmet band"}  # a pouch d6 of 4 rolls a d4: a small one
 POUCH_KIND = {1: "Pouch", 2: "Pouch", 3: "Fanny pouch", 4: "Arm pouch", 5: "Thigh belt", 6: "Sling pouch"}  # the d6 (day 56)
-TWO_EACH = {"Fanny pouch", "Arm pouch", "Thigh belt"}  # front and back, one an arm, one a leg
+TWO_EACH = {"Fanny pouch", "Arm pouch", "Forearm band", "Calf wrap", "Thigh belt"}  # front and back, one an arm, one a leg
 CHEST = {"Rig", "Armour rig"}                # one rig on the chest, either kind (day 56)
 BAG_LOOT = {"Satchel": 1, "Backpack": 2, "Big backpack": 3}  # bonus random items for a bag he rolled (the player, day 56)
 PACKS = {"Backpack", "Big backpack"}         # one pack on the back, either kind
@@ -312,7 +316,7 @@ def fits(it, slot):
 PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
 LATE_P = PACKS_P  # a sling or primary holster holds only a primary (a gun, a heavy blade, bulky kit)
 HAND = [("in hand", "P")]  # any one weapon; the hand goes last, to whatever weapon has no other place
-MINIS = [(c, "M") for c in ("pockets", "Pouch", "Arm pouch", "Fanny pouch", "Thigh belt", "Sling pouch", "Belt", "Rig", "Armour rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
+MINIS = [(c, "M") for c in ("pockets", "Pouch", "Arm pouch", "Forearm band", "Fanny pouch", "Thigh belt", "Calf wrap", "Helmet band", "Sling pouch", "Belt", "Rig", "Armour rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
         [(c, "S") for c in ("Belt", "Rig", "Armour rig", "Shoulder rig")] + LATE_P
 
 
@@ -479,6 +483,10 @@ def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
                 k = random.randint(1, 6)
                 p = POUCH_KIND[k]
                 d = f"{d}, pouch d6 {k}"
+                if k == 4:
+                    k = random.randint(1, 4)
+                    p = SMALL_KIND[k]
+                    d += f", d4 {k}"
             if p == "Armour rig" and not armoured:
                 p = "Rig"  # nothing to wear it over
             if (p in ONE_EACH and p in pieces) or (p in PACKS and PACKS & set(pieces)) or (p in CHEST and CHEST & set(pieces)) \

@@ -2513,6 +2513,27 @@
   "sellers": "MBF"
  },
  {
+  "name": "Forearm band (1 mini, a mag usually; one an arm)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Calf wrap (1 mini, or a light blade or holdout pistol; one a leg)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Helmet band (1 small flat mini)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
   "name": "Fanny pouch (2 minis or 1 sidearm-size thing; front or back)",
   "tv": 0.1,
   "cat": "kit",

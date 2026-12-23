@@ -2303,6 +2303,9 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Pouch | 2 minis |
 | **Fanny pouch** (day 56) | 2 minis, **or** 1 sidearm-size thing; front or back, so **two at most** |
 | **Arm pouch** (day 56) | 1 mini, tied round the bicep; one an arm |
+| **Forearm band** (day 56) | 1 mini, a mag or a pack usually; one an arm, not under a shield or a wrist gun |
+| **Calf wrap** (day 56) | 1 mini, **or** a light blade or a holdout pistol; one a leg |
+| **Helmet band** (day 56) | 1 mini, small and flat (a dressing, a card, a few rounds); one, and only on a helmet |
 | **Thigh belt** (day 56) | 4 minis: a strap round the thigh with four small pouches; one a leg (**a thigh takes a thigh belt or a holster, not both;** a hip holster still fits) |
 | **Sling pouch** (day 56) | 4 minis, worn across the chest; one |
 | **Dump pouch** (day 56) | 6 empty mags, or 4 minis grabbed in a hurry; one. **The empty goes in as part of the reload.** Without one it's on the floor where he reloaded, to pick up after |
@@ -2323,7 +2326,21 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Heavy harness | 1 heavy weapon (both primary slots) + 4 minis for its feed |
 | Shield strap | 1 shield on the arm, or slung across the back (blocks a backpack while it's on the back) |
 
-**Loaded up (day 56, the DM's limit): more than 6 pieces of carry gear on one person rattles: -2 on Stealth.** Count every row above (each arm pouch is one).
+**Loaded up (day 56, the DM's limit): more than 6 pieces of carry gear on one person rattles: -2 on Stealth.** The one-mini pieces (arm pouch, forearm band, calf wrap, helmet band) don't count.
+
+**The body, part by part (the player, Ash on Ostrava day 56: 'anywhere I can really put mags').**
+
+| Where | What goes there |
+| --- | --- |
+| **Head** | a helmet band |
+| **Upper arms** | an arm pouch each |
+| **Forearms** | a forearm band each (or a shield, or a wrist gun) |
+| **Chest** | a rig or an armour rig · a shoulder rig · a sling pouch · a bandolier or a grenade harness |
+| **Back** | one pack · or a primary holster or back scabbard (one pack and one of these fit together) · a sling |
+| **Waist** | a belt and its pouches · fanny pouches front and back · a dump pouch · hip holsters · a shell belt · a blade frog |
+| **Thighs** | a thigh belt or a holster each |
+| **Calves** | a calf wrap each |
+
 
 **Slings moved here from the attachments** (day 52): a sling is carry gear, not a gun part. **Sallow's quick-release
 sling** is her carry sling now and keeps its perk: **dropping the carbine to her chest or bringing it up costs nothing**
@@ -2341,7 +2358,7 @@ harness).
 | d20 | Carry gear |
 | --- | --- |
 | 1-2 | Belt |
-| 3-4 | Pouch: a d6 for its kind (day 56): 1-2 pouch, 3 fanny pouch, 4 arm pouch, 5 thigh belt, 6 sling pouch |
+| 3-4 | Pouch: a d6 for its kind (day 56): 1-2 pouch, 3 fanny pouch, 4 a small one (a d4: arm pouch, forearm band, calf wrap, helmet band), 5 thigh belt, 6 sling pouch |
 | 5-6 | Holster (hip or thigh) |
 | 7-8 | Sling |
 | 9 | Rig |
@@ -2403,7 +2420,7 @@ fits (the DM's defaults, day 52; the player may change them):
   primary** (a gun, a heavy blade, bulky kit like a vox-caster); the frog, scabbard, harnesses, strap and shell belt only
   what their row says.
 - **One to a body:** a second belt, rig (either kind), shoulder rig or sling pouch, or a second pack (backpack or big backpack), is rolled again; **two at most:** fanny
-  pouches, arm pouches, thigh belts. Pouches, holsters, slings, bandoliers and the rest can double up.
+  pouches, arm pouches, forearm bands, thigh belts, calf wraps; one helmet band. Pouches, holsters, slings, bandoliers and the rest can double up.
 - **What goes in first:** weapons (biggest first), then the rest of the gear, then the ammo, then the random item (the
   roll order); what's left over is dropped. **A two-man team's loader carries the feed the gunner's harness can't** (that's
   what he's there for).

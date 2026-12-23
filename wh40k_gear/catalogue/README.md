@@ -509,7 +509,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Heavy belt stubber, 'Siege Rattler' light pattern](heavy.md#heavy-belt-stubber-siege-rattler-light-pattern) (one man, on the move)
 - [Heavy belt stubber, 'Siege Whirlwind' rotary pattern](heavy.md#heavy-belt-stubber-siege-whirlwind-rotary-pattern) (spin-up, strings of 16)
 - [Trip beam, 'Tattletale' pattern](kit.md#trip-beam-tattletale-pattern) (gear: no bang, buzzes the owner; Perception 15 to see)
-- [Pouches, rigs and bags](kit.md#pouches-rigs-and-bags-carry-gear-day-56) (arm, fanny, thigh, sling pouches; armour rig; satchel and packs)
+- [Pouches, rigs and bags](kit.md#pouches-rigs-and-bags-carry-gear-day-56) (something for every body part: helmet band to calf wrap; armour rig; satchel and packs)
 - [Stummer](kit.md#stummer) (swallows sound ~5 m: +3 Stealth; nobody inside can hear or talk)
 - [Spotter skull](kit.md#spotter-skull-servo-skull) (marks one target a beat: +1 for the side)
 - [Vox-jammer rigs, Mark 1 and Mark 2](kit.md#vox-jammer-rigs-mark-1-and-mark-2) (gear: ~30 m, on and off; Mark 1 jams everyone, Mark 2 all but a key phrase)
