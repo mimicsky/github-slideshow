@@ -376,23 +376,24 @@ Surprise (the Light's first beat) means nobody's called yet. **Cap (the player, 
 
 - **Vox:** can hack into the party's comms and listen in, but can't cut them off.
   If the party talks on comms before the fight, the enemy may already know.
-- **How they play it (the player, day 56): one thing at a time.** Each beat a vox/auspex picks **one** as their main
-  thing: **jam a call** (below), **listen in** (below), or **watch the auspex**; or they shoot like anyone else.
+- **How they play it (the player, day 56): one of the three a beat.** **Watch the auspex** or **listen in** (below) is
+  their **short move**: the readout's on the wrist and the headset's on, so they stay where they are and **still shoot**
+  (or reload, throw) as normal. **Jam a call** (below) is **the whole beat**: hands on the set, no shot, no move.
 - **Watching the auspex:** a roll, not a sure thing (it used to be 'the group can't be ambushed'): **d20 + INT (+ a tech
   specialty) against the d20 + DEX** of whoever's sneaking up or lying in wait in its range (one roll for a group: their
   best sneak). **Win: found.** They call it out, and nobody's surprised. **Miss by 1-2:** something's there, not what or
   where. **Lose:** nothing on the screen.
-- **Jamming, listening or shooting: nobody's watching the screen,** and someone can get the jump on the group that beat.
+- **Jamming, listening or moving: nobody's watching the screen,** and someone can get the jump on the group that beat.
 - **Outside a fight** (walking, going in somewhere) they're on the auspex unless they've been given something else to do.
   The DM rolls it hidden and only says what they say ('Clear, boss'). The same for both sides: an enemy auspex can be
   beaten too, or caught busy.
 
-- **Jamming the call (day 56, for Brenner; works both ways).** Anyone with a vox-caster can spend his beat's main thing
+- **Jamming the call (day 56, for Brenner; works both ways).** Anyone with a vox-caster can spend his whole beat
   jamming a call for help the beat it goes out: **d20 + INT (+ a tech specialty) against the caller's d20 + INT.** Win: the
   call doesn't get through; the caller has to spend another beat to try again. A tie goes to the caller. An enemy vox man
   can do the same to the Light's calls (Teo, Mira, the ship).
 - **Calling their moves (the Light's vox man, Brenner; day 56).** If he can hear their channel (an open band, or their
-  codes in hand; a new code can't be broken mid-fight), he can spend his beat's main thing listening: **d20 + INT + 2 tech
+  codes in hand; a new code can't be broken mid-fight), he can spend his short move listening: **d20 + INT + 2 tech
   vs 10.** Made: he shouts out what **one enemy group** will do next beat, and **the whole Light is +1 against that group**
   (attacks and defence) for that beat. A miss by 1-2: he hears that something's coming, not what or where; no +1.
   - **What he hears is what the DM already has them doing next, and it's true:** they're about to run, pushing up one
