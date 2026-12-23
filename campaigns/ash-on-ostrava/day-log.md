@@ -26,3 +26,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0202 Cell 2: the truncheon man wants 'the other one', the one with the sword: Corvane, not Tamsin ('the one with the saw').
 - ~0205 'We have compassion, unlike you lot.' The truncheon man: the cosh man on the ramp was his brother.
 - ~0208 The offer to both cells ('Want to get out of here, or maybe live? Say that.'): the club man breaks; the rifleman wants it said plain; the other three don't bite.
+- ~0210 He leaves the cells to think it over ('I turn reformed prisoners into real warriors') and goes to Dace at the forge, Nessa with him.
