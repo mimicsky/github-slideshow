@@ -17,8 +17,10 @@ melee, day 47). The rules for the roll:
     and laser slots both (BLOCKS, NEEDS_BOTH); the hot-shot supercharger never shares a gun with the Mechanicus pack
     (EXCLUDES); the auto-sensor rides the side rail (siderail, the heartbeat scanner's slot)
 Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, Icon weapons and Finish):
-  - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) has EVERY slot it can
-    take filled, each picked by the rules above (fits, rarity by wealth, poor never rare); no d100s for it
+  - an ICON (a person's main weapon, on a d100 of 2%, rich 3%, wealthy 4%, special teams +2%) gets 4 to 7
+    parts (d4 + 3; the player, day 56; it was every slot), from the gun's main slots first (MAIN_SLOTS), each picked by the
+    rules above (fits, rarity by wealth, poor never rare); no d100s. Short of main slots, the small ones make up the number;
+    what's built in comes on top
   - a FINISH is a free extra slot on any gun or blade that never uses an attachment slot: story only, no stats.
     25% a weapon (an Icon always has one); a d10 gives the type and a hint, the DM picks the details
 Print the list for the sheet: python3 attachments.py md
@@ -833,15 +835,18 @@ def roll_gun(gtype, src, taken, level, team, weights):
 
 
 def fill(gtype, src, taken, level, weights):
-    """An Icon's parts (the player, day 52): every slot it can take, filled, each by the rules above. No d100s; a taped
-    flashlight needs no slot, so it isn't one of them."""
-    (taken, have), got = fitted(taken, src), []
-    while len(got) < 60:
-        a = one_part(gtype, src, taken, have, level, weights, skip={"tape"})
-        if a is None:
-            break
-        got.append(a)
-    return got
+    """An Icon's parts (the player, day 52; 4 to 7 of them, day 56): (the d4, the parts). d4 + 3, each by the rules above, the
+    gun's main slots first; the small ones (and special ammo) only make up the number when the main ones run out. A blade
+    uses all its slots. A taped flashlight needs no slot, so it isn't one of them."""
+    (taken, have), got, d = fitted(taken, src), [], random.randint(1, 4)
+    small = set() if gtype in MELEE else {a[3] for a in A} - set(MAIN_SLOTS)
+    for skip in ({"tape"} | small, {"tape"}):
+        while len(got) < d + 3:
+            a = one_part(gtype, src, taken, have, level, weights, skip=skip)
+            if a is None:
+                break
+            got.append(a)
+    return d, got
 
 
 NOT_A_WEAPON = re.compile(r"\b(rounds|shells|cylinders?|speedloaders?|mags?|magazines?|packs?|cells?|canisters?)\b")
@@ -870,13 +875,13 @@ def icon_note(d, chance, icon, was):
     """The ** ICON line under a person (the player, day 52). The roller names nothing: the DM gives the Icon its name and story."""
     t, label, n, taken, src = weapons_in(icon)[0]
     return (f"   ** ICON (icon d100 {d}, 1-{chance} hits): his {label}{' #1' if n > 1 else ''} is an Icon, his main weapon rerolled "
-            f"from the same list ({was} → {icon}). Every slot filled (++ ATTACHMENTS), always a finish (++ FINISH). THE DM GIVES "
+            f"from the same list ({was} → {icon}). 4 to 7 parts (++ ATTACHMENTS), always a finish (++ FINISH). THE DM GIVES "
             f"IT A NAME AND A STORY: who carried it before, what's carved on it, why it matters")
 
 
 def describe(text, level, team, weights, icon=False, others=True):
     """One line listing what every weapon in this kit rolled, or '' if nothing. icon: the kit's first gun or blade is
-    the person's Icon and fills every slot it can take; others=False rolls only the Icon (Sisters roll no attachments)."""
+    the person's Icon and gets 4 to 7 parts (d4 + 3); others=False rolls only the Icon (Sisters roll no attachments)."""
     parts = []
     ws = guns_in(text, odd=True)
     main = next((j for j, w in enumerate(ws) if armed(w)), None) if icon else None
@@ -884,9 +889,9 @@ def describe(text, level, team, weights, icon=False, others=True):
         for i in range(n):
             name = label + (f" #{i + 1}" if n > 1 else "")
             if j == main and i == 0:
-                got = fill(t, src, taken, level, weights)
+                d, got = fill(t, src, taken, level, weights)
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
-                parts.append(f"ICON {name}: " + (f"every slot filled: {bits}" if got else "no attachment slots"))
+                parts.append(f"ICON {name}: " + (f"{len(got)} parts (d4 {d} + 3{'' if len(got) == d + 3 else f' = {d + 3}, all that fit'}): {bits}" if got else "no attachment slots"))
                 continue
             if not others or t is None:  # a no-slot weapon rolls nothing
                 continue

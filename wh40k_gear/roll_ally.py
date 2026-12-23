@@ -6,7 +6,7 @@ Rules: bestiary/roles.md, 'Rolling new people' and 'Sister Novitiate'.
 Roll order (the player, day 52): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then
 the random item, then the fit (the ++ CARRY, ++ AMMO, ++ RANDOM ITEM and ++ FIT lines: codex Part 8, Gear rules, Carry;
 carry.py), then traits. An Icon (** ICON) and finishes (++ FINISH) print with the weapons (codex Gear rules, Icon weapons
-and Finish); Sisters roll them too, and an Icon of hers fills every slot like anyone's.
+and Finish); Sisters roll them too, and an Icon of hers gets 4 to 7 parts like anyone's.
 
 Usage:
   python3 roll_ally.py TYPE COUNT [WEALTH] [join]     allied soldiers through the enemy roller, + traits
@@ -163,11 +163,11 @@ def sisters(count, wealth, join, vows):
         open_d = "" if icon_d is None else f"; icon d100 {icon_d}{': ICON' if icon else ''}"
         print(f"{n}. SISTER {who} (role d20 {r}; calling d6 {c}: {calling.upper()}{open_d}): {kit} | {armour} (armour d6 {a}) | "
               f"STR {st} (+{st // 10}) DEX {dx} (+{dx // 10})" + (" | close to her vows" if vows else ""))
-        if icon:  # Sisters roll no attachments, but an Icon of hers fills every slot it can take
+        if icon:  # Sisters roll no attachments, but an Icon of hers gets 4 to 7 parts
             print(re.sub(r"\bHis\b", "Her", re.sub(r"\bhis\b", "her", icon_note(icon_d, icon_chance, icon, was))))
             att = describe(kit, level, False, w, icon=True, others=False)
             if att:
-                print(f"   ++ ATTACHMENTS (the Icon every slot): {att}")
+                print(f"   ++ ATTACHMENTS (the Icon 4 to 7 parts): {att}")
         fin = finishes([kit], icon=bool(icon))  # finishes print with the weapons (day 52)
         if fin:
             print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")

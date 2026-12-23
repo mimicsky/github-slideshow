@@ -1552,7 +1552,7 @@ machine pistol) **plus its listed attachments, mods and blessing**, each with it
 A **rebuilt** weapon (Corvane's revolver, Stinger) is its base weapon plus the list of what the smith
 changed, each change counted like an attachment. No separate entries are written for named weapons;
 the campaign sheet's Full kit lists each one as *Name (base) + attachments*. **An Icon** (a rolled person's one-of-a-kind
-weapon, every slot filled, named by the DM: Gear rules, Icon weapons; the player, day 52) is read the same way.
+weapon, 4 to 7 attachments, named by the DM: Gear rules, Icon weapons; the player, day 52) is read the same way.
 
 **Ammunition prices (Ash on Ostrava, set session 7).** Cheap ammunition is a
 sign of how cheap life is: a stub round costs less than a ration can. In TV
@@ -2447,7 +2447,10 @@ same rules in code: [`wh40k_gear/attachments.py`](wh40k_gear/attachments.py)).
 - **On a hit:** the roller prints **ICON**, **rerolls the main weapon from the same list**, and **that result is the
   Icon** (the first pick is shown beside it).
 - **An Icon gets:**
-  1. **Every attachment slot it can take, filled**, each slot picked by the normal attachment rules for that gun and wealth
+  1. **4 to 7 attachments: an open d4 + 3** (the player, day 56; it was every slot, which put ~25 parts on a rifle), **from
+     the main slots first** (optic, second sight, laser, muzzle, barrel, under-barrel, bayonet, stock, grip, magazine,
+     trigger; a bow's own). Only a gun short of main slots makes up the number from the small ones and special ammo, and
+     one that can't take that many gets all that fit. What's built in comes on top. Each picked by the normal rules for that gun and wealth
      (it has to fit; rarity by wealth, poor never rare; a part that needs another comes once the first is on: catalogue
      [`attachments.md`](wh40k_gear/catalogue/attachments.md), Enemy attachments). No d100s for it.
   2. **Always a finish** (Finish, below).

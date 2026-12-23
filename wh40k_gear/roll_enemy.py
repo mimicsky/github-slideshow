@@ -84,7 +84,7 @@ Icon weapons (the player, Ash on Ostrava day 52; DND_CODEX Part 8, Gear rules, I
   picked (a ranged grunt's gun, a melee grunt's melee weapon, a team unit's weapon, a specialist's role weapon or preset
   kit; a role whose weapon is no gun or blade, like a med-kit, checks his off weapon), an open d100: 1-2 (rich 1-3,
   wealthy 1-4, special teams +2) is an ICON: the main weapon is rerolled from the same list and that's the Icon. It
-  fills every attachment slot it can take, always has a finish, and the DM gives it a name and a story (** ICON line).
+  gets 4 to 7 attachments (d4 + 3, the main slots first; the player, day 56), always has a finish, and the DM gives it a name and a story (** ICON line).
 Finish (the player, day 52; codex Gear rules, Finish): every gun or blade he carries, 25% on a d100 (an Icon always): a
   d10 for the type (++ FINISH line, with the weapons): a free extra slot, never an attachment slot; story only.
   Roll order: weapons (the Icon check on the main weapon) and gear, carry gear, ammo, random item, fit, traits
@@ -535,9 +535,9 @@ for n in range(count):
     print(line)
     if icon:  # Icon weapons (the player, day 52): the roller names nothing; the DM does
         print(icon_note(icon_d, ICON, icon, icon_was))
-    att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon fills every slot (day 52)
+    att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
-        print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon every slot' if icon else ''}): {att}")
+        print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
     fixed = attachments.built_in(" | ".join(x for x in (kit_text, found, epic) if x))  # what his gun comes with for good (day 56)
     if fixed:
         print(f"   ++ BUILT IN (permanent, on top of what's rolled): {fixed}")
