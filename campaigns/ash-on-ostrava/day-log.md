@@ -24,3 +24,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0156 Sculley to Sallow, then Cell 1 with the flak-vest man and the club man; Dray to Sallow, then Cell 2. ~0157 the rifleman to Cell 2; Joren has both keys. Nessa asks about Dray's belt.
 - ~0158 The haul to Ollin, Dray's 400 kept apart; Tamsin and Nessa down to the cells to question them.
 - ~0202 Cell 2: the truncheon man wants 'the other one', the one with the sword: Corvane, not Tamsin ('the one with the saw').
+- ~0205 'We have compassion, unlike you lot.' The truncheon man: the cosh man on the ramp was his brother.
