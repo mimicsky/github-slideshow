@@ -44,3 +44,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1607 The pier master, Obed Sculley, owns to knowing Dray and names his boat: the *Marsh Hen*, a black lighter.
 - ~1609 Tamsin bluffs him with 'documents'; Sculley blurts that Dray never comes in till close to midnight.
 - ~1611 Into the pier master's hut, out of sight; his tally book lies open on the table.
+- ~1613 Sculley's tally book, tonight's page: 'M.H., low stairs, half past 11'.
