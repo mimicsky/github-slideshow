@@ -648,7 +648,7 @@ On paper (9th). Source: [schematic 13](../../campaigns/ash-on-ostrava/schematics
 
 ### Sorel's hellgun (schematic 14)
 
-On paper (3rd). Source: [schematic 14](../../campaigns/ash-on-ostrava/schematics.md#schematic-14-sorels-hellgun-rebuilt-as-a-burst-rifle-plus-a-trackers-helm).
+**Finished day 56** (Dace the grip and stock; Tamsin and Brenner the burst, the counter and the visor, at Ferro's bench). **Better than drawn, on this gun only:** the burst takes 2 shots of pack, not 3; the counter reads the pack itself (any pack, and it buzzes at a bad one). Source: [schematic 14](../../campaigns/ash-on-ostrava/schematics.md#schematic-14-sorels-hellgun-rebuilt-as-a-burst-rifle-plus-a-trackers-helm).
 
 - **Adjustable tube skeleton stock** (stock; **common**) *(Custom, not traditional: no trader carries this.)*: Six Bells' design, bent to his length, **with the notched strip from his old lasgun set in;** rules as the light rifle stock (**+2 on swapping, -1 on aimed shots**).
 - **Three-round burst, the only setting** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: **his string is 2 bursts;** each burst is one roll, three bolts on one target, 3 shots of pack: **a hit drops one step, hits one armour tier harder** (heavy carapace at any range) **and counts as 3 hits toward wear-down;** normal chain rules across the 2 bursts.
