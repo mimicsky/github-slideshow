@@ -71,7 +71,7 @@ vent): **with the spare barrel it carries, a beat; with no spare, it has to cool
 
 ## Heavy belt stubber, 'Siege Thunderhead' pattern
 
-**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12.** Ordinary belts, 60 rounds; braced, or STR 45. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over. **Arc coil** (coil): when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack.
+**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12.** Ordinary belts, 60 rounds; braced, or STR 45. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers). **Arc coil** (coil): when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack.
 
 ## Heavy belt stubber belts, special
 

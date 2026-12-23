@@ -160,11 +160,11 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Las-LMG, 'Kasr Crescendo' pattern
 
-**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.** **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over.
+**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.** **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers).
 
 ### Hellgun, 'Hell Warbrand' beam pattern
 
-**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: strings of 2 on the first beat, then strings of 6.** Hot-shot packs. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over.
+**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: strings of 2 on the first beat, then strings of 6.** Hot-shot packs. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers).
 
 ### Lasgun, 'Kasr Sentinel' pattern
 
