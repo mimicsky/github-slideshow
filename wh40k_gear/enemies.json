@@ -296,6 +296,230 @@
    [
     "Auto-shotgun, 'Breach Thresher' drum pattern",
     "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Evolver' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
    ]
   ],
   "melee": [
@@ -1014,6 +1238,46 @@
    [
     "Heavy stub pistol, 'Magnum Vanguard' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
    ]
   ]
  },
@@ -1330,6 +1594,230 @@
    [
     "Submachine gun, 'Ironside Scorpion' pattern",
     "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Evolver' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
    ]
   ],
   "melee": [
@@ -2071,6 +2559,46 @@
    [
     "Heavy stub pistol, 'Magnum Vanguard' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
    ]
   ]
  },
@@ -2387,6 +2915,234 @@
    [
     "Submachine gun, 'Ironside Scorpion' pattern",
     "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Evolver' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Boarding SMG, Navy 'Gyre' pattern",
+    "U"
    ]
   ],
   "melee": [
@@ -3053,6 +3809,46 @@
    [
     "Heavy stub pistol, 'Magnum Vanguard' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
    ]
   ]
  },
@@ -3348,6 +4144,258 @@
    ],
    [
     "Sniper rifle, 'Rampart Arctic' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Echo' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Farsight' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Evolver' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Prophet' burst pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Silenced submachine gun, 'Ironside Whisper' pattern",
+    "U"
+   ],
+   [
+    "Las-box, 'Kasr Barr' pattern light las-LMG",
+    "R"
+   ],
+   [
+    "Lasgun, Krieg pattern",
+    "U"
+   ],
+   [
+    "Lucius-pattern 'Ironclad' shotgun",
     "R"
    ]
   ],
@@ -4052,6 +5100,46 @@
    [
     "Heavy stub pistol, 'Magnum Vanguard' pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
    ]
   ]
  },
@@ -4168,6 +5256,42 @@
    [
     "Sniper rifle, 'Rampart Falcon' pattern",
     "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
    ]
   ],
   "melee": [
@@ -4608,7 +5732,7 @@
    ],
    [
     "Battle rifle, 'Rampart Scarab' pattern",
-    "U"
+    "C"
    ],
    [
     "Marksman rifle, 'Rampart Longwatch' pattern",
@@ -4672,7 +5796,7 @@
    ],
    [
     "Heavy SMG, 'Magnum Utility' pattern",
-    "U"
+    "C"
    ],
    [
     "Heavy SMG, 'Magnum Knight' pattern",
@@ -4712,15 +5836,15 @@
    ],
    [
     "Battle rifle, 'Rampart Sergeant' pattern",
-    "U"
+    "C"
    ],
    [
     "Battle rifle, 'Rampart Bronze' close pattern",
-    "U"
+    "C"
    ],
    [
     "Battle rifle, 'Rampart Rightarm' pattern",
-    "U"
+    "C"
    ],
    [
     "Marksman rifle, 'Rampart Dragoon' pattern",
@@ -4736,7 +5860,7 @@
    ],
    [
     "Combat shotgun, 'Breach Bulwark' pattern",
-    "U"
+    "C"
    ],
    [
     "Lasgun, 'Kasr Sentinel' pattern",
@@ -4764,6 +5888,210 @@
    ],
    [
     "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Echo' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Relic' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Farsight' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Evolver' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Prophet' burst pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Silenced submachine gun, 'Ironside Whisper' pattern",
+    "U"
+   ],
+   [
+    "Las-box, 'Kasr Barr' pattern light las-LMG",
+    "R"
+   ],
+   [
+    "Lasgun, Krieg pattern",
+    "U"
+   ],
+   [
+    "Lucius-pattern 'Ironclad' shotgun",
     "R"
    ]
   ],
@@ -5410,6 +6738,34 @@
    [
     "Heavy stub pistol, 'Magnum Vanguard' pattern",
     "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
    ]
   ]
  },

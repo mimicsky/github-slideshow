@@ -5915,6 +5915,377 @@
   "sellers": "MBF"
  },
  {
+  "name": "Autogun, 'Solid Serf' pattern (AKM; Dirty jams only on a 1; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Runt' pattern (AKS-74U; short: Handling +2, strings of 7; -1 past ~40 m; big flash)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Echo' pattern (AN-94; the second shot of a string has no recoil)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Alpinist' pattern (SG 550; first reload of a fight free; strings of 5)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Tadpole' bullpup pattern (FN F2000; no peeking penalty; strings of 6)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Regent' bullpup pattern (L85A2; built-in 4x: +2 aimed past ~30 m; right shoulder only)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 1; +1 aimed past ~30 m)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Ancestor' pattern (StG 44; recoil 2; strings of 5; Handling -1)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Dynasty' bullpup pattern (QBZ-95; +1 inside ~15 m, Handling +1; -1 aimed past ~60 m)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Cousin' pattern (vz. 58; emptied, the reload is the short move; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 0, Handling +2; -2 past ~60 m; strings of 3)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Chameleon' convertible pattern (Stoner 63; carbine, rifle or belt gun: ten minutes to change)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Harvester' pattern (RPK; 75-round drum, strings of 8; braced recoil 1; takes Serf mags)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Conscript' bolt-action pattern (Mosin-Nagant; bayonet fitted; +1 aimed past ~30 m; strings of 2; 5 rounds)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Minute' bolt-action pattern (Lee-Enfield SMLE; the fastest bolt: strings of 3; 10 rounds)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (M1 Garand; 8-round clip; the reload is the short move; it pings when empty)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Angel' jumper's pattern (FG 42; airborne penalty 1 less; +1 prone; strings of 4)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Rampart Scout' bolt-action pattern (Steyr Scout; Handling +1; +1 on the first shot; strings of 2)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Rampart Huntsman' bolt-action pattern (Remington 700; +2 aimed if he has not moved; strings of 2; 5 rounds)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no -2 until past ~250 m, no weather penalty; one shot a beat)",
+  "tv": 28,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Tractor' pattern (PKM; 100-round belt; no extra recoil on the move; strings of 8)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Zipper' pattern (MG 42; strings of 16, suppression -3; barrel swap every 50)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Platter' pattern (DP-27; 47-round pan; never seizes; strings of 6)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Walker' pattern (BAR; walks 10 m and fires at no penalty; strings of 4)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Brick' pattern (Uzi; one-handed at no penalty (STR 20); strings of 8)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Burper' drum pattern (PPSh-41; 71-round drum, strings of 12; -2 past ~40 m)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Helix' pattern (PP-19 Bizon; 64 rounds, Handling +1; no under-barrel slot)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Gnat' pattern (Skorpion vz. 61; fits a holster, +2 to hide; strings of 6)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Steady' pattern (MP 40; recoil 0; strings of 5; jams on 1-2)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Owl' top-fed pattern (Owen gun; +1 prone; weather never dirties it; strings of 7)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Hopper' pattern (Calico M960A; 100 rounds; a reload takes 2 beats; strings of 8)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Evolver' pattern (CZ Scorpion Evo 3; strings of 10, Handling +2; recoil never under 2)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Ironside Ledger' folding pattern (Kel-Tec SUB-2000; folds in half: +3 to hide; strings of 4, recoil 0)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Duty' pattern (Beretta 92; Clean, it never jams; 15 rounds)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Clerk' pattern (Makarov; +2 to hide; 8 rounds)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Sculpt' pattern (CZ 75; recoil 0, strings of 4; 15 rounds)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Broomhandle' clip-fed pattern (Mauser C96; the holster is a stock: +2 aimed; 10 rounds)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub revolver, 'Ironside Samovar' pattern (Nagant M1895; the only revolver that takes a silencer; 7 rounds)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silent stub pistol, 'Ironside Vesper' bolt pattern (Welrod; not heard past ~3 m; one shot a beat; +3 to hide)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Hose' pattern (MAC-10; strings of 14; -2 past ~15 m; one-handed)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 1; Handling -2)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (Desert Eagle .50; a solid hit goes one armour level further; STR 35; 7 rounds)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Constrictor' pattern (Colt Python; +1 aimed; never jams; 6 rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Colonel' top-break pattern (Webley Mk VI; with a speedloader the reload is the short move)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Magnum Bargain' pattern (Hi-Point carbine; swung, it is a medium club; strings of 3; 10 rounds)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Sickle' box-fed pattern (Saiga-12; 8-shell box; Dirty jams only on a 1; strings of 4)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pump shotgun, 'Breach Duckboard' trench pattern (Winchester 1897 trench gun; strings of 5; bayonet lug; 5-shell tube)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Double-barrel shotgun, 'Breach Coachman' pattern (coach gun; both barrels: + 10 damage inside ~10 m; reload is the short move)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Cassette' bullpup pattern (Pancor Jackhammer; 10-shell cassette, strings of 4; a full one sets as a mine)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Triple-barrel shotgun, 'Breach Trefoil' pattern (Chiappa Triple Threat; three barrels, three loads, his pick; strings of 3)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Siege Ursa' bullpup pattern (ASh-12.7; .50 for corridors: strings of 3; -2 past ~100 m; STR 40)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Siege Elephant' double pattern (a double express rifle; .50 double: the second shot has no recoil; two rounds; STR 40)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Prophet' burst pattern (HK G11; every pull a 3-beam burst: one roll, 2-3 damage rolls; strings of 2 pulls)",
+  "tv": 9,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
   "name": "Grenade launcher, 'Thumper' pattern (based on the M320A1)",
   "tv": 5,
   "cat": "launcher",

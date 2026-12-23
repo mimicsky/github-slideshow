@@ -146,6 +146,10 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Lasgun, 'Kasr Clarion' bullpup pattern** (common, 1.5 TV; based on the FAMAS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Cheap and fast:** a bullpup lasgun, **strings of 7** (the player). A regular las pack (45); las punch; no recoil.
 
+### Lasgun, 'Kasr Prophet' burst pattern
+
+**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved: every pull is a burst, one roll; a hit lands two damage rolls, a solid hit three.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3.
+
 ### Lasgun, 'Kasr Sentinel' pattern
 
 **Lasgun, 'Kasr Sentinel' pattern** (uncommon, 3 TV; based on the G36; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in scope:** +1 on aimed shots (it fills the optic slot). **Its flaw, as the real one's: after 12 shots in a fight it runs hot: -1 on aimed shots until it vents a beat.** A regular las pack.
