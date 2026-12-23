@@ -379,6 +379,19 @@ Surprise (the Light's first beat) means nobody's called yet. **Cap (the player, 
 - **Auspex:** the group **can't be ambushed** while they're on the team. Once the
   action starts, they fight as normal.
 
+- **Jamming the call (day 56, for Brenner; works both ways).** Anyone with a vox-caster can spend his beat's main thing
+  jamming a call for help the beat it goes out: **d20 + INT (+ a tech specialty) against the caller's d20 + INT.** Win: the
+  call doesn't get through; the caller has to spend another beat to try again. A tie goes to the caller. An enemy vox man
+  can do the same to the Light's calls (Teo, Mira, the ship).
+- **Calling their moves (the Light's vox man, Brenner; day 56).** If he can hear their channel (an open band, or their
+  codes in hand; a new code can't be broken mid-fight), he can spend his beat's main thing listening: **d20 + INT + 2 tech
+  vs 10.** Made: he shouts out what **one enemy group** will do next beat, and **the whole Light is +1 against that group**
+  (attacks and defence) for that beat. A miss by 1-2: he hears that something's coming, not what or where; no +1.
+  - **What he hears is what the DM already has them doing next, and it's true:** they're about to run, pushing up one
+    side, peeking together on a count, throwing a grenade, falling back to a second line, waiting on backup, moving
+    someone round behind. Fix the enemy's next move before his die. If they change it, it's because of what they saw.
+  - No vox or beads on their side: nothing to hear.
+
 *Side note: cultist and raider vox/auspex care more about fighting than calling
 in support.*
 
