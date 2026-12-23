@@ -3623,3 +3623,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
   - **This settles the depot conflict (the day-48 'none burned', Aldwyn's 'sealed till the Magos'): burn it or not is Tamsin's call; three sacks kept for the Magos.**
   - **THE MUNITORUM LIFTER: down at ~1000 day 56 (hidden d4 4 + 6), lifts day 57.** BRENNER has the port's traffic and knows it if he's asked. Stopped on Tamsin.
 - **~0233 Tamsin: 'Owe her by noon?'** BRENNER puts it straight (true: he wrote it into the report himself): THE noon, the test on the plateau, day 51, done against her order; he answers for it to her face at the Rest. No date on it. SERAPHINE was in it too. Stopped on Tamsin.
+- **~0234 Tamsin: 'Aw, man. Whatever.' 'Now up, let's go.'** BRENNER gets up and comes, no questions first: the vox patched to his bead, the slate under his arm; SERAPHINE off to her cabin on her own. He's not been told where. Stopped on Tamsin (the bridge door).
