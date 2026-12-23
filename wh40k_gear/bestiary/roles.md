@@ -105,6 +105,10 @@ settled from the next beat. One already in position and set before the fight sta
   **They win: spotted.** They know where he is and can shoot back, lob or flank. **He doesn't have to move (the player, day
   56): he keeps his spot and his cover and keeps shooting as normal, he just loses the Settled in bonuses.** To get them
   back he needs a new spot they haven't seen him take, and a beat still there.
+- **Spotted, Isk asks (the player, day 56).** It's his call, and by default he just keeps fighting. If he thinks he'd be better
+  off moving, he says so on the bead in his own words and asks Tamsin ("They've got me, boss. Move, or keep shooting?"), then
+  does what Tamsin says; no answer, he stays and shoots. Moving is the normal move: a sprint is his whole beat, 25 m, getting
+  up included (or a Dive on the pack, ~30 m, two bursts); then a beat still, and he's settled again.
 - It beats 'moves quickly after every shot' above: he holds his spot, and moves only when he wants to.
 
 ## Grenadier
