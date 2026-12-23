@@ -65,3 +65,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0010 (day 56) Dray and his three taken alive under the Lamps pier; Dace keeps the crowd off.
 - ~0012-0014 (day 56) Tamsin ties Dray's arm off and starts on him: he owns to carrying the jars from the *Tender* to the grain stairs for six years.
 - ~0016 (day 56) Dray owns to the people too: off the *Tender*, to the Silo, ten Thrones a head.
+- ~0018-0155 (day 56) Dray, his three and Sculley taken off by boat, then the Valk; the wheel, the barrow and five nights' food bought; everyone back at Fourteen, Kell too.
