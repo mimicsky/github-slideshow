@@ -11,7 +11,7 @@ doses and the crash: Codex, Gear rules (Doses).
 
 ## Antitoxin
 
-**Antitoxin** (1 TV): purges early plague or poison. **Concentrated antitoxin**
+**Antitoxin** (1 TV): purges early plague or poison. (Spring-pen version, the short move: [Antitox injector](kit.md#trauma-pack-and-pocket-medicine).) **Concentrated antitoxin**
 (rare, 4 TV): purges deep infections too: **the patient makes a CON save at +5** (the medic only gives the dose).
 
 ## SCIHU stim (speed coma inducing heal-up)

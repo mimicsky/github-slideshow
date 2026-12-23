@@ -106,6 +106,24 @@ day 47, audit C14). Dressings, sutures, splints, antiseptic. **10 uses** (restoc
 - **Infection:** a wound treated with it gives **+2 on plague, rot or fester saves.**
 - **Without a med-kit,** patching with only a field dressing is at **-2**.
 
+## Trauma pack and pocket medicine
+
+(The player, Ash on Ostrava day 56: one big pack that clears Down or Hurt, and small quick things everyone can carry; numbers the DM's.
+Anyone can use any of them, on themselves or someone in reach; no roll.)
+
+- **Trauma pack** (uncommon, 5 TV; Munitorum, medicae stalls, Free Traders; **one use**, a sidearm slot). Clotting foam, clamps, blood
+  and a heart-starter in a hard red case. **The whole beat, no move.** **Someone Down is back up at 30 HP (Hurt). Anyone else gets 20 HP
+  back** (never above their full HP). It stops bleeding and closes one limb wound. **Once a day per person.** It's **the one way
+  someone who isn't a medic can bring a person back from Down or Badly hurt**, and it doesn't use up the medic's own patch. Not on yourself while Down.
+- **Synthskin patch** (common, 0.5 TV each; three to a mini slot). A sheet of grown skin that grips and seals. **The short move:** **5 HP
+  back and any bleeding stops.** **One per person a fight.** Not enough for someone Down (it stops the bleeding, no HP).
+- **Counterseptic salve** (common, 0.25 TV a tin of 5 uses; a mini slot). Stings, stinks, works. **The short move:** **+2 on that wound's
+  saves against plague, rot and fester** (doesn't stack with the med-kit's +2), and **a wound already festering from rust or filth is
+  clean** (its -1 goes). No HP.
+- **Antitox injector** (uncommon, 1 TV; a mini slot). The antitoxin on the list (drugs.md) in a spring pen, so nobody has to find a vein.
+  **The short move:** early poison, gas or plague is purged, sickness included. **Downside: the shakes, -1 on rolls next beat.** Deep
+  infections still need the concentrated dose.
+
 ## Vox-caster
 
 **Vox-caster** (manpack; uncommon, 5 TV; Munitorum, Free Traders; entry written with the player, Ash on Ostrava day

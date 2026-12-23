@@ -2989,6 +2989,34 @@
   "sellers": "MBF"
  },
  {
+  "name": "Trauma pack (one use, a whole beat: Down to 30 HP, or +20 HP; once a day per person; anyone can use it)",
+  "tv": 5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Synthskin patch (short move: +5 HP and stops bleeding; one per person a fight)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Counterseptic salve (tin of 5; short move: +2 on rot and fester saves, cleans a festering wound)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Antitox injector (short move: purges early poison, gas or plague; -1 next beat)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
   "name": "Stimm (dose)",
   "tv": 0.5,
   "cat": "gear",
