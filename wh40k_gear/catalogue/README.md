@@ -266,6 +266,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Submachine gun, 'Ironside Mirage' pattern](stub.md#submachine-gun-ironside-mirage-pattern) (Veiled Precision SMG, Fortnite)
 - [Smart heavy stub pistol, 'Magnum Wedge' xenos pattern](stub.md#smart-heavy-stub-pistol-magnum-wedge-xenos-pattern) (epic; bends shots round cover; Lancehead Pistol, Fortnite)
 - [Pump shotgun, 'Breach Thunderclap' double pattern](stub.md#pump-shotgun-breach-thunderclap-double-pattern) (Thunder Shotgun, Fortnite)
+- [Ammo for the odd guns](stub.md#ammo-for-the-odd-guns-day-56) (Sandhawk rounds, grave rounds, silver clips, micro-rockets, spikes, wire rounds, spiders, Dirge shells, Firefly belts, shock-stakes)
 - [Combat shotgun, 'Breach Hush' suppressed pattern](stub.md#combat-shotgun-breach-hush-suppressed-pattern) (UTS-15)
 - [Combat shotgun, 'Breach Squire' bullpup pattern](stub.md#combat-shotgun-breach-squire-bullpup-pattern) (Escort BTS)
 - [Pump shotgun, 'Breach Mainstay' pattern](stub.md#pump-shotgun-breach-mainstay-pattern) (Remington 870)

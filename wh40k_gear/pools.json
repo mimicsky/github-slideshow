@@ -4830,6 +4830,76 @@
   "sellers": "MBF"
  },
  {
+  "name": "Sandhawk rounds (a box of 50; for the Magnum Sandhawk)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grave rounds (a box of 24; for the Rampart Gravedigger)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Blessed silver clip (a clip of 8; for the Rampart Relic)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Micro-rockets (8; for the Throne Herald)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Barb spikes (40; for the Solid Barb)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Wire rounds (a box of 60; for the Solid Gilder)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Brood spiders (each; for the Brood launcher)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AB"
+ },
+ {
+  "name": "Dirge shells (each; for the Siege Dirge)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Firefly belt (24 rounds; for the Siege Firefly)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Shock-stakes (6; for the Voltaic Snare)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
   "name": "Reinforced flak helmet",
   "tv": 0.75,
   "cat": "armour",

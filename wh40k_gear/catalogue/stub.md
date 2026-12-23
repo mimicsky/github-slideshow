@@ -1236,6 +1236,21 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 **Pump shotgun, 'Breach Thunderclap' double pattern** (uncommon, 5 TV; after the Thunder Shotgun in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two shells at once, every pull: one roll, + 5 damage, recoil 5.** Strings of 2; 8 shells, loaded two at a time.
 
+## Ammo for the odd guns (day 56)
+
+Guns with a round of their own (Ash on Ostrava day 56; prices the DM's). Every other gun takes its family's ordinary rounds.
+
+- **Sandhawk rounds** (uncommon, 1 TV for a box of 50): A fat .50 slug for the Magnum Sandhawk, and nothing else takes it. AP 3; damage as heavy stub.
+- **Grave rounds** (rare, 2 TV for a box of 24): For the Rampart Gravedigger. Cast from coffin nails and packed with grave dirt: without them the gun is only a rifle. Heretical: a box of these is enough to get somebody burned.
+- **Blessed silver clip** (rare, 2 TV for a clip of 8): For the Rampart Relic. Silver-jacketed heavy auto, blessed: counts as a blessed weapon against daemons. The empty clip can be filled and blessed again by any priest.
+- **Micro-rockets** (rare, 2 TV for 8): For the Throne Herald. Each hit also catches anyone within ~2 m for half.
+- **Barb spikes** (uncommon, 1 TV for 40): For the Solid Barb. Red-hot spikes that stay in whoever they hit.
+- **Wire rounds** (uncommon, 1 TV for a box of 60): For the Solid Gilder. Autogun rounds that trail wire: a solid hit snags him.
+- **Brood spiders** (rare, 1 TV each): For the Brood launcher. A brass spider that chases somebody down and goes off. The Mechanicus calls them heresy.
+- **Dirge shells** (rare, 2 TV each): For the Siege Dirge. Bursts above them and comes down in pieces.
+- **Firefly belt** (rare, 5 TV for 24 rounds): For the Siege Firefly. Explosive .50 rounds: each hit also catches anyone within ~2 m for half.
+- **Shock-stakes** (rare, 3 TV for 6): For the Voltaic Snare. Two that land within ~5 m of each other make a fence for 4 beats.
+
 ## Shotgun shells (special loads)
 
 **Shotgun shells, special loads** (rules written with the player, Ash on Ostrava day 47; the shops already sold
