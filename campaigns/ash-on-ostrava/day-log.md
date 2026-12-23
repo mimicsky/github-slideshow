@@ -57,3 +57,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1720 Tamsin sends for 1,050 Thrones (Teo and Mira, back ~1930) and a buying team for the wheel, the barrow and food for the warp: Ollin, Teo, Morcant, V, Dace.
 - ~1722 Kell goes to stand with the Council in Tamsin's place; they hold the first lamp ten minutes for him (~1910).
 - ~1729-1855 Tamsin, Nessa and Tey hang Agna's last forty lanterns; Tilly gives him the white one for a name.
+- ~1856 Tamsin writes KORREN on the white lantern (Vigil's last bearer, who died on Velk) and puts it on the river, the first light of the night. ~1908 Kell nearly at the palace.
