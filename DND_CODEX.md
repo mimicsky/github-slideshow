@@ -2630,6 +2630,13 @@ Set by the player, Ash on Ostrava session 8. Two ways to make your own gear:
      quirk (runs hot, jams sometimes, heavier). **Fail:** some parts wasted; may
      try again. **Natural 20:** masterwork, better than designed, perhaps with a
      spirit of its own.
+   - **Helping hands (the player's idea, Ash on Ostrava day 56; the numbers are the DM's):** somebody who isn't a crafter can
+     do the work while the crafter tells them how, checks it and says yes or no. The build is split into its **pieces**, a
+     couple of hours each. **One roll a piece, by whoever's hands are on it: d20 + INT, or + DEX when it's fine handwork,
+     +2 for the crafter at their shoulder, +2 more if it's their own trade** (a vox man on a vox part). **Success:** 'yes',
+     blessed, done. **Near miss (1-2 under):** he puts it right with them, an extra hour. **Fail:** 'no': do it over.
+     **Natural 1:** a part's burnt, find another. **Natural 20:** that piece comes out better than drawn (the DM says how). The
+     crafter's own work carries on at half speed meanwhile. **INT +0.2 an hour** for the helpers (coached), WIS +0.1 for him.
 
 ### Purity seals
 
