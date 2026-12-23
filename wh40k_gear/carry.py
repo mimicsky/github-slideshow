@@ -150,6 +150,8 @@ def weapon(frag, piece):
     """One weapon fragment: (item, gun type or None, count) or None."""
     w = _weapon(frag, piece)
     if w:
+        if "scorpion mk ii" in piece.lower() and w[1] == "smg":
+            w[0]["size"] = "S"  # the compact Scorpion folds to a sidearm's place (day 56)
         w[0]["src"] = piece.lower()  # its whole kit piece ('..., drum pattern'), for its ammo
     return w
 

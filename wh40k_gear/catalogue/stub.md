@@ -158,7 +158,7 @@ Moved to the Assassinorum file, day 47 (audit C3): [Venenum Temple: Needle SMG](
 
 ## Submachine gun, 'Ironside Scorpion' pattern
 
-**Submachine gun, 'Ironside Scorpion' pattern** (player design, Ash on Ostrava day 45; rare, ~5 TV; Free Traders, black
+**Submachine gun, 'Ironside Scorpion' pattern** (player design, Ash on Ostrava day 45, after the CZ Scorpion Evo 3, Ela's gun in Rainbow Six; rare, ~5 TV; Free Traders, black
 market). The **fastest-firing gun there is**: a short, angular stub SMG with a **40-round magazine** and **rails
 everywhere**.
 - Strings of up to **18**, no hit bonuses in the string (misses still -1); **recoil 2.**
@@ -970,9 +970,9 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 **Submachine gun, 'Ironside Hopper' pattern** (uncommon, 5 TV; based on the Calico M960A; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **100 rounds in a screw along the top.** He'll hardly ever reload; when he does it takes **2 whole beats.** Strings of 8.
 
-### Submachine gun, 'Ironside Evolver' pattern
+### Submachine gun, 'Ironside Scorpion Mk II' compact pattern
 
-**Submachine gun, 'Ironside Evolver' pattern** (uncommon, 3.5 TV; based on the CZ Scorpion Evo 3; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Fast and feather-light: strings of 10, Handling +2.** So light it jumps: recoil 3, and nothing fitted takes it below 2. 30 rounds.
+**Submachine gun, 'Ironside Scorpion Mk II' compact pattern** (uncommon, 3.5 TV; based on the CZ Scorpion Evo 3 Micro; the player's idea, Ash on Ostrava day 56; numbers the DM's). **The Scorpion with everything past the magazine cut off: the most bullets that fit under a coat.** Strings of 12, Handling +2; folded, it takes a sidearm's place (a holster, a belt, a shoulder rig), **+2 to keep it hidden.** What it gave up: recoil 4, **-2 past ~30 m**, and no stock, barrel, muzzle or under-barrel slot. A stubby 20-round magazine; **the big Scorpion's 40s fit too** (then there's no hiding it, and Handling +1). The Mk I is the [Ironside Scorpion](#submachine-gun-ironside-scorpion-pattern).
 
 ### Semi-auto carbine, 'Ironside Ledger' folding pattern
 

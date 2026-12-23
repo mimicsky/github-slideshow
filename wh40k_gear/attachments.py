@@ -380,7 +380,8 @@ NOT_ROLLED = [
 ]
 
 # Guns with limited attachment slots (day 47): only these slots roll (special ammo always can).
-SLOTLIMIT = [(re.compile(r"farmer's pump|three-shooter|harrow|trinity|holdout|cutpurse|las luger"), {"load", "tape"}),
+SLOTLIMIT = [(re.compile(r"scorpion mk ii"), {"optic", "laser", "grip", "mag", "trigger", "load", "tape"}),  # the compact Scorpion (day 56)
+             (re.compile(r"farmer's pump|three-shooter|harrow|trinity|holdout|cutpurse|las luger"), {"load", "tape"}),
              (re.compile(r"service stub pistol|steadfast"), {"load", "muzzle", "tape"}),
              (re.compile(r"turnstile"), {"optic", "under", "load", "tape"}),
              (re.compile(r"twinstack"), {"optic", "muzzle", "load", "tape"}),

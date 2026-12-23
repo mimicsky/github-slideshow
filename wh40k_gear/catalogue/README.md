@@ -193,7 +193,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Submachine gun, 'Ironside Steady' pattern](stub.md#submachine-gun-ironside-steady-pattern) (MP 40)
 - [Submachine gun, 'Ironside Owl' top-fed pattern](stub.md#submachine-gun-ironside-owl-top-fed-pattern) (Owen gun)
 - [Submachine gun, 'Ironside Hopper' pattern](stub.md#submachine-gun-ironside-hopper-pattern) (Calico M960A)
-- [Submachine gun, 'Ironside Evolver' pattern](stub.md#submachine-gun-ironside-evolver-pattern) (CZ Scorpion Evo 3)
+- [Submachine gun, 'Ironside Scorpion Mk II' compact pattern](stub.md#submachine-gun-ironside-scorpion-mk-ii-compact-pattern) (CZ Scorpion Evo 3 Micro; the Scorpion's compact brother)
 - [Semi-auto carbine, 'Ironside Ledger' folding pattern](stub.md#semi-auto-carbine-ironside-ledger-folding-pattern) (Kel-Tec SUB-2000)
 - [Stub pistol, 'Ironside Duty' pattern](stub.md#stub-pistol-ironside-duty-pattern) (Beretta 92)
 - [Stub pistol, 'Ironside Clerk' pattern](stub.md#stub-pistol-ironside-clerk-pattern) (Makarov)
