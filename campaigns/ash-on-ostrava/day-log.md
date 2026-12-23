@@ -47,3 +47,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1613 Sculley's tally book, tonight's page: 'M.H., low stairs, half past 11'.
 - ~1614 Sculley breaks: Dray comes at half past eleven to the low stairs, under the widow's store, for his last pay; three men and dogs are sleeping in the store.
 - ~1615 Sculley is 200 Thrones short of the 500 he owes Dray, and Dray comes armed, with three men.
+- ~1617 The deal: Sculley pays Dray on the landing tonight as bait, and Tamsin's team takes him.
