@@ -738,8 +738,11 @@ the player tries to break or win over.
     priest, a fanatic): almost nothing would, only something they love more than their god, if there is one. Special
     teams: never.
   - **DM's additions:** one ultimatum a person, another only after learning something new about them or after an 'almost'.
-    It has to be in Tamsin's power to give; if either side is a bluff, the player rolls Deception first. His word stands:
-    a broken promise gets around.
+    It has to be in Tamsin's power to give; if either side is a bluff, the player rolls Deception first. 
+  - **Broken deals (the player, day 55: 'only if I lie a lot').** One broken deal: only that person, and whoever they get to
+    tell, knows. **Three broken deals** (DM's number) and he's known for it: anyone who recognises him (the renown roll)
+    has heard his word's no good, and an ultimatum to them gets 'almost' at best. Bluffs and lies in questioning don't
+    count, only deals made and broken. The count starts at 0 on day 55.
 - **Reading them.** A Perception check reads their current Will: **20+** within
   1-2%, **15-19** within 5%, **10-14** within 10%, lower within 20% (or misread).
   The breaking point is never shown.
