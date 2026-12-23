@@ -42,3 +42,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1604 Tamsin grabs the pier master, his stub in his ribs through the coat, and tears the whistle off him before he can blow it.
 - ~1605 With Tamsin's gun in his ribs, the pier master sends his dockhand away.
 - ~1607 The pier master, Obed Sculley, owns to knowing Dray and names his boat: the *Marsh Hen*, a black lighter.
+- ~1609 Tamsin bluffs him with 'documents'; Sculley blurts that Dray never comes in till close to midnight.
