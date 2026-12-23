@@ -1252,7 +1252,7 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Battle rifle, 'Rampart Redhand' burst pattern
 
-**Battle rifle, 'Rampart Redhand' burst pattern** (rare, 17 TV; after the Red Death in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The more he bleeds, the better it likes him.** Khorne's gun. The Inquisition burns it, and whoever's holding it. It has one voice, and one save a night. It fires in bursts, and all three rounds are gone before the muzzle climbs: recoil 2. Strings of 3, recoil 2; 27 rounds. **Built in, for good:** **Red leash** (grip wrap): heretical, Khorne's; being Hurt or Badly hurt costs him nothing on his shots with it; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps). **Blood cup** (grip): heretical, Khorne's; when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).
+**Battle rifle, 'Rampart Redhand' burst pattern** (rare, 17 TV; after the Red Death in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **The more he bleeds, the better it likes him.** Khorne's gun. The Inquisition burns it, and whoever's holding it. It has one voice, and one save a night. It fires in bursts, and all three rounds are gone before the muzzle climbs: recoil 2. Strings of 3, recoil 2; 27 rounds. **Built in, for good:** **Red leash** (grip wrap): heretical, Khorne's; being hurt makes him better with it, not worse: Hurt is +1 on his shots, not -1, and Badly hurt is +2, not -2; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps). **Blood cup** (grip): heretical, Khorne's; when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).
 
 ### Heavy stub revolver, 'Magnum Bramble' pattern
 
@@ -1264,11 +1264,11 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Heavy stub pistol, 'Magnum Squall' pattern
 
-**Heavy stub pistol, 'Magnum Squall' pattern** (uncommon, 6 TV; after the Sturm in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Half of a pair.** A long barrel gives a long line between the sights: +1 on aimed shots. The slide's long and heavy too, so it's slow. Strings of 2, recoil 3; 9 rounds. **Built in, for good:** **Partner's clip** (holster): it holds one loaded magazine for his other pistol, point up: he pushes the empty pistol down onto it and it's loaded; once a fight that reload is free.
+**Heavy stub pistol, 'Magnum Squall' pattern** (uncommon, 6 TV; after the Sturm in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Half of a pair.** A long barrel gives a long line between the sights: +1 on aimed shots. The slide's long and heavy too, so it's slow. Strings of 2, recoil 3; 9 rounds. **Built in, for good:** **Partner's clip** (holster): it holds a loaded magazine for his other pistol, point up: he pushes the empty pistol down onto it and it's loaded; as long as he has a loaded spare for it, that reload is free.
 
 ### Submachine gun, 'Ironside Galvan' pattern
 
-**Submachine gun, 'Ironside Galvan' pattern** (rare, 10 TV; after the Riskrunner in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Shock him. He likes it.** The copper wound round the barrel is heavy, and it's all up front, so the muzzle stays down: recoil 2, even on a long string. A short barrel under it: -2 past ~40 m. Strings of 9, recoil 2; 42 rounds. **Built in, for good:** **Storm rod** (side rail): it pulls shocks and arcs into itself, so they do him half damage while it's in his hands; what it caught goes down the barrel: for 2 beats every solid hit jumps to one more person within ~5 m: 2d6 + 2; it can hold one shock off a live socket between fights, for that, or to jump-start a dead door panel, a truck or a vox set.
+**Submachine gun, 'Ironside Galvan' pattern** (rare, 10 TV; after the Riskrunner in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It makes its own lightning.** There's a copper coil round the bolt and more of it up the barrel. All that weight's up front, so the muzzle stays down: recoil 2, even on a long string. A short barrel under it: -2 past ~40 m. Strings of 9, recoil 2; 42 rounds. **Built in, for good:** **Storm rod** (side rail): the bolt drags a magnet through a copper coil, so shooting it makes current: every 5 shots store a charge, 2 at the most; at 2 he can let them go into his next 3 rounds that beat, and anybody one of those hits makes a CON save against 13, or he picks one: they're stunned (they lose their next main thing), their hand opens and they drop what's in it, or their powered gear goes dead for a beat; 2 charges will also jump-start a dead door panel, a truck or a vox set.
 
 ### Submachine gun, 'Ironside Glutton' pattern
 
@@ -1298,7 +1298,7 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Autogun, 'Solid Overture' short pattern
 
-**Autogun, 'Solid Overture' short pattern** (uncommon, 4 TV; after the R4-C in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **First through the door.** The barrel's as long as his hand, so there's nothing to catch on a door frame: Handling +1. A short gas tube works the bolt faster: strings of 8. But there's no weight up front to hold it down: recoil 4. 30 rounds. **Built in, for good:** **Cut-down short barrel** (barrel): +1 inside ~15 m; -1 past ~30 m. **Dancer's grip** (grip): +1 on quick-draws, and after a run his first shot is -1, not -2.
+**Autogun, 'Solid Overture' short pattern** (uncommon, 4 TV; after the R4-C in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **First through the door.** It's stripped down to only the parts it needs, and the barrel's as long as his hand. So it's light, and there's nothing to catch on a door frame: Handling +2. A short gas tube works the bolt faster: strings of 8. But there's no weight up front to hold it down: recoil 4. 30 rounds. **Built in, for good:** **Cut-down short barrel** (barrel): +1 inside ~15 m; -1 past ~30 m. **Dancer's grip** (grip): +1 on quick-draws, and after a run his first shot is -1, not -2.
 
 ### Battle rifle, 'Rampart Leftarm' folding pattern
 
@@ -1310,7 +1310,7 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Battle rifle, 'Rampart Apprentice' pattern
 
-**Battle rifle, 'Rampart Apprentice' pattern** (uncommon, 8 TV; after the SPEAR .308 in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **One student's final exam, made by hand.** Every part was filed to fit the one next to it, so dirt has no gap to get into: Dirty, it still doesn't jam. It also means nothing off another gun fits inside it. A counterweight slides forward as the bolt slides back, and they cancel out: recoil 2. Strings of 4, recoil 2; 30 rounds.
+**Battle rifle, 'Rampart Apprentice' pattern** (uncommon, 8 TV; after the SPEAR .308 in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **One student's final exam, made by hand.** It's a bullpup: the bolt and the magazine sit behind the grip, so it has a full-length barrel and it's still short: Handling +1. The magazine's back by his shoulder, though, so a fresh one always takes the beat's main thing. Every part was filed to fit the one next to it, so dirt has no gap to get into: Dirty, it still doesn't jam. It also means nothing off another gun fits inside it. A counterweight slides forward as the bolt slides back, and they cancel out: recoil 2. Strings of 4, recoil 2; 30 rounds.
 
 ### Machine pistol, 'Ironside Hermit' frame pattern
 
@@ -1328,11 +1328,11 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Battle rifle, 'Rampart Carom' pattern
 
-**Battle rifle, 'Rampart Carom' pattern** (rare, 14 TV; after the Tsunami Kyubi in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **It plays the walls.** A long, heavy barrel shroud that keeps the muzzle down and the sight steady: recoil 2. It only fires one round a pull. Semi-auto strings of 3, recoil 2; 20 rounds. **Built in, for good:** **Bank-shot sight** (optic): it shows him where a shot goes after it bounces: if he knows where somebody is and there's a hard wall or floor to use, he can bank one round their cover at -3, and the cover doesn't count; -1 on quick-draws.
+**Battle rifle, 'Rampart Carom' pattern** (rare, 14 TV; after the Tsunami Kyubi in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **It plays the walls.** A long, heavy barrel shroud that keeps the muzzle down and the sight steady: recoil 2. It only fires one round a pull. Semi-auto strings of 3, recoil 2; 20 rounds. **Built in, for good:** **Ricochet analysis** (optic): it shows him where a shot goes after it bounces: if he knows where somebody is and there's a hard wall or floor to use, he can bank one round their cover at -3, and the cover doesn't count; -1 on quick-draws.
 
 ### Heavy stub pistol, 'Magnum Tithe' pattern
 
-**Heavy stub pistol, 'Magnum Tithe' pattern** (rare, 11 TV; after the Death and Taxes in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **It takes its cut first.** An Administratum tax collector's pistol, with the seal stamped into the slide. The needle's built into the grip, so it only bites when he squeezes. Strings of 3, recoil 3; 12 rounds. **Built in, for good:** **Tithe needle** (grip): it takes blood and gives back a shot of something cold and clear: before a string he can pay 5 HP, and every shot in it is +2; not when he's Badly hurt or worse.
+**Heavy stub pistol, 'Magnum Tithe' pattern** (rare, 11 TV; after the Death and Taxes in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **It takes its cut first.** An Administratum tax collector's pistol, with the seal stamped into the slide. There's a needle in the grip, and it only bites when he squeezes hard. Strings of 3, recoil 3; 12 rounds. **Built in, for good:** **Tithe needle** (grip): a needle goes into his palm: it takes some of his blood (5 HP) and gives him a combat drug back, so his hands go dead steady and every shot in that string is +2; it works on him, not on the bullet; not when he's Badly hurt or worse.
 
 ### Heavy stub pistol, 'Magnum Velvet' pattern
 
@@ -1340,7 +1340,7 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Smart stub pistol, 'Ironside Argus' pattern
 
-**Smart stub pistol, 'Ironside Argus' pattern** (rare, 14 TV; after the Genjiroh in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **Four eyes, and they're all on somebody.** The frame's packed with cogitator, so it's heavy for the little rounds it fires: recoil 1. The rounds sit in two rows, so the magazine holds a lot. Strings of 4, recoil 1; 24 rounds. **Built in, for good:** **Four-eye locator** (optic): as the short move he marks up to four people he can see; for 3 beats his shots at them take no -1 for switching between them, and it remembers their faces: he'd know one of them again, whatever they're wearing; blind in a jamming field. **Shock-coil kit** (coil): after a hit, +1 on his next roll against that target (6 charges a fight).
+**Smart stub pistol, 'Ironside Argus' pattern** (rare, 18 TV; after the Genjiroh in Cyberpunk 2077; the player's list, Ash on Ostrava day 56; numbers the DM's). **Four eyes, and somebody's home behind them.** The frame's packed with cogitator, so it's heavy for the little rounds it fires: recoil 1. The rounds sit in two rows, so the magazine holds a lot. Strings of 4, recoil 1; 24 rounds. **Built in, for good:** **Spirit analyzer** (optic): MARK, the short move: up to four people he can see; for 3 beats his shots at them take no -1 for switching between them. SCAN: it reads an item or a face and sends it to a slate; once it has a name for a face it never forgets it, whatever they're wearing. LINK: it can talk to nearly any machine (a lock, a cogitator, a vox, a turret), and the spirit hacks it by itself: d20 + 4 against 15, the beat's main thing, one try a day on each; miss by 5 or more and the machine knows it was touched. Blind in a jamming field. **Shock-coil kit** (coil): after a hit, +1 on his next roll against that target (6 charges a fight).
 
 **Call of Duty**
 

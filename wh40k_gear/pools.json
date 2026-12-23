@@ -5929,7 +5929,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Redhand' burst pattern (heretical, Khorne: a Down gives him 5 HP; being hurt costs him nothing; it whispers)",
+  "name": "Battle rifle, 'Rampart Redhand' burst pattern (heretical, Khorne: a Down gives him 5 HP; being hurt makes him shoot better; it whispers)",
   "tv": 17,
   "cat": "stub",
   "rarity": "R",
@@ -5950,7 +5950,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Squall' pattern (+1 aimed; a clip that reloads his other pistol)",
+  "name": "Heavy stub pistol, 'Magnum Squall' pattern (+1 aimed; a clip that reloads his other pistol for free)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -5964,7 +5964,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Galvan' pattern (shocks do him half; then its hits jump to the next man)",
+  "name": "Submachine gun, 'Ironside Galvan' pattern (shooting it builds charge; 2 charges stun, disarm or kill powered gear)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6020,7 +6020,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: a 7-inch barrel; strings of 8; Handling +1; recoil 4)",
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a 7-inch barrel; strings of 8; Handling +2; recoil 4)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6041,7 +6041,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: hand-made, never jams from dirt; few slots)",
+  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: a hand-made bullpup, never jams from dirt; Handling +1; few slots)",
   "tv": 8,
   "cat": "stub",
   "rarity": "U",
@@ -6076,7 +6076,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Carom' pattern (banks shots off walls round cover, at -3; strings of 3)",
+  "name": "Battle rifle, 'Rampart Carom' pattern (ricochet analysis: banks shots off walls round cover, at -3; strings of 3)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
@@ -6097,8 +6097,8 @@
   "sellers": "BF"
  },
  {
-  "name": "Smart stub pistol, 'Ironside Argus' pattern (marks four people: no penalty switching between them; remembers faces)",
-  "tv": 14,
+  "name": "Smart stub pistol, 'Ironside Argus' pattern (a machine spirit that marks four people, scans, remembers faces and hacks)",
+  "tv": 18,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
