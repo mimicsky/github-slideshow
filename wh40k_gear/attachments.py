@@ -380,7 +380,9 @@ NOT_ROLLED = [
 ]
 
 # Guns with limited attachment slots (day 47): only these slots roll (special ammo always can).
-SLOTLIMIT = [(re.compile(r"magnum wedge"), {"muzzle", "grip", "sleeve", "mag", "trigger", "load", "tape"}),  # the lens and the wedge fill the rest (day 56)
+SLOTLIMIT = [(re.compile(r"rampart relic"), {"load"}),  # nobody drills a relic (day 56)
+             (re.compile(r"solid alpinist"), {a[3] for a in A} - {"under"}),  # the piton gun is under the barrel (day 56)
+             (re.compile(r"magnum wedge"), {"muzzle", "grip", "sleeve", "mag", "trigger", "load", "tape"}),  # the lens and the wedge fill the rest (day 56)
              (re.compile(r"scorpion mk ii"), {"optic", "laser", "grip", "mag", "trigger", "load", "tape"}),  # the compact Scorpion (day 56)
              (re.compile(r"farmer's pump|three-shooter|harrow|trinity|holdout|cutpurse|las luger"), {"load", "tape"}),
              (re.compile(r"service stub pistol|steadfast"), {"load", "muzzle", "tape"}),

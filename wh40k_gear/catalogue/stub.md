@@ -856,7 +856,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Autogun, 'Solid Alpinist' pattern
 
-**Autogun, 'Solid Alpinist' pattern** (uncommon, 4 TV; based on the SG 550; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Its magazines clip together side by side: the first reload of a fight is free** (if he has a spare). Strings of 5; 30 rounds.
+**Autogun, 'Solid Alpinist' pattern** (uncommon, 7 TV; based on the SG 550; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A mountain regiment's rifle: it gets him above them.** Under the barrel there's a piton gun with 20 m of thin line. **He fires a spike into a wall or a ledge up to ~20 m away** (a DEX roll against the spot; the beat's main thing) **and it holds him and his kit.** 3 spikes. Climbing it is ~5 m a beat, and **hanging off it he shoots at no penalty** (anyone else on a rope is -2). **From above, +1 on his shots,** on top of cover not counting from up there. See-through magazines clip together side by side: he always knows what's left, and **the first reload of a fight is free** (if he has a spare). The piton gun fills the under-barrel slot. Strings of 5, recoil 3; 30 rounds.
 
 ### Autogun, 'Solid Tadpole' bullpup pattern
 
@@ -906,7 +906,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Battle rifle, 'Rampart Relic' clip-fed pattern
 
-**Battle rifle, 'Rampart Relic' clip-fed pattern** (uncommon, 4 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Eight rounds in a steel clip, and the clip flies out with a ping when it's empty: the reload is the short move, but everyone within ~20 m knows he's dry.** Semi-auto strings of 3, recoil 3.
+**Battle rifle, 'Rampart Relic' clip-fed pattern** (epic, 40 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A holy relic that still shoots.** A gold eagle spreads its wings across the receiver, silver scrollwork runs down to the muzzle, and silver wire is set into dark, oiled wood. Cut small along the stock are the names of everybody who ever carried it. (The gold and silver are for looks: no bonus.) **Its rounds are silver-jacketed and blessed: against daemons they count as a blessed weapon** (daemon flesh can't shrug them). On anybody else they're heavy auto. Eight to a silver clip, 2 TV a clip; ordinary heavy auto fits too, without the blessing. **When the clip flies out empty it rings like a chapel bell: every friend within ~20 m gets +1 on his next roll, and +2 if it's a break check.** Everybody else within ~20 m knows he's empty. **The reload is the short move.** Semi-auto strings of 3, recoil 3. Nobody drills holes in a relic: no attachments.
 
 ### Battle rifle, 'Rampart Angel' jumper's pattern
 
@@ -1014,7 +1014,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Heavy stub pistol, 'Magnum Sandhawk' pattern
 
-**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 8 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A hand-breaker: a solid hit goes through one armour level more.** Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1.
+**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 8 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A hand-breaker with a round of its own:** a fat .50 slug that no other pistol takes (1 TV a box). **It gets through one armour level more than heavy stub: AP 3.** Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1.
 
 ### Heavy stub revolver, 'Magnum Constrictor' pattern
 
@@ -1104,7 +1104,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Gravedigger' pattern
 
-**Marksman rifle, 'Rampart Gravedigger' pattern** (uncommon, 8 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow and heavy-handed: if he hasn't moved this beat, every solid hit does + 5 damage.** Handling -1. Strings of 2, recoil 3; 12 rounds.
+**Marksman rifle, 'Rampart Gravedigger' pattern** (rare, 14 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A heretic's gun, and the dead do the work.** Its rounds are cast from coffin nails and packed with grave dirt; they hit like any heavy auto round, no harder. **But if he hasn't moved this beat, a solid hit wakes the ground: cold hands come up through it and hold whoever he hit.** They can't leave the spot until the end of their next beat (a STR roll of 15 tears loose, and takes the beat; Astartes and vehicles don't notice). It works on any floor, a ship's deck too. **It keeps count:** a notch cuts itself into the stock for everybody it puts Down, **and every fifth notch takes 10 HP out of him.** The Inquisition burns the gun and whoever's holding it. Handling -1. Strings of 2, recoil 3; 12 rounds (its own, 2 TV a box; ordinary heavy auto fits, and does nothing strange).
 
 ### Sniper rifle, 'Siege Murmur' pattern
 

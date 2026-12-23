@@ -5985,11 +5985,11 @@
   "sellers": "MBF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (standing still, a solid hit does + 5; strings of 2)",
-  "tv": 8,
+  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (heretical: stand still, and a solid hit has dead hands hold them for a beat; every fifth Down costs him 10 HP)",
+  "tv": 14,
   "cat": "stub",
-  "rarity": "U",
-  "sellers": "MBF"
+  "rarity": "R",
+  "sellers": "B"
  },
  {
   "name": "Grenade launcher, 'Brood' crawler pattern (brass spiders chase the target: dive 18; ~40 m)",
@@ -6293,8 +6293,8 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Alpinist' pattern (SG 550; first reload of a fight free; strings of 5)",
-  "tv": 4,
+  "name": "Autogun, 'Solid Alpinist' pattern (a piton gun and 20 m of line; no penalty shooting off a rope; +1 from above; first reload free)",
+  "tv": 7,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
@@ -6377,11 +6377,11 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (M1 Garand; 8-round clip; the reload is the short move; it pings when empty)",
-  "tv": 4,
+  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (relic, gold and silver: blessed silver rounds; the empty clip rings like a bell, +1 for every friend near; reload is the short move)",
+  "tv": 40,
   "cat": "stub",
-  "rarity": "U",
-  "sellers": "MBF"
+  "rarity": "X",
+  "sellers": "BF"
  },
  {
   "name": "Battle rifle, 'Rampart Angel' jumper's pattern (FG 42; airborne penalty 1 less; +1 prone; strings of 4)",
@@ -6559,11 +6559,11 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (Desert Eagle .50; a solid hit goes one armour level further; STR 35; 7 rounds)",
+  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (its own fat .50 round: AP 3; STR 35; 7 rounds)",
   "tv": 8,
   "cat": "stub",
   "rarity": "R",
-  "sellers": "MBF"
+  "sellers": "BF"
  },
  {
   "name": "Heavy stub revolver, 'Magnum Constrictor' pattern (Colt Python; +1 aimed; never jams; 6 rounds)",
