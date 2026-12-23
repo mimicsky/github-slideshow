@@ -2208,7 +2208,7 @@ recoil and people hit a lot of shots'): **1** las weapons (lasguns, hellguns, la
 guns that used to have none (plasma, needle); **2** stub and auto pistols; **3** autoguns on burst, SMGs and machine
 pistols, shotguns, revolvers, hand cannons, heavy belt stubbers braced; **4** bolt weapons, heavy belt stubbers on the
 move, anti-materiel rifles. **Every catalogue entry that states its own recoil reads 2 higher** (its 'recoil 0' from a
-heavy frame or a mount is 2, 'recoil 1' is 3, 'recoil 2' is 4); **an entry that says 'no recoil' reads 1.** Bows,
+heavy frame or a mount is 2, 'recoil 1' is 3, 'recoil 2' is 4); **an entry that says 'no recoil' reads 1.** **The day-56 guns are the exception: their entries already give the real number** (catalogue stub.md, the second batch and the player's game guns). Bows,
 melta (one shot a beat) and flamers have none. Recoil reducers (compensators, weighted grips, bipods, mounts, Slam
 strings) still take off what they say.
 **Handling (set by the player, Ash on Ostrava day 48; replaces the old '+X / -X on swapping' on guns and parts).** A

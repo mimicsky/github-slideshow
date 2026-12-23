@@ -6076,7 +6076,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Flatiron' pattern (full-auto heavy auto: strings of 5, recoil 3)",
+  "name": "Battle rifle, 'Rampart Flatiron' pattern (full-auto heavy auto: strings of 5, recoil 4)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
@@ -6111,7 +6111,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Hemstitch' pattern (burst of 3 at recoil 1, or one shot at +2)",
+  "name": "Battle rifle, 'Rampart Hemstitch' pattern (burst of 3 at recoil 2, or one shot at +2)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -6174,7 +6174,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 0; strings of 3; 8-shell drum)",
+  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 1; strings of 3; 8-shell drum)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -6314,7 +6314,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 1; +1 aimed past ~30 m)",
+  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 2; +1 aimed past ~30 m)",
   "tv": 2,
   "cat": "stub",
   "rarity": "C",
@@ -6342,7 +6342,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 0, Handling +2; -2 past ~60 m; strings of 3)",
+  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 1, Handling +2; -2 past ~60 m; strings of 3)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
@@ -6356,7 +6356,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Light machine gun, 'Solid Harvester' pattern (RPK; 75-round drum, strings of 8; braced recoil 1; takes Serf mags)",
+  "name": "Light machine gun, 'Solid Harvester' pattern (RPK; 75-round drum, strings of 8; braced recoil 2; takes Serf mags)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -6468,7 +6468,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Steady' pattern (MP 40; recoil 0; strings of 5; jams on 1-2)",
+  "name": "Submachine gun, 'Ironside Steady' pattern (MP 40; recoil 1; strings of 5; jams on 1-2)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "C",
@@ -6496,7 +6496,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Semi-auto carbine, 'Ironside Ledger' folding pattern (Kel-Tec SUB-2000; folds in half: +3 to hide; strings of 4, recoil 0)",
+  "name": "Semi-auto carbine, 'Ironside Ledger' folding pattern (Kel-Tec SUB-2000; folds in half: +3 to hide; strings of 4, recoil 1)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "C",
@@ -6517,7 +6517,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Stub pistol, 'Ironside Sculpt' pattern (CZ 75; recoil 0, strings of 4; 15 rounds)",
+  "name": "Stub pistol, 'Ironside Sculpt' pattern (CZ 75; recoil 1, strings of 4; 15 rounds)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -6552,7 +6552,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 1; Handling -2)",
+  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 2; Handling -2)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",

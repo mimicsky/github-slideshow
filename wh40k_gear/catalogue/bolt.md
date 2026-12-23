@@ -92,7 +92,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ## Bolt pistol, 'Throne Herald' micro-rocket pattern
 
-**Bolt pistol, 'Throne Herald' micro-rocket pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Little rockets, not bolts: each hit also catches anyone within ~2 m for half.** Strings of 2, recoil 2; STR 20; 8 rockets (its own ammo, 2 TV for 8).
+**Bolt pistol, 'Throne Herald' micro-rocket pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Little rockets, not bolts: each hit also catches anyone within ~2 m for half.** Strings of 2, recoil 3; STR 20; 8 rockets (its own ammo, 2 TV for 8). (The recoil is the real number: don't add 2.)
 
 ## Storm bolter, 'Throne Armageddon' pattern
 

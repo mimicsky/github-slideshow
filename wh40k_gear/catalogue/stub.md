@@ -838,7 +838,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ## Real-world guns, the second batch (day 56)
 
-Added at the player's word, Ash on Ostrava day 56 ('just start adding real world guns'; 'so many weapons it would be unpredictable what somebody would carry, and each has its own unique style'). **The rounds do the hurting; each gun has its own lean instead.** What an entry doesn't say is the family's usual. Every slot unless it says otherwise.
+Added at the player's word, Ash on Ostrava day 56 ('just start adding real world guns'; 'so many weapons it would be unpredictable what somebody would carry, and each has its own unique style'). **The rounds do the hurting; each gun has its own lean instead.** What an entry doesn't say is the family's usual. **The recoil printed here is the real number** (written after the day-48 raise): don't add 2. Every slot unless it says otherwise.
 
 **The Solid ones: Autogun rounds.**
 
@@ -868,7 +868,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Autogun, 'Solid Grunt' burst pattern
 
-**Autogun, 'Solid Grunt' burst pattern** (common, 2 TV; based on the M16A4; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three rounds a pull and never more: strings of 3, recoil 1.** A long barrel: **+1 on aimed shots past ~30 m.** 30 rounds.
+**Autogun, 'Solid Grunt' burst pattern** (common, 2 TV; based on the M16A4; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three rounds a pull and never more: strings of 3, recoil 2.** A long barrel: **+1 on aimed shots past ~30 m.** 30 rounds.
 
 ### Autogun, 'Solid Ancestor' pattern
 
@@ -884,7 +884,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Semi-auto carbine, 'Solid Errand' pattern
 
-**Semi-auto carbine, 'Solid Errand' pattern** (common, 1 TV; based on the M1 Carbine; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A rifle for people who aren't riflemen: light and soft, recoil 0, Handling +2.** Weak at a distance: -2 past ~60 m. Semi-auto strings of 3; 15 rounds.
+**Semi-auto carbine, 'Solid Errand' pattern** (common, 1 TV; based on the M1 Carbine; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A rifle for people who aren't riflemen: light and soft, recoil 1, Handling +2.** Weak at a distance: -2 past ~60 m. Semi-auto strings of 3; 15 rounds.
 
 ### Autogun, 'Solid Chameleon' convertible pattern
 
@@ -892,7 +892,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Light machine gun, 'Solid Harvester' pattern
 
-**Light machine gun, 'Solid Harvester' pattern** (uncommon, 6 TV; based on the RPK; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A Serf with a long heavy barrel, a bipod and a 75-round drum;** it takes Serf magazines too. Strings of 8; braced, recoil 1. Changing the drum takes the whole beat. No barrel swaps. **Pinned Fire.**
+**Light machine gun, 'Solid Harvester' pattern** (uncommon, 6 TV; based on the RPK; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A Serf with a long heavy barrel, a bipod and a 75-round drum;** it takes Serf magazines too. Strings of 8; braced, recoil 2. Changing the drum takes the whole beat. No barrel swaps. **Pinned Fire.**
 
 **The Rampart ones: [Heavy auto rounds](#heavy-auto-rounds).**
 
@@ -906,11 +906,11 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Battle rifle, 'Rampart Relic' clip-fed pattern
 
-**Battle rifle, 'Rampart Relic' clip-fed pattern** (uncommon, 4 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Eight rounds in a steel clip, and the clip flies out with a ping when it's empty: the reload is the short move, but everyone within ~20 m knows he's dry.** Semi-auto strings of 3, recoil 2.
+**Battle rifle, 'Rampart Relic' clip-fed pattern** (uncommon, 4 TV; based on the M1 Garand; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Eight rounds in a steel clip, and the clip flies out with a ping when it's empty: the reload is the short move, but everyone within ~20 m knows he's dry.** Semi-auto strings of 3, recoil 3.
 
 ### Battle rifle, 'Rampart Angel' jumper's pattern
 
-**Battle rifle, 'Rampart Angel' jumper's pattern** (rare, 9 TV; based on the FG 42; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Made for people who fall out of the sky: a jumper's penalty for firing in the air is 1 less with it.** A 20-round magazine out of the side: **+1 lying flat.** Strings of 4, recoil 2.
+**Battle rifle, 'Rampart Angel' jumper's pattern** (rare, 9 TV; based on the FG 42; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Made for people who fall out of the sky: a jumper's penalty for firing in the air is 1 less with it.** A 20-round magazine out of the side: **+1 lying flat.** Strings of 4, recoil 3.
 
 ### Hunting rifle, 'Rampart Scout' bolt-action pattern
 
@@ -930,15 +930,15 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Light machine gun, 'Rampart Zipper' pattern
 
-**Light machine gun, 'Rampart Zipper' pattern** (rare, 18 TV; based on the MG 42; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The fastest belt gun there is, and it sounds like cloth tearing: strings of 16, suppression -3.** Recoil 3, Handling -2. It eats a 50-round belt in three strings and wants **a barrel swap every 50 shots** (the short move). **Pinned Fire.**
+**Light machine gun, 'Rampart Zipper' pattern** (rare, 18 TV; based on the MG 42; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The fastest belt gun there is, and it sounds like cloth tearing: strings of 16, suppression -3.** Recoil 4, Handling -2. It eats a 50-round belt in three strings and wants **a barrel swap every 50 shots** (the short move). **Pinned Fire.**
 
 ### Light machine gun, 'Rampart Platter' pattern
 
-**Light machine gun, 'Rampart Platter' pattern** (uncommon, 8 TV; based on the DP-27; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A 47-round pan on top, like a dinner plate.** So few parts that **it never seizes, however dirty.** Strings of 6; braced, recoil 1. Changing the pan takes the whole beat. **Pinned Fire.**
+**Light machine gun, 'Rampart Platter' pattern** (uncommon, 8 TV; based on the DP-27; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A 47-round pan on top, like a dinner plate.** So few parts that **it never seizes, however dirty.** Strings of 6; braced, recoil 2. Changing the pan takes the whole beat. **Pinned Fire.**
 
 ### Battle rifle, 'Rampart Walker' pattern
 
-**Battle rifle, 'Rampart Walker' pattern** (uncommon, 7 TV; based on the BAR (Browning Automatic Rifle); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Walking fire: he can walk 10 m, not 5, and still fire his whole string with no penalty.** Heavy: Handling -1. Strings of 4, recoil 2; 20 rounds.
+**Battle rifle, 'Rampart Walker' pattern** (uncommon, 7 TV; based on the BAR (Browning Automatic Rifle); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Walking fire: he can walk 10 m, not 5, and still fire his whole string with no penalty.** Heavy: Handling -1. Strings of 4, recoil 3; 20 rounds.
 
 **The Ironside ones: Stub rounds.**
 
@@ -948,7 +948,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Submachine gun, 'Ironside Burper' drum pattern
 
-**Submachine gun, 'Ironside Burper' drum pattern** (common, 1.5 TV; based on the PPSh-41; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **71 rounds in a drum and a rate to match: strings of 12, recoil 2.** -2 past ~40 m. Changing the drum takes the whole beat, standing still.
+**Submachine gun, 'Ironside Burper' drum pattern** (common, 1.5 TV; based on the PPSh-41; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **71 rounds in a drum and a rate to match: strings of 12, recoil 3.** -2 past ~40 m. Changing the drum takes the whole beat, standing still.
 
 ### Submachine gun, 'Ironside Helix' pattern
 
@@ -960,7 +960,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Submachine gun, 'Ironside Steady' pattern
 
-**Submachine gun, 'Ironside Steady' pattern** (common, 1.5 TV; based on the MP 40; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **So slow he can count them: recoil 0.** Strings of 5; a folding stock; 32 rounds. Hold it by the magazine and it jams: a natural 1-2.
+**Submachine gun, 'Ironside Steady' pattern** (common, 1.5 TV; based on the MP 40; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **So slow he can count them: recoil 1.** Strings of 5; a folding stock; 32 rounds. Hold it by the magazine and it jams: a natural 1-2.
 
 ### Submachine gun, 'Ironside Owl' top-fed pattern
 
@@ -976,7 +976,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Semi-auto carbine, 'Ironside Ledger' folding pattern
 
-**Semi-auto carbine, 'Ironside Ledger' folding pattern** (common, 1.5 TV; based on the Kel-Tec SUB-2000; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It folds in half like a book: +3 to hide, and opening it is part of the draw.** It takes any Ironside pistol's magazines. Semi-auto strings of 4, recoil 0; 17 rounds.
+**Semi-auto carbine, 'Ironside Ledger' folding pattern** (common, 1.5 TV; based on the Kel-Tec SUB-2000; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It folds in half like a book: +3 to hide, and opening it is part of the draw.** It takes any Ironside pistol's magazines. Semi-auto strings of 4, recoil 1; 17 rounds.
 
 ### Stub pistol, 'Ironside Duty' pattern
 
@@ -988,7 +988,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Stub pistol, 'Ironside Sculpt' pattern
 
-**Stub pistol, 'Ironside Sculpt' pattern** (uncommon, 2.5 TV; based on the CZ 75; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The slide rides inside the frame, low in the hand: recoil 0, strings of 4.** 15 rounds.
+**Stub pistol, 'Ironside Sculpt' pattern** (uncommon, 2.5 TV; based on the CZ 75; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The slide rides inside the frame, low in the hand: recoil 1, strings of 4.** 15 rounds.
 
 ### Stub pistol, 'Ironside Broomhandle' clip-fed pattern
 
@@ -1006,11 +1006,11 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Heavy SMG, 'Magnum Hose' pattern
 
-**Heavy SMG, 'Magnum Hose' pattern** (common, 2 TV; based on the MAC-10; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It empties itself before he's finished aiming: strings of 14, recoil 3,** 30 rounds gone in about two beats. One-handed. -2 past ~15 m.
+**Heavy SMG, 'Magnum Hose' pattern** (common, 2 TV; based on the MAC-10; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It empties itself before he's finished aiming: strings of 14, recoil 4,** 30 rounds gone in about two beats. One-handed. -2 past ~15 m.
 
 ### Heavy SMG, 'Magnum Typewriter' drum pattern
 
-**Heavy SMG, 'Magnum Typewriter' drum pattern** (uncommon, 5 TV; based on the Thompson M1928; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A 50-round drum and five kilos of steel to soak it up: strings of 8, recoil 1.** Handling -2.
+**Heavy SMG, 'Magnum Typewriter' drum pattern** (uncommon, 5 TV; based on the Thompson M1928; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A 50-round drum and five kilos of steel to soak it up: strings of 8, recoil 2.** Handling -2.
 
 ### Heavy stub pistol, 'Magnum Sandhawk' pattern
 
@@ -1018,15 +1018,15 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Heavy stub revolver, 'Magnum Constrictor' pattern
 
-**Heavy stub revolver, 'Magnum Constrictor' pattern** (uncommon, 4 TV; based on the Colt Python; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The smoothest action a gunsmith ever cut: +1 on aimed shots, and it never jams.** Strings of 3, recoil 2; 6 rounds.
+**Heavy stub revolver, 'Magnum Constrictor' pattern** (uncommon, 4 TV; based on the Colt Python; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The smoothest action a gunsmith ever cut: +1 on aimed shots, and it never jams.** Strings of 3, recoil 3; 6 rounds.
 
 ### Heavy stub revolver, 'Magnum Colonel' top-break pattern
 
-**Heavy stub revolver, 'Magnum Colonel' top-break pattern** (uncommon, 3 TV; based on the Webley Mk VI; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It breaks open at the top and throws its empties over his shoulder: with a speedloader, all six go in with the short move.** Strings of 3, recoil 2.
+**Heavy stub revolver, 'Magnum Colonel' top-break pattern** (uncommon, 3 TV; based on the Webley Mk VI; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It breaks open at the top and throws its empties over his shoulder: with a speedloader, all six go in with the short move.** Strings of 3, recoil 3.
 
 ### Semi-auto carbine, 'Magnum Bargain' pattern
 
-**Semi-auto carbine, 'Magnum Bargain' pattern** (common, 1 TV; based on the Hi-Point carbine; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ugly, heavy and cheap, and it can't be broken: swung, it's a medium club.** Handling -1. Semi-auto strings of 3, recoil 1; 10 rounds.
+**Semi-auto carbine, 'Magnum Bargain' pattern** (common, 1 TV; based on the Hi-Point carbine; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ugly, heavy and cheap, and it can't be broken: swung, it's a medium club.** Handling -1. Semi-auto strings of 3, recoil 2; 10 rounds.
 
 **The Breach ones: Shotgun shells and the close blast.**
 
@@ -1036,7 +1036,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Pump shotgun, 'Breach Duckboard' trench pattern
 
-**Pump shotgun, 'Breach Duckboard' trench pattern** (uncommon, 3 TV; based on the Winchester 1897 trench gun; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Hold the trigger down and just keep pumping: strings of 5, recoil 3.** A steel heat shield and a bayonet lug. A 5-shell tube, so one string empties it.
+**Pump shotgun, 'Breach Duckboard' trench pattern** (uncommon, 3 TV; based on the Winchester 1897 trench gun; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Hold the trigger down and just keep pumping: strings of 5, recoil 4.** A steel heat shield and a bayonet lug. A 5-shell tube, so one string empties it.
 
 ### Double-barrel shotgun, 'Breach Coachman' pattern
 
@@ -1044,17 +1044,17 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Auto-shotgun, 'Breach Cassette' bullpup pattern
 
-**Auto-shotgun, 'Breach Cassette' bullpup pattern** (rare, 12 TV; based on the Pancor Jackhammer; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ten shells in a sealed cassette, full auto: strings of 4, recoil 2. A spare full cassette can be set on the floor as a shrapnel mine** (explosives.md, Traps): a beat. Handling -1. Bullpup.
+**Auto-shotgun, 'Breach Cassette' bullpup pattern** (rare, 12 TV; based on the Pancor Jackhammer; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ten shells in a sealed cassette, full auto: strings of 4, recoil 3. A spare full cassette can be set on the floor as a shrapnel mine** (explosives.md, Traps): a beat. Handling -1. Bullpup.
 
 ### Triple-barrel shotgun, 'Breach Trefoil' pattern
 
-**Triple-barrel shotgun, 'Breach Trefoil' pattern** (uncommon, 2 TV; based on the Chiappa Triple Threat; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three barrels, a different load in each, and he picks which he fires.** Strings of 3, recoil 1; three shells; it breaks open like a farm gun.
+**Triple-barrel shotgun, 'Breach Trefoil' pattern** (uncommon, 2 TV; based on the Chiappa Triple Threat; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three barrels, a different load in each, and he picks which he fires.** Strings of 3, recoil 2; three shells; it breaks open like a farm gun.
 
 **The Siege ones: .50 rounds, as the other Siege rifles.**
 
 ### Battle rifle, 'Siege Ursa' bullpup pattern
 
-**Battle rifle, 'Siege Ursa' bullpup pattern** (rare, 18 TV; based on the ASh-12.7; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A .50 made for corridors: Handling 0 for all its size, strings of 3, recoil 3.** -2 past ~100 m. STR 40. 10 rounds. Bullpup.
+**Battle rifle, 'Siege Ursa' bullpup pattern** (rare, 18 TV; based on the ASh-12.7; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A .50 made for corridors: Handling 0 for all its size, strings of 3, recoil 4.** -2 past ~100 m. STR 40. 10 rounds. Bullpup.
 
 ### Hunting rifle, 'Siege Elephant' double pattern
 
@@ -1062,17 +1062,17 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ## Guns from the player's games (day 56)
 
-The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex Legends, Halo and Fortnite, done as 40k. **Same as the real-world ones: the ammo family decides the punch, each gun has its own lean** (Solid autogun, Rampart heavy auto, Ironside stub, Magnum heavy stub, Breach shells, Siege .50). His own **Last Word** is already on his hip, so it isn't here.
+The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex Legends, Halo and Fortnite, done as 40k. **Same as the real-world ones: the ammo family decides the punch, each gun has its own lean** (Solid autogun, Rampart heavy auto, Ironside stub, Magnum heavy stub, Breach shells, Siege .50). His own **Last Word** is already on his hip, so it isn't here. **The recoil printed here is the real number** (written after the day-48 raise): don't add 2.
 
 **Destiny 2**
 
 ### Heavy stub revolver, 'Magnum Nettle' pattern
 
-**Heavy stub revolver, 'Magnum Nettle' pattern** (rare, 12 TV; after the Thorn in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A barbed thing that shoots rot: whoever it hits loses 5 more HP at the start of his next beat, once a beat** (antitoxin or a medic's patch stops it). Owning one is a burning matter: it's a heretic's gun. Strings of 3, recoil 2; 9 rounds.
+**Heavy stub revolver, 'Magnum Nettle' pattern** (rare, 12 TV; after the Thorn in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A barbed thing that shoots rot: whoever it hits loses 5 more HP at the start of his next beat, once a beat** (antitoxin or a medic's patch stops it). Owning one is a burning matter: it's a heretic's gun. Strings of 3, recoil 3; 9 rounds.
 
 ### Marksman rifle, 'Rampart Courier' pattern
 
-**Marksman rifle, 'Rampart Courier' pattern** (uncommon, 9 TV; after the MIDA Multi-Tool in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A messenger's rifle: while it's in his hands his short move is 8 m, not 5, and a sprint is 30.** Semi-auto strings of 3, recoil 1; 14 rounds.
+**Marksman rifle, 'Rampart Courier' pattern** (uncommon, 9 TV; after the MIDA Multi-Tool in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A messenger's rifle: while it's in his hands his short move is 8 m, not 5, and a sprint is 30.** Semi-auto strings of 3, recoil 2; 14 rounds.
 
 ### Heavy stub pistol, 'Magnum Leech' burst pattern
 
@@ -1084,7 +1084,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Moonhare' pattern
 
-**Marksman rifle, 'Rampart Moonhare' pattern** (rare, 11 TV; after The Jade Rabbit in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Patience pays: hit the same person with two body shots, and the next shot at his head costs nothing extra (+0, not +5).** Then it starts again. White lacquer and a painted hare. Strings of 3, recoil 2; 15 rounds.
+**Marksman rifle, 'Rampart Moonhare' pattern** (rare, 11 TV; after The Jade Rabbit in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Patience pays: hit the same person with two body shots, and the next shot at his head costs nothing extra (+0, not +5).** Then it starts again. White lacquer and a painted hare. Strings of 3, recoil 3; 15 rounds.
 
 ### Stub pistol, 'Ironside Ratcatcher' gang pattern
 
@@ -1092,7 +1092,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Four-barrel autogun, 'Solid Kennel' pattern
 
-**Four-barrel autogun, 'Solid Kennel' pattern** (rare, 10 TV; after the Cerberus+1 in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Four barrels, all at once and none of them straight: inside ~10 m a hit rolls its damage twice.** -2 past ~20 m. Strings of 2, recoil 3; 28 rounds, four a pull.
+**Four-barrel autogun, 'Solid Kennel' pattern** (rare, 10 TV; after the Cerberus+1 in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Four barrels, all at once and none of them straight: inside ~10 m a hit rolls its damage twice.** -2 past ~20 m. Strings of 2, recoil 4; 28 rounds, four a pull.
 
 ### Autogun, 'Solid Primer' pattern
 
@@ -1104,7 +1104,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Gravedigger' pattern
 
-**Marksman rifle, 'Rampart Gravedigger' pattern** (uncommon, 8 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow and heavy-handed: if he hasn't moved this beat, every solid hit does + 5 damage.** Handling -1. Strings of 2, recoil 2; 12 rounds.
+**Marksman rifle, 'Rampart Gravedigger' pattern** (uncommon, 8 TV; after the Haunted Earth in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow and heavy-handed: if he hasn't moved this beat, every solid hit does + 5 damage.** Handling -1. Strings of 2, recoil 3; 12 rounds.
 
 ### Sniper rifle, 'Siege Murmur' pattern
 
@@ -1112,11 +1112,11 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Battle rifle, 'Rampart Rapier' burst pattern
 
-**Battle rifle, 'Rampart Rapier' burst pattern** (uncommon, 7 TV; after the Redrix's Estoc in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It speeds up when it's winning: the beat after he puts somebody Down with it, his string is 2 shots longer.** Strings of 3, recoil 1; 24 rounds.
+**Battle rifle, 'Rampart Rapier' burst pattern** (uncommon, 7 TV; after the Redrix's Estoc in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It speeds up when it's winning: the beat after he puts somebody Down with it, his string is 2 shots longer.** Strings of 3, recoil 2; 24 rounds.
 
 ### Heavy stub revolver, 'Magnum Rosary' pattern
 
-**Heavy stub revolver, 'Magnum Rosary' pattern** (uncommon, 5 TV; after the Rose in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Light and quick on its feet: +2 on quick-draws, and no penalty on his first shot after running.** Strings of 3, recoil 1; 6 rounds. Beads on the grip.
+**Heavy stub revolver, 'Magnum Rosary' pattern** (uncommon, 5 TV; after the Rose in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Light and quick on its feet: +2 on quick-draws, and no penalty on his first shot after running.** Strings of 3, recoil 2; 6 rounds. Beads on the grip.
 
 ### Autogun, 'Solid Gilder' pattern
 
@@ -1134,7 +1134,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Battle rifle, 'Rampart Flatiron' pattern
 
-**Battle rifle, 'Rampart Flatiron' pattern** (uncommon, 7 TV; after the VK-47 Flatline in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Heavy auto on full auto: strings of 5,** where every other Rampart rifle manages 3 or 4. It kicks like it: recoil 3. 20 rounds.
+**Battle rifle, 'Rampart Flatiron' pattern** (uncommon, 7 TV; after the VK-47 Flatline in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Heavy auto on full auto: strings of 5,** where every other Rampart rifle manages 3 or 4. It kicks like it: recoil 4. 20 rounds.
 
 ### Stub pistol, 'Ironside Starter' pattern
 
@@ -1154,11 +1154,11 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Battle rifle, 'Rampart Hemstitch' pattern
 
-**Battle rifle, 'Rampart Hemstitch' pattern** (uncommon, 6 TV; after the Hemlok Burst AR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A switch and two good answers: a burst (strings of 3, recoil 1) or a single (one shot at +2).** 24 rounds.
+**Battle rifle, 'Rampart Hemstitch' pattern** (uncommon, 6 TV; after the Hemlok Burst AR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A switch and two good answers: a burst (strings of 3, recoil 2) or a single (one shot at +2).** 24 rounds.
 
 ### Twin-barrel SMG, 'Ironside Seesaw' pattern
 
-**Twin-barrel SMG, 'Ironside Seesaw' pattern** (uncommon, 3 TV; after the Alternator in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two barrels taking turns: when it jams, only one of them does, and he keeps firing half strings on the other.** Strings of 8, recoil 2; 26 rounds.
+**Twin-barrel SMG, 'Ironside Seesaw' pattern** (uncommon, 3 TV; after the Alternator in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two barrels taking turns: when it jams, only one of them does, and he keeps firing half strings on the other.** Strings of 8, recoil 3; 26 rounds.
 
 ### Submachine gun, 'Ironside Magpie' pattern
 
@@ -1166,7 +1166,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Shotgun pistol, 'Breach Triplet' pattern
 
-**Shotgun pistol, 'Breach Triplet' pattern** (uncommon, 2.5 TV; after the Mozambique in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A shotgun that rides in a holster (a sidearm): three barrels, a small spread.** Strings of 3, recoil 2; -2 past ~10 m; 6 shells.
+**Shotgun pistol, 'Breach Triplet' pattern** (uncommon, 2.5 TV; after the Mozambique in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A shotgun that rides in a holster (a sidearm): three barrels, a small spread.** Strings of 3, recoil 3; -2 past ~10 m; 6 shells.
 
 ### Machine pistol, 'Ironside Rattlesnake' pattern
 
@@ -1174,7 +1174,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Yeoman' pattern
 
-**Marksman rifle, 'Rampart Yeoman' pattern** (uncommon, 10 TV; after the Longbow DMR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A sniper's rifle that doesn't wait for a bolt: strings of 3 at recoil 1, and +1 on aimed shots past ~60 m.** Handling -1; 10 rounds.
+**Marksman rifle, 'Rampart Yeoman' pattern** (uncommon, 10 TV; after the Longbow DMR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A sniper's rifle that doesn't wait for a bolt: strings of 3 at recoil 2, and +1 on aimed shots past ~60 m.** Handling -1; 10 rounds.
 
 ### Burst PDW, 'Ironside Lynx' SMG pattern
 
@@ -1182,13 +1182,13 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Auto-shotgun, 'Breach Metronome' pattern
 
-**Auto-shotgun, 'Breach Metronome' pattern** (uncommon, 5 TV; after the EVA-8 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow, steady and it never bucks: recoil 0.** Strings of 3; an 8-shell drum.
+**Auto-shotgun, 'Breach Metronome' pattern** (uncommon, 5 TV; after the EVA-8 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow, steady and it never bucks: recoil 1.** Strings of 3; an 8-shell drum.
 
 **Halo**
 
 ### Light machine gun, 'Solid Drumfire' pattern
 
-**Light machine gun, 'Solid Drumfire' pattern** (uncommon, 8 TV; after the M739 SAW in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A 72-round drum on something no bigger than a rifle: Handling 0.** Strings of 8, recoil 3 on the move, 2 braced. No barrel swaps. **Pinned Fire.**
+**Light machine gun, 'Solid Drumfire' pattern** (uncommon, 8 TV; after the M739 SAW in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A 72-round drum on something no bigger than a rifle: Handling 0.** Strings of 8, recoil 4 on the move, 3 braced. No barrel swaps. **Pinned Fire.**
 
 ### Submachine gun, 'Ironside Flank' caseless pattern
 
@@ -1196,45 +1196,45 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Picket' bullpup pattern
 
-**Marksman rifle, 'Rampart Picket' bullpup pattern** (uncommon, 9 TV; after the M392 DMR in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Steady work: every shot after the first at the same person is +1 more than the last** (that string). A 3x sight built in (it fills the optic slot). Strings of 3, recoil 1; 15 rounds. Bullpup.
+**Marksman rifle, 'Rampart Picket' bullpup pattern** (uncommon, 9 TV; after the M392 DMR in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Steady work: every shot after the first at the same person is +1 more than the last** (that string). A 3x sight built in (it fills the optic slot). Strings of 3, recoil 2; 15 rounds. Bullpup.
 
 ### Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern
 
-**Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern** (rare, 8 TV; after the M6C/SOCOM in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A heavy pistol nobody hears past ~10 m, with a smart sight in the frame: +1 on aimed shots** (it fills the muzzle and optic slots). Strings of 3, recoil 1; 12 rounds.
+**Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern** (rare, 8 TV; after the M6C/SOCOM in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A heavy pistol nobody hears past ~10 m, with a smart sight in the frame: +1 on aimed shots** (it fills the muzzle and optic slots). Strings of 3, recoil 2; 12 rounds.
 
 ### Shotgun pistol, 'Breach Bruiser' drum pattern
 
-**Shotgun pistol, 'Breach Bruiser' drum pattern** (uncommon, 3.5 TV; after the Mauler in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A drum shotgun for one hand with a blade under the grip: shoot and punch in one beat: one free swing with the blade (light) after a string.** Strings of 2, recoil 2; 5 shells; -2 past ~10 m.
+**Shotgun pistol, 'Breach Bruiser' drum pattern** (uncommon, 3.5 TV; after the Mauler in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **A drum shotgun for one hand with a blade under the grip: shoot and punch in one beat: one free swing with the blade (light) after a string.** Strings of 2, recoil 3; 5 shells; -2 past ~10 m.
 
 ### Spike autogun, 'Solid Barb' pattern
 
-**Spike autogun, 'Solid Barb' pattern** (uncommon, 5 TV; after the Spiker in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **It throws red-hot spikes: a solid hit stays in him: 3 more damage next beat, unless somebody pulls it out.** Two blades under the barrel (a medium blade). -2 past ~40 m. Strings of 5, recoil 2; 40 spikes (its own ammo).
+**Spike autogun, 'Solid Barb' pattern** (uncommon, 5 TV; after the Spiker in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **It throws red-hot spikes: a solid hit stays in him: 3 more damage next beat, unless somebody pulls it out.** Two blades under the barrel (a medium blade). -2 past ~40 m. Strings of 5, recoil 3; 40 spikes (its own ammo).
 
 ### Heavy stub pistol, 'Magnum Adjutant' officer's pattern
 
-**Heavy stub pistol, 'Magnum Adjutant' officer's pattern** (uncommon, 6 TV; after the M6B in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **An officer's sidearm: hard chrome and a 2x sight on top: +1 on aimed shots past ~15 m** (it fills the optic slot). Whoever wears one looks in charge. Strings of 3, recoil 1; 8 rounds.
+**Heavy stub pistol, 'Magnum Adjutant' officer's pattern** (uncommon, 6 TV; after the M6B in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **An officer's sidearm: hard chrome and a 2x sight on top: +1 on aimed shots past ~15 m** (it fills the optic slot). Whoever wears one looks in charge. Strings of 3, recoil 3; 8 rounds.
 
 ### Heavy stub pistol, 'Magnum Legend' pattern
 
-**Heavy stub pistol, 'Magnum Legend' pattern** (rare, 12 TV; after the M6D in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **The pistol that shoots like a rifle: no -2 until past ~60 m, and a headshot costs +3, not +5.** A 2x sight built in. Strings of 3, recoil 2; STR 25; 12 rounds.
+**Heavy stub pistol, 'Magnum Legend' pattern** (rare, 12 TV; after the M6D in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **The pistol that shoots like a rifle: no -2 until past ~60 m, and a headshot costs +3, not +5.** A 2x sight built in. Strings of 3, recoil 3; STR 25; 12 rounds.
 
 ### Battle rifle, 'Rampart Triad' burst pattern
 
-**Battle rifle, 'Rampart Triad' burst pattern** (uncommon, 7 TV; after the BR55 in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Three rounds that walk up a man: if the first two of a string hit, the third is a headshot at no extra cost.** A 2x sight built in (it fills the optic slot). Strings of 3, recoil 1; 36 rounds.
+**Battle rifle, 'Rampart Triad' burst pattern** (uncommon, 7 TV; after the BR55 in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Three rounds that walk up a man: if the first two of a string hit, the third is a headshot at no extra cost.** A 2x sight built in (it fills the optic slot). Strings of 3, recoil 2; 36 rounds.
 
 **Fortnite**
 
 ### Submachine gun, 'Ironside Mirage' pattern
 
-**Submachine gun, 'Ironside Mirage' pattern** (rare, 10 TV; after the Veiled Precision SMG in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A strip of chameleoline runs up the sling and over his shoulders: when he sprints with it, he blurs: +3 to the number for shots at him that beat.** Strings of 7, recoil 1; 21 rounds.
+**Submachine gun, 'Ironside Mirage' pattern** (rare, 10 TV; after the Veiled Precision SMG in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A strip of chameleoline runs up the sling and over his shoulders: when he sprints with it, he blurs: +3 to the number for shots at him that beat.** Strings of 7, recoil 2; 21 rounds.
 
 ### Breaching pistol, 'Magnum Wedge' heavy stub pattern
 
-**Breaching pistol, 'Magnum Wedge' heavy stub pattern** (rare, 8 TV; after the Lancehead Pistol in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A pistol for doors: any hit on light cover breaks it, two hits break half cover, and it blows a lock in a shot.** On people, heavy stub. Strings of 2, recoil 3; 12 rounds.
+**Breaching pistol, 'Magnum Wedge' heavy stub pattern** (rare, 8 TV; after the Lancehead Pistol in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **A pistol for doors: any hit on light cover breaks it, two hits break half cover, and it blows a lock in a shot.** On people, heavy stub. Strings of 2, recoil 4; 12 rounds.
 
 ### Pump shotgun, 'Breach Thunderclap' double pattern
 
-**Pump shotgun, 'Breach Thunderclap' double pattern** (uncommon, 5 TV; after the Thunder Shotgun in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two shells at once, every pull: one roll, + 5 damage, recoil 4.** Strings of 2; 8 shells, loaded two at a time.
+**Pump shotgun, 'Breach Thunderclap' double pattern** (uncommon, 5 TV; after the Thunder Shotgun in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two shells at once, every pull: one roll, + 5 damage, recoil 5.** Strings of 2; 8 shells, loaded two at a time.
 
 ## Shotgun shells (special loads)
 

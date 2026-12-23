@@ -67,7 +67,7 @@ vent): **with the spare barrel it carries, a beat; with no spare, it has to cool
 
 ## Heavy belt stubber, 'Siege Firefly' pattern
 
-**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every round's a little bomb: each hit also catches anyone within ~2 m for half.** Slow: strings of 2, recoil 2. .50 explosive rounds, a 24-round belt. STR 40 on the move.
+**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every round's a little bomb: each hit also catches anyone within ~2 m for half.** Slow: strings of 2, recoil 4. .50 explosive rounds, a 24-round belt. STR 40 on the move. (The recoil is the real number: don't add 2.)
 
 ## Heavy belt stubber, 'Siege Thunderhead' pattern
 
