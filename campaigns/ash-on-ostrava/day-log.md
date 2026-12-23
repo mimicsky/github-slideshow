@@ -60,3 +60,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1856 Tamsin writes KORREN on the white lantern (Vigil's last bearer, who died on Velk) and puts it on the river, the first light of the night. ~1908 Kell nearly at the palace.
 - ~1909-1925 Kell speaks to the square, rough and true ('We are the light'); the first lamp's lit; the river lights up behind Korren's lantern. Tamsin's team back to the black store to wait for Dray.
 - ~1926-1932 The plan for Dray: Tamsin on the landing as Sculley's old friend 'Tey'; Nessa and Tey up on the beams behind the boat.
+- ~0002 (day 56) The *Marsh Hen* comes in half an hour late; Dray doesn't like the look of Sculley's 'old friend'.
