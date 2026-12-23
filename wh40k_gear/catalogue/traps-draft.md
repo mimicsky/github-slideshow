@@ -1,4 +1,7 @@
-# DRAFT for the player's review (day 56): traps and sneaky gear. Nothing here is in the game until he says so.
+**APPROVED, all eight (the player, day 56: 'make most of them rare'), and MERGED into explosives.md (Traps; Nightmare gas), kit.md (Stummer; Spotter skull), pools.json and
+roll_enemy.py. Rarities as merged: rare, but the jaw trap and the wire kit uncommon. Kept for the record.**
+
+# DRAFT for the player's review (day 56): traps and sneaky gear
 
 The player's asks (Ash on Ostrava day 56): bear trap, claymore, a fire bomb on the floor, a melta trap, a web trap, a haywire mine,
 hallucinogen gas, a spotter skull, a stummer; "draft them all and let's see what's balanced". Numbers the DM's. 1 TV = 100 Thrones.

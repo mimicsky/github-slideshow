@@ -1526,11 +1526,60 @@
   "sellers": "BF"
  },
  {
-  "name": "Shrapnel mine",
+  "name": "Shrapnel mine (claymore: ~60 degree fan to ~8 m, frag punch, +10 within ~3 m; wire or clicker)",
   "tv": 3,
   "cat": "explosive",
   "rarity": "R",
   "sellers": "BF"
+ },
+ {
+  "name": "Jaw trap (bear trap: holds one leg, 2d6+1 and a limb wound; STR 15 to get out)",
+  "tv": 0.5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Wire kit (turns any grenade you own into a trap)",
+  "tv": 0.25,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Fire mine (~4 m alight; the ground burns 2 beats)",
+  "tv": 3,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MB"
+ },
+ {
+  "name": "Melta trap (one person, 4d6+8 through any armour)",
+  "tv": 8,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "AB"
+ },
+ {
+  "name": "Nightmare gas grenade (hallucinogen, ~5 m, 2 beats; CON 13; masks immune)",
+  "tv": 4,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stummer (swallows sound ~5 m: +3 Stealth; nobody inside can hear or talk)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Spotter skull (servo-skull: marks one target a beat, +1 for your side; finds traps at d20+4)",
+  "tv": 25,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
  },
  {
   "name": "Las pack",

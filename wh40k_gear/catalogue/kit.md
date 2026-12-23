@@ -1046,6 +1046,19 @@ Setting one: a minute out of a fight, a beat in one. Runs all night; ~300 m to t
   ready. A second buzz inside a few minutes: +2. **So it can be tripped on purpose** to pull a guard away.
 - **It talks to the tag by vox: a jammer over it keeps it quiet.**
 
+## Stummer
+
+**Stummer** (rare, 3 TV; Mechanicus, black market, Free Traders; the player's pick, Ash on Ostrava day 56; numbers the DM's). A belt box that
+swallows sound for **~5 m around: +3 on Stealth and on the quiet roll.** On or off: free. Gunshots still carry. **Nobody inside can hear or be
+heard, on a bead either:** hand signs only, and nobody hears a warning. ~10 minutes a cell. A sidearm slot.
+
+## Spotter skull (servo-skull)
+
+**Spotter skull** (rare, 25 TV; Mechanicus, Free Traders; the player's pick, Ash on Ostrava day 56; numbers the DM's). A servo-skull with a range-finder
+and a red lamp. Flies up to **~100 m** out from its owner. **Each beat it marks one person it can see: +1 for the owner's whole side on shots at them**
+(doesn't stack with a spotter's +2: the better one counts). It looks for traps and trip beams as it goes, **d20 + 4.** **Fragile: any hit that would
+get through flak drops it** (small and quick: +1 to hit). A jammer blinds it to its owner; scrapcode turns it.
+
 ## Vox-jammer rigs, Mark 1 and Mark 2
 
 (The player's designs, Ash on Ostrava day 56; numbers the DM's. The one-use version is the [grenade](explosives.md#vox-jammer-grenade). A

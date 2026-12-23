@@ -15,6 +15,35 @@ carapace, power armour on a solid hit. Setting it takes a beat (a natural 1 whil
 setting it sets it off). The beam can be spotted (Perception; easier in smoke or
 dust).
 
+## Traps (day 56)
+
+(The player's ideas, Ash on Ostrava day 56: approved, 'make most of them rare'; numbers the DM's.) **The same for every trap:**
+- **Setting it:** a minute out of a fight; in one, the beat's main thing. **An enemy's traps are placed before the Light go in, hidden,**
+  by the trip beam's d6 (kit.md, Trip beam).
+- **Seeing it:** whoever's in front and looking, **d20 + WIS (+ Perception, a tracker's +2) against 15** (scrap ones **12**). Miss by 1-2:
+  something's off, stop. Once seen it can be stepped over.
+- **Disarming: d20 + INT or DEX against 13;** a fail sets it off. It can be set off from far away too (a rock, a shot, a [remote detonator](#remote-detonator)).
+- **It doesn't care who steps on it,** the side that set it included.
+
+- **Jaw trap** (a bear trap; uncommon, 0.5 TV; scrap: black market, farms). One leg: **2d6 + 1 and a limb wound (-1).** Carapace and heavier stops
+  the damage, not the grip. **Held:** he can't move till he's out (his beat, a STR roll of 15; or an ally opens it with a beat).
+- **Wire kit** (uncommon, 0.25 TV; Munitorum, black market). A spool, two pegs and a pin clip: **any grenade you own becomes a trap.** It does what
+  it always does, where it sits. **No dive for whoever trips it; dive 15 for the rest.** This is the web trap (a web grenade), the haywire
+  mine (a haywire grenade) and the gas trap. The grenade's used up, the kit isn't.
+- **Shrapnel mine** (the claymore, but that name is a greatsword's here; rare, 3 TV; Munitorum, black market). Faces one way: **a ~60 degree fan
+  out to ~8 m, a frag's punch, 2d6 + 3 to everyone in it, + 10 within ~3 m.** On a wire, or by its own clicker (~50 m). Dive 15; none within ~3 m. Nothing behind it.
+- **Fire mine** (rare, 3 TV; Munitorum, black market). **~4 m of burning promethium:** caught, he's alight (next beat putting it out, or
+  he drops a step). **The ground burns 2 beats.** Dive 13. It closes a doorway more than it kills.
+- **Melta trap** (rare, 8 TV; Mechanicus, black market). **One person, ~1 m: 4d6 + 8, through any armour.** A vehicle: 3 hull points. Dive 15 halves it.
+  **Never two in one place.**
+
+## Nightmare gas grenade
+
+**Nightmare gas grenade** (rare, 4 TV; black market, Free Traders; the player's idea, Ash on Ostrava day 56; numbers the DM's). A hallucinogen: **a
+~5 m cloud for 2 beats.** Everyone in it, **CON save against 13; masks and rebreathers are immune.** A fail, **a d6 for his next beat: 1-2 he drops
+what he's holding and hides; 3-4 he freezes; 5-6 he attacks whoever's nearest,** friend or not. **Tamsin: -2 on rolls and he sees things; what he
+does stays the player's.** Launchers fire it like any gas.
+
 ## Air-frag 'blender' grenade
 
 **Air-frag 'blender' grenade** (player design, uncommon, 2 TV). Twice the

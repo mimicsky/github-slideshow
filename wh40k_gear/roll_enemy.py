@@ -295,16 +295,23 @@ GRENADES = {
 WARD = "Interceptor ward 'Little Saint' (stops 3 grenades, ~10 m)"
 BEAM = "Trip beam pair 'Tattletale' (alarm only; roll where it is: kit.md)"
 JAM1, JAM2 = "Vox-jammer rig, Mark 1 (jams everyone, ~30 m)", "Vox-jammer rig, Mark 2 (all but their key phrase, ~30 m)"
+WIRE = "Wire kit + a frag grenade (a trap; roll where it is: explosives.md, Traps)"
 SUPPORT = {
  "cultist": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade (stolen)","C"),("Synthskin patch","U"),(BEAM + " (stolen)","U"),
-             ("Vox-jammer grenade (stolen)","R"),(WARD + " (stolen)","R")],
+             ("Vox-jammer grenade (stolen)","R"),(WARD + " (stolen)","R"),
+             ("Bear trap (jaw trap)","U"),(WIRE,"U"),("Fire mine","R"),("Nightmare gas grenade","R")],
  "raider": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade","C"),("Photon flash grenade","U"),
-            ("Synthskin patch","U"),(BEAM,"U"),(JAM1,"R"),("Vox-jammer grenade","R"),(WARD + " (stolen)","R")],
- "pirate": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
- "traitor": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
+            ("Synthskin patch","U"),(BEAM,"U"),(JAM1,"R"),("Vox-jammer grenade","R"),(WARD + " (stolen)","R"),
+             ("Bear trap (jaw trap)","U"),(WIRE,"U"),("Shrapnel mine","R"),("Fire mine","R"),("Nightmare gas grenade","R")],
+ "pirate": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R"),
+             (WIRE,"U"),("Shrapnel mine","R"),("Stummer","R"),("Nightmare gas grenade","R")],
+ "traitor": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R"),
+             (WIRE,"U"),("Shrapnel mine","R"),("Fire mine","R"),("Melta trap","R")],
  "traitor_elite": [("2 smoke grenades","C"),("2 synthskin patches","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),(WARD,"U"),(BEAM,"U"),(JAM1,"U"),(JAM2,"R"),
-                   ("Spec flash grenade","R"),("Vox-jammer grenade","R")],
- "commoner": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Synthskin patch","U"),("Smoke grenade (old PDF stock)","U")],
+                   ("Spec flash grenade","R"),("Vox-jammer grenade","R"),
+             (WIRE,"U"),("Shrapnel mine","R"),("Melta trap","R"),("Stummer","R"),("Spotter skull (servo-skull)","R"),("Nightmare gas grenade","R")],
+ "commoner": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Synthskin patch","U"),("Smoke grenade (old PDF stock)","U"),
+             ("Bear trap (jaw trap)","U")],
 }
 backers = set(random.sample(range(count), max(count // 5, 1))) if count >= 3 else set()
 ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fight with guns
