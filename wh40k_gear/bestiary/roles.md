@@ -203,7 +203,8 @@ overheated, even with a backup weapon.*
 
 Wants to be close and loves close quarters. Clears cover by burning it, and **sprays
 fire over cover to suppress** whoever is behind it. Moves forward behind other
-troops. **The tank is a target**: a solid hit on it can make it burst. **On a burst,
+troops, or **comes in hot** behind his own fire (15 m a beat: Mauler, Coming in hot; day 56). **The tank is a target**: a solid hit on it can make it burst,
+**but it's on his back: only from the side or behind, or on a crit from the front** (day 56; a hand flamer's canister is on the gun: any side). **On a burst,
 roll a d6: 1-4, the flamer (the user) goes up in a ball of flame, and so does the
 floor around them: they **spend 2 beats putting themselves out**; 5-6, the weapon goes up in flames and they lose their next beat.**
 **A big flamer tank** (catalogue scrap.md, day 47) doubles the bursts, and its 1-4 burst also catches anyone within ~3 m.
@@ -553,7 +554,8 @@ Huge: a mutant, a renegade Ogryn, a penal monster. **Takes 2 more hits than a
 normal person before going Down** (two extra health steps: **starts at 7.0**). **Skin armour: flak** (an armour
 class under whatever it wears: codex Part 8, Armour class; the player, day 48; a gap shot still meets the skin; **not
 a commoner's big farmhand**, who is only a big man). Slow-witted and
-straightforward: walks at the nearest enemy and hits them. **Can throw big
+straightforward: goes at the nearest enemy and hits them, **coming in hot** (15 m a beat, a door held in front: Mauler, Coming
+in hot; day 56). **Can throw big
 objects or smash cover; either takes a beat.** Dumb: can be led into traps, and
 sometimes ignores orders.
 
@@ -1091,8 +1093,20 @@ solid hit or an Ogryn's blow shatters one).
 An executioner in heavy plates with a two-handed axe (a scrap great-axe, a headsman's axe, a chain axe, a
 power axe). **Armour one step better than its group.** **Its blows are heavy:** a chain or power axe goes
 through carapace; a scrap or headsman's axe goes through flak, and through carapace on a solid hit. **Cleave:**
-a blow that lands solid carries on into a second target in reach. **Slow:** it walks, never sprints, and never
-fires a gun. Best stopped before it arrives. **Abilities:** [Wide Slash](../catalogue/abilities.md#wide-slash) (its two-handed axe).
+a blow that lands solid carries on into a second target in reach. It never fires a gun: it comes on **hot** (below; it used
+to walk). Best stopped before it arrives. **Abilities:** [Wide Slash](../catalogue/abilities.md#wide-slash) (its two-handed axe).
+
+**Coming in hot (the player, Ash on Ostrava day 56; the mauler, the flamer and the brute / mutant: 'they're melee units and
+they rush like hell').** They were shot on the way in every time, so now they rush, and hide behind something as they come:
+- **15 m a beat** (it was about 10), and it's the whole beat. **If it brings a mauler or a brute into reach, one swing at the end of
+  it**; the full chain from the next beat. A flamer burns from the next beat.
+- **+2 to the number for shots from the front while they're coming** (it doesn't stack with real cover: the better one
+  counts). **The mauler** keeps its plates and axe up in front of it. **The brute** rips off whatever's there (a door, a hatch, a
+  table, a crate lid) and carries it; nothing to rip, no +2. **The flamer** lays fire down ahead and comes in behind the flames and the
+  smoke: one burst of his tank, good for the whole rush.
+- **Beating it:** the side or behind (no +2), fire and blasts, or break what they carry (a krak or a charge, Tavi's kind
+  of job; heavy hits as for light cover).
+- Mutant chargers and Ogryns keep their own charges; orks keep theirs.
 
 ## Mutant charger
 
