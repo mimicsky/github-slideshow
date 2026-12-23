@@ -1031,6 +1031,21 @@ main thing. **A small tank: 3 bursts a canister.**
 of up to 3. **Weak: past ~10 m a hit is half a step (0.5)**; standard stub against armour. **Reloading the strapped gun
 takes the whole beat.**
 
+## Interceptor ward, 'Little Saint' pattern
+
+**Interceptor ward, 'Little Saint' pattern** (*Custom, not traditional*; rare, 8 TV; Mechanicus, Munitorum, Free Traders; the player's
+design, Ash on Ostrava day 56: 'a little Mechanicus thing you put on the floor, and it takes out grenades'; numbers the DM's). A
+plasteel puck with a skull on top, one red eye that spins, and a ring of tiny las-emitters. A sidearm slot.
+- **Put it down and wake it: the short move.** It guards **~10 m all round** until the fight's over or it's empty. Picking it up: the short move.
+- **3 shots.** Every grenade, launcher round, mortar round or thrown charge that comes into its ring costs one: **a d6, 2-6 it bursts
+  in the air, harmless; 1 it gets through.** Smoke and gas burst too, at the edge of the ring instead of inside it. New emitters: 1 TV,
+  a beat.
+- **It only knows what's coming in:** its own side can throw out past it. **It can't stop** bullets, bolts, flames, a charge set by
+  hand, a person with bombs on, or anything thrown from inside the ring. **Rolled along the floor** (the throw at -2), a grenade goes under its eye.
+- **Beating it:** make it waste its 3 shots, get inside the ring, **shoot it** (a small target, +1; one hit that would get through flak
+  kills it), a haywire grenade, or scrapcode (roles.md, Tech-adept: 14; it's off, or it's his).
+- **You can see and hear it:** the eye ticks round, and it chirps when it fires.
+
 ## Auto-sentry, 'Siege Sentry' pattern
 
 **Auto-sentry, 'Siege Sentry' pattern** (gear; rare, 12 TV; Mechanicus, Munitorum, Free Traders; drafted with the player,

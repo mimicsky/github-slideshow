@@ -4529,6 +4529,13 @@
   "sellers": "B"
  },
  {
+  "name": "Smoke can (scrap smoke grenade: ~4 m for 2 beats; duds on a 1, slow on 2-3; -1 coughing in it)",
+  "tv": 0.1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
   "name": "Cracker bundle (firecracker flashbang: -2 within ~4 m; duds on 1-2)",
   "tv": 0.1,
   "cat": "explosive",
@@ -5227,6 +5234,13 @@
   "cat": "gear",
   "rarity": "U",
   "sellers": "MBF"
+ },
+ {
+  "name": "Interceptor ward, 'Little Saint' pattern (set it down: stops 3 grenades within ~10 m; a d6 of 1 gets through)",
+  "tv": 8,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
  },
  {
   "name": "Auto-sentry, 'Siege Sentry' pattern (tripod heavy belt stubber with an auspex trigger; fires on its own each beat; 2 belts)",

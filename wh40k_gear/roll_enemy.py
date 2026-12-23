@@ -269,11 +269,11 @@ BOMBS = [("Frag grenade","C"),("Pipe-bomb","C"),("Fire bomb (promethium)","C"),(
          ("Krak grenade","U"),("Choke gas grenade","U"),("Cult gas bottle (gas of their god)","U"),("Melta bomb","R")]
 # Grenadiers (the player, day 48): one extra random grenade, found or made, from their league's list, by wealth.
 GRENADES = {
- "cultist": [("Frag grenade","C"),("Fire bottle (scrap)","C"),("Tin-can bomb (scrap)","C"),
+ "cultist": [("Frag grenade","C"),("Smoke can (scrap)","C"),("Fire bottle (scrap)","C"),("Tin-can bomb (scrap)","C"),
              ("Pipe-bomb (frag, short fuse; a natural 1 goes off in hand)","U"),("Choke gas grenade","U"),
              ("Cult gas bottle (gas of their god)","U"),("Incendiary grenade","U"),("Air-frag 'blender' grenade","U"),
              ("Krak grenade (stolen)","R"),("Plasma grenade (stolen)","R")],
- "raider": [("Frag grenade","C"),("Fire bottle (scrap)","C"),("Tin-can bomb (scrap)","C"),("Smoke grenade","U"),
+ "raider": [("Frag grenade","C"),("Smoke can (scrap)","C"),("Fire bottle (scrap)","C"),("Tin-can bomb (scrap)","C"),("Smoke grenade","U"),
             ("Choke gas grenade","U"),("Incendiary grenade","U"),("Air-frag 'blender' grenade","U"),
             ("Krak grenade (stolen)","R"),("Plasma grenade (stolen)","R")],
  "pirate": [("Frag grenade","C"),("Smoke grenade","C"),("Fire bottle (scrap)","C"),("Breaching charge","U"),("Krak grenade","U"),
@@ -291,6 +291,20 @@ GRENADES = {
                    ("Spec flash grenade","R"),("Haywire grenade (machine-killer)","R"),("Vox-jammer grenade","R"),
                    ("Stun grenade (Arbites)","R"),("Psyker overload grenade","R"),("Sticky warp-shock grenade (Mechanicus)","R")],
 }
+# Support gear (the player, Ash on Ostrava day 56): one item for every five people, by wealth, on random members.
+WARD = "Interceptor ward 'Little Saint' (stops 3 grenades, ~10 m)"
+SUPPORT = {
+ "cultist": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade (stolen)","U"),("Synthskin patch","U"),
+             ("Vox-jammer grenade (stolen)","R"),(WARD + " (stolen)","R")],
+ "raider": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade","U"),("Photon flash grenade","U"),
+            ("Synthskin patch","U"),("Vox-jammer grenade","R"),(WARD + " (stolen)","R")],
+ "pirate": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
+ "traitor": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
+ "traitor_elite": [("2 smoke grenades","C"),("2 synthskin patches","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),(WARD,"U"),
+                   ("Spec flash grenade","R"),("Vox-jammer grenade","R")],
+ "commoner": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Synthskin patch","U"),("Smoke grenade (old PDF stock)","U")],
+}
+backers = set(random.sample(range(count), max(count // 5, 1))) if count >= 3 else set()
 ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fight with guns
 # Specialist kits (day 47): roles that are their kit always take the preset; a random kit keeps the role's desired
 # weapon (the preset kit's first piece) and randomises the off weapon.
@@ -441,6 +455,8 @@ for n in range(count):
             pre, kit = head.split("): ", 1)
             head = f"{pre}): {icon}{kit[len(icon_was):]}"
     if "(creature)" in head:  # a team's beast or walker: no kit, armour or stats of its own
+        rest = [m for m in range(n + 1, count) if m not in backers]
+        if n in backers and rest: backers.add(random.choice(rest))  # a beast carries no support gear: it goes to someone else
         print(f"{n+1}. {head}"); continue
     if icon_d is not None:  # the Icon d100, shown openly
         pre, kit = head.split("): ", 1)
@@ -485,6 +501,9 @@ for n in range(count):
     if role_d20 >= 16 and role == "grenadier":
         gren = pick(GRENADES[mk])
         line += f"  ** EXTRA GRENADE (grenadier; found/made): {gren}"
+    supp = pick(SUPPORT[mk]) if n in backers and mk in SUPPORT else None  # support gear (day 56)
+    if supp:
+        line += f"  ** SUPPORT: {supp}"
     if role_d20 >= 16 and role == "chem-doctor":  # the player, day 48: the ally gets the drug he rolled, not a flat +2
         named = [d for d in DRUGS if d.lower().split()[0] in head.lower()]
         pool_d = named or list(DRUGS)[:6]
@@ -509,6 +528,6 @@ for n in range(count):
     if fin:
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
     # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
-    for cl in carry_roll(kit_text, [extra, gren, found, epic], level, "two-man team" in head, league=mk,
+    for cl in carry_roll(kit_text, [extra, gren, supp, found, epic], level, "two-man team" in head, league=mk,
                          who=head + (" blessed" if blessed else "")):  # league/who: cult food on the random item (day 54)
         print(cl)

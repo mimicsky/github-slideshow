@@ -164,6 +164,14 @@ heavier shrug it** (half steps: the DM's pick at the player's call, day 48)**.**
 be kicked or thrown back).
 Not a pin grenade: no [Cook Off](abilities.md#cook-off).
 
+## Smoke can (scrap)
+
+**Smoke can** (common, 0.1 TV; black market; the player's idea, Ash on Ostrava day 56; anyone makes one in minutes from a can, oily
+rags and a fuse). The poor man's smoke grenade. **Light it** (the beat's move) **and throw it,** to ~15 m. **A cloud ~4 m wide for 2
+beats** (a real one is ~8 m for 2-3): no aimed shots through it, only blind ones. **A d6 when it lands: 1 a dud; 2-3 slow** (nothing
+till the next beat); **4-6 it goes up at once.** **Black and filthy:** anyone in it without a mask or rebreather coughs, -1 on rolls.
+No [Cook Off](abilities.md#cook-off) (a fuse, not a pin).
+
 ## Cracker bundle (firecracker flashbang)
 
 **Cracker bundle** (common, 0.1 TV; black market, festival stalls; the player's design, Ash on Ostrava day 47): four
