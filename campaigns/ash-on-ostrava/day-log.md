@@ -63,3 +63,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0002 (day 56) The *Marsh Hen* comes in half an hour late; Dray doesn't like the look of Sculley's 'old friend'.
 - ~0010 (day 56) The snatch: Tamsin takes Dray's gun hand off; the pistol goes off and hits Sculley in the leg; Nessa darts the rifleman; Tey drops on a poleman. Two shots, and the quay heard.
 - ~0010 (day 56) Dray and his three taken alive under the Lamps pier; Dace keeps the crowd off.
+- ~0012-0014 (day 56) Tamsin ties Dray's arm off and starts on him: he owns to carrying the jars from the *Tender* to the grain stairs for six years.
