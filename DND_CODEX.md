@@ -728,6 +728,18 @@ the player tries to break or win over.
   48; it was 'session', a unit the line-by-line interrogation no longer uses) **starts when hard methods begin on a
   prisoner and ends when the interrogator stops or leaves the room: one risk d20 per sitting.** Three
   sittings a day per prisoner at most before they pass out.
+- **The ultimatum (the player's design, Ash on Ostrava day 55).** One offer with two sides, no die. **One side:** something
+  they truly want or need, that they'd really take ('you walk free for all of it'). **The other side:** what happens if they
+  refuse, just as strong. **The DM answers as the character,** from their wants, needs and fears, written down hidden
+  before the offer is made. **Yes:** they break on the spot and tell everything they know, true. **Almost:** they say
+  what's missing. **No:** nothing lost, and the usual will checks go on.
+  - **Who takes one:** **low** (a hired hand, a guard, anyone scared or with something to lose): a fair one works at any
+    Will. **Middle** (an officer, a gang boss, a paid traitor): both sides have to hit the exact thing. **High** (a cult
+    priest, a fanatic): almost nothing would, only something they love more than their god, if there is one. Special
+    teams: never.
+  - **DM's additions:** one ultimatum a person, another only after learning something new about them or after an 'almost'.
+    It has to be in Tamsin's power to give; if either side is a bluff, the player rolls Deception first. His word stands:
+    a broken promise gets around.
 - **Reading them.** A Perception check reads their current Will: **20+** within
   1-2%, **15-19** within 5%, **10-14** within 10%, lower within 20% (or misread).
   The breaking point is never shown.
