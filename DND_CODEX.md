@@ -1014,8 +1014,9 @@ heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md
 - **After the takedown** they're out of stealth; going back in is step 1 again (their next main thing).
 - **An auspex finds them (the player, day 54):** whoever holds an auspex (Brenner's rig; an enemy vox/auspex) can sweep
   for a hidden sneak in its range, **as their beat's main thing: d20 + INT (+ a specialty that covers it: Brenner's tech
-  +2) against the sneak's d20 + DEX.** **Win: found** (they're seen: out of stealth). Lose: nothing on the screen. (The
-  enemy vox/auspex's own rule still stands: **their group can't be ambushed** while they're on the team.)
+  +2) against the sneak's d20 + DEX.** **Win: found** (they're seen: out of stealth). Lose: nothing on the screen. **An
+  ambush is the same roll** (the player, day 56; it used to be 'their group can't be ambushed'), and only while he's
+  watching it: a vox man who's jamming, listening or shooting that beat sees nothing (roles.md, Vox / auspex).
 
 ### Roll checklist (set by the player, Ash on Ostrava session 10; expanded day 34)
 

@@ -376,8 +376,16 @@ Surprise (the Light's first beat) means nobody's called yet. **Cap (the player, 
 
 - **Vox:** can hack into the party's comms and listen in, but can't cut them off.
   If the party talks on comms before the fight, the enemy may already know.
-- **Auspex:** the group **can't be ambushed** while they're on the team. Once the
-  action starts, they fight as normal.
+- **How they play it (the player, day 56): one thing at a time.** Each beat a vox/auspex picks **one** as their main
+  thing: **jam a call** (below), **listen in** (below), or **watch the auspex**; or they shoot like anyone else.
+- **Watching the auspex:** a roll, not a sure thing (it used to be 'the group can't be ambushed'): **d20 + INT (+ a tech
+  specialty) against the d20 + DEX** of whoever's sneaking up or lying in wait in its range (one roll for a group: their
+  best sneak). **Win: found.** They call it out, and nobody's surprised. **Miss by 1-2:** something's there, not what or
+  where. **Lose:** nothing on the screen.
+- **Jamming, listening or shooting: nobody's watching the screen,** and someone can get the jump on the group that beat.
+- **Outside a fight** (walking, going in somewhere) they're on the auspex unless they've been given something else to do.
+  The DM rolls it hidden and only says what they say ('Clear, boss'). The same for both sides: an enemy auspex can be
+  beaten too, or caught busy.
 
 - **Jamming the call (day 56, for Brenner; works both ways).** Anyone with a vox-caster can spend his beat's main thing
   jamming a call for help the beat it goes out: **d20 + INT (+ a tech specialty) against the caller's d20 + INT.** Win: the
