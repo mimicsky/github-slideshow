@@ -293,14 +293,16 @@ GRENADES = {
 }
 # Support gear (the player, Ash on Ostrava day 56): one item for every five people, by wealth, on random members.
 WARD = "Interceptor ward 'Little Saint' (stops 3 grenades, ~10 m)"
+BEAM = "Trip beam pair 'Tattletale' (alarm only; roll where it is: kit.md)"
+JAM1, JAM2 = "Vox-jammer rig, Mark 1 (jams everyone, ~30 m)", "Vox-jammer rig, Mark 2 (all but their key phrase, ~30 m)"
 SUPPORT = {
- "cultist": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade (stolen)","U"),("Synthskin patch","U"),
+ "cultist": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade (stolen)","C"),("Synthskin patch","U"),(BEAM + " (stolen)","U"),
              ("Vox-jammer grenade (stolen)","R"),(WARD + " (stolen)","R")],
- "raider": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade","U"),("Photon flash grenade","U"),
-            ("Synthskin patch","U"),("Vox-jammer grenade","R"),(WARD + " (stolen)","R")],
- "pirate": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
- "traitor": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
- "traitor_elite": [("2 smoke grenades","C"),("2 synthskin patches","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),(WARD,"U"),
+ "raider": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Smoke grenade","C"),("Photon flash grenade","U"),
+            ("Synthskin patch","U"),(BEAM,"U"),(JAM1,"R"),("Vox-jammer grenade","R"),(WARD + " (stolen)","R")],
+ "pirate": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
+ "traitor": [("Smoke grenade","C"),("Synthskin patch","C"),("Photon flash grenade","U"),(BEAM,"U"),(JAM1,"U"),("Trauma pack (one use)","U"),("Vox-jammer grenade","R"),(WARD,"R")],
+ "traitor_elite": [("2 smoke grenades","C"),("2 synthskin patches","C"),("Photon flash grenade","U"),("Trauma pack (one use)","U"),(WARD,"U"),(BEAM,"U"),(JAM1,"U"),(JAM2,"R"),
                    ("Spec flash grenade","R"),("Vox-jammer grenade","R")],
  "commoner": [("Smoke can (scrap)","C"),("Cracker bundle (firecracker flashbang)","C"),("Synthskin patch","U"),("Smoke grenade (old PDF stock)","U")],
 }

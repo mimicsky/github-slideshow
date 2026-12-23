@@ -506,6 +506,8 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Heavy belt stubber, 'Siege Junker' pattern (scrap)](heavy.md#heavy-belt-stubber-siege-junker-pattern-scrap)
 - [Heavy belt stubber, 'Siege Rattler' light pattern](heavy.md#heavy-belt-stubber-siege-rattler-light-pattern) (one man, on the move)
 - [Heavy belt stubber, 'Siege Whirlwind' rotary pattern](heavy.md#heavy-belt-stubber-siege-whirlwind-rotary-pattern) (spin-up, strings of 16)
+- [Trip beam, 'Tattletale' pattern](kit.md#trip-beam-tattletale-pattern) (gear: no bang, buzzes the owner; Perception 15 to see)
+- [Vox-jammer rigs, Mark 1 and Mark 2](kit.md#vox-jammer-rigs-mark-1-and-mark-2) (gear: ~30 m, on and off; Mark 1 jams everyone, Mark 2 all but a key phrase)
 - [Interceptor ward, 'Little Saint' pattern](kit.md#interceptor-ward-little-saint-pattern) (gear: stops 3 grenades within ~10 m, a d6 1 gets through)
 - [Auto-sentry, 'Siege Sentry' pattern](kit.md#auto-sentry-siege-sentry-pattern) (gear: fires on its own)
 - [Heavy belt stubber, 'Siege Pintle'](heavy.md#heavy-belt-stubber-siege-pintle-mounted-pattern) (mounted; barrel swap every 30 shots)

@@ -133,7 +133,7 @@ Anyone can use any of them, on themselves or someone in reach; no roll.)
 - **Keyed channels:** set to an encrypted channel (the Light's: THE LIGHT). A captured caster listens in until the
   channel is re-keyed.
 - **A long message or a relay takes the beat's main thing;** short calls on a bead are free.
-- **A vox-jammer** (grenade or rig: explosives.md) kills it inside its radius.
+- **A vox-jammer** (the grenade: explosives.md; the Mark 1 and Mark 2 rigs, below in this file) kills it inside its radius.
 - **Worn on the back: a solid hit from behind can smash it** (d6 1-2).
 - **Enemies call for help with it:** an enemy vox man, or
 anyone with a vox-caster, **spends his beat calling** as soon as the fight turns against them (on beat 1 if they
@@ -1030,6 +1030,36 @@ main thing. **A small tank: 3 bursts a canister.**
 **+5 to keep it hidden.** **A 3-round magazine** (codex Gear rules, Magazines: a spare is 0.1 TV), fired as a string
 of up to 3. **Weak: past ~10 m a hit is half a step (0.5)**; standard stub against armour. **Reloading the strapped gun
 takes the whole beat.**
+
+## Trip beam, 'Tattletale' pattern
+
+**Trip beam, 'Tattletale' pattern** (uncommon, 1 TV for a pair of posts; Munitorum, black market, Free Traders; the player's design,
+Ash on Ostrava day 56; numbers the DM's). Two thumb-sized posts and a hair-thin red beam between them, up to ~5 m apart. **No bang.
+When something breaks the beam, the owner's wrist tag buzzes: which beam, and nothing else.** Friend, enemy or a rat, it can't say.
+Setting one: a minute out of a fight, a beat in one. Runs all night; ~300 m to the tag.
+- **Where an enemy's beams are (rolled before the Light go in, hidden, in the DM notes): a d6 each:** 1 the main way in · 2 the back or side
+  way · 3 a stair, a ladder or a hatch · 4 the way round their flank · 5 right by what they're guarding · 6 somewhere odd (a roof, a drain, a vent).
+- **Seeing it:** whoever's in front and looking, **d20 + WIS (+ Perception, a tracker's +2) against 15.** Smoke, dust or rain shows it at once.
+  Miss by 1-2: a glint, something's there. Nobody looking: they walk into it.
+- **Once it's seen:** step over it or under it, no roll. **Turning it off: d20 + INT or DEX against 13** (Brenner, Tavi, Ferro); a fail trips it.
+- **When it's tripped, a d6 for the owner:** 1-2 he shrugs it off (a rat, his own patrol), 3-4 he sends one man to look, 5-6 they're all up and
+  ready. A second buzz inside a few minutes: +2. **So it can be tripped on purpose** to pull a guard away.
+- **It talks to the tag by vox: a jammer over it keeps it quiet.**
+
+## Vox-jammer rigs, Mark 1 and Mark 2
+
+(The player's designs, Ash on Ostrava day 56; numbers the DM's. The one-use version is the [grenade](explosives.md#vox-jammer-grenade). A
+'vox jammer' in an enemy's kit is a Mark 1 unless it says otherwise.) A belt box with a stub aerial and a fat switch; a sidearm slot.
+**Flip it on or off: free, once a beat.** It moves with whoever carries it. A las cell runs it for a whole fight.
+- **Mark 1** (uncommon, 8 TV; Mechanicus, black market, Free Traders). **Everyone's vox within ~30 m is dead, the carrier's side too:** beads,
+  casters, data-links, wrist tags, remote triggers. Orders only by shouting, no calling for help, no calling the ship, nobody can listen in.
+- **Mark 2** (rare, 20 TV; Mechanicus, Free Traders). **Set a key phrase** (a minute out of a fight, a beat in one) and share it: **sets
+  keyed to that phrase still work; everything else within ~30 m is dead.**
+  - **Its weak point is the phrase.** Anyone who has it is through: off a captured bead, out of a prisoner, or **a vox man inside the ring
+    working at it, his short move, d20 + INT (+ a tech specialty) against 16.** Miss by 1-2: he has half of it, +2 next time. Changing the phrase is a beat, and everyone on
+    the side has to be told.
+- **Beating either:** walk out of the ring, shoot the carrier or the box (a small target, +1), or find him: **a jammer is loud, so an auspex shows
+  which way it is at once, no roll.** Scrapcode and haywire kill it. An auspex, eyes and ears still work inside it.
 
 ## Interceptor ward, 'Little Saint' pattern
 

@@ -89,6 +89,7 @@ Open `wh40k_gear/bestiary/roles.md` for every role in the fight.
 ## Step 5: surprise, positions, the Light
 
 - **Surprise:** did they see us first? Re-rule it if the situation changes before the first shot (dm-calls, SLIP: surprise).
+- **Trip beams:** if the roster has any (`** SUPPORT: Trip beam`), roll where each one is now, hidden (a d6: catalogue kit.md, Trip beam), and write it in the block.
 - **Positions:** every group and every Light member, with distances. Saved now.
 - **Who is present from the Light.** Read the team list or positions line, not memory. For each of them:
   - health

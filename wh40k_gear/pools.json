@@ -5236,6 +5236,27 @@
   "sellers": "MBF"
  },
  {
+  "name": "Trip beam, 'Tattletale' pattern (pair of posts: no bang, buzzes the owner when anyone breaks the beam)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vox-jammer rig, Mark 1 (belt box, on and off: everyone's vox within ~30 m dead, yours too)",
+  "tv": 8,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Vox-jammer rig, Mark 2 (belt box: ~30 m, jams everything but sets keyed to your phrase)",
+  "tv": 20,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
   "name": "Interceptor ward, 'Little Saint' pattern (set it down: stops 3 grenades within ~10 m; a d6 of 1 gets through)",
   "tv": 8,
   "cat": "gear",
