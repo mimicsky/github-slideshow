@@ -538,5 +538,6 @@ for n in range(count):
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")
     # Carry (the player, day 52): carry gear, then ammo, then the random item, then the fit (traits come after, roll_ally.py)
     for cl in carry_roll(kit_text, [extra, gren, supp, found, epic], level, "two-man team" in head, league=mk,
-                         who=head + (" blessed" if blessed else "")):  # league/who: cult food on the random item (day 54)
+                         who=head + (" blessed" if blessed else ""),
+                         armoured=not re.search(r"no armour|padded|mesh|gas mask|boarding shield|cogitator shield", str(armour), re.I)):  # league/who: cult food (day 54); armoured: an armour rig needs armour under it (day 56)
         print(cl)

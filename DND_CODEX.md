@@ -2301,7 +2301,13 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | --- | --- |
 | Belt | 1 sidearm + 2 minis |
 | Pouch | 2 minis |
+| **Fanny pouch** (day 56) | 2 minis, **or** 1 sidearm-size thing; front or back, so **two at most** |
+| **Arm pouch** (day 56) | 1 mini, tied round the bicep; one an arm |
+| **Thigh belt** (day 56) | 4 minis: a strap round the thigh with four small pouches; one a leg (**a thigh takes a thigh belt or a holster, not both;** a hip holster still fits) |
+| **Sling pouch** (day 56) | 4 minis, worn across the chest; one |
+| **Dump pouch** (day 56) | 6 empty mags, or 4 minis grabbed in a hurry; one. **The empty goes in as part of the reload.** Without one it's on the floor where he reloaded, to pick up after |
 | Rig | 1 sidearm + 4 minis |
+| **Armour rig** (day 56) | 1 sidearm + 8 minis, buckled over armour (flak or heavier; with none it's an ordinary rig); it takes the rig's place |
 | Holster (hip or thigh) | 1 sidearm |
 | Sling | 1 primary |
 | Primary holster | 1 primary |
@@ -2316,6 +2322,8 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Satchel | 6 minis |
 | Heavy harness | 1 heavy weapon (both primary slots) + 4 minis for its feed |
 | Shield strap | 1 shield on the arm, or slung across the back (blocks a backpack while it's on the back) |
+
+**Loaded up (day 56, the DM's limit): more than 6 pieces of carry gear on one person rattles: -2 on Stealth.** Count every row above (each arm pouch is one).
 
 **Slings moved here from the attachments** (day 52): a sling is carry gear, not a gun part. **Sallow's quick-release
 sling** is her carry sling now and keeps its perk: **dropping the carbine to her chest or bringing it up costs nothing**
@@ -2333,10 +2341,11 @@ harness).
 | d20 | Carry gear |
 | --- | --- |
 | 1-2 | Belt |
-| 3-4 | Pouch |
+| 3-4 | Pouch: a d6 for its kind (day 56): 1-2 pouch, 3 fanny pouch, 4 arm pouch, 5 thigh belt, 6 sling pouch |
 | 5-6 | Holster (hip or thigh) |
 | 7-8 | Sling |
-| 9-10 | Rig |
+| 9 | Rig |
+| 10 | Armour rig (no armour on him: a rig) |
 | 11 | Shoulder rig |
 | 12 | Bandolier |
 | 13 | Satchel |
@@ -2348,7 +2357,7 @@ harness).
 | 19 | Backpack |
 | 20 | Big backpack |
 
-The common five (belt, pouch, holster, sling, rig) take two faces each, half the die; the other ten one face each,
+The common ones (belt, pouch, holster, sling) take two faces each; the rest one face each,
 roughly smallest to biggest, so a 20 is the big backpack.
 
 **Ammo:** each gun gets **d4 spare mags, cells or packs**, each one a mini (for a heavy, its belts, boxes or rounds; a
@@ -2374,6 +2383,10 @@ examples only; the roller never draws from a list.
 | 11 | **Food: one portion** (day 54) | a ration bar, a heel of bread, a tin, dried meat or fish; **a cultist's is untested** (Loot, Food on a body) |
 | 12 | **Food: two portions** (day 54) | two meals in one pocket; **a cultist's is untested** |
 
+**In the bag (the player, Ash on Ostrava day 56): someone who ROLLED a bag has bonus loot in it, more d12s on the same table: satchel +1,
+backpack +2, big backpack +3.** The roller prints ++ IN THE BAG. A bag his kit fills (a bag of 4 frags) gives none. Blow the man up and the
+bag's things go with him (the DM's call by what hit him).
+
 **Orks, T'au and Kroot have their own d12** (the player, day 55), the same shape and the same rule, types only: bestiary orks.md and tau.md, Pockets.
 
 - **It's carried:** it takes **1 mini, or none if it's tiny** like a picture (DM's call), and it goes through the fit
@@ -2389,8 +2402,8 @@ fits (the DM's defaults, day 52; the player may change them):
   medkit in a backpack's primary place). **A holster takes only a sidearm weapon; a sling or primary holster only a
   primary** (a gun, a heavy blade, bulky kit like a vox-caster); the frog, scabbard, harnesses, strap and shell belt only
   what their row says.
-- **One to a body:** a second belt, rig or shoulder rig, or a second pack (backpack or big backpack), is rolled again.
-  Pouches, holsters, slings, bandoliers and the rest can double up.
+- **One to a body:** a second belt, rig (either kind), shoulder rig or sling pouch, or a second pack (backpack or big backpack), is rolled again; **two at most:** fanny
+  pouches, arm pouches, thigh belts. Pouches, holsters, slings, bandoliers and the rest can double up.
 - **What goes in first:** weapons (biggest first), then the rest of the gear, then the ammo, then the random item (the
   roll order); what's left over is dropped. **A two-man team's loader carries the feed the gunner's harness can't** (that's
   what he's there for).

@@ -2506,6 +2506,76 @@
   "sellers": "MBF"
  },
  {
+  "name": "Arm pouch (tied round the bicep: 1 mini; one an arm)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Fanny pouch (2 minis or 1 sidearm-size thing; front or back)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Thigh belt (4 small pouches: 4 minis; one a leg)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sling pouch (across the chest: 4 minis)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dump pouch (6 empty mags, or 4 minis; the empty goes in as part of the reload)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Rig (chest: 1 sidearm + 4 minis)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Armour rig (over armour: 1 sidearm + 8 minis)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Satchel (6 minis)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Backpack (1 primary + 10 minis)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Big backpack (2 primaries + 15 minis)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
   "name": "Pistol holster (hip or chest)",
   "tv": 0.25,
   "cat": "gear",

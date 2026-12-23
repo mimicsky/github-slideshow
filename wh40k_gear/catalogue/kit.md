@@ -418,6 +418,15 @@ is part of the move.
 
 **Belt side-pouch** (common, 0.25 TV): two grenades or small kit, ready to grab.
 
+## Pouches, rigs and bags (carry gear, day 56)
+
+(The player's designs, Ash on Ostrava day 56; prices the DM's. What each holds and how many fit on a body: DND_CODEX Part 8, Gear rules, Carry. Sold by the Munitorum, the black market and Free Traders.)
+- **Arm pouch** (common, 0.1 TV) · **fanny pouch** (common, 0.1 TV) · **thigh belt** (common, 0.25 TV) · **sling pouch** (common, 0.25 TV) · **dump pouch**
+  (common, 0.1 TV; a floppy open-topped bag on the hip for empty mags).
+- **Already covered:** a second long gun on the back is the **primary holster** (below); a knife in a boot is the **blade frog / sheath**.
+- **Rig** (common, 0.5 TV) · **armour rig** (uncommon, 1 TV), buckled over the plate.
+- **Satchel** (common, 0.25 TV) · **backpack** (common, 0.5 TV) · **big backpack** (uncommon, 1 TV).
+
 ## Primary holster and heavy harness (carry gear)
 
 **Folded into the carry system** (the player, Ash on Ostrava day 52): the old **back gun-scabbard / heavy sling mount** is

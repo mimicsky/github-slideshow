@@ -5,13 +5,14 @@ ammo, fitting); this file is that section in code, and the two must match. roll_
 person after his weapons, armour, extra and attachments; roll_ally.py prints the traits after it. Roll order (the
 player): weapons (the Icon check on the main weapon) and gear, then carry gear, then ammo, then the random item, then the
 fit, then traits (an Icon and finishes print with the weapons, before these: codex Gear rules, Icon weapons and Finish).
-It prints four lines:
+It prints four lines (five with a bag):
   ++ CARRY  how many pieces (d4, -1 poor, +1 rich or wealthy) and the d20 for each; the automatic ones (a heavy
             harness for a heavy gun, a shield strap for a shield) and any carry gear his kit names (a sling, a
             bandolier, a bag: a satchel, a chest rig)
   ++ AMMO   d4 spare mags, cells or packs for every gun, each one a mini (shotgun shells: 30 to a mini)
   ++ RANDOM ITEM  one d12 for the TYPE of one odd thing he has (the DM picks the item); it fits as 1 mini (a pocket);
             11-12 are FOOD (day 54): a cultist's food is UNTESTED (codex Part 8, Loot, Food on a body)
+  ++ IN THE BAG  bonus d12s for a bag he rolled (the player, day 56): satchel 1, backpack 2, big backpack 3
   ++ FIT    where everything rides, and what's DROPPED because it doesn't fit
 Quick test: python3 carry.py "kit text" [WEALTH]
 """
@@ -22,6 +23,12 @@ from attachments import TYPES, MTYPES
 GEAR = {
  "Belt": (0, 1, 2, None),
  "Pouch": (0, 0, 2, None),
+ "Fanny pouch": (0, 0, 2, None),             # 2 minis, or 1 sidearm-size thing instead; front or back, so two at most (day 56)
+ "Sling pouch": (0, 0, 4, None),             # across the chest (day 56)
+ "Dump pouch": (0, 0, 4, None),              # or 6 empty mags; bought, never rolled (day 56)
+ "Arm pouch": (0, 0, 1, None),               # tied round the bicep: one an arm (day 56)
+ "Thigh belt": (0, 0, 4, None),              # a strap round the thigh with four small pouches: one a leg (day 56)
+ "Armour rig": (0, 1, 8, None),              # worn over armour; no armour, it's an ordinary rig (day 56)
  "Rig": (0, 1, 4, None),
  "Holster": (0, 1, 0, "weapon"),            # hip or thigh: a sidearm weapon
  "Sling": (1, 0, 0, None),
@@ -38,8 +45,9 @@ GEAR = {
  "Heavy harness": (0, 0, 4, "feed"),         # + one heavy weapon (both primary slots); the 4 minis are its feed
  "Shield strap": (0, 0, 0, None),            # one shield, on the arm or across the back
 }
-# The d20 carry table: the common five (belt, pouch, holster, sling, rig) two faces each, the rest one, smallest to biggest.
-TABLE = [(2, "Belt"), (4, "Pouch"), (6, "Holster"), (8, "Sling"), (10, "Rig"),
+# The d20 carry table: belt, pouch, holster and sling two faces each, the rest one, smallest to biggest. A pouch (3-4) rolls a d6 for
+# its kind (day 56).
+TABLE = [(2, "Belt"), (4, "Pouch"), (6, "Holster"), (8, "Sling"), (9, "Rig"), (10, "Armour rig"),
          (11, "Shoulder rig"), (12, "Bandolier"), (13, "Satchel"), (14, "Blade frog / sheath"), (15, "Shell belt"),
          (16, "Grenade harness"), (17, "Primary holster"), (18, "Back scabbard"), (19, "Backpack"), (20, "Big backpack")]
 # The random item (the player, day 52; a d12 from day 54, 11-12 food): one d12 a person, after the ammo. The die gives the TYPE only; the DM picks the
@@ -60,7 +68,11 @@ ORK_ITEM = {1: "SHINY JUNK", 2: "TROPHY (off someone he killed)", 3: "BITZ (scra
 # Food on a body (the player, Ash on Ostrava day 54): the random item's 11-12, in a pocket like any random item. A
 # cultist's food is UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
 BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
-ONE_EACH = {"Belt", "Rig", "Shoulder rig"}  # one to a body: a second is rolled again (DM default, day 52)
+ONE_EACH = {"Belt", "Rig", "Shoulder rig", "Sling pouch", "Armour rig"}  # one to a body: a second is rolled again (DM default, day 52)
+POUCH_KIND = {1: "Pouch", 2: "Pouch", 3: "Fanny pouch", 4: "Arm pouch", 5: "Thigh belt", 6: "Sling pouch"}  # the d6 (day 56)
+TWO_EACH = {"Fanny pouch", "Arm pouch", "Thigh belt"}  # front and back, one an arm, one a leg
+CHEST = {"Rig", "Armour rig"}                # one rig on the chest, either kind (day 56)
+BAG_LOOT = {"Satchel": 1, "Backpack": 2, "Big backpack": 3}  # bonus random items for a bag he rolled (the player, day 56)
 PACKS = {"Backpack", "Big backpack"}         # one pack on the back, either kind
 RANK = {"M": 0, "S": 1, "P": 2, "H": 3}
 
@@ -85,14 +97,14 @@ STRAPPED = re.compile(r"strapped|lashed|chained to|vest of|wired with")
 BULKY = re.compile(r"vox-caster|vox caster|command vox|turret|sentry|banner|standard|colours|\bflag\b|on a pole|backpack cell")
 BIG = re.compile(r"med-?kit|medicae kit|auspex|scanner|demo (?:charge|satchel)|demo satchels|breaching charges?|mining charges?|"
                  r"krak charge|vox[- ]?jammer(?! grenade)|cutting torch|repair kit|map-slate|door-locker|lock-breaker|"
-                 r"magnoculars|\bicon\b")
+                 r"magnoculars|\bicon\b|trauma packs?|interceptor ward|stummer|bear trap|jaw trap|melta trap")
 AMMO = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|boxes|drums|missiles|darts)\b|"
                   r"(?:\bx?\d+|spare|extra) [\w' -]*?\b(pack|cell|canister|belt|mag|magazine|box|drum|missile)\b|speedloader|cylinder")
 GRENADE = re.compile(r"grenade|\bfrags?\b|\bkraks?\b|smoke|fire bottles?|fire bomb|pipe-bombs?|tin-can|cracker|gas bottle|"
                      r"melta bombs?|haywire|\bmines?\b")
 MINI = re.compile(r"stimm|\bdoses?\b|\bdrugs?\b|slaught|frenzon|quicksilver|antitoxin|dressings?|bandage|tourniquet|morphia|"
                   r"detonator|lock-?picks?|multi-key|spoof-tags?|vox-bead|lho|amasec|ration|candles|prayer[- ]?book|grimoire|"
-                  r"spice|id chits|\bseal\b|keys|gemstones|\bjar\b|cure-all|tonic|flare|dead-man's grip|garrotte|syringe spike")
+                  r"synthskin|salve|antitox|trip beam|wire kit|spice|id chits|\bseal\b|keys|gemstones|\bjar\b|cure-all|tonic|flare|dead-man's grip|garrotte|syringe spike")
 PLURAL_2 = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|boxes|drums|missiles|darts|grenades|frags|kraks|"
                       r"bottles|pipe-bombs|bombs|mines|stimms|doses|drugs|dressings)\b")  # 'stimms' with no number: 2
 WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
@@ -300,8 +312,8 @@ def fits(it, slot):
 PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
 LATE_P = PACKS_P  # a sling or primary holster holds only a primary (a gun, a heavy blade, bulky kit)
 HAND = [("in hand", "P")]  # any one weapon; the hand goes last, to whatever weapon has no other place
-MINIS = [(c, "M") for c in ("pockets", "Pouch", "Belt", "Rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
-        [(c, "S") for c in ("Belt", "Rig", "Shoulder rig")] + LATE_P
+MINIS = [(c, "M") for c in ("pockets", "Pouch", "Arm pouch", "Fanny pouch", "Thigh belt", "Sling pouch", "Belt", "Rig", "Armour rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
+        [(c, "S") for c in ("Belt", "Rig", "Armour rig", "Shoulder rig")] + LATE_P
 
 
 def order(it):
@@ -317,14 +329,14 @@ def order(it):
     if z == "P":
         return PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
     if z == "S" and "gun" in tg:
-        return [("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S")] + LATE_P + HAND
+        return [("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S")] + LATE_P + HAND
     if z == "S" and "blade" in tg:
-        return [("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"),
+        return [("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"),
                 ("Back scabbard", "P"), ("Holster", "S")] + LATE_P + HAND
     if z == "S" and "weapon" in tg:
-        return [("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P + HAND
+        return [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P + HAND
     if z == "S":
-        return [("Belt", "S"), ("Rig", "S"), ("Shoulder rig", "S")] + LATE_P
+        return [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S")] + LATE_P
     first = ([("Heavy harness", "M")] if "feed" in tg else []) + ([("Grenade harness", "M")] if "grenade" in tg else []) + \
             ([("Shell belt", "M")] if "loose" in tg else [])
     return first + MINIS
@@ -392,6 +404,12 @@ def fit(items, pieces, main=None):
         if held is not None and not place(held, carriers, {id(hand)}):
             hand["item"], spot["item"] = held, main  # it has nowhere else to go: it stays in hand
     tidy(carriers)
+    for it in [d for d in dropped if d["size"] == "S"]:  # an empty fanny pouch takes one sidearm-size thing instead of its 2 minis
+        pouch = next((c for c in carriers if c["name"] == "Fanny pouch" and all(s["item"] is None for s in c["slots"])), None)
+        if pouch:
+            for s in pouch["slots"]:
+                s["item"] = it
+            dropped = [d for d in dropped if d is not it]
     return carriers, dropped
 
 
@@ -444,8 +462,9 @@ def cult_food_note(league=None, who=""):
             f"if he's really a dupe, not a believer: a 1 only; the DM's call)")
 
 
-def roll(kit, gear, level, two_man=False, league=None, who=""):
-    """The carry lines for one person. kit: his weapon text; gear: his extra, found, epic and other carried things."""
+def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
+    """The carry lines for one person. kit: his weapon text; gear: his extra, found, epic and other carried things.
+    armoured: False if he wears none (an armour rig is then an ordinary rig)."""
     weapons, kit_items, named = parse([kit] + [g for g in gear if g])
     # carry gear: how many, which
     d4 = random.randint(1, 4)
@@ -456,12 +475,20 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
         for _ in range(20):
             d = random.randint(1, 20)
             p = next(name for top, name in TABLE if d <= top)
-            if (p in ONE_EACH and p in pieces) or (p in PACKS and PACKS & set(pieces)):
+            if p == "Pouch":
+                k = random.randint(1, 6)
+                p = POUCH_KIND[k]
+                d = f"{d}, pouch d6 {k}"
+            if p == "Armour rig" and not armoured:
+                p = "Rig"  # nothing to wear it over
+            if (p in ONE_EACH and p in pieces) or (p in PACKS and PACKS & set(pieces)) or (p in CHEST and CHEST & set(pieces)) \
+                    or (p in TWO_EACH and pieces.count(p) >= 2):
                 rolls.append(f"d20 {d} {p} (has one: again)")
                 continue
             rolls.append(f"d20 {d} {p}")
             pieces.append(p)
             break
+    bags = [p for p in pieces[len(named):] if p in BAG_LOOT]  # bags he rolled, not a bag his kit fills
     guns = [(w, t, k) for w, t, k in weapons if "gun" in w["tags"]]
     auto = []
     if any("heavy" in w["tags"] for w, t, k in guns):
@@ -494,6 +521,14 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
     item_line = (f"   ++ RANDOM ITEM (d12 {d10}): {(ORK_ITEM if league == 'ork' else RANDOM_ITEM)[d10]}; the DM picks the item to fit the person (usually logical, "
                  f"sometimes odd on purpose); 1 mini in the fit, none if it's tiny (DM's call)")
     extra_item = item("M", "random item", "kit", "random")
+    # the bag (the player, day 56): a bag he rolled holds bonus random items, types only, the same d12
+    bag_line, bonus = None, []
+    if bags:
+        dice = [random.randint(1, 12) for _ in range(sum(BAG_LOOT[b] for b in bags))]
+        bonus = [item("M", "bag item", "kit", "random", plural="bag items") for _ in dice]
+        types = ORK_ITEM if league == "ork" else RANDOM_ITEM
+        bag_line = ("   ++ IN THE BAG (" + ", ".join(f"{b} +{BAG_LOOT[b]}" for b in bags) + "): " + "; ".join(f"d12 {d} {types[d]}" for d in dice) +
+                    "; the DM picks each item" + (cult_food_note(league, who) if max(dice) >= 11 else ""))
     # fit: weapons biggest first (kit order within a size), then the gear, then the ammo, then the random item (the roll order)
     feed_heavy = any("heavy" in w["tags"] for w, t, k in guns)
     for it in kit_items:
@@ -505,7 +540,7 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
     things = [w for w in rest if w["size"] == "H"] + [w for w in rest if w["size"] == "X"] + ([main] if main else []) + \
              [w for w in rest if w["size"] == "P"] + [w for w in rest if w["size"] == "S" and "gun" in w["tags"]] + \
              [w for w in rest if w["size"] == "S" and "gun" not in w["tags"]] + \
-             [i for z in ("P", "S", "M") for i in kit_items if i["size"] == z] + ammo + [extra_item]
+             [i for z in ("P", "S", "M") for i in kit_items if i["size"] == z] + ammo + [extra_item] + bonus
     carriers, dropped = fit(things, pieces, main)
     where = []
     for c in carriers:
@@ -529,7 +564,7 @@ def roll(kit, gear, level, two_man=False, league=None, who=""):
         fit_line += " (the random item stays if it's tiny)"
     if d10 >= 11:
         item_line += cult_food_note(league, who)
-    return [head, ammo_line, item_line, fit_line]
+    return [head, ammo_line, item_line] + ([bag_line] if bag_line else []) + [fit_line]
 
 
 if __name__ == "__main__":
