@@ -1711,11 +1711,13 @@ faction (`roll_enemy.py TYPE COUNT WEALTH`). **Cultists, raiders, pirates, orks:
 
 | Wealth | Common / Uncommon / Rare | Notes |
 | --- | --- | --- |
-| Poor | 80 / 20 / 0 | Lots of scrap guns; found items never rare |
+| Poor | 80 / 20 / 0 | Lots of scrap guns (over half the main guns); found items never rare |
 | Steady | 70 / 25 / 5 | Some scrap guns |
 | Good | 55 / 35 / 10 | No scrap; real issue gear |
 | Rich | 40 / 45 / 15 | Armour one step better; **2% each carries an epic item** |
 | Wealthy | 25 / 50 / 25 | Armour one step better; **5% each carries an epic item**; leaders carry something exotic-looking |
+
+**The guns made from real ones are on almost every list (the player, Ash on Ostrava day 56: 'almost everybody can use them; cultists should definitely').** The Solids, Magnums, Rampart battle rifles, Breach shotguns, the Kasr lasguns and the Ironside and Orlock SMGs: **cultists, raiders, pirates, traitors and traitor elites all roll them** (elites only the uncommon and rare ones). **Kept back:** the commissar's and lieutenant's guns (their roles), the hellguns, bolt, plasma and Halberd (traitor elites), the big sniper and marksman rifles (traitors and up). Commoners and orks keep their own lists. Rarity still decides how often: a longer list is more variety, not more rares.
 
 **Armour by league (set with the player, Ash on Ostrava day 48).** **The league sets which armours can show up at
 all; wealth sets how often the better ones do** (the Common / Uncommon / Rare weights above; Rich and Wealthy factions

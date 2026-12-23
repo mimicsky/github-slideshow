@@ -128,6 +128,174 @@
    [
     "Pump shotgun, 'Breach Mainstay' pattern",
     "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
    ]
   ],
   "melee": [
@@ -826,6 +994,26 @@
    [
     "Hand flamer",
     "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Block' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
    ]
   ]
  },
@@ -1014,6 +1202,134 @@
    [
     "Breaching shotgun, 'Breach Latchkey' pattern",
     "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
    ]
   ],
   "melee": [
@@ -1743,6 +2059,18 @@
    [
     "Heavy stub pistol, 'Magnum Centurion' pattern",
     "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
    ]
   ]
  },
@@ -1954,6 +2282,110 @@
    ],
    [
     "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
     "R"
    ]
   ],
@@ -2609,6 +3041,18 @@
    [
     "Heavy stub pistol, 'Magnum Centurion' pattern",
     "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
    ]
   ]
  },
@@ -2804,6 +3248,106 @@
    ],
    [
     "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Longwatch' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Chassis' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Overwatch' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Ballista' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Rampart Arctic' pattern",
     "R"
    ]
   ],
@@ -3496,6 +4040,18 @@
    [
     "Heavy stub pistol, 'Magnum Block' pattern",
     "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
    ]
   ]
  },
@@ -4113,6 +4669,102 @@
    [
     "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
     "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
    ]
   ],
   "melee": [

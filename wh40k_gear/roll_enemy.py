@@ -256,6 +256,8 @@ DRUGS = {"Frenzon": "+2 melee, -2 to block or parry", "Slaught": "+2 strike firs
          "Forbidden tonic": "heals a step, +1 on all rolls; the crash is to Down", "Spur": "+1 to everything; crashes a beat early",
          "Blood-stimm": "+3 melee; must attack the nearest body"}
 def pick(rows):
+    if poor and not team and rows is P.get("weapon") and random.random() < 0.3:  # Poor keeps its scrap guns, now the real-world guns are on every list (day 56)
+        rows = [r for r in rows if "(scrap" in r[0]] or rows
     if team or level not in ("poor", "steady") or (level == "steady" and random.random() < 0.5):
         rows = [r for r in rows if "(scrap" not in r[0]] or rows  # scrap guns: Poor, and some Steady
     tier = random.choices(list(w), weights=list(w.values()))[0]
