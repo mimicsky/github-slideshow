@@ -213,6 +213,50 @@ both.** Loose stub shot: **brutal within ~8 m**, good on flesh, flak stops most 
 if one was meant) and the kick knocks the shooter flat; they spend the next beat
 getting up. Carried by door guards, gang enforcers and cultists holding a chokepoint.
 
+# Homemade guns, the ARC Raiders list (day 56)
+
+His list: guns people build for themselves out of what's lying about. **Anybody with a workbench and the right junk can build one in a day.** They fire ordinary rounds. **Nobody cut a rail into any of them,** so they take no optics and no lasers: a muzzle, something under the barrel, a magazine or a stock at the most. Every number has its reason written with it, and **each has a scrap quirk on a natural 1**, in place of the ordinary jam. The recoil is the real number: don't add 2.
+
+## Stub rifle, 'Teapot' pattern (scrap)
+
+**Stub rifle, 'Teapot' pattern (scrap)** (common, 0.75 TV; black market; after the Kettle in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **A rifle with half a gas bottle bolted on top.** The bottle's the magazine, with a spring in it. It sits right where the sights should be, so he aims down the side of it: -1 on aimed shots past ~30 m. It's heavy, and that soaks up the kick: recoil 2. A fresh bottle has to be screwed on, so it always takes the beat's main thing. One round a pull. **Scrap quirk:** on a natural 1 the lid pops off and the spring throws every round that's left onto the floor. Strings of 4, recoil 2; 20 rounds.
+
+## Submachine gun, 'Seamstress' pattern (scrap)
+
+**Submachine gun, 'Seamstress' pattern (scrap)** (common, 0.5 TV; black market; after the Stitcher in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **It runs like a sewing machine, because it used to be one.** The old flywheel drives the bolt, so it isn't fast: strings of 5. The wheel hangs off one side and drags the gun round with it: recoil 4. **Scrap quirk:** on a natural 1 the belt slips off the wheel, and hooking it back on takes two beats, not one. Strings of 5, recoil 4; 20 rounds.
+
+## Stub pistol, 'Hatpin' pattern (scrap)
+
+**Stub pistol, 'Hatpin' pattern (scrap)** (common, 0.5 TV; black market; after the Hairpin in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **A quiet little thing with a truck's oil filter on the end.** The filter's the silencer. There's no spring strong enough to work the slide, so he racks it by hand: one shot a beat. Nothing moves when it goes off, so it stays on line: +1 on aimed shots. A short barrel: -2 past ~20 m. **Scrap quirk:** on a natural 1 the filter splits, and everybody hears that one. Strings of 1; 8 rounds. **Built in, for good:** **Standard silencer** (muzzle): quieter; recoil -1; -1 quick-draw; Dirty after ~20 shots.
+
+## Autopistol, 'Poacher' twin pattern (scrap)
+
+**Autopistol, 'Poacher' twin pattern (scrap)** (common, 1.25 TV; black market; after the Venator in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two barrels, side by side, off one trigger.** It fires autogun rounds. Both go at once, so it kicks: recoil 3. Nobody got the barrels quite straight, and the farther out, the wider apart they land: -2 past ~20 m. Ten rounds, so five pulls. **Scrap quirk:** on a natural 1 one side hangs, and that round goes off by itself at the start of the next beat, wherever the gun's pointing. Strings of 2 pulls, recoil 3; 10 rounds. **Built in, for good:** **Twin barrels** (barrel): both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull.
+
+## Autogun, 'Rattlecan' pattern (scrap)
+
+**Autogun, 'Rattlecan' pattern (scrap)** (common, 0.75 TV; black market; after the Rattler in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **Every bolt on it is loose, and it's still the best gun on the street.** The magazine's welded in, so there's no spare to swap: he feeds it through a slot in the top, two rounds at a time. Four go in with the short move; all ten take the beat's main thing. It rattles when he moves: -1 to Stealth. **Scrap quirk:** on a natural 1 something shakes loose, and he's -1 on every shot with it till he spends a beat banging it back in. Strings of 5, recoil 3; 10 rounds.
+
+## Break-action rifle, 'Ingot' pattern (scrap)
+
+**Break-action rifle, 'Ingot' pattern (scrap)** (common, 1 TV; black market; after the Ferro in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **A bar of iron with a hole drilled down it.** It fires heavy auto. He breaks it open, drops one in and snaps it shut: only the short move, so it fires every beat. It has no magazine and no bolt, so there's nothing to jam. All that iron is slow to swing: Handling -1. It's steady once it's up, though: +1 on aimed shots. **Scrap quirk:** on a natural 1 the latch lets go and the breech spits back at him: 5 HP. Strings of 1; 1 round.
+
+## Autogun, 'Ditty' burst pattern (scrap)
+
+**Autogun, 'Ditty' burst pattern (scrap)** (common, 1 TV; black market; after the Arpeggio in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **It plays three notes and stops.** There's a gear out of a clock behind the trigger, and it only has three teeth. The spring in it is weak, so the burst's slow enough to hold on target: recoil 2. **Scrap quirk:** on a natural 1 the gear jams halfway, and it only fires single shots till he spends a beat winding it back. Strings of 3, recoil 2; 24 rounds. **Built in, for good:** **Burst limiter** (trigger group): recoil -1; strings capped at 3.
+
+## Submachine gun, 'Alleycat' pattern (scrap)
+
+**Submachine gun, 'Alleycat' pattern (scrap)** (common, 1 TV; black market; after the Bobcat in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **Small, mean, and out of ammo in two beats.** The bolt's a scrap of tin, so it goes very fast: strings of 11. There's no weight in it to hold it down: recoil 4. It's just as light in the hand: Handling +2. The barrel's a smooth pipe with no rifling: -2 past ~15 m. **Scrap quirk:** on a natural 1 it won't stop, and it empties the rest of the magazine wherever it's pointing. Strings of 11, recoil 4; 20 rounds.
+
+## Lever-action autogun, 'Deserter' pattern (scrap)
+
+**Lever-action autogun, 'Deserter' pattern (scrap)** (common, 1.25 TV; black market; after the Renegade in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **Somebody ran from the Guard and took his rifle's barrel with him.** The barrel's the only real part on it, and it's a good one, with proper rifling: +1 on aimed shots past ~30 m. The rest is a door hinge and a lever. He works it by hand between shots: strings of 2. Eight go in a tube under the barrel, two for the short move. **Scrap quirk:** on a natural 1 the lever comes off its pin, and it takes a beat to hammer it back on. Strings of 2, recoil 2; 8 rounds.
+
+## Hand cannon, 'Blacksmith' pattern (scrap)
+
+**Hand cannon, 'Blacksmith' pattern (scrap)** (common, 1.25 TV; black market; after the Anvil in ARC Raiders; the player's list, Ash on Ostrava day 56; numbers the DM's). **Beaten out of one block of steel, with a hammer.** It fires heavy stub. The block weighs so much that it eats the kick: recoil 2. It's slow to bring up, for the same reason: Handling -1. He cocks it with his thumb for every shot, so it's strings of 2, but a cocked trigger only needs a touch: +1 on aimed shots. **Scrap quirk:** on a natural 1 the cylinder doesn't line up, and the round shaves off sideways: 5 HP to him or whoever's right beside him. Strings of 2, recoil 2; 6 rounds.
+
 ## Flamer and mortar parts (day 48)
 
 Designed by the player, Ash on Ostrava day 48 (rarity and regular or custom: the DM's call). They roll on enemies' and

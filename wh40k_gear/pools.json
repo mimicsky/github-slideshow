@@ -308,6 +308,76 @@
   "sellers": "B"
  },
  {
+  "name": "Stub rifle, 'Teapot' pattern (scrap) (a gas bottle for a magazine; strings of 4; the lid pops off on a 1)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Seamstress' pattern (scrap) (a flywheel off a sewing machine; strings of 5, recoil 4; the belt slips on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Stub pistol, 'Hatpin' pattern (scrap) (an oil-filter silencer; one shot a beat; +1 aimed; the filter splits on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autopistol, 'Poacher' twin pattern (scrap) (two barrels on one trigger; autogun rounds; five pulls; one side hangs on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Rattlecan' pattern (scrap) (a welded-in magazine, fed two at a time; strings of 5; something shakes loose on a 1)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Break-action rifle, 'Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; +1 aimed; Handling -1; it spits back on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Ditty' burst pattern (scrap) (a clock gear for a trigger: bursts of 3 at recoil 2; the gear sticks on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; it runs away on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Lever-action autogun, 'Deserter' pattern (scrap) (a real Guard barrel on a door hinge; +1 aimed past ~30 m; strings of 2; the lever comes off on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Hand cannon, 'Blacksmith' pattern (scrap) (one block of steel; +1 aimed; strings of 2, recoil 2; Handling -1; it spits sideways on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
   "name": "Autogun, Agripinaa",
   "tv": 1,
   "cat": "stub",

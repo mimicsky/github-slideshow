@@ -461,7 +461,17 @@ NOT_ROLLED = [
 ]
 
 # Guns with limited attachment slots (day 47): only these slots roll (special ammo always can).
-SLOTLIMIT = [(re.compile(r"rampart apprentice"), {"grip", "laser", "load", "muzzle", "optic", "tape"}),  # hand-made: nothing off another gun fits inside it (day 56)
+SLOTLIMIT = [(re.compile(r"'teapot'"), {"load", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'seamstress'"), {"load", "mag", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'hatpin'"), {"load", "mag", "tape"}),  # homemade: no rails (day 56)
+             (re.compile(r"'poacher'"), {"load", "mag", "tape"}),  # homemade: no rails (day 56)
+             (re.compile(r"'rattlecan'"), {"load", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'ingot'"), {"load", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'ditty'"), {"load", "mag", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'alleycat'"), {"load", "mag", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+             (re.compile(r"'deserter'"), {"load", "muzzle", "stock", "tape"}),  # homemade: no rails (day 56)
+             (re.compile(r"'blacksmith'"), {"load", "muzzle", "tape"}),  # homemade: no rails (day 56)
+             (re.compile(r"rampart apprentice"), {"grip", "laser", "load", "muzzle", "optic", "tape"}),  # hand-made: nothing off another gun fits inside it (day 56)
              (re.compile(r"magnum orlock"), {"load"}),  # "no attachment slots at all: it is what it is"
              (re.compile(r"rampart relic"), {"load"}),  # nobody drills a relic (day 56)
              (re.compile(r"solid alpinist"), {a[3] for a in A} - {"under"}),  # the piton gun is under the barrel (day 56)
@@ -675,6 +685,9 @@ PERMANENT = {
  "Magnum Ruckus": ["comp"],
  "Solid Quickstep": ["c_burstcam"],
  "Ironside Encore": [("The Super V", "action", "the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2")],
+ "Hatpin": ["silencer"],
+ "Poacher": [("Twin barrels", "barrel", "both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull")],
+ "Ditty": ["limiter"],
 }
 BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "macragge service pistol", "officer's las luger", "lasgun, krieg pattern"}  # names with no 'Pattern' in quotes
 SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",

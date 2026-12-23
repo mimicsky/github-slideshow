@@ -716,6 +716,34 @@
    [
     "Heavy SMG, 'Magnum Ruckus' pattern",
     "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
    ]
   ],
   "melee": [
@@ -1522,6 +1550,18 @@
    [
     "Autopistol, 'Solid Quickstep' burst pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
    ]
   ]
  },
@@ -2242,6 +2282,34 @@
    [
     "Heavy SMG, 'Magnum Ruckus' pattern",
     "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
    ]
   ],
   "melee": [
@@ -3059,6 +3127,18 @@
    [
     "Autopistol, 'Solid Quickstep' burst pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
    ]
   ]
  },
@@ -3783,6 +3863,34 @@
    [
     "Heavy SMG, 'Magnum Ruckus' pattern",
     "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
    ]
   ],
   "melee": [
@@ -4525,6 +4633,18 @@
    [
     "Autopistol, 'Solid Quickstep' burst pattern",
     "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
    ]
   ]
  },
@@ -6283,6 +6403,26 @@
    ],
    [
     "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
     "C"
    ]
   ],

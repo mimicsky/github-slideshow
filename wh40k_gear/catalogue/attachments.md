@@ -980,3 +980,6 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Magnum Ruckus:** **Compensator** (muzzle)
 - **Solid Quickstep:** **Burst cam** (switch)
 - **Ironside Encore:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2
+- **Hatpin:** **Standard silencer** (muzzle)
+- **Poacher:** **Twin barrels** (barrel): both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull
+- **Ditty:** **Burst limiter** (trigger group)
