@@ -370,10 +370,56 @@ A = [
  ("c_stakerack", "Arc-stake rack", "R", "under", {"gl"}, None, None, 1, "6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack", C + "the-odd-guns-parts-day-56"),
  ("c_arccoil", "Arc coil", "R", "coil", {"smg", "sr", "hs"}, None, None, 1, "when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack", C + "the-odd-guns-parts-day-56"),
  ("c_rotgland", "Rot gland", "R", "mag", {"sp", "smg", "sr"}, None, None, 1, "HERETICAL. it wets every bullet: a hit costs 5 more HP at the start of their next beat, once a beat (antitoxin or a medic's patch stops it)", C + "the-odd-guns-parts-day-56"),
+ # day 56, the second lot (the player: 'look through all the guns that have special new abilities and make them attachments that are
+ # permanent on the gun'): every special ability on the day-56 guns is a part. X is never rolled.
+ ("c_smokewell", "Smoke-capsule well", "R", "mag", {"sp", "smg"}, r"^(?!.*(revolver|hammerfall|hand cannon)).*", None, 1, "put somebody Down and the next reload is free, once a beat: a capsule cracks and black smoke rolls off him (~3 m, till the end of his next beat); he gets a free short move in it, nobody can aim at him, and if he's behind cover when it clears they have to find him again (d20 + WIS against his d20 + DEX and Stealth); needs a loaded spare", C + "the-odd-guns-parts-day-56"),
+ ("c_rattooth", "Rat-tooth rifling", "R", "barrel", {"sp", "smg", "sr"}, None, None, 1, "each hit in a row on the same person, in one string, gets through one armour level more than the last; a miss or a new target starts it over", C + "the-odd-guns-parts-day-56"),
+ ("c_packlink", "Pack link", "U", "counter", {"sp", "smg", "sr", "sg"}, None, None, 1, "+1 for every friend within ~10 m who has a pack link on his gun, up to +3", C + "the-odd-guns-parts-day-56"),
+ ("c_runnerstock", "Runner's stock", "R", "stock", {"sr", "lr", "smg"}, None, None, 1, "while the gun's in his hands his short move is 8 m, not 5, and his sprint is 30 m, not 25", C + "the-odd-guns-parts-day-56"),
+ ("c_bloodcup", "Blood cup", "R", "grip", {"sp", "smg", "sr", "bp", "br"}, None, None, 1, "HERETICAL. when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP", C + "the-odd-guns-parts-day-56"),
+ ("c_deadtrue", "Dead-true barrel", "R", "barrel", {"sp", "sg"}, None, None, 1, "no -2 until past ~60 m, and a headshot costs +3, not +5; a shotgun with one fires slugs only", C + "the-odd-guns-parts-day-56"),
+ ("c_patient", "Patient trigger", "R", "trigger", {"sr", "lr"}, None, None, 1, "hit the same person with two body shots and the next shot at his head costs nothing extra (+0, not +5); then it starts again", C + "the-odd-guns-parts-day-56"),
+ ("c_gamblerbay", "Gambler's bayonet", "R", "bayonet", {"sr", "lr"}, None, None, 1, "a fixed bayonet (a spear thrust; Bayonet Charge), and once he's hit somebody with the gun, his next thrust or swing at them is +3", C + "the-odd-guns-parts-day-56"),
+ ("c_whisper", "Whispering bolt", "R", "action", {"sr"}, r"marksman|sniper|anti-materiel|battle rifle", None, 1, "HERETICAL. three headshots running and the rounds are back in the magazine as if he'd never fired them; it talks to him: a WIS save against 12 each night, or -1 the next day", C + "the-odd-guns-parts-day-56"),
+ ("c_victory", "Victory sear", "U", "trigger", {"sr", "smg", "lr"}, None, None, 1, "the beat after he puts somebody Down, his string is 2 shots longer", C + "the-odd-guns-parts-day-56"),
+ ("c_dancer", "Dancer's grip", "U", "grip", {"sp", "lp", "smg"}, None, None, 1, "+2 on quick-draws, and no penalty on his first shot after running", C + "the-odd-guns-parts-day-56"),
+ ("c_floatbolt", "Floating bolt", "U", "bolt", {"smg", "sr"}, None, None, 1, "no recoil on the first 5 shots of a string", C + "the-odd-guns-parts-day-56"),
+ ("c_twohammer", "Two-shot hammer", "R", "action", {"sr", "smg"}, None, None, 1, "the second shot of every string has no recoil and no chain penalty", C + "the-odd-guns-parts-day-56"),
+ ("c_closechoke", "Closing choke", "U", "muzzle", {"sg"}, None, None, 1, "from the hip a shot catches 3 people standing side by side; aimed, it all goes into one: + 5 damage", C + "the-odd-guns-parts-day-56"),
+ ("c_gyro", "Tracking gyro", "R", "siderail", {"sr", "hs"}, None, None, 1, "+1 for every beat in a row he keeps it on the same person, up to +3", C + "the-odd-guns-parts-day-56"),
+ ("c_twoway", "Two-way switch", "U", "selector", {"sr", "lr"}, None, None, 1, "flip it, free: a burst of 3 with 1 less recoil, or one shot at +2", C + "the-odd-guns-parts-day-56"),
+ ("c_longlens", "Long-throw lens", "U", "barrel", {"lp", "smg"}, r"\blas\b|las-|laspistol|hellpistol", None, 1, "no range penalty until past ~60 m", C + "the-odd-guns-parts-day-56"),
+ ("c_windup", "Wind-up drive", "R", "action", {"hs", "lr", "sr"}, r"stubber|machine gun|lmg|hellgun|volley|las-box", None, 1, "the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over", C + "the-odd-guns-parts-day-56"),
+ ("c_burstcam", "Burst cam", "R", "selector", {"smg", "sr", "sp", "lr"}, None, None, 1, "every pull is a burst on one roll: a hit rolls its damage twice, a solid hit three times; 2 pulls a beat at most", C + "the-odd-guns-parts-day-56"),
+ ("c_brass", "Brass catcher", "C", "siderail", {"smg", "sr"}, None, None, 1, "catches every empty: nothing left on the floor to say he was there", C + "the-odd-guns-parts-day-56"),
+ ("c_rhythm", "Rhythm trigger", "R", "trigger", {"sr", "lr"}, None, None, 1, "every shot after the first at the same person is +1 more than the last, that string", C + "the-odd-guns-parts-day-56"),
+ ("c_gripblade", "Under-grip blade", "U", "bayonet", {"sg", "sp"}, None, None, 1, "one free swing with a light blade after a string", C + "the-odd-guns-parts-day-56"),
+ ("c_walkup", "Walk-up cam", "R", "limiter", {"sr"}, None, None, 1, "if the first two shots of a string hit, the third is a headshot at no extra cost; strings capped at 3", C + "the-odd-guns-parts-day-56"),
+ ("c_blur", "Blur strip", "R", "sleeve", {"smg", "sp", "sr", "lr"}, None, None, 1, "when he sprints with it in his hands he blurs: +3 to the number for shots at him that beat", C + "the-odd-guns-parts-day-56"),
+ ("c_bender", "Bending wedge", "X", "under", {"sp"}, r"magnum wedge", None, 1, "XENOS. 6 bent shots a day: a bent shot ignores light, half and heavy cover, shields and anybody in the way, as long as there's a gap to come round; somebody right round a corner is hit at -3, if he knows where they are; no bending inside ~5 m", C + "the-odd-guns-parts-day-56"),
+ ("c_twinlift", "Twin-shell lifter", "U", "action", {"sg"}, r"pump", None, 1, "two shells every pull: one roll, + 5 damage, 2 more recoil", C + "the-odd-guns-parts-day-56"),
+ ("c_loosebolt", "Loose-fit bolt", "C", "bolt", {"sr", "smg", "sg", "hs"}, None, None, 1, "Dirty, the gun jams only on a natural 1", C + "the-odd-guns-parts-day-56"),
+ ("c_openslide", "Open-topped slide", "U", "slide", {"sp"}, r"^(?!.*revolver).*", None, 1, "Clean, it never jams", C + "the-odd-guns-parts-day-56"),
+ ("c_piton", "Piton gun", "U", "under", {"sr", "lr", "br"}, None, None, 1, "3 spikes and 20 m of line: he fires one into a wall or a ledge up to ~20 m away (DEX against the spot; the beat's main thing) and it holds him and his kit; climbing it is ~5 m a beat, and he shoots off it at no penalty", C + "the-odd-guns-parts-day-56"),
+ ("c_downhill", "Downhill sight", "U", "mount", {"sr", "lr", "br"}, None, None, 1, "+1 on shots from above", C + "the-odd-guns-parts-day-56"),
+ ("c_sideclip", "Side-clip magazines", "U", "mag", {"sr", "smg"}, r"^(?!.*(revolver|lever|break-action|pipe|chain-fed|bolt-action)).*", None, 1, "the first reload of a fight is free, if he has a spare", C + "the-odd-guns-parts-day-56"),
+ ("c_frontej", "Front ejector", "U", "action", {"sr", "smg"}, None, None, 1, "no -1 on the first shot when he peeks out of full cover", C + "the-odd-guns-parts-day-56"),
+ ("c_boltcatch", "Last-round catch", "C", "bolt", {"sr", "smg"}, None, None, 1, "run dry, and the reload is only the short move", C + "the-odd-guns-parts-day-56"),
+ ("c_slickbolt", "Slick bolt", "U", "bolt", {"sr"}, r"bolt-action|hunting rifle|sniper rifle", None, 1, "a bolt-action fires 1 more shot every string, and a clip goes in with the short move", C + "the-odd-guns-parts-day-56"),
+ ("c_dropstock", "Drop-trooper's stock", "U", "stock", {"sr", "lr", "smg", "br"}, None, None, 1, "the penalty for firing in the air is 1 less", C + "the-odd-guns-parts-day-56"),
+ ("c_longeye", "Long-eye scope", "U", "optic", {"sr", "lr", "nr"}, None, None, 1, "+1 on the first shot of every string", C + "the-odd-guns-parts-day-56"),
+ ("c_settrigger", "Set trigger", "U", "trigger", {"sr", "lr", "nr"}, None, None, 1, "+2 on aimed shots if he hasn't moved this beat", C + "the-odd-guns-parts-day-56"),
+ ("c_cogitator", "Ballistic cogitator", "R", "optic", {"sr", "lr", "nr"}, r"marksman|sniper|anti-materiel|battle rifle|long-las|hunting|needle", None, 1, "no -2 until past ~250 m, and wind, rain and haze cost him nothing", C + "the-odd-guns-parts-day-56"),
+ ("c_walkcup", "Walking cup", "U", "stock", {"sr", "br", "hs"}, None, None, 1, "he can walk 10 m, not 5, and still fire his whole string with no penalty", C + "the-odd-guns-parts-day-56"),
+ ("c_holsterstock", "Holster stock", "U", "stock", {"sp", "lp"}, None, None, 1, "his holster is a stock too: clipped on (the short move), +2 on aimed shots", C + "the-odd-guns-parts-day-56"),
+ ("c_honed", "Hand-honed action", "U", "action", {"sp"}, r"revolver", None, 1, "+1 on aimed shots, and it never jams", C + "the-odd-guns-parts-day-56"),
+ ("c_slamsear", "Slam-fire sear", "U", "trigger", {"sg"}, r"pump", None, 1, "2 more shots every string, and 1 more recoil", C + "the-odd-guns-parts-day-56"),
+ ("c_minecass", "Mine cassette", "R", "mag", {"sg"}, r"auto-shotgun|box-fed|combat shotgun", None, 1, "sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat)", C + "the-odd-guns-parts-day-56"),
+ ("c_magpiewell", "Two-size magazine well", "U", "mag", {"smg"}, r"ironside|stub pdw|submachine gun", None, 1, "takes stub or heavy stub magazines, whichever he puts in; the round decides what it does", C + "the-odd-guns-parts-day-56"),
 ]
 KEYS = {a[0] for a in A}
 # Heretical parts (day 56): only these leagues roll them. roll_enemy.py sets LEAGUE for each enemy; an ally never has one.
-HERETICAL, HERETICS, LEAGUE = {"c_gravebone", "c_rotgland"}, {"cultist", "traitor", "traitor_elite"}, None
+HERETICAL, HERETICS, LEAGUE = {"c_gravebone", "c_rotgland", "c_bloodcup", "c_whisper"}, {"cultist", "traitor", "traitor_elite"}, None
 BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-barrel suppressor, day 48)
           "tapedknife": {"bayonet"},  # the taped knife: not with a bayonet fixed, and none fixed over it (day 52)
           "c_autotarget": {"laser"}}  # the scan-lock targeter takes the optic and the laser slot both (day 52)
@@ -397,7 +443,8 @@ NOT_ROLLED = [
 ]
 
 # Guns with limited attachment slots (day 47): only these slots roll (special ammo always can).
-SLOTLIMIT = [(re.compile(r"rampart relic"), {"load"}),  # nobody drills a relic (day 56)
+SLOTLIMIT = [(re.compile(r"magnum orlock"), {"load"}),  # "no attachment slots at all: it is what it is"
+             (re.compile(r"rampart relic"), {"load"}),  # nobody drills a relic (day 56)
              (re.compile(r"solid alpinist"), {a[3] for a in A} - {"under"}),  # the piton gun is under the barrel (day 56)
              (re.compile(r"magnum wedge"), {"muzzle", "grip", "sleeve", "mag", "trigger", "load", "tape"}),  # the lens and the wedge fill the rest (day 56)
              (re.compile(r"scorpion mk ii"), {"optic", "laser", "grip", "mag", "trigger", "load", "tape"}),  # the compact Scorpion (day 56)
@@ -415,17 +462,17 @@ SLOTLIMIT = [(re.compile(r"rampart relic"), {"load"}),  # nobody drills a relic 
              (re.compile(r"gutter smg|grease gun"), {"load", "tape"}),
              (re.compile(r"hell complete"), {"load"}),  # a full setup: no attachments (day 48)  # scrap SMGs (day 48)
              (re.compile(r"magnum firebrand"), {"muzzle", "laser", "load", "tape"}),
-             (re.compile(r"condemnor"), {"string", "bowsight"}),  # stakes, not arrows (day 48)  # the stockless lever shotgun (day 48)  # the line shotgun (day 48)  # the folding breacher: no slots (day 48)  # the officer's shell revolver (day 48)  # the drum auto-shotgun (day 48)  # over-under pump: optic and muzzles only (day 48)  # the revolving shotgun: optic and under-barrel only (day 48)
+             (re.compile(r"condemnor(?! boltgun)"), {"string", "bowsight"}),  # stakes, not arrows (day 48)  # the stockless lever shotgun (day 48)  # the line shotgun (day 48)  # the folding breacher: no slots (day 48)  # the officer's shell revolver (day 48)  # the drum auto-shotgun (day 48)  # over-under pump: optic and muzzles only (day 48)  # the revolving shotgun: optic and under-barrel only (day 48)
              (re.compile(r"breach latchkey"), {"laser", "sleeve", "load", "tape"}),  # the standoff breacher: no stock, the standoff is the muzzle (day 48)
              (re.compile(r"hell revolver"), {"optic", "laser", "load", "tape"})]  # top and bottom slots only (day 48)  # tape needs no slot
 SKIP = re.compile(r"web pistol|bolt-pipe|rivet gun|harpoon|turret|gauntlet|hellstrike|flare|^'")
-TYPES = [("bw", r"\b(recurve|compound|long|short|hunting)?\s?bow\b|crossbow"), ("pp", r"plasma pistol"), ("pg", r"plasma gun|plasma carbine"), ("bp", r"bolt pistol"),
+TYPES = [("bw", r"\b(recurve|compound|long|short|hunting)?\s?bow\b|crossbow"), ("pp", r"plasma pistol"), ("pg", r"plasma gun|plasma carbine|plasma repeater|plasma blaster|plasma smg"), ("bp", r"bolt pistol"),
          ("hv", r"heavy bolter|autocannon|lascannon|multi-laser"), ("hs", r"heavy belt stubber(?! pistol)|heavy stubber"), ("br", r"bolt marksman|boltgun|storm bolter|combi-flamer|combi-melta|combi-plasma|bolt carbine"),
          ("hf", r"hand flamer|wrist flamer"), ("fl", r"flamer|torch-thrower|promethium sprayer"), ("mg", r"meltagun|melta gun|multi-melta|inferno pistol|melta-cutter|improvised melta"),
          ("gl", r"grenade launcher"), ("mo", r"mortar"), ("np", r"needle pistol"), ("nr", r"needle rifle"),
-         ("lr", r"shotlas|hell shotgun|las shotgun|hailstorm"), ("smg", r"submachine|machine pistol|rattler|\bsmg\b|chain-fed autopistol"),
+         ("lr", r"shotlas|hell shotgun|las shotgun|hailstorm"), ("smg", r"submachine|machine pistol|rattler|\bsmg\b|\bpdw\b|grease gun|chain-fed autopistol"),
          ("lp", r"laspistol|las pistol|las-shot pistol|hellpistol|las luger|hell revolver"),
-         ("sp", r"heavy belt stubber pistol|autopistol|revolver|stub pistol|stub automatic|hand cannon|boarding pistol|hammerfall|pipe pistol|three-shooter|burst pistol"),
+         ("sp", r"heavy belt stubber pistol|autopistol|revolver|stub pistol|service pistol|combi-pistol|stub automatic|hand cannon|boarding pistol|hammerfall|pipe pistol|three-shooter|burst pistol"),
          ("sg", r"shotgun|sawn-off|scattergun|nailer|ripper gun"),
          ("lr", r"lasgun|lascarbine|hellgun|long-las|las-box|las-lmg|volley gun|battery las"),
          ("sr", r"autogun|autorifle|stub rifle|lever-action|pipe rifle|hunting rifle|anti-materiel|battle rifle|break-action rifle|commissar's carbine|lieutenant's carbine|semi-auto carbine|bullpup autogun|marksman rifle(?!.*twinshot)|light machine gun|sniper rifle|heavy carbine")]
@@ -434,9 +481,7 @@ MTYPES = [("sh", r"shield"), ("pw", r"power (sword|axe|maul|knife|fist|mace|blad
           ("bl", r"knife|machete|cutlass|sabre|sword|cleaver|axe|shank|blade|stiletto|shovel|dagger|dirk|kukri|karambit|gladius|ninjato|falchion|scimitar|tiger claws|billhook|sickle|\bkama\b|\bsai\b|tanto|katana|wakizashi|bardiche|glaive|zweihander"),
           ("bt", r"club|maul|mace|hammer|flail|baton|prod|knuckle|girder|pick\b|pry-bar|crowbar|truncheon|cosh|morning star|pernach|\bbat\b|quarterstaff|claw-pole"),
           ("st", r"^(?!.*goad).*(\bstaff\b|\bstave\b)")]
-BUILTIN = [("barrel", r"magnum sandhawk|solid barb|rampart relic"), ("coil", r"siege judgement|siege thunderhead"), ("counter", r"rampart relic"),  # the odd guns' own parts (day 56)
-           ("muzzle", r"rampart gravedigger|throne herald|solid gilder|siege firefly"), ("feeder", r"'brood'"), ("under", r"voltaic snare"), ("mag", r"magnum nettle"),
-           ("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|las luger|hell revolver"),
+BUILTIN = [("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|las luger|hell revolver"),
            ("laser", r"kasr tether|cognis"), ("counter", r"exemplar"),
            ("muzzle", r"silenced|suppressed|breach hush"), ("bayonet", r"bayonet|krieg"), ("tripod", r"tripod"),
            ("barrel", r"heavy barrel|long barrel|long-barrel|stub barrel"), ("stock", r"folding stock"),
@@ -446,9 +491,171 @@ BUILTIN = [("barrel", r"magnum sandhawk|solid barb|rampart relic"), ("coil", r"s
            ("stock", r"solid frost|breach cyclone"), ("cheek", r"solid frost"), ("guard", r"forge corsair")]  # the player's gun list, day 48: issued scopes, cans and built-in stocks  # the pernach's built-in ergo grip and banner (day 48)  # a kit that names its arrows has its load
 
 
+# What comes on a gun for good (the player, day 56): a part's key from the list, or (name, slot, what it adds) for a plain one. It fills its
+# slot and can't be taken off or swapped. The one list the roller, the sheet and the pages all read. Any other gun can still be given the part.
+PERMANENT = {
+ "Solid Serf": ["c_loosebolt"],
+ "Solid Runt": [("Folding stock", "stock", "+1 on quick-draws")],
+ "Solid Echo": ["c_twohammer"],
+ "Solid Alpinist": ["c_piton", "c_downhill", "c_sideclip"],
+ "Solid Tadpole": ["c_frontej"],
+ "Solid Regent": [("4x scope", "optic", "+2 on aimed shots past ~30 m")],
+ "Solid Grunt": [("Burst limiter", "limiter", "it's why the string stops at 3, and why it hardly kicks"), ("Long barrel", "barrel", "+1 on aimed shots past ~30 m")],
+ "Solid Cousin": ["c_boltcatch"],
+ "Solid Harvester": [("Bipod", "under", "set down, recoil 2"), ("75-round drum", "mag", "changing it takes the whole beat")],
+ "Rampart Conscript": [("Long bayonet", "bayonet", "as long as an arm and always fixed: a spear thrust in melee; Bayonet Charge")],
+ "Rampart Minute": ["c_slickbolt"],
+ "Rampart Relic": ["c_silverbarrel", "c_bell"],
+ "Rampart Angel": ["c_dropstock"],
+ "Rampart Scout": ["c_longeye"],
+ "Rampart Huntsman": ["c_settrigger"],
+ "Rampart Farsight": ["c_cogitator"],
+ "Rampart Tractor": ["c_loosebolt", ("Angled side grip", "grip", "no extra recoil on the move")],
+ "Rampart Walker": ["c_walkcup"],
+ "Ironside Gnat": [("Wire stock", "stock", "flipped over the top and out, +1 on aimed shots")],
+ "Ironside Steady": [("Folding stock", "stock", "+1 on quick-draws")],
+ "Ironside Broomhandle": ["c_holsterstock"],
+ "Ironside Vesper": [("Built-in suppressor", "muzzle", "nobody past ~3 m hears it")],
+ "Ironside Duty": ["c_openslide"],
+ "Magnum Constrictor": ["c_honed"],
+ "Magnum Sandhawk": ["c_accel"],
+ "Breach Sickle": ["c_loosebolt"],
+ "Breach Duckboard": ["c_slamsear"],
+ "Breach Cassette": ["c_minecass"],
+ "Kasr Prophet": ["c_burstcam"],
+ "Magnum Nettle": ["c_rotgland"],
+ "Rampart Courier": ["c_runnerstock"],
+ "Magnum Leech": ["c_bloodcup"],
+ "Breach Governess": ["c_deadtrue"],
+ "Rampart Moonhare": ["c_patient"],
+ "Ironside Ratcatcher": ["c_smokewell", "c_rattooth", "c_packlink"],
+ "Solid Gambler": ["c_gamblerbay"],
+ "Rampart Gravedigger": ["c_gravebone"],
+ "Brood": ["c_crawler"],
+ "Siege Murmur": ["c_whisper"],
+ "Siege Dirge": ["c_overfuse"],
+ "Siege Firefly": ["c_shatter"],
+ "Voltaic Snare": ["c_stakerack"],
+ "Siege Thunderhead": ["c_windup", "c_arccoil"],
+ "Throne Herald": ["c_burstcollar"],
+ "Rampart Rapier": ["c_victory"],
+ "Magnum Rosary": ["c_dancer"],
+ "Solid Gilder": ["c_snarespool"],
+ "Ironside Shrike": ["c_floatbolt"],
+ "Breach Hound": ["c_closechoke"],
+ "Siege Judgement": ["c_chargecoil"],
+ "Solid Kettle": ["c_gyro"],
+ "Rampart Hemstitch": ["c_twoway"],
+ "Kasr Current": ["c_longlens"],
+ "Kasr Crescendo": ["c_windup"],
+ "Ironside Lynx": ["c_burstcam"],
+ "Hell Warbrand": ["c_windup"],
+ "Ironside Flank": ["c_brass"],
+ "Rampart Picket": ["c_rhythm", ("3x sight", "optic", "+1 on aimed shots past ~30 m")],
+ "Magnum Hushpuppy": [("Heavy suppressor", "muzzle", "not heard past ~10 m"), ("Smart sight", "optic", "+1 on aimed shots")],
+ "Breach Bruiser": ["c_gripblade"],
+ "Solid Barb": ["c_furnace", ("Twin blades", "bayonet", "two blades under the barrel: a medium blade in melee")],
+ "Magnum Adjutant": [("2x sight", "optic", "+1 on aimed shots past ~15 m")],
+ "Magnum Legend": ["c_deadtrue", ("2x sight", "optic", "+1 on aimed shots past ~15 m")],
+ "Rampart Triad": ["c_walkup", ("2x sight", "optic", "+1 on aimed shots past ~15 m")],
+ "Ironside Mirage": ["c_blur"],
+ "Magnum Wedge": ["c_bender"],
+ "Breach Thunderclap": ["c_twinlift"],
+ "Solid Drumfire": [("72-round drum", "mag", "72 rounds before a reload")],
+ "Ironside Whisper": [("Integral silencer", "muzzle", "not heard past ~10 m")],
+ "Silenced stub pistol": [("Standard silencer", "muzzle", "quieter; recoil -1; Dirty after ~20 shots")],
+ "Macragge service pistol": [("Laser and lumen", "laser", "+1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too"), ("Compensator", "muzzle", "a miss in a string gives no -1")],
+ "Breach Sweeper": [("Duckbill", "muzzle", "the pellets spread flat: up to 3 people standing side by side"), ("One-piece stock", "stock", "part of the body: nothing else fits there")],
+ "Breach Switchback": [("Skeleton stock", "stock", "+1 on quick-draws")],
+ "Breach Thresher": [("30-round drum", "mag", "30 shells; a reload takes the whole beat")],
+ "Breach Longshot": [("Long barrel", "barrel", "the close blast reaches ~20 m, and the -2 starts past ~30 m")],
+ "Breach Carousel": [("Bullpup body", "stock", "short and tight: the body is the stock")],
+ "Breach Breakwater": [("Bayonet", "under", "always fixed: a spear thrust in melee; Bayonet Charge")],
+ "Magnum Universal": [("Ghost-ring sights", "iron sights", "+1 on shots inside ~15 m; an optic still fits above them"), ("Ergo grip", "sleeve", "never slips; -2 to disarm him")],
+ "Magnum Centurion": [("Hair trigger", "trigger", "+1 on the first shot of every string")],
+ "Magnum Shade": [("Integral suppressor", "muzzle", "not heard past ~10 m; 1 less recoil")],
+ "Solid Stripper": [("Folding bayonet", "bayonet", "a spear thrust in melee; Bayonet Charge")],
+ "Solid Frost": [("Folding stock", "stock", "folded, +1 on quick-draws"), ("Cheek rest", "cheek", "+1 on aimed shots with an optic")],
+ "Rampart Longwatch": [("Scope", "optic", "+2 on aimed shots past ~60 m")],
+ "Rampart Halberd": [("Fire-control scope", "optic", "1x: +1 on aimed shots inside ~30 m; 7x: +2 past it"), ("Standard silencer", "muzzle", "quieter; recoil -1")],
+ "Rampart Dragoon": [("4x scope", "optic", "+1 on aimed shots past ~30 m, no close penalty")],
+ "Rampart Overwatch": [("10x scope", "optic", "+2 on long shots, +1 more past ~150 m; -1 from the hip and inside ~15 m"), ("Heavy suppressor", "muzzle", "near-silent; recoil -2; -1 on quick-draws")],
+ "Breach Hush": [("Full suppressor", "muzzle", "not heard past ~10 m")],
+ "Breach Cyclone": [("Collapsible stock", "stock", "folded, Handling +1; extended, +1 on aimed shots; switching is free")],
+ "Breach Latchkey": [("Standoff", "muzzle", "pressed to a lock or a hinge, one shot opens it, no roll")],
+ "Siege Longreach": [("Scope", "optic", "+2 on aimed shots past ~60 m")],
+ "Kasr Lance": [("Scope", "optic", "+2 on aimed shots past ~30 m")],
+ "Lasgun, Krieg pattern": [("Fixed bayonet", "bayonet", "always fixed: a spear thrust in melee, and +1 on a charge"), ("Stock pack slot", "stockmag", "the first reload each fight costs nothing")],
+ "Kasr Sentinel": [("Scope", "optic", "+1 on aimed shots")],
+ "Kasr Augur": [("Optic", "optic", "+1 on aimed shots"), ("Folding foregrip", "under", "+1 on the first shot of every string")],
+ "Hell Complete": [("Sight", "optic", "+1 on aimed shots"), ("Grip", "grip", "+1 on the first shot of every string")],
+ "Kasr Hailstorm": [("Spare-pack holder", "stock", "a spare pack clips on, and swapping to it is only the short move")],
+ "Kasr Tether": [("Laser sight", "laser", "+1 from the hip inside ~20 m, or +1 after a swap inside ~30 m")],
+ "Officer's las luger": [("Hair trigger", "trigger", "+1 on the first shot of every string")],
+ "Hell Cognis": [("Auto-locator and laser", "optic", "+5 on every shot; a raw 1-3 on the first shot of a string shorts it")],
+ "Kasr Sprinter": [("3x sight", "optic", "+1 on aimed shots, 20 to 60 m")],
+ "Exemplar": [("Round counter", "counter", "he always knows his shots: never caught empty"), ("3x scope", "optic", "+2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m"), ("Better crystal", "crystal", "gets through reinforced flak")],
+ "Thunder": [("Scrap launcher", "under", "one pipe-bomb to ~40 m; refilling it is the beat's main thing")],
+ "Ironside Magpie": ["c_magpiewell"],
+ "Ironside Seesaw": [("Twin barrels", "barrel", "when it jams only one of them does, and he keeps firing half strings on the other")],
+ "Ironside Samovar": [("Sealed cylinder", "action", "a silencer works on it, and on no other revolver")],
+ "Magnum Colonel": [("Top-break ejector", "action", "it breaks open and throws its empties over his shoulder: with a speedloader, all six go in with the short move")],
+ "Solid Chameleon": [("Swap-out receiver", "action", "out of a fight, ten minutes and the parts in its case make it a carbine (Handling +2, strings of 6), a rifle (+1 aimed, strings of 5) or a belt gun (100-round belt, strings of 9, Handling -2, Pinned Fire)")],
+ "Solid Kennel": [("Four barrels", "barrel", "inside ~10 m a hit rolls its damage twice")],
+ "Breach Trefoil": [("Three barrels", "barrel", "he loads each one with whatever he likes and picks which he fires")],
+ "Breach Coachman": [("Both-barrel trigger", "trigger", "one pull fires both: one roll, + 10 damage inside ~10 m")],
+ "Siege Elephant": [("Two barrels, two triggers", "barrel", "the second shot has no recoil")],
+ "Ironside Helix": [("64-round coil", "under", "64 rounds in a tube under the barrel; it's the magazine too")],
+ "Ironside Burper": [("71-round drum", "mag", "71 rounds before a reload; changing it takes the whole beat, standing still")],
+ "Ironside Hopper": [("100-round screw magazine", "mag", "100 rounds in a screw along the top; changing it takes 2 whole beats")],
+ "Magnum Typewriter": [("50-round drum", "mag", "50 rounds before a reload")],
+ "Rampart Platter": [("47-round pan", "mag", "it sits on top like a dinner plate; changing it takes the whole beat")],
+ "Sol Furnace": [("One-piece stock", "stock", "part of the body: nothing else fits there")],
+ "Throne Inquest": [("Stake crossbow", "mount", "one stake on top: firing it is the beat's main thing, loading the next is the short move; a hit on a psyker drops an extra step and stops his powers next beat")],
+ "Ironside Trident": [("Bolt barrel", "under", "one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat")],
+ "Combi-flamer": [("Flamer", "under", "one flamer gout, then it's empty")],
+ "Combi-melta": [("Meltagun", "under", "one meltagun shot, then it's empty")],
+ "Combi-plasma": [("Plasma gun", "under", "two plasma shots, then it's empty")],
+ "Graia": [("Folding bipod", "under", "set down, it suppresses: the target takes -2 on its shots")],
+ "Siege Rattler": [("Bipod", "under", "set down, it hardly kicks")],
+ "Siege Breaker": [("Bipod", "under", "set down there's no penalty; without it, -3")],
+}
+BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "macragge service pistol", "officer's las luger", "lasgun, krieg pattern"}  # names with no 'Pattern' in quotes
+SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
+            "stock": "stock", "stockmag": "stock", "grip": "grip", "sleeve": "grip wrap", "mag": "magazine", "trigger": "trigger", "limiter": "trigger group", "counter": "breech",
+            "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "arc": "sight dial", "cheek": "cheek rest"}
+MAIN_SLOTS = ("optic", "mount", "laser", "muzzle", "barrel", "under", "bayonet", "stock", "grip", "mag", "trigger", "string", "bowsight", "tracker")  # the ones a gun's stats list
+ROW = {a[0]: a for a in A}
+
+
+def permanent(text):
+    """[(gun, [(part, slot, what it adds)])] for every gun in this text that comes with something fitted for good."""
+    low, out = text.lower(), []
+    for gun, parts in PERMANENT.items():
+        k = gun.lower()
+        if (k if k in BARE else f"'{k}'") in low:
+            out.append((gun, [(ROW[p][1], ROW[p][3], ROW[p][8]) if isinstance(p, str) else p for p in parts]))
+    return out
+
+
+def built_in(text):
+    """The ++ BUILT IN line for a kit, or ''."""
+    return " || ".join(f"{gun}: " + "; ".join(f"{n} ({SLOTNAME.get(sl, sl)}): {ru}" for n, sl, ru in parts) for gun, parts in permanent(text))
+
+
+def open_slots(text):
+    """The main slots a gun has free (its stats list them): what fits its kind, less what's built in and what its own rule shuts."""
+    ws = [w for w in guns_in(text) if w[0] not in MELEE and w[0] != "sh"]
+    if not ws:
+        return []
+    t, label, n, taken, src = ws[0]
+    return [sl for sl in MAIN_SLOTS if sl not in taken and all(sl in ok for rx, ok in SLOTLIMIT if rx.search(src))
+            and any(a[3] == sl and t in a[4] and (a[5] is None or re.search(a[5], src)) for a in A)]
+
+
 # Guns and blades that take no attachments (the SKIP guns, and blades the melee types miss): no slots, but each can be an
 # Icon or take a finish (the player, day 52). guns_in(text, odd=True) lists them, as type None.
-ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|trident|"
+ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|(?<!ironside )trident|"
                  r"entrenching tool|\bjian\b|zappa")
 
 
@@ -472,7 +679,7 @@ def guns_in(text, odd=False):
             real = sum(1 for t, sub in found if t)  # the odd ones don't change a real weapon's src
             for t, sub in found:
                 src = (piece if real == 1 else sub).lower()
-                taken = {s for s, p in BUILTIN if re.search(p, src)}
+                taken = {s for s, p in BUILTIN if re.search(p, src)} | {sl for g, ps in permanent(src) for nm, sl, ru in ps}
                 label = re.sub(r"^.*?: ", "", sub).split(",")[0].split(" (")[0].split(" with ")[0].strip()
                 label = re.sub(r"^(two|a|an) ", "", label)
                 n = 2 if re.search(r"\btwo\s", sub.lower()) else 1  # 'two pistols', not a two-man team
@@ -520,7 +727,8 @@ def one_part(gtype, src, taken, have, level, weights, skip=()):
     if not tiers:
         return None
     tier = random.choices(tiers, weights=[weights[t] for t in tiers])[0]
-    a = random.choice([a for a in cands if a[2] == tier])
+    pool = [a for a in cands if a[2] == tier]  # the day-56 parts come up a quarter as often as any other, so customs stay as rare as they were
+    a = random.choices(pool, weights=[.25 if "the-odd-guns-parts" in a[9] else 1 for a in pool])[0]
     taken.add(free_slot(a, taken, have))
     taken |= BLOCKS.get(a[0], set())
     have.add(a[0])
@@ -630,7 +838,7 @@ def finishes(texts, icon=False):
 
 
 def md():
-    rar = {"C": "common", "U": "uncommon", "R": "rare"}
+    rar = {"C": "common", "U": "uncommon", "R": "rare", "X": "epic, never rolled"}
     print("| Attachment | Rarity | Slot | Fits | What it does | Full entry |")
     print("| --- | --- | --- | --- | --- | --- |")
     for key, name, r, slot, fits, kw, needs, custom, rule, link in sorted(A, key=lambda a: (a[7], a[3], a[1])):
@@ -647,6 +855,9 @@ if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1 and sys.argv[1] == "md":
         md()
+    elif len(sys.argv) > 1 and sys.argv[1] == "builtin":  # the sheet's list of what comes on which gun
+        for g, ps in PERMANENT.items():
+            print(f"- **{g}:** " + " · ".join(f"**{n}** ({SLOTNAME.get(sl, sl)})" + ("" if isinstance(p, str) else f": {ru}") for p, (n, sl, ru) in zip(ps, permanent(g if g.lower() in BARE else f"'{g}'")[0][1])))
     else:  # quick test: python3 attachments.py "kit text" LEVEL
         w = {"poor": {"C": 80, "U": 20, "R": 0}, "steady": {"C": 70, "U": 25, "R": 5}, "good": {"C": 55, "U": 35, "R": 10},
              "rich": {"C": 40, "U": 45, "R": 15}, "wealthy": {"C": 25, "U": 50, "R": 25}}

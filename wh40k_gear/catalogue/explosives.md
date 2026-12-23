@@ -17,11 +17,11 @@ dust).
 
 ## Grenade launcher, 'Brood' crawler pattern
 
-**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its grenades get up and run after people.** Ordinary frags go through a **crawler cradle** (an attachment, feeder slot) that clamps brass legs onto them: **the dive is 18, not 15, and cover doesn't help.** ~2 m blast each, no more than ~40 m. 5 sets of legs a fight; after that it's a plain launcher. One shot a beat; 5 in the drum. The Mechanicus calls it heresy.
+**Grenade launcher, 'Brood' crawler pattern** (rare, 18 TV; after The Colony in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its grenades get up and run after people.** Ordinary frags, ~2 m blast each. Out of legs, it's a plain launcher. One shot a beat; 5 in the drum. The Mechanicus calls it heresy. **Built in, for good:** **Crawler cradle** (feed): clamps legs onto an ordinary frag as it's loaded: it runs after its target, so the dive is 18 and cover doesn't help, out to ~40 m; 5 sets of legs a fight.
 
 ## Grenade launcher, 'Voltaic Snare' pattern
 
-**Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It makes fences.** An ordinary launcher with an **arc-stake rack** (an attachment, under-barrel slot): six steel stakes he fires off the muzzle in place of a grenade. **Two within ~5 m of each other join up, and anyone who crosses the arc takes 2d6 + 3 and loses his short move.** A fence lasts 4 beats. He picks the stakes up after the fight and charges them off a las pack. One shot a beat. It still fires ordinary grenades. Mechanicus.
+**Grenade launcher, 'Voltaic Snare' pattern** (rare, 20 TV; after the Anarchy in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **It makes fences.** It still fires ordinary grenades. One shot a beat. Mechanicus. **Built in, for good:** **Arc-stake rack** (under-barrel): 6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack.
 
 ## Traps (day 56)
 

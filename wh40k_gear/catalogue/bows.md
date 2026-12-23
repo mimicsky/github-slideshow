@@ -20,7 +20,7 @@ Feral worlders, poachers and quiet hunters carry it.
 **Compound bow, 'Hunter Kestrel' pattern** (uncommon, 2 TV, DM's price; Free Traders, hunters' outfitters, black market).
 Pulleys and cams: more power and accuracy, less speed. **Needs STR 30+ to draw** (the player, day 47): below that he
 can't use it. **Strings of 1.** **Hits harder: the arrow goes one armour step further** (stacks with STR 50+). **+1 on
-aimed shots**; **-2 past ~60 m.** Silent, no recoil, no attachment slots.
+aimed shots**; **-2 past ~60 m.** Silent, no recoil. Slots as a bow: string, sight and tracker (Bow parts, below).
 
 ## Stake crossbow, 'Condemnor' pattern
 

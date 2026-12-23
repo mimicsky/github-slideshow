@@ -537,6 +537,9 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon fills every slot (day 52)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon every slot' if icon else ''}): {att}")
+    fixed = attachments.built_in(" | ".join(x for x in (kit_text, found, epic) if x))  # what his gun comes with for good (day 56)
+    if fixed:
+        print(f"   ++ BUILT IN (permanent, on top of what's rolled): {fixed}")
     fin = finishes([kit_text, found, epic], icon=bool(icon))  # finishes print with the weapons (day 52)
     if fin:
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")

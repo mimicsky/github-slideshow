@@ -283,26 +283,41 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Underslung igniter spout** | rare | under | autoguns and stub rifles, boltguns, las rifles | a hand flamer's gout (~6 m line, targets catch fire) as the beat's main thing, no swap; 2 gouts a canister, a beat to change it; -1 aimed | [attachments.md](attachments.md#new-parts-the-player-day-52) |
 | **Underslung shotgun (masterkey)** | uncommon | under | autoguns and stub rifles, boltguns, las rifles | one or two shotgun blasts; -1 aimed | [kit.md](kit.md#more-attachments-player-picks-ash-on-ostrava-session-10) |
 | **Coolant bulb** | uncommon | vent | plasma guns, plasma pistols | once a fight, a squeeze drops heat to 0 (the short move); refilled between fights | [attachments.md](attachments.md#new-parts-the-player-day-52) |
+| **Front ejector** *(Custom)* | uncommon | action | SMGs, autoguns and stub rifles | no -1 on the first shot when he peeks out of full cover | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Hand-honed action** *(Custom)* | uncommon | action | stub pistols (only: revolver) | +1 on aimed shots, and it never jams | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **New lever linkage** *(Custom)* | uncommon | action | autoguns and stub rifles (only: lever) | single lever chains up to 7, double up to 4; above 6, no hit bonuses | [attachments.md](attachments.md#tamsins-ironside-frontier-schematic-17) |
 | **Plasteel spring and gas-piston trigger** *(Custom)* | rare | action | grenade launchers | 2 grenades a string; the second -1 for the kick | [attachments.md](attachments.md#holliss-six-bells-schematic-16) |
 | **The Super V** *(Custom)* | rare | action | autoguns and stub rifles (only: autogun or columnus) | auto strings up to 12, recoil 0; auto still no hit bonuses | [attachments.md](attachments.md#tamsins-columnus-schematic-18) |
 | **Tuned charger** *(Custom)* | uncommon | action | las pistols, las rifles | strings up to 7; no hit bonuses in the string, misses still -1 | [attachments.md](attachments.md#sallows-carbine-schematic-10) |
+| **Twin-shell lifter** *(Custom)* | uncommon | action | shotguns (only: pump) | two shells every pull: one roll, + 5 damage, 2 more recoil | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Two-shot hammer** *(Custom)* | rare | action | SMGs, autoguns and stub rifles | the second shot of every string has no recoil and no chain penalty | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Whispering bolt** *(Custom)* | rare | action | autoguns and stub rifles (only: marksman or sniper or anti-materiel or battle rifle) | HERETICAL. three headshots running and the rounds are back in the magazine as if he'd never fired them; it talks to him: a WIS save against 12 each night, or -1 the next day | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Wind-up drive** *(Custom)* | rare | action | autoguns and stub rifles, heavy belt stubbers, las rifles (only: stubber or machine gun or lmg or hellgun or volley or las-box) | the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Arc calculator** *(Custom)* | rare | arc | grenade launchers, mortars | +3 on launcher shots past ~30 m, the first shot or a repeat on the same spot; the beams show in smoke | [attachments.md](attachments.md#holliss-six-bells-schematic-16) |
 | **Overhead fuse-setter** *(Custom)* | rare | arc | grenade launchers | the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Smith-balanced blade** *(Custom)* | uncommon | balance | blades | +1 on every swing | [kit.md](kit.md#melee-attachments-day-48) |
 | **Cut-down short barrel** *(Custom)* | common | barrel | autoguns and stub rifles, las rifles | +1 inside ~15 m; -1 past ~30 m | [attachments.md](attachments.md#kells-officer-schematic-8) |
+| **Dead-true barrel** *(Custom)* | rare | barrel | shotguns, stub pistols | no -2 until past ~60 m, and a headshot costs +3, not +5; a shotgun with one fires slugs only | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Full-barrel suppressor** *(Custom)* | rare | barrel | SMGs, autoguns and stub rifles, stub pistols | blocks the muzzle slot; silent; recoil -1; jams on a natural 1; heat 1 at 10 shots, 2 at 20, -1 each beat not firing; fired past heat 2 it jams on 1-5; then after the fight a d6: 1-2 broken (a day at a bench), 3 minor adjustments (30 min at a bench, or -1 next fight), 4-6 fine | [kit.md](kit.md#optics-lasers-grips-and-sleeves-the-player-day-48) |
 | **Furnace barrel** *(Custom)* | uncommon | barrel | SMGs, autoguns and stub rifles, stub pistols | bullets come out glowing: a solid hit burns on, 3 more damage at the start of their next beat unless somebody digs it out; Dirty after ~20 shots | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Heavy long barrel** *(Custom)* | common | barrel | autoguns and stub rifles, las rifles, needle rifles | +2 aimed; -1 hip, snap and on the move | [attachments.md](attachments.md#isks-patience-schematic-7) |
 | **Long barrel** *(Custom)* | common | barrel | las rifles | +1 aimed past ~30 m; -1 inside ~5 m | [attachments.md](attachments.md#vargas-mercy-schematic-6) |
 | **Long flamer barrel** *(Custom)* | common | barrel | hand flamers | reach ~10 m; -1 quick-draw | [attachments.md](attachments.md#holliss-hand-flamer-schematic-2) |
 | **Long needle barrel** *(Custom)* | common | barrel | needle pistols | reach ~35 m; +1 aimed; -1 quick-draw | [attachments.md](attachments.md#nessas-needle-pistol-schematic-13) |
+| **Long-throw lens** *(Custom)* | uncommon | barrel | SMGs, las pistols (only: \blas\b or las- or laspistol or hellpistol) | no range penalty until past ~60 m | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Rat-tooth rifling** *(Custom)* | rare | barrel | SMGs, autoguns and stub rifles, stub pistols | each hit in a row on the same person, in one string, gets through one armour level more than the last; a miss or a new target starts it over | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Short finned barrel** *(Custom)* | uncommon | barrel | autoguns and stub rifles (only: autogun or columnus) | +1 inside ~10 m, -2 past ~30 m; strings of 8+ build 1 heat, the fins shed 1 when it doesn't fire; Handling -1 | [attachments.md](attachments.md#tamsins-columnus-schematic-18) |
 | **Shot accelerator** *(Custom)* | rare | barrel | SMGs, autoguns and stub rifles, heavy belt stubbers, shotguns, stub pistols | one armour step further (gets through and dents); range half as far again; inside ~15 m a shrugged hit counts 2 toward wear-down and a hit that gets through drops an extra step; +1 heat every 6 shots, vent at 3 | [kit.md](kit.md#gun-parts-day-48) |
 | **Silver-lined barrel** *(Custom)* | rare | barrel | SMGs, autoguns and stub rifles, heavy belt stubbers, shotguns, stub pistols | ordinary bullets come out of it blessed: a blessed weapon against daemons (their flesh can't shrug it); a priest blesses the lining again after each mission | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Gambler's bayonet** *(Custom)* | rare | bayonet | autoguns and stub rifles, las rifles | a fixed bayonet (a spear thrust; Bayonet Charge), and once he's hit somebody with the gun, his next thrust or swing at them is +3 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Under-grip blade** *(Custom)* | uncommon | bayonet | shotguns, stub pistols | one free swing with a light blade after a string | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Bio-scanner firing pin** *(Custom)* | rare | biolock | SMGs, autoguns and stub rifles, bolt pistols, boltguns, heavy belt stubbers, las pistols, las rifles, meltaguns, needle pistols, needle rifles, plasma guns, plasma pistols, shotguns, stub pistols | bonded to one owner's hands: nobody else can fire it until it's hacked (INT tech vs 15, a bench, an hour; fail by 5+ fries the pin); bloody or gloved hands: a natural 1 doesn't read, half a beat to wipe and regrip; picked up mid-fight it's hidden (half a beat and Perception vs 13 to spot), fired blind the shooting that beat is gone | [kit.md](kit.md#optics-lasers-grips-and-sleeves-the-player-day-48) |
+| **Floating bolt** *(Custom)* | uncommon | bolt | SMGs, autoguns and stub rifles | no recoil on the first 5 shots of a string | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Heavy buffer spring and new bolt** *(Custom)* | common | bolt | SMGs | jams only from the 25th straight round | [attachments.md](attachments.md#stinger-tamsin) |
+| **Last-round catch** *(Custom)* | common | bolt | SMGs, autoguns and stub rifles | run dry, and the reload is only the short move | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Light reciprocating parts and plasteel spring** *(Custom)* | common | bolt | heavy belt stubbers | strings up to 10, no hit bonuses in the string | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
+| **Loose-fit bolt** *(Custom)* | common | bolt | SMGs, autoguns and stub rifles, heavy belt stubbers, shotguns | Dirty, the gun jams only on a natural 1 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Slick bolt** *(Custom)* | uncommon | bolt | autoguns and stub rifles (only: bolt-action or hunting rifle or sniper rifle) | a bolt-action fires 1 more shot every string, and a clip goes in with the short move | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Extra shot chamber** *(Custom)* | uncommon | chamber | mortars | a fold-out chamber holding one round: swung in, it fires a second round the same beat (same spot or one within ~10 m); refilling it is the loader's beat | [scrap.md](scrap.md#flamer-and-mortar-parts-day-48) |
 | **Chain guard** *(Custom)* | uncommon | chguard | chain weapons | +1 to parry; his chain can't be jammed by a lost Saw Lock | [kit.md](kit.md#melee-attachments-day-48) |
 | **Arc coil** *(Custom)* | rare | coil | SMGs, autoguns and stub rifles, heavy belt stubbers | when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
@@ -310,6 +325,7 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Promethium can and blade line** *(Custom)* | rare | coil | blades, chain weapons | heavy: -2 to parry with it, Handling -1; lit (on/off free): -1 on swings, a hit sets the target alight on a d6 5-6; 1 charge a lit beat, 6 to a can (a fire bottle or a flamer canister refills it) | [kit.md](kit.md#melee-attachments-day-48) |
 | **Chapel bell** *(Custom)* | uncommon | counter | SMGs, autoguns and stub rifles, shotguns, stub pistols | rings when the gun runs dry: every friend within ~20 m gets +1 on his next roll (+2 on a break check); everybody else hears he's empty too | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Helm-linked ammo counter** *(Custom)* | uncommon | counter | SMGs, autoguns and stub rifles, bolt pistols, boltguns, flamers, hand flamers, heavy belt stubbers, heavy weapons, las pistols, las rifles, meltaguns, needle pistols, needle rifles, plasma guns, plasma pistols, shotguns, stub pistols | he always knows his count: never caught dry | [attachments.md](attachments.md#sorels-hellgun-schematic-14) |
+| **Pack link** *(Custom)* | uncommon | counter | SMGs, autoguns and stub rifles, shotguns, stub pistols | +1 for every friend within ~10 m who has a pack link on his gun, up to +3 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Blaze force enhancer** *(Custom)* | rare | enhancer | blades, psyker staffs (only: force (sword or greatsword or staff or stave or blade) or blaze force or scrap force or witch-knife or \bstaff\b or \bstave\b) | imbued (a psyker's hands): a hit drops one extra health step (1.0); a raw 1-3 on an imbued swing and the warp flings it out of his hands (~d6 m; a beat to fetch) | [kit.md](kit.md#melee-attachments-day-48) |
 | **Crawler cradle** *(Custom)* | rare | feeder | grenade launchers | clamps legs onto an ordinary frag as it's loaded: it runs after its target, so the dive is 18 and cover doesn't help, out to ~40 m; 5 sets of legs a fight | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Open-bolt feeder** *(Custom)* | uncommon | feeder | heavy belt stubbers | Dirty after ~60 shots; a Dirty stubber doesn't jam | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
@@ -318,34 +334,46 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Intensified laser generator** *(Custom)* | rare | generator | las rifles | 3 pack a shot: +1 aimed, through ceramite-forged; a string of 3 adds 1 heat | [attachments.md](attachments.md#isks-patience-schematic-7) |
 | **Angled handguard grip (fitted)** *(Custom)* | common | grip | grenade launchers (needs Plasteel spring and gas-piston trigger) | no -1 on the second grenade | [attachments.md](attachments.md#holliss-six-bells-schematic-16) |
 | **Angled side grip** *(Custom)* | common | grip | heavy belt stubbers | recoil 1 on the move | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
+| **Blood cup** *(Custom)* | rare | grip | SMGs, autoguns and stub rifles, bolt pistols, boltguns, stub pistols | HERETICAL. when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Dancer's grip** *(Custom)* | uncommon | grip | SMGs, las pistols, stub pistols | +2 on quick-draws, and no penalty on his first shot after running | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Hollow pop-lock grip** *(Custom)* | common | grip | SMGs, autoguns and stub rifles, bolt pistols, boltguns, las pistols, las rifles, meltaguns, needle pistols, needle rifles, plasma guns, plasma pistols, shotguns, stub pistols | one more stimm or bandage inside | [attachments.md](attachments.md#sallows-carbine-schematic-10) |
 | **Skeleton grip** *(Custom)* | common | grip | autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns | Handling +1; -1 aimed past ~30 m | [attachments.md](attachments.md#kells-officer-schematic-8) |
 | **One-piece crossdraw rig** *(Custom)* | common | holster | bolt pistols, las pistols, needle pistols, plasma pistols, stub pistols | +1 quick-draw | [attachments.md](attachments.md#teys-hellpistol-schematic-4) |
 | **Tuned igniter** *(Custom)* | uncommon | igniter | flamers, hand flamers | the gout opens ~2 m wide at the far end and catches anyone close together | [attachments.md](attachments.md#holliss-hand-flamer-schematic-2) |
+| **Walk-up cam** *(Custom)* | rare | limiter | autoguns and stub rifles | if the first two shots of a string hit, the third is a headshot at no extra cost; strings capped at 3 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Push-loaders** *(Custom)* | common | loader | autoguns and stub rifles, shotguns (only: lever or pump or ironclad or harrow) | refill a tube in the beat's move | [attachments.md](attachments.md#tamsins-ironside-frontier-schematic-17) |
 | **100-round box mags** *(Custom)* | uncommon | mag | autoguns and stub rifles (only: autogun or columnus) | 100 rounds; a loaded box: Handling -1 and -1 quick-draw | [attachments.md](attachments.md#tamsins-columnus-schematic-18) |
 | **Bridged double-cell belt pack** *(Custom)* | uncommon | mag | las pistols (only: hellpistol) | 60 shots on the cable | [attachments.md](attachments.md#teys-hellpistol-schematic-4) |
 | **Dual canister cradle** *(Custom)* | uncommon | mag | hand flamers | 8 bursts before a reload | [attachments.md](attachments.md#holliss-hand-flamer-schematic-2) |
+| **Mine cassette** *(Custom)* | rare | mag | shotguns (only: auto-shotgun or box-fed or combat shotgun) | sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat) | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Rot gland** *(Custom)* | rare | mag | SMGs, autoguns and stub rifles, stub pistols | HERETICAL. it wets every bullet: a hit costs 5 more HP at the start of their next beat, once a beat (antitoxin or a medic's patch stops it) | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Side-clip magazines** *(Custom)* | uncommon | mag | SMGs, autoguns and stub rifles (only: ^(?!.*(revolver or lever or break-action or pipe or chain-fed or bolt-action)).*) | the first reload of a fight is free, if he has a spare | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Smoke-capsule well** *(Custom)* | rare | mag | SMGs, stub pistols (only: ^(?!.*(revolver or hammerfall or hand cannon)).*) | put somebody Down and the next reload is free, once a beat: a capsule cracks and black smoke rolls off him (~3 m, till the end of his next beat); he gets a free short move in it, nobody can aim at him, and if he's behind cover when it clears they have to find him again (d20 + WIS against his d20 + DEX and Stealth); needs a loaded spare | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Twin feed tray** *(Custom)* | uncommon | mag | heavy belt stubbers | twice the rounds; two belt types, switched with a lever | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
 | **Twin side-by-side tubes** *(Custom)* | uncommon | mag | autoguns and stub rifles (only: lever) | 36 rounds; Handling -1 | [attachments.md](attachments.md#tamsins-ironside-frontier-schematic-17) |
+| **Two-size magazine well** *(Custom)* | uncommon | mag | SMGs (only: ironside or stub pdw or submachine gun) | takes stub or heavy stub magazines, whichever he puts in; the round decides what it does | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Plasteel teeth** *(Custom)* | uncommon | material | chain weapons | through heavy carapace on any hit, ceramite-forged on a solid hit | [attachments.md](attachments.md#kells-chain-axe-schematic-5) |
 | **Curved hardwood grip** *(Custom)* | common | mgrip | blades, blunt weapons, chain weapons, power weapons, psyker staffs (only: ^(?!.*(glove or fist or knuckle or claws)).*) | can't be knocked from his hand by a solid hit | [attachments.md](attachments.md#kells-chain-axe-schematic-5) |
 | **Better motor** *(Custom)* | uncommon | motor | chain weapons | crits on 19-20; a natural 1 on a swing throws the chain (a beat to reseat) | [attachments.md](attachments.md#kells-chain-axe-schematic-5) |
 | **Custom range-finder** *(Custom)* | uncommon | mount | autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns (needs a scope) | +2 aimed past ~30 m (rides the scope) | [attachments.md](attachments.md#isks-patience-schematic-7) |
+| **Downhill sight** *(Custom)* | uncommon | mount | autoguns and stub rifles, boltguns, las rifles | +1 on shots from above | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Dual riser mount with a canted reflex** *(Custom)* | uncommon | mount | autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns (needs a scope) | the scope's close penalty never applies (the reflex: +2 aimed inside ~30 m); one optic at a time; -1 quick-draw | [attachments.md](attachments.md#vargas-mercy-schematic-6) |
 | **Bite switch** *(Custom)* | rare | mselector | chain weapons | BITE: one swing a beat, a hit drops an extra step; flipped before the swing | [attachments.md](attachments.md#kells-chain-axe-schematic-5) |
 | **Burst collar** *(Custom)* | rare | muzzle | bolt pistols, boltguns | sets the bolt's fuse early: each hit also catches anyone within ~2 m for half; AP 1 less | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Closing choke** *(Custom)* | uncommon | muzzle | shotguns | from the hip a shot catches 3 people standing side by side; aimed, it all goes into one: + 5 damage | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Gravebone muzzle** *(Custom)* | rare | muzzle | SMGs, autoguns and stub rifles, shotguns, stub pistols | HERETICAL. if he hasn't moved this beat, a solid hit and dead hands hold the target till the end of their next beat (STR 15 tears loose, and takes the beat); every fifth person it puts Down costs him 10 HP | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Shatter crown** *(Custom)* | rare | muzzle | heavy belt stubbers | scores each round so it breaks up when it hits: anyone within ~2 m of the target takes half; AP 1 less | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Snare spool** *(Custom)* | uncommon | muzzle | SMGs, autoguns and stub rifles, stub pistols | every shot drags a line of wire: a solid hit snags them, -1 on everything next beat and no sprint; a spool lasts one fight | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Walking plate** *(Custom)* | rare | muzzle | heavy belt stubbers | one string across up to 3 standing abreast; the swap's -1 once per extra target | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
+| **Ballistic cogitator** *(Custom)* | rare | optic | autoguns and stub rifles, las rifles, needle rifles (only: marksman or sniper or anti-materiel or battle rifle or long-las or hunting or needle) | no -2 until past ~250 m, and wind, rain and haze cost him nothing | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Custom long-range scope** *(Custom)* | uncommon | optic | autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns | +2 aimed past ~30 m (as the 10x scope: -1 hip/snap and inside ~15 m) | [attachments.md](attachments.md#vargas-mercy-schematic-6) |
+| **Long-eye scope** *(Custom)* | uncommon | optic | autoguns and stub rifles, las rifles, needle rifles | +1 on the first shot of every string | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Scan-lock targeter** *(Custom)* | rare | optic | SMGs, autoguns and stub rifles, bolt pistols, boltguns, heavy belt stubbers, las pistols, las rifles, meltaguns, needle pistols, needle rifles, plasma guns, plasma pistols, shotguns, stub pistols | takes the optic and the laser slot both; +2 on every shot, aimed or hip; in heavy smoke, a jamming field or a warp-tainted field it goes blind and gives nothing | [attachments.md](attachments.md#the-players-designs-day-52) |
 | **Overdrive** *(Custom)* | rare | overdrive | chain weapons | once a mission, ~30 s: armour a step lighter against it, advantage in mob pushes; then done for the fight; a natural 1 while running burns the motor | [attachments.md](attachments.md#shameholders-overdrive-tamsin) |
 | **Triangle-tipped point** *(Custom)* | uncommon | point | blades, power weapons (only: knife or dagger or stiletto or sword or sabre or cutlass or shank or blade or spear) | a hit that lands: -1 on their next swing; downed by it: -3 on the survival d6 | [kit.md](kit.md#melee-attachments-day-48) |
 | **Chain-linked cord** *(Custom)* | uncommon | pommel | blades, blunt weapons, chain weapons, power weapons (only: ^(?!.*(two-handed or great or eviscerator or shovel or glaive or sledge or headsman or glove or fist or knuckle)).*) | +1 on the first swing; thrown on its chain ~5 m, back in his hand next beat; the chain caps every throw at 5 m (a throwing balance too) | [kit.md](kit.md#melee-attachments-day-48) |
 | **Leather wrist-sheath (hidden blade)** *(Custom)* | uncommon | rig | blades (only: knife or dagger or stiletto or shank) | can't be disarmed; +5 to keep it hidden; +3 on the first swing against each target (the surprise), even mid-melee | [kit.md](kit.md#melee-attachments-day-48) |
+| **Burst cam** *(Custom)* | rare | selector | SMGs, autoguns and stub rifles, las rifles, stub pistols | every pull is a burst on one roll: a hit rolls its damage twice, a solid hit three times; 2 pulls a beat at most | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Charge trigger and capacitor** *(Custom)* | rare | selector | las pistols, las rifles | a charge beat draws up to 30 pack, next beat one bolt: 25-30 plasma punch, 20-24 hellgun + heavy carapace, 10-19 hellgun; fire it next beat or lose it; 20+: a vent beat | [attachments.md](attachments.md#corvanes-shotlas-schematic-11) |
 | **Charge-hold trigger** *(Custom)* | uncommon | selector | las pistols | hold the trigger through one shot of a string (it doesn't fire): the next shot gets through one more armour step, up to carapace, for a full step (1.0); once a string | [las.md](las.md#charge-hold-trigger-custom) |
 | **Energy selector (LIGHT / MED / HEAVY)** *(Custom)* | rare | selector | las rifles (only: hellgun or hot-shot) | MED: 2 pack a shot, heavy carapace at any range, +1 heat a string; HEAVY: 3 pack a shot, through ceramite-forged, +2 heat a shot; vent at 3 | [attachments.md](attachments.md#vargas-mercy-schematic-6) |
@@ -355,19 +383,35 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Three-round burst with its tower grip** *(Custom)* | rare | selector | las rifles | a string is 2 bursts, each one roll of 3 bolts: a hit drops a step, one armour tier harder, 3 hits toward wear-down; 3 pack a burst | [attachments.md](attachments.md#sorels-hellgun-schematic-14) |
 | **Three-way selector with a rapid feeder** *(Custom)* | rare | selector | stub pistols (only: autopistol) | SAFE / BURST (strings up to 5) / AUTO (strings up to 8, no hit bonuses; from the 13th straight round a shot die of 1-3 jams); not drop-prone | [attachments.md](attachments.md#daces-autopistol-schematic-1) |
 | **Twin-shot switch** *(Custom)* | rare | selector | las rifles | TWIN: a hit drops a step, one armour tier harder, 2 hits toward wear-down; 2 pack a shot | [attachments.md](attachments.md#kells-officer-schematic-8) |
+| **Two-way switch** *(Custom)* | uncommon | selector | autoguns and stub rifles, las rifles | flip it, free: a burst of 3 with 1 less recoil, or one shot at +2 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Auto-sensor** *(Custom)* | rare | siderail | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns | an invisible scanner beam that beeps on a body (a friendly in a different tone); in use: no darkness or smoke penalty on its target; he shoots people he can't see behind smoke, darkness or light concealment (foliage, cloth, a thin plank wall) at normal odds, not through solid walls (brick, steel); never hits a friendly by mistake; one less shot in every string while he uses it | [attachments.md](attachments.md#the-players-designs-day-52) |
+| **Brass catcher** *(Custom)* | common | siderail | SMGs, autoguns and stub rifles | catches every empty: nothing left on the floor to say he was there | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Heartbeat scanner** *(Custom)* | rare | siderail | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns | heartbeats through walls to ~30 m; while he watches it, nobody with a heartbeat surprises him | [attachments.md](attachments.md#brenners-accatran-schematic-12) |
+| **Tracking gyro** *(Custom)* | rare | siderail | autoguns and stub rifles, heavy belt stubbers | +1 for every beat in a row he keeps it on the same person, up to +3 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Blur strip** *(Custom)* | rare | sleeve | SMGs, autoguns and stub rifles, las rifles, stub pistols | when he sprints with it in his hands he blurs: +3 to the number for shots at him that beat | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Lightened slide and tower grip** *(Custom)* | common | slide | stub pistols (only: autopistol) | strings up to 5; recoil stays 0 | [attachments.md](attachments.md#daces-autopistol-schematic-1) |
+| **Open-topped slide** *(Custom)* | uncommon | slide | stub pistols (only: ^(?!.*revolver).*) | Clean, it never jams | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Drop-trooper's stock** *(Custom)* | uncommon | stock | SMGs, autoguns and stub rifles, boltguns, las rifles | the penalty for firing in the air is 1 less | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Ergonomic grip cover (stock removed)** *(Custom)* | common | stock | SMGs, shotguns | +1 quick-draw; fits a holster | [attachments.md](attachments.md#corvanes-shotlas-schematic-11) |
 | **Heavy grip and recoil stock** *(Custom)* | common | stock | heavy belt stubbers | recoil 0 braced | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
 | **Heavy shotgun stock with grenade loops** *(Custom)* | common | stock | autoguns and stub rifles, las rifles, shotguns | +1 aimed; Handling -1; 3 grenade loops | [attachments.md](attachments.md#tavis-tiny-schematic-9) |
 | **Hollow medicine-cabinet stock** *(Custom)* | common | stock | autoguns and stub rifles, las rifles | a stimm, a bandage and a tourniquet inside: he patches from the gun; -1 aimed past ~30 m | [attachments.md](attachments.md#sallows-carbine-schematic-10) |
+| **Holster stock** *(Custom)* | uncommon | stock | las pistols, stub pistols | his holster is a stock too: clipped on (the short move), +2 on aimed shots | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Runner's stock** *(Custom)* | rare | stock | SMGs, autoguns and stub rifles, las rifles | while the gun's in his hands his short move is 8 m, not 5, and his sprint is 30 m, not 25 | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Walking cup** *(Custom)* | uncommon | stock | autoguns and stub rifles, boltguns, heavy belt stubbers | he can walk 10 m, not 5, and still fire his whole string with no penalty | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Stock magazine slot** *(Custom)* | common | stockmag | las rifles | the first reload each fight costs no beat | [attachments.md](attachments.md#kells-officer-schematic-8) |
 | **Arc tracker (bow)** *(Custom)* | uncommon | tracker | bows (only: ^(?!.*condemnor)) | no -2 at long range, out to twice the reach; arcs over cover: one level lighter; no beams | [bows.md](bows.md#bow-parts-day-48) |
+| **Patient trigger** *(Custom)* | rare | trigger | autoguns and stub rifles, las rifles | hit the same person with two body shots and the next shot at his head costs nothing extra (+0, not +5); then it starts again | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Rhythm trigger** *(Custom)* | rare | trigger | autoguns and stub rifles, las rifles | every shot after the first at the same person is +1 more than the last, that string | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Set trigger** *(Custom)* | uncommon | trigger | autoguns and stub rifles, las rifles, needle rifles | +2 on aimed shots if he hasn't moved this beat | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Slam-fire sear** *(Custom)* | uncommon | trigger | shotguns (only: pump) | 2 more shots every string, and 1 more recoil | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Victory sear** *(Custom)* | uncommon | trigger | SMGs, autoguns and stub rifles, las rifles | the beat after he puts somebody Down, his string is 2 shots longer | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Traverse tripod (ARC fire)** *(Custom)* | rare | tripod | heavy belt stubbers | set up as a main thing, no recoil; ARC: everyone in the arc -2 on their shots next beat, breaking cover draws a free shot | [attachments.md](attachments.md#morcants-heavy-belt-stubber-schematic-3) |
 | **Tube selector** *(Custom)* | uncommon | tubesel | autoguns and stub rifles (only: lever) (needs Twin side-by-side tubes) | each tube its own load; flicking it is free | [attachments.md](attachments.md#tamsins-ironside-frontier-schematic-17) |
 | **Arc-stake rack** *(Custom)* | rare | under | grenade launchers | 6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
+| **Bending wedge** *(Custom)* | epic, never rolled | under | stub pistols (only: magnum wedge) | XENOS. 6 bent shots a day: a bent shot ignores light, half and heavy cover, shields and anybody in the way, as long as there's a gap to come round; somebody right round a corner is hit at -3, if he knows where they are; no bending inside ~5 m | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Custom bipod** *(Custom)* | common | under | autoguns and stub rifles, boltguns, heavy belt stubbers, las rifles, needle rifles, plasma guns | braced or prone, a chain miss costs no -1; a beat to set up | [attachments.md](attachments.md#isks-patience-schematic-7) |
+| **Piton gun** *(Custom)* | uncommon | under | autoguns and stub rifles, boltguns, las rifles | 3 spikes and 20 m of line: he fires one into a wall or a ledge up to ~20 m away (DEX against the spot; the beat's main thing) and it holds him and his kit; climbing it is ~5 m a beat, and he shoots off it at no penalty | [attachments.md](attachments.md#the-odd-guns-parts-day-56) |
 | **Underslung krak launcher** *(Custom)* | rare | under | autoguns and stub rifles, las rifles | one krak a beat out to ~60 m, rolled like a throw; a beat to reload | [attachments.md](attachments.md#tavis-tiny-schematic-9) |
 | **Third vent channel** *(Custom)* | uncommon | vent | plasma guns, plasma pistols | sheds 1 heat at the end of every beat | [attachments.md](attachments.md#ferros-ryza-plasma-pistol-schematic-15) |
 
@@ -665,6 +709,9 @@ something special, a custom part in one of its slots does it, and the part is on
 each one comes with it fitted; everyone else has to find one or build it. Enemies roll them by rarity; the two heretical ones only on
 cultists and traitors. Numbers the DM's.
 
+**What a gun comes with is on it for good (the player, day 56: 'permanent on the gun').** It fills its slot and can't be taken off or swapped. The list of
+what's built into which gun is the next heading; the roller prints it as `++ BUILT IN`.
+
 - **Charge coil** (coil; **rare**) *(Custom, not traditional: no trader carries this.)*: copper rings down the barrel, wired to a las pack on the stock. It hums up, then drags the bullet out of the barrel far faster than powder can. The same bullet gets through the same armour; it just hits like a truck. **A beat to charge it (the main thing), then the next shot does + 10 damage, and + 10 more on a headshot; 5 charges a las pack.** Comes on the **Siege Judgement**.
 - **Gravebone muzzle** (muzzle; **rare**) *(Custom, not traditional: no trader carries this.)*: a muzzle carved out of finger bones, wired together. Ordinary bullets go out through it, and something goes with them. Only cultists and traitors have one. The Inquisition burns the part, the gun and whoever's holding it. **HERETICAL. if he hasn't moved this beat, a solid hit and dead hands hold the target till the end of their next beat (STR 15 tears loose, and takes the beat); every fifth person it puts Down costs him 10 HP.** Comes on the **Rampart Gravedigger**.
 - **Silver-lined barrel** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: a sleeve of holy silver, prayed over and pressed into the bore. Every bullet picks up a skin of it on the way out. **Ordinary bullets come out of it blessed: a blessed weapon against daemons (their flesh can't shrug it); a priest blesses the lining again after each mission.** Comes on the **Rampart Relic**.
@@ -679,3 +726,177 @@ cultists and traitors. Numbers the DM's.
 - **Arc coil** (coil; **rare**) *(Custom, not traditional: no trader carries this.)*: a coil in the frame that charges every bullet. When one stops a man, the charge goes looking for somebody else. **When a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack.** Comes on the **Siege Thunderhead**.
 - **Rot gland** (mag; **rare**) *(Custom, not traditional: no trader carries this.)*: something soft and alive, grown round the magazine. It has to be fed. Only cultists and traitors have one. **HERETICAL. it wets every bullet: a hit costs 5 more HP at the start of their next beat, once a beat (antitoxin or a medic's patch stops it).** Comes on the **Magnum Nettle**.
 - The **shot accelerator** (kit.md) comes on the **Magnum Sandhawk**.
+- **Smoke-capsule well** (mag; **rare**) *(Custom, not traditional: no trader carries this.)*: a magazine well that presses a smoke capsule into the base of every magazine. **Put somebody Down and the next reload is free, once a beat: a capsule cracks and black smoke rolls off him (~3 m, till the end of his next beat); he gets a free short move in it, nobody can aim at him, and if he's behind cover when it clears they have to find him again (d20 + WIS against his d20 + DEX and Stealth); needs a loaded spare.** Comes on the **Ironside Ratcatcher**.
+- **Rat-tooth rifling** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: rifling cut so that every bullet follows the last one into the same hole. **Each hit in a row on the same person, in one string, gets through one armour level more than the last; a miss or a new target starts it over.** Comes on the **Ironside Ratcatcher**.
+- **Pack link** (counter; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a thumbnail vox in the grip that clicks when another one's close, so the whole pack shoots together. **+1 for every friend within ~10 m who has a pack link on his gun, up to +3.** Comes on the **Ironside Ratcatcher**.
+- **Runner's stock** (stock; **rare**) *(Custom, not traditional: no trader carries this.)*: hollow and sprung, balanced for somebody who never stops moving. **While the gun's in his hands his short move is 8 m, not 5, and his sprint is 30 m, not 25.** Comes on the **Rampart Courier**.
+- **Blood cup** (grip; **rare**) *(Custom, not traditional: no trader carries this.)*: a little bowl of hammered brass under the hand, always wet. The Inquisition burns people for less. **HERETICAL. when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP.** Comes on the **Magnum Leech**.
+- **Dead-true barrel** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: bored by hand by somebody who took a month over it. **No -2 until past ~60 m, and a headshot costs +3, not +5; a shotgun with one fires slugs only.** Comes on the **Breach Governess**, the **Magnum Legend**.
+- **Patient trigger** (trigger; **rare**) *(Custom, not traditional: no trader carries this.)*: a trigger that goes light once the gun knows where he is. **Hit the same person with two body shots and the next shot at his head costs nothing extra (+0, not +5); then it starts again.** Comes on the **Rampart Moonhare**.
+- **Gambler's bayonet** (bayonet; **rare**) *(Custom, not traditional: no trader carries this.)*: a bayonet with a card suit on the blade. It wants to be used. **A fixed bayonet (a spear thrust; Bayonet Charge), and once he's hit somebody with the gun, his next thrust or swing at them is +3.** Comes on the **Solid Gambler**.
+- **Whispering bolt** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: a bolt with something written inside it. Nobody's read it and slept well. **HERETICAL. three headshots running and the rounds are back in the magazine as if he'd never fired them; it talks to him: a WIS save against 12 each night, or -1 the next day.** Comes on the **Siege Murmur**.
+- **Victory sear** (trigger; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a sear that runs faster when it's warm and he's winning. **The beat after he puts somebody Down, his string is 2 shots longer.** Comes on the **Rampart Rapier**.
+- **Dancer's grip** (grip; **uncommon**) *(Custom, not traditional: no trader carries this.)*: light, close and wrapped in beads. The gun moves when he does. **+2 on quick-draws, and no penalty on his first shot after running.** Comes on the **Magnum Rosary**.
+- **Floating bolt** (bolt; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a bolt that never quite touches the back of the gun until the sixth round. **No recoil on the first 5 shots of a string.** Comes on the **Ironside Shrike**.
+- **Two-shot hammer** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: two rounds are gone before the kick arrives. **The second shot of every string has no recoil and no chain penalty.** Comes on the **Solid Echo**.
+- **Closing choke** (muzzle; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a choke that squeezes shut when he brings the gun up to his eye. **From the hip a shot catches 3 people standing side by side; aimed, it all goes into one: + 5 damage.** Comes on the **Breach Hound**.
+- **Tracking gyro** (siderail; **rare**) *(Custom, not traditional: no trader carries this.)*: a spinning weight in a box on the rail. It learns how the target moves. **+1 for every beat in a row he keeps it on the same person, up to +3.** Comes on the **Solid Kettle**.
+- **Two-way switch** (selector; **uncommon**) *(Custom, not traditional: no trader carries this.)*: one switch, two good answers. **Flip it, free: a burst of 3 with 1 less recoil, or one shot at +2.** Comes on the **Rampart Hemstitch**.
+- **Long-throw lens** (barrel; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a lens that keeps a short gun's beam tight all the way across a street. **No range penalty until past ~60 m.** Comes on the **Kasr Current**.
+- **Wind-up drive** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: a drive that spins up as long as the trigger's held. **The string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over.** Comes on the **Siege Thunderhead**, the **Kasr Crescendo**, the **Hell Warbrand**.
+- **Burst cam** (selector; **rare**) *(Custom, not traditional: no trader carries this.)*: the whole burst is away before the gun has moved. **Every pull is a burst on one roll: a hit rolls its damage twice, a solid hit three times; 2 pulls a beat at most.** Comes on the **Kasr Prophet**, the **Ironside Lynx**.
+- **Brass catcher** (siderail; **common**) *(Custom, not traditional: no trader carries this.)*: a mesh bag on the ejection port. **Catches every empty: nothing left on the floor to say he was there.** Comes on the **Ironside Flank**.
+- **Rhythm trigger** (trigger; **rare**) *(Custom, not traditional: no trader carries this.)*: it clicks like a metronome. He shoots on the beat. **Every shot after the first at the same person is +1 more than the last, that string.** Comes on the **Rampart Picket**.
+- **Under-grip blade** (bayonet; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a curved blade bolted under the hand. **One free swing with a light blade after a string.** Comes on the **Breach Bruiser**.
+- **Walk-up cam** (limiter; **rare**) *(Custom, not traditional: no trader carries this.)*: it lifts the muzzle a hair with every round, so three shots walk up a man. **If the first two shots of a string hit, the third is a headshot at no extra cost; strings capped at 3.** Comes on the **Rampart Triad**.
+- **Blur strip** (sleeve; **rare**) *(Custom, not traditional: no trader carries this.)*: a strip of chameleoline that runs from the grip up over his shoulders. **When he sprints with it in his hands he blurs: +3 to the number for shots at him that beat.** Comes on the **Ironside Mirage**.
+- **Bending wedge** (under; **epic, never rolled**) *(Custom, not traditional: no trader carries this.)*: a wedge of grey alien metal that hums, and a small lens that watches whoever he looks at. It drags the bullet sideways as it leaves. Nobody knows how to make another. **XENOS. 6 bent shots a day: a bent shot ignores light, half and heavy cover, shields and anybody in the way, as long as there's a gap to come round; somebody right round a corner is hit at -3, if he knows where they are; no bending inside ~5 m.** Comes on the **Magnum Wedge**.
+- **Twin-shell lifter** (action; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a lifter wide enough for two shells side by side. **Two shells every pull: one roll, + 5 damage, 2 more recoil.** Comes on the **Breach Thunderclap**.
+- **Loose-fit bolt** (bolt; **common**) *(Custom, not traditional: no trader carries this.)*: filed loose on purpose, so mud and sand fall through it. **Dirty, the gun jams only on a natural 1.** Comes on the **Solid Serf**, the **Rampart Tractor**, the **Breach Sickle**.
+- **Open-topped slide** (slide; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a slide with no roof, so there's nowhere for a round to stick. **Clean, it never jams.** Comes on the **Ironside Duty**.
+- **Piton gun** (under; **uncommon**) *(Custom, not traditional: no trader carries this.)*: mountain regiment kit. **3 spikes and 20 m of line: he fires one into a wall or a ledge up to ~20 m away (DEX against the spot; the beat's main thing) and it holds him and his kit; climbing it is ~5 m a beat, and he shoots off it at no penalty.** Comes on the **Solid Alpinist**.
+- **Downhill sight** (mount; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a second sight set for shooting down. **+1 on shots from above.** Comes on the **Solid Alpinist**.
+- **Side-clip magazines** (mag; **uncommon**) *(Custom, not traditional: no trader carries this.)*: see-through magazines that snap together side by side. **The first reload of a fight is free, if he has a spare.** Comes on the **Solid Alpinist**.
+- **Front ejector** (action; **uncommon**) *(Custom, not traditional: no trader carries this.)*: it throws the brass out of the front, so the gun works from either shoulder. **No -1 on the first shot when he peeks out of full cover.** Comes on the **Solid Tadpole**.
+- **Last-round catch** (bolt; **common**) *(Custom, not traditional: no trader carries this.)*: the bolt locks open on the last round. **Run dry, and the reload is only the short move.** Comes on the **Solid Cousin**.
+- **Slick bolt** (bolt; **uncommon**) *(Custom, not traditional: no trader carries this.)*: polished until it runs on its own weight. **A bolt-action fires 1 more shot every string, and a clip goes in with the short move.** Comes on the **Rampart Minute**.
+- **Drop-trooper's stock** (stock; **uncommon**) *(Custom, not traditional: no trader carries this.)*: padded, braced and strapped for somebody falling out of the sky. **The penalty for firing in the air is 1 less.** Comes on the **Rampart Angel**.
+- **Long-eye scope** (optic; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a scope set far forward, so he keeps both eyes open. **+1 on the first shot of every string.** Comes on the **Rampart Scout**.
+- **Set trigger** (trigger; **uncommon**) *(Custom, not traditional: no trader carries this.)*: two triggers: the first one makes the second as light as breath. **+2 on aimed shots if he hasn't moved this beat.** Comes on the **Rampart Huntsman**.
+- **Ballistic cogitator** (optic; **rare**) *(Custom, not traditional: no trader carries this.)*: a thinking scope that does the sums. **No -2 until past ~250 m, and wind, rain and haze cost him nothing.** Comes on the **Rampart Farsight**.
+- **Walking cup** (stock; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a steel cup on his belt that takes the butt of the gun. **He can walk 10 m, not 5, and still fire his whole string with no penalty.** Comes on the **Rampart Walker**.
+- **Holster stock** (stock; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a wooden holster with a slot cut in the end. **His holster is a stock too: clipped on (the short move), +2 on aimed shots.** Comes on the **Ironside Broomhandle**.
+- **Hand-honed action** (action; **uncommon**) *(Custom, not traditional: no trader carries this.)*: the smoothest action a gunsmith ever cut. **+1 on aimed shots, and it never jams.** Comes on the **Magnum Constrictor**.
+- **Slam-fire sear** (trigger; **uncommon**) *(Custom, not traditional: no trader carries this.)*: hold the trigger down and just keep pumping. **2 more shots every string, and 1 more recoil.** Comes on the **Breach Duckboard**.
+- **Mine cassette** (mag; **rare**) *(Custom, not traditional: no trader carries this.)*: ten shells welded into a steel can with a wire loop on it. **Sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat).** Comes on the **Breach Cassette**.
+- **Two-size magazine well** (mag; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a well with a sliding wall in it, so either size of magazine clicks home. **Takes stub or heavy stub magazines, whichever he puts in; the round decides what it does.** Comes on the **Ironside Magpie**.
+
+### Built into the guns (day 56)
+
+Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py builtin`), so the two match. Permanent: never off, never swapped.
+
+- **Solid Serf:** **Loose-fit bolt** (bolt)
+- **Solid Runt:** **Folding stock** (stock): +1 on quick-draws
+- **Solid Echo:** **Two-shot hammer** (action)
+- **Solid Alpinist:** **Piton gun** (under-barrel) · **Downhill sight** (second sight) · **Side-clip magazines** (magazine)
+- **Solid Tadpole:** **Front ejector** (action)
+- **Solid Regent:** **4x scope** (optic): +2 on aimed shots past ~30 m
+- **Solid Grunt:** **Burst limiter** (trigger group): it's why the string stops at 3, and why it hardly kicks · **Long barrel** (barrel): +1 on aimed shots past ~30 m
+- **Solid Cousin:** **Last-round catch** (bolt)
+- **Solid Harvester:** **Bipod** (under-barrel): set down, recoil 2 · **75-round drum** (magazine): changing it takes the whole beat
+- **Rampart Conscript:** **Long bayonet** (bayonet): as long as an arm and always fixed: a spear thrust in melee; Bayonet Charge
+- **Rampart Minute:** **Slick bolt** (bolt)
+- **Rampart Relic:** **Silver-lined barrel** (barrel) · **Chapel bell** (breech)
+- **Rampart Angel:** **Drop-trooper's stock** (stock)
+- **Rampart Scout:** **Long-eye scope** (optic)
+- **Rampart Huntsman:** **Set trigger** (trigger)
+- **Rampart Farsight:** **Ballistic cogitator** (optic)
+- **Rampart Tractor:** **Loose-fit bolt** (bolt) · **Angled side grip** (grip): no extra recoil on the move
+- **Rampart Walker:** **Walking cup** (stock)
+- **Ironside Gnat:** **Wire stock** (stock): flipped over the top and out, +1 on aimed shots
+- **Ironside Steady:** **Folding stock** (stock): +1 on quick-draws
+- **Ironside Broomhandle:** **Holster stock** (stock)
+- **Ironside Vesper:** **Built-in suppressor** (muzzle): nobody past ~3 m hears it
+- **Ironside Duty:** **Open-topped slide** (slide)
+- **Magnum Constrictor:** **Hand-honed action** (action)
+- **Magnum Sandhawk:** **Shot accelerator** (barrel)
+- **Breach Sickle:** **Loose-fit bolt** (bolt)
+- **Breach Duckboard:** **Slam-fire sear** (trigger)
+- **Breach Cassette:** **Mine cassette** (magazine)
+- **Kasr Prophet:** **Burst cam** (switch)
+- **Magnum Nettle:** **Rot gland** (magazine)
+- **Rampart Courier:** **Runner's stock** (stock)
+- **Magnum Leech:** **Blood cup** (grip)
+- **Breach Governess:** **Dead-true barrel** (barrel)
+- **Rampart Moonhare:** **Patient trigger** (trigger)
+- **Ironside Ratcatcher:** **Smoke-capsule well** (magazine) · **Rat-tooth rifling** (barrel) · **Pack link** (breech)
+- **Solid Gambler:** **Gambler's bayonet** (bayonet)
+- **Rampart Gravedigger:** **Gravebone muzzle** (muzzle)
+- **Brood:** **Crawler cradle** (feed)
+- **Siege Murmur:** **Whispering bolt** (action)
+- **Siege Dirge:** **Overhead fuse-setter** (sight dial)
+- **Siege Firefly:** **Shatter crown** (muzzle)
+- **Voltaic Snare:** **Arc-stake rack** (under-barrel)
+- **Siege Thunderhead:** **Wind-up drive** (action) · **Arc coil** (coil)
+- **Throne Herald:** **Burst collar** (muzzle)
+- **Rampart Rapier:** **Victory sear** (trigger)
+- **Magnum Rosary:** **Dancer's grip** (grip)
+- **Solid Gilder:** **Snare spool** (muzzle)
+- **Ironside Shrike:** **Floating bolt** (bolt)
+- **Breach Hound:** **Closing choke** (muzzle)
+- **Siege Judgement:** **Charge coil** (coil)
+- **Solid Kettle:** **Tracking gyro** (side rail)
+- **Rampart Hemstitch:** **Two-way switch** (switch)
+- **Kasr Current:** **Long-throw lens** (barrel)
+- **Kasr Crescendo:** **Wind-up drive** (action)
+- **Ironside Lynx:** **Burst cam** (switch)
+- **Hell Warbrand:** **Wind-up drive** (action)
+- **Ironside Flank:** **Brass catcher** (side rail)
+- **Rampart Picket:** **Rhythm trigger** (trigger) · **3x sight** (optic): +1 on aimed shots past ~30 m
+- **Magnum Hushpuppy:** **Heavy suppressor** (muzzle): not heard past ~10 m · **Smart sight** (optic): +1 on aimed shots
+- **Breach Bruiser:** **Under-grip blade** (bayonet)
+- **Solid Barb:** **Furnace barrel** (barrel) · **Twin blades** (bayonet): two blades under the barrel: a medium blade in melee
+- **Magnum Adjutant:** **2x sight** (optic): +1 on aimed shots past ~15 m
+- **Magnum Legend:** **Dead-true barrel** (barrel) · **2x sight** (optic): +1 on aimed shots past ~15 m
+- **Rampart Triad:** **Walk-up cam** (trigger group) · **2x sight** (optic): +1 on aimed shots past ~15 m
+- **Ironside Mirage:** **Blur strip** (grip wrap)
+- **Magnum Wedge:** **Bending wedge** (under-barrel)
+- **Breach Thunderclap:** **Twin-shell lifter** (action)
+- **Solid Drumfire:** **72-round drum** (magazine): 72 rounds before a reload
+- **Ironside Whisper:** **Integral silencer** (muzzle): not heard past ~10 m
+- **Silenced stub pistol:** **Standard silencer** (muzzle): quieter; recoil -1; Dirty after ~20 shots
+- **Macragge service pistol:** **Laser and lumen** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too · **Compensator** (muzzle): a miss in a string gives no -1
+- **Breach Sweeper:** **Duckbill** (muzzle): the pellets spread flat: up to 3 people standing side by side · **One-piece stock** (stock): part of the body: nothing else fits there
+- **Breach Switchback:** **Skeleton stock** (stock): +1 on quick-draws
+- **Breach Thresher:** **30-round drum** (magazine): 30 shells; a reload takes the whole beat
+- **Breach Longshot:** **Long barrel** (barrel): the close blast reaches ~20 m, and the -2 starts past ~30 m
+- **Breach Carousel:** **Bullpup body** (stock): short and tight: the body is the stock
+- **Breach Breakwater:** **Bayonet** (under-barrel): always fixed: a spear thrust in melee; Bayonet Charge
+- **Magnum Universal:** **Ghost-ring sights** (iron sights): +1 on shots inside ~15 m; an optic still fits above them · **Ergo grip** (grip wrap): never slips; -2 to disarm him
+- **Magnum Centurion:** **Hair trigger** (trigger): +1 on the first shot of every string
+- **Magnum Shade:** **Integral suppressor** (muzzle): not heard past ~10 m; 1 less recoil
+- **Solid Stripper:** **Folding bayonet** (bayonet): a spear thrust in melee; Bayonet Charge
+- **Solid Frost:** **Folding stock** (stock): folded, +1 on quick-draws · **Cheek rest** (cheek rest): +1 on aimed shots with an optic
+- **Rampart Longwatch:** **Scope** (optic): +2 on aimed shots past ~60 m
+- **Rampart Halberd:** **Fire-control scope** (optic): 1x: +1 on aimed shots inside ~30 m; 7x: +2 past it · **Standard silencer** (muzzle): quieter; recoil -1
+- **Rampart Dragoon:** **4x scope** (optic): +1 on aimed shots past ~30 m, no close penalty
+- **Rampart Overwatch:** **10x scope** (optic): +2 on long shots, +1 more past ~150 m; -1 from the hip and inside ~15 m · **Heavy suppressor** (muzzle): near-silent; recoil -2; -1 on quick-draws
+- **Breach Hush:** **Full suppressor** (muzzle): not heard past ~10 m
+- **Breach Cyclone:** **Collapsible stock** (stock): folded, Handling +1; extended, +1 on aimed shots; switching is free
+- **Breach Latchkey:** **Standoff** (muzzle): pressed to a lock or a hinge, one shot opens it, no roll
+- **Siege Longreach:** **Scope** (optic): +2 on aimed shots past ~60 m
+- **Kasr Lance:** **Scope** (optic): +2 on aimed shots past ~30 m
+- **Lasgun, Krieg pattern:** **Fixed bayonet** (bayonet): always fixed: a spear thrust in melee, and +1 on a charge · **Stock pack slot** (stock): the first reload each fight costs nothing
+- **Kasr Sentinel:** **Scope** (optic): +1 on aimed shots
+- **Kasr Augur:** **Optic** (optic): +1 on aimed shots · **Folding foregrip** (under-barrel): +1 on the first shot of every string
+- **Hell Complete:** **Sight** (optic): +1 on aimed shots · **Grip** (grip): +1 on the first shot of every string
+- **Kasr Hailstorm:** **Spare-pack holder** (stock): a spare pack clips on, and swapping to it is only the short move
+- **Kasr Tether:** **Laser sight** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m
+- **Officer's las luger:** **Hair trigger** (trigger): +1 on the first shot of every string
+- **Hell Cognis:** **Auto-locator and laser** (optic): +5 on every shot; a raw 1-3 on the first shot of a string shorts it
+- **Kasr Sprinter:** **3x sight** (optic): +1 on aimed shots, 20 to 60 m
+- **Exemplar:** **Round counter** (breech): he always knows his shots: never caught empty · **3x scope** (optic): +2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m · **Better crystal** (crystal): gets through reinforced flak
+- **Thunder:** **Scrap launcher** (under-barrel): one pipe-bomb to ~40 m; refilling it is the beat's main thing
+- **Ironside Magpie:** **Two-size magazine well** (magazine)
+- **Ironside Seesaw:** **Twin barrels** (barrel): when it jams only one of them does, and he keeps firing half strings on the other
+- **Ironside Samovar:** **Sealed cylinder** (action): a silencer works on it, and on no other revolver
+- **Magnum Colonel:** **Top-break ejector** (action): it breaks open and throws its empties over his shoulder: with a speedloader, all six go in with the short move
+- **Solid Chameleon:** **Swap-out receiver** (action): out of a fight, ten minutes and the parts in its case make it a carbine (Handling +2, strings of 6), a rifle (+1 aimed, strings of 5) or a belt gun (100-round belt, strings of 9, Handling -2, Pinned Fire)
+- **Solid Kennel:** **Four barrels** (barrel): inside ~10 m a hit rolls its damage twice
+- **Breach Trefoil:** **Three barrels** (barrel): he loads each one with whatever he likes and picks which he fires
+- **Breach Coachman:** **Both-barrel trigger** (trigger): one pull fires both: one roll, + 10 damage inside ~10 m
+- **Siege Elephant:** **Two barrels, two triggers** (barrel): the second shot has no recoil
+- **Ironside Helix:** **64-round coil** (under-barrel): 64 rounds in a tube under the barrel; it's the magazine too
+- **Ironside Burper:** **71-round drum** (magazine): 71 rounds before a reload; changing it takes the whole beat, standing still
+- **Ironside Hopper:** **100-round screw magazine** (magazine): 100 rounds in a screw along the top; changing it takes 2 whole beats
+- **Magnum Typewriter:** **50-round drum** (magazine): 50 rounds before a reload
+- **Rampart Platter:** **47-round pan** (magazine): it sits on top like a dinner plate; changing it takes the whole beat
+- **Sol Furnace:** **One-piece stock** (stock): part of the body: nothing else fits there
+- **Throne Inquest:** **Stake crossbow** (second sight): one stake on top: firing it is the beat's main thing, loading the next is the short move; a hit on a psyker drops an extra step and stops his powers next beat
+- **Ironside Trident:** **Bolt barrel** (under-barrel): one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat
+- **Combi-flamer:** **Flamer** (under-barrel): one flamer gout, then it's empty
+- **Combi-melta:** **Meltagun** (under-barrel): one meltagun shot, then it's empty
+- **Combi-plasma:** **Plasma gun** (under-barrel): two plasma shots, then it's empty
+- **Graia:** **Folding bipod** (under-barrel): set down, it suppresses: the target takes -2 on its shots
+- **Siege Rattler:** **Bipod** (under-barrel): set down, it hardly kicks
+- **Siege Breaker:** **Bipod** (under-barrel): set down there's no penalty; without it, -3

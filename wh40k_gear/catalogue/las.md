@@ -148,7 +148,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Prophet' burst pattern
 
-**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved: every pull is a burst, one roll; a hit lands two damage rolls, a solid hit three.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3.
+**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Burst cam** (switch): every pull is a burst on one roll: a hit rolls its damage twice, a solid hit three times; 2 pulls a beat at most.
 
 ### Lasgun, 'Kasr Plotter' marksman pattern
 
@@ -156,15 +156,15 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Las-SMG, 'Kasr Current' pattern
 
-**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table: no penalty out to ~60 m,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack.
+**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack. **Built in, for good:** **Long-throw lens** (barrel): no range penalty until past ~60 m.
 
 ### Las-LMG, 'Kasr Crescendo' pattern
 
-**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12, as long as he keeps firing every beat.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.**
+**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.** **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over.
 
 ### Hellgun, 'Hell Warbrand' beam pattern
 
-**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: the first beat he fires, strings of 2. Keep the trigger down and the next beats are strings of 6.** Stop for a beat and it goes back to sleep. Hot-shot packs.
+**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: strings of 2 on the first beat, then strings of 6.** Hot-shot packs. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over.
 
 ### Lasgun, 'Kasr Sentinel' pattern
 

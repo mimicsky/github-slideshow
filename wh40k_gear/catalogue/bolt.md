@@ -92,7 +92,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ## Bolt pistol, 'Throne Herald' collared pattern
 
-**Bolt pistol, 'Throne Herald' collared pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its bolts go off when they touch, not once they're inside.** It fires ordinary bolts through a **burst collar** (an attachment, muzzle slot) that trips the fuse early: **each hit also catches anyone within ~2 m for half, and it gets through one level less: AP 11.** Strings of 2, recoil 3; STR 20; 8 rounds. (The recoil is the real number: don't add 2.)
+**Bolt pistol, 'Throne Herald' collared pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Its bolts go off when they touch, not once they're inside.** Ordinary bolts; AP 11 with the collar on. Strings of 2, recoil 3; STR 20; 8 rounds. **Built in, for good:** **Burst collar** (muzzle): sets the bolt's fuse early: each hit also catches anyone within ~2 m for half; AP 1 less. (The recoil is the real number: don't add 2.)
 
 ## Storm bolter, 'Throne Armageddon' pattern
 
