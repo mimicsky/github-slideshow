@@ -86,3 +86,7 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2302-2310 If you made it, you mark it. Tamsin punches TR on the inside of the rail. 'Had a feeling you'd love it. And you did.'
 - ~2311-2355 The hinge, with a clip of his own: a perfect ninety, or perfectly flat. ~2355 Kesh answers: Gallowmere, well done. The two lines that were lost have come at last. But she's asking things he's already told her.
 - ~2358 Brenner finds out what they've been making. Midnight.
+
+## Day 58
+
+- ~0000 Midnight at the forge, with Dace and Brenner.
