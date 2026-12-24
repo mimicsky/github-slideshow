@@ -68,7 +68,7 @@ keeps watch on the storm's edge; some of the watchers went over (the Fallen Mael
   **Traits (rolled day 35):** Organised, Hardy, Glass jaw.
 - **Sergeant Dace** (Light-bringer, bodyguard; smith; **promoted to Sergeant by Tamsin, day 52: two lines, 'one more for being here since the start'**; 19; real name Halvic Teodor; **named 'the Protector' by Tamsin, day 34**; **LP, the Light's Pride (the protector): medal given day 36, on Promise Holder's shield, centre**). Held the gate-room door on
   Cadia for Malcade, for a promise that his family would be evacuated; they
-  weren't. Renounced the cult, worked off his sentence at Drel's forge. **Uncollared
+  weren't. Renounced the cult, worked off his sentence at Drel's forge (the *Lantern*'s smith, two years dead by then: Dace never met him, only his tools, and the little fish he'd marked inside everything he made). **Uncollared
   by Tamsin**; Tamsin owns his loyalty. **Threshold** (his blade): servitor-rib
   steel, brass guard, grox-hide grip, plasma-poured pommel; woken by Hespa-Vor;
   rings "sound, unbroken, and afraid"; first blood from his own scarred palm.
