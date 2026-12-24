@@ -54,3 +54,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1917-1923 The middle of Fourteen's yard. 'Reborn. You ready, kid?' 'No. Go on, though.' Tamsin puts a shot past his ear. He's Noll Weir, and he's alive.
 - ~1925 'Noll Weir, you're free to go.' He can't take it till he's told Tamsin about the lad who went for the side.
 - ~1927 'You have to stay with your girls.' Dag takes the cuffs off him. What does he tell them?
+- ~1929 Noll Weir's to tell his girls the truth, and then go to Hemmet's bakery on the Row for work.
