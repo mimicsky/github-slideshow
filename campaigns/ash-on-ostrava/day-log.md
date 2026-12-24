@@ -50,3 +50,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0949-0953 Tamsin patches up Tavi and Arlo himself. 'Start praying to the Emperor.' Then: Trooper Arlo and Clerk Orrel are recruited into the Light. Sten isn't, and isn't punished either.
 - ~0954-1002 Everyone aboard, and three sacks for the Magos. They lift for Fourteen as the tithe lifter comes down for nothing.
 - ~1044 Two minutes from home, the call comes in: Fourteen's under attack.
+- ~1046 Mira comes in over the silos and shoots the raiders' flyer out of the sky; it falls on their own men. Tamsin and Varga drop onto the north tower.
