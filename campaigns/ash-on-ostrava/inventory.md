@@ -466,3 +466,4 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 - **Decided ~2132 (Tamsin: 'sounds good to me'):** the heavy carapace to CORVANE (once DACE has made one good set), the 2 Scion helmets to TEY and VARGA, WICK's refractor to SALLOW (once FERRO's fixed it). Not handed over yet.
 - **Day 56 ~2135:** 'Requiem' to DACE (off weapon); the 'Magnum Adjutant' to ARLO with the Squall.
 - **Day 56 ~2240, from HEMMET:** one crock of the Row's bread starter ('the mother') and her feeding times, for the galley (OLLIN).
+- **Day 57 ~1615:** the raid's two shot heavy carapace sets made into ONE good one (Dace, V and Tamsin): to CORVANE; his own carapace set back into the stock.
