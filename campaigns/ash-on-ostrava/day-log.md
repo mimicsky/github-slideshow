@@ -36,3 +36,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0602 Tamsin takes Sorel's gun out to him, by the Tender at sunrise.
 - ~0609 'You've had a long time to think of it. What's the name?' Sorel names her Thaw.
 - ~0612-0618 Sorel sees Tamsin's hands all over Thaw; two bursts, two hits; ordered to the range. Tamsin to the galley for Teo and Mira.
+- ~0619-0624 Mira to fly him: Sergeant Okonjo first, then the depot and the flour. Ollin asleep in the cage, the guns done.
