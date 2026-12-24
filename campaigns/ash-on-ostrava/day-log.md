@@ -39,3 +39,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0619-0624 Mira to fly him: Sergeant Okonjo first, then the depot and the flour. Ollin asleep in the cage, the guns done.
 - ~0647 Kell's rundown on the way to the Valk. In the cells: the flak-vest man wants in; the rifleman wants to talk, and somebody broke two of his fingers for it.
 - ~0654-0703 'You four. With me. Now. Valk.' Varga, Hollis, Tavi, V; Mira flying; a tailwind; the lifter's down at ten.
+- ~0743 The north gate: Okonjo's all-night search found three sick and one true believer with a bag of tokens.
