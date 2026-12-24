@@ -68,3 +68,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2005-2007 Tamsin calls Corvane into the yard, and Lew Stroud comes with him.
 - ~2009 Tamsin takes off his guns and the saw, cracks his neck, and looks at the rifleman.
 - ~2010 'When somebody holds a gun to me, I have to kill them, or reprimand them.' The rifleman's name is Seth Harker, and he remembers where his shot went.
+- ~2011 'Beat me, and you walk free. Lose, and you die.' Dag takes the cuffs off Seth Harker.
