@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 58, about 0818"
+AS_OF = "Day 58, about 1020"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -14,7 +14,7 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "At Ferro's bench, on Tey's hellpistol. Up 36 hours. Next: the turret with Ferro, all day.",
+    "At Ferro's bench, on Tey's hellpistol. Up 38 hours. Next: the turret with Ferro, all day.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
@@ -56,7 +56,7 @@ add("varga", "Varga", "Varga", "Sergeant, Light-bringer", 2, "x", "Jumper", "she
     builds=[(6, "Mercy, rebuilt", "Long scope and power dial done. Dace's half to do: the long barrel with your vents, and the riser"), (19, "Drop rig and lanyard autopistol", "Waiting")], group="Command")
 
 add("dace", "Dace", "Halvic Teodor", "Sergeant, Light-bringer", 2, "shield", "Bodyguard, and the Light's smith", "he/him", "19", "Founder",
-    "Shield work, blocks and shield pushes: +2.", "Forge and bench, all 6 hours", "Asleep on his bucket at the forge. His arm comes out of the strap when he's Fine, about 2115 on day 59.",
+    "Shield work, blocks and shield pushes: +2.", "Forge and bench, all 6 hours", "Up, and looking at your stitching. His arm comes out of the strap when he's Fine, about 2115 on day 59.",
     "Held a door on Cadia for a man who promised his family would get out. They didn't, and he held it anyway. He renounced the cult and worked off his sentence at the Lantern's forge, collared, till you took the collar off. He took the name Dace to put the past behind him.",
     "The Protector: shield first. Quiet and plain, thinks with his hands, happiest at the forge. Carries shame, the way you do. Soft-hearted, upbeat, a little awkward. Nessa's little brother. Hugging's allowed.",
     "\"Brother\" or \"sword brother\". Short, plain sentences. Flashes of pride. Loud and sure judging a bout.",
@@ -67,7 +67,7 @@ add("dace", "Dace", "Halvic Teodor", "Sergeant, Light-bringer", 2, "shield", "Bo
     builds=[(1, "Autopistol, rebuilt", "Waiting")], group="Command")
 
 add("sallow", "Sallow", "Sallow", "Sergeant, Light-bringer", 2, "cross", "Medic", "she/her", "38", "Season One",
-    "Treating wounds and sickness: +2. She patches in a fight with no penalty.", "Field surgery (4 h), light range work (2 h)", "Last dose for the three at the gate about 0900, Hal Wellan's fifth about 1400. Nobody's told her about warp hell week.",
+    "Treating wounds and sickness: +2. She patches in a fight with no penalty.", "Field surgery (4 h), light range work (2 h)", "The three from the gate are clear. Hal Wellan's fifth dose is about 1400. Nobody's told her about warp hell week.",
     "Schola-raised and trained on the medicae wards. Seven years patching Kell's squad made her the one nobody argues with. She taught you field dressing.",
     "The Light's mom, most of all to you, Kell and Varga. No-nonsense and strict with patients. Goes dead serious the moment someone's hurt. Ruthless about plague and rot. Remembers civilians by name.",
     "\"Boss\", or \"sir\" when she's reporting. Flat, dry, to the point. Hard news very quietly.",
@@ -166,7 +166,7 @@ add("tey", "Tey", "Corran Tey", "Light-bringer", 1, "arrows", "Gunslinger", "he/
     "\"Sir\", sometimes \"boss\". Quick, breathless, eager. A little cheeky once he's comfortable.",
     ["Quick hands", "Light on their feet", "Brave"], "",
     guns=[("Hellpistol", "Hellpistol, Kantrael", [("laser", "Laser sight", LASER)], "30 a pack", "\"The next shot. Not the last one.\""), ("Second hellpistol", "Hellpistol, Kantrael", [], "30 a pack", "")],
-    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. The double pack's made, 60 shots, with a hot setting that goes through heavy carapace. Radiator done: it heats up half as fast. Still to do: an hour of soldering, and the rig")], group="Light-bringers")
+    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. The double pack's made, 60 shots, with a hot setting that goes through heavy carapace. Radiator done: it heats up half as fast. Rig done, with a plate in the bottom. Still to do: an hour of soldering, and the rite")], group="Light-bringers")
 
 add("mira", "Mira", "Mira Dhal", "Light-pilot", 1, "pilot", "Fighter pilot", "she/her", "29", "Day 1. Family since day 17",
     "Precise flying and approaches under fire: +2.", "Intellect work (4 h), light shooting (2 h)", "Training.",

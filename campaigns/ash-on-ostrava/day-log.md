@@ -38,3 +38,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~0521-0600 Two packs down one wire, and a knob to run them hot. 'Now it's balanced.' The sixth bell, and Brenner at the door with his boots on the wrong feet.
 - ~0605-0805 A radiator on the back of Tey's slide. Just barely. Brenner's still by the door, and Kell's there with two mugs.
 - ~0806-0818 The rite. Brenner reads his own gun the date and time. It's his.
+- ~0818-1020 The rig: hook tape, and a plate in the bottom. Dace is up. The three from the gate are clear.
