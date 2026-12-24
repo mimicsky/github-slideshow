@@ -46,3 +46,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0856-0912 'Finish this for us, Tavi.' The first load burns at the blight pit.
 - ~0928-0932 'Not met quality standards, Ordo disapproved.' Three sacks kept for the Magos. Okonjo's lot will finish the burning by noon.
 - ~0935-0944 'I'll make you a bet.' Bare hands on the depot apron: only Trooper Arlo steps out. He hits Tamsin three times and never gives up; Tamsin puts him down.
+- ~0945-0948 Two more step out: Sten, who ran once, and Clerk Orrel. Varga drops Sten in one go. Orrel, who's never hit anybody, puts Tavi on the floor.
