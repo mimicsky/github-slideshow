@@ -29,3 +29,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0415-0610 His next idea, a scanner that listens one way only, beats him. It goes on the drawing for another day.
 - ~0615-0815 Mercy's long lens, ground by hand. Out of the window he sees the ten go home.
 - ~0820-1015 Mercy's energy selector: light, medium, heavy. Ferro's half of two guns finished in one night. Brenner wakes up and finds his in pieces.
+- ~1020-1145 Brenner hears an echo and can't kill it; Tamsin spots the tilted relay. The scanner can listen one way now.
