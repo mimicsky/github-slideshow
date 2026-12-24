@@ -3796,3 +3796,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 ## Day 57 (hidden; never read out)
 
 - **~0003 Tamsin goes down to FERRO.** (FERRO still hasn't been told KESH read his line: Tamsin's to say.) FERRO in his workshop: KELL's refractor on the bench (one evening off done), WICK's beside it. Stopped on Tamsin.
+- **DAY 56, CHARACTER PASS DONE (world.md; checked for leaks).** DACE: Unlucky -> BRAVE (made). Watch: SOREL, Eagle-eyed (the trip beam, Wick, the hollow floor: he has three traits already; make it when one of them gives way); V's Greedy (Kell says he's stopped looking at the shiny things). The chapters are still being written.
