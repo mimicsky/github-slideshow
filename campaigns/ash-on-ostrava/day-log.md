@@ -52,3 +52,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1908-1914 Dag asks where Stroud sleeps tonight. Tamsin says nothing, fetches Last Word from Ollin's cage, and goes back down to the cells.
 - ~1915 'Take the flak one out and follow me.' His legs go. The hellgun man counts: 'That's two.'
 - ~1917-1923 The middle of Fourteen's yard. 'Reborn. You ready, kid?' 'No. Go on, though.' Tamsin puts a shot past his ear. He's Noll Weir, and he's alive.
+- ~1925 'Noll Weir, you're free to go.' He can't take it till he's told Tamsin about the lad who went for the side.
