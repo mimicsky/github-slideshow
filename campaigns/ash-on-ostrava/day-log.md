@@ -37,3 +37,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1655-1800 Kell's chain axe: Brenner's bite switch, and a motor that only wanted turning round. Five weapons wait on Dace.
 - ~1802 Kell finally gives his morning's report: Corporal Lund wants a second chance, Wick wants the man off the tower, and Ferro's turret hasn't been touched.
 - ~1804 A fist bump, and out to talk to people. Brenner's to draft the report to Kesh. ~1806 down to the cells: Pim and Dag on the doors.
+- ~1807 The rifleman won't say what he's selling. Tamsin crosses to the other cell, and the truncheon man stands up and holds out his wrists.
