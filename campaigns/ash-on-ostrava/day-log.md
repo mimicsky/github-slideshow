@@ -33,3 +33,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~0101-0104 Brenner has every word of what Tamsin said the night he drew that gun. 'You'll be in there with Corv, which means you'll have to learn CQC.'
 - ~0106-0108 Warp hell week. Brenner's the first to know. It's to be two lighter ones: here to the Rest, and the Rest to the hive world.
 - ~0115-0315 The stock, the grip and the holo go on. Brenner's gun is whole, and Dace never woke.
+- ~0317-0318 Ferro's look at Brenner's gun: yes to all of it. The rite waits for Brenner at the sixth bell. Next: Tey's hellpistol.
