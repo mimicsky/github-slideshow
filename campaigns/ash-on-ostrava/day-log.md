@@ -67,3 +67,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2000 'Dusty stub guns?' Tamsin has the rifleman taken out of his cell. He goes quiet.
 - ~2005-2007 Tamsin calls Corvane into the yard, and Lew Stroud comes with him.
 - ~2009 Tamsin takes off his guns and the saw, cracks his neck, and looks at the rifleman.
+- ~2010 'When somebody holds a gun to me, I have to kill them, or reprimand them.' The rifleman's name is Seth Harker, and he remembers where his shot went.
