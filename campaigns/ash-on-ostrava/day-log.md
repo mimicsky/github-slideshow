@@ -40,3 +40,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1807 The rifleman won't say what he's selling. Tamsin crosses to the other cell, and the truncheon man stands up and holds out his wrists.
 - ~1809 'Shame sends its regards.' The truncheon man breaks his silence: he's Lew Stroud, his brother was Maddox, and he wants to carry him to the fire himself. What does Tamsin want for it?
 - ~1811 Tamsin wants nothing for it: 'I'm doing this out of respect.' Lew Stroud says how he and Maddox ended up with the Hand. Dag asks: chains in front, or behind?
+- ~1812 Chains in front: Lew Stroud can carry his brother. Dag takes him up. The man in the flak vest asks what he has to do.
