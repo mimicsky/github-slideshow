@@ -57,3 +57,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1050-1100 A talk on the raiders' own vox gives the last one away. Tamsin takes Varga, Sorel, Tey and Corvane up the ridge after him.
 - ~1101-1118 A natural 20 up the back of the ridge: 'Move and you die.' The last rifleman, Wick, goes to sleep on the end of Vigil. Corvane takes the pilot in the downed ship, a second too late to save its papers. The raid's over.
 - ~1133 Under the boat's floor: 600 Thrones, a crate of AP rounds, and the pirates' articles and orders. Their ship leaves at noon, with or without them.
+- ~1220 Back at Fourteen: seven raiders dead, five in chains, 1,043 Thrones and a boat. Kell's got questions, and Orrel's already counting for Ollin.
