@@ -76,3 +76,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2016 'And here I thought I'd be able to save another one. Pity.' Tamsin shoots Seth Harker dead by the gate.
 - ~2018-2024 'That's enough testing for today.' Tamsin locks his cabin door and sits down. Out of the porthole, Arlo and Dag are carrying Seth Harker to the fire.
 - ~2027 Alone, he talks to Last Word: 'I see them as if they could wear our colours... In the end, you get the last word.' She hums.
+- ~2030-2042 He eats. Somebody sits down outside his door, and doesn't knock.
