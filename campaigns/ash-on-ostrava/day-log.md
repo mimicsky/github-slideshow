@@ -45,3 +45,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0829-0855 One shot in the air; Velloc in his nightshirt; 'HAS ANYONE EATEN IT?' (one lad had, and it was the clean flour). The first 150 sacks go on the truck for the blight pit.
 - ~0856-0912 'Finish this for us, Tavi.' The first load burns at the blight pit.
 - ~0928-0932 'Not met quality standards, Ordo disapproved.' Three sacks kept for the Magos. Okonjo's lot will finish the burning by noon.
+- ~0935-0944 'I'll make you a bet.' Bare hands on the depot apron: only Trooper Arlo steps out. He hits Tamsin three times and never gives up; Tamsin puts him down.
