@@ -429,6 +429,11 @@ and half steps set by the player, day 48**):
   against 15, once per patient; **+2 aboard with a cook**) **takes a day off**, never below one day. **The ship's surgeon
   halves the time** (rounded up). **Fast healer: a day less; Slow healer: a day more** (never below one day). **Starving:
   no healing.** A patch in the field still works at once (above).
+- **Bruises heal faster than wounds (the player, Ash on Ostrava day 56; numbers the DM's).** HP lost to something **non-lethal**
+  (bare hands, a mat bout, practice blades, a training strain) heals easier: **+4 on the patch roll and on the medic's care
+  roll**, and **each 10 HP missing takes a d2 of days, not a d4**; with the care day and the surgeon's halving it can drop
+  under a day, down to **half a day**. Someone hurt both ways: the bruises heal by this rule, the wounds by the old one.
+  Broken bones, blades, bullets, burns and poison are wounds.
 - **What does half a step now** (the last eight picked by the DM at the player's call, day 48; each is in its own entry):
   a near-miss "half effect" where the full effect is a step (Hollis's grenades, a mortar's near-miss); laspistol-punch
   guns against flak (las.md); **bare hands** (a fist, a kick, a shoulder: knuckles, a pommel or anything in the hand make
