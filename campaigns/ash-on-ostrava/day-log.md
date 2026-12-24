@@ -31,3 +31,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~0000 Midnight at the forge, with Dace and Brenner.
 - ~0002-0100 'Whether you stay here or not, I work on.' The hinge is finished. Dace is asleep with his head on the bench.
 - ~0101-0104 Brenner has every word of what Tamsin said the night he drew that gun. 'You'll be in there with Corv, which means you'll have to learn CQC.'
+- ~0106 Warp hell week. Brenner's the first to know.
