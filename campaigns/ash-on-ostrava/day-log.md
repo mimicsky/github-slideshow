@@ -90,3 +90,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 58
 
 - ~0000 Midnight at the forge, with Dace and Brenner.
+- ~0002-0100 'Whether you stay here or not, I work on.' The hinge is finished. Dace is asleep with his head on the bench.
