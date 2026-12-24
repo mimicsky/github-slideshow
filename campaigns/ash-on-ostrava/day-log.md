@@ -46,3 +46,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1820-1828 Lew Stroud lays his brother on the timbers himself, and ties his boot. Then he asks to carry the other nine.
 - ~1828-1836 A nod. Lew carries his crew to the fire, and says every name. Brenner brings the draft for Kesh, with a gap where the day they leave should be.
 - ~1838 'Put day 60, then send it.' The report goes to Kesh. Kell says it once: the turret won't be done by then.
+- ~1839-1846 Tamsin and Ferro will do the turret, from tomorrow. Lew's ten are all up. Arlo asks if anybody knows what the seven raiders were called.
