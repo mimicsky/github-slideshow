@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 58, about 0805"
+AS_OF = "Day 58, about 0818"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -99,15 +99,15 @@ add("hollis", "Hollis", "Hollis", "Light-bringer", 1, "burst", "Grenadier", "he/
     armor=[CARA, "Helm with pict lens"], carry=["3 frags", "Rebreather"], builds=[(2, "Hand flamer, rebuilt", "Waiting"), (16, "Six Bells, rebuilt", "Waiting")], group="Light-bringers")
 
 add("brenner", "Brenner", "Brenner", "Light-bringer", 1, "rings", "Vox and auspex", "he/him", "30", "Season One",
-    "Vox and tech work: +2.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Gone to bed, practicing \"just wait\". Tonight: sends Kesh the whole report again, every line twice.",
+    "Vox and tech work: +2.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Got his gun this morning, and won't put it down. Tonight: sends Kesh the whole report again, every line twice.",
     "The vox and hailer man in Kell's old squad. Schola-raised, and always the one who read the manual nobody else would.",
     "The Light's ears and its techie. Factual, a book nerd, very personal about his gear. Always a step ahead and offering it. Says he's useless up close, slightly. He had the best time in the room-clearing drill.",
     "\"Boss\", \"sir\" on duty, \"Sarge\" for Kell. Crisp vox talk. Dry and polite.",
     ["Keen hearing", "Lucky, his own", "Slow healer", "Sharp memory"], "SMVS, Second Most Valuable Support",
-    guns=[("Accatran, the scanner carbine", HG, [("optic", "Holo sight", "+1 on aimed shots inside ~50 m."), ("siderail", "Heartbeat scanner on a 90-degree hinge", "Hears hearts through walls to ~30 m, all round. Focus: one way, ~45 m. He can read it at a run."), ("under", "Vertical grip", "+1 on the first shot."), ("stock", "Tac stock", "+1 on aimed shots, +1 on the first shot; -2 swinging to a new target."), ("action", "Repeater crystal", "8 shots a string."), ("", "Hot-shot conversion", "Hits like a hellgun.")], "4 extended packs, with Ferro", "Schematic 12. Finished tonight. Wants only Ferro's rite.", {"Damage": "2d6 + 5", "Punch": "6", "Shots": "8", "Rounds": "30 a pack", "Kind": "Accatran carbine, hot-shot"})],
+    guns=[("Accatran, the scanner carbine", HG, [("optic", "Holo sight", "+1 on aimed shots inside ~50 m."), ("siderail", "Heartbeat scanner on a 90-degree hinge", "Hears hearts through walls to ~30 m, all round. Focus: one way, ~45 m. He can read it at a run."), ("under", "Vertical grip", "+1 on the first shot."), ("stock", "Tac stock", "+1 on aimed shots, +1 on the first shot; -2 swinging to a new target."), ("action", "Repeater crystal", "8 shots a string."), ("", "Hot-shot conversion", "Hits like a hellgun.")], "4 extended packs, 40 each", "Schematic 12, done. You built it. He hasn't named it yet.", {"Damage": "2d6 + 5", "Punch": "6", "Shots": "8", "Rounds": "40 a pack", "Kind": "Accatran carbine, hot-shot"})],
     melee=[("Machete", "Cadian machete", ""), ("Mono-knife", "Mono-knife", "Light. Through flak and mesh on any hit.")],
     armor=[CARA, HELM], carry=["Vox-caster", "Auspex rig on his chest, readout on his wrist", "Data-spike, splicer kit, Navy cutting torch", "Belt pouches, rebreather"],
-    builds=[(12, "Accatran, the scanner carbine", "Built. Waiting on Ferro's rite")], group="Light-bringers")
+    builds=[(12, "Accatran, the scanner carbine", "Done, day 58")], group="Light-bringers")
 
 add("isk", "Isk", "Isk", "Light-bringer", 1, "crosshair", "Sniper", "he/him", "34", "Season One",
     "Long aimed shots past ~30 m: +2. No bonus up close.", "Long shots, high ground, grav-chute drops", "Training.",
