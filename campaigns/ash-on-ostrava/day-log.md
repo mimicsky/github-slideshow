@@ -35,3 +35,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~0115-0315 The stock, the grip and the holo go on. Brenner's gun is whole, and Dace never woke.
 - ~0317-0318 Ferro's look at Brenner's gun: yes to all of it. The rite waits for Brenner at the sixth bell. Next: Tey's hellpistol.
 - ~0320-0520 Tey's trigger, with another one inside it. Two springs. It comes back quicker than Ferro's lens can follow.
+- ~0521-0600 Two packs down one wire, and a knob to run them hot. 'Now it's balanced.' The sixth bell, and Brenner at the door with his boots on the wrong feet.

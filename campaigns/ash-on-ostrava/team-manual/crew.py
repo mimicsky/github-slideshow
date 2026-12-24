@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 58, about 0520"
+AS_OF = "Day 58, about 0600"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -166,7 +166,7 @@ add("tey", "Tey", "Corran Tey", "Light-bringer", 1, "arrows", "Gunslinger", "he/
     "\"Sir\", sometimes \"boss\". Quick, breathless, eager. A little cheeky once he's comfortable.",
     ["Quick hands", "Light on their feet", "Brave"], "",
     guns=[("Hellpistol", "Hellpistol, Kantrael", [("laser", "Laser sight", LASER)], "30 a pack", "\"The next shot. Not the last one.\""), ("Second hellpistol", "Hellpistol, Kantrael", [], "30 a pack", "")],
-    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. Still to do: the double pack and the rig")], group="Light-bringers")
+    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. The double pack's made, 60 shots, with a hot setting that goes through heavy carapace. Still to do: an hour of soldering, and the rig")], group="Light-bringers")
 
 add("mira", "Mira", "Mira Dhal", "Light-pilot", 1, "pilot", "Fighter pilot", "she/her", "29", "Day 1. Family since day 17",
     "Precise flying and approaches under fire: +2.", "Intellect work (4 h), light shooting (2 h)", "Training.",
