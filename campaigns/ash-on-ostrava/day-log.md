@@ -61,3 +61,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1230-2030 Tamsin sleeps eight hours. While he's out, ten of the eleven come clear (Hal Wellan's still fighting), the last bread's handed out in Hearthgate, and the last of the flour burns. **Gallowmere: 100%.**
 - ~2032-2100 The whole Light round one table. V thanks Dace. Arlo says grace. One spot for one of the raiders; the rest to Kesh. 'I can't save everyone.'
 - ~2115-2135 Sallow finds out whose fist it was. Kits set aside for Arlo and Orrel; Dace gets Requiem; Ollin's to draw up three kits for everyone. ~2140 Tamsin and Mira fly to the Row to bring the boys home.
+- ~2228-2240 The Row. 'A deal is a deal.' Hemmet walks free, and stays: Tamsin signs the ovens over to him, to bake for these people and keep it clean.
