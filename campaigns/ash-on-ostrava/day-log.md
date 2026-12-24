@@ -62,3 +62,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2032-2100 The whole Light round one table. V thanks Dace. Arlo says grace. One spot for one of the raiders; the rest to Kesh. 'I can't save everyone.'
 - ~2115-2135 Sallow finds out whose fist it was. Kits set aside for Arlo and Orrel; Dace gets Requiem; Ollin's to draw up three kits for everyone. ~2140 Tamsin and Mira fly to the Row to bring the boys home.
 - ~2228-2240 The Row. 'A deal is a deal.' Hemmet walks free, and stays: Tamsin signs the ovens over to him, to bake for these people and keep it clean.
+- ~2240-2332 The ride home: Dag gets his goodbye to his brother. Pim meets the new ones. Ollin has three kits drawn up for every one of the Light.
