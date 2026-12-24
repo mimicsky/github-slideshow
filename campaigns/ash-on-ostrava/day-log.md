@@ -28,3 +28,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0005-0410 At Ferro's bench: the crystal goes in closer to the front, his own idea, and gives eight shots, not seven; the scanner hears its first heartbeat, by a hair. Brenner's gun only wants Dace now.
 - ~0415-0610 His next idea, a scanner that listens one way only, beats him. It goes on the drawing for another day.
 - ~0615-0815 Mercy's long lens, ground by hand. Out of the window he sees the ten go home.
+- ~0820-1015 Mercy's energy selector: light, medium, heavy. Ferro's half of two guns finished in one night. Brenner wakes up and finds his in pieces.
