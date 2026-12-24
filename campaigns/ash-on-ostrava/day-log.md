@@ -80,3 +80,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2043-2045 It's Kell, sat outside with his back to the door. 'You ever think we're the real bad guys?' He tells Tamsin the truth: sometimes. And that he'd have let that last one up.
 - ~2050 'Hopefully in a better place.' Kell pushes his list under the door. He's written both names on it.
 - ~2053 A fist bump, through the door. Kell takes the ship for the night.
+- ~2058 He can't sleep either. Down to the forge, where Dace is washing the shrine lamp with one hand.
