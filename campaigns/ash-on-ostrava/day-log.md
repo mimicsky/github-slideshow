@@ -52,3 +52,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1044 Two minutes from home, the call comes in: Fourteen's under attack.
 - ~1046 Mira comes in over the silos and shoots the raiders' flyer out of the sky; it falls on their own men. Tamsin and Varga drop onto the north tower.
 - ~1046 'LIGHT, ATTACK!' Six raiders down in the first ten seconds, their leader among them.
+- ~1046 Two perfect shots at the man on the ridge, and his field eats both. Tamsin won't cook Vigil for a third. Two raiders left, running; Mira finds their ship.
