@@ -74,3 +74,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2014 Tamsin walks after him with Last Word. Seth was taking the vest to Noll's girls.
 - ~2015 'There was only one good answer. And it was to fight me.' Noll's alive. Seth gets up on one leg and puts his fists up.
 - ~2016 'And here I thought I'd be able to save another one. Pity.' Tamsin shoots Seth Harker dead by the gate.
+- ~2018-2024 'That's enough testing for today.' Tamsin locks his cabin door and sits down. Out of the porthole, Arlo and Dag are carrying Seth Harker to the fire.
