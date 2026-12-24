@@ -54,3 +54,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1046 'LIGHT, ATTACK!' Six raiders down in the first ten seconds, their leader among them.
 - ~1046 Two perfect shots at the man on the ridge, and his field eats both. Tamsin won't cook Vigil for a third. Two raiders left, running; Mira finds their ship.
 - ~1047 'Just get the ship.' One shot up the engines, and Mira puts the raiders' ride home down in the dirt in one piece.
+- ~1050-1100 A talk on the raiders' own vox gives the last one away. Tamsin takes Varga, Sorel, Tey and Corvane up the ridge after him.
