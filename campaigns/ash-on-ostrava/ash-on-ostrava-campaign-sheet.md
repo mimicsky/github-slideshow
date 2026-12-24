@@ -138,32 +138,9 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | **Vosk** (Commissar, enforcer) · he/him (**only if Kesh allows**; **PURGED CLEAN (day 54); TO THE REST in Aldwyn's courier with the Magos, as the proof the burn works (study: blood drawn, observed); TAMSIN's TERMS (~1518 day 54): no harm, and he comes back to the Light when Kesh says yes. **THE KIT BELOW IS EARMARKED, NEVER ISSUED** (the player, day 54: set aside in Ollin's cage for if he's freed); Dross's greatcoat goes with him**) | **a hellpistol** (Fourteen's, found; the only one aboard) + **2 hot-shot packs** | **his own chainsword** (from the IX crates) | **his own looted storm trooper carapace** (from the IX crates; Tamsin ~0215), **cleaned, any marks ground off, painted in the Light's grey, white trim**; **helm** (from the crate); Dross's greatcoat (on the hook in the medicae) | **a rebreather (the weigh-house's, issued day 54)** |
 | **Dag Holloway** (penitent, grunt) · he/him (**WON OVER ~0442 day 49: wants in (Will broken, recruiting)**; **COLLARED ~0451 day 49 (Nessa's old collar; the key on Tamsin's chain, the rune-trigger with Tamsin); irons off; kit issued by Ollin**) | **a lasgun** + **2 las packs** | none | **Carapace** (a full set), **cleaned and painted in the Light's grey, white trim**; **helm** (from the crate) | **a rebreather (the weigh-house's, issued day 54)** |
 
-### Three kits for everyone (OLLIN's draft, day 56 ~2330; Tamsin's idea; his to change)
+### Kits: normal, quiet, assault (to do, one person at a time, with the player)
 
-**Normal** = a regular job. **Quiet** = stealth: no carapace noise (the six good reinforced flak sets go to whoever's going in; anyone else wraps their joints: -2, not -4). **Assault** = a door, a ship, a building: close and fast. A rebreather goes in every kit. Tamsin calls one word and everybody knows what to take. The Full kit table above stays the authority for what each person owns.
-
-| Who | Normal | Quiet | Assault |
-| --- | --- | --- | --- |
-| Tamsin | Vigil, Shameholder, the Centurion; full carapace, field | silenced stub pistol, kukri; mesh under a coat, field | Stinger, Shameholder, Varo's power sword, 3 frags; full carapace, field |
-| Kell | Officer, plasma pistol, chain axe | silenced stub pistol (stock), fighting knife | plasma pistol, chain axe, 2 frags |
-| Varga | Mercy, power knife, lift pack | Mercy slung, power knife, no pack | sawn-off, power knife, lift pack |
-| Dace | breaching shield, Promise Holder, autopistol | Promise Holder, no shield | Requiem, autopistol |
-| Hollis | hellgun with the launcher, 3 frags | hellgun slung, combat knife (stock), 2 smokes | Six Bells, hand flamer, frags |
-| Brenner | Accatran, auspex, vox-caster | mono-knife, auspex, Accatran slung | semi-auto shotgun (stock), auspex |
-| Isk | Patience, laspistol, jump pack | Mezoa long-las, gray cloak | Kasr Wasp las machine pistol (stock), jump pack |
-| Tavi | Tiny, combat axe, 4 kraks, 2 breaching charges | cutting charge, combat knife (stock), Tiny slung | Tiny, combat axe, 8 kraks, 2 breaching charges |
-| Morcant | stubber, Doorknocker | shock maul; he goes in last | Doorknocker and 2 drums, shock maul |
-| Sallow | Nurse, needle-blade, the Bag | needle-blade, the Bag, Nurse slung | Nurse, boarding shield (stock), the Bag |
-| Corvane | shotlas, revolver, power sword | combat knife, power sword switched off | combat shotgun, power sword, 3 spec flashes; heavy carapace |
-| Nessa | pump shotgun, needle pistol, the Sisters | needle pistol, the Sisters, needle-blade; mesh, dark rags | pump shotgun, power knife, 2 smokes |
-| Tey | 2 hellpistols, a chain knife | silenced stub pistol (stock), combat knife (stock) | a hellpistol, 2 chain knives |
-| Sorel | Thaw, shock baton | his silenced stub pistol, shock baton, Thaw slung | Arbites shotgun with shock shells (stock), shock baton |
-| Ferro | Rite Maker, lasgun | stays with the ship | Rite Maker, shock baton |
-| V | hellgun, combat knife | combat knife, truncheon | semi-auto shotgun (stock), truncheon |
-| Pim | hellgun, bayonet | bayonet, hellgun slung | pump shotgun (stock), bayonet |
-| Arlo | both stub pistols, chainsword | his shovel, combat knife (stock) | chainsword, his shovel, the Squall |
-| Orrel | hellgun, combat knife, slate | spare auspex (stock), combat knife | boarding shield (stock), laspistol; stays by Sallow |
-| Dag | lasgun | a Quiet Night cosh (stock) | shock maul (the raid's), boarding shield |
+**OLLIN's first draft (day 56 ~2332) was thrown out: 'half of these kits are terrible'.** The player's rules for the next one: **only people with more than one gun or a real choice of gear to their name get an assault or a quiet kit;** everyone else just has their normal kit. **Nobody gets a kit for a job they'd never be brought on** (no quiet kit for Morcant). A kit has to be a good one for that person, out of what they're good at; nothing thrown in to fill a box. **In play for it (more than one gun, or a real choice):** Tamsin, Kell, Varga, Dace (shield or Requiem), Hollis, Isk, Morcant, Corvane, Nessa, Sorel, Ferro, V, Arlo. Normal only: Brenner, Tavi, Sallow, Tey, Pim, Orrel, Dag.
 
 **FIELD COUNTS after the *Hesk Tender* fight (~0325 day 55; Ollin refills back aboard):** Tamsin: Centurion 3/7 (+2 mags), Vigil 30/30, Action Surge spent; Kell: plasma cell 2/4 (+ spare), Officer 27/30; Varga: Mercy 29/30, lift pack ~5 bursts; Nessa: shells 8/12; Tey: hellpistol 24/30; Dace: autopistol 6 rounds fired; Hollis: Six Bells drum 2 frags (+2 on him); Morcant: 9 rounds off the belt; Isk: Patience 24/30; Sorel: hellgun 24/30; Corvane: shotlas 2 shots fired, power cell 29/30; Ferro: Rite Maker 3/8 (standard cell); V: hellgun 27/30. No guns Dirty.
 **†** = detail (ammo history, condition, provenance) in inventory.md, 'Ammo and condition log', one bullet per person; items issued on Tamsin's note (~2310 day 34; Ollin hands it out in the morning) are named there.
