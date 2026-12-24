@@ -33,3 +33,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0241-0340 Ferro's bench: 'You are asking me *how*.' Tamsin winds Sorel's burst (a natural 20: better than the drawing), Brenner counting.
 - ~0345-0430 The counter: a second natural 20 (trigger to pack to relay to bead).
 - ~0430-0600 The visor cut and tuned; Sorel's hellgun (schematic 14) finished on Ferro's bench as the sixth bell goes.
+- ~0602 Tamsin takes Sorel's gun out to him, by the Tender at sunrise.
