@@ -33,3 +33,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1150-1445 Corvane's shotlas: Brenner's capacitor, and a trigger of Tamsin's that holds its breath. ~1400 Hal Wellan's fourth dose: holds on.
 - ~1500-1615 Hal Wellan asks if he's going home. 'When you're better.' Then the forge: 'I'll show you how to patch a hole', and he does. Corvane's got his heavy plate.
 - ~1618-1625 Corvane tells what the truncheon man asked him. The seventeen dead are to have a pyre: holy flame, and back to the Emperor.
+- ~1632-1650 Nessa's new needle barrel, off Brenner's thumb with a bit of thread. That's four guns waiting on Dace.
