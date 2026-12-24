@@ -38,3 +38,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1802 Kell finally gives his morning's report: Corporal Lund wants a second chance, Wick wants the man off the tower, and Ferro's turret hasn't been touched.
 - ~1804 A fist bump, and out to talk to people. Brenner's to draft the report to Kesh. ~1806 down to the cells: Pim and Dag on the doors.
 - ~1807 The rifleman won't say what he's selling. Tamsin crosses to the other cell, and the truncheon man stands up and holds out his wrists.
+- ~1809 'Shame sends its regards.' The truncheon man breaks his silence: he's Lew Stroud, his brother was Maddox, and he wants to carry him to the fire himself. What does Tamsin want for it?
