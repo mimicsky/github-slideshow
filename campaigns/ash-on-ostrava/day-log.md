@@ -85,3 +85,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2100-2300 He beats the side rail for Brenner's gun out of one piece. Dace holds it up to the lamp: there's no angry in it.
 - ~2302-2310 If you made it, you mark it. Tamsin punches TR on the inside of the rail. 'Had a feeling you'd love it. And you did.'
 - ~2311-2355 The hinge, with a clip of his own: a perfect ninety, or perfectly flat. ~2355 Kesh answers: Gallowmere, well done. The two lines that were lost have come at last. But she's asking things he's already told her.
+- ~2358 Brenner finds out what they've been making. Midnight.
