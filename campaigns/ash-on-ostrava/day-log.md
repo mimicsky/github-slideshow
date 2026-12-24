@@ -65,3 +65,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1953 The hellgun man goes in a vault of his own. Tamsin puts three shots in the dirt.
 - ~1958 Back down, alone. The rifleman tells it all, for nothing: Dray's been selling crates off the *Tender* to a chandler at Withy Stairs, Sabe Crake.
 - ~2000 'Dusty stub guns?' Tamsin has the rifleman taken out of his cell. He goes quiet.
+- ~2005-2007 'Finish that up, then get going.' Tamsin lets Lew Stroud go, to the Row. Lew thinks he'll be shot on the way to the gate.
