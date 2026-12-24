@@ -51,3 +51,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0954-1002 Everyone aboard, and three sacks for the Magos. They lift for Fourteen as the tithe lifter comes down for nothing.
 - ~1044 Two minutes from home, the call comes in: Fourteen's under attack.
 - ~1046 Mira comes in over the silos and shoots the raiders' flyer out of the sky; it falls on their own men. Tamsin and Varga drop onto the north tower.
+- ~1046 'LIGHT, ATTACK!' Six raiders down in the first ten seconds, their leader among them.
