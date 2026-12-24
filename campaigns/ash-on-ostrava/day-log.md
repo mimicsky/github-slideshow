@@ -36,3 +36,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1632-1650 Nessa's new needle barrel, off Brenner's thumb with a bit of thread. That's four guns waiting on Dace.
 - ~1655-1800 Kell's chain axe: Brenner's bite switch, and a motor that only wanted turning round. Five weapons wait on Dace.
 - ~1802 Kell finally gives his morning's report: Corporal Lund wants a second chance, Wick wants the man off the tower, and Ferro's turret hasn't been touched.
+- ~1804 A fist bump, and out to talk to people. Brenner's to draft the report to Kesh. ~1806 down to the cells: Pim and Dag on the doors.
