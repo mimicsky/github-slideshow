@@ -73,3 +73,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2013 'Fire. Non-lethal.' Isk puts one through Seth Harker's leg, ten metres short of the gate.
 - ~2014 Tamsin walks after him with Last Word. Seth was taking the vest to Noll's girls.
 - ~2015 'There was only one good answer. And it was to fight me.' Noll's alive. Seth gets up on one leg and puts his fists up.
+- ~2016 'And here I thought I'd be able to save another one. Pity.' Tamsin shoots Seth Harker dead by the gate.
