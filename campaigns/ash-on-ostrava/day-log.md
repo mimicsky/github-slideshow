@@ -62,3 +62,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1945-1947 The hellgun man's seen through the trick. 'You could at least have rolled with it. But I suppose you'll make this one easy.' And the smile goes.
 - ~1949 'There's nothing he could know that I don't.' The hellgun man works out that the pilot's talked. Then he offers to earn his keep.
 - ~1950-1951 He kneels for a place he doesn't want. 'I truly hate men like you.' So he says what he really is, and what he'll do to Lew and Brix if he goes back down.
+- ~1953 The hellgun man goes in a vault of his own. Tamsin puts three shots in the dirt.
