@@ -30,3 +30,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0615-0815 Mercy's long lens, ground by hand. Out of the window he sees the ten go home.
 - ~0820-1015 Mercy's energy selector: light, medium, heavy. Ferro's half of two guns finished in one night. Brenner wakes up and finds his in pieces.
 - ~1020-1145 Brenner hears an echo and can't kill it; Tamsin spots the tilted relay. The scanner can listen one way now.
+- ~1150-1445 Corvane's shotlas: Brenner's capacitor, and a trigger of Tamsin's that holds its breath. ~1400 Hal Wellan's fourth dose: holds on.
