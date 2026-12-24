@@ -48,3 +48,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1838 'Put day 60, then send it.' The report goes to Kesh. Kell says it once: the turret won't be done by then.
 - ~1839-1846 Tamsin and Ferro will do the turret, from tomorrow. Lew's ten are all up. Arlo asks if anybody knows what the seven raiders were called.
 - ~1847-1900 'The holy fire burns, and writes one anew.' The Light carry the seven raiders up themselves. Dark, and Dace has a flame from the shrine.
+- ~1902 The pyre. 'By the Throne on Holy Terra, let these people be reborn with you...' Tamsin throws the torch. Lew Stroud says the last words with everybody else, on his knees.
