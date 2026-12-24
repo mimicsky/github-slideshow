@@ -70,3 +70,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2010 'When somebody holds a gun to me, I have to kill them, or reprimand them.' The rifleman's name is Seth Harker, and he remembers where his shot went.
 - ~2011 'Beat me, and you walk free. Lose, and you die.' Dag takes the cuffs off Seth Harker.
 - ~2012 'Or make a run for it.' Seth Harker picks up Noll's vest, and runs.
+- ~2013 'Fire. Non-lethal.' Isk puts one through Seth Harker's leg, ten metres short of the gate.
