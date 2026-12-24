@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 58, about 0315"
+AS_OF = "Day 58, about 0520"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -14,7 +14,7 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "In Ferro's workshop with Brenner's finished gun. Up 31 hours. Next: the turret with Ferro, all day.",
+    "At Ferro's bench, on Tey's hellpistol. Up 33 hours. Next: the turret with Ferro, all day.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
@@ -166,7 +166,7 @@ add("tey", "Tey", "Corran Tey", "Light-bringer", 1, "arrows", "Gunslinger", "he/
     "\"Sir\", sometimes \"boss\". Quick, breathless, eager. A little cheeky once he's comfortable.",
     ["Quick hands", "Light on their feet", "Brave"], "",
     guns=[("Hellpistol", "Hellpistol, Kantrael", [("laser", "Laser sight", LASER)], "30 a pack", "\"The next shot. Not the last one.\""), ("Second hellpistol", "Hellpistol, Kantrael", [], "30 a pack", "")],
-    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Waiting")], group="Light-bringers")
+    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. Still to do: the double pack and the rig")], group="Light-bringers")
 
 add("mira", "Mira", "Mira Dhal", "Light-pilot", 1, "pilot", "Fighter pilot", "she/her", "29", "Day 1. Family since day 17",
     "Precise flying and approaches under fire: +2.", "Intellect work (4 h), light shooting (2 h)", "Training.",
