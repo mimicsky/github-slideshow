@@ -317,8 +317,6 @@ A = [
  ("c_walk", "Walking plate", "R", "muzzle", {"hs"}, None, None, 1, "one string across up to 3 standing abreast; the swap's -1 once per extra target", C + "morcants-heavy-belt-stubber-schematic-3"),
  ("c_rig", "One-piece crossdraw rig", "C", "holster", PIST, None, None, 1, "+1 quick-draw", C + "teys-hellpistol-schematic-4"),
  ("c_bridged", "Bridged double-cell belt pack", "U", "mag", {"lp"}, "hellpistol", None, 1, "60 shots on the cable", C + "teys-hellpistol-schematic-4"),
- ("c_focus", "Focus relay", "U", "relay", RIFLE | {"smg"}, None, "c_heartbeat", 1, "the heartbeat scanner listens one way only, the way the gun points: out to ~45 m, exact inside ~20 m; deaf to the sides and behind while it's on; a thumb switch, free", C + "brenners-accatran-schematic-12"),
- ("c_dialvent", "Dial-opened barrel vents", "U", "vent", {"lr"}, "hellgun|hot-shot", "c_energy", 1, "slots in the barrel that the power dial opens: 1 heat off at the end of any beat he doesn't fire on MED or HEAVY", C + "vargas-mercy-schematic-6"),
  ("c_safeblade", "Safe-action trigger", "U", "pin", PIST | RIFLE | {"smg", "sg"}, None, "hair", 1, "a small trigger inside the big one: the hair trigger is never drop-prone, with nothing to pull; it doesn't stop a finger that's on it too early", C + "teys-hellpistol-schematic-4"),
  ("c_loop", "Sealed cooling loop", "R", "vent", {"lp", "lr"}, "hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "running it hot builds heat only every second string; sealed, nothing to refill; Handling -1", C + "teys-hellpistol-schematic-4"),
  ("bottlerad", "Bottle radiator (scrap)", "C", "vent", {"lp", "lr"}, "hellgun|hellpistol|hell revolver|hell shotgun|hot-shot|volley gun", None, 1, "running it hot builds heat only every second string; the bottle's refilled after every fight; a natural 1 bursts it: no use till it's mended", C + "teys-hellpistol-schematic-4"),
@@ -712,7 +710,7 @@ PERMANENT = {
  "Ditty": ["limiter"],
 }
 BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "macragge service pistol", "officer's las luger", "lasgun, krieg pattern"}  # names with no 'Pattern' in quotes
-SLOTNAME = {"relay": "scanner relay", "optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
+SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
             "stock": "stock", "stockmag": "stock", "grip": "grip", "sleeve": "grip wrap", "mag": "magazine", "trigger": "trigger", "limiter": "trigger group", "counter": "breech",
             "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "cord": "lanyard", "lug": "bayonet lug", "saddle": "side of the stock", "handguard": "handguard", "housing": "motor", "pins": "takedown pins", "gas": "gas system", "heatguard": "motor guard", "mselector": "second trigger", "generator": "inside the gun", "holster": "holster", "saddle": "side of the stock", "arc": "sight dial", "cheek": "cheek rest", "hiltgun": "hilt", "spine": "back of the blade", "ricasso": "above the guard", "face": "shield face", "palmlock": "grip"}
 MAIN_SLOTS = ("optic", "mount", "laser", "muzzle", "barrel", "under", "bayonet", "stock", "grip", "mag", "trigger", "string", "bowsight", "tracker")  # the ones a gun's stats list
