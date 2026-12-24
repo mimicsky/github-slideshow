@@ -57,3 +57,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1929 Noll Weir's to tell his girls the truth, and then go to Hemmet's bakery on the Row for work.
 - ~1931 Tamsin walks back to the ship without a word, and Dag answers for him: 'Yes.' Noll Weir goes home.
 - ~1937 Back down to the cells, alone. They heard the one shot, and nobody's come back.
+- ~1938 'That one next.' The hellgun man climbs down by himself, and on the way out he asks the rifleman how his hand is.
