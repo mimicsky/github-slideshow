@@ -50,3 +50,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1847-1900 'The holy fire burns, and writes one anew.' The Light carry the seven raiders up themselves. Dark, and Dace has a flame from the shrine.
 - ~1902 The pyre. 'By the Throne on Holy Terra, let these people be reborn with you...' Tamsin throws the torch. Lew Stroud says the last words with everybody else, on his knees.
 - ~1908-1914 Dag asks where Stroud sleeps tonight. Tamsin says nothing, fetches Last Word from Ollin's cage, and goes back down to the cells.
+- ~1915 'Take the flak one out and follow me.' His legs go. The hellgun man counts: 'That's two.'
