@@ -461,3 +461,4 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
   - **Gear:** 4 grav-chutes, a vox-jammer rig (Mark 1), WICK's refractor ('flickers') and trip beam pair, a melta bomb, a frag, a bottle of amasec, off-world spice; food, 6 portions; #1's chainsword wrecked with the flyer.
   - **Coin:** 443 off the twelve + 600 from under the floor = **1,043 Thrones** (in the box). **Ammo:** a crate of AP stub/auto rounds (4 boxes).
   - **THE BOAT** (*Fair Dealing*'s Boat No. 2; hull 3/4, the drive gone, no guns, seats twelve), ~1.5 km north of Fourteen.
+- **Set aside day 56 ~2125 (off the stock):** ARLO: a carapace set, a helm, the 'Magnum Squall' + 3 magazines, a chainsword (counterweight pommel). ORREL: a carapace set, a helm, a Cadian hellgun + 2 hot-shot packs, a combat knife. **Being painted (grey, white trim), nobody's yet:** 2 Scion-pattern helmets, 1 heavy carapace set (whole).
