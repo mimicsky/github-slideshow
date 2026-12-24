@@ -82,3 +82,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2053 A fist bump, through the door. Kell takes the ship for the night.
 - ~2058 He can't sleep either. Down to the forge, where Dace is washing the shrine lamp with one hand.
 - ~2100 Dace gives him Brenner's gun: the side rail, beaten out of plasteel.
+- ~2100-2300 He beats the side rail for Brenner's gun out of one piece. Dace holds it up to the lamp: there's no angry in it.
