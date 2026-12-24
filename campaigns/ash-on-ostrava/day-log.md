@@ -25,3 +25,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 ## Day 57
 
 - ~0003 Tamsin goes down to Ferro's workshop: Kesh read his line. Back to schematic work: Brenner's Accatran.
+- ~0005-0410 At Ferro's bench: the crystal goes in closer to the front, his own idea, and gives eight shots, not seven; the scanner hears its first heartbeat, by a hair. Brenner's gun only wants Dace now.
