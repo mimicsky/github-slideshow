@@ -7971,5 +7971,89 @@
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
+ },
+ {
+  "name": "Refractor field, 'Aegis' pattern (5 light hits a beat; heavy on 5-6, or 4-6 from the front only; a power cell, 30 stopped hits; it hums)",
+  "tv": 45,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Shell hilt (after a hit lands he pulls the trigger: +10 HP; one shotgun shell, and reloading it is the beat's main thing; loud; Handling -1)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dose groove (holds 3 doses toxin, sleep, any needle-dart load: a hit that gets through armour gives one, one a beat, with the dose's own save)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sawback spine (after he blocks with it, their next swing is -1 the teeth snag their edge; it saws through rope, wire or wood in a beat)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Half-sword grip (choked up free to switch: 3 swings a beat, not 2, each 3 HP less)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Piston head (a solid hit throws them ~3 m onto their back nothing Ogryn-sized; 3 gas charges)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Telescoping haft (short: Handling +1, +2 to hide it; long: +1 on the first swing of a chain; free to switch, once a beat; a natural 1 folds it a beat to lock it out again)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Quiet field (no glow or hum till it hits: +2 on the first swing at anyone who hasn't seen it lit)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Muffler box (heard at ~15 m, not across the field; -2 on Saw Lock's STR contest)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Flash strip (3 flashes a fight, each the beat's short move: everyone in front looking, within ~8 m, is -2 on their next roll)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Breakaway plates (3 plates: each takes one whole hit that got past the shield from the front; gone, a smith bolts new ones on)",
+  "tv": 7,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Carbine notch (an SMG or a short carbine one-handed over the shield, at -2)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
  }
 ]

@@ -1,3 +1,5 @@
+**APPROVED by the player and MERGED (kit.md, attachments.md, attachments.py, pools.json), day 57; kept for the record**
+
 # DRAFT for the player's review (day 57): a better refractor and 14 melee and shield parts
 
 **Nothing here is in the game until he approves it.** Then: entries in kit.md and attachments.md, attachments.py, pools.json and the armory book.

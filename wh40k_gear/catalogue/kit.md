@@ -88,6 +88,15 @@ rule: codex Part 8, Gear rules, Refractor field.
 but **each time it would stop a hit, roll a d6: on a 1 it flickers out and the hit gets through.** **A tech-adept can tune
 the flicker out** (a bench job: a day, and a power cell; the crafter's roll, codex Part 8) and it becomes a plain refractor field.
 
+## Refractor field, 'Aegis' pattern
+
+**Refractor field, 'Aegis' pattern** (rare, 45 TV; Mechanicus, Free Traders; the player asked for a better one, Ash on Ostrava day 57; numbers the DM's). Two emitters, one on the chest and one on the back, so one cools while the other works.
+- **Light hits:** stops 5 a beat, not 3. A 6th gets through, and the field's down for the rest of that beat.
+- **Heavy hits:** a d6 5-6 and the field takes it, from any side.
+- **Front setting (the short move to switch):** both emitters face forward: heavy hits from the front on a d6 4-6; nothing at all from the sides or the back.
+- **Power:** a power cell, 30 stopped hits. Empty, it's off till he swaps the cell (a beat).
+- **It hums:** he has to turn it off to sneak. Shield-breaker rounds ignore it. One field at a time.
+
 ## Conversion field
 
 **Conversion field** (rare; **intact 60 TV**, **damaged 35 TV**; Mechanicus, Free Traders; entry written day 47, audit

@@ -2508,6 +2508,9 @@ field is **down for the rest of that beat** while it resets, **and back on the n
 Ash on Ostrava day 47). Assassinorum shield-breaker rounds go
 straight through.
 
+**The 'Aegis' pattern (day 57), a better one:** 5 light hits a beat, not 3; heavy hits on 5-6 all round, or 4-6 from the front only (a setting);
+a power cell lasts 30 stopped hits; it hums. Full entry: the catalogue's `kit.md`.
+
 #### Conversion field
 
 **Conversion field (set by the player, session 9).** A stronger field that turns the

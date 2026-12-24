@@ -543,6 +543,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Med-kit](kit.md#med-kit) (10 uses; +1.0 a use outside a fight; +2 on plague saves)
 - [Trauma pack and pocket medicine](kit.md#trauma-pack-and-pocket-medicine) (trauma pack: Down to 30 HP or +20 HP, one use, a whole beat; synthskin patch: 5 HP and stops bleeding; counterseptic salve; antitox injector)
 - [Refractor field](kit.md#refractor-field) (light hits stopped, 3 a beat; heavy on 5-6)
+- [Refractor field, 'Aegis' pattern](kit.md#refractor-field-aegis-pattern) (5 a beat; heavy on 5-6, or 4-6 from the front only; a cell; it hums)
 - [Conversion field](kit.md#conversion-field) (4-6 with a flash; intact 60 TV, damaged 35)
 - [Void-suit, Navy](kit.md#void-suit-navy) (sealed, ~2 h air, mag-boots, counts as flak; a tear leaks)
 - [Rebreather and gas mask](kit.md#rebreather-and-gas-mask) (immune to breathed gas; the mask covers the eyes, -1 Perception)
