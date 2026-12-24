@@ -59,3 +59,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1937 Back down to the cells, alone. They heard the one shot, and nobody's come back.
 - ~1938 'That one next.' The hellgun man climbs down by himself, and on the way out he asks the rifleman how his hand is.
 - ~1939-1944 To the yard with the hellgun man. On the ramp he sees Lew Stroud, alive: 'Knelt for them, did you.' Noll's vest is still folded on the painted cross.
+- ~1945-1947 The hellgun man's seen through the trick. 'You could at least have rolled with it. But I suppose you'll make this one easy.' And the smile goes.
