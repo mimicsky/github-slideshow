@@ -41,3 +41,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0654-0703 'You four. With me. Now. Valk.' Varga, Hollis, Tavi, V; Mira flying; a tailwind; the lifter's down at ten.
 - ~0743 The north gate: Okonjo's all-night search found three sick and one true believer with a bag of tokens.
 - ~0754-0759 The three sick go to Sallow and the believer to the vault, with Hollis and V in the Valk. Tamsin, Varga and Tavi stay at the gate with Okonjo.
+- ~0807-0828 'You're all with me.' Okonjo's six, the Chimera and a truck to the depot: the loaders have already started moving the flour out.
