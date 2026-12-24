@@ -47,3 +47,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~0928-0932 'Not met quality standards, Ordo disapproved.' Three sacks kept for the Magos. Okonjo's lot will finish the burning by noon.
 - ~0935-0944 'I'll make you a bet.' Bare hands on the depot apron: only Trooper Arlo steps out. He hits Tamsin three times and never gives up; Tamsin puts him down.
 - ~0945-0948 Two more step out: Sten, who ran once, and Clerk Orrel. Varga drops Sten in one go. Orrel, who's never hit anybody, puts Tavi on the floor.
+- ~0949-0953 Tamsin patches up Tavi and Arlo himself. 'Start praying to the Emperor.' Then: Trooper Arlo and Clerk Orrel are recruited into the Light. Sten isn't, and isn't punished either.
