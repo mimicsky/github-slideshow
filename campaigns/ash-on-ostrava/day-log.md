@@ -43,3 +43,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~1812 Chains in front: Lew Stroud can carry his brother. Dag takes him up. The man in the flak vest asks what he has to do.
 - ~1816 'Bringing up an obvious lie, for what?' The man in the flak vest owns up: he heard them under the tarps. They all did.
 - ~1818 'Figure out what that means, then I'll talk to you.' ~1820 out to the fire: Lew Stroud's coming across the stubble with his brother in his arms, and Corvane's walking beside him.
+- ~1820-1828 Lew Stroud lays his brother on the timbers himself, and ties his boot. Then he asks to carry the other nine.
