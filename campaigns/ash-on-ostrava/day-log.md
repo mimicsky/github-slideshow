@@ -71,3 +71,4 @@ Safety-net notes, one line per big scene, deleted once the day's chapter is writ
 - ~2011 'Beat me, and you walk free. Lose, and you die.' Dag takes the cuffs off Seth Harker.
 - ~2012 'Or make a run for it.' Seth Harker picks up Noll's vest, and runs.
 - ~2013 'Fire. Non-lethal.' Isk puts one through Seth Harker's leg, ten metres short of the gate.
+- ~2014 Tamsin walks after him with Last Word. Seth was taking the vest to Noll's girls.
