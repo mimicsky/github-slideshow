@@ -16,17 +16,17 @@ def room(name,sub,body='',kind='',span=False):
 </div>'''
 def row(*r): return '\n'.join(r)
 C=chip
-bunk=['Dace','Hollis','Brenner','Isk','Tavi','Morcant','Sallow','Corvane','Nessa','Sorel','Tey','Mira','Teo','Varga','Joren','Dannel','Pim','V','Arlo','Orrel','Dag']
-assert len(bunk)==21
+bunk=['Dace','Brenner','Isk','Tavi','Morcant','Sallow','Nessa','Sorel','Mira','Teo','Joren','Dannel','Pim','V','Arlo','Orrel','Dag','Lew Stroud','Wick']
+assert len(bunk)==19
 upper=row(
  '<div style="grid-column: 1 / -1; padding: 0 18%">'+room('Bridge','No beds',kind='dim')+'</div>',
  room('Briefing room','No beds',kind='dim'),
- room('Your cabin','1 bed, taken',C('Tamsin')),
+ room('Your cabin','1 bed and 2 mats, all taken',C('Tamsin')+C('Tey')+C('Corvane')),
  '<div style="min-width: 0; display: flex; flex-direction: column; gap: 10px">'+row(
-  room("Kell's cabin",'1 bed, taken',C('Kell')),
-  room("Varga's cabin",'5 cots, all taken. She gave it up on day 47',C('Seraphine')+C('4 astropaths')),
+  room("Kell's cabin",'1 bed and 2 mats, all taken',C('Kell')+C('Varga')+C('Hollis')),
+  room("Varga's cabin",'5 cots, all taken. Varga gave it up on day 47',C('Seraphine')+C('4 astropaths')),
   room('Spare cabin','1 bed, Ilse\'s. Empty tonight',C('Ilse Sallis','in the medicae tonight')))+'</div>',
- room('Bunk room','16 bunks, 21 people. 5 short, so they share with whoever\'s on watch',''.join(C(n) for n in bunk),'full'),
+ room('Bunk room','16 bunks, 19 people. 3 short, so they share with whoever\'s on watch',''.join(C(n) for n in bunk),'full'),
  room('Galley','No beds. Stove still broken',kind='dim',span=True),
  room('Armory','No beds',kind='dim'),
  room('Medicae','6 cots: 4 free tonight, 6 free after first light',C('Hal Wellan','goes home')+C('Ilse Sallis','tonight only')+free(4),'free'),
@@ -46,11 +46,11 @@ def openrow(n,where,note):
 <span style="flex: 0 0 34px; {H}; font-size: 34px; line-height: 1; font-weight: 700; color: #9be8bb">{n}</span>
 <span style="min-width: 0; font-size: 17px; line-height: 1.4"><strong style="font-weight: 600; color: #f0ece2">{where}</strong><br><span style="color: #b9bdc2">{note}</span></span></li>'''
 opens=row(
- openrow(3,'Cell 1','With Brix and Clem. This is where you sent Lew.'),
+ openrow(3,'Cell 1','With Brix and Clem.'),
  openrow(4,'Medicae cots','Next to Hal and Ilse tonight. All 6 are free after first light.'),
  openrow(1,"Ollin's spare bunk",'From tomorrow, once Sculley goes home.'),
  openrow(3,'Cell 2','With Dray.'),
- openrow(0,'Bunk room','Full. 21 people for 16 bunks.'))
+ openrow(0,'Bunk room','Full. 19 people for 16 bunks. Lew and Wick are in here now.'))
 hull='box-sizing: border-box; padding: 12px; border: 3px solid #878d94; background: #0f1113; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: stretch'
 html=f'''<!doctype html>
 <html lang="en">
@@ -72,7 +72,7 @@ a{{color:#c9b98f}}a:hover{{color:#f1e8d2}}
 <div style="max-width: 1180px; margin: 0 auto; box-sizing: border-box; padding: 28px 16px 40px; display: flex; flex-direction: column; gap: 28px">
 <header>
 <h1 style="margin: 0; {H}; font-size: 44px; line-height: 1.05; font-weight: 700; color: #f0ece2">The Bright Light: who sleeps where</h1>
-<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.45; color: #b9bdc2">Day 59, about 0245. 38 people aboard. She's comfortable with 22, and packed at 34.</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.45; color: #b9bdc2">Day 59, about 0250. 38 people aboard. She's comfortable with 22, and packed at 34.</p>
 </header>
 <div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
 <section style="flex: 1 1 320px; min-width: 0">
@@ -80,8 +80,6 @@ a{{color:#c9b98f}}a:hover{{color:#f1e8d2}}
 <ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #2f3338">
 {opens}
 </ul>
-<h2 style="margin: 24px 0 8px; {H}; font-size: 28px; line-height: 1.1; font-weight: 700; color: #c9b98f">No bed yet</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 6px">{C('Lew Stroud')}{C('Wick')}</div>
 <h2 style="margin: 24px 0 8px; {H}; font-size: 28px; line-height: 1.1; font-weight: 700; color: #c9b98f">Off the ship, in the vaults</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 6px">{C('The hellgun man')}{C('4 raiders')}{C('The believer')}</div>
 <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.45; color: #b9bdc2">That's 6 more to fit in if they lift with us on day 60. There are 6 places left in the cells.</p>
@@ -114,4 +112,4 @@ return {{}};
 </body>
 </html>
 '''
-open('main.tpl','w').write(html); open('test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
+open('Main.dc.html','w').write(html.replace('HEIGHT','1770')); open('/tmp/claude-0/s/728143830395/scratchpad/shipmap/test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
