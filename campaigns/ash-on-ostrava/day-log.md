@@ -52,3 +52,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~2150 The range. A ring of holes round the queen's cup. Her pistol's called Black Widow.
 - ~2203-2210 Varga pays up on the mat. 'Pitiful.' 'Footwork.' 'Lights out.' She never lays a glove on him.
 - ~2214-2235 He gets into full gear. Kell's in the corridor.
+- ~2238-2247 The cells. 'Sculley.' 'Do I bring my coat?' Out to the yard.
