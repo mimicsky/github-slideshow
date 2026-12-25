@@ -48,3 +48,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~1505 Sallow sees to Ilse. Hal Wellan's clear.
 - ~1508-1516 Morcant owns up. He scrubs it, and next time he listens to Ollin. About a third of a day's food's gone, and Mira's chilli.
 - ~1520-2130 He goes back to bed. There are notes under the door when he wakes.
+- ~2135-2145 A cold supper in a white galley. Dag's brother opened the door. 'Your neck's bare.' Tamsin translates.
