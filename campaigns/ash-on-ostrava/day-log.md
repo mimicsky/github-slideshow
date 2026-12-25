@@ -43,3 +43,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~1026-1230 Kell's rundown, off a bit of ration carton. Nessa's pistol is done while they talk. Kell's to take Dag to Kettle Ford himself.
 - ~1232 'Uncollar him. It's fine.' Up the stair with Nessa's pistol. Nessa's on the top step.
 - ~1234-1241 Nessa on the stairs: 'Swap.' He gives her the pistol, and wants a name for it when he's back up. To his cabin.
+- ~1245-1500 He eats, and sleeps two hours. Then the galley's on fire, and Ilse Sallis is behind it.
