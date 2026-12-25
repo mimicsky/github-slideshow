@@ -40,3 +40,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~0806-0818 The rite. Brenner reads his own gun the date and time. It's his.
 - ~0818-1020 The rig: hook tape, and a plate in the bottom. Dace is up. The three from the gate are clear.
 - ~1021-1024 Dace's forge: four bundles with labels on. Nessa's first. Ferro's on the turret on his own.
+- ~1026-1230 Kell's rundown, off a bit of ration carton. Nessa's pistol is done while they talk. Kell's to take Dag to Kettle Ford himself.

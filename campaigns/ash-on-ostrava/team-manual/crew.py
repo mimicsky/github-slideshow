@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 58, about 1020"
+AS_OF = "Day 58, about 1230"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -14,7 +14,7 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "At Ferro's bench, on Tey's hellpistol. Up 38 hours. Next: the turret with Ferro, all day.",
+    "At Dace's forge with Nessa's finished pistol. Up 40 hours. Next: the turret with Ferro, then the prisoners.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
@@ -32,7 +32,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
 
 add("kell", "Kell", "Kell", "Lieutenant, Light-bringer", 3, "flag", "Leader", "he/him", "41", "Founder",
     "Close assault with his axe and plasma pistol, and rallying the Light: +2. When he's there giving orders, everyone gets +1.", "Chain axe and shield arm",
-    "Runs the morning rundown at about 0600.",
+    "Takes Dag to Kettle Ford this afternoon.",
     "A lifetime soldier, Schola-raised from boyhood. Ex-Tempestus Scion, nine years with the Ordos. Won the chain axe at rock-paper-scissors.",
     "Calm, steady, professional: the Light's anchor. Tells you plainly when an order is bad, then carries it out. In battle he's the one people rally to. Modest about himself, protective of everyone else. Dry, deadpan, and fights a grin rather than laugh.",
     "\"Brother\" or \"boss\". Short and clipped, often quiet. Facts, then the next step. Disagrees once, then follows.",
@@ -148,7 +148,7 @@ add("nessa", "Nessa", "Nessa", "Light-bringer", 1, "dagger", "Infiltrator", "she
     guns=[("Needle pistol", "Needle pistol", [], "10 a magazine", "Kesh's. Silent."), ("Pump shotgun", "Combat shotgun, pump", [], "12 shells", "Something loud.")],
     melee=[("The Sisters", "", "6 Callidus throwing knives, and a second set of 6 as spares."), ("2 throwing knives", "", "Her own."), ("Power knife", "Power knife", "Cell 30/30."), ("Toxin needle-blade", "Needle-blade", "")],
     armor=["Chest plate over mesh armor: light and quiet", "No helm"], carry=["Darts: 100 widow, 80 standard toxin, 10 panic, 8 shard, 4 tracker, no black-tip", "2 smoke grenades", "2 leathers and the dark rags", "Belt pouch, rebreather"],
-    builds=[(13, "Needle pistol, tuned", "Long barrel done. Dace's half to do: grip and reflex sight")], group="Light-bringers")
+    builds=[(13, "Needle pistol, tuned", "Built. Waiting on Ferro's rite")], group="Light-bringers")
 
 add("sorel", "Sorel", "Sorel", "Light-bringer", 1, "recon", "Tracker", "he/him", "47", "Day 14. A Light-bringer since day 34",
     "Hive clearance: +2 in hives.", "Tracking with Nessa (3 h), shooting (3 h)", "Training.",
@@ -185,7 +185,7 @@ add("teo", "Teo", "Teo Brack", "Light-pilot", 1, "pilot", "Fighter pilot", "he/h
     guns=[("Laspistol", LP, [], "45 a pack", "")], armor=["Flight jacket over a pilot's flak vest", HELM, "Navy void-suit, torn: Dace patches it first"], carry=["Flies the Bright Light, and the Valkyrie", "3 spoof-tags for the ship", "Rebreather"], group="Pilots and ship")
 
 add("ferro", "Ferro-Ashe", "Ferro-Ashe", "Light-tech-priest", 1, "cog", "Tech-adept", "he/him", "42", "Day 1",
-    "Repairs, rites and communing: +2.", "Schematic and bench work, a little range work", "At his bench with the turret drawings. The turret starts this morning: three days if he's on it all day.",
+    "Repairs, rites and communing: +2.", "Schematic and bench work, a little range work", "Up on the hull, on the turret. Done late on day 60 if you help him.",
     "Cast out of the Mechanicus for asking how when he was told to recite why. Kesh took him when they wouldn't.",
     "Quiet and perceptive. Precise, literal, works in numbers. Sees the machine in everything. An odd kindness that comes out sideways. Tireless at the bench, and learning to feel.",
     "\"Interrogator\". Formal and exact. \"Query.\" \"Affirmative.\" \"Correction.\"",
@@ -246,7 +246,7 @@ add("orrel", "Orrel", "Orrel Quillon", "Light Trainee", .5, "", "Grunt, a rifle 
     guns=[("Hellgun", HG, [], "2 packs", "")], melee=[("Combat knife", "Combat knife", "")], armor=[CARA, HELM], carry=["Glasses", "Data-slate and stylus: you let him keep them"], group="Trainees")
 
 add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt", "he/him", "About 45", "Day 49",
-    "None yet.", "Training. Your deal: at DEX 30 and STR 20, you pay the Tollys", "Kettle Ford to see his brother Mattias, before you lift on day 60.",
+    "None yet.", "Training. Your deal: at DEX 30 and STR 20, you pay the Tollys", "Kettle Ford this afternoon with Kell, to see his brother Mattias.",
     "Dunn's debt-collector and fist at Kettle Ford for twenty years. A fist for pay, never a believer. Took your round through the left thigh at the landing, and was won over when you had him mended.",
     "Cold, patient, watches everything. Owns what he did with no excuses. Trusts deeds, not words. Trying to find out who he is without Dunn.", "\"Interrogator\", and \"boy\" to Pim. Very few words.",
     ["Runner", "Sure-footed", "Iron grip"], "",
