@@ -36,3 +36,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~0012-0032 Wick words it better. It was him who shot Dace. 'What do I have to do?' 'Die.' No spare collars. Lew's fetched up.
 - ~0034-0058 'Kneel.' Lew and Wick, penitents of the Light. Dag lends his collar. Ollin's painting. Dace makes two more.
 - ~0101-0245 Ferro's bench: Wick's shield gets a second cell; a trigger that picks which one; two small charges, with Tavi.
+- ~0245-0330 Mats, bunks, and the penitents in the hangar. Dace's forge: two collars, with the edges filed. Ferro's shield runs.
