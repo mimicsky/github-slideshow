@@ -33,3 +33,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 ## Day 59
 
 - ~0000-0011 'Take him out to the yard.' Wick: 'Did I put it down?' 'No.' A dog on the wrong side of a ramp.
+- ~0012-0032 Wick words it better. It was him who shot Dace. 'What do I have to do?' 'Die.' No spare collars. Lew's fetched up.
