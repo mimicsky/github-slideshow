@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 59, ~1242, FERRO's WORKSHOP. TAMSIN (50/50, FINE; his gear's off, in his cabin) with the trigger and the key; in OLLIN's cage: the THREE COLLARS (DAG's and two new ones, charged), the two-cell REFRACTOR (for SALLOW), two painted carapace sets and helms (dry ~0600); LEW, WICK and DAG bed down in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
+**Where we stopped:** **DAY 59, ~1246, THE RANGE. TAMSIN (50/50, FINE; his gear's off, in his cabin) with the trigger and the key; in OLLIN's cage: the THREE COLLARS (DAG's and two new ones, charged), the two-cell REFRACTOR (for SALLOW), two painted carapace sets and helms (dry ~0600); LEW, WICK and DAG bed down in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
 
 **DAY 59 TO DO:** SCULLEY to the PDF at Hearthgate with Tamsin (COLONEL GRAYE); CLEM SEDGE told what his job is; THE TURRET with FERRO all day, days 59 and 60 (1/4 done; it lands late on the night of day 60); TEY's hellpistol: whole (~1242), only the rite to do; DACE's halves (Corvane's shotlas, Kell's chain axe, Mercy); the galley stove (DACE).
 
