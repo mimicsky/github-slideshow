@@ -4026,4 +4026,4 @@ commoner x5, wealth GOOD, group d20: 12 (+0 = 12)  better-armed: 2
 
 ## Day 59 (hidden; never read out)
 
-- **~0000 Tamsin to JOREN and DANNEL: 'Take him out to the yard.'** WICK (60, breaks below 35; Jumpy; no question yet, no play rolled), chained, with JOREN and DANNEL; KELL there. The other four think he's being taken to be shot, and one of them says so. TODAY: HAL at first light (MIRA); SCULLEY to the PDF (GRAYE); CLEM's job; the turret all day; TEY's soldering. Stopped on Tamsin.
+- **~0000 Tamsin to JOREN and DANNEL: 'Take him out to the yard.'** WICK (60, breaks below 35; Jumpy; no question yet, no play rolled), chained, with JOREN and DANNEL; KELL there. The other four think he's being taken to be shot; the axe man calls him 'struck'. DANNEL gives him his blanket. ~0004, in the yard, by the painted cross and the three glass holes: WICK ASKS IT, out loud: 'Did I put it down?' (TRUE: he never did; Tamsin saw.) TODAY: HAL at first light (MIRA); SCULLEY to the PDF (GRAYE); CLEM's job; the turret all day; TEY's soldering. Stopped on Tamsin.
