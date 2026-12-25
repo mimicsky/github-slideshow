@@ -47,3 +47,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~1501-1504 He goes in wearing a shirt and Morcant's wet blanket, and he comes out with Ilse Sallis. Orrel works the bottle. It's out.
 - ~1505 Sallow sees to Ilse. Hal Wellan's clear.
 - ~1508-1516 Morcant owns up. He scrubs it, and next time he listens to Ollin. About a third of a day's food's gone, and Mira's chilli.
+- ~1520-2130 He goes back to bed. There are notes under the door when he wakes.
