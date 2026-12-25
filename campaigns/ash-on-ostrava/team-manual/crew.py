@@ -250,7 +250,7 @@ add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt", "he/him", "About 4
     "Dunn's debt-collector and fist at Kettle Ford for twenty years. A fist for pay, never a believer. Took your round through the left thigh at the landing, and was won over when you had him mended.",
     "Cold, patient, watches everything. Owns what he did with no excuses. Trusts deeds, not words. Trying to find out who he is without Dunn.", "\"Interrogator\", and \"boy\" to Pim. Very few words.",
     ["Runner", "Sure-footed", "Iron grip"], "",
-    guns=[("Lasgun", "Lasgun, Kantrael M36", [], "2 packs", "")], armor=[CARA, HELM], carry=["Nessa's old collar: you hold the key and the trigger", "Rebreather", "No line on his shoulder yet. One day, a weapon of his own named Pride"], group="Trainees")
+    guns=[("Lasgun", "Lasgun, Kantrael M36", [], "2 packs", "")], armor=[CARA, HELM], carry=["No collar any more: off on day 58, on your word", "Rebreather", "No line on his shoulder yet. One day, a weapon of his own named Pride"], group="Trainees")
 
 TRAITS = {"Night owl": "No penalty for short sleep; +1 on night watches", "Brave": "+1 against fear and intimidation", "Claustrophobic": "-1 in crawlspaces, vents and tight corridors", "Handy": "+1 on field repairs and fixing jams", "Eagle-eyed": "+1 to spot things",
  "Organised": "Once a fight, a reload costs no beat; once a mission, has the one small thing you need", "Hardy": "No penalty from cold, heat or thin air", "Glass jaw": "Shrugged hits wear them down sooner: every 4, not 6", "Light on their feet": "+1 when dodging", "Fast healer": "Recovers from wounds sooner; +1 when they're patched",
