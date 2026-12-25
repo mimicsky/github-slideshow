@@ -45,3 +45,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~1234-1241 Nessa on the stairs: 'Swap.' He gives her the pistol, and wants a name for it when he's back up. To his cabin.
 - ~1245-1500 He eats, and sleeps two hours. Then the galley's on fire, and Ilse Sallis is behind it.
 - ~1501-1504 He goes in wearing a shirt and Morcant's wet blanket, and he comes out with Ilse Sallis. Orrel works the bottle. It's out.
+- ~1505 Sallow sees to Ilse. Hal Wellan's clear.
