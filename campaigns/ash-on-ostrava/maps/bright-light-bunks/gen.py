@@ -16,8 +16,8 @@ def room(name,sub,body='',kind='',span=False):
 </div>'''
 def row(*r): return '\n'.join(r)
 C=chip
-bunk=['Dace','Brenner','Isk','Tavi','Morcant','Sallow','Nessa','Sorel','Mira','Teo','Joren','Dannel','Pim','V','Arlo','Orrel','Dag','Lew Stroud','Wick']
-assert len(bunk)==19
+bunk=['Dace','Brenner','Isk','Tavi','Morcant','Sallow','Nessa','Joren','Dannel','Pim','V','Arlo','Orrel','Dag','Lew Stroud','Wick']
+assert len(bunk)==16
 upper=row(
  '<div style="grid-column: 1 / -1; padding: 0 18%">'+room('Bridge','No beds',kind='dim')+'</div>',
  room('Briefing room','No beds',kind='dim'),
@@ -26,7 +26,7 @@ upper=row(
   room("Kell's cabin",'1 bed and 2 mats, all taken',C('Kell')+C('Varga')+C('Hollis')),
   room("Varga's cabin",'5 cots, all taken. Varga gave it up on day 47',C('Seraphine')+C('4 astropaths')),
   room('Spare cabin','1 bed, Ilse\'s. Empty tonight',C('Ilse Sallis','in the medicae tonight')))+'</div>',
- room('Bunk room','16 bunks, 19 people. 3 short, so they share with whoever\'s on watch',''.join(C(n) for n in bunk),'full'),
+ room('Bunk room','16 bunks, all taken',''.join(C(n) for n in bunk),'full'),
  room('Galley','No beds. Stove still broken',kind='dim',span=True),
  room('Armory','No beds',kind='dim'),
  room('Medicae','6 cots: 4 free tonight, 6 free after first light',C('Hal Wellan','goes home')+C('Ilse Sallis','tonight only')+free(4),'free'),
@@ -35,7 +35,8 @@ upper=row(
  room("Ollin's cabin",'2 bunks: 1 free from tomorrow',C('Ollin')+C('Sculley','tonight only'),'free'),
  room('Stair down','To the lower deck',kind='dim'),
  room('Hold','No beds. Room on the deck for cots, between the containers and the range',kind='dim',span=True),
- room('Hangar and engines','No beds',kind='dim',span=True))
+ room('Hangar','3 beds next to the Valk, all taken. Room for about 40 with the Valk out',C('Mira')+C('Teo')+C('Sorel'),span=True),
+ room('Engines','No beds',kind='dim',span=True))
 lower=row(
  room("Dace's forge",'No beds. He falls asleep there anyway',kind='dim'),
  room("Ferro's workshop",'1 cot, taken',C('Ferro')),
@@ -50,7 +51,8 @@ opens=row(
  openrow(4,'Medicae cots','Next to Hal and Ilse tonight. All 6 are free after first light.'),
  openrow(1,"Ollin's spare bunk",'From tomorrow, once Sculley goes home.'),
  openrow(3,'Cell 2','With Dray.'),
- openrow(0,'Bunk room','Full. 19 people for 16 bunks. Lew and Wick are in here now.'))
+ openrow(40,'Hangar floor','Only with the Valk out, and you\'d need the beds.'),
+ openrow(0,'Bunk room','Full, but everybody has a bed now. Lew and Wick are in here.'))
 hull='box-sizing: border-box; padding: 12px; border: 3px solid #878d94; background: #0f1113; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: stretch'
 html=f'''<!doctype html>
 <html lang="en">
@@ -112,4 +114,4 @@ return {{}};
 </body>
 </html>
 '''
-open('Main.dc.html','w').write(html.replace('HEIGHT','1770')); open('/tmp/claude-0/s/728143830395/scratchpad/shipmap/test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
+open('Main.dc.html','w').write(html.replace('HEIGHT','1860')); open('/tmp/claude-0/s/728143830395/scratchpad/shipmap/test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
