@@ -28,7 +28,7 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 
 ## Day 58
 
-Being written up as Chapters 243 on (book-season-2.md); the tally's in archive.md. Cleared at the day's end.
+Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cleared at the day's end.
 
 ## Day 59
 
