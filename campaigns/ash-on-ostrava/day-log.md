@@ -42,3 +42,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~1005-1040 'I've not seen his pistol.' Kesh's answer, whole. Ollin gets with the program. Three collars: Dag, Lew, Wick.
 - ~1042-1115 Two kits, out of his own hands. 'I was not finished.' Three jobs. Wick tells Dace and V.
 - ~1117-1255 V speaks. 'So I got shot for nothing?' Tey's hellpistol, found. Up to the turret.
+- ~1258-1555 The left gun, straight. 'I blessed his hat.' Clem: 'I want to be the one who shouts.' The Valk to the PDF.
