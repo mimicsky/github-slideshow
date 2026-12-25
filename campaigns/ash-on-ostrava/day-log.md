@@ -34,3 +34,5 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 
 - ~0000-0011 'Take him out to the yard.' Wick: 'Did I put it down?' 'No.' A dog on the wrong side of a ramp.
 - ~0012-0032 Wick words it better. It was him who shot Dace. 'What do I have to do?' 'Die.' No spare collars. Lew's fetched up.
+- ~0034-0058 'Kneel.' Lew and Wick, penitents of the Light. Dag lends his collar. Ollin's painting. Dace makes two more.
+- ~0101-0245 Ferro's bench: Wick's shield gets a second cell; a trigger that picks which one; two small charges, with Tavi.

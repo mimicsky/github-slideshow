@@ -173,7 +173,7 @@ them.
 | Stock | On board | Notes |
 | --- | --- | --- |
 | Frag grenades | ~18 (3 to Tamsin, day 48 ~1414; 4 to fill Six Bells' drum ~1417) | crate ~12 + IX 7 + Fourteen 2 + the dormitories 3 + 1 |
-| Krak grenades | ~10 (2 to Tamsin, ~0055 day 59) | 4 in stock + IX 7 + Fourteen 1 (Tavi's 4 are on him) |
+| Krak grenades | ~10 (2 to Tamsin, ~0055 day 59: 1 cut up for two collar charges, 1 whole on Ferro's bench) | 4 in stock + IX 7 + Fourteen 1 (Tavi's 4 are on him) |
 | Smoke / photon flash / choke gas / spec flash | 3 / 1 / 1 / 2 | the 2 spec flashes are Hollis's, back in the crate |
 | Stimms (beyond Sallow's Bag) | ~28 | ~6 + ~17 from the Mart haul + IX 3 + Fourteen 2 |
 | Hand-flamer canisters | 2 | standard promethium; special fuels 0 |
@@ -380,7 +380,7 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 - **Left:** the dead horse and the cart; the eleven flour sacks; the prayer card and the raider's jacket in Hemmet's rooms.
 - **Kept by Tamsin:** **Oswin Vale's scoring knife** (Aldo's; horn handle, 'O.V.').
 
-**Noted day 49:** **Nessa's old penitent collar (the only one aboard; on DAG since day 49, off only for his visit to Kettle Ford, day 58; Tamsin borrowed it off him ~0046 day 59, charge switched off)** (krak charge, still live; the lock's key on Tamsin's chain; the brass rune-trigger on Tamsin, day 59) on the desk in Tamsin's cabin by the safe since before Vhal Korrin.
+**Noted day 49:** **Nessa's old penitent collar (the only one aboard; on DAG since day 49, off only for his visit to Kettle Ford, day 58; Tamsin borrowed it off him ~0046 day 59, charge switched off)** (krak charge, still live; the lock's key on Tamsin's chain; the brass rune-trigger on Tamsin, day 59: **rebuilt by him ~0245 with a selector: 1 Dag, 2 and 3 the two new collars; lock a number in, then the button**) on the desk in Tamsin's cabin by the safe since before Vhal Korrin.
 
 **Noted day 49 (~1842):** **the three master valves of Hearthgate's horn relay** (the Lamplighters' Tower, Chapel Square), in a padded crate: **with Tamsin until the situation is resolved** (the relay is dead without them).
 
