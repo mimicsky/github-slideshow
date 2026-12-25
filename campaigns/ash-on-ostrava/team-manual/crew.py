@@ -16,7 +16,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
     "At the vaults with Kell. Tomorrow: Sculley to the PDF, then the turret with Ferro.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
-    "Leads the Light. Doesn't trust officers, and says so.", "",
+    "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
     guns=[("Vigil", HG, [("", "New coil", ""), ("", "Korren's breath (blessing)", "Crits on 17-20. Each crit adds 1 heat; at 3 heat it vents a beat."), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
           ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh."),
@@ -226,7 +226,7 @@ add("v", "V", "Varsalona", "Light Trainee", .5, "", "Grunt", "he/him", "About 18
     "None yet.", "Swings the hammer for Dace while his arm's strapped", "Training.",
     "An orphan who drifted to Mire Cross alone. His ma and pa hated the Imperium. He came to the fire with a gun, ready to fight you, and asked, \"Can I make a difference too?\"",
     "Nervous, earnest, eager to please. Steadier when he's sure. Holds his gun like glass.", "\"Interrogator\". Quick, stammers when he's nervous, plain fen talk.",
-    ["Hard to kill", "Light on their feet"], "",
+    ["Hard to kill", "Light on their feet", "Hawk eye"], "",
     guns=[("Hellgun", HG, [], "2 packs", ""), ("Stubborn", "hunting stub rifle", [("stock", "Medicine-cabinet stock", "A stimm, a bandage, a tourniquet: he patches from the gun. -1 aimed past ~30 m."), ("sleeve", "Ergo grip sleeve", "Never slips. Disarms against him -2."), ("limiter", "Burst limiter", "Recoil -1; strings capped at 3."), ("barrel", "Shot accelerator", "Goes one step further into armor.")], "2 reloads of loose rounds", "His pa's hunting rifle.", {"Kind": "Hunting stub rifle", "Damage": "2d6 + 3", "Punch": "1, and a step further", "Shots": "3", "Kick": "2"})],
     melee=[("Combat knife", "Combat knife", ""), ("Truncheon", "Enforcer's truncheon", "")], armor=[CARA, HELM, "His old PDF flak set, stowed"], carry=["Belt, pouch and pack", "Fire bottle", "Rebreather"], group="Trainees")
 
@@ -252,7 +252,7 @@ add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt", "he/him", "About 4
     ["Runner", "Sure-footed", "Iron grip"], "",
     guns=[("Lasgun", "Lasgun, Kantrael M36", [], "2 packs", "")], armor=[CARA, HELM], carry=["No collar any more: off on day 58, on your word", "Rebreather", "No line on his shoulder yet. One day, a weapon of his own named Pride"], group="Trainees")
 
-TRAITS = {"Night owl": "No penalty for short sleep; +1 on night watches", "Brave": "+1 against fear and intimidation", "Claustrophobic": "-1 in crawlspaces, vents and tight corridors", "Handy": "+1 on field repairs and fixing jams", "Eagle-eyed": "+1 to spot things",
+TRAITS = {"Hawk eye": "+1 on shots at 100 m or farther", "Night owl": "No penalty for short sleep; +1 on night watches", "Brave": "+1 against fear and intimidation", "Claustrophobic": "-1 in crawlspaces, vents and tight corridors", "Handy": "+1 on field repairs and fixing jams", "Eagle-eyed": "+1 to spot things",
  "Organised": "Once a fight, a reload costs no beat; once a mission, has the one small thing you need", "Hardy": "No penalty from cold, heat or thin air", "Glass jaw": "Shrugged hits wear them down sooner: every 4, not 6", "Light on their feet": "+1 when dodging", "Fast healer": "Recovers from wounds sooner; +1 when they're patched",
  "Iron gut": "+1 against poison, gas and plague", "Pious": "+1 against the warp and corruption", "Slow learner": "-0.1 for every 10 hours of training", "Quick reflexes": "+1 to act first", "Lucky": "Once a mission, rerolls a natural 1", "Bad knees": "-1 on sprints, chases and jumps", "Cool under fire": "Suppression costs -1, not -2",
  "Quick hands": "+1 on quick-draws; clears one jam a fight for free", "Keen hearing": "+1 to notice by sound", "Lucky, his own": "Rerolls a natural 3 or below, 3 times a day", "Slow healer": "Recovers from wounds slower; -1 when he's patched", "Sharp memory": "+1 to recall faces, routes, codes and plans", "Inconspicuous": "+1 on stealth and blending in",
