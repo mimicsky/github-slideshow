@@ -53,3 +53,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~2203-2210 Varga pays up on the mat. 'Pitiful.' 'Footwork.' 'Lights out.' She never lays a glove on him.
 - ~2214-2235 He gets into full gear. Kell's in the corridor.
 - ~2238-2247 The cells. 'Sculley.' 'Do I bring my coat?' Out to the yard.
+- ~2247-2309 Sculley isn't dying. He tells the rest of it himself: twenty-six times, and a cough under the canvas. Tamsin's got a job for him.
