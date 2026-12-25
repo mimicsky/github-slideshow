@@ -79,6 +79,8 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 **THE GALLEY FIRE (~1500 day 58; lists fixed first, rolled in the open): ~29 lb of meal food lost: ~1,428 lb left, about 14 days at ~101 lb a day** (32 at 3.0; 5 in the cells at 1.0). **BURNED (the open shelves by the stove):** onions 6 lb, lard 4 lb, salt 3 lb, recaf 1 lb, 8 Row loaves, the pepper-moss, Mira's chilli jar, a tin of off-world spice. **RUINED BY THE SMOKE (the larder):** 5 cabbages, dried grox 5 lb. **SAVED (the larder):** potatoes 8 lb, carrots 5 lb, apples 6 lb, a ham hock, smoked cheese 4 lb, oats 20 lb, powdered egg 1 lb, every tin (the peaches too). **THE HOLD: untouched** (the bricks, the tinned protein, the cold store, the spare onions, lard, salt and recaf). **THE NINTH's RECIPE, inside the locker door: SAVED** (scorched at one corner). The stove: a day to put right (d4 1). Half the long table burned.
 
+**Day 58 tally (subtracted at midnight):** aboard 32 x 3.0 + 12 x 1.0 (the cells: Brix, Clem Sedge, Sculley, Lew Stroud, Dray; the vaults: the hellgun man, the five raiders, the believer: fed off the ship too) = **108 lb: meal food ~1,428 - 108 = ~1,320 lb** (about 12 days at this rate).
+
 ## Fourteen's stores: the vault prisoners' food (day 52)
 
 - **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
