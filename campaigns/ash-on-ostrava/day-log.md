@@ -50,3 +50,4 @@ Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cl
 - ~1520-2130 He goes back to bed. There are notes under the door when he wakes.
 - ~2135-2145 A cold supper in a white galley. Dag's brother opened the door. 'Your neck's bare.' Tamsin translates.
 - ~2150 The range. A ring of holes round the queen's cup. Her pistol's called Black Widow.
+- ~2203-2210 Varga pays up on the mat. 'Pitiful.' 'Footwork.' 'Lights out.' She never lays a glove on him.
