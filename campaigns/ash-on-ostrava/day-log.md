@@ -37,3 +37,5 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~0034-0058 'Kneel.' Lew and Wick, penitents of the Light. Dag lends his collar. Ollin's painting. Dace makes two more.
 - ~0101-0245 Ferro's bench: Wick's shield gets a second cell; a trigger that picks which one; two small charges, with Tavi.
 - ~0245-0330 Mats, bunks, and the penitents in the hangar. Dace's forge: two collars, with the edges filed. Ferro's shield runs.
+- ~0345-0405 The collars go in the cage. 'That, you are not.' Two mats on the cabin floor. 'You lost your hellpistol?'
+- ~0405-1005 He sleeps. Hal Wellan goes home.
