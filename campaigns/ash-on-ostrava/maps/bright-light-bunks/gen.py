@@ -114,4 +114,4 @@ return {{}};
 </body>
 </html>
 '''
-open('Main.dc.html','w').write(html.replace('HEIGHT','1860')); open('/tmp/claude-0/s/728143830395/scratchpad/shipmap/test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
+open('Main.dc.html','w').write(html.replace('HEIGHT','1900')); open('/tmp/claude-0/s/728143830395/scratchpad/shipmap/test.html','w').write(html.replace('<x-dc>','').replace('</x-dc>','').replace('<script src="./support.js"></script>','<meta name="viewport" content="width=device-width, initial-scale=1">'))
