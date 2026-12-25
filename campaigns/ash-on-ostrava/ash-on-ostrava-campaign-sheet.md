@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 59, ~0036, FOURTEEN's YARD. TAMSIN (50/50, FINE, FULL GEAR; rested ~2130 day 58) with KELL, JOREN, DANNEL, and his two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; no collars aboard).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
+**Where we stopped:** **DAY 59, ~0044, THE *BRIGHT LIGHT*'s BUNK ROOM. TAMSIN (50/50, FINE, FULL GEAR; rested ~2130 day 58) at DAG's bunk. KELL's showing the two new PENITENTS OF THE LIGHT round: LEW STROUD and WICK (won over; taken on their knees ~0036; no spare collars aboard).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
 
 **DAY 59 TO DO:** HAL WELLAN home to BESS at Mire Cross at first light (MIRA); SCULLEY to the PDF at Hearthgate with Tamsin (COLONEL GRAYE); CLEM SEDGE told what his job is; THE TURRET with FERRO all day, days 59 and 60 (1/4 done; it lands late on the night of day 60); TEY's hellpistol: ~1h20 of soldering, then the rite; DACE's halves (Corvane's shotlas, Kell's chain axe, Mercy); the galley stove (DACE).
 
