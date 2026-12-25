@@ -145,10 +145,10 @@ add("nessa", "Nessa", "Nessa", "Light-bringer", 1, "dagger", "Infiltrator", "she
     "Cool, dry, sarcastic, almost bored mid-job. Knows how docks and customs really work. The Light is her first real family, and she gets mad if anyone brings it up. Loves coaching and makes people do it again.",
     "\"Boss\". Flat and sardonic. \"Lovely.\" Blunt refusals. \"ROOK!\" when you've made her mad.",
     ["Silver tongue", "Quick reflexes", "Good arm"], "MVA, Most Valuable Assassin",
-    guns=[("Needle pistol", "Needle pistol", [("barrel", "Long barrel", "+1 on aimed shots, out to ~35 m; -1 on quick-draws."), ("optic", "Reflex sight", "+2 on aimed shots inside ~30 m."), ("sleeve", "Grip sleeve", "Never slips. Disarms against her -2.")], "10 a magazine", "Kesh's. Silent. Schematic 13, done. You built it."), ("Pump shotgun", "Combat shotgun, pump", [], "12 shells", "Something loud.")],
+    guns=[("Black Widow", "Needle pistol", [("barrel", "Long barrel", "+1 on aimed shots, out to ~35 m; -1 on quick-draws."), ("optic", "Reflex sight", "+2 on aimed shots inside ~30 m."), ("sleeve", "Grip sleeve", "Never slips. Disarms against her -2.")], "10 a magazine", "Her needle pistol, Kesh's pattern. Silent. Schematic 13, done. You built it, and she named it."), ("Pump shotgun", "Combat shotgun, pump", [], "12 shells", "Something loud.")],
     melee=[("The Sisters", "", "6 Callidus throwing knives, and a second set of 6 as spares."), ("2 throwing knives", "", "Her own."), ("Power knife", "Power knife", "Cell 30/30."), ("Toxin needle-blade", "Needle-blade", "")],
     armor=["Chest plate over mesh armor: light and quiet", "No helm"], carry=["Darts: 100 widow, 80 standard toxin, 10 panic, 8 shard, 4 tracker, no black-tip", "2 smoke grenades", "2 leathers and the dark rags", "Belt pouch, rebreather"],
-    builds=[(13, "Needle pistol, tuned", "Done, day 58")], group="Light-bringers")
+    builds=[(13, "Black Widow", "Done, day 58")], group="Light-bringers")
 
 add("sorel", "Sorel", "Sorel", "Light-bringer", 1, "recon", "Tracker", "he/him", "47", "Day 14. A Light-bringer since day 34",
     "Hive clearance: +2 in hives.", "Tracking with Nessa (3 h), shooting (3 h)", "Training.",
