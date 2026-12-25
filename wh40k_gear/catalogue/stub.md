@@ -1226,7 +1226,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Submachine gun, 'Ironside Mirage' pattern
 
-**Submachine gun, 'Ironside Mirage' pattern** (rare, 10 TV; after the Veiled Precision SMG in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Hard to see and hard to hit, as long as he keeps moving.** Strings of 7, recoil 2; 21 rounds. **Built in, for good:** **Blur strip** (grip wrap): when he spends the beat sprinting with it in his hands he's a blur: shots at him need 3 more to hit.
+**Submachine gun, 'Ironside Mirage' pattern** (rare, 10 TV; after the Veiled Precision SMG in Fortnite; the player's list, Ash on Ostrava day 56; numbers the DM's). **Hard to see and hard to hit, as long as he keeps moving.** Strings of 7, recoil 2; 21 rounds. **Built in, for good:** **Shroud coil** (grip): a small field in the grip that his running winds up: when he spends the beat sprinting with it in his hands, shots at him need 3 more to hit; it stops when he does.
 
 ### Smart heavy stub pistol, 'Magnum Wedge' xenos pattern
 
