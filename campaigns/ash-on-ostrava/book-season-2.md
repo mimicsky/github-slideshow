@@ -88672,10 +88672,11 @@ he was sitting at the good end, on his own, with his back as straight as a post.
 a mug in front of him, and he was not drinking it. He had both hands flat on the wood, one
 on each side of it.
 
-There was a white stripe going all round his neck, where the sun had not been.
+The collar was back on him. Kell had done it at the ramp, when they got home. There was a
+thin white stripe showing above the edge of it, where the sun had not been.
 
 He had seen Tamsin. His hand came up off the table, and went to his throat, and stopped
-there, on nothing. He looked at it as if it was somebody else's, and put it back down.
+there, on the steel. He looked at it as if it was somebody else's, and put it back down.
 
 "Interrogator," said Dag.
 
@@ -88714,7 +88715,7 @@ same as the rest, flat and slow, but there was a lot less of it.
 gate. The Lieutenant was there. He'd stood there all that time with his back to us,
 looking at a cow."
 
-His hand had come up again. He had two fingers on that white stripe, and he knew that he
+His hand had come up again. He had two fingers hooked over the collar, and he knew that he
 was doing it, this time.
 
 "And Mattias says, 'Your neck's bare.'"
