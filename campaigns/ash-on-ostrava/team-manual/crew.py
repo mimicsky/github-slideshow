@@ -252,11 +252,23 @@ add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt", "he/him", "About 4
     ["Runner", "Sure-footed", "Iron grip"], "",
     guns=[("Lasgun", "Lasgun, Kantrael M36", [], "2 packs", "")], armor=[CARA, HELM], carry=["Nessa's old collar. It comes off when he's a Light Trainee", "Rebreather", "No line on his shoulder yet. One day, a weapon of his own named Pride"], group="Trainees")
 
-TRAITS = {"Been there": "+1 on talking round a prisoner, penitent or traitor who wants a way back", "Hawk eye": "+1 on shots at 100 m or farther", "Night owl": "No penalty for short sleep; +1 on night watches", "Brave": "+1 against fear and intimidation", "Claustrophobic": "-1 in crawlspaces, vents and tight corridors", "Handy": "+1 on field repairs and fixing jams", "Eagle-eyed": "+1 to spot things",
+add("lew", "Lew", "Lew Stroud", "Penitent", 0, "", "Grunt", "he/him", "About 35", "Day 59",
+    "None yet.", "None set yet", "In the yard with you. He took your offer on his knees.",
+    "A dock lad off a rim station who crewed the Hesk Tender with his brother Maddox, a year younger. Every ship wanted one of them; the Hand said both. Maddox died on the ramp. Lew carried him to the fire himself, and the other nine after him, and knew all their names.",
+    "Big, slow to speak, and honest about what he did. Doesn't ask for much. Asked to go in first, in front of everybody else.", "\"Interrogator\". Plain and slow.",
+    ["Bad aim", "Knife master", "Superstitious"], "", carry=["No kit yet. Ollin has his old truncheon, armor and frag"], group="Trainees")
+
+add("wick", "Wick", "Wick", "Penitent", 0, "", "Tracker", "he/him", "About 18", "Day 59",
+    "None yet.", "None set yet", "In the yard with you. He took your offer on his knees. He wants to tell Dace and V it was him who shot Dace.",
+    "Slept on a dock with a dog till Ordway took him aboard the Fair Dealing, four months ago. The ramp went up with the dog on the other side. He was the raid's marksman on day 56. You hit his field twice from six hundred meters.",
+    "Jumpy, and honest when it costs him. Good at looking. Not good at telling things. Never put his rifle down.", "\"Sir\". Fast when he's scared.",
+    ["Jumpy", "Heretic Destroyer", "Traitor Hater"], "", carry=["No kit yet. Ollin has his scoped autogun, knife, trip beam and the drawing of his dog"], group="Trainees")
+
+TRAITS = {"Bad aim": "-1 on every shot", "Knife master": "+1 in melee with a light weapon", "Superstitious": "-1 after a bad omen", "Heretic Destroyer": "+1 on attacks against traitor elites", "Traitor Hater": "+1 on attacks against traitors", "Been there": "+1 on talking round a prisoner, penitent or traitor who wants a way back", "Hawk eye": "+1 on shots at 100 m or farther", "Night owl": "No penalty for short sleep; +1 on night watches", "Brave": "+1 against fear and intimidation", "Claustrophobic": "-1 in crawlspaces, vents and tight corridors", "Handy": "+1 on field repairs and fixing jams", "Eagle-eyed": "+1 to spot things",
  "Organised": "Once a fight, a reload costs no beat; once a mission, has the one small thing you need", "Hardy": "No penalty from cold, heat or thin air", "Glass jaw": "Shrugged hits wear them down sooner: every 4, not 6", "Light on their feet": "+1 when dodging", "Fast healer": "Recovers from wounds sooner; +1 when they're patched",
  "Iron gut": "+1 against poison, gas and plague", "Pious": "+1 against the warp and corruption", "Slow learner": "-0.1 for every 10 hours of training", "Quick reflexes": "+1 to act first", "Lucky": "Once a mission, rerolls a natural 1", "Bad knees": "-1 on sprints, chases and jumps", "Cool under fire": "Suppression costs -1, not -2",
  "Quick hands": "+1 on quick-draws; clears one jam a fight for free", "Keen hearing": "+1 to notice by sound", "Lucky, his own": "Rerolls a natural 3 or below, 3 times a day", "Slow healer": "Recovers from wounds slower; -1 when he's patched", "Sharp memory": "+1 to recall faces, routes, codes and plans", "Inconspicuous": "+1 on stealth and blending in",
  "Silver tongue": "+1 on persuading and bargaining", "Good arm": "+1 on throws", "Hard to kill": "+1 when a medic patches them up from Down", "Fast learner": "+0.1 extra for every 5 hours of training", "Greedy": "-1 to resist a bribe or shiny kit, above all for her bird", "Jumpy": "-1 against fear; startles at loud noises", "Runner": "+1 on sprints and chases",
  "Strong back": "+1 to haul, carry, climb or breach", "Void-sick": "-1 in the open void or zero gravity", "Swordsman": "+1 in melee with a medium weapon", "Shooter born in heaven": "+1 on every shot", "Weak arc": "-1 on throws", "Strong will": "-1 on anyone's intimidation against them", "Aura holder": "+1 more from aura buffs, like Kell's",
  "Sure-footed": "No penalty on bad footing", "Iron grip": "Can't be disarmed by a solid hit; +1 to hold on"}
-BAD = {"Claustrophobic", "Glass jaw", "Slow learner", "Bad knees", "Slow healer", "Greedy", "Jumpy", "Void-sick", "Weak arc"}
+BAD = {"Bad aim", "Superstitious", "Claustrophobic", "Glass jaw", "Slow learner", "Bad knees", "Slow healer", "Greedy", "Jumpy", "Void-sick", "Weak arc"}
