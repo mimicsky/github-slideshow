@@ -245,21 +245,21 @@ add("orrel", "Orrel", "Orrel Quillon", "Light Trainee", .5, "", "Grunt, a rifle 
     ["Hard to kill", "Strong will", "Aura holder"], "",
     guns=[("Hellgun", HG, [], "2 packs", "")], melee=[("Combat knife", "Combat knife", "")], armor=[CARA, HELM], carry=["Glasses", "Data-slate and stylus: you let him keep them"], group="Trainees")
 
-add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt", "he/him", "About 45", "Day 49",
+add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt, ranged", "he/him", "About 45", "Day 49",
     "None yet.", "Training. Your deal: at DEX 30 and STR 20, you pay the Tollys", "Saw his brother Mattias at Kettle Ford, and has a letter to write him. The collar came off for the visit.",
     "Dunn's debt-collector and fist at Kettle Ford for twenty years. A fist for pay, never a believer. Took your round through the left thigh at the landing, and was won over when you had him mended.",
     "Cold, patient, watches everything. Owns what he did with no excuses. Trusts deeds, not words. Trying to find out who he is without Dunn.", "\"Interrogator\", and \"boy\" to Pim. Very few words.",
     ["Runner", "Sure-footed", "Iron grip"], "",
     guns=[("Lasgun", "Lasgun, Kantrael M36", [], "2 packs", "")], armor=[CARA, HELM], carry=["Nessa's old collar, number 1 on your trigger. It comes off when he's a Light Trainee", "Rebreather", "No line on his shoulder yet. One day, a weapon of his own named Pride"], group="Trainees")
 
-add("lew", "Lew", "Lew Stroud", "Penitent", 0, "", "Grunt", "he/him", "About 35", "Day 59",
-    "The melee unit. Asked to go in first.", "None set yet", "Collared and kitted out this morning. Sleeps in the hangar for now.",
+add("lew", "Lew", "Lew Stroud", "Penitent", 0, "", "Grunt, melee", "he/him", "About 35", "Day 59",
+    "The melee unit. Asked to go in first.", "The mat with his chainsword, every day", "Collared and kitted out this morning. Sleeps in the hangar for now.",
     "A dock lad off a rim station who crewed the Hesk Tender with his brother Maddox, a year younger. Every ship wanted one of them; the Hand said both. Maddox died on the ramp. Lew carried him to the fire himself, and the other nine after him, and knew all their names.",
     "Big, slow to speak, and honest about what he did. Doesn't ask for much. Asked to go in first, in front of everybody else.", "\"Interrogator\". Plain and slow.",
     ["Bad aim", "Knife master", "Superstitious"], "", melee=[("Chainsword", "Chainsword", "Leather-wrapped grip. Not named: you've forbidden it till he's earned it."), ("Combat knife", "Combat knife", "")], armor=[CARA, HELM], carry=["Collar, number 2 on your trigger", "Rebreather, belt and pouches"], group="Trainees")
 
-add("wick", "Wick", "Wick", "Penitent", 0, "", "Tracker", "he/him", "About 18", "Day 59",
-    "None yet.", "None set yet", "Collared and kitted out this morning. Hasn't eaten. Wants to tell Dace and V it was him who shot Dace.",
+add("wick", "Wick", "Wick", "Penitent", 0, "", "Grunt, ranged", "he/him", "About 18", "Day 59",
+    "None yet.", "Rifle in the line, every day", "Collared and kitted out this morning. Hasn't eaten. Wants to tell Dace and V it was him who shot Dace.",
     "Slept on a dock with a dog till Ordway took him aboard the Fair Dealing, four months ago. The ramp went up with the dog on the other side. He was the raid's marksman on day 56. You hit his field twice from six hundred meters.",
     "Jumpy, and honest when it costs him. Good at looking. Not good at telling things. Never put his rifle down.", "\"Sir\". Fast when he's scared.",
     ["Jumpy", "Hawk eye", "Lucky"], "", guns=[("Hellgun", HG, [], "2 packs", "Standard issue. If he makes it, he gets something of his own.")], melee=[("Combat knife", "Combat knife", "His own")], armor=[CARA, HELM], carry=["Collar, number 3 on your trigger", "Rebreather, belt and pouches"], group="Trainees")
