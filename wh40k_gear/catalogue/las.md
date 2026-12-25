@@ -1,0 +1,356 @@
+# Las weapons
+
+Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
+
+**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Las-LMGs (the Kasr Rain, the Las-box) also have [Pinned Fire](abilities.md#pinned-fire)** (spray an area: -1 on their shots next beat, breaking cover draws a shot; day 47). **Every las gun fired single (not the las-LMGs or machine pistols) has [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
+
+## Las bullpup SMG, 'Kasr Volt' pattern
+
+**Las bullpup SMG, 'Kasr Volt' pattern** (Ash on Ostrava day 45; uncommon, ~4 TV; Munitorum, Free Traders). A
+compact lasgun with the **pack behind the grip** and a **finned heat sink** along the top.
+- Strings of up to **8**; **no recoil** (las). **Hits like a lasgun.** **40 shots a pack.**
+- **Heat sink:** **heat 1 per 10 shots** in a fight; at **3 heat** it vents a beat. Heat clears after venting or
+  when the fight ends.
+
+## Las-SMG, 'Sterl' pattern
+
+**Las-SMG, 'Sterl' pattern** (player design, uncommon, 3 TV). Side-mounted pack.
+Shot chains up to 6; low recoil: a miss doesn't give -1 to the next shot. Small
+punch (laspistol punch): against flak a hit is half a step (0.5); against carapace it's shrugged and counts half toward wear-down
+(the old '2 hits count as one lasgun hit'); useless against power armour. **Takes a regular las pack: 45 shots** (about 7 strings of 6; audit C8, day 47).
+
+## Las-box, 'Kasr Barr' pattern light las-LMG
+
+**Las-box, 'Kasr Barr' pattern light las-LMG** (player design, rare, 8 TV). Thick
+box pack (0.75 TV, recharges at a coupling). Punch between lasgun and hot-shot:
+through carapace on a solid hit (beats the shot by 3+). Chains up to 6; good for
+suppression. **Heat:** each chain of 4+ shots adds 1; at 3 it must vent one beat;
+firing anyway at 3: d20, 1-5 cracks the coil. Heavy: -2 from the hip, none braced.
+
+## Heavy laspistol, 'Nocturne Ember' pattern
+
+**Heavy laspistol, 'Nocturne Ember' pattern** (player design, rare, 14 TV; Free
+Traders, Mechanicus). A heavy laspistol with a longer barrel and a side-loading
+pack, focused through a crystal forged from a gem of Nocturne. Heavy laspistol
+punch (through carapace on a solid hit). **Ignite:** a hit on a raw 17+ sets the
+target alight; next beat they spend it putting the fire out or drop a health
+step, and anything flammable nearby can catch. Long barrel: +1 on single aimed
+shots past 15 m. **Heavy trigger:** -1 to quick-draw and to the first shot of a
+fight, shot chains of 3 at most, and it never fires by accident.
+
+## Lasgun, 'Kasr Duet' twin-focus pattern
+
+**Lasgun, 'Kasr Duet' twin-focus pattern** (player design, rare, 7 TV; Munitorum,
+Free Traders, Mechanicus). Two crystals fire down one barrel, the second a
+split-second behind: one roll, and a hit lands both bolts, hitting like a hellgun
+(through carapace on a solid hit). Each pull uses 2 shots of charge. Shot chains of
+2 pulls at most. Big braced stock with a recoil pad: +1 on aimed shots braced on
+cover or prone, no recoil penalty. Longer barrel: +1 on single aimed shots past
+30 m. Rail handguard: one extra attachment (a sight and an underslung piece
+together). With a hot-shot conversion it hits harder still, but drains packs four
+times as fast.
+
+## Long-las, 'Kasr Sprinter' stripped pattern
+
+**Long-las, 'Kasr Sprinter' stripped pattern** (player design, uncommon, 4.5 TV;
+Munitorum, black market, Free Traders). Skeleton stock and grip, stripped body:
+light to carry, so the bearer can move and still take an aimed shot in the same
+beat. Medium barrel and a 3x sight: +1 on aimed shots from 20 to 60 m, no bonus past
+60 m. Long-las punch (through carapace on a solid hit). One firing mode: single
+shots, chains of 2 at most. Light trigger: +1 on the first shot of every string. **No
+safety:** it is drop-prone (DND_CODEX Part 8, Gear rules), and a natural 1 on any shot also fires a second,
+wasted bolt.
+
+## Charge long-las, 'Kasr Lance' pattern
+
+**Charge long-las, 'Kasr Lance' pattern** (player design, Ash on Ostrava session 9;
+rare, 12 TV; Munitorum, Mechanicus, Free Traders). A long las rifle with a full stock
+and a **built-in scope (+2 on aimed shots past ~30 m)**; **the las pack slots into the
+stock and is the magazine**; a sliding **vent cover** over the focusing chamber.
+**Charge-up:** each beat the shooter holds aim and charges, it climbs a level, to 3.
+**Level 1** (no charge): a normal long-las shot. **Level 2** (one beat charging): hits
+like a hellgun. **Level 3** (two beats charging): **through carapace on any hit, and
+the target drops one extra health step.** **Pack drain:** 12 charge a pack; level 1
+costs 1, level 2 costs 2, level 3 costs 4. **Vent:** after a level-3 shot the cover
+pops open and the next beat is spent venting (no firing). **Charging means staying
+put:** moving or being knocked while charging bleeds it back to level 1.
+
+## Las machine pistol, 'Kasr Wasp' pattern
+
+**Las machine pistol, 'Kasr Wasp' pattern** (player design, Ash on Ostrava session 9;
+uncommon, 3 TV; Munitorum, black market, Free Traders). A boxy, rectangular body
+holding cell and crystal, a long barrel, no stock; **the pack goes in the bottom of
+the grip** like a magazine (30 shots). One-handed, made to pair with a melee weapon
+(jumpers). **Full-auto chains of up to 10; -1 on every shot in the chain, no hit
+bonuses** (misses still -1). **Hits like a laspistol: against flak a hit is half a step (0.5); against carapace it's shrugged and
+counts half toward wear-down** (the old '2 hits count as 1'; numbers: day 48).
+
+## Las-LMG, 'Kasr Rain' suppression pattern
+
+**Las-LMG, 'Kasr Rain' suppression pattern** (player design, Ash on Ostrava session 9;
+uncommon, 6 TV; Munitorum, Free Traders). The 'Kasr Barr''s opposite: a light punch
+and a huge supply. Braced stock with a cheek rest, a short barrel under a vent cover,
+handguard and tower grip, a special box pack of **100 shots** (the biggest box pack a
+carried las gun takes; only a backpack cell or a weak eco pack holds more: audit C6, day 47). **Chains of up to 12, no hit bonuses** (misses still -1). **Regular lasgun
+punch.** **Suppression:** spend the chain spraying an area (a doorway, a corridor, a
+group): everyone in the arc not behind hard cover keeps their head down, **-2 on their
+shots next beat**, and anyone who breaks cover in the arc **draws a free shot**.
+**Heat:** a chain of 8+ adds 1 heat; at 3 it vents for a beat.
+
+## Lasgun, Krieg pattern (Mars-built)
+
+**Lasgun, Krieg pattern (Mars-built)** (player design, Ash on Ostrava session 9;
+uncommon, 4 TV; Munitorum). Death Korps issue: a Mars-pattern lasgun with a long
+barrel and handguard, **stock and body one solid piece** like an SKS, and a **scope
+mount** that takes any scope. **Harsh crystal:** hits harder than a lasgun, **through
+reinforced flak on any hit** (changed with the player, day 36 cleanup), but eats power:
+**15 shots a standard pack.** **+1 on aimed shots
+past ~30 m.** **Integrated bayonet**, always fixed: in melee it hits like a short
+spear, and a charge with it gets +1. **Stock magazine slot:** a spare pack rides in
+the stock, so the first reload each fight costs no time. **Never seizes** (and counts
+one step cleaner, like all las).
+
+## Lasgun, Ryza Mechanicus cable pattern
+
+**Lasgun, Ryza Mechanicus cable pattern** (player design, Ash on Ostrava session 9;
+rare, 4 TV; Mechanicus, Free Traders). No stock (light), an ergonomic grip, a
+close-angled handguard, a regular barrel with an **integrated muzzle brake**, iron
+sights and a scope mount. **No pack slot:** a cable socket under the grip; **it needs a
+las backpack cell to fire.** Regular lasgun punch, **semi-auto chains of up to 5;
+misses in a chain don't cost -1.** Move and shoot with no penalty. **Cooling fins:**
+the gun itself never builds heat (the backpack does).
+
+## Las backpack cell (Mechanicus pattern)
+
+**Las backpack cell** (player design, Ash on Ostrava session 9; rare, 4 TV;
+Mechanicus, Free Traders). A heavy power cell worn on the back, cabled to the gun;
+**powers any cable-fed las weapon** (backpack-fed hellguns too). **120 shots a
+charge;** recharge ~2 hours on a station. **It takes the heat:** a chain of 5 adds 1
+pack heat; at 3 it vents for a beat. **Weak spot:** when the wearer is hit while pack
+heat is 2 or more, roll a d6: **1, it ruptures** (the wearer drops a step and the pack
+is destroyed); **2-6, it's damaged beyond use** (the pack is finished; the wearer is
+unhurt).
+
+## Long-las, Mezoa pattern (sniper)
+
+**Long-las, Mezoa pattern** (rare, 6 TV; Munitorum, Mechanicus, Free Traders). The standard Guard sniper's las: a long barrel
+on a lasgun action with a fixed scope. Lasgun punch; **+1 on aimed shots past ~30 m**; takes a hot-shot conversion. (DM default,
+Ash on Ostrava day 34, written for the stolen one the customs house sniper carried, now Isk's off weapon; moved here from his kit
+row in the day-36 cleanup.)
+
+## Las rifles and hellguns (day 48)
+
+The player's picks, day 48: real rifles done in their ammo families. **The rounds do the hurting; each gun has its own lean instead.**
+
+### Lasgun, 'Kasr Clarion' bullpup pattern
+
+**Lasgun, 'Kasr Clarion' bullpup pattern** (common, 1.5 TV; based on the FAMAS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Cheap and fast:** a bullpup lasgun, **strings of 7** (the player). A regular las pack (45); las punch; no recoil.
+
+### Lasgun, 'Kasr Prophet' burst pattern
+
+**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Three-round burst with its tower grip** (switch): a string is 2 bursts, each one roll of 3 bolts: a hit drops a step, one armour tier harder, 3 hits toward wear-down; 3 pack a burst.
+
+### Lasgun, 'Kasr Plotter' marksman pattern
+
+**Lasgun, 'Kasr Plotter' marksman pattern** (uncommon, 4 TV; after the Conspirator in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A light, handsome marksman lasgun: Handling +2, and +1 on aimed shots past ~30 m.** Strings of 3. A regular las pack.
+
+### Las-SMG, 'Kasr Current' pattern
+
+**Las-SMG, 'Kasr Current' pattern** (uncommon, 4 TV; after the Volt in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It shoots flat as a table,** where most SMGs have given up. Strings of 6. Lasgun punch; a regular las pack. **Built in, for good:** **Mechanicus focusing lens** (barrel): +1 aimed, and no -2 until past ~60 m.
+
+### Las-LMG, 'Kasr Crescendo' pattern
+
+**Las-LMG, 'Kasr Crescendo' pattern** (rare, 13 TV; after the Devotion in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It starts slow and ends as one long scream: strings of 4, then 8, then 12.** Lasgun punch; 100-shot box; 1 heat on 12; Handling -2. **Pinned Fire.** **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers).
+
+### Hellgun, 'Hell Warbrand' beam pattern
+
+**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It has to wake up: strings of 2 on the first beat, then strings of 6.** Hot-shot packs. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers).
+
+### Las-SMG, 'Kasr Crowbar' pattern
+
+**Las-SMG, 'Kasr Crowbar' pattern** (uncommon, 5 TV; after the Erad in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **A las hose with a shotgun under it.** The muzzle's a wide, open horn that lets the heat out, so it can run long strings, but it doesn't hold the beam tight: -2 past ~30 m. The shotgun does doors: one blast at a lock or a hinge, no roll. Lasgun punch; a regular las pack. Strings of 7. **Built in, for good:** **Underslung shotgun (masterkey)** (under-barrel): one or two shotgun blasts; -1 aimed.
+
+### Las-LMG, 'Kasr Wellspring' pattern
+
+**Las-LMG, 'Kasr Wellspring' pattern** (rare, 14 TV; after the R.A.W. in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **It never runs out. It just needs a minute.** The charger and the big pack make it heavy: Handling -2. Lasgun punch; a 100-shot pack. **Pinned Fire.** Strings of 8. **Built in, for good:** **Trickle charger** (inside the gun): the pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat.
+
+### Lasgun, 'Kasr Sentinel' pattern
+
+**Lasgun, 'Kasr Sentinel' pattern** (uncommon, 3 TV; based on the G36; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in scope:** +1 on aimed shots (it fills the optic slot). **Its flaw, as the real one's: after 12 shots in a fight it runs hot: -1 on aimed shots until it vents a beat.** A regular las pack.
+
+### Lasgun, 'Kasr Augur' bullpup pattern
+
+**Lasgun, 'Kasr Augur' bullpup pattern** (uncommon, 4 TV; based on the AUG; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in optic and a folding foregrip:** +1 on aimed shots, +1 on the first shot of every string (they fill the optic and under-barrel slots). Bullpup. A regular las pack.
+
+### Lasgun, 'Kasr Arrow' marksman pattern
+
+**Lasgun, 'Kasr Arrow' marksman pattern** (uncommon, 4 TV; based on the ARX160; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Slow but long:** strings of 2; **+2 on aimed shots past ~60 m** (the player); **no -2 until past ~150 m.** A regular las pack.
+
+### Hellgun, 'Hell Complete' pattern
+
+**Hellgun, 'Hell Complete' pattern** (rare, 8 TV; based on the XM8; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A full setup:** a built-in sight (+1 on aimed shots) and grip (+1 on the first shot of every string); **no attachments.** Hot-shot packs (30).
+
+### Hellgun, 'Hell Modular' pattern
+
+**Hellgun, 'Hell Modular' pattern** (rare, 8 TV; based on the HK433; the player's pick, Ash on Ostrava day 48; numbers the DM's). **An adjustable barrel at the click of a button** (the player: no spare barrels to carry): **free, once a beat: carbine length (+1 inside ~20 m) or rifle length (+1 past ~60 m).** Hot-shot packs (30).
+
+## Las-scattergun ('shotlas')
+
+**Las-scattergun, 'shotlas'** (rare, 4 TV; Munitorum, black market, Free Traders). A short las weapon whose focusing array
+splits the shot into a fan of pellets: **brutal on flesh and flak inside ~10 m, carapace only on a solid hit, -2 past ~15 m**;
+a regular las pack (45); **strings of 2**. Fired one-handed by a duelist. (DM default, Ash on Ostrava day 35, Corvane's; moved
+here from his kit row in the day-36 cleanup. His rebuild is schematic 11 on the campaign's `schematics.md`.)
+
+## Las shotgun, 'Kasr Hailstorm' bullpup pattern
+
+**Las shotgun, 'Kasr Hailstorm' bullpup pattern** (uncommon, 4 TV; Munitorum, black market, Free Traders; the player's design, Ash on Ostrava day 48;
+name, price and the numbers he didn't set: the DM's). A bullpup las shotgun: **the pack seats in the stock, right
+behind the pistol grip**, and the stock runs on further down. **Each pull throws ~18 light las pellets that scatter
+everywhere.**
+- **A shotgun with las punch:** the close blast (codex Part 8, Armour): **inside ~15 m, a clean hit on no armour or
+  flak drops 2 steps**; las against armour as any las (reinforced flak shrugs a glancing hit; carapace inplate only on
+  a solid hit; carapace shrugs it).
+- **Scatters everywhere:** **-2 past ~10 m**; **inside ~10 m a miss by 1-3 still clips for 0.5** (other shotguns: 1-2).
+- **A regular las pack (45),** one shot of pack a pull (as the shotlas); it recharges on the ship's coupling.
+- **Built-in pack holder:** a spare pack clips onto the stock; **swapping to it is the short move, not the main
+  thing.** The holder is refilled after the fight.
+- **Strings of 3, no recoil** (las); [Trigger Finger](abilities.md#trigger-finger) (las fired single).
+- **Every attachment slot but the stock** (the bullpup body is the stock): a long top rail (an optic and a second
+  top part), side mounts (lasers, lumens), and a tight bottom rail for an under-barrel part.
+
+## Las-shot pistol, 'Kasr Flicker' pattern
+
+**Las-shot pistol, 'Kasr Flicker' pattern** (uncommon, 2.5 TV; Munitorum, black market, Free Traders; the player's design, Ash on Ostrava day 48,
+a pistol shotgun in the spirit of the old Taurus Judge; name, price and the numbers he didn't set: the DM's). A long
+vertical grip, a long trigger guard at a right angle, the pack magwell right in front of the guard, and a reflector
+array for a barrel. Small.
+- **Quick:** small and easy to pull: **+2 on quick-draws.**
+- **~6 las pellets a pull: a pistol shotgun with las punch.** Fewer pellets, shorter reach: **the close blast only
+  inside ~10 m** (a clean hit on no armour or flak drops 2 steps; codex Part 8, Armour); **-2 past ~10 m**; no clip on
+  a miss (too few pellets). Las against armour as any las (carapace shrugs it).
+- **Strings of 3,** no recoil (las); [Trigger Finger](abilities.md#trigger-finger).
+- **A regular las pack (45),** one shot of pack a pull; it recharges on the ship's coupling. Slots as any laspistol.
+
+## Extended las pack
+
+**Extended las pack** (uncommon, 0.75 TV; Munitorum, Free Traders; already in the roller's pools; entry
+written Ash on Ostrava day 35). A longer regular las pack: **60 shots instead of 45**, same punch. Fits
+anything that takes a regular las pack (lasguns, lascarbines, laspistols, the shotlas), as a slot pack or
+a belt pack for cable-fed guns. Recharges at a coupling like any las pack.
+
+## Las eco pack
+
+**Las eco pack** (common, 0.5 TV, DM's price; Munitorum surplus, black market, hive traders; the player's idea, Ash on
+Ostrava day 47). A low-power pack: **120 shots** (a regular pack holds 45). **Weaker:** **flak shrugs it past ~15 m**,
+and **reinforced flak always shrugs it**; up close it still burns through flak. Fits anything that takes a regular las
+pack (not hot-shot guns). A poor man's pack: most of the people he shoots wear nothing or flak; **the Light are the
+hard fight he isn't built for** (the player). On the [attachment sheet](attachments.md#the-rollable-list) (common, so
+poor factions roll it most).
+
+## Hot-shot conversion kit
+
+**Hot-shot conversion kit** (rare, 5 TV; Munitorum, Mechanicus, Free Traders; entry written with the player, Ash on
+Ostrava day 47, audit C14). For any las gun that isn't already hot-shot: **it becomes a hellgun-type gun.** It **hits
+one step harder** (a lasgun hits like a hellgun) and **takes only hot-shot packs** (standard 30 or Mechanicus),
+**used at the normal rate;** regular las packs no longer fit. **No extra heat.** A smith fits it in an hour; taking it
+out (back to las packs) is another hour. Rule: codex Part 8, Gear rules, Hot-shot conversion.
+
+## Hot-shot pack, Mechanicus pattern
+
+**Hot-shot pack, Mechanicus pattern** (uncommon, 3 TV; Mechanicus, Free Traders; **rare in the enemy roll**; rule
+written with the player, Ash on Ostrava day 47). A purer charge, Mechanicus-filled. Fits anything that takes a
+hot-shot pack (hellguns, hellpistols, hot-shot conversions). **The gun hits one armour tier harder:** a hellgun gets
+through **heavy carapace at any range** and **ceramite-forged inside ~15 m**. It burns out faster: **20 shots a pack,
+not 30.** On the [attachment sheet](attachments.md#the-rollable-list) as a special load.
+
+## Extended hot-shot pack
+
+**Extended hot-shot pack** (uncommon, 1.5 TV; Munitorum, Free Traders; player pick, Ash on Ostrava day 35).
+A longer hot-shot pack: **40 shots instead of 30**, same punch. Fits anything that takes a hot-shot pack
+(hellguns, hellpistols, hot-shot conversions). A converted gun uses it at the normal rate: **40 shots** (changed day 47).
+
+## New laspistols (day 48)
+
+Designed by the player, Ash on Ostrava day 48, because laspistols were the Sixth's sidearm and we had only six.
+Rarity, price and pattern names: the DM's call. **A standard laspistol is the baseline:** regular las pack (45 shots),
+laspistol punch (against flak a hit is half a step, 0.5; against carapace it's shrugged and counts half toward wear-down).
+
+### Auto laspistol, 'Kasr Swarm' pattern
+
+**Auto laspistol, 'Kasr Swarm' pattern** (uncommon, 2 TV; Munitorum, black market, Free Traders). **Full-auto only:**
+there is no single-shot setting. **Strings of up to 8; no hit bonuses in the string, misses still -1.** Laspistol
+punch; a regular pack.
+
+### Marksman laspistol, 'Kasr Longeye' pattern
+
+**Marksman laspistol, 'Kasr Longeye' pattern** (uncommon, 3 TV; Munitorum, black market, Free Traders). A longer
+barrel and a harder crystal: **+1 on shots** (the barrel), and it **gets through reinforced flak: a full step (1.0)
+against flak and reinforced flak, not a plain laspistol's half** (settled by the player, day 48). It drinks the pack:
+**a regular pack gives 30 shots, not 45.**
+
+### Tac laspistol, 'Kasr Tether' pattern
+
+**Tac laspistol, 'Kasr Tether' pattern** (rare, 6 TV; Munitorum, Mechanicus, Free Traders). **No pack slot:** a short
+cord plugs it into **one las pack on his belt** (any standard or special pack; no backpack needed). **Every other
+attachment slot is open.** **+1 shot a string.** **A laser sight built in** (its laser slot is filled).
+
+### Commissar's laspistol, 'Exemplar' pattern
+
+**Commissar's laspistol, 'Exemplar' pattern** (rare, 10 TV; Munitorum (Commissariat issue), Free Traders). Ornate:
+gilded furniture, the Commissariat's skull on the grip, made to be seen. **Built in:** a **round-counter screen** on the
+back (he always knows his shots and is never caught empty), a **better crystal** (it **gets through reinforced flak: a full step, 1.0, against flak and reinforced flak**; the player, day 48),
+and a **3x scope** (**+2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m**). Its optic and counter slots are
+filled.
+
+### Officer's las luger
+
+**Officer's las luger** (rare, 8 TV; Munitorum, black market, Free Traders). An officer's sidearm with a toggle-lock
+action, everything built in and **no attachment slots** (special loads only). **+2 shots a string.** **No magazine well:** like the tac
+laspistol it runs off a las pack on his belt by a short cord (the cord can also plug straight into a pack in his hand). **Built in:** a **hair
+trigger** (+1 on the first shot of every string; drop-prone), **ghost-ring sights** (+1 on the first shot) and a
+**wooden ergo grip** (never slips; disarms against him -2). **So +2 on the first shot of every string.**
+
+### Charge-hold trigger (custom)
+
+**Charge-hold trigger** (custom, uncommon; las pistols; selector slot). **He holds the trigger through one shot of a
+string** (that shot doesn't fire): **the next shot gets through one more armour step, up to carapace, and does a full step (1.0)** where a plain
+laspistol shot would do half (the player, day 48). It can be done once a string.
+
+## New hellpistols (day 48)
+
+Designed by the player, Ash on Ostrava day 48 (there was only one hellpistol). Names, rarity and price: the DM's call.
+**A standard hellpistol is the baseline:** hot-shot pack (30 shots), hellgun-type punch.
+
+### Hell revolver, 'Hell Sixfold' pattern
+
+**Hell revolver, 'Hell Sixfold' pattern** (rare, 12 TV; Munitorum, Mechanicus, Free Traders). A hellpistol built like a
+revolver: a **laser cylinder recycles the charge between shots**, so it fires **strings of 6**. **No pack slot:** it runs
+on a cord to a **belt pack or a backpack** (hot-shot). **Long barrel:** +1 on single aimed shots past ~15 m. **Only two
+attachment slots: top (optic) and bottom (laser or lumen)**, plus special loads.
+
+### Dual hellpistol, 'Hell Twin' pattern
+
+**Dual hellpistol, 'Hell Twin' pattern** (rare, 10 TV; black market, Free Traders). Two barrels and two crystals on one
+frame: **every shot is a double bolt** (roll twice, each its own hit), in **strings of up to 3** (so up to 6 rolls), and
+**each shot uses 2 of the pack** (DM's reading of 'shoots 2 shots a string, for a string of 3').
+
+### Smart hellpistol, 'Hell Cognis' pattern
+
+**Smart hellpistol, 'Hell Cognis' pattern** (rare, 20 TV; Mechanicus, Free Traders). A Mechanicus auto-locator and a
+verifying laser (they fill its optic and laser slots): **strings of 4 at +5 on every shot.** But the logic-engine is touchy: **a raw 1-3 on the first shot of a
+string and it short-circuits.** That string goes wrong (d6: **1-2 it fires at the nearest ally**, resolved normally without
+the +5; **3-6 it fires wild**, wasted), and **the smart function is dead for the rest of the fight until it's fixed**
+(after the fight with a repair kit, or a tech-adept mid-fight, a beat): until then it shoots as a plain hellpistol.
+
+## Hell shotgun, 'Hell Cluster' pattern
+
+**Hell shotgun, 'Hell Cluster' pattern** (rare, 12 TV; Mechanicus, Free Traders, black market; the player's design, Ash on
+Ostrava day 48; name, price and numbers the DM's). A double-barrelled hellgun: the wires run outside the barrels, a
+hot-shot pack plugs into the side, and a focusing coil sits at the muzzle. **Each shot is a tight group of 5-6
+beams.**
+- **Punch: a hellgun's** (through flak and carapace; heavy carapace inside ~15 m), **and it's a shotgun: the close
+  blast** (codex Part 8, Armour): **inside ~15 m, a hit on armour it gets through cleanly drops 2 steps** (so carapace,
+  and heavy carapace inside ~15 m); inside ~10 m a miss by 1-2 clips for 0.5.
+- **Tight group:** no -2 until past ~30 m (pellets spread past ~15 m).
+- **Double barrel: strings of 2.** No recoil (las).
+- **Hungry: each shot draws 3 shots of pack: 10 shots from a 30-shot pack. +1 heat a string; at 3 it vents a beat.**

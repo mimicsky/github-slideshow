@@ -1,0 +1,8707 @@
+{
+ "cultist": {
+  "weapon": [
+   [
+    "Pipe rifle (scrap)",
+    "C"
+   ],
+   [
+    "Rattler (scrap SMG)",
+    "C"
+   ],
+   [
+    "Junk shotgun (scrap double-pipe)",
+    "C"
+   ],
+   [
+    "Nailer (scrap scattergun)",
+    "C"
+   ],
+   [
+    "Torch-thrower (scrap flamer)",
+    "C"
+   ],
+   [
+    "Rivet gun (scrap)",
+    "U"
+   ],
+   [
+    "Battery las (scrap)",
+    "U"
+   ],
+   [
+    "Sump harpoon (scrap)",
+    "U"
+   ],
+   [
+    "Bolt-pipe (scrap, one bolt round)",
+    "R"
+   ],
+   [
+    "Autogun, Agripinaa",
+    "C"
+   ],
+   [
+    "Stub automatic",
+    "C"
+   ],
+   [
+    "Stub revolver",
+    "C"
+   ],
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Lasgun, Kantrael M36 (stolen)",
+    "C"
+   ],
+   [
+    "Scrap autogun with drum",
+    "U"
+   ],
+   [
+    "Sawn-off shotgun",
+    "U"
+   ],
+   [
+    "Hive-gang 'scattergun'",
+    "U"
+   ],
+   [
+    "Lasgun, Lucius No.98 (stolen)",
+    "U"
+   ],
+   [
+    "Hellgun, Ryza pattern (stolen Guard issue)",
+    "R"
+   ],
+   [
+    "Flamer, Ryza pattern (stolen)",
+    "R"
+   ],
+   [
+    "Mining melta-cutter",
+    "U"
+   ],
+   [
+    "Improvised melta, 'pot-cooker' (scrap)",
+    "U"
+   ],
+   [
+    "Crossbow, 'Hunter Windlass' pattern",
+    "U"
+   ],
+   [
+    "Heavy belt stubber, 'Siege Junker' pattern (scrap)",
+    "U"
+   ],
+   [
+    "Heavy pipe rifle (scrap)",
+    "U"
+   ],
+   [
+    "Gutter SMG (scrap)",
+    "C"
+   ],
+   [
+    "Grease gun (scrap SMG)",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Twelve' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Bottle-opener' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Bullpup autogun, 'Thunder' pattern (scrap)",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Mainstay' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion Mk II' compact pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Siege Murmur' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Barb' bladed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Redhand' burst pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Firstborn' pattern",
+    "R"
+   ],
+   [
+    "Grenade launcher, 'Blightmother' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Garrison' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Gavel' over-under pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Valhalla' heavy-barrel pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Overture' short pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Leftarm' folding pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Apprentice' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Tiptoe' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Foreman' rifle-frame pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Lunchbox' folding pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Hipshot' light pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Crowbar' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Stutter' burst pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Ruckus' pattern",
+    "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
+   ]
+  ],
+  "melee": [
+   [
+    "Hive shank (scrap knife)",
+    "C"
+   ],
+   [
+    "Trench club",
+    "C"
+   ],
+   [
+    "Cadian machete",
+    "C"
+   ],
+   [
+    "Scrap throwing knives (set of 4)",
+    "C"
+   ],
+   [
+    "Pipe pick (scrap war pick)",
+    "C"
+   ],
+   [
+    "Railroad spike knife",
+    "C"
+   ],
+   [
+    "Chain-flail (scrap)",
+    "C"
+   ],
+   [
+    "Scrap axe",
+    "C"
+   ],
+   [
+    "Heavy scrap axe",
+    "C"
+   ],
+   [
+    "Rivet knuckles",
+    "C"
+   ],
+   [
+    "Saw-cleaver",
+    "C"
+   ],
+   [
+    "Chain knife",
+    "U"
+   ],
+   [
+    "Combat axe, Rashad pattern",
+    "U"
+   ],
+   [
+    "Chainsword",
+    "U"
+   ],
+   [
+    "Needle-blade (toxin)",
+    "R"
+   ],
+   [
+    "Scrap chainsword",
+    "C"
+   ],
+   [
+    "Scrap saw-axe",
+    "C"
+   ],
+   [
+    "Steel mace, Munitorum pattern",
+    "U"
+   ],
+   [
+    "Sledgehammer",
+    "C"
+   ],
+   [
+    "Pry-bar, 'Forge Jemmy' pattern",
+    "C"
+   ],
+   [
+    "Cosh, 'Quiet Night' pattern",
+    "U"
+   ],
+   [
+    "Crusher, two-handed mace",
+    "U"
+   ],
+   [
+    "Blacksmith's hammer",
+    "C"
+   ],
+   [
+    "Scrap thunder hammer",
+    "U"
+   ],
+   [
+    "Flanged mace (scrap)",
+    "C"
+   ],
+   [
+    "Spiked club (scrap)",
+    "C"
+   ],
+   [
+    "Ball mace (scrap)",
+    "C"
+   ],
+   [
+    "Studded jian (scrap iron bar-club)",
+    "C"
+   ],
+   [
+    "Kukri, 'Forge Bend' pattern",
+    "C"
+   ],
+   [
+    "Scimitar, 'Forge Crescent' pattern",
+    "C"
+   ],
+   [
+    "Dadao two-handed sabre, 'Forge Broadback' pattern",
+    "C"
+   ],
+   [
+    "Butcher's cleaver (scrap)",
+    "C"
+   ],
+   [
+    "Billhook (scrap)",
+    "C"
+   ],
+   [
+    "Sickle (farm tool)",
+    "C"
+   ],
+   [
+    "Scrumball bat",
+    "C"
+   ],
+   [
+    "Two-handed chainsword, 'Requiem' pattern",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Rags, no armour",
+    "C",
+    0
+   ],
+   [
+    "Flak vest",
+    "C",
+    1
+   ],
+   [
+    "Gas mask / rebreather",
+    "C",
+    0
+   ],
+   [
+    "Flak armour set",
+    "U",
+    1
+   ],
+   [
+    "Reinforced flak set",
+    "U",
+    2
+   ],
+   [
+    "Carapace chest plate (stolen; carapace inplate)",
+    "R",
+    3
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade",
+    "C"
+   ],
+   [
+    "Fire bottle (scrap)",
+    "C"
+   ],
+   [
+    "Black candles and chalk",
+    "C"
+   ],
+   [
+    "Crude iron cult amulet",
+    "C"
+   ],
+   [
+    "Stimm (dose)",
+    "U"
+   ],
+   [
+    "Combat drug 'Frenzon' (dose)",
+    "U"
+   ],
+   [
+    "Choke gas grenade",
+    "U"
+   ],
+   [
+    "Cult gas bottle (gas of their god)",
+    "U"
+   ],
+   [
+    "Cult prayer-book",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Cult-forged blade (crude, sharp; +1 vs flesh, breaks on a natural 1)",
+    "U"
+   ],
+   [
+    "Jury-rigged autogun (fires full chains; jams on a 1-2)",
+    "U"
+   ],
+   [
+    "Pipe-bomb (frag, short fuse; a natural 1 goes off in hand)",
+    "U"
+   ],
+   [
+    "Cult gas bottle x2 (gas of their god)",
+    "U"
+   ],
+   [
+    "Stolen officer's laspistol",
+    "U"
+   ],
+   [
+    "Desecrated chainsword (spiked, roars; -1 to parry with it)",
+    "R"
+   ],
+   [
+    "Krak grenade (stolen)",
+    "R"
+   ],
+   [
+    "Plasma pistol, Ryza pattern (stolen, slow-filled cell)",
+    "R"
+   ],
+   [
+    "Chaos grimoire (forbidden book)",
+    "R"
+   ],
+   [
+    "Chaos ward-mark (takes one hit, the god's way)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "sniper": [
+    [
+     "Long-las, Mezoa (stolen) + laspistol",
+     "U"
+    ],
+    [
+     "Scoped autogun + stub revolver",
+     "C"
+    ],
+    [
+     "Vraks-pattern sniper autorifle",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Bag of 4 frags + autopistol",
+     "C"
+    ],
+    [
+     "4 pipe-bombs + stub revolver",
+     "C"
+    ],
+    [
+     "Grenade launcher (stolen) + 6 frag rounds",
+     "R"
+    ]
+   ],
+   "assassin": [
+    [
+     "Silenced stub pistol + mono-knife",
+     "U"
+    ],
+    [
+     "Needle-blade (toxin) + throwing knives",
+     "U"
+    ],
+    [
+     "Garrotte + chain knife",
+     "C"
+    ]
+   ],
+   "flamer": [
+    [
+     "Hand flamer + 1 canister",
+     "U"
+    ],
+    [
+     "Flamer, Ryza pattern (stolen) + 2 canisters",
+     "R"
+    ],
+    [
+     "Promethium sprayer (homemade; short reach, leaks on a 1)",
+     "C"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Demo satchel + detonator",
+     "U"
+    ],
+    [
+     "3 krak grenades (stolen)",
+     "R"
+    ],
+    [
+     "Mining charges x2 + stub pistol",
+     "C"
+    ]
+   ],
+   "medic": [
+    [
+     "Med-kit + 3 stimms + autopistol",
+     "C"
+    ],
+    [
+     "Cult 'blessings' (stimms and drugs) + knife",
+     "C"
+    ]
+   ],
+   "leader": [
+    [
+     "Chainsword + laspistol (cult preacher)",
+     "U"
+    ],
+    [
+     "Desecrated chainsword + autopistol",
+     "U"
+    ],
+    [
+     "Bolt pistol (stolen) + power knife",
+     "R"
+    ]
+   ],
+   "psyker": [
+    [
+     "Witch: rogue psyker, crude staff + knife (warp power; Perils on a natural 1)",
+     "C"
+    ],
+    [
+     "Witch with a witch-knife and a stub pistol (scrap focus; +1 Perils trigger)",
+     "C"
+    ],
+    [
+     "Witch with a Chaos psyker staff + knife (fire, lightning, force; Perils 1-3 a beat)",
+     "U"
+    ]
+   ],
+   "breacher": [
+    [
+     "Boarding shield + sawn-off shotgun",
+     "U"
+    ],
+    [
+     "Combat shotgun, semi-auto + shock baton",
+     "U"
+    ],
+    [
+     "Breaching charge + pump shotgun",
+     "C"
+    ]
+   ],
+   "vox": [
+    [
+     "Vox-caster + autopistol (calls in the rest)",
+     "U"
+    ],
+    [
+     "Auspex + lascarbine (sees through walls)",
+     "U"
+    ]
+   ],
+   "jumper": [
+    [
+     "Scrap jump pack (homemade; sputters on a 1) + chain axe",
+     "C"
+    ],
+    [
+     "Stolen grav-chute rigged to hop + autopistol + machete",
+     "U"
+    ]
+   ],
+   "duelist": [
+    [
+     "Stub revolver + machete",
+     "C"
+    ],
+    [
+     "Autopistol + chainsword",
+     "U"
+    ]
+   ],
+   "commander": [
+    [
+     "Laspistol + chain knife (cult planner)",
+     "C"
+    ]
+   ],
+   "spotter": [
+    [
+     "Magnoculars + autogun",
+     "C"
+    ]
+   ],
+   "tracker": [
+    [
+     "Hound leash + shotgun",
+     "C"
+    ],
+    [
+     "Scope-autogun + knife",
+     "C"
+    ]
+   ],
+   "zealot": [
+    [
+     "Chainsword + stub pistol, screaming",
+     "C"
+    ],
+    [
+     "Flamer-torch + icon",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Heavy belt stubber + 2 belts",
+     "U"
+    ],
+    [
+     "Braced autogun with drum",
+     "C"
+    ],
+    [
+     "Heavy bolter, Guard pattern (stolen, 1 belt)",
+     "R"
+    ]
+   ],
+   "berserker": [
+    [
+     "Great chain axe, Butcher pattern + 2 doses of Frenzon (roaring)",
+     "R"
+    ],
+    [
+     "Chain axe + 4 doses of Frenzon (frothing, chanting)",
+     "U"
+    ],
+    [
+     "Cleaver and spiked club + 3 doses of slaught",
+     "C"
+    ],
+    [
+     "Chainsword + 4 doses of Frenzon",
+     "U"
+    ],
+    [
+     "Eviscerator + 5 doses of Frenzon",
+     "R"
+    ]
+   ],
+   "brute": [
+    [
+     "Mutant brute: huge rusted cleaver, slab of scrap armour",
+     "C"
+    ],
+    [
+     "Mutant brute: chained engine-block flail",
+     "U"
+    ],
+    [
+     "Mutant brute: two-handed eviscerator",
+     "R"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Cult icon: a chalk gate on a pole of bones + autopistol",
+     "C"
+    ],
+    [
+     "Daemon-touched icon that whispers + chain knife",
+     "R"
+    ],
+    [
+     "God-banner of stitched skin + stub revolver",
+     "U"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Handler with 4 mutant hounds + goad and autopistol",
+     "C"
+    ],
+    [
+     "Handler with 4 warp-hounds (daemon-touched) + whip",
+     "R"
+    ]
+   ],
+   "herder": [
+    [
+     "Herder with a goad-staff + stub revolver, driving their god's herd (roles.md, Herder)",
+     "C"
+    ],
+    [
+     "Herder with a bell or horn on a pole + autopistol, driving their god's herd (roles.md, Herder)",
+     "U"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Heretek: scrap-built auto-turret, cutting torch, autopistol",
+     "U"
+    ],
+    [
+     "Heretek: daemon-bound vox-jammer + servo-arm",
+     "R"
+    ]
+   ],
+   "bomb zealot": [
+    [
+     "Bomb zealot: vest of mining charges, a dead-man's grip",
+     "C"
+    ],
+    [
+     "Bomb zealot: promethium tanks strapped on, a flare",
+     "U"
+    ],
+    [
+     "Bomb zealot: a stolen melta bomb on a chest rig",
+     "R"
+    ]
+   ],
+   "chem-doctor": [
+    [
+     "Plague-doctor: rot-stimms, 3 doses of slaught, a jar of the god's 'medicine', autopistol",
+     "U"
+    ],
+    [
+     "Chem-witch: injector stiletto (paralytic), drug satchel, heretic charms",
+     "R"
+    ],
+    [
+     "Chem-doctor: syringe spike loaded with 3 doses of the god's 'medicine', drug satchel, stub pistol",
+     "U"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "Bodyguard: boarding shield and shock maul",
+     "C"
+    ],
+    [
+     "Bodyguard: heavy carapace, combat shotgun and a shield",
+     "U"
+    ],
+    [
+     "Bodyguard: storm shield and power maul",
+     "R"
+    ]
+   ],
+   "ogryn": [
+    [
+     "Ogryn: slab shield and a spiked club",
+     "C"
+    ],
+    [
+     "Ogryn: ripper gun, chains wrapped round its fists",
+     "U"
+    ],
+    [
+     "Ogryn: a cult-forged maul and a chain of skulls",
+     "U"
+    ],
+    [
+     "Ogryn CRUSHER: full heavy carapace, two-handed power maul (roles.md, Ogryn variants)",
+     "R"
+    ],
+    [
+     "Ogryn BULWARK: a huge slab shield and a mace (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn REAPER: a heavy drum-fed ripper gun (roles.md, Ogryn variants)",
+     "U"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Scrap shield + autopistol + cleaver",
+     "C"
+    ],
+    [
+     "Scrap shield + stub revolver + spiked club",
+     "U"
+    ]
+   ],
+   "mauler": [
+    [
+     "Two-handed scrap great-axe, carapace plates over flak",
+     "C"
+    ],
+    [
+     "Chain axe (two-handed), carapace plates",
+     "U"
+    ]
+   ],
+   "mutant charger": [
+    [
+     "Mutant claws and extra limbs (no gun)",
+     "C"
+    ],
+    [
+     "Chain-hook and mutant claws (no gun)",
+     "U"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Light mortar, looted, 6 frag rounds (two-man team)",
+     "R"
+    ]
+   ],
+   "veteran": [
+    [
+     "Veteran zealot: an old autogun kept spotless, with a sling and a bayonet",
+     "C"
+    ],
+    [
+     "Veteran zealot: a lasgun with a scope he fitted himself",
+     "U"
+    ],
+    [
+     "Veteran zealot: a hellgun off a dead Guardsman, kept clean",
+     "R"
+    ]
+   ],
+   "heavy team": [
+    [
+     "Heavy belt stubber, looted, on a scrap tripod (two-man team)",
+     "C"
+    ],
+    [
+     "Twin stubbers bolted to a hand cart (two-man team)",
+     "U"
+    ],
+    [
+     "Autocannon dragged on a cart (two-man team)",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Stub automatic",
+    "C"
+   ],
+   [
+    "Stub revolver",
+    "C"
+   ],
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Sawn-off shotgun",
+    "U"
+   ],
+   [
+    "Hand flamer",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Block' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Nettle' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Leech' burst pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Bramble' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Squall' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Hermit' frame pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Bronco' pattern",
+    "U"
+   ],
+   [
+    "Autopistol, 'Solid Quickstep' burst pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
+   ]
+  ]
+ },
+ "raider": {
+  "weapon": [
+   [
+    "Pipe rifle (scrap)",
+    "C"
+   ],
+   [
+    "Rattler (scrap SMG)",
+    "C"
+   ],
+   [
+    "Junk shotgun (scrap double-pipe)",
+    "C"
+   ],
+   [
+    "Nailer (scrap scattergun)",
+    "C"
+   ],
+   [
+    "Torch-thrower (scrap flamer)",
+    "C"
+   ],
+   [
+    "Rivet gun (scrap)",
+    "U"
+   ],
+   [
+    "Battery las (scrap)",
+    "U"
+   ],
+   [
+    "Sump harpoon (scrap)",
+    "U"
+   ],
+   [
+    "Bolt-pipe (scrap, one bolt round)",
+    "R"
+   ],
+   [
+    "Autogun, Agripinaa",
+    "C"
+   ],
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Stub automatic",
+    "C"
+   ],
+   [
+    "Combat shotgun, pump",
+    "C"
+   ],
+   [
+    "Ganger's chain-fed autopistol",
+    "U"
+   ],
+   [
+    "Hive-gang 'scattergun'",
+    "U"
+   ],
+   [
+    "Auto-revolver, 'Hammerfall' pattern, stub barrel",
+    "U"
+   ],
+   [
+    "Braced autogun (heavy barrel)",
+    "U"
+   ],
+   [
+    "Hand cannon, 'Magnum Six' pattern",
+    "U"
+   ],
+   [
+    "Ripper gun / drum-fed shotgun",
+    "R"
+   ],
+   [
+    "Heavy belt stubber",
+    "R"
+   ],
+   [
+    "Over-under pump shotgun, 'Breach Twinstack' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Folding breaching shotgun, 'Breach Jackknife' pattern",
+    "U"
+   ],
+   [
+    "Lever-action shotgun, 'Breach Outrider' pattern",
+    "U"
+   ],
+   [
+    "Mining melta-cutter",
+    "U"
+   ],
+   [
+    "Improvised melta, 'pot-cooker' (scrap)",
+    "U"
+   ],
+   [
+    "Crossbow, 'Hunter Windlass' pattern",
+    "U"
+   ],
+   [
+    "Heavy belt stubber, 'Siege Junker' pattern (scrap)",
+    "U"
+   ],
+   [
+    "Heavy pipe rifle (scrap)",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Gutter SMG (scrap)",
+    "C"
+   ],
+   [
+    "Grease gun (scrap SMG)",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Twelve' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Bottle-opener' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Bullpup autogun, 'Thunder' pattern (scrap)",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Mainstay' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion Mk II' compact pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Barb' bladed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Firstborn' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Garrison' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Gavel' over-under pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Valhalla' heavy-barrel pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Overture' short pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Leftarm' folding pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Apprentice' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Tiptoe' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Foreman' rifle-frame pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Lunchbox' folding pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Hipshot' light pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Crowbar' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Stutter' burst pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Ruckus' pattern",
+    "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
+   ]
+  ],
+  "melee": [
+   [
+    "Hive shank (scrap knife)",
+    "C"
+   ],
+   [
+    "Combat knife",
+    "C"
+   ],
+   [
+    "Combat axe, Rashad pattern",
+    "C"
+   ],
+   [
+    "Scrap throwing knives (set of 4)",
+    "C"
+   ],
+   [
+    "Pipe pick (scrap war pick)",
+    "C"
+   ],
+   [
+    "Railroad spike knife",
+    "C"
+   ],
+   [
+    "Chain-flail (scrap)",
+    "C"
+   ],
+   [
+    "Scrap axe",
+    "C"
+   ],
+   [
+    "Heavy scrap axe",
+    "C"
+   ],
+   [
+    "Rivet knuckles",
+    "C"
+   ],
+   [
+    "Saw-cleaver",
+    "C"
+   ],
+   [
+    "Chain knife",
+    "U"
+   ],
+   [
+    "Shock baton (Arbites, stolen)",
+    "U"
+   ],
+   [
+    "Mono-knife",
+    "U"
+   ],
+   [
+    "Chain axe",
+    "R"
+   ],
+   [
+    "Scrap chainsword",
+    "C"
+   ],
+   [
+    "Scrap saw-axe",
+    "C"
+   ],
+   [
+    "Chain short-sword",
+    "U"
+   ],
+   [
+    "Steel mace, Munitorum pattern",
+    "U"
+   ],
+   [
+    "Sledgehammer",
+    "C"
+   ],
+   [
+    "Pry-bar, 'Forge Jemmy' pattern",
+    "C"
+   ],
+   [
+    "Cosh, 'Quiet Night' pattern",
+    "C"
+   ],
+   [
+    "War hammer, 'Forge Anvil' pattern",
+    "U"
+   ],
+   [
+    "Scrap thunder hammer",
+    "U"
+   ],
+   [
+    "Flanged mace (scrap)",
+    "C"
+   ],
+   [
+    "Spiked club (scrap)",
+    "C"
+   ],
+   [
+    "Ball mace (scrap)",
+    "C"
+   ],
+   [
+    "Studded jian (scrap iron bar-club)",
+    "C"
+   ],
+   [
+    "Kukri, 'Forge Bend' pattern",
+    "C"
+   ],
+   [
+    "Karambit, 'Forge Talon' pattern",
+    "U"
+   ],
+   [
+    "Dirk, 'Forge Thistle' pattern",
+    "C"
+   ],
+   [
+    "Scimitar, 'Forge Crescent' pattern",
+    "C"
+   ],
+   [
+    "Knuckle knife, 'Forge Trench' pattern",
+    "U"
+   ],
+   [
+    "Tiger claws, 'Forge Tigris' pattern",
+    "U"
+   ],
+   [
+    "Raider axe",
+    "C"
+   ],
+   [
+    "Butcher's cleaver (scrap)",
+    "C"
+   ],
+   [
+    "Scrumball bat",
+    "C"
+   ],
+   [
+    "Battle axe, 'Forge Beard' pattern",
+    "C"
+   ],
+   [
+    "Trident, 'Forge Tine' pattern",
+    "U"
+   ],
+   [
+    "Two-handed chainsword, 'Requiem' pattern",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Leathers, no armour",
+    "C",
+    0
+   ],
+   [
+    "Flak vest",
+    "C",
+    1
+   ],
+   [
+    "Flak armour set",
+    "U",
+    1
+   ],
+   [
+    "Mesh armour (light, quiet)",
+    "U",
+    2
+   ],
+   [
+    "Reinforced flak set",
+    "U",
+    2
+   ],
+   [
+    "Carapace inplate (scavenged plates on flak)",
+    "R",
+    3
+   ],
+   [
+    "Arbites carapace (stolen)",
+    "R",
+    4
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade",
+    "C"
+   ],
+   [
+    "Fire bottle (scrap)",
+    "C"
+   ],
+   [
+    "Lho-sticks (carton)",
+    "C"
+   ],
+   [
+    "Lock-picks, hive pattern",
+    "U"
+   ],
+   [
+    "Combat drug 'slaught' (dose)",
+    "U"
+   ],
+   [
+    "Combat drug 'Quicksilver' (dose)",
+    "U"
+   ],
+   [
+    "Stimm (dose)",
+    "U"
+   ],
+   [
+    "Forged Munitorum ID chits",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Bolted-together drum autogun (heavy; +1 suppression, -1 from the hip)",
+    "U"
+   ],
+   [
+    "Spiked knuckle-duster blade",
+    "U"
+   ],
+   [
+    "Speedloader and spare Hammerfall cylinder",
+    "U"
+   ],
+   [
+    "Demo satchel (stolen)",
+    "U"
+   ],
+   [
+    "Silenced stub pistol",
+    "R"
+   ],
+   [
+    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "R"
+   ],
+   [
+    "Bolt pistol, rebored (unstable)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "sniper": [
+    [
+     "Scoped autogun + autopistol",
+     "C"
+    ],
+    [
+     "Long-las, Mezoa + heavy laspistol",
+     "U"
+    ],
+    [
+     "Vraks-pattern sniper autorifle",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Bandolier of 4 frags + 2 smoke + autopistol",
+     "C"
+    ],
+    [
+     "Grenade launcher + 6 rounds",
+     "U"
+    ]
+   ],
+   "assassin": [
+    [
+     "Silenced stub pistol + mono-knife",
+     "U"
+    ],
+    [
+     "Throwing knives + chain knife",
+     "C"
+    ],
+    [
+     "Needle-blade (toxin)",
+     "R"
+    ]
+   ],
+   "flamer": [
+    [
+     "Hand flamer + 1 canister",
+     "U"
+    ],
+    [
+     "Flamer + 2 canisters",
+     "R"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Demo satchel + detonator",
+     "U"
+    ],
+    [
+     "Breaching charges x2",
+     "U"
+    ],
+    [
+     "Melta bomb (stolen)",
+     "R"
+    ]
+   ],
+   "medic": [
+    [
+     "Med-kit + 3 stimms + autopistol",
+     "C"
+    ],
+    [
+     "Combat drugs (slaught, Quicksilver) + stimm",
+     "U"
+    ]
+   ],
+   "leader": [
+    [
+     "Gang boss: chain axe + hand cannon",
+     "U"
+    ],
+    [
+     "Hammerfall long barrel + chainsword",
+     "U"
+    ],
+    [
+     "Bolt pistol, rebored + power knife",
+     "R"
+    ]
+   ],
+   "breacher": [
+    [
+     "Boarding shield + sawn-off shotgun",
+     "U"
+    ],
+    [
+     "Combat shotgun, semi-auto + shock baton",
+     "U"
+    ]
+   ],
+   "psyker": [
+    [
+     "Rogue psyker: crude staff + knife (unsanctioned; basic warp powers, Perils 1-3 a beat)",
+     "C"
+    ],
+    [
+     "Rogue psyker: scrap force sword + autopistol (psyker focus; +1 Perils trigger)",
+     "U"
+    ],
+    [
+     "Rogue psyker with a stolen force staff (stronger powers, Perils 1-3 a beat)",
+     "R"
+    ]
+   ],
+   "vox": [
+    [
+     "Vox-caster + autopistol (calls in the rest)",
+     "U"
+    ],
+    [
+     "Auspex + lascarbine (sees through walls)",
+     "U"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Plasma pistol, Ryza pattern (slow-filled cell) + autopistol",
+     "R"
+    ],
+    [
+     "Plasma gun, Mars pattern (stolen, rushed cell)",
+     "R"
+    ],
+    [
+     "Hot-shot hellgun",
+     "U"
+    ]
+   ],
+   "jumper": [
+    [
+     "Scrap jump pack + boarding axe + stub pistol",
+     "C"
+    ],
+    [
+     "Stolen Guard jump pack + chainsword",
+     "U"
+    ]
+   ],
+   "duelist": [
+    [
+     "Two-handed boarding axe + stub pistol",
+     "C"
+    ],
+    [
+     "Great cleaver + laspistol",
+     "U"
+    ],
+    [
+     "Chain glaive (two-handed) + autopistol",
+     "R"
+    ]
+   ],
+   "commander": [
+    [
+     "Bolt pistol (stolen) + chainsword, the boss",
+     "U"
+    ]
+   ],
+   "spotter": [
+    [
+     "Auspex + lasgun",
+     "U"
+    ]
+   ],
+   "tracker": [
+    [
+     "Long-las + hunting knife",
+     "U"
+    ],
+    [
+     "Trophy-hung autogun + machete",
+     "C"
+    ]
+   ],
+   "zealot": [
+    [
+     "Two-handed axe, prayer-scrawled",
+     "C"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Scav-rigged gunship keys + stub pistol",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Heavy belt stubber + 2 belts",
+     "U"
+    ],
+    [
+     "Ripper gun / drum-fed shotgun",
+     "U"
+    ],
+    [
+     "Bolted-together drum autogun",
+     "C"
+    ]
+   ],
+   "heavy team": [
+    [
+     "Heavy belt stubber on a tripod (two-man team)",
+     "C"
+    ],
+    [
+     "Autocannon, salvaged (two-man team)",
+     "R"
+    ],
+    [
+     "Mortar with 6 rounds (two-man team)",
+     "U"
+    ]
+   ],
+   "berserker": [
+    [
+     "Chain axe + 3 doses of slaught",
+     "U"
+    ],
+    [
+     "Two hive shanks + 4 doses of Frenzon",
+     "C"
+    ],
+    [
+     "Spiked knuckle-duster blades + 3 doses of Frenzon",
+     "C"
+    ],
+    [
+     "Chainsword + 5 doses of slaught",
+     "R"
+    ]
+   ],
+   "brute": [
+    [
+     "Brute: sledgehammer and a door for a shield",
+     "C"
+    ],
+    [
+     "Brute: chain axe in each hand",
+     "U"
+    ],
+    [
+     "Brute: stolen Ogryn ripper gun and a club",
+     "R"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Gang banner of trophies + autopistol",
+     "C"
+    ],
+    [
+     "War-horn and skull standard + chain knife",
+     "U"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Handler with 4 fighting dogs + stub revolver",
+     "C"
+    ],
+    [
+     "Handler with 4 chained mutant beasts + shock prod",
+     "U"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Tech-scav: deployable stubber turret + lock-breaker",
+     "U"
+    ],
+    [
+     "Tech-scav: vox jammer + multi-key + autopistol",
+     "C"
+    ]
+   ],
+   "infiltrator": [
+    [
+     "Infiltrator: silenced stub pistol, mono-knife, dark rags",
+     "U"
+    ],
+    [
+     "Infiltrator: crossbow-quiet needle pistol, garrotte",
+     "R"
+    ]
+   ],
+   "bomb zealot": [
+    [
+     "Bomb-runner: a captured hiver, charges chained to their chest",
+     "C"
+    ],
+    [
+     "Bomb-runner: a gang coward in a vest of pipe-bombs",
+     "C"
+    ],
+    [
+     "Bomb-runner: a prisoner wired with a stolen krak charge",
+     "U"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Gunslinger: two Hammerfall stub revolvers",
+     "U"
+    ],
+    [
+     "Gunslinger: two autopistols",
+     "C"
+    ],
+    [
+     "Gunslinger: Headhunter autogun",
+     "U"
+    ],
+    [
+     "Gunslinger: Solid Warden autogun",
+     "C"
+    ]
+   ],
+   "chem-doctor": [
+    [
+     "Chem-doc: 4 stimms, 3 combat drugs, injector stiletto, autopistol",
+     "C"
+    ],
+    [
+     "Chem-doc: concentrated stimms, Frenzon, a forbidden tonic, laspistol",
+     "U"
+    ],
+    [
+     "Chem-doc: syringe spike (3 doses of slaught), stimms, autopistol",
+     "U"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "Bodyguard: boarding shield and shock maul",
+     "C"
+    ],
+    [
+     "Bodyguard: heavy carapace, combat shotgun and a shield",
+     "U"
+    ],
+    [
+     "Bodyguard: storm shield and power maul",
+     "R"
+    ]
+   ],
+   "ogryn": [
+    [
+     "Ogryn: slab shield and power maul (stolen)",
+     "U"
+    ],
+    [
+     "Ogryn: ripper gun and a girder",
+     "C"
+    ],
+    [
+     "Ogryn: grenadier gauntlet",
+     "R"
+    ],
+    [
+     "Ogryn CRUSHER: scrap-welded heavy plate, two-handed power maul (stolen) (roles.md, Ogryn variants)",
+     "R"
+    ],
+    [
+     "Ogryn BULWARK: a slab of hull-plate shield and a girder-mace (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn REAPER: a heavy drum-fed ripper gun (roles.md, Ogryn variants)",
+     "U"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Scrap shield + stub pistol + cleaver",
+     "C"
+    ],
+    [
+     "Scrap shield + sawn-off",
+     "U"
+    ]
+   ],
+   "mauler": [
+    [
+     "Scrap great-axe, scrap plate",
+     "C"
+    ],
+    [
+     "Chain axe (two-handed), scrap plate",
+     "U"
+    ]
+   ],
+   "mutant charger": [
+    [
+     "Mutant claws (no gun)",
+     "C"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Scrap mortar, 6 frag rounds (two-man team)",
+     "U"
+    ]
+   ],
+   "veteran": [
+    [
+     "Old raider: hunting rifle with an old scope",
+     "C"
+    ],
+    [
+     "Old raider: autogun with a drum mag",
+     "U"
+    ],
+    [
+     "Old raider: long-las with a scope",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Stub automatic",
+    "C"
+   ],
+   [
+    "Ganger's chain-fed autopistol",
+    "U"
+   ],
+   [
+    "Auto-revolver, 'Hammerfall' pattern, stub barrel",
+    "U"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Hand flamer",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Block' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Squall' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Hermit' frame pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Bronco' pattern",
+    "U"
+   ],
+   [
+    "Autopistol, 'Solid Quickstep' burst pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
+   ]
+  ]
+ },
+ "pirate": {
+  "weapon": [
+   [
+    "Pipe rifle (scrap)",
+    "C"
+   ],
+   [
+    "Rattler (scrap SMG)",
+    "C"
+   ],
+   [
+    "Junk shotgun (scrap double-pipe)",
+    "C"
+   ],
+   [
+    "Nailer (scrap scattergun)",
+    "C"
+   ],
+   [
+    "Torch-thrower (scrap flamer)",
+    "C"
+   ],
+   [
+    "Rivet gun (scrap)",
+    "U"
+   ],
+   [
+    "Battery las (scrap)",
+    "U"
+   ],
+   [
+    "Sump harpoon (scrap)",
+    "U"
+   ],
+   [
+    "Bolt-pipe (scrap, one bolt round)",
+    "R"
+   ],
+   [
+    "Combat shotgun, pump",
+    "C"
+   ],
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Stub revolver",
+    "C"
+   ],
+   [
+    "Lascarbine, Accatran Mk IV",
+    "C"
+   ],
+   [
+    "Combat shotgun, semi-auto",
+    "U"
+   ],
+   [
+    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "U"
+   ],
+   [
+    "Heavy laspistol",
+    "U"
+   ],
+   [
+    "Las-scattergun 'shotlas'",
+    "U"
+   ],
+   [
+    "Ripper gun / drum-fed shotgun",
+    "U"
+   ],
+   [
+    "Boltgun, Godwyn pattern (stolen)",
+    "R"
+   ],
+   [
+    "Plasma pistol, Ryza pattern (stolen)",
+    "R"
+   ],
+   [
+    "Revolving shotgun, 'Breach Turnstile' pattern",
+    "R"
+   ],
+   [
+    "Las shotgun, 'Kasr Hailstorm' bullpup pattern",
+    "U"
+   ],
+   [
+    "Over-under pump shotgun, 'Breach Twinstack' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Switchback' dual-mode pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Longshot' long-barrel pattern",
+    "R"
+   ],
+   [
+    "Bullpup pump shotgun, 'Breach Carousel' rotary-tube pattern",
+    "R"
+   ],
+   [
+    "Folding breaching shotgun, 'Breach Jackknife' pattern",
+    "U"
+   ],
+   [
+    "Heavy line shotgun, 'Breach Ironhound' pattern",
+    "R"
+   ],
+   [
+    "Boarding shotgun, 'Breach Breakwater' bayonet pattern",
+    "U"
+   ],
+   [
+    "Lever-action shotgun, 'Breach Outrider' pattern",
+    "U"
+   ],
+   [
+    "Officer's bolt carbine, 'Throne Patrician' pattern",
+    "R"
+   ],
+   [
+    "Heavy belt stubber, 'Siege Rattler' light pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Bulldog' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Mainstay' pattern",
+    "C"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion Mk II' compact pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Boarding SMG, Navy 'Gyre' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Barb' bladed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Firstborn' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Garrison' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Gavel' over-under pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Valhalla' heavy-barrel pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Overture' short pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Leftarm' folding pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Apprentice' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Tiptoe' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Foreman' rifle-frame pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Lunchbox' folding pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Hipshot' light pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Crowbar' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Stutter' burst pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Ruckus' pattern",
+    "U"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Rattlecan' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autogun, 'Ditty' burst pattern (scrap)",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
+   ]
+  ],
+  "melee": [
+   [
+    "Navy cutlass",
+    "C"
+   ],
+   [
+    "Combat knife",
+    "C"
+   ],
+   [
+    "Boarding axe",
+    "C"
+   ],
+   [
+    "Officer's sabre",
+    "U"
+   ],
+   [
+    "Chainsword",
+    "U"
+   ],
+   [
+    "Shock maul",
+    "U"
+   ],
+   [
+    "Power knife",
+    "R"
+   ],
+   [
+    "Power sword (taken from a captain)",
+    "R"
+   ],
+   [
+    "Chain glove",
+    "U"
+   ],
+   [
+    "Chain short-sword",
+    "U"
+   ],
+   [
+    "Steel mace, Munitorum pattern",
+    "C"
+   ],
+   [
+    "Pry-bar, 'Forge Jemmy' pattern",
+    "C"
+   ],
+   [
+    "Enforcer's truncheon",
+    "U"
+   ],
+   [
+    "Cosh, 'Quiet Night' pattern",
+    "C"
+   ],
+   [
+    "War hammer, 'Forge Anvil' pattern",
+    "U"
+   ],
+   [
+    "Crusher, two-handed mace",
+    "U"
+   ],
+   [
+    "Flanged mace (scrap)",
+    "C"
+   ],
+   [
+    "Ball mace (scrap)",
+    "C"
+   ],
+   [
+    "Morning star, Militarum pattern",
+    "U"
+   ],
+   [
+    "Studded jian (scrap iron bar-club)",
+    "C"
+   ],
+   [
+    "Boarding cutlass, 'Forge Corsair' pattern",
+    "U"
+   ],
+   [
+    "Dirk, 'Forge Thistle' pattern",
+    "C"
+   ],
+   [
+    "Karambit, 'Forge Talon' pattern",
+    "U"
+   ],
+   [
+    "Knuckle knife, 'Forge Trench' pattern",
+    "U"
+   ],
+   [
+    "Falchion, 'Forge Reaver' pattern",
+    "U"
+   ],
+   [
+    "Battle axe, 'Forge Beard' pattern",
+    "C"
+   ],
+   [
+    "Trident, 'Forge Tine' pattern",
+    "U"
+   ],
+   [
+    "Kama pair, 'Forge Reap' pattern",
+    "U"
+   ],
+   [
+    "Tanto, 'Forge Needle' pattern",
+    "U"
+   ],
+   [
+    "Double-bladed chainsword, 'Forge Twinbite' pattern",
+    "R"
+   ],
+   [
+    "Two-handed chainsword, 'Requiem' pattern",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Deck coat, no armour",
+    "C",
+    0
+   ],
+   [
+    "Flak armour set",
+    "C",
+    1
+   ],
+   [
+    "Void-suit, Navy (patched)",
+    "U",
+    1
+   ],
+   [
+    "Boarding shield",
+    "U",
+    0
+   ],
+   [
+    "Reinforced flak set",
+    "U",
+    2
+   ],
+   [
+    "Carapace armour set",
+    "R",
+    4
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade",
+    "C"
+   ],
+   [
+    "Amasec (bottle)",
+    "C"
+   ],
+   [
+    "Grav-chute",
+    "U"
+   ],
+   [
+    "Spoof-tag (fakes a transponder)",
+    "U"
+   ],
+   [
+    "Off-world spice",
+    "U"
+   ],
+   [
+    "Gemstones (pouch)",
+    "R"
+   ],
+   [
+    "Breaching charge",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Twin-barrel boarding pistol (2 shotgun shells, one beat to reload)",
+    "U"
+   ],
+   [
+    "Weighted grapple-cutlass",
+    "U"
+   ],
+   [
+    "Captain's flintlock-pattern las pistol (ornate; +1 on single shots)",
+    "U"
+   ],
+   [
+    "Melta bomb (stolen)",
+    "R"
+   ],
+   [
+    "Refractor field (salvaged, flickers)",
+    "R"
+   ],
+   [
+    "Plasteel throwing knives, 'Callidus' pattern (set of 6)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "sniper": [
+    [
+     "Long-las, Mezoa + laspistol",
+     "U"
+    ],
+    [
+     "Scoped lascarbine + stub revolver",
+     "C"
+    ],
+    [
+     "Long-las, Helbore",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Bag of 4 frags + 2 smoke + autopistol",
+     "C"
+    ],
+    [
+     "Grenade launcher + 6 rounds",
+     "U"
+    ]
+   ],
+   "assassin": [
+    [
+     "Silenced stub pistol + mono-knife",
+     "U"
+    ],
+    [
+     "Plasteel throwing knives, 'Callidus' (set of 6) + cutlass",
+     "R"
+    ],
+    [
+     "Garrotte + combat knife",
+     "C"
+    ]
+   ],
+   "flamer": [
+    [
+     "Hand flamer + 1 canister",
+     "U"
+    ],
+    [
+     "Flamer + 2 canisters",
+     "U"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Breaching charges x2 + pump shotgun",
+     "U"
+    ],
+    [
+     "Demo satchel + detonator",
+     "U"
+    ],
+    [
+     "Melta bomb",
+     "R"
+    ]
+   ],
+   "medic": [
+    [
+     "Ship's surgeon: med-kit, 3 stimms, autopistol",
+     "C"
+    ],
+    [
+     "Med-kit + antitoxin + laspistol",
+     "U"
+    ]
+   ],
+   "leader": [
+    [
+     "Pirate captain: power sword + heavy laspistol",
+     "R"
+    ],
+    [
+     "Bosun: chainsword + Hammerfall long barrel",
+     "U"
+    ],
+    [
+     "Officer's sabre + boarding pistol",
+     "C"
+    ]
+   ],
+   "breacher": [
+    [
+     "Boarding shield + combat shotgun, semi-auto",
+     "U"
+    ],
+    [
+     "Boarding shield + shock maul",
+     "U"
+    ],
+    [
+     "Void-suited boarder: boarding axe + shotgun",
+     "C"
+    ]
+   ],
+   "vox": [
+    [
+     "Vox-caster + spoof-tag + autopistol",
+     "U"
+    ],
+    [
+     "Auspex + lascarbine",
+     "U"
+    ]
+   ],
+   "psyker": [
+    [
+     "Rogue psyker: crude staff + knife (unsanctioned; basic warp powers, Perils 1-3 a beat)",
+     "C"
+    ],
+    [
+     "Rogue psyker: scrap force sword + autopistol (psyker focus; +1 Perils trigger)",
+     "U"
+    ],
+    [
+     "Rogue psyker with a stolen force staff (stronger powers, Perils 1-3 a beat)",
+     "R"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Plasma pistol, Ryza pattern (slow-filled cell) + autopistol",
+     "R"
+    ],
+    [
+     "Plasma gun, Mars pattern (stolen, rushed cell)",
+     "R"
+    ],
+    [
+     "Hot-shot hellgun",
+     "U"
+    ]
+   ],
+   "jumper": [
+    [
+     "Boarders' lift pack + cutlass + autopistol",
+     "U"
+    ],
+    [
+     "Boarders' lift pack + combat shotgun",
+     "U"
+    ]
+   ],
+   "duelist": [
+    [
+     "Naval cutlass + autopistol",
+     "C"
+    ],
+    [
+     "Naval sabre + flintlock-pattern las pistol",
+     "U"
+    ]
+   ],
+   "commander": [
+    [
+     "Ornate las pistol + sabre, the captain's eye",
+     "U"
+    ]
+   ],
+   "spotter": [
+    [
+     "Auspex + laspistol",
+     "U"
+    ]
+   ],
+   "tracker": [
+    [
+     "Void-hunter's scoped autogun",
+     "U"
+    ]
+   ],
+   "zealot": [
+    [
+     "Boarding axe + autopistol, chanting",
+     "C"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Assault boat pilot: flight suit + autopistol",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Heavy belt stubber + 2 belts",
+     "U"
+    ],
+    [
+     "Ripper gun / drum-fed shotgun",
+     "U"
+    ],
+    [
+     "Multi-laser, man-portable",
+     "R"
+    ]
+   ],
+   "heavy team": [
+    [
+     "Heavy belt stubber on a tripod (two-man team)",
+     "C"
+    ],
+    [
+     "Heavy bolter, stolen (two-man team)",
+     "R"
+    ],
+    [
+     "Multi-laser on a deck mount (two-man team)",
+     "U"
+    ],
+    [
+     "Heavy belt stubber, 'Siege Whirlwind' rotary pattern (two-man team)",
+     "R"
+    ],
+    [
+     "Heavy belt stubber, 'Siege Pintle' mounted pattern, on a tripod (two-man team)",
+     "R"
+    ]
+   ],
+   "berserker": [
+    [
+     "Boarding axe + 3 doses of slaught",
+     "C"
+    ],
+    [
+     "Chain axe + 4 doses of Frenzon",
+     "U"
+    ],
+    [
+     "Two cutlasses + 3 doses of Frenzon",
+     "C"
+    ],
+    [
+     "Power axe + 4 doses of slaught",
+     "R"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Captain's black flag on a boarding pike + heavy laspistol",
+     "C"
+    ],
+    [
+     "Brass ship's icon + cutlass",
+     "U"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Handler with 2 void-rats the size of dogs + autopistol",
+     "C"
+    ],
+    [
+     "Handler with a cyber-mastiff (stolen Arbites) + shotgun",
+     "U"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Ship's mechanic: door-locker, auto-turret, laspistol",
+     "U"
+    ],
+    [
+     "Ship's mechanic: cutting torch, spoof-tags, shotgun",
+     "C"
+    ]
+   ],
+   "bomb zealot": [
+    [
+     "Bomb-runner: a captured deckhand with mining charges lashed on",
+     "C"
+    ],
+    [
+     "Bomb-runner: a crew coward in a promethium-tank harness",
+     "C"
+    ],
+    [
+     "Bomb-runner: a prisoner with a melta bomb strapped to their back",
+     "R"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Gunslinger: two heavy laspistols",
+     "U"
+    ],
+    [
+     "Gunslinger: two Hammerfall long revolvers",
+     "C"
+    ],
+    [
+     "Gunslinger: Kasr Sprinter long-las",
+     "U"
+    ],
+    [
+     "Gunslinger: semi-auto shotgun",
+     "C"
+    ]
+   ],
+   "chem-doctor": [
+    [
+     "Ship's chem-doc: stimms, slaught, Quicksilver, a heretic cure-all, shotgun",
+     "C"
+    ],
+    [
+     "Chem-doc: concentrated stimm, injector stiletto (toxin), ward-mark",
+     "U"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "Bodyguard: boarding shield and shock maul",
+     "C"
+    ],
+    [
+     "Bodyguard: heavy carapace, combat shotgun and a shield",
+     "U"
+    ],
+    [
+     "Bodyguard: storm shield and power maul",
+     "R"
+    ]
+   ],
+   "ogryn": [
+    [
+     "Ogryn: slab shield and boarding maul",
+     "C"
+    ],
+    [
+     "Ogryn: ripper gun",
+     "U"
+    ],
+    [
+     "Ogryn: grenadier gauntlet",
+     "R"
+    ],
+    [
+     "Ogryn CRUSHER: full heavy carapace, two-handed power maul (roles.md, Ogryn variants)",
+     "R"
+    ],
+    [
+     "Ogryn BULWARK: a boarding slab shield and a mace (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn REAPER: a heavy drum-fed ripper gun (roles.md, Ogryn variants)",
+     "U"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Boarding shield + shotgun",
+     "C"
+    ],
+    [
+     "Boarding shield + laspistol + chain knife",
+     "U"
+    ]
+   ],
+   "mauler": [
+    [
+     "Boarding axe (two-handed), carapace",
+     "C"
+    ],
+    [
+     "Chain axe (two-handed), carapace",
+     "U"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Light mortar, 6 frag rounds (two-man team)",
+     "R"
+    ]
+   ],
+   "veteran": [
+    [
+     "Old hand: combat shotgun, pump, with a sling",
+     "C"
+    ],
+    [
+     "Old hand: Navy laspistol and a cutlass, both kept like new",
+     "U"
+    ],
+    [
+     "Old hand: hellgun with a reflex sight",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Autopistol",
+    "C"
+   ],
+   [
+    "Stub revolver",
+    "C"
+   ],
+   [
+    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "U"
+   ],
+   [
+    "Heavy laspistol",
+    "U"
+   ],
+   [
+    "Plasma pistol, Ryza pattern (stolen)",
+    "R"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Hand flamer",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Block' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Squall' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Hermit' frame pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Bronco' pattern",
+    "U"
+   ],
+   [
+    "Autopistol, 'Solid Quickstep' burst pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
+   ]
+  ]
+ },
+ "traitor": {
+  "weapon": [
+   [
+    "Lasgun, Kantrael M36",
+    "C"
+   ],
+   [
+    "Lasgun, Lucius No.98",
+    "C"
+   ],
+   [
+    "Lascarbine, Accatran Mk IV",
+    "C"
+   ],
+   [
+    "Autogun, Agripinaa",
+    "C"
+   ],
+   [
+    "Infantry autogun, 'Columnus' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, Ryza pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Accatran Mk XIV",
+    "U"
+   ],
+   [
+    "Combat shotgun, semi-auto",
+    "U"
+   ],
+   [
+    "Hellgun, Accatran (compact)",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Duet' twin-focus pattern",
+    "R"
+   ],
+   [
+    "Hell shotgun, 'Hell Cluster' pattern",
+    "R"
+   ],
+   [
+    "Revolving shotgun, 'Breach Turnstile' pattern",
+    "R"
+   ],
+   [
+    "Las shotgun, 'Kasr Hailstorm' bullpup pattern",
+    "U"
+   ],
+   [
+    "Over-under pump shotgun, 'Breach Twinstack' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Switchback' dual-mode pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Longshot' long-barrel pattern",
+    "R"
+   ],
+   [
+    "Bullpup pump shotgun, 'Breach Carousel' rotary-tube pattern",
+    "R"
+   ],
+   [
+    "Folding breaching shotgun, 'Breach Jackknife' pattern",
+    "U"
+   ],
+   [
+    "Heavy line shotgun, 'Breach Ironhound' pattern",
+    "R"
+   ],
+   [
+    "Boarding shotgun, 'Breach Breakwater' bayonet pattern",
+    "U"
+   ],
+   [
+    "Lever-action shotgun, 'Breach Outrider' pattern",
+    "U"
+   ],
+   [
+    "Heavy belt stubber, 'Siege Rattler' light pattern",
+    "U"
+   ],
+   [
+    "Break-action rifle, 'Siege Hinge' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Workhorse' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Jaguar' pattern",
+    "C"
+   ],
+   [
+    "Pump shotgun, 'Breach Mainstay' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "U"
+   ],
+   [
+    "Grenade launcher, 'Thumper' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "R"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Longwatch' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Chassis' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Overwatch' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Ballista' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Rampart Arctic' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Serf' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Echo' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Grunt' burst pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Dynasty' bullpup pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Cousin' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Farsight' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Burper' drum pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Steady' pattern",
+    "C"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion Mk II' compact pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Ironside Ledger' folding pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Hose' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Prophet' burst pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Silenced submachine gun, 'Ironside Whisper' pattern",
+    "U"
+   ],
+   [
+    "Las-box, 'Kasr Barr' pattern light las-LMG",
+    "R"
+   ],
+   [
+    "Lasgun, Krieg pattern",
+    "U"
+   ],
+   [
+    "Lucius-pattern 'Ironclad' shotgun",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Primer' pattern",
+    "C"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Gravedigger' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Siege Murmur' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Anti-materiel rifle, 'Siege Judgement' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Warbrand' beam pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Barb' bladed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Siege Burden' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Rampart Orphan' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Redhand' burst pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Stampede' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Galvan' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Glutton' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Wake' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Firstborn' pattern",
+    "R"
+   ],
+   [
+    "Grenade launcher, 'Blightmother' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Garrison' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Gavel' over-under pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Valhalla' heavy-barrel pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Overture' short pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Leftarm' folding pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Plunge' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Apprentice' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Tiptoe' pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Carom' pattern",
+    "R"
+   ],
+   [
+    "Auto-shotgun, 'Breach Foreman' rifle-frame pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Lunchbox' folding pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Fishhawk' twin-barrel pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Hipshot' light pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Crowbar' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Stutter' burst pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Ruckus' pattern",
+    "U"
+   ]
+  ],
+  "melee": [
+   [
+    "Bayonet (fixed)",
+    "C"
+   ],
+   [
+    "Combat knife",
+    "C"
+   ],
+   [
+    "Entrenching tool",
+    "C"
+   ],
+   [
+    "Cadian machete",
+    "C"
+   ],
+   [
+    "Krieg trench shovel (sharpened)",
+    "U"
+   ],
+   [
+    "Chain knife",
+    "U"
+   ],
+   [
+    "Chainsword",
+    "U"
+   ],
+   [
+    "Power knife",
+    "R"
+   ],
+   [
+    "Chain glove",
+    "U"
+   ],
+   [
+    "Chain short-sword",
+    "U"
+   ],
+   [
+    "Steel mace, Munitorum pattern",
+    "C"
+   ],
+   [
+    "Enforcer's truncheon",
+    "C"
+   ],
+   [
+    "War hammer, 'Forge Anvil' pattern",
+    "U"
+   ],
+   [
+    "Crusher, two-handed mace",
+    "U"
+   ],
+   [
+    "War maul, Militarum pattern (two-handed)",
+    "U"
+   ],
+   [
+    "Morning star, Militarum pattern",
+    "C"
+   ],
+   [
+    "Officer's pernach (winged mace with a rank banner), Militarum pattern",
+    "U"
+   ],
+   [
+    "Gladius, 'Forge Legion' pattern",
+    "C"
+   ],
+   [
+    "Dao sabre, 'Forge Willow' pattern",
+    "C"
+   ],
+   [
+    "Knuckle knife, 'Forge Trench' pattern",
+    "U"
+   ],
+   [
+    "Longsword, 'Forge Oath' pattern",
+    "U"
+   ],
+   [
+    "Dadao two-handed sabre, 'Forge Broadback' pattern",
+    "C"
+   ],
+   [
+    "PDF-issue baton",
+    "C"
+   ],
+   [
+    "Battle axe, 'Forge Beard' pattern",
+    "C"
+   ],
+   [
+    "Bastard sword, 'Forge Warden' pattern",
+    "U"
+   ],
+   [
+    "Danish axe, 'Forge Jarl' pattern",
+    "U"
+   ],
+   [
+    "Glaive, 'Forge Reach' pattern",
+    "U"
+   ],
+   [
+    "Two-handed chainsword, 'Requiem' pattern",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Flak armour set",
+    "C",
+    1
+   ],
+   [
+    "Flak vest and helmet",
+    "C",
+    1
+   ],
+   [
+    "Reinforced flak set",
+    "C",
+    2
+   ],
+   [
+    "Carapace inplate (a chest plate over flak)",
+    "U",
+    3
+   ],
+   [
+    "Carapace armour set",
+    "U",
+    4
+   ],
+   [
+    "Storm trooper carapace (looted)",
+    "R",
+    4
+   ],
+   [
+    "Heavy carapace set",
+    "R",
+    5
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade",
+    "C"
+   ],
+   [
+    "Spare las packs (3)",
+    "C"
+   ],
+   [
+    "Smoke grenade",
+    "C"
+   ],
+   [
+    "Stimm (dose)",
+    "U"
+   ],
+   [
+    "Krak grenade",
+    "U"
+   ],
+   [
+    "Ration pack and lho",
+    "C"
+   ],
+   [
+    "Defaced regimental insignia",
+    "U"
+   ]
+  ],
+  "found": [
+   [
+    "Officer's laspistol",
+    "U"
+   ],
+   [
+    "Bolt pistol, Godwyn-Deaz (officer, few rounds)",
+    "R"
+   ],
+   [
+    "Hot-shot packs (2)",
+    "U"
+   ],
+   [
+    "Shotgun with the eagle scratched off",
+    "U"
+   ],
+   [
+    "Plasma pistol, Ryza pattern (taken from a dead officer)",
+    "R"
+   ],
+   [
+    "Melta bomb",
+    "R"
+   ],
+   [
+    "Commissar's power sword (trophy)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "sniper": [
+    [
+     "Long-las, Mezoa + laspistol",
+     "U"
+    ],
+    [
+     "Scoped lasgun + laspistol",
+     "C"
+    ],
+    [
+     "Long-las, Helbore",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Grenade launcher + 6 frag, 2 krak rounds",
+     "U"
+    ],
+    [
+     "Bag of 4 frags + 2 kraks + lasgun",
+     "C"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Plasma gun, Mars pattern (slow-filled cell) + laspistol",
+     "R"
+    ],
+    [
+     "Meltagun + laspistol",
+     "R"
+    ],
+    [
+     "Hellgun with hot-shot packs",
+     "U"
+    ]
+   ],
+   "flamer": [
+    [
+     "Flamer, Ryza pattern + 2 canisters",
+     "U"
+    ],
+    [
+     "Hand flamer + lasgun",
+     "U"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Demo satchel + detonator + lasgun",
+     "U"
+    ],
+    [
+     "Breaching charges x2 + 2 kraks",
+     "U"
+    ]
+   ],
+   "medic": [
+    [
+     "Med-kit + 3 stimms + laspistol",
+     "C"
+    ],
+    [
+     "Med-kit, antitoxin, 2 stimms + lascarbine",
+     "U"
+    ]
+   ],
+   "leader": [
+    [
+     "Renegade sergeant: chainsword + laspistol",
+     "U"
+    ],
+    [
+     "Renegade officer: power sword + bolt pistol",
+     "R"
+    ],
+    [
+     "Renegade sergeant: shotgun + combat knife",
+     "C"
+    ]
+   ],
+   "vox": [
+    [
+     "Vox-caster + lascarbine (calls in the rest)",
+     "U"
+    ],
+    [
+     "Vox-caster + auspex + laspistol",
+     "U"
+    ]
+   ],
+   "psyker": [
+    [
+     "Rogue psyker: crude staff + knife (unsanctioned; basic warp powers, Perils 1-3 a beat)",
+     "C"
+    ],
+    [
+     "Rogue psyker: scrap force sword + autopistol (psyker focus; +1 Perils trigger)",
+     "U"
+    ],
+    [
+     "Rogue psyker with a stolen force staff (stronger powers, Perils 1-3 a beat)",
+     "R"
+    ]
+   ],
+   "breacher": [
+    [
+     "Boarding shield + sawn-off shotgun",
+     "U"
+    ],
+    [
+     "Combat shotgun, semi-auto + shock baton",
+     "U"
+    ],
+    [
+     "Breaching charge + pump shotgun",
+     "C"
+    ]
+   ],
+   "heavy team": [
+    [
+     "Heavy belt stubber + 2 belts (two-man team)",
+     "U"
+    ],
+    [
+     "Heavy bolter, Guard pattern (two-man team)",
+     "R"
+    ],
+    [
+     "Heavy belt stubber on a tripod (two-man team)",
+     "C"
+    ],
+    [
+     "Heavy belt stubber, 'Siege Pintle' mounted pattern, on a tripod (two-man team)",
+     "R"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Heavy belt stubber + 2 belts, carried",
+     "C"
+    ],
+    [
+     "Braced autogun, 'Graia' pattern",
+     "C"
+    ],
+    [
+     "Ripper gun / drum-fed shotgun",
+     "U"
+    ],
+    [
+     "Las-box, 'Kasr Barr' light las-LMG",
+     "R"
+    ]
+   ],
+   "jumper": [
+    [
+     "Guard jump pack (stolen) + lasgun",
+     "U"
+    ],
+    [
+     "Guard jump pack + autogun",
+     "C"
+    ]
+   ],
+   "duelist": [
+    [
+     "Officer's sabre + laspistol",
+     "C"
+    ],
+    [
+     "Power sword (stolen) + bolt pistol",
+     "R"
+    ]
+   ],
+   "commander": [
+    [
+     "Laspistol + map-slate, officer",
+     "C"
+    ]
+   ],
+   "spotter": [
+    [
+     "Magnoculars + lasgun",
+     "C"
+    ]
+   ],
+   "tracker": [
+    [
+     "Scout's long-las + knife",
+     "U"
+    ]
+   ],
+   "zealot": [
+    [
+     "Chainsword + laspistol, preacher",
+     "U"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Chimera driver: laspistol",
+     "C"
+    ],
+    [
+     "Valkyrie pilot (deserted): flight suit + laspistol",
+     "R"
+    ]
+   ],
+   "berserker": [
+    [
+     "Chainsword + 3 doses of Frenzon (a broken penal trooper)",
+     "U"
+    ],
+    [
+     "Sharpened trench shovel + 3 doses of slaught",
+     "C"
+    ],
+    [
+     "Chain axe + 4 doses of Frenzon",
+     "U"
+    ]
+   ],
+   "brute": [
+    [
+     "Renegade Ogryn: ripper gun and slab shield",
+     "U"
+    ],
+    [
+     "Renegade Ogryn: grenadier gauntlet",
+     "R"
+    ],
+    [
+     "Penal brute: maul and a stolen trench club",
+     "C"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Defaced regimental colours + laspistol",
+     "C"
+    ],
+    [
+     "Traitor icon of the eight-pointed star + chainsword",
+     "U"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Dog-handler with 2 war dogs + lasgun",
+     "C"
+    ],
+    [
+     "Handler with 2 cyber-mastiffs + laspistol",
+     "U"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Renegade enginseer: auto-turret, repair kit, lasgun",
+     "U"
+    ],
+    [
+     "Renegade enginseer: vox jammer, servo-skull, laspistol",
+     "R"
+    ]
+   ],
+   "infiltrator": [
+    [
+     "Infiltrator: silenced stub pistol, combat knife, chameleoline scraps",
+     "U"
+    ],
+    [
+     "Infiltrator: suppressed Solid Warden autogun, knife",
+     "U"
+    ]
+   ],
+   "enforcer": [
+    [
+     "Renegade commissar: bolt pistol and chainsword, greatcoat",
+     "U"
+    ],
+    [
+     "Enforcer: laspistol and power maul, the old Commissariat cap",
+     "U"
+    ],
+    [
+     "Renegade commissar: bolt pistol and a thunder hammer, one-handed officer's pattern, greatcoat",
+     "R"
+    ],
+    [
+     "Renegade commissar: a storm bolter, 'Throne Armageddon' pattern, greatcoat",
+     "R"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Gunslinger: two Kantrael laspistols",
+     "C"
+    ],
+    [
+     "Gunslinger: two heavy laspistols",
+     "U"
+    ],
+    [
+     "Gunslinger: Mezoa long-las",
+     "C"
+    ],
+    [
+     "Gunslinger: Ryza hellgun (stolen Guard issue)",
+     "U"
+    ],
+    [
+     "Gunslinger: two Hammerfall stub revolvers",
+     "C"
+    ],
+    [
+     "Gunslinger: two plasma pistols",
+     "R"
+    ],
+    [
+     "Gunslinger: two autopistols",
+     "C"
+    ],
+    [
+     "Gunslinger: Accatran Mk XIV recon lasgun (short, fast)",
+     "U"
+    ],
+    [
+     "Gunslinger: Agripinaa autogun",
+     "C"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "Bodyguard: boarding shield and shock maul",
+     "C"
+    ],
+    [
+     "Bodyguard: heavy carapace, combat shotgun and a shield",
+     "U"
+    ],
+    [
+     "Bodyguard: storm shield and power maul",
+     "R"
+    ]
+   ],
+   "ogryn": [
+    [
+     "Ogryn: slab shield and power maul",
+     "U"
+    ],
+    [
+     "Ogryn: ripper gun",
+     "C"
+    ],
+    [
+     "Ogryn: grenadier gauntlet",
+     "R"
+    ],
+    [
+     "Ogryn: Hellstrike launcher, Bone'ead pattern, and 2 missiles",
+     "R"
+    ],
+    [
+     "Ogryn: twin-linked heavy belt stubber, Bullgryn pattern, and a spare box",
+     "U"
+    ],
+    [
+     "Ogryn CRUSHER: full heavy carapace, two-handed power maul (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn BULWARK: a huge slab shield and a mace (roles.md, Ogryn variants)",
+     "C"
+    ],
+    [
+     "Ogryn REAPER: a heavy drum-fed ripper gun (roles.md, Ogryn variants)",
+     "C"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Boarding shield + laspistol + combat knife",
+     "C"
+    ],
+    [
+     "Boarding shield + autopistol + shock maul",
+     "U"
+    ],
+    [
+     "Boarding shield + semi-auto shotgun",
+     "U"
+    ]
+   ],
+   "mauler": [
+    [
+     "Headsman's axe (two-handed), carapace",
+     "C"
+    ],
+    [
+     "Chain axe (two-handed), carapace",
+     "U"
+    ],
+    [
+     "Power axe (two-handed), carapace",
+     "R"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Light mortar, 6 frag rounds (two-man team)",
+     "C"
+    ]
+   ],
+   "veteran": [
+    [
+     "Grizzled veteran: Kantrael lasgun with a reflex sight",
+     "C"
+    ],
+    [
+     "Grizzled veteran: lascarbine with a scope",
+     "U"
+    ],
+    [
+     "Grizzled veteran: hellgun with a holo sight",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Laspistol",
+    "C"
+   ],
+   [
+    "Auto laspistol, 'Kasr Swarm' pattern",
+    "U"
+   ],
+   [
+    "Marksman laspistol, 'Kasr Longeye' pattern",
+    "U"
+   ],
+   [
+    "Tac laspistol, 'Kasr Tether' pattern",
+    "R"
+   ],
+   [
+    "Officer's las luger",
+    "R"
+   ],
+   [
+    "Commissar's laspistol, 'Exemplar' pattern",
+    "R"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Hand flamer",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Block' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "C"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Duty' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Nettle' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Leech' burst pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "R"
+   ],
+   [
+    "Bolt pistol, 'Throne Herald' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Legend' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Bramble' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Squall' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Hermit' frame pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Bronco' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Tithe' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Velvet' pattern",
+    "R"
+   ],
+   [
+    "Smart stub pistol, 'Ironside Argus' pattern",
+    "R"
+   ],
+   [
+    "Autopistol, 'Solid Quickstep' burst pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Encore' pattern",
+    "R"
+   ]
+  ]
+ },
+ "commoner": {
+  "weapon": [
+   [
+    "Pipe rifle (scrap)",
+    "C"
+   ],
+   [
+    "Junk shotgun (scrap double-pipe)",
+    "C"
+   ],
+   [
+    "Stub revolver",
+    "C"
+   ],
+   [
+    "Holdout stub pistol, 'Cutpurse' pattern",
+    "C"
+   ],
+   [
+    "Combat shotgun, pump",
+    "C"
+   ],
+   [
+    "Pump shotgun, 'Harrow' pattern",
+    "C"
+   ],
+   [
+    "Service stub pistol, 'Steadfast' pattern",
+    "C"
+   ],
+   [
+    "Pocket revolver, 'Trinity' pattern",
+    "C"
+   ],
+   [
+    "Hunting rifle, 'Solid Stag' pattern",
+    "C"
+   ],
+   [
+    "Hunting stub rifle (old, iron sights)",
+    "C"
+   ],
+   [
+    "Sawn-off shotgun",
+    "C"
+   ],
+   [
+    "Autogun, Agripinaa (old militia issue)",
+    "U"
+   ],
+   [
+    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "U"
+   ],
+   [
+    "Lever-action stub rifle, 'Ironside Frontier' pattern",
+    "U"
+   ],
+   [
+    "Hunting stub rifle with an old scope",
+    "U"
+   ],
+   [
+    "Lasgun, Lucius No.98 (PDF surplus)",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "R"
+   ],
+   [
+    "Lever-action shotgun, 'Breach Outrider' pattern",
+    "U"
+   ],
+   [
+    "Mining melta-cutter",
+    "U"
+   ],
+   [
+    "Improvised melta, 'pot-cooker' (scrap)",
+    "U"
+   ],
+   [
+    "Crossbow, 'Hunter Windlass' pattern",
+    "U"
+   ],
+   [
+    "Break-action rifle, 'Siege Hinge' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Centurion' pattern",
+    "U"
+   ],
+   [
+    "Grease gun (scrap SMG)",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Clarion' bullpup pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Stripper' pattern",
+    "C"
+   ],
+   [
+    "Pump shotgun, 'Breach Mainstay' pattern",
+    "C"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Semi-auto carbine, 'Solid Errand' pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Conscript' bolt-action pattern",
+    "C"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Clerk' pattern",
+    "C"
+   ],
+   [
+    "Stub revolver, 'Ironside Samovar' pattern",
+    "C"
+   ],
+   [
+    "Semi-auto carbine, 'Magnum Bargain' pattern",
+    "C"
+   ],
+   [
+    "Double-barrel shotgun, 'Breach Coachman' pattern",
+    "C"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Starter' pattern",
+    "C"
+   ],
+   [
+    "Stub rifle, 'Teapot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "C"
+   ],
+   [
+    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "C"
+   ]
+  ],
+  "melee": [
+   [
+    "Farm tool: pitchfork, sickle or billhook",
+    "C"
+   ],
+   [
+    "Kitchen steak knife",
+    "C"
+   ],
+   [
+    "Hive shank (scrap knife)",
+    "C"
+   ],
+   [
+    "Scrap axe",
+    "C"
+   ],
+   [
+    "Machete",
+    "C"
+   ],
+   [
+    "Grox-prod (farm shock prod)",
+    "C"
+   ],
+   [
+    "Trench club",
+    "C"
+   ],
+   [
+    "Combat knife",
+    "U"
+   ],
+   [
+    "Tactical breaching axe, 'Forge Sapper' pattern",
+    "U"
+   ],
+   [
+    "Chainsword (an old militia officer's)",
+    "R"
+   ],
+   [
+    "Scrap chainsword",
+    "U"
+   ],
+   [
+    "Scrap saw-axe",
+    "C"
+   ],
+   [
+    "Sledgehammer",
+    "C"
+   ],
+   [
+    "Pry-bar, 'Forge Jemmy' pattern",
+    "C"
+   ],
+   [
+    "Enforcer's truncheon",
+    "U"
+   ],
+   [
+    "Blacksmith's hammer",
+    "C"
+   ],
+   [
+    "Spiked club (scrap)",
+    "C"
+   ],
+   [
+    "Ball mace (scrap)",
+    "C"
+   ],
+   [
+    "Studded jian (scrap iron bar-club)",
+    "C"
+   ],
+   [
+    "Kukri, 'Forge Bend' pattern",
+    "C"
+   ],
+   [
+    "Dirk, 'Forge Thistle' pattern",
+    "C"
+   ],
+   [
+    "Sickle (farm tool)",
+    "C"
+   ],
+   [
+    "Billhook (scrap)",
+    "C"
+   ],
+   [
+    "Butcher's cleaver (scrap)",
+    "C"
+   ],
+   [
+    "Scrumball bat",
+    "C"
+   ]
+  ],
+  "armour": [
+   [
+    "Work clothes, no armour",
+    "C",
+    0
+   ],
+   [
+    "Padded work jacket",
+    "C",
+    0
+   ],
+   [
+    "Flak vest",
+    "U",
+    1
+   ],
+   [
+    "Old PDF flak armour set",
+    "U",
+    1
+   ],
+   [
+    "Cogitator shield (scrap)",
+    "U",
+    0
+   ],
+   [
+    "Carapace chest plate (a family heirloom; carapace inplate)",
+    "R",
+    3
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Fire bottle (scrap)",
+    "C"
+   ],
+   [
+    "Cracker bundle (firecracker flashbang)",
+    "C"
+   ],
+   [
+    "Tin-can bomb (scrap)",
+    "C"
+   ],
+   [
+    "Lho-sticks",
+    "C"
+   ],
+   [
+    "Field dressing",
+    "C"
+   ],
+   [
+    "Family aquila charm",
+    "C"
+   ],
+   [
+    "Frag grenade (old PDF stock)",
+    "U"
+   ],
+   [
+    "Stimm (dose)",
+    "U"
+   ],
+   [
+    "Militia vox-bead",
+    "U"
+   ]
+  ],
+  "found": [
+   [
+    "Grandfather's laspistol (old, kept clean)",
+    "U"
+   ],
+   [
+    "Box of hunting rounds",
+    "U"
+   ],
+   [
+    "A blessed icon from the chapel",
+    "U"
+   ],
+   [
+    "PDF lasgun with three packs",
+    "R"
+   ],
+   [
+    "Mining charge (farm demolition)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "leader": [
+    [
+     "Headman: stub revolver and a loud voice",
+     "C"
+    ],
+    [
+     "Militia captain: old PDF officer's laspistol + chainsword",
+     "U"
+    ]
+   ],
+   "medic": [
+    [
+     "Lay healer: field dressings, two stimms, a prayer book",
+     "C"
+    ]
+   ],
+   "sniper": [
+    [
+     "Hunter: hunting stub rifle with an old scope",
+     "C"
+    ],
+    [
+     "Hunter: Ironside Frontier lever-action",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Braced autogun, 'Graia' pattern",
+     "U"
+    ],
+    [
+     "Old heavy belt stubber from the PDF armoury, 1 belt",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Bag of 4 fire bottles + stub revolver",
+     "C"
+    ],
+    [
+     "2 mining charges + pump shotgun",
+     "U"
+    ]
+   ],
+   "tracker": [
+    [
+     "Herder: grox-prod and a hunting rifle",
+     "C"
+    ]
+   ],
+   "beast handler": [
+    [
+     "3 farm hounds + pump shotgun",
+     "C"
+    ]
+   ],
+   "brute": [
+    [
+     "Big farmhand: heavy scrap axe or a sledgehammer",
+     "C"
+    ]
+   ],
+   "zealot": [
+    [
+     "Preacher: a blessed icon, a stub pistol, the crowd behind him",
+     "C"
+    ]
+   ],
+   "vox": [
+    [
+     "Militia vox-caster + autogun",
+     "U"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Riot shield + stub pistol + club",
+     "C"
+    ]
+   ],
+   "veteran": [
+    [
+     "Old militiaman: service lasgun, kept spotless",
+     "C"
+    ],
+    [
+     "Old militiaman: hunting rifle with an old scope",
+     "U"
+    ],
+    [
+     "Retired Guardsman: his old Kantrael lasgun and a bayonet",
+     "U"
+    ]
+   ],
+   "bow master": [
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 metal arrows",
+     "C"
+    ],
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 15 metal and 5 steel arrows",
+     "U"
+    ],
+    [
+     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 steel arrows and 2 scrap explosive arrows",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  }
+ },
+ "traitor_elite": {
+  "weights": {
+   "C": 25,
+   "U": 50,
+   "R": 25
+  },
+  "weapon": [
+   [
+    "Hellgun, Ryza pattern",
+    "C"
+   ],
+   [
+    "Hellgun, Accatran (compact)",
+    "C"
+   ],
+   [
+    "Hot-shot volley gun",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Duet' twin-focus pattern",
+    "U"
+   ],
+   [
+    "Boltgun, Godwyn pattern",
+    "R"
+   ],
+   [
+    "Plasma gun, Mars pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Sweeper' duckbill pattern",
+    "U"
+   ],
+   [
+    "Hell shotgun, 'Hell Cluster' pattern",
+    "R"
+   ],
+   [
+    "Revolving shotgun, 'Breach Turnstile' pattern",
+    "R"
+   ],
+   [
+    "Las shotgun, 'Kasr Hailstorm' bullpup pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Switchback' dual-mode pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Thresher' drum pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Longshot' long-barrel pattern",
+    "R"
+   ],
+   [
+    "Bullpup pump shotgun, 'Breach Carousel' rotary-tube pattern",
+    "R"
+   ],
+   [
+    "Heavy line shotgun, 'Breach Ironhound' pattern",
+    "R"
+   ],
+   [
+    "Boarding shotgun, 'Breach Breakwater' bayonet pattern",
+    "U"
+   ],
+   [
+    "Boltgun, Locke Mk IIb 'Spearhead'",
+    "R"
+   ],
+   [
+    "Heavy belt stubber, 'Siege Rattler' light pattern",
+    "U"
+   ],
+   [
+    "Anti-materiel rifle, 'Siege Longreach' semi-auto pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Siege Bulldog' pattern",
+    "R"
+   ],
+   [
+    "Heavy SMG, 'Magnum Piston' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Dart' pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Augur' bullpup pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Complete' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Modular' pattern",
+    "U"
+   ],
+   [
+    "Plasma carbine, 'Sol Mutant' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Patriot' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Spear' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Scarab' pattern",
+    "C"
+   ],
+   [
+    "Marksman rifle, 'Rampart Longwatch' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Chassis' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Siege Twinshot' pattern",
+    "R"
+   ],
+   [
+    "Bolt marksman rifle, 'Throne Recluse' pattern",
+    "R"
+   ],
+   [
+    "Combat shotgun, 'Breach Hush' suppressed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Halberd' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Overwatch' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Arctic' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Rampart Ballista' pattern",
+    "R"
+   ],
+   [
+    "Heavy carbine, 'Magnum Shade' suppressed pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cyclone' pattern",
+    "U"
+   ],
+   [
+    "Breaching shotgun, 'Breach Latchkey' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Kestrel' short pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mantis' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Sidewinder' PDW pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Utility' pattern",
+    "C"
+   ],
+   [
+    "Heavy SMG, 'Magnum Knight' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Viper' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ripsaw' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Piston' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Czech' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Frost' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ranger' carbine pattern",
+    "U"
+   ],
+   [
+    "Light machine gun, 'Solid Simoom' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Reaper' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Sergeant' pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Bronze' close pattern",
+    "C"
+   ],
+   [
+    "Battle rifle, 'Rampart Rightarm' pattern",
+    "C"
+   ],
+   [
+    "Marksman rifle, 'Rampart Dragoon' pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Falcon' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Squire' bullpup pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Bulwark' pattern",
+    "C"
+   ],
+   [
+    "Lasgun, 'Kasr Sentinel' pattern",
+    "U"
+   ],
+   [
+    "Lasgun, 'Kasr Arrow' marksman pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Locust' pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Orlock' pattern",
+    "U"
+   ],
+   [
+    "Rotary SMG, 'Hive Spinner' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Solid Hornet' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Runt' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Echo' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Alpinist' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Tadpole' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Regent' bullpup pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Ancestor' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Chameleon' convertible pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Harvester' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Minute' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Angel' jumper's pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Rampart Scout' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Hunting rifle, 'Rampart Huntsman' bolt-action pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Rampart Farsight' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Tractor' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Zipper' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Rampart Platter' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Walker' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Brick' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Helix' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Gnat' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Owl' top-fed pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Hopper' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Scorpion Mk II' compact pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Typewriter' drum pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Sickle' box-fed pattern",
+    "U"
+   ],
+   [
+    "Pump shotgun, 'Breach Duckboard' trench pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Cassette' bullpup pattern",
+    "R"
+   ],
+   [
+    "Triple-barrel shotgun, 'Breach Trefoil' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Siege Ursa' bullpup pattern",
+    "R"
+   ],
+   [
+    "Hunting rifle, 'Siege Elephant' double pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Prophet' burst pattern",
+    "R"
+   ],
+   [
+    "Las-SMG, 'Sterl' pattern",
+    "U"
+   ],
+   [
+    "Las machine pistol, 'Kasr Wasp' pattern",
+    "U"
+   ],
+   [
+    "Las bullpup SMG, 'Kasr Volt' pattern",
+    "U"
+   ],
+   [
+    "Compact autogun, 'Solid Hive' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel autopistol, 'Ironside Hydra' pattern",
+    "U"
+   ],
+   [
+    "Bullpup SMG, 'Ironside Adder' pattern",
+    "U"
+   ],
+   [
+    "Braced autogun, 'Graia' pattern",
+    "U"
+   ],
+   [
+    "Vigilante autogun, 'Solid Warden' pattern",
+    "U"
+   ],
+   [
+    "Shredder autopistol, Ius pattern",
+    "U"
+   ],
+   [
+    "Headhunter autogun, Agripaa pattern",
+    "U"
+   ],
+   [
+    "Lascarbine, Accatran Mk VI",
+    "U"
+   ],
+   [
+    "Recon lascarbine, folding stock",
+    "U"
+   ],
+   [
+    "Long-las, 'Kasr Sprinter' stripped pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Rain' suppression pattern",
+    "U"
+   ],
+   [
+    "Lasgun, Agripinaa",
+    "U"
+   ],
+   [
+    "Silenced submachine gun, 'Ironside Whisper' pattern",
+    "U"
+   ],
+   [
+    "Las-box, 'Kasr Barr' pattern light las-LMG",
+    "R"
+   ],
+   [
+    "Lasgun, Krieg pattern",
+    "U"
+   ],
+   [
+    "Lucius-pattern 'Ironclad' shotgun",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Courier' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Governess' lever pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Moonhare' pattern",
+    "R"
+   ],
+   [
+    "Four-barrel autogun, 'Solid Kennel' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Gambler' bayonet pattern",
+    "R"
+   ],
+   [
+    "Lasgun, 'Kasr Plotter' marksman pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Rapier' burst pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Gilder' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Shrike' pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Beacon' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Flatiron' pattern",
+    "U"
+   ],
+   [
+    "Combat shotgun, 'Breach Hound' pattern",
+    "R"
+   ],
+   [
+    "Anti-materiel rifle, 'Siege Judgement' pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Kettle' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Hemstitch' pattern",
+    "U"
+   ],
+   [
+    "Twin-barrel SMG, 'Ironside Seesaw' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Magpie' pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Triplet' pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Current' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Rattlesnake' pattern",
+    "U"
+   ],
+   [
+    "Las-LMG, 'Kasr Crescendo' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Yeoman' pattern",
+    "U"
+   ],
+   [
+    "Burst PDW, 'Ironside Lynx' SMG pattern",
+    "U"
+   ],
+   [
+    "Auto-shotgun, 'Breach Metronome' pattern",
+    "U"
+   ],
+   [
+    "Hellgun, 'Hell Warbrand' beam pattern",
+    "R"
+   ],
+   [
+    "Light machine gun, 'Solid Drumfire' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Flank' pattern",
+    "U"
+   ],
+   [
+    "Marksman rifle, 'Rampart Picket' bullpup pattern",
+    "U"
+   ],
+   [
+    "Shotgun pistol, 'Breach Bruiser' drum pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Barb' bladed pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Triad' burst pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Mirage' pattern",
+    "R"
+   ],
+   [
+    "Pump shotgun, 'Breach Thunderclap' double pattern",
+    "U"
+   ],
+   [
+    "Sniper rifle, 'Siege Burden' pattern",
+    "R"
+   ],
+   [
+    "Sniper rifle, 'Rampart Orphan' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Stampede' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Galvan' pattern",
+    "R"
+   ],
+   [
+    "Submachine gun, 'Ironside Glutton' pattern",
+    "R"
+   ],
+   [
+    "Marksman rifle, 'Rampart Wake' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Firstborn' pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Garrison' pattern",
+    "U"
+   ],
+   [
+    "Slug shotgun, 'Breach Gavel' over-under pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Valhalla' heavy-barrel pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Overture' short pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Leftarm' folding pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Plunge' pattern",
+    "R"
+   ],
+   [
+    "Battle rifle, 'Rampart Apprentice' pattern",
+    "U"
+   ],
+   [
+    "Battle rifle, 'Rampart Carom' pattern",
+    "R"
+   ],
+   [
+    "Auto-shotgun, 'Breach Foreman' rifle-frame pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Lunchbox' folding pattern",
+    "U"
+   ],
+   [
+    "Autogun, 'Solid Fishhawk' twin-barrel pattern",
+    "R"
+   ],
+   [
+    "Autogun, 'Solid Hipshot' light pattern",
+    "U"
+   ],
+   [
+    "Las-SMG, 'Kasr Crowbar' pattern",
+    "U"
+   ],
+   [
+    "Submachine gun, 'Ironside Stutter' burst pattern",
+    "U"
+   ],
+   [
+    "Heavy SMG, 'Magnum Ruckus' pattern",
+    "U"
+   ]
+  ],
+  "melee": [
+   [
+    "Combat knife",
+    "C"
+   ],
+   [
+    "Chain knife",
+    "C"
+   ],
+   [
+    "Chainsword",
+    "U"
+   ],
+   [
+    "Shock maul",
+    "U"
+   ],
+   [
+    "Power knife",
+    "U"
+   ],
+   [
+    "Power sword",
+    "R"
+   ],
+   [
+    "Chain glove",
+    "U"
+   ],
+   [
+    "Chain short-sword",
+    "U"
+   ],
+   [
+    "War hammer, 'Forge Anvil' pattern",
+    "U"
+   ],
+   [
+    "War maul, Militarum pattern (two-handed)",
+    "U"
+   ],
+   [
+    "Officer's pernach (winged mace with a rank banner), Militarum pattern",
+    "U"
+   ],
+   [
+    "Ninjato, 'Forge Shroud' pattern",
+    "U"
+   ],
+   [
+    "Jian straight sword, 'Forge Crane' pattern",
+    "U"
+   ],
+   [
+    "Longsword, 'Forge Oath' pattern",
+    "U"
+   ],
+   [
+    "Claymore greatsword, 'Forge Cairn' pattern",
+    "U"
+   ],
+   [
+    "Kris dagger, 'Forge Serpent' pattern",
+    "U"
+   ],
+   [
+    "Katana, 'Forge Dusk' pattern",
+    "U"
+   ],
+   [
+    "Wakizashi, 'Forge Dawn' pattern",
+    "U"
+   ],
+   [
+    "Sai, 'Forge Prong' pattern",
+    "U"
+   ],
+   [
+    "Bardiche, 'Forge Moon' pattern",
+    "U"
+   ],
+   [
+    "Whip-sword, 'Forge Coil' pattern",
+    "R"
+   ],
+   [
+    "Two-handed chainsword, 'Requiem' pattern",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "Storm trooper carapace",
+    "C",
+    4
+   ],
+   [
+    "Storm trooper carapace and Scion-pattern helmet",
+    "U",
+    4
+   ],
+   [
+    "Heavy carapace set",
+    "U",
+    5
+   ],
+   [
+    "Storm trooper carapace with a refractor field",
+    "R",
+    4
+   ],
+   [
+    "Ceramite plate set",
+    "R",
+    6
+   ]
+  ],
+  "extra": [
+   [
+    "Frag and krak grenades",
+    "C"
+   ],
+   [
+    "Hot-shot packs (3)",
+    "C"
+   ],
+   [
+    "Photon flash grenade",
+    "U"
+   ],
+   [
+    "Stimm and med-kit",
+    "U"
+   ],
+   [
+    "Melta bomb",
+    "R"
+   ],
+   [
+    "Grav-chute",
+    "U"
+   ],
+   [
+    "Ordo seal (forged or stolen)",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Hellpistol",
+    "U"
+   ],
+   [
+    "Bolt pistol with a full magazine",
+    "U"
+   ],
+   [
+    "Inferno pistol",
+    "R"
+   ],
+   [
+    "Refractor field",
+    "R"
+   ],
+   [
+    "Refractor field, 'Aegis' pattern",
+    "R"
+   ],
+   [
+    "Psy-ward amulet (stolen from the Ordo)",
+    "R"
+   ],
+   [
+    "Power fist, Guard pattern",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "sniper": [
+    [
+     "Long-las, Helbore + hellpistol",
+     "U"
+    ],
+    [
+     "Hot-shot long-las with range-finder",
+     "R"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Grenade launcher with krak and frag + hellgun",
+     "U"
+    ],
+    [
+     "Melta bombs x2 + hellgun",
+     "R"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Plasma gun, Mars pattern (proper cell) + hellpistol",
+     "U"
+    ],
+    [
+     "Meltagun + hellpistol",
+     "U"
+    ]
+   ],
+   "flamer": [
+    [
+     "Heavy flamer",
+     "U"
+    ],
+    [
+     "Flamer + hand flamer",
+     "U"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Demo satchels x2 + detonator",
+     "U"
+    ],
+    [
+     "Breaching charges x3 + melta bomb",
+     "R"
+    ]
+   ],
+   "medic": [
+    [
+     "Medicae kit, concentrated stimms + hellpistol",
+     "U"
+    ]
+   ],
+   "leader": [
+    [
+     "Renegade storm-trooper captain: power sword + plasma pistol",
+     "R"
+    ],
+    [
+     "Renegade Interrogator: bolt pistol + power sword + forged rosette",
+     "R"
+    ],
+    [
+     "Sergeant: chainsword + hellpistol",
+     "U"
+    ]
+   ],
+   "vox": [
+    [
+     "Vox-caster + auspex + hellgun",
+     "U"
+    ]
+   ],
+   "breacher": [
+    [
+     "Storm shield + bolt pistol",
+     "R"
+    ],
+    [
+     "Boarding shield + duckbill shotgun",
+     "U"
+    ]
+   ],
+   "psyker": [
+    [
+     "Renegade sanctioned psyker: force staff + laspistol",
+     "R"
+    ],
+    [
+     "Renegade sanctioned psyker: Psykana force stave + laspistol",
+     "U"
+    ],
+    [
+     "Renegade sanctioned psyker: Blaze force sword + hellpistol",
+     "R"
+    ]
+   ],
+   "assassin": [
+    [
+     "Needle pistol + mono-knife",
+     "U"
+    ],
+    [
+     "Needle rifle + power knife",
+     "R"
+    ]
+   ],
+   "heavy team": [
+    [
+     "Heavy bolter (two-man team)",
+     "U"
+    ],
+    [
+     "Multi-laser on a tripod (two-man team)",
+     "U"
+    ],
+    [
+     "Lascannon, man-portable (two-man team)",
+     "R"
+    ],
+    [
+     "Multi-melta (two-man team)",
+     "R"
+    ],
+    [
+     "Heavy belt stubber, 'Siege Whirlwind' rotary pattern (two-man team)",
+     "R"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Las-box, 'Kasr Barr' light las-LMG",
+     "U"
+    ],
+    [
+     "Hot-shot volley gun",
+     "U"
+    ],
+    [
+     "Heavy belt stubber with drum mag, carried",
+     "C"
+    ],
+    [
+     "Multi-laser, man-portable, carried",
+     "R"
+    ]
+   ],
+   "jumper": [
+    [
+     "Kasrkin-pattern jump pack + hellgun",
+     "R"
+    ],
+    [
+     "Kasrkin-pattern jump pack + hot-shot lascarbine",
+     "U"
+    ]
+   ],
+   "duelist": [
+    [
+     "Chainsword + hot-shot laspistol",
+     "U"
+    ],
+    [
+     "Power sword + bolt pistol",
+     "R"
+    ]
+   ],
+   "arbitrator": [
+    [
+     "Arbitrator: suppression shield + shock maul + stub revolver, Arbites carapace",
+     "C"
+    ],
+    [
+     "Arbitrator: Arbites combat shotgun (shock shells) + cyber-mastiff, Arbites carapace",
+     "U"
+    ],
+    [
+     "Arbitrator: power maul + suppression shield + web pistol, Arbites carapace",
+     "R"
+    ]
+   ],
+   "commander": [
+    [
+     "Hot-shot laspistol + command vox",
+     "U"
+    ],
+    [
+     "Bolt pistol + power sword, officer",
+     "R"
+    ]
+   ],
+   "spotter": [
+    [
+     "Auspex + hellgun",
+     "U"
+    ],
+    [
+     "Range-finder magnoculars + hot-shot lascarbine",
+     "U"
+    ]
+   ],
+   "tracker": [
+    [
+     "Scout's hellgun + knife",
+     "U"
+    ]
+   ],
+   "zealot": [
+    [
+     "Power maul + bolt pistol, fanatic",
+     "R"
+    ],
+    [
+     "Chainsword + hellpistol, fanatic",
+     "U"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Valkyrie pilot: flight suit + hot-shot laspistol",
+     "U"
+    ]
+   ],
+   "berserker": [
+    [
+     "Power axe + 4 doses of concentrated Frenzon",
+     "R"
+    ],
+    [
+     "Chainsword and power knife + 4 doses of Frenzon",
+     "U"
+    ],
+    [
+     "Eviscerator + 5 doses of Frenzon",
+     "R"
+    ]
+   ],
+   "brute": [
+    [
+     "Renegade Ogryn bodyguard: power maul and slab shield",
+     "R"
+    ],
+    [
+     "Renegade Ogryn: heavy belt stubber, carried",
+     "U"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Fallen company colours, the old honours burned + bolt pistol",
+     "U"
+    ],
+    [
+     "Their regiment's real standard, stolen + power sword",
+     "R"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Handler with 2 cyber-mastiffs + hellpistol",
+     "U"
+    ],
+    [
+     "Handler with 3 cyber-mastiffs + hellgun",
+     "R"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Renegade tech-priest: heavy auto-turret, servo-arm, hellpistol",
+     "R"
+    ],
+    [
+     "Combat engineer: vox jammer, auspex, demo charge, hellgun",
+     "U"
+    ]
+   ],
+   "infiltrator": [
+    [
+     "Infiltrator: suppressed autopistol, power knife, chameleoline cloak",
+     "R"
+    ],
+    [
+     "Infiltrator: needle rifle, mono-knife, chameleoline cloak",
+     "R"
+    ],
+    [
+     "Infiltrator: suppressed Solid Warden autogun, knife, cloak",
+     "U"
+    ]
+   ],
+   "enforcer": [
+    [
+     "Fallen commissar: bolt pistol, power sword, carapace greatcoat",
+     "R"
+    ],
+    [
+     "Enforcer: plasma pistol and chainsword",
+     "R"
+    ],
+    [
+     "Fallen commissar: bolt pistol and a thunder hammer, one-handed officer's pattern, carapace greatcoat",
+     "R"
+    ],
+    [
+     "Fallen commissar: a storm bolter, 'Throne Armageddon' pattern, and a power sword",
+     "R"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Gunslinger: two hellpistols",
+     "U"
+    ],
+    [
+     "Gunslinger: two Nocturne Ember heavy laspistols",
+     "R"
+    ],
+    [
+     "Gunslinger: Kasr Duet twin-focus lasgun",
+     "R"
+    ],
+    [
+     "Gunslinger: bolt pistol and a duelling laspistol",
+     "R"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "Bodyguard: boarding shield and shock maul",
+     "C"
+    ],
+    [
+     "Bodyguard: heavy carapace, combat shotgun and a shield",
+     "U"
+    ],
+    [
+     "Bodyguard: storm shield and power maul",
+     "R"
+    ]
+   ],
+   "ogryn": [
+    [
+     "Ogryn bone'ead: slab shield and power maul",
+     "U"
+    ],
+    [
+     "Ogryn: ripper gun with a bayonet",
+     "U"
+    ],
+    [
+     "Ogryn: grenadier gauntlet",
+     "R"
+    ],
+    [
+     "Ogryn CRUSHER: full heavy carapace, two-handed power maul (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn BULWARK: a huge slab shield and a power mace (roles.md, Ogryn variants)",
+     "U"
+    ],
+    [
+     "Ogryn REAPER: a heavy drum-fed ripper gun (roles.md, Ogryn variants)",
+     "U"
+    ]
+   ],
+   "shield trooper": [
+    [
+     "Storm shield + hellpistol + power knife",
+     "U"
+    ],
+    [
+     "Boarding shield + hellpistol + shock maul",
+     "C"
+    ]
+   ],
+   "mauler": [
+    [
+     "Power axe (two-handed), storm trooper carapace",
+     "U"
+    ],
+    [
+     "Chain axe (two-handed), storm trooper carapace",
+     "C"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Light mortar, 6 frag rounds (two-man team)",
+     "R"
+    ]
+   ],
+   "veteran": [
+    [
+     "Veteran storm trooper: hellgun with a reflex sight",
+     "C"
+    ],
+    [
+     "Veteran storm trooper: hellgun with a holo sight and spare hot-shot packs",
+     "U"
+    ],
+    [
+     "Veteran storm trooper: hot-shot volley gun",
+     "R"
+    ]
+   ],
+   "blademaster": [
+    [
+     "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
+     "C"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Hellpistol",
+    "C"
+   ],
+   [
+    "Tac laspistol, 'Kasr Tether' pattern",
+    "U"
+   ],
+   [
+    "Marksman laspistol, 'Kasr Longeye' pattern",
+    "U"
+   ],
+   [
+    "Officer's las luger",
+    "U"
+   ],
+   [
+    "Auto laspistol, 'Kasr Swarm' pattern",
+    "U"
+   ],
+   [
+    "Commissar's laspistol, 'Exemplar' pattern",
+    "R"
+   ],
+   [
+    "Hell revolver, 'Hell Sixfold' pattern",
+    "R"
+   ],
+   [
+    "Dual hellpistol, 'Hell Twin' pattern",
+    "R"
+   ],
+   [
+    "Smart hellpistol, 'Hell Cognis' pattern",
+    "R"
+   ],
+   [
+    "Las-shot pistol, 'Kasr Flicker' pattern",
+    "U"
+   ],
+   [
+    "Hand flamer",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Universal' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Alpine' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Vanguard' pattern",
+    "R"
+   ],
+   [
+    "Stub pistol, 'Ironside Sculpt' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Broomhandle' clip-fed pattern",
+    "U"
+   ],
+   [
+    "Silent stub pistol, 'Ironside Vesper' bolt pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Sandhawk' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Constrictor' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Colonel' top-break pattern",
+    "U"
+   ],
+   [
+    "Burst pistol, 'Ironside Trice' pattern",
+    "U"
+   ],
+   [
+    "Stub pistol, 'Ironside Ratcatcher' gang pattern",
+    "R"
+   ],
+   [
+    "Bolt pistol, 'Throne Herald' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub revolver, 'Magnum Rosary' pattern",
+    "U"
+   ],
+   [
+    "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Adjutant' officer's pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Legend' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Squall' pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Hermit' frame pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Bronco' pattern",
+    "U"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Tithe' pattern",
+    "R"
+   ],
+   [
+    "Heavy stub pistol, 'Magnum Velvet' pattern",
+    "R"
+   ],
+   [
+    "Smart stub pistol, 'Ironside Argus' pattern",
+    "R"
+   ],
+   [
+    "Autopistol, 'Solid Quickstep' burst pattern",
+    "U"
+   ],
+   [
+    "Machine pistol, 'Ironside Encore' pattern",
+    "R"
+   ]
+  ]
+ },
+ "ork": {
+  "weapon": [
+   [
+    "Ork autopistol 'Light Shoota'",
+    "C"
+   ],
+   [
+    "Ork hand cannon 'Slugga'",
+    "C"
+   ],
+   [
+    "Ork revolver 'Six Shoota'",
+    "C"
+   ],
+   [
+    "Ork autogun 'Shoota'",
+    "C"
+   ],
+   [
+    "Ork autogun 'Twin Shoota'",
+    "U"
+   ],
+   [
+    "Ork heavy stubber 'Heavy Shoota'",
+    "U"
+   ],
+   [
+    "Ork sniper rifle 'Long Shoota' (scoped)",
+    "U"
+   ],
+   [
+    "Ork flamer 'Burna'",
+    "U"
+   ],
+   [
+    "Ork autogun 'Kustom Shoota'",
+    "U"
+   ],
+   [
+    "Ork shotgun 'Boomstikk'",
+    "U"
+   ],
+   [
+    "Ork grenade launcher 'Thump Gun'",
+    "U"
+   ],
+   [
+    "Ork flamer 'Skorcha'",
+    "U"
+   ],
+   [
+    "Ork twin heavy stubber 'Dakkagun'",
+    "R"
+   ],
+   [
+    "Ork autocannon 'Deffgun'",
+    "R"
+   ],
+   [
+    "Ork beam gun 'Zappa'",
+    "R"
+   ],
+   [
+    "Ork heavy stubber 'Supa Shoota'",
+    "R"
+   ],
+   [
+    "Ork heavy stubber 'Scoped Big Shoota' (scoped)",
+    "R"
+   ],
+   [
+    "Ork rotary heavy stubber 'Blitz Gatler'",
+    "R"
+   ],
+   [
+    "Ork heavy flamer 'Supa Skorcha'",
+    "R"
+   ],
+   [
+    "Ork rocket launcher 'Rokkit Launcha'",
+    "R"
+   ]
+  ],
+  "melee": [
+   [
+    "Ork knife 'Stabba'",
+    "C"
+   ],
+   [
+    "Ork hatchet axe pair 'Lil Choppa'",
+    "C"
+   ],
+   [
+    "Ork cleaver 'Choppa'",
+    "C"
+   ],
+   [
+    "Ork sword 'Slasha'",
+    "C"
+   ],
+   [
+    "Ork spiked club 'Head-smasha'",
+    "C"
+   ],
+   [
+    "Ork chain-flail 'Whirla'",
+    "C"
+   ],
+   [
+    "Ork chainsword 'Rippa'",
+    "U"
+   ],
+   [
+    "Ork chain axe 'Chain-choppa'",
+    "U"
+   ],
+   [
+    "Ork two-handed axe 'Big Choppa'",
+    "U"
+   ],
+   [
+    "Ork two-handed hammer 'Smasha'",
+    "U"
+   ],
+   [
+    "Ork shock prod 'Grot-Prod'",
+    "U"
+   ],
+   [
+    "Ork two-handed claw-pole 'Grabba Stikk'",
+    "U"
+   ],
+   [
+    "Ork great axe 'Uge Choppa'",
+    "R"
+   ],
+   [
+    "Ork power knife 'Power Stabba'",
+    "R"
+   ],
+   [
+    "Ork power fist 'Power Klaw'",
+    "R"
+   ],
+   [
+    "Ork two-handed power blade 'Killsaw' (a spinning saw)",
+    "R"
+   ]
+  ],
+  "armour": [
+   [
+    "'Ide an' Rags, no armour",
+    "C",
+    0
+   ],
+   [
+    "Studded 'Ide (flak)",
+    "C",
+    1
+   ],
+   [
+    "Nicked Flak off a dead Guardsman (flak; bare at the sides)",
+    "C",
+    1
+   ],
+   [
+    "Flak 'Ide, layers of it (reinforced flak)",
+    "U",
+    2
+   ],
+   [
+    "'Eavy Plates (carapace inplate)",
+    "U",
+    3
+   ],
+   [
+    "'Eavy Armour (carapace)",
+    "R",
+    4
+   ]
+  ],
+  "extra": [
+   [
+    "Nothing",
+    "C"
+   ],
+   [
+    "Frag grenade, ork 'Stikkbomb'",
+    "C"
+   ],
+   [
+    "Bag of teef (ork money)",
+    "C"
+   ],
+   [
+    "Fungus beer (skin)",
+    "C"
+   ],
+   [
+    "Squig on a string (lunch, alive)",
+    "C"
+   ],
+   [
+    "Trophy helmet off a dead trooper",
+    "C"
+   ],
+   [
+    "2 frag grenades, ork 'Stikkbomb'",
+    "U"
+   ],
+   [
+    "Angry squig in a sack (thrown; bites)",
+    "U"
+   ],
+   [
+    "Fire bottle, ork 'Burna Bottle'",
+    "U"
+   ],
+   [
+    "Stun grenade, ork 'Stun Bomb'",
+    "U"
+   ],
+   [
+    "Krak charge on a pole strapped to his back, ork 'Bangstikk'",
+    "U"
+   ],
+   [
+    "Krak grenade, ork 'Tankbusta Bomb'",
+    "R"
+   ],
+   [
+    "Gubbinz: a working part off a looted machine (salvage)",
+    "R"
+   ]
+  ],
+  "found": [
+   [
+    "Ork twin heavy stubber 'Dakkagun'",
+    "U"
+   ],
+   [
+    "Red-painted chainsword (a dead sergeant's)",
+    "U"
+   ],
+   [
+    "Stub pistol with a rokkit wired on (one krak shot)",
+    "U"
+   ],
+   [
+    "Lucky helmet (an ork takes one headshot on it, then it splits)",
+    "U"
+   ],
+   [
+    "Looted Guard frag grenades x3",
+    "U"
+   ],
+   [
+    "Kustom force field, sputtering (as a salvaged refractor)",
+    "R"
+   ],
+   [
+    "Bolt pistol with teef glued on (looted)",
+    "R"
+   ],
+   [
+    "Melta bomb (looted, upside down)",
+    "R"
+   ]
+  ],
+  "specialists": {
+   "leader": [
+    [
+     "Nob: ork two-handed axe 'Big Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Nob: ork autogun 'Kustom Shoota' + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "Nob: ork chain axe 'Chain-choppa' + ork autogun 'Twin Shoota'",
+     "U"
+    ],
+    [
+     "Nob: ork power fist 'Power Klaw' + ork hand cannon 'Slugga'",
+     "R"
+    ],
+    [
+     "Meganob: ork power fist 'Power Klaw' + ork autogun 'Kustom Shoota'",
+     "R"
+    ],
+    [
+     "Meganob: ork two-handed power blade 'Killsaw' (a spinning saw)",
+     "R"
+    ]
+   ],
+   "commander": [
+    [
+     "Kunnin' Nob: ork autogun 'Kombi-shoota' (one rokkit under it) + ork cleaver 'Choppa' + looted magnoculars",
+     "U"
+    ],
+    [
+     "Kunnin' Nob: ork autogun 'Twin Shoota' + ork cleaver 'Choppa' + a map scratched on a hide",
+     "C"
+    ]
+   ],
+   "bodyguard": [
+    [
+     "'Ard Boy: door-shield + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "'Ard Boy: door-shield + ork spiked club 'Head-smasha' + ork hand cannon 'Slugga'",
+     "U"
+    ]
+   ],
+   "brute": [
+    [
+     "Skarboy: ork great axe 'Uge Choppa'",
+     "C"
+    ],
+    [
+     "Big Skarboy: ork two-handed hammer 'Smasha'",
+     "C"
+    ],
+    [
+     "Big Skarboy: ork chain axe 'Chain-choppa' + ork chain axe 'Chain-choppa'",
+     "U"
+    ]
+   ],
+   "grenadier": [
+    [
+     "Stikkbomma: 5 frag grenades 'Stikkbomb' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Stikkbomma: ork grenade launcher 'Thump Gun' + ork knife 'Stabba'",
+     "U"
+    ]
+   ],
+   "heavy gunner": [
+    [
+     "Heavy Shoota Boy: ork heavy stubber 'Heavy Shoota'",
+     "C"
+    ],
+    [
+     "Loota: ork autocannon 'Deffgun'",
+     "U"
+    ]
+   ],
+   "mortar team": [
+    [
+     "Ork mortar 'Lobba' + three gretchin to work it",
+     "C"
+    ],
+    [
+     "Ork mortar 'Lobba' with a krak round + three gretchin to work it",
+     "U"
+    ]
+   ],
+   "flamer": [
+    [
+     "Burna Boy: ork flamer 'Burna'",
+     "C"
+    ]
+   ],
+   "demolitions": [
+    [
+     "Tankbusta: ork rocket launcher 'Rokkit Launcha'",
+     "C"
+    ],
+    [
+     "Tankbusta: ork two-handed hammer 'Tankhammer' (a rokkit on the head) + 2 krak grenades 'Tankbusta Bomb'",
+     "U"
+    ],
+    [
+     "Bomb-squig Boy: 2 bomb squigs on leads + ork hand cannon 'Slugga'",
+     "C"
+    ]
+   ],
+   "plasma gunner": [
+    [
+     "Flash Git: ork battle rifle 'Snazzgun' (gitfinda sight) + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "Mega-blasta Boy: ork plasma gun 'Mega-blasta'",
+     "U"
+    ]
+   ],
+   "gunslinger": [
+    [
+     "Two-gun Boy: two ork hand cannons 'Slugga'",
+     "C"
+    ]
+   ],
+   "infiltrator": [
+    [
+     "Kommando: ork hand cannon 'Slugga' with a rag silencer + ork knife 'Stabba' + smoke grenade 'Smoka'",
+     "C"
+    ],
+    [
+     "Kommando: ork two-handed axe 'Big Choppa' + stun grenade 'Stun Bomb' + face paint",
+     "U"
+    ],
+    [
+     "Kommando: ork heavy stubber 'Scoped Big Shoota' (scoped) + ork knife 'Stabba'",
+     "R"
+    ]
+   ],
+   "jumper": [
+    [
+     "Stormboy: rokkit pack (jump pack) + ork cleaver 'Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ]
+   ],
+   "icon bearer": [
+    [
+     "Banner Nob: Waaagh! banner on a pole + ork cleaver 'Choppa'",
+     "C"
+    ]
+   ],
+   "psyker": [
+    [
+     "Weirdboy: copper staff hung with bells",
+     "C"
+    ]
+   ],
+   "medic": [
+    [
+     "Painboy: med-kit of pliers and staples + syringe spike 'Urty Syringe' + saw-cleaver",
+     "C"
+    ],
+    [
+     "Painboy: med-kit of pliers and staples + syringe spike 'Urty Syringe' + ork power fist 'Power Klaw'",
+     "R"
+    ]
+   ],
+   "tech-adept": [
+    [
+     "Mek: dakka turret (auto-turret) + spanner club + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Mek: ork plasma gun 'Mega-blasta' + repair kit",
+     "U"
+    ],
+    [
+     "Mek: kustom force field generator + ork cleaver 'Choppa'",
+     "R"
+    ]
+   ],
+   "beast handler": [
+    [
+     "Runtherd with 4 squig hounds + ork two-handed claw-pole 'Grabba Stikk' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Runtherd driving 10 gretchin + ork shock prod 'Grot-Prod'",
+     "C"
+    ]
+   ],
+   "fighter pilot": [
+    [
+     "Deffkopta pilot: goggles + ork hand cannon 'Slugga'",
+     "U"
+    ]
+   ],
+   "beast snagga": [
+    [
+     "Beast Snagga Boy: ork cleaver 'Choppa' + ork hand cannon 'Slugga'",
+     "C"
+    ],
+    [
+     "Beast Snagga Boy: ork throwing spear 'Stikka' (a harpoon on a chain) + ork cleaver 'Choppa'",
+     "C"
+    ],
+    [
+     "Beast Snagga Boy: ork grenade launcher 'Thump Gun' + ork knife 'Stabba'",
+     "U"
+    ]
+   ]
+  },
+  "sidearm": [
+   [
+    "Ork autopistol 'Light Shoota'",
+    "C"
+   ],
+   [
+    "Ork hand cannon 'Slugga'",
+    "C"
+   ],
+   [
+    "Ork revolver 'Six Shoota'",
+    "C"
+   ]
+  ],
+  "class_armour": {
+   "Meganob": "MEGA ARMOUR (heavy carapace tier, all over, no gaps)",
+   "Nob": "'Eavy Armour (carapace)",
+   "Kunnin' Nob": "'Eavy Armour (carapace)",
+   "Banner Nob": "'Eavy Armour (carapace)",
+   "'Ard Boy": "'Eavy Armour (carapace)",
+   "Flash Git": "'Eavy Armour (carapace), gold plate and teef",
+   "Hired Flash Git": "'Eavy Armour (carapace), gold plate and teef",
+   "Mek": "'Eavy Plates (carapace inplate), welding mask",
+   "Tankbusta": "'Eavy Plates (carapace inplate), a blast-plate",
+   "Bomb-squig Boy": "'Eavy Plates (carapace inplate), a blast-plate",
+   "Skarboy": "'Eavy Plates (carapace inplate)",
+   "Big Skarboy": "'Eavy Plates (carapace inplate)",
+   "Burna Boy": "Flak 'Ide, layers of it (reinforced flak), welding mask: fire can't set him alight",
+   "Runtherd": "Flak 'Ide, layers of it (reinforced flak), bitten through and mended",
+   "Beast Snagga": "Flak 'Ide, layers of it (reinforced flak), off something enormous",
+   "Kommando": "Studded 'Ide (flak), painted and muffled",
+   "Stormboy": "Studded 'Ide (flak), a uniform with real buttons",
+   "Deffkopta pilot": "Studded 'Ide (flak), goggles",
+   "Painboy": "Studded 'Ide (flak), a butcher's apron",
+   "Weirdboy": "'Ide an' Rags, no armour; bells and copper",
+   "Squig rider": "Flak 'Ide, layers of it (reinforced flak)",
+   "Warbiker": "Studded 'Ide (flak), goggles",
+   "Ammo runt": "No armour (a gretchin: 20 HP)"
+  }
+ }
+}

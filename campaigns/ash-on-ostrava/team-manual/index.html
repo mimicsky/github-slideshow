@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team manual</title>
+<meta name="claude:search" content="A team manual for a Warhammer 40k tabletop campaign: a roster of 25 soldiers with stats, health, traits, background and a kit box listing every gun, blade and piece of armor each one carries. A workbench tab picks any gun, shows its open slots, lists the attachments that fit, and saves builds with notes. Red and brass look. Also: party tracker, squad roster, character sheets, gun builder, loadout planner.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Saira:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191213);--ink:light-dark(#1d1516,#f3eae6);--soft:light-dark(#6a5a5b,#b9a7a3);--line:light-dark(#e4d9d7,#3b2b2c);--red:#7d1a1f;--deep:#5d1116;--brass:#e0a93b;--tint:light-dark(#f8f1ef,#241a1b);--link:light-dark(#8f1f25,#ff9d8f);--bar:light-dark(#b27d1f,#e0a93b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(4vw,16px)}.in{max-width:1240px;margin:0 auto}
+h1,h2,h3,h4{font-family:"Saira Condensed",Impact,sans-serif;font-weight:700;line-height:1.08;margin:0}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+header{background:var(--red);color:#fff;padding-top:24px}
+h1{font-size:clamp(36px,7vw,56px)}
+header p{margin:6px 0 16px;color:#fbe3dc;max-width:90ch}
+nav{display:flex;gap:6px}
+nav a{display:flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px 6px 0 0;background:var(--deep);color:#fff;text-decoration:none;font-weight:600}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+#strip{display:flex;gap:4px;overflow-x:auto;padding:14px 0 12px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+#strip a{flex:0 0 96px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;border-radius:6px;color:inherit;text-decoration:none;font-weight:600;font-size:14px;line-height:1.2;text-align:center}
+#strip a[aria-current=true]{background:var(--red);color:#fff}
+.pl{display:block;width:76px;height:40px}
+main{padding-block:26px 72px}
+h2{font-size:clamp(28px,4.5vw,38px);margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 20px;max-width:90ch}
+/* everyone */
+#board{list-style:none;margin:0;padding:0}
+#board .g{font:700 22px/1.1 "Saira Condensed",Impact,sans-serif;padding:26px 0 8px;border-bottom:3px solid var(--red)}
+#board a{display:grid;grid-template-columns:84px minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.7fr);gap:4px 18px;align-items:center;padding:12px 6px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+#board a:hover{background:var(--tint)}
+#board b{display:block;font-size:18px;line-height:1.2}
+#board small{display:block}#board small,.sm{font-size:14px;color:var(--soft);line-height:1.35}
+.hp{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;white-space:nowrap}
+.hp i{flex:0 0 64px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}.hp i::before{content:"";display:block;height:100%;width:var(--w);background:var(--bar)}
+.hp.hurt i::before{background:#c8372d}.hp.hurt{color:var(--link)}
+.up{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}.up span{font-size:13px;font-weight:600;background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:0 6px}
+#board a:hover .up span{background:var(--bg)}
+/* one person */
+.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;align-items:center;margin-bottom:22px}
+.who .pl{width:152px;height:80px}
+.who h2{margin:0;font-size:clamp(34px,6vw,52px)}
+.who p{margin:2px 0 0}
+.now{background:var(--red);color:#fff;border-radius:6px;padding:12px 16px;margin-bottom:26px;max-width:none}.now b{display:block;font-size:14px;color:#fbd9a0;font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 44px;align-items:start}
+.sec{margin-bottom:26px}.sec h3{font-size:22px;margin-bottom:8px}.sec p{margin:0;max-width:68ch}
+.st{display:grid;grid-template-columns:42px minmax(0,1fr) 46px 34px 44px;gap:0 10px;align-items:center;min-height:34px;border-bottom:1px solid var(--line)}
+.st b{font-weight:600}.st i{height:12px;background:var(--line);border-radius:3px;overflow:hidden}.st i::before{content:"";display:block;height:100%;width:var(--w);background:var(--bar)}
+.st span{text-align:right;font-variant-numeric:tabular-nums}.st em{font-style:normal;font-weight:600;text-align:right}.st small{font-size:13px;color:var(--soft);text-align:right}
+dl{margin:0}.tr{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:2px 12px;padding:7px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
+.bad dt{color:var(--link)}
+.kit{border:3px solid var(--red);border-radius:8px;overflow:hidden}
+.kit>h3{background:var(--red);color:#fff;font-size:24px;padding:10px 18px 12px}
+.kit>div{padding:14px 18px;border-bottom:1px solid var(--line)}.kit>div:last-child{border:0}
+.kit h4{font-size:20px;margin-bottom:6px}
+.it{padding:10px 0;border-top:1px solid var(--line)}.it:first-of-type{border:0;padding-top:0}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px;align-items:baseline}.hd b{font-size:17px}
+.it p{margin:0;font-size:15px}.it ul,.pl2{margin:4px 0 0;padding-left:18px;font-size:15px}
+.pl2{margin:0;font-size:16px}.pl2 li{margin:3px 0}
+.lk{display:inline-flex;align-items:center;min-height:44px;color:var(--link);font-weight:600;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.pg{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:12px;margin-top:20px}
+/* workbench */
+.pickg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:20px}
+label{display:block;font-weight:600;font-size:15px}
+input,select,textarea{width:100%;min-height:46px;margin-top:4px;padding:9px 12px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);font-size:16px;font-weight:400}
+textarea{min-height:150px;line-height:1.5;resize:vertical;display:block}
+#hits{list-style:none;margin:-8px 0 18px;padding:0;border:1px solid var(--line);border-radius:6px;max-height:300px;overflow:auto}
+#hits button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:var(--bg);padding:10px 14px;min-height:46px}#hits button:hover{background:var(--tint)}
+.sheet{border:3px solid var(--red);border-radius:8px;overflow:hidden}
+.top{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px 32px;align-items:center;padding:20px 22px}
+.top svg.gun{display:block;width:100%;max-height:270px}
+.top h2{margin:0;font-size:clamp(28px,4.4vw,42px)}.top p{margin:6px 0 0;color:#fbe3dc;max-width:62ch;font-size:15px}
+.nums{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px}.nums div{font-size:14px;color:#fbd9a0}.nums b{display:block;color:#fff;font-size:20px;line-height:1.2}
+.gun g[data-s]{cursor:pointer}
+.body{padding:20px 22px}
+.body h3{font-size:26px;margin-bottom:2px}.body>.sm{margin:0 0 10px}
+.sl{border-top:1px solid var(--line)}
+.sl>button,.sl>.fix{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) auto;gap:2px 16px;align-items:center;width:100%;min-height:54px;padding:8px 6px;border:0;background:none;text-align:left}
+.sl>button:hover{background:var(--tint)}
+.sl b{font:700 19px/1.15 "Saira Condensed",Impact,sans-serif}
+.sl .v{line-height:1.35}.sl .v small{display:block;font-size:14px;color:var(--soft)}
+.sl .v.e{color:var(--soft)}
+.sl .n{font-size:14px;color:var(--link);font-weight:600;white-space:nowrap}
+.sl b::before{content:"";display:inline-block;width:12px;height:12px;margin-right:10px;border:2px solid var(--soft);border-radius:50%;vertical-align:0}.sl.full b::before{background:var(--brass);border-color:var(--bar)}
+.op{list-style:none;margin:0 0 12px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--tint)}
+.op button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;min-height:46px;line-height:1.35}
+.op li:last-child button{border:0}.op button:hover:not(:disabled){background:var(--bg)}
+.op button[aria-pressed=true]{background:var(--brass);color:#1d1516}.op button[aria-pressed=true] small{color:#1d1516}
+.op button:disabled{opacity:.62;cursor:not-allowed}
+.op .hd small{font-size:13px;color:var(--soft)}.op p{margin:2px 0 0;font-size:15px}
+.more{border-top:1px solid var(--line)}.more>summary{min-height:52px;display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer;color:var(--link);list-style:none}.more>summary::-webkit-details-marker{display:none}.more>summary::after{content:"Show";text-decoration:underline;text-underline-offset:3px}.more[open]>summary::after{content:"Hide"}
+.idea{border-top:3px solid var(--red);margin-top:18px;padding-top:18px}
+.idea .two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin:12px 0 14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.bt{min-height:48px;padding:0 20px;border-radius:6px;border:2px solid var(--red);background:var(--bg);font-weight:600}.bt.p{background:var(--red);color:#fff}
+#say{min-height:24px;margin:10px 0 0;font-weight:600}
+#saved{list-style:none;margin:10px 0 0;padding:0}
+#saved li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+#saved b{font-size:18px}#saved p{margin:0;font-size:15px}#saved .acts{margin:0}
+@media(max-width:820px){
+ #board a{grid-template-columns:76px minmax(0,1fr) auto;gap:4px 12px}#board .c3{grid-column:2/4}#board .c4{grid-column:2/4}#board .hpw{grid-column:3;grid-row:1}
+ .cols,.top{grid-template-columns:minmax(0,1fr)}
+ .cols .kc{order:0}
+ .pickg{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+ .who{grid-template-columns:minmax(0,1fr)}.who .pl{width:130px;height:68px}
+ .top,.body{padding:16px 14px}.kit>div,.kit>h3{padding-inline:14px}
+ .sl>button,.sl>.fix{grid-template-columns:minmax(0,1fr) auto}.sl .v{grid-column:1/3;grid-row:2}.sl .n{grid-column:2;grid-row:1}
+ .idea .two,#saved li{grid-template-columns:minmax(0,1fr)}
+ .hp i{flex-basis:38px}.tr{grid-template-columns:minmax(0,1fr)}
+ .st{grid-template-columns:38px minmax(0,1fr) 42px 30px 40px;gap:0 7px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<header class="band"><div class="in">
+<h1>The Light</h1>
+<p id="asof">Opening the manual.</p>
+<nav aria-label="Sections"><a href="#everyone" id="n1">The team</a><a href="#workbench" id="n2">Workbench</a></nav>
+</div></header>
+<div class="band" id="sw"><div class="in"><div id="strip" aria-label="Pick someone"></div></div></div>
+<main class="band"><div class="in">
+<section id="v-all"><h2>Where everyone's at</h2><p class="lead">Tap anyone for their full profile and what they carry. The small tags are what grew at the last tally.</p><ul id="board"></ul></section>
+<section id="v-one" hidden></section>
+<section id="v-bench" hidden>
+<h2>Workbench</h2><p class="lead">Pick a gun, tap a slot, and put something in it. Only parts that fit that gun show up.</p>
+<div class="pickg">
+<label for="from">Whose, or what kind<select id="from"></select></label>
+<label for="gun">Gun<select id="gun"></select></label>
+<label for="q">Or search by name<input id="q" type="search" autocomplete="off" placeholder="Hellgun, Centurion, Kell"></label>
+</div>
+<ul id="hits" hidden></ul>
+<div class="sheet"><div class="top" id="top"></div>
+<div class="body"><h3>Open slots</h3><p class="sm" id="cnt"></p><div id="slots"></div>
+<div class="idea"><h3>Workbench ideas and mods</h3><p class="sm">Your own designs, in your own words. Anything that isn't on the list goes here.</p>
+<label for="ideas" hidden>Workbench ideas and mods</label><textarea id="ideas" aria-label="Workbench ideas and mods" placeholder="Triple vents down the barrel, a clip on the hinge, a name for it"></textarea>
+<div class="two"><label for="bname">Name this build<input id="bname" autocomplete="off" maxlength="80"></label><label for="bfor">Who it's for<select id="bfor"></select></label></div>
+<div class="acts"><button class="bt p" id="save">Save build</button><button class="bt" id="copy">Copy as text</button><button class="bt" id="clear">Start over</button><button class="bt" id="undo" hidden>Undo</button></div><p id="say" role="status"></p></div></div></div>
+<h2 style="margin-top:40px">Saved builds</h2><p class="lead" id="sinfo">Looking for your saved builds.</p><ul id="saved"></ul>
+</section>
+</div></main>
+<script src="art.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RAR={C:'Common',U:'Uncommon',R:'Rare'},ST=['STR','DEX','CON','INT','WIS','CHA'];
+let D=null,B=null,by={},builds=[],db=null,local=true,undo=null,openSlot='',moreOpen=false,editing='';
+let cur={g:'',slots:{},ideas:'',name:'',for:''};
+/* ---- shoulder plates: rank on the left one, role on the right */
+const K='#17181a',star=(r1,r2,n,cx,cy,o=0)=>Array.from({length:n*2},(_,i)=>{const a=Math.PI*(i/n)-Math.PI/2+o,r=i%2?r2:r1;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1)}).join('L');
+const ln=(d,w=4)=>`<path d="${d}" fill="none" stroke="${K}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`,fl=d=>`<path d="${d}" fill="${K}"/>`;
+const burst='M20 47L25 39 17 36 26 31 21 21 31 26 34 14 38 26 48 20 43 31 52 35 44 39 49 47Z';
+const arrow=(a,x=34,y=44)=>`<g transform="rotate(${a} ${x} ${y})">${fl(`M${x-2.6} ${y}V${y-18}h-5L${x} ${y-30}l7.6 12h-5V${y}Z`)}</g>`;
+const SYM={flag:ln('M24 16V48',3.6)+fl('M25 17H47L41 24 47 31H25Z'),x:ln('M23 21L45 45M45 21L23 45',6),shield:fl('M21 18Q34 22 47 18V32Q46 44 34 50 22 44 21 32Z'),cross:fl('M29.5 17h9v11h11v9h-11v11h-9V37h-11v-9h11Z'),
+swords:ln('M21 18L45 46M47 18L23 46',3.6)+ln('M37 45L47 37M31 45L21 37',3.6),burst:fl(burst),burst0:`<path d="${burst}" fill="none" stroke="${K}" stroke-width="2.6" stroke-linejoin="round"/>`,
+rings:`<circle cx="34" cy="33" r="14" fill="none" stroke="${K}" stroke-width="3.6"/><circle cx="34" cy="33" r="6" fill="none" stroke="${K}" stroke-width="3.6"/>`,
+crosshair:`<circle cx="34" cy="33" r="11" fill="none" stroke="${K}" stroke-width="3.4"/>`+ln('M34 15V26M34 40V51M16 33H27M41 33H52',3.4),
+bullet:ln('M18 48L34 16 50 48',4.4)+fl('M30 48V37Q30 31 34 28 38 31 38 37V48Z'),dagger:fl('M18 23H50V28H37V44L34 51 31 44V28H18Z'),
+recon:arrow(0)+arrow(-48)+arrow(48),arrows:`<g transform="translate(-1 4) scale(1 .98)">${arrow(26,24,46)}${arrow(-26,44,46)}</g>`,
+pilot:fl('M14 33L25 23V28H43V23L54 33 43 43V38H25V43Z')+`<circle cx="34" cy="31" r="8.4" fill="#8f9294"/><circle cx="34" cy="30" r="6.6" fill="${K}"/><rect x="30.6" y="34" width="6.8" height="5" fill="${K}"/><circle cx="31.6" cy="30" r="1.7" fill="#8f9294"/><circle cx="36.4" cy="30" r="1.7" fill="#8f9294"/>`,
+cog:`<path d="M${star(16,12,9,34,33)}Z" fill="${K}"/><circle cx="34" cy="33" r="5.4" fill="#8f9294"/>`,check:`<rect x="22" y="20" width="25" height="25" fill="none" stroke="${K}" stroke-width="3.6"/>`+ln('M28 33l5 6 9-13',4),box:`<rect x="23" y="21" width="23" height="23" fill="none" stroke="${K}" stroke-width="4"/>`,
+I:fl('M23 15H45V20H38.5V45H45V50H23V45H29.500V20H23Z')+ln('M24 26H44M24 32.500H44M24 39H44',2.8)};
+const plate=b=>`<path d="M5 53Q2 11 34 7 66 11 63 53 34 63 5 53Z" fill="#fff"/><path d="M10 50Q8 16 34 12 60 16 58 50 34 57 10 50Z" fill="#8f9294"/><path d="M44 14.500Q59 21 58 50 52 53 44 54 52 34 44 14.500Z" fill="#7b7e81"/>${b}<path d="M5 53Q2 11 34 7 66 11 63 53 34 63 5 53Z" fill="none" stroke="#4d4f52" stroke-width="1.4"/>`;
+const lines=n=>n===.5?ln('M34 20V34',5):n?Array.from({length:n},(_,i)=>ln(`M${34+(i-(n-1)/2)*11} 20V47`,5)).join(''):'';
+const plates=p=>`<svg class="pl" viewBox="0 0 136 66" aria-hidden="true">${plate(lines(p.lines))}<g transform="translate(68 0)">${plate(SYM[p.sym]||'')}</g></svg>`;
+/* ---- people */
+const hp=p=>`<span class="hp${p.hp<50?' hurt':''}"><i style="--w:${p.hp*2}%"></i>${p.hp} ${E(p.hs)}</span>`;
+const up=p=>p.grew.length?`<span class="up">${p.grew.map(g=>`<span>${g[0]} +${g[1]}</span>`).join('')}</span>`:'';
+function board(){
+ const gs=[...new Set(D.crew.map(p=>p.group))];
+ $('board').innerHTML=gs.map(g=>`<li class="g">${E(g)}</li>`+D.crew.filter(p=>p.group===g).map(p=>`<li><a href="#${p.id}">${plates(p)}<span><b>${E(p.name)}</b><small>${E(p.rank)}. ${E(p.role)}</small></span><span class="hpw">${hp(p)}</span><span class="c3 sm">${p.guns.length?E(p.guns.slice(0,2).map(x=>x.n).join(', ')):''}${up(p)}</span><span class="c4 sm">${E(p.now)}</span></a></li>`).join('')).join('');
+ $('strip').innerHTML=D.crew.map(p=>`<a href="#${p.id}" data-p="${p.id}">${plates(p)}${E(p.name)}</a>`).join('');
+}
+const nums=s=>s.filter(x=>x[0]!=='Kind').map(([k,v])=>k==='Damage'?v+' damage':k==='Rounds'?(/pack|belt|burst/.test(v)?v:v+' rounds'):k==='Punch'?'punch '+v:k==='Shots'||k==='Swings'?v+' '+k.toLowerCase():k==='Kick'?'kick '+v:k==='Weight'?v.toLowerCase():k.toLowerCase()+' '+v).join(' · ');
+const item=(p,g)=>`<div class="it"><div class="hd"><b>${E(g.n)}</b><span class="sm">${E(g.ammo)}</span></div>${g.note?`<p>${E(g.note)}</p>`:''}${g.s.length?`<p class="sm">${E(nums(g.s))}</p>`:''}${g.fit.length?`<ul>${g.fit.map(f=>`<li><b>${E(f[1])}.</b> ${E(f[2])}</li>`).join('')}</ul>`:''}${g.w!=null?`<button class="lk" data-own="${g.w}">Put it on the workbench</button>`:''}</div>`;
+function person(id){
+ const i=D.crew.findIndex(p=>p.id===id),p=D.crew[i],a=D.crew[(i+D.crew.length-1)%D.crew.length],z=D.crew[(i+1)%D.crew.length],grew=Object.fromEntries(p.grew);
+ const mine=builds.filter(b=>b.for===p.id),fact=[p.pron,p.age&&(isNaN(p.age)?p.age.toLowerCase():p.age+' years old'),'joined '+p.joined.replace(/^(Day|Season|Founder)/,m=>m==='Founder'?'as a founder':m)].filter(Boolean).join(' · ');
+ const sec=(h,t)=>t?`<div class="sec"><h3>${h}</h3><p>${E(t)}</p></div>`:'';
+ $('v-one').innerHTML=`<div class="who">${plates(p)}<div><h2>${E(p.name)}</h2><p>${p.full!==p.name?E(p.full)+'. ':''}${E(p.rank)}. ${E(p.role)}.</p><p class="sm">${E(fact)}</p>${p.title?`<p class="sm">${E(p.title)}</p>`:''}</div></div>
+ <div class="now"><b>Right now</b>${E(p.now)}</div>
+ <div class="cols"><div>
+ <div class="sec"><h3>Health</h3>${hp(p).replace('</i>','</i>').replace(' '+E(p.hs),' of 50. '+E(p.hs))}</div>
+ <div class="sec"><h3>Stats</h3>${ST.map((s,k)=>p.st[k]==null?`<div class="st"><b>${s}</b><i style="--w:0%"></i><span class="sm">not tested</span></div>`:`<div class="st"><b>${s}</b><i style="--w:${p.st[k]/1.1}%"></i><span>${p.st[k]}</span><em>+${Math.floor(p.st[k]/10)}</em><small>${grew[s]?'▲ '+grew[s]:''}</small></div>`).join('')}<p class="sm" style="margin-top:6px">The bonus is what goes on the roll. ▲ is what the last tally added, day ${D.day}.</p></div>
+ <div class="sec"><h3>Traits</h3><dl>${p.traits.map(t=>`<div class="tr${t[2]?' bad':''}"><dt>${E(t[0])}</dt><dd>${E(t[1])}</dd></div>`).join('')}</dl></div>
+ ${sec('Good at',p.spec)}${sec('Training',p.train)}${sec('Background',p.bg)}${sec('What they\'re like',p.per)}${sec('How they talk',p.talk)}
+ </div><div class="kc"><div class="kit"><h3>What ${E(p.name)} carries</h3>
+ ${p.guns.length?`<div><h4>Guns</h4>${p.guns.map(g=>item(p,g)).join('')}</div>`:''}${p.melee.length?`<div><h4>Blades and melee</h4>${p.melee.map(g=>item(p,g)).join('')}</div>`:''}
+ ${p.armor.length?`<div><h4>Armor</h4><ul class="pl2">${p.armor.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}${p.carry.length?`<div><h4>On them</h4><ul class="pl2">${p.carry.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}
+ ${p.builds.length||mine.length?`<div><h4>Schematics and builds</h4><ul class="pl2">${p.builds.map(b=>`<li><b>No. ${b[0]}, ${E(b[1])}.</b> ${E(b[2])}.</li>`).join('')}${mine.map(b=>`<li>On your workbench: <button class="lk" data-open="${E(b.id)}">${E(b.name)}</button></li>`).join('')}</ul></div>`:''}
+ </div></div></div>
+ <div class="pg"><a class="lk" href="#${a.id}">Back to ${E(a.name)}</a><a class="lk" href="#${z.id}">Next: ${E(z.name)}</a></div>`;
+}
+/* ---- workbench */
+const key=o=>o.own!=null?'own:'+B.own[o.own].o+':'+B.own[o.own].n:'book:'+B.guns[o.g].n;
+function find(k){
+ const own=B.own.find(o=>'own:'+o.o+':'+o.n===k);
+ if(own)return{k,n:own.n,base:B.guns[own.b],fit:own.f,s:own.s,own,kind:own.k};
+ const g=B.guns.find(g=>'book:'+g.n===k);return g?{k,n:g.n,base:g,fit:[],s:g.s,own:null,kind:g.k}:null;
+}
+const partBy=k=>by[k];
+/* what sits in each slot right now, and which slots another part shuts */
+function state(G){
+ const s={},shut={},have=new Set();
+ G.base.b.forEach(([sl,n,e])=>s[sl]={t:'built',n,e});
+ G.fit.forEach(([sl,n,e])=>{if(sl)s[sl]={t:'on',n,e}});
+ Object.entries(cur.slots).forEach(([sl,k])=>{if(s[sl]?.t==='built')return;if(k==='none'){delete s[sl];return}const p=partBy(k);if(p)s[sl]={t:'new',n:p.n,e:p.e,k,p}});
+ if(G.base.sc)have.add('scope');
+ Object.values(s).forEach(x=>{if(x.k)have.add(x.k);if(B.scopes.includes(x.k)||/scope|low-light/i.test(x.n)&&x.t!=='new')have.add('scope');if(/hair trigger/i.test(x.n))have.add('hair');if(/bayonet/i.test(x.n))have.add('bayonet')});
+ Object.entries(s).forEach(([sl,x])=>(B.blocks[x.k]||[]).forEach(o=>shut[o]=x.n));
+ return{s,shut,have};
+}
+function slotsOf(G){
+ const m={};B.fits[G.base.f].forEach(i=>{const p=B.parts[i];(m[p.s]??=[]).push(p)});
+ const S=state(G);Object.entries(B.opens).forEach(([k,[a,b]])=>{if(S.have.has(k)&&m[a])m[b]=m[a]});
+ [...G.base.b.map(x=>x[0]),...G.fit.map(x=>x[0]).filter(Boolean)].forEach(sl=>m[sl]??=[]);
+ return{m,S,order:B.order.filter(s=>m[s])};
+}
+const okPart=(p,sl,S)=>{
+ if(p.nd&&!S.have.has(p.nd))return'Needs '+({scope:'a scope',hair:'a hair trigger',bayonet:'a bayonet'}[p.nd]||'the '+(partBy(p.nd)?.n.toLowerCase()||p.nd))+' first';
+ for(const o of B.blocks[p.k]||[])if(S.s[o])return'Needs the '+B.names[o].toLowerCase()+' slot empty too';
+ for(const[a,l]of Object.entries(B.excl))for(const b of l){if(p.k===a&&S.have.has(b))return"Won't share a gun with the "+partBy(b).n.toLowerCase();if(p.k===b&&S.have.has(a))return"Won't share a gun with the "+partBy(a).n.toLowerCase()}
+ return''};
+function art(G){
+ const h=(G.kind+' '+G.base.n+' '+G.n).toLowerCase(),c=B.ch[G.base.c]||'';
+ const R=[[/refractor|field|halo|rosarius|aegis/,'refractor'],[/shield|pavise|palisade|buckler/,'riot'],[/chain ?axe|butcher/,'chainaxe'],[/chain|eviscerator|requiem|twinbite|shameholder/,'chainsword'],[/power (sword|falchion|knife|sabre)|force sword|relic blade/,'powersword'],[/shovel|entrenching/,'shovel'],[/\baxe|cleaver/,'axe'],[/hammer|maul/,'hammer'],[/mace|baton|club|pernach|morning star|truncheon/,'mace'],[/crossbow/,'crossbow'],[/compound/,'compound'],[/\bbow\b/,'bow'],
+ [/flamer|torch|incinerator/,'flamer'],[/plasma pistol|needle ?r|rite maker/,'plaspistol'],[/plasma|melta/,'plasgun'],[/needle pistol/,'block'],[/bolt pistol/,'boltpistol'],[/storm ?bolter/,'stormbolter'],[/scattergun|shotlas/,'coachman'],[/sawn|double-barrel|over-under|coachman/,'coachman'],[/drum-fed|auto-shotgun|revolving|rotary-tube/,'sweeper'],[/shotgun/,'pump'],[/hell ?gun|hot-shot|hell complete|hell modular/,'hellgun'],[/las ?carbine|las-smg/,'lascarbine'],[/revolver|hand cannon/,'revolver'],[/laspistol|hellpistol|las pistol|las luger/,'boltpistol'],[/heavy stub pistol|centurion/,'centurion'],[/pistol/,'block'],[/machine pistol|hornet/,'uzi'],[/smg|submachine/,'gyre'],[/rotary|whirlwind/,'whirlwind'],[/launcher|mortar|rocket|missile/,'rocket'],[/stubber|machine gun|lmg|autocannon|multilaser|lascannon/,'stubber'],[/anti-materiel/,'breaker'],[/sniper|marksman|long-las|headhunter/,'longwatch'],[/bullpup/,'viper'],[/lever|hunting|battle rifle|bolt-action/,'sergeant'],[/columnus/,'columnus'],[/autogun/,'agripinaa'],[/\blas|lasgun/,'lasgun'],[/bolt/,'boltgun']];
+ let z=(R.find(r=>r[0].test(h))||[])[1];
+ if(!z)z={'Blades and axes':'sword','Clubs and hammers':'mace','Chain and power weapons':'powersword','Scrap guns':'rattlecan','Submachine guns':'uzi','Shotguns':'pump','Las guns and hellguns':'lasgun','Pistols':'block'}[c]||(G.base.c===''?'sword':'agripinaa');
+ return[Z[z],/^(block|centurion|revolver|boltpistol|plaspistol)$/.test(z)];
+}
+const DOT={optic:[50,7],mount:[63,7],laser:[88,16],barrel:[98,24],muzzle:[115,24],under:[82,38],handguard:[74,28],bayonet:[106,38],grip:[37,46],stock:[12,28],mag:[56,48],trigger:[47,38]},DOTP={optic:[44,8],mount:[60,8],laser:[64,36],barrel:[62,19],muzzle:[86,20],under:[74,36],handguard:[70,28],bayonet:[84,34],grip:[14,40],stock:[2,26],mag:[12,54],trigger:[37,40]};
+function draw(G,order,S){
+ const[a,short]=art(G),lie=a[0]==='\u0001',DT=short?DOTP:DOT;
+ const dots=lie?order.filter(s=>DT[s]).map(s=>{const[x,y]=DT[s],f=S.s[s]||S.shut[s];return`<g data-s="${s}"><title>${E(B.names[s])}</title><circle cx="${x}" cy="${y}" r="6" fill="transparent"/><circle cx="${x}" cy="${y}" r="2.500" fill="${f?'#e0a93b':'#5d1116'}" stroke="#fff" stroke-width="1"/></g>`}).join(''):'';
+ return lie?`<svg class="gun" viewBox="${short?'-14 0 116 62':'-2 0 124 62'}" role="img" aria-label="Drawing of the gun with its slots marked">${a.slice(1)}${dots}</svg>`:`<svg class="gun" viewBox="0 0 122 62" role="img" aria-label="Drawing of the weapon"><g transform="translate(0 61) rotate(-90) translate(0 0)"><g transform="translate(60 0) scale(-1 1) translate(0 1)">${a}</g></g></svg>`;
+}
+function bench(){
+ let G=find(cur.g);if(!G){cur.g='own:tamsin:Vigil';cur.slots={};G=find(cur.g)}
+ const{m,S,order}=slotsOf(G);
+ const owner=G.own&&D.crew.find(p=>p.id===G.own.o);
+ $('top').innerHTML=`${draw(G,order,S)}<div><h2>${E(G.n)}</h2><p>${owner?E(owner.name+"'s"+(G.kind&&G.kind!==G.n?'. '+G.kind:'')):E(G.kind||G.base.r)}</p>${!G.own&&G.base.d?`<p>${E(G.base.d)}</p>`:''}<div class="nums">${G.s.filter(x=>x[0]!=='Kind').map(([k,v])=>`<div>${E(k)}<b>${E(v)}</b></div>`).join('')}</div>${G.fit.some(f=>!f[0])?`<p>Already done to it: ${E(G.fit.filter(f=>!f[0]).map(f=>f[1]).join(', '))}.</p>`:''}</div>`;
+ const main=order.filter(s=>B.main.includes(s)),small=order.filter(s=>!B.main.includes(s));
+ const row=sl=>{
+  const x=S.s[sl],sh=S.shut[sl],n=m[sl].length,open=openSlot===sl;
+  if(x?.t==='built')return`<div class="sl full" id="s-${E(sl)}"><div class="fix"><b>${E(B.names[sl])}</b><span class="v">${E(x.n)}<small>${E(x.e)}</small></span><span class="n sm">Part of the gun</span></div></div>`;
+  if(sh)return`<div class="sl full" id="s-${E(sl)}"><div class="fix"><b>${E(B.names[sl])}</b><span class="v">Taken up<small>By the ${E(sh.toLowerCase())}</small></span><span></span></div></div>`;
+  const on=G.fit.find(f=>f[0]===sl);
+  const opt=(k,t,d,meta,dis,pr)=>`<li><button data-sl="${E(sl)}" data-k="${E(k)}" aria-pressed="${pr}"${dis?' disabled':''}><span class="hd"><b>${E(t)}</b><small>${E(meta)}</small></span>${d?`<p>${E(d)}</p>`:''}${dis?`<p><b>${E(dis)}.</b></p>`:''}</button></li>`;
+  const list=open?`<ul class="op">${on?opt('',on[1],on[2],'On it now','',x?.t==='on'):''}${opt(on?'none':'',on?'Take it off, leave it empty':'Leave it empty','','','',!x)}${m[sl].map(p=>opt(p.k,p.n,p.e,[RAR[p.r]||'',p.p?p.p.toLocaleString('en-US')+' Thrones':'',p.c?'made at the bench':'',p.g?'heretical, '+p.g:'',p.x?'xenos':''].filter(Boolean).join(', '),x?.k===p.k?'':okPart(p,sl,S),x?.k===p.k)).join('')}</ul>`:'';
+  return`<div class="sl${x?' full':''}" id="s-${E(sl)}"><button data-t="${E(sl)}" aria-expanded="${open}"><b>${E(B.names[sl])}</b><span class="v${x?'':' e'}">${x?E(x.n)+`<small>${E(x.e)}</small>`:'Open'}</span><span class="n">${open?'Close':n?n+(n===1?' part fits':' parts fit'):'Nothing else fits'}</span></button>${list}</div>`};
+ $('slots').innerHTML=main.map(row).join('')+(small.length?`<details class="more"${moreOpen||small.includes(openSlot)?' open':''}><summary>${small.length} smaller ${small.length===1?'place':'places'} to build on${(c=>c?', '+c+' filled':'')(small.filter(s=>S.s[s]||S.shut[s]).length)}</summary>${small.map(row).join('')}</details>`:'');
+ $('slots').querySelector('.more')?.addEventListener('toggle',e=>moreOpen=e.target.open);
+ const filled=order.filter(s=>S.s[s]||S.shut[s]).length,nw=Object.values(S.s).filter(x=>x.t==='new'),pay=nw.reduce((a,x)=>a+(x.p.p||0),0),np=nw.filter(x=>!x.p.p).length;
+ $('cnt').textContent=`${filled} of ${order.length} filled.`+(nw.length?` ${nw.length} new ${nw.length===1?'part':'parts'}${pay?', about '+pay.toLocaleString('en-US')+' Thrones':''}${np&&pay?`, plus ${np} with no price yet`:''}.`:'');
+}
+function picks(){
+ const G=find(cur.g),f=G.own?'o:'+G.own.o:'c:'+G.base.c;
+ $('from').innerHTML=`<optgroup label="The Light">${D.crew.filter(p=>B.own.some(o=>o.o===p.id)).map(p=>`<option value="o:${p.id}">${E(p.name)}</option>`).join('')}</optgroup><optgroup label="Any gun">${B.ch.map((c,i)=>B.guns.some(g=>g.c===i)?`<option value="c:${i}">${E(c)}</option>`:'').join('')}</optgroup>`;
+ $('from').value=f;guns(f);$('gun').value=cur.g;
+}
+function guns(f){
+ const v=f.slice(2),L=f[0]==='o'?B.own.filter(o=>o.o===v).map(o=>['own:'+o.o+':'+o.n,o.n]):B.guns.filter(g=>String(g.c)===v&&!g.hide).map(g=>['book:'+g.n,g.n+(g.k?', '+g.k.toLowerCase():'')]);
+ $('gun').innerHTML=L.map(([k,n])=>`<option value="${E(k)}">${E(n)}</option>`).join('');return L[0]?.[0];
+}
+const fields=()=>{$('ideas').value=cur.ideas;$('bname').value=cur.name;$('bfor').value=cur.for};
+const keep=()=>{try{localStorage.setItem('light-bench',JSON.stringify({cur,editing}))}catch{}};
+function load(k,o={}){cur={g:k,slots:{},ideas:'',name:'',for:k.startsWith('own:')?k.split(':')[1]:'',...o};openSlot='';picks();fields();bench();keep()}
+const dirty=()=>Object.keys(cur.slots).length||cur.ideas.trim();
+function change(k){if(dirty()){undo=JSON.parse(JSON.stringify({cur,editing}));$('undo').hidden=false;say("Switched guns. Undo brings back the build you had open.")}editing='';$('save').textContent='Save build';load(k)}
+function say(t){$('say').textContent=t}
+function text(b=cur){
+ const old=cur;cur=b;const G=find(b.g);if(!G){cur=old;return b.name||''}const{S,order}=slotsOf(G);cur=old;
+ const w=D.crew.find(p=>p.id===b.for);
+ return[(b.name||G.n)+(w?', for '+w.name:''),'Gun: '+G.n+(G.kind&&G.kind!==G.n?' ('+G.kind+')':''),...order.filter(s=>S.s[s]).map(s=>B.names[s]+': '+S.s[s].n+(S.s[s].t==='new'?' (new)':'')),b.ideas.trim()?'Workbench ideas and mods: '+b.ideas.trim():''].filter(Boolean).join('\n');
+}
+/* ---- saved builds */
+const LS='light-builds',getL=()=>{try{return JSON.parse(localStorage.getItem(LS))||[]}catch{return[]}},setL=l=>{try{localStorage.setItem(LS,JSON.stringify(l));return true}catch{return false}};
+const newId=()=>'b'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const clean=b=>({name:String(b.name||''),g:String(b.g||''),slots:b.slots&&typeof b.slots==='object'?{...b.slots}:{},ideas:String(b.ideas||''),for:String(b.for||''),at:Number(b.at)||0});
+function list(){
+ builds.sort((a,b)=>b.at-a.at);
+ $('sinfo').textContent=builds.length?(local?'Saved on this device only.':'Saved with the manual, so they show up on any device you sign in on.'):'Nothing saved yet. Build something above and tap Save build.';
+ $('saved').innerHTML=builds.map(b=>{const G=find(b.g),w=D.crew.find(p=>p.id===b.for),n=Object.values(b.slots).filter(k=>partBy(k)).length;return`<li><div><b>${E(b.name)}</b><p class="sm">${E([G?G.n:'',w?'for '+w.name:'',n+(n===1?' new part':' new parts'),b.at?new Date(b.at).toLocaleDateString(undefined,{month:'short',day:'numeric'}):''].filter(Boolean).join(' · '))}</p>${b.ideas?`<p>${E(b.ideas.length>140?b.ideas.slice(0,140)+'…':b.ideas)}</p>`:''}</div><div class="acts"><button class="bt" data-open="${E(b.id)}">Open</button><button class="bt" data-del="${E(b.id)}">Delete</button></div></li>`}).join('');
+}
+async function put(id,b){if(db&&!local){await db.doc('builds/'+id).set({...b,text:text(b)})}else{const l=getL().filter(x=>x.id!==id);l.push({id,...b});if(!setL(l))throw 0;builds=l;list()}}
+async function drop(id){if(db&&!local)await db.doc('builds/'+id).delete();else{const l=getL().filter(x=>x.id!==id);setL(l);builds=l;list()}}
+async function store(){
+ builds=getL();list();
+ try{db=await claude.use('db')}catch{db=null}
+ if(!db){list();return}
+ let first=true;const t=setTimeout(()=>{if(first)$('sinfo').textContent="Can't reach your saved builds yet. Still trying."},10000);
+ db.collection('builds').onSnapshot(async s=>{
+  local=false;builds=s.docs.map(d=>({id:d.id,...clean(d.data())}));list();
+  if(first&&!s.metadata.fromCache){first=false;clearTimeout(t);const l=getL();if(l.length){try{for(const x of l)await db.doc('builds/'+x.id).set({...clean(x),text:text(clean(x))});setL([])}catch{}}}
+ },()=>{clearTimeout(t);local=true;builds=getL();list()});
+}
+/* ---- where we are */
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1)),p=D.crew.find(x=>x.id===h),w=h==='workbench';
+ $('v-all').hidden=!!p||w;$('v-one').hidden=!p;$('v-bench').hidden=!w;$('sw').hidden=!p;
+ $('n1').toggleAttribute('aria-current',false);$('n2').toggleAttribute('aria-current',false);$(w?'n2':'n1').setAttribute('aria-current','page');
+ if(p){person(h);document.querySelectorAll('#strip a').forEach(a=>{const on=a.dataset.p===h;a.setAttribute('aria-current',on);if(on)$('strip').scrollTo({left:a.offsetLeft-$('strip').offsetLeft-$('strip').clientWidth/2+48})})}
+ if(w&&!B)$('cnt').textContent='Opening the workbench.';
+}
+let last='';addEventListener('hashchange',()=>{route();const p=location.hash;if(p!==last){last=p;scrollTo({top:p&&p!=='#everyone'?document.querySelector('nav').getBoundingClientRect().top+scrollY-10:0,behavior:'instant'})}});
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button,[data-s]');if(!b)return;const d=b.dataset;
+ if(d.own!=null&&B){const o=B.own[d.own];change('own:'+o.o+':'+o.n);location.hash='workbench'}
+ else if(d.hit!=null){$('q').value='';$('hits').hidden=true;change(d.hit)}
+ else if(d.s){openSlot=d.s;bench();$('s-'+d.s)?.scrollIntoView({block:'center'})}
+ else if(d.t!=null){openSlot=openSlot===d.t?'':d.t;bench();$('s-'+d.t)?.querySelector('button')?.focus({preventScroll:true})}
+ else if(d.sl!=null){const n={...cur.slots};if(d.k)n[d.sl]=d.k;else delete n[d.sl];cur.slots=n;
+  for(let i=0;i<4;i++){const S=state(find(cur.g));let hit=0;for(const[sl,k]of Object.entries(cur.slots)){const p=partBy(k);if(p&&(p.nd&&!S.have.has(p.nd)||sl==='laser2'&&!S.have.has('railclad'))){delete cur.slots[sl];hit=1}}if(!hit)break}
+  openSlot='';say('');bench();keep();$('s-'+d.sl)?.querySelector('button')?.focus({preventScroll:true})}
+ else if(d.open!=null){const x=builds.find(y=>y.id===d.open);if(!x)return;if(!find(x.g)){say("That gun isn't in the book any more.");return}if(dirty()&&editing!==x.id){undo=JSON.parse(JSON.stringify({cur,editing}));$('undo').hidden=false}editing=x.id;load(x.g,clean(x));$('save').textContent='Save changes';say('Opened '+x.name+'.');if(location.hash!=='#workbench')location.hash='workbench';else $('v-bench').scrollIntoView()}
+ else if(d.del!=null){if(b.textContent!=='Really delete?'){b.textContent='Really delete?';setTimeout(()=>{if(b.isConnected)b.textContent='Delete'},4000);return}const x=builds.find(y=>y.id===d.del);try{await drop(d.del);if(editing===d.del){editing='';$('save').textContent='Save build'}say('Deleted '+(x?x.name:'it')+'.')}catch{say("Couldn't delete it. Try again.")}}
+ else if(b.id==='save'){const G=find(cur.g);cur.name=$('bname').value.trim()||G.n+', rebuilt';$('bname').value=cur.name;const id=editing||newId();b.disabled=true;try{await put(id,{...clean(cur),at:Date.now()});editing=id;$('save').textContent='Save changes';say('Saved '+cur.name+(local?' on this device.':'.'))}catch{say("Couldn't save it. Try again in a moment.")}b.disabled=false;keep()}
+ else if(b.id==='copy'){try{await navigator.clipboard.writeText(text());say('Copied. Paste it anywhere.')}catch{say("Your browser wouldn't let me copy it.")}}
+ else if(b.id==='clear'){undo=JSON.parse(JSON.stringify({cur,editing}));$('undo').hidden=false;editing='';$('save').textContent='Save build';load(cur.g);say('Cleared. Undo brings it back.')}
+ else if(b.id==='undo'&&undo){editing=undo.editing;const c=undo.cur;undo=null;b.hidden=true;load(c.g,c);$('save').textContent=editing?'Save changes':'Save build';say('Back the way it was.')}
+});
+$('from').addEventListener('change',e=>{const k=guns(e.target.value);if(k)change(k)});
+$('gun').addEventListener('change',e=>change(e.target.value));
+$('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!q.length||!B){$('hits').hidden=true;return}
+ const ok=s=>q.every(w=>s.toLowerCase().includes(w)),L=[...B.own.map(o=>['own:'+o.o+':'+o.n,o.n+', '+D.crew.find(p=>p.id===o.o).name+"'s"]),...B.guns.filter(g=>!g.hide).map(g=>['book:'+g.n,g.n+(g.k?', '+g.k.toLowerCase():'')])].filter(x=>ok(x[1]));
+ $('hits').hidden=false;$('hits').innerHTML=L.slice(0,40).map(([k,n])=>`<li><button data-hit="${E(k)}">${E(n)}</button></li>`).join('')||'<li style="padding:12px 14px">No gun by that name.</li>'});
+$('ideas').addEventListener('input',e=>{cur.ideas=e.target.value;keep()});$('bname').addEventListener('input',e=>{cur.name=e.target.value;keep()});$('bfor').addEventListener('change',e=>{cur.for=e.target.value;keep()});
+async function start(was={}){
+ try{
+  D=await(await fetch('crew.json')).json();$('asof').textContent=D.asof+'. '+D.where;board();route();last=location.hash;
+  B=await(await fetch('bench.json')).json();B.parts.forEach(p=>by[p.k]=p);
+  $('bfor').innerHTML='<option value="">Nobody yet</option>'+D.crew.map(p=>`<option value="${p.id}">${E(p.name)}</option>`).join('');
+  let d=was.cur?was:null;if(!d)try{d=JSON.parse(localStorage.getItem('light-bench'))}catch{}
+  editing=d?.editing||'';const c=d?.cur;if(c&&find(c.g))load(c.g,clean(c));else load('own:tamsin:Vigil');if(editing)$('save').textContent='Save changes';
+  store();
+ }catch(e){$('asof').textContent="The manual didn't load. Refresh the page to try again.";console.error(e)}
+}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({cur,editing}));
+hot?.ready?hot.ready(d=>start(d||{})):start(hot?.data??{});
+}
+</script></body></html>
