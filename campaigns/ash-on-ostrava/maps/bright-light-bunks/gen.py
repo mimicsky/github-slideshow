@@ -16,7 +16,7 @@ def room(name,sub,body='',kind='',span=False):
 </div>'''
 def row(*r): return '\n'.join(r)
 C=chip
-bunk=['Dace','Brenner','Isk','Tavi','Morcant','Sallow','Nessa','Joren','Dannel','Pim','V','Arlo','Orrel','Dag','Lew Stroud','Wick']
+bunk=['Dace','Brenner','Isk','Tavi','Morcant','Sallow','Nessa','Sorel','Mira','Teo','Joren','Dannel','Pim','V','Arlo','Orrel']
 assert len(bunk)==16
 upper=row(
  '<div style="grid-column: 1 / -1; padding: 0 18%">'+room('Bridge','No beds',kind='dim')+'</div>',
@@ -35,7 +35,7 @@ upper=row(
  room("Ollin's cabin",'2 bunks: 1 free from tomorrow',C('Ollin')+C('Sculley','tonight only'),'free'),
  room('Stair down','To the lower deck',kind='dim'),
  room('Hold','No beds. Room on the deck for cots, between the containers and the range',kind='dim',span=True),
- room('Hangar','3 beds next to the Valk, all taken. Room for about 40 with the Valk out',C('Mira')+C('Teo')+C('Sorel'),span=True),
+ room('Hangar','3 beds for the penitents, all taken. Room for about 40 with the Valk out',C('Lew Stroud')+C('Wick')+C('Dag'),span=True),
  room('Engines','No beds',kind='dim',span=True))
 lower=row(
  room("Dace's forge",'No beds. He falls asleep there anyway',kind='dim'),
@@ -52,7 +52,7 @@ opens=row(
  openrow(1,"Ollin's spare bunk",'From tomorrow, once Sculley goes home.'),
  openrow(3,'Cell 2','With Dray.'),
  openrow(40,'Hangar floor','Only with the Valk out, and you\'d need the beds.'),
- openrow(0,'Bunk room','Full, but everybody has a bed now. Lew and Wick are in here.'))
+ openrow(0,'Bunk room','Full. 16 people for 16 bunks.'))
 hull='box-sizing: border-box; padding: 12px; border: 3px solid #878d94; background: #0f1113; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: stretch'
 html=f'''<!doctype html>
 <html lang="en">
