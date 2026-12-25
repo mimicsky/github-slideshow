@@ -40,3 +40,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~0345-0405 The collars go in the cage. 'That, you are not.' Two mats on the cabin floor. 'You lost your hellpistol?'
 - ~0405-1005 He sleeps. Hal Wellan goes home.
 - ~1005-1040 'I've not seen his pistol.' Kesh's answer, whole. Ollin gets with the program. Three collars: Dag, Lew, Wick.
+- ~1042-1115 Two kits, out of his own hands. 'I was not finished.' Three jobs. Wick tells Dace and V.
