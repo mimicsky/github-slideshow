@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 59, ~1642, NO. 7, THE QUAY OF WEIGHTS (the Light Protectors' station): with SCULLEY and CLEM SEDGE; MIRA and TEO with the Valk at the jetty. THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
+**Where we stopped:** **DAY 59, ~1802, HOME: THE *BRIGHT LIGHT*'s RAMP, with a pie; TEY's there with his list of names. THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
 
 **DAY 59 TO DO:** (done: THE LIGHT PROTECTORS, SCULLEY and CLEM); THE TURRET with FERRO all day, days 59 and 60 (1/4 done; it lands late on the night of day 60); TEY's hellpistol FINISHED (~1300; 6 of 19); DACE's halves (Corvane's shotlas, Kell's chain axe, Mercy); the galley stove (DACE).
 
@@ -318,7 +318,7 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | | STR | DEX | CON | INT | WIS | CHA | Health (number and state; codex house rule 4) and notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Kell** | 47.5 | 44.0 | 30.4 | 10 | 36.9 | 10.3 | 50 HP (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
-| **Varga** | 28.1 | 58.7 | 25.4 | 10 | 30.2 | 5.2 | 46 HP (Fine but sore) since the morning of day 59 (bruises off the mat, healing fast); **FINE ~1300 day 59.** Was 50 HP (Fine). |
+| **Varga** | 28.1 | 58.7 | 25.4 | 10 | 30.2 | 5.2 | 50 HP (Fine) since ~1300 day 59 (the bruises off the mat gone). Was 50 HP (Fine). |
 | **Dace** | 29.5 | 23.6 | 20.1 | 38.1 | 8.6 | 5.4 | **40 HP (Grazed) since ~1100 day 56** (the raid's marksman, 30; Sallow's patch); **FINE ~2115 day 59.** Was 50 HP (Fine) (hip healed by day 33). |
 | **Sorel** | 42.4 | 39.9 | 29.1 | 18 | 36.8 | 14.1 | 50 HP (Fine). Tracker; hive clearance +2. |
 | **Tey** | 19.9 | 59.2 | 28.6 | 14.1 | 10.7 | 14.1 | **50 HP (Fine) since ~0800 day 57.** Was 3.0 (Hurt) from ~0800 day 52 (a quick-draw drill: his own round through the meat of the left calf; Sallow cleaned and stitched it). **Healing (rolled end of day 52): 2d4 [1, 4] = 5 days; Sallow's care d20 1 + 5 WIS + 4 = 10 vs 15: missed (she may try again, as Corvane's on day 49): 40 HP (Grazed) ~0800 day 53, Fine ~0800 day 57** (a day sooner if her care lands). Was 50 HP (Fine). **Pistol focus (gunslinger) +3** (day 45 = drill day 30: up from +2, nightly drill confirmed by the player; next +1 at drill day 40; day 36 = drill day 21; +1 per 10 drill days to +5). Pistol drill nightly; 5 for 5 under Varga at dawn on day 32. His flinch came from a long trigger pull (a hair trigger would beat it; not fitted). **At Tamsin's side from day 16: goes everywhere with him, into the action.** |
