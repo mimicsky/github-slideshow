@@ -81,6 +81,8 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 **Day 58 tally (subtracted at midnight):** aboard 32 x 3.0 + 12 x 1.0 (the cells: Brix, Clem Sedge, Sculley, Lew Stroud, Dray; the vaults: the hellgun man, the five raiders, the believer: fed off the ship too) = **108 lb: meal food ~1,428 - 108 = ~1,320 lb** (about 12 days at this rate).
 
+**Day 59 tally (subtracted at midnight):** aboard 33 x 3.0 (Hal Wellan home at first light; Lew and Wick on full rations from the morning; Sculley till ~1520) + 9 x 1.0 (Brix, Dray, Clem Sedge till ~1500; the vaults: the hellgun man, the four raiders, the believer) = 108 lb, less ~8 lb for Mrs. Pudney's pie = **100 lb: meal food ~1,320 - 100 = ~1,220 lb** (about 12 days at this rate).
+
 ## Fourteen's stores: the vault prisoners' food (day 52)
 
 - **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
