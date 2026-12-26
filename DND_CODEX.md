@@ -86,7 +86,7 @@ change any line and I play by the new version from then on.
 | Who rolls monster dice | I do, with a real random roll, shown to you | |
 | Do I fudge results | No. The dice stand, including against you | |
 | Lethality | Real. You can die, but not from nothing | |
-| Critical fumbles on a nat 1 | No, just a miss, except where a rule gives a natural 1 its own result (a Dirty gun's jam, a thrown grenade, a training fall) | |
+| Critical fumbles on a nat 1 | No. **On a shot or a throw it's just a miss; in melee it's just the number** (house rule 5; the player, Ash on Ostrava day 59), except where a rule gives a natural 1 its own result (a Dirty gun's jam, a thrown grenade, a training fall, a weapon's own entry) | Changed by the player, day 59 (melee) |
 | Tracking rations and encumbrance | No (only the food states: Part 6, Food) | |
 | Tracking ammunition and spell slots | Yes | |
 | Tone | Set in session 1 | |
@@ -492,6 +492,11 @@ totals:
 blocked at all. It lands. This is the raw die, not the total — otherwise the
 threshold means something different for every character depending on their
 modifier.
+
+**A natural 1 is just the number (set by the player, Ash on Ostrava day 59).** On a swing or a defence, armed or bare-handed,
+a 1 is a 1: add the bonuses and compare the totals as usual. It lands if it still beats the defence; no automatic miss and
+no fumble, for either side. **A weapon whose own entry does something on a natural 1 still does it** (a chain that stalls, a
+blade that cracks: catalogue melee.md). Shots and throws are unchanged: a natural 1 there misses.
 
 **Scope, and why it is limited:**
 
