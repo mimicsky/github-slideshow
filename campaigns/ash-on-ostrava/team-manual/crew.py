@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 59, about 1620"
+AS_OF = "Day 59, about 1815"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -14,7 +14,7 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "At the PDF barracks with Sculley and Clem. Then the turret with Ferro.",
+    "Home from setting up the Light Protectors. Next: the turret with Ferro.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
@@ -159,13 +159,13 @@ add("sorel", "Sorel", "Sorel", "Light-bringer", 1, "recon", "Tracker", "he/him",
     melee=[("Shock baton", "Shock baton", "A landed hit stuns a beat.")], armor=[CARA, "Helm with a blacklight visor: +2 tracking and traces"], carry=["Gas mask"], builds=[(14, "Thaw", "Done, day 56")], group="Light-bringers")
 
 add("tey", "Tey", "Corran Tey", "Light-bringer", 1, "arrows", "Gunslinger", "he/him", "20", "Day 14. A Light-bringer since day 34",
-    "Pistols: +3, and +3 more from his role with any one-handed gun.", "Pistol drill (3 h), weights (3 h). In the warp: stealth with Nessa", "Left-hand draws on the range, two hundred of them. Looking for his other pistol. Next point of pistol focus at drill day 40.",
+    "Pistols: +3, and +3 more from his role with any one-handed gun.", "Pistol drill (3 h), weights (3 h). In the warp: stealth with Nessa", "Got Last Wish today, and named it. Next point of pistol focus at drill day 40.",
     "A watchman under Merrick on Ustrennos who signed the pass that let the poisoner past her door. He begged for a chance to make it right, and asked for \"the worst job on your ship\".",
     "Looks up to you and follows you into the fire. Eager and earnest. Wants to be the man who goes toward trouble. Can't watch an execution. Flustered easily, jumpy around Kell and Varga. Talks to his hellpistol.",
     "\"Sir\", sometimes \"boss\". Quick, breathless, eager. A little cheeky once he's comfortable.",
     ["Quick hands", "Light on their feet", "Brave"], "",
-    guns=[("Hellpistol", "Hellpistol, Kantrael", [("laser", "Laser sight", LASER)], "30 a pack", "\"The next shot. Not the last one.\""), ("Second hellpistol", "Hellpistol, Kantrael", [], "30 a pack", "")],
-    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Holster, rides crooked: -1 on quick-draws", "Gas mask"], builds=[(4, "Hellpistol, tuned", "Trigger done, your way: strings of 4, and it won't go off if it's dropped. The double pack's made, 60 shots, with a hot setting that goes through heavy carapace. Radiator done: it heats up half as fast. Rig done, with a plate in the bottom. Still to do: an hour of soldering, and the rite")], group="Light-bringers")
+    guns=[("Hellpistol", "Hellpistol, Kantrael", [("laser", "Laser sight", LASER)], "30 a pack", "\"The next shot. Not the last one.\""), ("Last Wish", "Hellpistol, Kantrael", [("trigger", "A trigger inside the trigger", "+1 on the first shot. Strings of 4, not 3. Never goes off if it's dropped."), ("mag", "Bridged double pack", "60 shots, and a knob: even or hot. Hot goes through heavy carapace."), ("", "Sealed radiator on the slide", "Running hot, it only heats up every second string.")], "60 in the double pack", "\"The last thing I wished for was for you to say yes.\" Schematic 4, done. You built it, he named it, and it matches Last Word.", {"Rounds": "60"})],
+    melee=[("2 chain knives", "Chain knife", "Both at once: chains of 4, +1 on attacks. He's still learning.")], armor=[CARA, HELM], carry=["Ceramite rig: +2 on quick-draws, and he can't shoot himself in the leg", "Gas mask"], builds=[(4, "Last Wish", "Done, day 59")], group="Light-bringers")
 
 add("mira", "Mira", "Mira Dhal", "Light-pilot", 1, "pilot", "Fighter pilot", "she/her", "29", "Day 1. Family since day 17",
     "Precise flying and approaches under fire: +2.", "Intellect work (4 h), light shooting (2 h)", "Training.",
