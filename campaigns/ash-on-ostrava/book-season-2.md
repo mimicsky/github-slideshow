@@ -87232,7 +87232,7 @@ and leave.
 
 Brenner did not even have to think.
 
-"Day thirty-five," he said. "You shouted at me first. For the shooting, and the house.
+"Day thirty-six," he said. "You shouted at me first. For the shooting, and the house.
 Only it wasn't real." He was still whispering. He was looking at the hinge, but he was not
 seeing it. "And then you pushed it over the desk, and you said, *made just for you*. You
 said it was a different field for me."
