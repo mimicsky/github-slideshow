@@ -44,3 +44,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~1117-1255 V speaks. 'So I got shot for nothing?' Tey's hellpistol, found. Up to the turret.
 - ~1258-1555 The left gun, straight. 'I blessed his hat.' Clem: 'I want to be the one who shouts.' The Valk to the PDF.
 - ~1555-1718 Sculley forgets the card. THE LIGHT PROTECTORS. The Centurion goes home to Number Seven. Mrs. Pudney made a pie. A plan for the house, on Sculley's cuff.
+- ~1720-1903 A pie, and everybody gets a slice. LAST WISH. FIRST ENTRY, and a second line on the page. Ilse knows the smell. Half an hour on the mitts; Nessa on the mat.
