@@ -46,3 +46,4 @@ Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cl
 - ~1555-1718 Sculley forgets the card. THE LIGHT PROTECTORS. The Centurion goes home to Number Seven. Mrs. Pudney made a pie. A plan for the house, on Sculley's cuff.
 - ~1720-1903 A pie, and everybody gets a slice. LAST WISH. FIRST ENTRY, and a second line on the page. Ilse knows the smell. Half an hour on the mitts; Nessa on the mat.
 - ~1904-1950 'Stand, Nessa.' 'Again.' Morcant comes back to the door, and it's about the fire. He dodges one. Sallow straightens his nose, and he smells his own boots. He's singing in the wash-room.
+- ~1955-2355 Up on the hull with Ferro. The ring gets persuaded. The turret turns.
