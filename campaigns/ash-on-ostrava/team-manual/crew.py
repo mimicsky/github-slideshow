@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 59, about 1917"
+AS_OF = "Day 59, about 1935"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -129,7 +129,7 @@ add("tavi", "Tavi", "Tavi", "Light-bringer", 1, "burst0", "Demolitions", "he/him
     carry=["2 breaching charges, 1 cutting charge", "8 kraks", "Charge bag, rebreather", "No satchel charge aboard"], builds=[(9, "Tiny, rebuilt", "Waiting, last in line")], group="Light-bringers")
 
 add("morcant", "Morcant", "Morcant", "Light-bringer", 1, "bullet", "Heavy gunner", "he/him", "30", "Season One",
-    "Braced fire: +2 when he's braced or on the tripod.", "Shooting (3 h), running (3 h)", "Paid you the mat he owed, and dodged one. Bruised, and due a look from Sallow.",
+    "Braced fire: +2 when he's braced or on the tripod.", "Shooting (3 h), running (3 h)", "Paid you the mat he owed, and dodged one. Bruised. Sallow's seen to him: fine by tomorrow night.",
     "The heavy gunner in Kell's old squad. The broken nose came from the Schola boxing ring. He's been the squad's muscle and loudest laugh ever since.",
     "Big, loud, cheerful, always ready for more. Loves being the heavy. The ringside heckler and the group-hug guy. Food-motivated, a bit superstitious, competitive. Soft underneath.",
     "\"Boss\", and \"lad\" to the young ones. Loud and blunt, often grinning.",
@@ -139,7 +139,7 @@ add("morcant", "Morcant", "Morcant", "Light-bringer", 1, "bullet", "Heavy gunner
     melee=[("Shock maul", "Shock maul", "")], armor=["Heavy carapace, Wren's", HELM], carry=["Rebreather"], builds=[(3, "Heavy belt stubber, rebuilt", "Waiting")], group="Light-bringers")
 
 add("nessa", "Nessa", "Nessa", "Light-bringer", 1, "dagger", "Infiltrator", "she/her", "29", "Day 1. A Light-bringer since day 13",
-    "Crawlways, stealth and locks: +2. And +2 on everything she does with her DEX.", "Stealth and silent movement (3 h), weights (3 h)", "Paid you the mat she owed. Bruised, and due a look from Sallow.",
+    "Crawlways, stealth and locks: +2. And +2 on everything she does with her DEX.", "Stealth and silent movement (3 h), weights (3 h)", "Paid you the mat she owed. Bruised. Sallow's seen to her: fine by the morning.",
     "Void-born on a smuggler's hauler. Ran guns through dock rings for nine years, the last two for Thask, and carries that as shame. The Arbites took her, Kesh took her from them, and you took the collar off.",
     "Cool, dry, sarcastic, almost bored mid-job. Knows how docks and customs really work. The Light is her first real family, and she gets mad if anyone brings it up. Loves coaching and makes people do it again.",
     "\"Boss\". Flat and sardonic. \"Lovely.\" Blunt refusals. \"ROOK!\" when you've made her mad.",

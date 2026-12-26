@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 59, ~1919, HOME: THE MEDICAE DOOR, with SALLOW, in his undershirt, the trigger and the keys on him; his whole kit's on the bench by the mat (he beat NESSA 50 to 29 and MORCANT 50 to 28; both due SALLOW, still at the mat). THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
+**Where we stopped:** **DAY 59, ~1935, HOME: THE MAT, with SALLOW, NESSA and MORCANT (he beat them both; patched, FINE tomorrow), VARGA, HOLLIS, TAVI, TEY, ISK; Tamsin in his undershirt, the trigger and the keys on him, the rest of his kit on the bench. THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
 
 **DAY 59 TO DO:** (done: THE LIGHT PROTECTORS, SCULLEY and CLEM); THE TURRET with FERRO all day, days 59 and 60 (1/4 done; it lands late on the night of day 60); TEY's hellpistol FINISHED (~1300; 6 of 19); DACE's halves (Corvane's shotlas, Kell's chain axe, Mercy); the galley stove (DACE).
 
@@ -326,10 +326,10 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | **Brenner** | 22.0 | 32.2 | 26.4 | 54.7 | 20.9 | 10 | 50 HP (Fine) from waking, day 50 (three SMG crits through his carapace's gaps, day 49, left shoulder, left hip x2; Sallow, then Tamsin; healing d4 1 - Sallow's care day). |
 | **Isk** | 20.1 | 63.3 | 28.2 | 13.5 | 38.3 | 10 | 50 HP (Fine) since ~0100 day 56 (a wrenched wrist off the silo ladder, day 55). |
 | **Tavi** | 22.1 | 45.9 | 23.2 | 37.3 | 19.0 | 17.1 | 50 HP (Fine) since ~2115 day 57 (Orrel's fist, day 56). Before that: **40 HP (Grazed: no penalty) since ~1330 day 54** (his shoulder, strained on the bar that morning, gave lifting Hal Wellan's stretcher onto the Magos's table in the medicae; Sallow strapped it). **Healing: d4 3 days - Sallow's care (7 + 5 WIS + 4 = 16 vs 15: a day off) = 2: Fine ~1330 day 56.** Was 50 HP (Fine). |
-| **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 52.9 | 36.5 | 34.5 | 15 | 24 | 17 | 28 HP (Hurt, -1) since ~1917 day 59: bruises, off the mat with Tamsin (they heal fast; Fast healer); not seen by Sallow yet. |
+| **Morcant** (STR 50+: Strength behind the blow, codex Part 8 Armour) | 52.9 | 36.5 | 34.5 | 15 | 24 | 17 | 38 HP (Grazed) since ~1930 day 59, patched by Sallow (bruises, off the mat with Tamsin; was 28); FINE ~1930 day 60. |
 | **Sallow** | 20 | 34.8 | 22 | 25 | 56.1 | 20 | 50 HP (Fine). |
 | **Corvane** | 34.7 | 53.3 | 31.8 | 21.5 | 22.2 | 22.5 | **50 HP (Fine) from ~2118 day 49.** Was 40 HP (Grazed) since ~2118 day 48: the slug under his chest plate, day 47; Sallow patched him from Badly hurt ~2118 day 47; healing 2d4 3 days - Sallow's care day = **Fine ~2118 day 49**. |
-| **Nessa** | 20.9 | 64.2 | 18.2 | 21.2 | 31.3 | 27.9 | 29 HP (Hurt, -1) since ~1905 day 59: bruises, off the mat with Tamsin (they heal fast); not seen by Sallow yet. |
+| **Nessa** | 20.9 | 64.2 | 18.2 | 21.2 | 31.3 | 27.9 | 39 HP (Grazed) since ~1930 day 59, patched by Sallow (bruises, off the mat with Tamsin; was 29); FINE ~0730 day 60. |
 | **Mira** | 14.8 | 53.4 | 20 | 37.2 | 32.6 | 15 | 50 HP (Fine). |
 | **Teo** | 18.4 | 47.9 | 18 | 31.7 | 20.0 | 28.2 | 50 HP (Fine). |
 | **Ferro-Ashe** | 19 | 27.7 | 20 | 54.7 | 22.6 | 12 | 50 HP (Fine). |
