@@ -1,7 +1,7 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 59, about 1100"
+AS_OF = "Day 59, about 1620"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
 HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
@@ -14,13 +14,12 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "In Ollin's cage, kitting out Lew and Wick. Today: Sculley to the PDF, then the turret with Ferro.",
+    "At the PDF barracks with Sculley and Clem. Then the turret with Ferro.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
     guns=[("Vigil", HG, [("", "New coil", ""), ("", "Korren's breath (blessing)", "Crits on 17-20. Each crit adds 1 heat; at 3 heat it vents a beat."), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
           ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh."),
-          ("Centurion", "Magnum Centurion", [("grip", "Weighted grip", "Recoil -1; -1 on quick-draws."), ("mag", "Extended magazine", "10 rounds instead of 7.")], "10/10, 2 spare magazines", "Heavy stub pistol. Shoulder rig.", {"Kick": "2", "Rounds": "10"}),
           ("Stinger", "Solid Hornet", [("barrel", "Custom barrel", "+1 on aimed shots, +1 past 30 m."), ("bolt", "New bolt and heavy buffer spring", "Only jams past 25 straight rounds."), ("trigger", "Hair trigger with a pressure-pin safety", HAIR + " Safe if it's dropped."), ("", "New frame, rails top and bottom", "")], "2 sticks of 40", "Machine pistol. Off weapon."),
           ("Silenced stub pistol", "Silenced stub pistol", [], "6 AP in it, 3 magazines of 8 AP", "The quiet kit's gun."),
           ("Ironside Frontier", "Ironside Frontier", [], "Standard, HP or HV rounds", "Lever-action rifle. Off weapon."),
