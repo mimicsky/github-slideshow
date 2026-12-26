@@ -478,3 +478,4 @@ The Ustrennos library books went back on day 31; unfinished ones keep only the h
 - **Given away, day 59 ~1621:** the heavy stub pistol 'Magnum Centurion' (weighted grip, extended magazine, 10/10), from Tamsin to OBED SCULLEY, master of the Light Protectors. (Its 2 spare magazines are still in Tamsin's shoulder rig.)
 - **Day 59 ~1722:** a meat pie, big (Mrs. Pudney's, No. 7), with Tamsin.
 - **Named, day 59 ~1812:** TEY's rebuilt hellpistol (schematic 4): **LAST WISH** ('the last thing I wished for was for you to say yes'), to match Tamsin's LAST WORD. She/her: Tey's word.
+- **Named, day 59 ~1825:** BRENNER's scanner carbine (schematic 12): **FIRST ENTRY** (the first entry on its own page of his log; the first one in through a door).

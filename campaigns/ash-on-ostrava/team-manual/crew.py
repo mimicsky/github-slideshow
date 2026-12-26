@@ -76,7 +76,7 @@ add("sallow", "Sallow", "Sallow", "Sergeant, Light-bringer", 2, "cross", "Medic"
     armor=[CARA, HELM], carry=["The Bag: 8 antitoxin, 8 stimms, morphia, 5 plague-ward filters, the SCIHU stim", "Chest rig with the drag harness", "Belt pouch, rebreather"], builds=[(10, "Nurse", "Done, day 50")], group="Command")
 
 add("corvane", "Corvane", "Lucan Corvane", "Light-bringer", 1, "swords", "Duelist", "he/him", "26", "Season One, a day after Kell's six",
-    "Point man: first through a door, first to spot them, boarding melee: +2.", "Sword work on the mat, and duels with you", "Spoke up for Lew Stroud tonight. Has Brenner to teach close-quarters work, and hasn't been told yet.",
+    "Point man: first through a door, first to spot them, boarding melee: +2.", "Sword work on the mat, and duels with you", "Teaching Brenner close-quarters work. First lesson today.",
     "From Kasr Tyrok, a boarding officer on the Steadfast Ninth. Followed Drachen, was stripped of his rank, collared, and sent in first. He earned it back.",
     "Calm, quiet, disciplined, still an officer at heart. Won't take the rank back. A one-on-one is earning his honor back. Likes it when you cheer him on in a fight and won't show it. Rueful, dry humor.",
     "\"Boss\". Formal and measured, full sentences. Short and crisp on the bead. Very soft when something touches him.",
@@ -98,15 +98,15 @@ add("hollis", "Hollis", "Hollis", "Light-bringer", 1, "burst", "Grenadier", "he/
     armor=[CARA, "Helm with pict lens"], carry=["3 frags", "Rebreather"], builds=[(2, "Hand flamer, rebuilt", "Waiting"), (16, "Six Bells, rebuilt", "Waiting")], group="Light-bringers")
 
 add("brenner", "Brenner", "Brenner", "Light-bringer", 1, "rings", "Vox and auspex", "he/him", "30", "Season One",
-    "Vox and tech work: +2.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Got his gun this morning, and won't put it down. Sent Kesh the whole report again tonight, every line twice.",
+    "Vox and tech work: +2.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Named his gun today. Had his first close-quarters lesson with Corvane, and a bruise off it. Writing up all of Gallowmere for you to take to Kesh.",
     "The vox and hailer man in Kell's old squad. Schola-raised, and always the one who read the manual nobody else would.",
     "The Light's ears and its techie. Factual, a book nerd, very personal about his gear. Always a step ahead and offering it. Says he's useless up close, slightly. He had the best time in the room-clearing drill.",
     "\"Boss\", \"sir\" on duty, \"Sarge\" for Kell. Crisp vox talk. Dry and polite.",
     ["Keen hearing", "Lucky, his own", "Slow healer", "Sharp memory"], "SMVS, Second Most Valuable Support",
-    guns=[("Accatran, the scanner carbine", HG, [("optic", "Holo sight", "+1 on aimed shots inside ~50 m."), ("siderail", "Heartbeat scanner on a 90-degree hinge", "Hears hearts through walls to ~30 m, all round. Focus: one way, ~45 m. He can read it at a run."), ("under", "Vertical grip", "+1 on the first shot."), ("stock", "Tac stock", "+1 on aimed shots, +1 on the first shot; -2 swinging to a new target."), ("action", "Repeater crystal", "8 shots a string."), ("", "Hot-shot conversion", "Hits like a hellgun.")], "4 extended packs, 40 each", "Schematic 12, done. You built it. He hasn't named it yet.", {"Damage": "2d6 + 5", "Punch": "6", "Shots": "8", "Rounds": "40 a pack", "Kind": "Accatran carbine, hot-shot"})],
+    guns=[("First Entry", HG, [("optic", "Holo sight", "+1 on aimed shots inside ~50 m."), ("siderail", "Heartbeat scanner on a 90-degree hinge", "Hears hearts through walls to ~30 m, all round. Focus: one way, ~45 m. He can read it at a run."), ("under", "Vertical grip", "+1 on the first shot."), ("stock", "Tac stock", "+1 on aimed shots, +1 on the first shot; -2 swinging to a new target."), ("action", "Repeater crystal", "8 shots a string."), ("", "Hot-shot conversion", "Hits like a hellgun.")], "4 extended packs, 40 each", "The first entry on its own page of his log, and the first one through a door. Schematic 12, done. You built it.", {"Damage": "2d6 + 5", "Punch": "6", "Shots": "8", "Rounds": "40 a pack", "Kind": "Accatran carbine, hot-shot"})],
     melee=[("Machete", "Cadian machete", ""), ("Mono-knife", "Mono-knife", "Light. Through flak and mesh on any hit.")],
     armor=[CARA, HELM], carry=["Vox-caster", "Auspex rig on his chest, readout on his wrist", "Data-spike, splicer kit, Navy cutting torch", "Belt pouches, rebreather"],
-    builds=[(12, "Accatran, the scanner carbine", "Done, day 58")], group="Light-bringers")
+    builds=[(12, "First Entry", "Done, day 58")], group="Light-bringers")
 
 add("isk", "Isk", "Isk", "Light-bringer", 1, "crosshair", "Sniper", "he/him", "34", "Season One",
     "Long aimed shots past ~30 m: +2. No bonus up close.", "Long shots, high ground, grav-chute drops", "Shot level with Varga at two hundred. They've shaken on it.",
