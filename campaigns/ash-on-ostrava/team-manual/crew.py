@@ -130,7 +130,7 @@ add("tavi", "Tavi", "Tavi", "Light-bringer", 1, "burst0", "Demolitions", "he/him
 
 add("morcant", "Morcant", "Morcant", "Light-bringer", 1, "bullet", "Heavy gunner", "he/him", "30", "Season One",
     "Braced fire: +2 when he's braced or on the tripod.", "Shooting (3 h), running (3 h)", "Paid you the mat he owed, and dodged one. Bruised. Sallow's seen to him: fine by tomorrow night.",
-    "The heavy gunner in Kell's old squad. The broken nose came from the Schola boxing ring. He's been the squad's muscle and loudest laugh ever since.",
+    "The heavy gunner in Kell's old squad. The broken nose came from the Schola boxing ring; Sallow set it straight on day 59. He's been the squad's muscle and loudest laugh ever since.",
     "Big, loud, cheerful, always ready for more. Loves being the heavy. The ringside heckler and the group-hug guy. Food-motivated, a bit superstitious, competitive. Soft underneath.",
     "\"Boss\", and \"lad\" to the young ones. Loud and blunt, often grinning.",
     ["Fast healer", "Quick hands", "Pious"], "MVH, Most Valuable Heavy",
