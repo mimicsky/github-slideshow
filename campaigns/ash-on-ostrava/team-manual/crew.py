@@ -225,7 +225,7 @@ add("v", "V", "Varsalona", "Light Trainee", .5, "", "Grunt", "he/him", "About 18
     "None yet.", "Swings the hammer for Dace while his arm's strapped", "Training.",
     "An orphan who drifted to Mire Cross alone. His ma and pa hated the Imperium. He came to the fire with a gun, ready to fight you, and asked, \"Can I make a difference too?\"",
     "Nervous, earnest, eager to please. Steadier when he's sure. Holds his gun like glass.", "\"Interrogator\". Quick, stammers when he's nervous, plain fen talk.",
-    ["Hard to kill", "Light on their feet", "Hawk eye"], "",
+    ["Hard to kill", "Light on their feet", "Hawk eye", "Strong will"], "",
     guns=[("Hellgun", HG, [], "2 packs", ""), ("Stubborn", "hunting stub rifle", [("stock", "Medicine-cabinet stock", "A stimm, a bandage, a tourniquet: he patches from the gun. -1 aimed past ~30 m."), ("sleeve", "Ergo grip sleeve", "Never slips. Disarms against him -2."), ("limiter", "Burst limiter", "Recoil -1; strings capped at 3."), ("barrel", "Shot accelerator", "Goes one step further into armor.")], "2 reloads of loose rounds", "His pa's hunting rifle.", {"Kind": "Hunting stub rifle", "Damage": "2d6 + 3", "Punch": "1, and a step further", "Shots": "3", "Kick": "2"})],
     melee=[("Combat knife", "Combat knife", ""), ("Truncheon", "Enforcer's truncheon", "")], armor=[CARA, HELM, "His old PDF flak set, stowed"], carry=["Belt, pouch and pack", "Fire bottle", "Rebreather"], group="Trainees")
 
