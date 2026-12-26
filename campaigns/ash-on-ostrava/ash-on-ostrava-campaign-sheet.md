@@ -17,7 +17,7 @@ Everything else is one hop away (see the README's "Where things are"): people, p
 - [The Light: companions](#the-light-companions)
 - [Hidden notes](#hidden-notes)
 
-**Where we stopped:** **DAY 59, ~1832, HOME: THE PASSAGE BY THE GALLEY, with NESSA (VARGA's on her way to the mat). THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
+**Where we stopped:** **DAY 59, ~1835, HOME: THE MAT, with VARGA; NESSA's bout with Tamsin at ~1903. THE TURRET (the left gun's straight; the ring and the wire to do). TAMSIN (50/50, FINE, FULL GEAR) with the trigger and the key; the two-cell REFRACTOR's in OLLIN's cage for SALLOW; LEW, WICK and DAG collared, kitted and training, beds in the hangar. The two new PENITENTS OF THE LIGHT: LEW STROUD and WICK (won over; taken on their knees ~0036; collared with DAG ~1036-1040).** THE LIGHT LIFT ON DAY 60. LEVEL 13. GALLOWMERE'S AT 100%: THE MISSION'S OVER.
 
 **DAY 59 TO DO:** (done: THE LIGHT PROTECTORS, SCULLEY and CLEM); THE TURRET with FERRO all day, days 59 and 60 (1/4 done; it lands late on the night of day 60); TEY's hellpistol FINISHED (~1300; 6 of 19); DACE's halves (Corvane's shotlas, Kell's chain axe, Mercy); the galley stove (DACE).
 
