@@ -38,3 +38,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 
 - ~0000-0600 All night on the wire with Ferro: twenty-five of forty-one. Kell with the rundown. Dray's broken his wrist on the lock.
 - ~0600-0645 'Guess you'll never know now.' Orrel's slate. One guard on site at all times. Down the line of vaults. The axe man, and 'Bring me Wick.'
+- ~0645-0736 Strake: a bit of meat for a dog, and twelve Thrones. 'You hear things?' Tick, tick, tick. Teal, and his brother Lorne. The Fair Dealing, behind the outer moon.
