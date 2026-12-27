@@ -170,6 +170,8 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 
 **Titles (Tamsin's honours, galley, day 34):** Kell **MVFW** (Most Valuable Frontline Warrior); Corvane **SMVFW** (Second, called "Lieutenant" by Kell); Varga **MVSH** (Most Valuable Shooter); Isk **SMVSH** (Second Most Valuable Shooter) and **MVR** (Most Valuable Recon); Sallow **MVS** (Most Valuable Support); Brenner **SMVS** (Second Most Valuable Support); Morcant **MVH** (Most Valuable Heavy); Nessa **MVA** (Most Valuable Assassin); Mira **MVF** (Most Valuable Flyer); Teo **SMVF** (Second Most Valuable Flyer); Dace **"the Protector"**. Commended: Hollis, Tavi, Ferro-Ashe, Ollin, Dannel, Joren. Sorel and Tey made full Light-bringers. **Medals:** all 12 given out ~2041-2058 day 36 (Dace's LP = the Light's Pride).
 
+**BECOMING A LIGHT-BRINGER (the player, day 60): STR 30 and DEX 30.** Penitents come out of the penal legion first: a moment of bravery, or something extraordinary, on Tamsin's word. They get a specialist role, a pauldron and a custom kit (a role already held still gets the rest). At the day-59 tally: ARLO has the stats (30.9 / 31); WICK needs 4.9 STR; LEW 6.6 STR and 0.9 DEX.
+
 **Grunts (set by the player, session 9).** Not every recruit has a role or a specialty. A **grunt** starts with neither. When they find their thing in play (a moment, a drill, a talent that shows), they choose a focus and train it like a specialty from **+0** (+1 per 10 drill days, to +5), and take a role when they've earned it in the fiction.
 
 **Specialties (set session 8, at the player's request).** Each member of the Light has a role specialty: **+2 on rolls of that kind**. Drilling the specialty as the day's training adds progress: **every 10 drill days, +1, to a max of +5**.

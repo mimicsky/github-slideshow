@@ -1,6 +1,6 @@
 """Builds the team manual's two data files. Run after every tally or kit change:  python3 -B build.py
 crew.json  = crew.py + stats, health (campaign sheet) + last growth (archive.md)
-story.json = everybody by day: story.py + world.md's day notes. Seals and blessings: story.py, SEALS
+story.py = seals and blessings (SEALS), their life right now and what they want (LIFE), the Light-bringer bar (BAR, CLOSE), the 'go check out' names (NEW)
 bench.json = every weapon in weapons.json, its slots, and every part that fits (wh40k_gear/attachments.py)"""
 import json, re, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); C = os.path.dirname(H); R = os.path.dirname(os.path.dirname(C))
@@ -77,12 +77,9 @@ json.dump(dict(parts=parts, fits=fits, guns=guns, own=own, order=order, main=mai
      blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(v) for k, v in AT.EXCLUDES.items()}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for p in crew.P:
     st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
-    p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
-json.dump(dict(asof=crew.AS_OF, where=crew.WHERE, day=day, crew=crew.P), open(H + '/crew.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-S = story.story([p['id'] for p in crew.P], open(C + '/world.md', encoding='utf-8').read())
-json.dump(S, open(H + '/story.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
+json.dump(dict(asof=crew.AS_OF, where=crew.WHERE, day=day, new=story.NEW, bar=story.BAR, close=story.CLOSE, crew=crew.P), open(H + '/crew.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 assert not story.SEALS, ('no such gun for these seals', list(story.SEALS))
-print('story', os.path.getsize(H + '/story.json') // 1024, 'KB;', {k: len(v) for k, v in S.items()})
 print(len(crew.P), 'people;', len(guns), 'weapons;', len(own), "of the Light's own;", len(parts), 'parts;', len(fits), 'fit lists; bench', os.path.getsize(H + '/bench.json') // 1024, 'KB; crew', os.path.getsize(H + '/crew.json') // 1024, 'KB')
 print('no bench:', [(p['name'], g['n']) for p in crew.P for g in p['guns'] + p['melee'] if 'w' not in g]); print('needs:', {p['nd'] for p in parts if 'nd' in p}); print('unnamed slots:', [s for s in order if s not in NAMES])
 for p in crew.P: print(p['name'], p['st'], p['hp'], p['hs'], p['grew'])

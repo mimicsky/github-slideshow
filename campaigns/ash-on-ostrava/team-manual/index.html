@@ -64,8 +64,11 @@ dl{margin:0}.tr{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr)
 .seal.g::before{background:radial-gradient(circle at 38% 32%,#ffe0a0,#d8962c 62%,#9a661a);box-shadow:inset 0 0 0 3px #e0a93b,inset 0 0 0 4px #9a661a}.seal.k::before{background:radial-gradient(circle at 38% 32%,#6b6b6f,#26262a 62%,#111);box-shadow:inset 0 0 0 3px #3a3a40,inset 0 0 0 4px #111}
 .seal b,.seal q,.seal span,.seal small{grid-column:2;grid-row:auto}.seal b{grid-row:1}.seal q{font-style:italic;quotes:"\201C" "\201D"}.seal small{color:var(--soft);font-size:14px}
 .top .seal{background:#5d1116;color:#fff}.top .seal small{color:#fbd9a0}
-.day{border-top:1px solid var(--line)}.day summary{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;align-items:baseline;min-height:44px;padding:10px 0;cursor:pointer;list-style:none}.day summary::-webkit-details-marker{display:none}
-.day summary b{font-weight:600;color:var(--link)}.day summary span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft);font-size:15px}.day[open] summary span{visibility:hidden}.day p{margin:-4px 0 14px;max-width:72ch}
+.box{border:3px solid var(--red);border-radius:8px;overflow:hidden;margin:0 0 26px}.box h3{background:var(--red);color:#fff;font-size:24px;padding:8px 18px 10px}.box>div{padding:14px 18px;border-top:1px solid var(--line)}.box>h3+div{border:0}
+.box h4{font-size:20px;margin-bottom:6px}.box dl .tr:last-child{border:0}.box .big{display:flex;flex-wrap:wrap;gap:6px 26px}.box .big span{font-size:17px}.box .big b{font-size:30px;margin-left:8px;font-variant-numeric:tabular-nums}
+.near{list-style:none;margin:0;padding:0}.near a{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr) auto;gap:2px 14px;align-items:center;min-height:46px;padding:6px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}.near li:first-child a{border:0}.near a:hover b{text-decoration:underline}
+.near b{color:var(--link)}.near .sm{font-variant-numeric:tabular-nums}.near em{font-style:normal;font-weight:600;text-align:right;font-size:15px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}.go a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--red);border-radius:6px;color:var(--link);font-weight:600;text-decoration:none}.go a:hover{background:var(--tint)}
 .it p{margin:0;font-size:15px}.it ul,.pl2{margin:4px 0 0;padding-left:18px;font-size:15px}
 .pl2{margin:0;font-size:16px}.pl2 li{margin:3px 0}
 .lk{display:inline-flex;align-items:center;min-height:44px;color:var(--link);font-weight:600;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;font-size:15px}
@@ -119,7 +122,7 @@ textarea{min-height:150px;line-height:1.5;resize:vertical;display:block}
  .top,.body{padding:16px 14px}.kit>div,.kit>h3{padding-inline:14px}
  .sl>button,.sl>.fix{grid-template-columns:minmax(0,1fr) auto}.sl .v{grid-column:1/3;grid-row:2}.sl .n{grid-column:2;grid-row:1}
  .idea .two,#saved li{grid-template-columns:minmax(0,1fr)}
- .hp i{flex-basis:38px}.tr{grid-template-columns:minmax(0,1fr)}
+ .hp i{flex-basis:38px}.tr{grid-template-columns:minmax(0,1fr)}.near a{grid-template-columns:minmax(0,1fr) auto}.near .sm{grid-column:1/3;grid-row:2;margin-top:-4px}
  .st{grid-template-columns:38px minmax(0,1fr) 42px 30px 40px;gap:0 7px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -131,7 +134,7 @@ textarea{min-height:150px;line-height:1.5;resize:vertical;display:block}
 </div></header>
 <div class="band" id="sw"><div class="in"><div id="strip" aria-label="Pick someone"></div></div></div>
 <main class="band"><div class="in">
-<section id="v-all"><h2>Where everyone's at</h2><p class="lead">Tap anyone for their full profile and what they carry. The small tags are what grew at the last tally.</p><ul id="board"></ul><p class="lead" style="margin-top:24px">Something wrong or missing? Leave a comment on it. Claude reads the comments every time this page is checked or updated, and fixes what it can right away.</p></section>
+<section id="v-all"><h2>Where everyone's at</h2><p class="lead">Tap anyone for their full profile and what they carry. The small tags are what grew at the last tally.</p><h3>Go check out</h3><p class="sm" style="margin:2px 0 8px">Something's new on their pages.</p><ul class="go" id="go"></ul><div class="box" id="bar"></div><ul id="board"></ul><p class="lead" style="margin-top:24px">Something wrong or missing? Leave a comment on it. Claude reads the comments every time this page is checked or updated, and fixes what it can right away.</p></section>
 <section id="v-one" hidden></section>
 <section id="v-bench" hidden>
 <h2>Workbench</h2><p class="lead">Pick a gun, tap a slot, and put something in it. Only parts that fit that gun show up.</p>
@@ -155,7 +158,7 @@ textarea{min-height:150px;line-height:1.5;resize:vertical;display:block}
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const RAR={C:'Common',U:'Uncommon',R:'Rare'},ST=['STR','DEX','CON','INT','WIS','CHA'];
-let S=null,D=null,B=null,by={},builds=[],db=null,local=true,undo=null,openSlot='',moreOpen=false,editing='';
+let D=null,B=null,by={},builds=[],db=null,local=true,undo=null,openSlot='',moreOpen=false,editing='';
 let cur={g:'',slots:{},ideas:'',name:'',for:''};
 /* ---- shoulder plates: rank on the left one, role on the right */
 const K='#17181a',star=(r1,r2,n,cx,cy,o=0)=>Array.from({length:n*2},(_,i)=>{const a=Math.PI*(i/n)-Math.PI/2+o,r=i%2?r2:r1;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1)}).join('L');
@@ -180,6 +183,9 @@ const up=p=>p.grew.length?`<span class="up">${p.grew.map(g=>`<span>${g[0]} +${g[
 function board(){
  const gs=[...new Set(D.crew.map(p=>p.group))];
  $('board').innerHTML=gs.map(g=>`<li class="g">${E(g)}</li>`+D.crew.filter(p=>p.group===g).map(p=>`<li><a href="#${p.id}">${plates(p)}<span><b>${E(p.name)}</b><small>${E(p.rank)}. ${E(p.role)}</small></span><span class="hpw">${hp(p)}</span><span class="c3 sm">${p.guns.length?E(p.guns.slice(0,2).map(x=>x.n).join(', ')):''}${up(p)}</span><span class="c4 sm">${E(p.now)}</span></a></li>`).join('')).join('');
+ const P=i=>D.crew.find(p=>p.id===i);$('go').innerHTML=D.new.map(P).map(p=>`<li><a href="#${p.id}">${E(p.name)}</a></li>`).join('');
+ const need=p=>['STR','DEX'].map(s=>[s,Math.max(0,+(D.bar[s]-p.st[ST.indexOf(s)]).toFixed(1))]),gap=p=>need(p).reduce((a,x)=>a+x[1],0);
+ $('bar').innerHTML=`<h3>Becoming a Light-bringer</h3><div class="big"><span>STR<b>${D.bar.STR}</b></span><span>DEX<b>${D.bar.DEX}</b></span></div><div><dl><div class="tr"><dt>Out of penal first</dt><dd>A moment of bravery, or something extraordinary. You decide when you've seen it.</dd></div><div class="tr"><dt>What they get</dt><dd>A specialist role, a pauldron, and a custom kit. If they've already got a role, they still get the rest.</dd></div></dl></div><div><h4>Who's close</h4><ul class="near">${D.close.map(P).sort((a,b)=>gap(a)-gap(b)).map(p=>{const n=need(p).filter(x=>x[1]);return`<li><a href="#${p.id}"><b>${E(p.name)}</b><span class="sm">STR ${p.st[0]} · DEX ${p.st[1]}${p.rank==='Penitent'?' · still penal':''}</span><em>${n.length?'needs '+n.map(x=>x[1]+' '+x[0]).join(', '):'has the stats'}</em></a></li>`}).join('')}</ul></div>`;
  $('strip').innerHTML=D.crew.map(p=>`<a href="#${p.id}" data-p="${p.id}">${plates(p)}${E(p.name)}</a>`).join('');
 }
 const nums=s=>s.filter(x=>x[0]!=='Kind').map(([k,v])=>k==='Damage'?v+' damage':k==='Rounds'?(/pack|belt|burst/.test(v)?v:v+' rounds'):k==='Punch'?'punch '+v:k==='Shots'||k==='Swings'?v+' '+k.toLowerCase():k==='Kick'?'kick '+v:k==='Weight'?v.toLowerCase():k.toLowerCase()+' '+v).join(' · ');
@@ -195,17 +201,14 @@ function person(id){
  <div class="sec"><h3>Health</h3>${hp(p).replace('</i>','</i>').replace(' '+E(p.hs),' of 50. '+E(p.hs))}</div>
  <div class="sec"><h3>Stats</h3>${ST.map((s,k)=>p.st[k]==null?`<div class="st"><b>${s}</b><i style="--w:0%"></i><span class="sm">not tested</span></div>`:`<div class="st"><b>${s}</b><i style="--w:${p.st[k]/1.1}%"></i><span>${p.st[k]}</span><em>+${Math.floor(p.st[k]/10)}</em><small>${grew[s]?'▲ '+grew[s]:''}</small></div>`).join('')}<p class="sm" style="margin-top:6px">The bonus is what goes on the roll. ▲ is what the last tally added, day ${D.day}.</p></div>
  <div class="sec"><h3>Traits</h3><dl>${p.traits.map(t=>`<div class="tr${t[2]?' bad':''}"><dt>${E(t[0])}</dt><dd>${E(t[1])}</dd></div>`).join('')}</dl></div>
- ${sec('Good at',p.spec)}${sec('Training',p.train)}${sec('Background',p.bg)}${sec('What they\'re like',p.per)}${sec('How they talk',p.talk)}
+ ${sec('Good at',p.spec)}${sec('Training',p.train)}${sec('Background',p.bg)}${sec('What they\'re like',p.per)}${sec(p.id==='tamsin'?'Your life right now':'Their life right now',p.life)}${sec(p.id==='tamsin'?'What you want':'What they want',p.want)}${sec('How they talk',p.talk)}
  </div><div class="kc"><div class="kit"><h3>What ${E(p.name)} carries</h3>
  ${p.guns.length?`<div><h4>Guns</h4>${p.guns.map(g=>item(p,g)).join('')}</div>`:''}${p.melee.length?`<div><h4>Blades and melee</h4>${p.melee.map(g=>item(p,g)).join('')}</div>`:''}
  ${p.armor.length?`<div><h4>Armor</h4><ul class="pl2">${p.armor.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}${p.carry.length?`<div><h4>On them</h4><ul class="pl2">${p.carry.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}
  ${p.builds.length||mine.length?`<div><h4>Schematics and builds</h4><ul class="pl2">${p.builds.map(b=>`<li><b>No. ${b[0]}, ${E(b[1])}.</b> ${E(b[2])}.</li>`).join('')}${mine.map(b=>`<li>On your workbench: <button class="lk" data-open="${E(b.id)}">${E(b.name)}</button></li>`).join('')}</ul></div>`:''}
  </div></div></div>
- ${tale(p.id)}
  <div class="pg"><a class="lk" href="#${a.id}">Back to ${E(a.name)}</a><a class="lk" href="#${z.id}">Next: ${E(z.name)}</a></div>`;
 }
-const say_=t=>E(t).replace(/\*([^*]+)\*/g,'<i>$1</i>');
-const tale=id=>{const L=S&&S[id];if(!L||!L.length)return'';return`<div class="sec" id="tale"><h3>What's happened</h3><p class="sm" style="margin-bottom:8px">Newest first. Tap a day to open it.</p>${L.map(([d,t],i)=>`<details class="day"${i?'':' open'}><summary><b>${d?'Day '+d:'Before'}</b><span>${E(t.replace(/\*/g,''))}</span></summary><p>${say_(t)}</p></details>`).join('')}</div>`};
 /* ---- workbench */
 const key=o=>o.own!=null?'own:'+B.own[o.own].o+':'+B.own[o.own].n:'book:'+B.guns[o.g].n;
 function find(k){
@@ -343,7 +346,7 @@ $('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase().
 $('ideas').addEventListener('input',e=>{cur.ideas=e.target.value;keep()});$('bname').addEventListener('input',e=>{cur.name=e.target.value;keep()});$('bfor').addEventListener('change',e=>{cur.for=e.target.value;keep()});
 async function start(was={}){
  try{
-  D=await(await fetch('crew.json')).json();try{S=await(await fetch('story.json')).json()}catch{S=null}$('asof').textContent=D.asof+'. '+D.where;board();route();last=location.hash;
+  D=await(await fetch('crew.json')).json();$('asof').textContent=D.asof+'. '+D.where;board();route();last=location.hash;
   B=await(await fetch('bench.json')).json();B.parts.forEach(p=>by[p.k]=p);
   $('bfor').innerHTML='<option value="">Nobody yet</option>'+D.crew.map(p=>`<option value="${p.id}">${E(p.name)}</option>`).join('');
   let d=was.cur?was:null;if(!d)try{d=JSON.parse(localStorage.getItem('light-bench'))}catch{}

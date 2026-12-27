@@ -1,8 +1,7 @@
-"""What build.py adds to the profiles: seals and blessings on the gear, and everybody's story by day.
-Days 51 on come straight out of world.md's '**Day N:**' notes (the character pass writes those), so the page keeps up by itself.
-EARLY = before that, by hand. LIVE = today, by hand as it happens; once world.md has a note for that day, LIVE's is dropped.
-NO HIDDEN FACTS. American spelling."""
-import re
+"""What build.py adds to the profiles: seals and blessings on the gear, everybody's life right now and what they want,
+the bar for Light-bringer, and the 'go check out' names. All by hand. NO HIDDEN FACTS. American spelling. Tamsin is "you".
+LIFE is one short update a person, REWRITTEN when something changes them (not a list of days: the player, day 60).
+NEW = whose page has changed since the last time: set it at every update."""
 PURITY = "One use. When the plague, the warp or madness gets at him, that save is rolled twice and the better one counts. Then the seal burns away."
 # (person, gun or blade): [(kind, the words on it, who and when, what it does)]
 SEALS = {
@@ -23,90 +22,63 @@ SEALS = {
  ("brenner", "First Entry"): [("Rite", "I'll look after you. I've read the manual. There isn't one. I'll write one.", "Ferro, day 58, with Brenner there", "No bonus. That's what Brenner said to it, after his name, the date and the time.")],
  ("nessa", "Black Widow"): [("Rite", "", "Ferro, day 58", "No bonus.")],
 }
-EARLY = {
- "tamsin": [
-  (0, "Season One. You take Drachen in chains, and bring the evidence home. Lady Kesh makes you an Interrogator."),
-  (13, "You take the collar off Nessa's neck."), (16, "Brother Kade puts his seal on your knife."), (22, "You shoot Joren in the thigh on the run, and take him."),
-  (23, "Dannel renounces the garden in front of you. You make him and Joren penitents."), (26, "Dace shows you the sword he's made. You name it Promise Holder."),
-  (29, "You say sorry to Varga for her eye, and give her the new one."), (32, "You beat Mira 5 to 2 with knives, and win the shooting too."),
-  (33, "Torvane's Mart. The Light drop onto the Spire, hold the vox mast, and take Thask alive at berth 31."), (34, "Crane Yard 6, and the children freed from the cannery. You give the Light their honors in the galley."),
-  (35, "You draw them their guns: the first of the schematics."), (42, "You make Dannel and Joren members of the Light."), (47, "Gallowmere: Complex IX, Fourteen, and Kettle Ford by night."),
-  (48, "You tell Nessa about your ma and da, and Dag about Cadia."), (49, "The weigh-house on Silo Row. The Governor's taken, and the horns go quiet. Dag comes over to you."),
-  (51, "Number Seven, the widow's house. The noon test, against Kesh's word. You cook for the Light."), (52, "You paint the first black lines on their shoulders: Kell, Dace, Varga, Sallow."),
-  (53, "Seven farms paid for their grain. The chapels at Saddlehill and Mire Cross. V asks if he can make a difference too."), (54, "V's sworn in. Aldwyn comes for the prisoners."),
-  (55, "The Hesk Tender's taken. You pull Dray and Sculley off the Lamps pier."), (56, "The bad flour's burned. Arlo and Orrel join. Raiders hit Fourteen, and lose. Gallowmere's won."),
-  (57, "A night and a day at the benches earns you Handy. The pyre for the seventeen."), (58, "You go into the galley fire for Ilse Sallis. Varga pays you the mat. Sculley walks free."),
-  (59, "Lew and Wick kneel. You found the Light Protectors, and put Brannoch's pistol in Sculley's hand. Nessa and Morcant pay you the mat. You and Ferro get the turret turning."),
- ],
- "kell": [(0, "He and his six ask to wear the Light's colors."), (19, "Loses to Sorel on the mat, 5 to 3."), (33, "Hurt at the vox mast on Torvane's Mart."), (34, "Honored as MVFW, Most Valuable Frontline Warrior.")],
- "varga": [(17, "Loses her eye."), (29, "Tamsin says sorry, and gives her the shooting eye. \"Family.\""), (34, "Honored as MVSH, Most Valuable Shooter.")],
- "dace": [(26, "Unveils the sword he's made. Tamsin names it Promise Holder. \"Sword brothers.\""), (34, "Named the Protector."), (36, "Given the only square medal: LP, the Light's Pride.")],
- "hollis": [(0, "One of the six who ask to wear the Light's colors."), (19, "Beats Sorel 5 to 4 in the trainee tests.")],
- "brenner": [(0, "One of the six who ask to wear the Light's colors."), (27, "Cracks Haddle's slate."), (34, "Honored as SMVS."), (36, "Tamsin gives him the sheet for his new gun, and tells him he's proud of him. He logs it on a page of its own.")],
- "isk": [(0, "One of the six who ask to wear the Light's colors."), (34, "Honored twice: SMVSH for shooting, MVR for recon.")],
- "tavi": [(0, "One of the six who ask to wear the Light's colors."), (34, "Patched up by Dace at Crane Yard 6.")],
- "morcant": [(0, "One of the six who ask to wear the Light's colors."), (34, "Honored as MVH, Most Valuable Heavy.")],
- "sallow": [(0, "One of the six who ask to wear the Light's colors. Teaches Tamsin field dressing."), (34, "Honored as MVS, Most Valuable Support.")],
- "corvane": [(0, "Kesh takes the penitent's collar off him."), (23, "Ties his own gray cord round Dannel's wrist. \"Now you wear it.\""), (34, "Honored as SMVFW. Kell calls him Lieutenant."), (47, "Badly hurt at Kettle Ford, by a slug under his chest plate.")],
- "nessa": [(13, "Tamsin takes the collar off her neck, and she's in for real."), (25, "Wakes up to a bottle of amasec by her pistol. Tamsin had got past her. \"That doesn't count.\""), (34, "Honored as MVA.")],
- "sorel": [(14, "Merrick gives him to the Light. \"If you took him, I'd miss him.\""), (19, "Beats Kell on the mat, 5 to 3."), (34, "Made a full Light-bringer.")],
- "tey": [(14, "Asks Tamsin for the worst job on his ship, and gets a yes."), (18, "Given his first hellpistol. Brother Kade seals it soon after."), (34, "Made a full Light-bringer.")],
- "mira": [(32, "Knife champion of the Light. Only Tamsin beats her."), (34, "Honored as MVF, Most Valuable Flyer.")],
- "teo": [(33, "His turret pass breaks the swarm at Torvane's Mart: nine down."), (34, "Honored as SMVF.")],
- "ferro": [(27, "Wakes Dace's new sword. \"It rings steady.\""), (34, "Commended. Tamsin promises him that he'll fight next time.")],
- "ollin": [(28, "Joins as Quartermaster, with his da's blessing."), (29, "His da Hollen's got back safe from Hob's people.")],
- "joren": [(22, "Shot in the thigh by Tamsin, and taken."), (23, "Comes up clean under Brother Kade's oil. A penitent."), (31, "His debt to Old Brannick is written off."), (33, "Takes a knife through the lung and a round in the collarbone at the vox mast."), (42, "Made a member of the Light.")],
- "dannel": [(23, "Renounces the garden. Comes up clean, and it stings. Corvane gives him his own cord."), (33, "Goes down at the vox mast, with Dace's shield over him."), (34, "His sister Pell's freed. Honored for the mast."), (42, "Made a member of the Light.")],
- "pim": [(47, "Comes down the reeds with a pitchfork, and takes Nessa's dart in the neck."), (48, "Asked in, and chooses it himself.")],
- "v": [(53, "Comes to the fire at Mire Cross with his pa's gun, ready to fight. \"Can I make a difference too?\""), (54, "Sworn in, just after midnight.")],
- "dag": [(47, "Shot through the thigh at the landing, and wouldn't beg."), (49, "Tamsin has him carried up and mended. That's what wins him over.")],
- "lew": [(55, "Put down on the Hesk Tender's ramp by Corvane. His brother Maddox dies behind him."), (57, "Carries Maddox to the fire himself, and then the other nine, by name.")],
- "wick": [(56, "On the ridge with a rifle, for the raiders. He hits Dace. Tamsin hits his shield twice from six hundred meters.")],
+BAR = {"STR": 30, "DEX": 30}
+CLOSE = ["arlo", "wick", "lew", "v", "dannel", "pim", "orrel", "dag"]
+NEW = ["tey", "brenner", "nessa", "morcant", "sallow", "ferro", "v", "wick", "lew", "dag", "orrel"]
+# id: (their life right now, what they want)
+LIFE = {
+ "tamsin": ("You came to Gallowmere to root out a garden, and you did it. Now you're putting people back together: a river police on the quay, two new penitents on their knees, a pier master with Brannoch's pistol. You carry Cadia, and you don't talk about it much. The nights before you leave have gone on benches, mats and hulls.",
+   "To be something, the way that officer said. To stand for what's right, and to build a Light that people can make themselves new in. And to answer to Kesh's face for the noon test."),
+ "kell": ("He's your lieutenant now, and three lines sit heavier than two did. He runs the watches, the training and the morning rundown, and he shares his cabin floor with Varga and Hollis. He's got reading glasses, and he'd like that kept quiet. He sat outside your door the night you shot Seth Harker, so you wouldn't be on your own.",
+   "To get everybody home. He thinks you should have ranks before you have ships. He worries about you more than he says, and he doesn't want you carrying it by yourself."),
+ "varga": ("Healed up, and a sergeant. She gave her cabin to the astropaths and never mentioned it. She's got Arlo on the mat every morning, and she's fonder of him than she lets on. She's dead level with Isk at two hundred meters, and they've agreed not to talk about it.",
+   "To be a rifle and nothing less. For a while she was scared the eye had taken that from her. And for you to come and find her when it gets bad, instead of picking a fight first."),
+ "dace": ("Both arms back, and the galley stove's had him beaten for two days. He's the smith, the shield, and the one V follows about. He forgave Wick for shooting him, and told him to eat his breakfast. The two new collars are his work, and he filed the insides smooth because his own used to cut him.",
+   "To melt those collars down one day, and make them into something good. He held a door for a man who broke his promise. Now he holds them for people who keep theirs: you, and the family."),
+ "sallow": ("For the first time in weeks her beds were empty, and she didn't know what to do with herself. So she stripped them, scrubbed them, and made them up again. She's got Nessa, Morcant and Dray in there now. She never takes cover when she's working on somebody, and Ollin's noticed.",
+   "Somebody to look after. For the people she's patched to stay patched. She'd never ask for it, but she likes being needed."),
+ "corvane": ("He sleeps on your cabin floor with his sword beside him, and rolls his mat up with string. He told Lew Stroud the truth about why he'd spared him: there wasn't a why. He's teaching Brenner to fight close.",
+   "To make things right, once. He knows what the first door feels like, so he goes looking for the ones who are standing at theirs."),
+ "hollis": ("The steady one. He held Morcant back from the fire with both arms, and got kicked for it, and then he shouted him through his bout. He's on Kell's floor now, and very glad of it. He's watching the trainees, and working out who he'd pick.",
+   "His own strike team. You've promised him one, and he won't rush it: he wants to watch a few of them first."),
+ "brenner": ("His gun's got a name, First Entry, and his log's got a second line on a page that only ever had one. He's writing up the whole of Gallowmere so you can take it to Kesh. Corvane's started teaching him to fight close, and he's got the bruise to show for it.",
+   "To be some use at the front, beside Corvane. For you to stay proud of him. And a servo-skull, one day."),
+ "isk": ("Quiet, devout, and level with Varga at last. He watches faces the way he watches windows, and he saw it before anybody when your punches stopped being friendly.",
+   "To beat Varga, just the once. To have Patience's spirit read. And when you told Hollis he'd have a ship someday, he took his eye off the scope: he's got a dream in there that he hasn't said yet."),
+ "tavi": ("Still the kid brother, and still the loudest. He says the right thing now and then, very quietly, and then he covers it up with a joke. He helped you cut the charges for the collars, and he didn't chatter once.",
+   "A seal for Tiny, the same as the big guns get. Something big to blow up. And never to be the one who lets the others down."),
+ "morcant": ("The fire nearly broke him. He'd left Ilse in the larder, and he could still hear her knocking. He said it out loud on the mat, and he gave his word: when somebody grabs hold of him, he stops. He's got a straight nose, he can smell his own boots, and he's singing again.",
+   "To keep everybody safe without running straight into it. A long seal for Doorknocker. And seconds."),
+ "nessa": ("She's got Black Widow, and a strap round her ribs. She told you the truth: she's never been good in a fight, only good at not being seen. She let you say \"family\" in front of everybody, and she got mad because it was true.",
+   "To be able to fight when they turn round. She's asked you to show her: \"Again.\" She wants to keep this family, and she'd sooner be stabbed than say so."),
+ "sorel": ("He named his rifle Thaw, for the ones the ice keeps till spring. He goes quietly along, tracking, mending roofs, and carrying the sick. He'd taken a station posting to see out his time, and he ended up here.",
+   "For everybody to get found. A back to the wall, a door in view, and Tey in one piece."),
+ "tey": ("He sleeps on your floor. He lost a pistol, turned the ship out for it, and got it back rebuilt, by you. She's called Last Wish, because the last thing he ever wished for was for you to say yes. He took Ilse Sallis the last slice of pie, and sat down on the floor with her.",
+   "He says he hasn't wished for anything since. He wants to be the man who goes toward trouble, not the one who signs a pass and goes back to his chair."),
+ "mira": ("She's flown every hour of this, and the Valk's got dents to show for it. She took Hal Wellan home and walked him right to his gate. She'll say family now, if you push her.",
+   "Rockets. A new Valkyrie with real ground-attack guns. To be a proper fighter pilot at last, and to have Dace beat the dents out."),
+ "teo": ("Bored with a grounded ship, starved without a stove, and still cracking jokes. The turret was his, and he's been waiting for it.",
+   "Guns on the Bright Light, big ones. You've promised him enough to be the angel of death from above. And a hot breakfast."),
+ "ferro": ("Two days alone on the hull, till you turned up. He'd told Kell he'd manage it, and he's made a note that he ought to have asked. Then he did ask. Sculley took him for a priest and wanted a blessing, so he blessed his hat.",
+   "To be asked how, not told why. To fight beside you on the ground, as you promised. And, quietly, to understand people as well as he does machines."),
+ "ollin": ("He knows where everything is, and he's up longest. He keeps a box marked BEFORE on the top shelf, with a drawing of a dog in it. The galley's his kitchen now, and Morcant's said sorry for it.",
+   "For it all to come out even. To make his da proud. A void shield for the ship, and a stove that works."),
+ "joren": ("He's on the vault doors by night, with Dannel. His mam gets his pay, and Kesh has said yes to a place for her at the Rest. He'll slap his own thigh and tell anybody that you put a hole in it the night you met.",
+   "To see his mam. He says he's no soldier, and he means it: he wants a job, a bunk, and to do them right."),
+ "dannel": ("He holds the vault doors at night, and he gave his blanket to Wick. He sleeps now, mostly, and people say good morning to him. Kesh has said yes to Pell: a place at the Rest, and a job.",
+   "To be a Light-bringer, and to stand with them, like he did at the mast. He told you himself, shaking, and he doesn't want it handed to him."),
+ "pim": ("Seventeen, home from the Row with everything he owns, which is mostly a spoon. He's writing Dag's letter for him, in big careful letters, though Dag once broke his uncle's fingers.",
+   "To hold a gun and be trusted with it. To be more than Kettle Ford made him. And to get his full line."),
+ "v": ("He dreams about the flash off Wick's rifle. He told Wick to his face that he won't stand next to him yet, and he told him kindly. He's turned into somebody who says it, even when he's shaking. He's at the forge with Dace whenever he can be.",
+   "To make a difference, the way he asked you at the fire. A kit of his own, if he makes Light-bringer. And to stop seeing that flash."),
+ "arlo": ("On Varga's mat every morning. He went down thirty-one times, and got up thirty-one times. He gave up slaught for good. He's quiet, he's polite, and the dead don't bother him.",
+   "To learn how things are done, and to have it be him that did it, and not something he took."),
+ "orrel": ("He was gone two minutes for water, and Dray broke his wrist. He wrote MY FAULT on his slate. You took the slate off him and told him to worry about what's in front of him, and he heard somebody breathing. He's on guard at the medicae.",
+   "To do something, for once, and not only write it down. He'd also quite like his slate back."),
+ "dag": ("He went back to his brother's door after nine years and said all the names. Mattias said he'd have to think, and noticed his neck was bare. When he wants to hit somebody now, he puts his hand on the collar, and it stops him. He's looking after Lew and Wick, and he makes them do their beds again.",
+   "To be free of the fist. To hear from Mattias. And to have the Tollys paid."),
+ "lew": ("He buried his brother and nine more, and then he knelt. He asks where the mops are. He's got a chainsword that he hates the sound of, a set of plate that nobody's ever died in, and he's promised to clean it every night.",
+   "To go in first, so that if it goes wrong, it's only him. And to earn a name for that sword."),
+ "wick": ("Nobody hits him here, and he keeps waiting for it. He told Dace and V himself that it was him with the rifle. Strake turned out to have been looking after him all along. His helmet's nearly always crooked.",
+   "To be on the same side of the ramp as whoever he came with. For V to stand next to him, one day."),
 }
-LIVE = {60: {
- "tamsin": "All night on the wire with Ferro. Dray tries to run, breaks his only wrist, and fails your test. You walk down the vault doors and have the axe man brought out. His name's Strake, and he breaks. You mean him for Merrick's docks.",
- "ferro": "Works the night through on the turret's wire with Tamsin, touching one end and listening at the other. Carries on alone when Tamsin's called away.",
- "orrel": "Goes for water for two minutes, and Dray breaks his wrist in the hatch. Writes MY FAULT in the box. Tamsin tells him it isn't, takes the slate off him, and puts him on guard: \"Worry about what's in front of you.\" Without the slate, he notices that he can hear somebody breathing.",
- "sallow": "Sets Dray's wrist in the small hours, and keeps him in her last cot. Cuts his bread up very small, and doesn't say who it's for.",
- "nessa": "Up by breakfast, with a strap round her ribs. Of Dray: \"I'd have run, too. I'd have made it, though.\"",
- "wick": "Fetched out in his new plate, to a man who thought he was dead. Strake had spat at him in the vault. \"It's all right. It mostly missed.\" He nearly gets Strake a job with Ollin, by accident.",
- "joren": "Told to bring Wick to be shown \"where I shot him\", and never cracks a smile. \"He might be a bit stiff, sir.\"",
- "dannel": "Holds the vault doors alone, on the new order: one guard there at all times. Tells Strake that Merrick shook his hand.",
- "kell": "The morning rundown, up on the hull, from memory. Takes the new standing order for the guards."}}
-US = [('grey','gray'),('Grey','Gray'),('metre','meter'),('armour','armor'),('Armour','Armor'),('colour','color'),('honour','honor'),('Honour','Honor'),('favour','favor'),('labour','labor'),('neighbour','neighbor'),('programme','program'),('realis','realiz'),('recognis','recogniz'),('apologis','apologiz'),('organis','organiz'),('jewell','jewel'),('plough','plow'),('pyjama','pajama'),('centre','center'),('storey','story')]
-DROP = re.compile(r"[^.;]*nobody was meant to know[^.;]*[.;]\s*")
-def us(t):
-    for a, b in US: t = t.replace(a, b)
-    return t
-def tidy(t):
-    t = DROP.sub('', t); t = re.sub(r'\*\*(.+?)\*\*', r'\1', t); t = re.sub(r'\s*\((?:day \d+|the player|told|above|below)[^()]*\)', '', t); t = re.sub(r',? ?~\d{4}(?:-\d{4})?(?: (?:on )?day \d+)?', '', t); t = re.sub(r'\s+', ' ', t).strip(' ;')
-    return us(t[:1].upper() + t[1:])
-MARK = re.compile(r'\*\*Days? (\d+)(?:-(\d+))?([^*]{0,80}?):?\*\*:?')
-def days(block):
-    """{day: text} out of one person's lines in world.md"""
-    out = {}
-    for l in block:
-        l = re.split(r'\*\*(?:Voice|Traits|How he talks|How she talks)', l)[0] if re.search(r'\*\*(?:Voice|Traits):', l) else l
-        if re.match(r'\s*\*\*(?:How|Traits)', l): continue
-        m = list(MARK.finditer(l))
-        for i, x in enumerate(m):
-            if not l[x.end() - 3:x.end() + 1].count(':'): continue
-            tail = x.group(3).strip(' ,'); t = tidy(l[x.end():m[i + 1].start() if i + 1 < len(m) else len(l)])
-            if len(t) < 12: continue
-            d = int(x.group(2) or x.group(1)); out[d] = (out[d] + ' ' if d in out else '') + (us(tail[:1].upper() + tail[1:]) + ': ' if tail else '') + t
-    return out
-def story(ids, world):
-    L = world.split('\n'); a = next(i for i, l in enumerate(L) if l.startswith('## The Light: who they are')); b = next(i for i in range(a + 1, len(L)) if L[i].startswith('## '))
-    blocks, cur = {}, None
-    for l in L[a:b]:
-        m = re.match(r'- \*\*(?:Lieutenant |Sergeant )?([\w-]+)', l)
-        if m: cur = m.group(1).lower().split('-')[0]
-        if cur: blocks.setdefault(cur, []).append(l)
-    out = {}
-    for i in ids:
-        d = {n: t for n, t in EARLY.get(i, [])}
-        for n, t in days(blocks.get(i, [])).items(): d[n] = t if n not in d or i == 'tamsin' else d[n] + ' ' + t
-        for n, who in LIVE.items():
-            if i in who and n not in d: d[n] = who[i]
-        out[i] = [[n, d[n]] for n in sorted(d, reverse=True)]
-    return out
