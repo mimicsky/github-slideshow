@@ -432,6 +432,7 @@ A = [
  ("c_stackcoil", "Stacking coil", "R", "coil", {"sp", "smg"}, None, None, 1, "charge it for the short move, and the next pull lets go three rounds at once: one roll, and a hit rolls its damage twice; once a beat", C + "the-odd-guns-parts-day-56"),
  ("c_foureye", "Spirit analyzer", "R", "optic", {"smg", "sp"}, None, None, 1, "MARK, the short move: up to four people he can see; for 3 beats his shots at them take no -1 for switching between them. SCAN: it reads an item or a face and sends it to a slate; once it has a name for a face it never forgets it, whatever they're wearing. LINK: it can talk to nearly any machine (a lock, a cogitator, a vox, a turret), and the spirit hacks it by itself: d20 + 4 against 15, the beat's main thing, one try a day on each; miss by 5 or more and the machine knows it was touched. Blind in a jamming field", C + "the-odd-guns-parts-day-56"),
  ("c_secondmouth", "Second mouth", "R", "mag", {"sr"}, r"autogun", None, 1, "the gun has two breeches, and a magazine for each: the first one fires; the side one only feeds: in any beat he doesn't fire, up to 12 rounds go out of the side magazine and into the main one, on top, so they come out first and stay what they were (AP is AP); any auto magazine fits the side, his or a dead man's, and putting one in is the short move; while a side magazine's feeding it, a Dirty gun jams on 1-3, not just on a 1", C + "the-odd-guns-parts-day-56"),
+ ("c_firecrystal", "Fire crystal", "R", "barrel", {"lr"}, r"lasgun", None, 1, "the gun fires one long beam, not shots: he holds the trigger, one roll a beat, 10 shots off the pack; it gets hotter every beat he keeps it lit, even if he misses: the first beat an ordinary lasgun hit (AP 3); the second a hit rolls its damage twice, at AP 5; the third three times, at AP 7, and it sets them alight; then the crystal needs a beat to cool; if he lets go early it starts cold", C + "the-odd-guns-parts-day-56"),
  ("c_twinrcv", "Twin receiver", "R", "action", {"sr"}, r"autogun", None, 1, "TWIN (a switch, free): both barrels fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull, 2 more recoil, strings of 3 at the most", C + "the-odd-guns-parts-day-56"),
  ("c_trickle", "Trickle charger", "R", "generator", {"lr", "lp"}, None, None, 1, "the pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat", C + "the-odd-guns-parts-day-56"),
  # day 57 (the player approved the draft): 11 regular melee and shield parts and 3 custom (attachments.md, Melee and shield parts)
@@ -701,6 +702,7 @@ PERMANENT = {
  "Solid Fishhawk": ["c_twinrcv"],
  "Solid Hipshot": ["laser", "var6"],
  "Solid Stray": ["c_secondmouth"],
+ "Kasr Kindler": ["c_firecrystal"],
  "Kasr Crowbar": ["masterkey"],
  "Kasr Wellspring": ["c_trickle"],
  "Ironside Stutter": ["c_burstcam"],

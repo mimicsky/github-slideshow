@@ -6209,6 +6209,13 @@
   "sellers": "BF"
  },
  {
+  "name": "Lasgun, 'Kasr Kindler' beam pattern (one long beam, hotter every beat he holds it, three at the most; 10 shots a beat)",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
   "tv": 5,
   "cat": "las",

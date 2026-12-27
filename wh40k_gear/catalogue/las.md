@@ -174,6 +174,10 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Las-LMG, 'Kasr Wellspring' pattern** (rare, 14 TV; after the R.A.W. in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **It never runs out. It just needs a minute.** The charger and the big pack make it heavy: Handling -2. Lasgun punch; a 100-shot pack. **Pinned Fire.** Strings of 8. **Built in, for good:** **Trickle charger** (inside the gun): the pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat.
 
+### Lasgun, 'Kasr Kindler' beam pattern
+
+**Lasgun, 'Kasr Kindler' beam pattern** (rare, 12 TV; after the Prometheus Lens in Destiny 2; the player's third list, Ash on Ostrava day 60; numbers the DM's). **It starts as a torch and ends as a furnace.** It doesn't fire shots: it's one long beam, and he holds it on somebody. Light spreads out, so it's -2 past ~40 m, and smoke or steam in the way is another -2. The beam runs straight back to him, too, so he can't fire it and stay hidden. No recoil. A regular las pack (45). **Built in, for good:** **Fire crystal** (barrel): the gun fires one long beam, not shots: he holds the trigger, one roll a beat, 10 shots off the pack; it gets hotter every beat he keeps it lit, even if he misses: the first beat an ordinary lasgun hit (AP 3); the second a hit rolls its damage twice, at AP 5; the third three times, at AP 7, and it sets them alight; then the crystal needs a beat to cool; if he lets go early it starts cold.
+
 ### Lasgun, 'Kasr Sentinel' pattern
 
 **Lasgun, 'Kasr Sentinel' pattern** (uncommon, 3 TV; based on the G36; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in scope:** +1 on aimed shots (it fills the optic slot). **Its flaw, as the real one's: after 12 shots in a fight it runs hot: -1 on aimed shots until it vents a beat.** A regular las pack.
