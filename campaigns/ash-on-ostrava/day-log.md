@@ -40,3 +40,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~0600-0645 'Guess you'll never know now.' Orrel's slate. One guard on site at all times. Down the line of vaults. The axe man, and 'Bring me Wick.'
 - ~0645-0736 Strake: a bit of meat for a dog, and twelve Thrones. 'You hear things?' Tick, tick, tick. Teal, and his brother Lorne. The Fair Dealing, behind the outer moon.
 - ~0737-0806 The hellgun man to Cell 1, Brix to Cell 2. The believer: Perrin Alder, forty carvings, and his mum. 'How many people was it?' Back to the last two raiders.
+- ~0806-0838 The bald one, who's deaf, to Cell 1. Brody, the shield man: 'That's a ramp, not a gate.' Wolf or sheep; breakfast for thirty; the seven's names. The vaults are empty.
