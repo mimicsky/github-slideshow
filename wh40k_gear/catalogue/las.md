@@ -346,6 +346,10 @@ string and it short-circuits.** That string goes wrong (d6: **1-2 it fires at th
 the +5; **3-6 it fires wild**, wasted), and **the smart function is dead for the rest of the fight until it's fixed**
 (after the fight with a repair kit, or a tech-adept mid-fight, a beat): until then it shoots as a plain hellpistol.
 
+### Hellpistol, 'Hell Tinker' pattern
+
+**Hellpistol, 'Hell Tinker' pattern** (rare, 12 TV, the las backpack cell included; after the Modified B-7 Pistol in Destiny 2; the player's third list, Ash on Ostrava day 60, off his picture; numbers the DM's). A hellpistol platform turned into a big, square slab of dark steel, with two barrels, one over the other. There's dark wood on the grip and under the front, cooling slots cut all down the side, brass plates where the pack used to go, and wires running over the top. It never has to wait for a charge, so it fires faster: strings of 5, not 3. Hellpistol punch; recoil 1. **Built in, for good:** **Return line** (magazine): changes the gun from mags to a backpack: 120 shots off a las backpack cell, whose own rules still count (a string of 5 builds 1 heat; vent at 3; hit with 2 or more in it, it can burst); a second pipe in the cable brings that heat back to a second, lower barrel: whenever he likes, he can send all of it out with the first shot of his string, +5 damage for each heat in the pack, +15 at the most; hit or miss, the pack's empty again, and he hasn't lost a beat to venting.
+
 ## Hell shotgun, 'Hell Cluster' pattern
 
 **Hell shotgun, 'Hell Cluster' pattern** (rare, 12 TV; Mechanicus, Free Traders, black market; the player's design, Ash on

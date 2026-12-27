@@ -6223,6 +6223,13 @@
   "sellers": "BF"
  },
  {
+  "name": "Hellpistol, 'Hell Tinker' pattern (runs off a las backpack, 120 shots, included; strings of 5; it puts the pack's heat into a shot)",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
   "tv": 5,
   "cat": "las",
