@@ -3031,6 +3031,13 @@
   "sellers": "MAF"
  },
  {
+  "name": "Open heat sink (las guns: holds 6 heat, not 3; dump it all with the short move, and it burns whoever's right in front)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
   "name": "Heat-sink shroud (it sheds 1 heat at the end of every beat he doesn't fire)",
   "tv": 4,
   "cat": "mod",
