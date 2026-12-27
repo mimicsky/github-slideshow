@@ -1,0 +1,18 @@
+{
+ "ostrava": {
+  "name": "The Ostrava Sector (Segmentum Obscurus, on the Maelstrom's edge)",
+  "leagues": {"cultist": 30, "pirate": 20, "raider": 18, "traitor": 18, "traitor_elite": 9, "ork": 5},
+  "gods": {"nurgle": 50, "undivided": 20, "khorne": 10, "slaanesh": 10, "tzeentch": 10},
+  "cults": {"The Gift-Bearers": 4, "The Eye-Sworn": 2, "The Hydra Cells": 2, "The Dark Congregation": 2},
+  "story": ["The Moebian 6th", "Red Corsair reavers", "The Fallen Maelstrom Wardens"],
+  "story_allies": ["Ostrava's garrison and the 31st Ostravan Rifles (Militarum)", "the Ustrennos fleet (Navy)", "Kesh's Ordo Hereticus", "the Sisters of Battle"]
+ },
+ "default": {
+  "name": "An ordinary sector (no lore yet)",
+  "leagues": {"cultist": 37, "pirate": 10, "raider": 9, "traitor": 17, "traitor_elite": 7, "tau": 6, "ork": 3, "tyranid": 1, "necron": 1, "eldar": 2, "drukhari": 2, "genestealer": 3, "votann": 2},
+  "gods": {"nurgle": 20, "undivided": 20, "khorne": 20, "slaanesh": 20, "tzeentch": 20},
+  "cults": {},
+  "story": [],
+  "story_allies": []
+ }
+}

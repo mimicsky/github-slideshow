@@ -1,0 +1,42 @@
+# Day log: Ash on Ostrava
+
+Day log for Ash on Ostrava. One bullet per timestamp. At the day's end the day goes into the book and this file is cleared to the safety-net line; see README.
+
+Safety-net notes, one line per big scene, deleted once the day's chapter is written (README, End of every in-game day).
+
+- **Days 38-52 are all in the book** (day 52: Chapters 178-189; day 51: Chapters 166-177; day 50: Chapters 160-165) (Chapter 120: day 38; Chapters 121-123: days 39-41; Chapters 124-126: day 42; Chapters 127-128: day 43; Chapter 129: day 44; Chapter 130: day 45, to ~0600 day 46; Chapters 131-133: day 46; Chapters 134-144: day 47, to ~0025 day 48; Chapters 145-148: day 48; Chapters 149-159: day 49). Their tallies are done (days 46-49 in archive.md).
+
+## Day 53
+
+- Day 53 is all in the book (Ch. 190-201); the tally in archive.md.
+
+## Day 54
+
+- Day 54 is all in the book (Ch. 202-208); the tally in archive.md.
+
+## Day 55
+
+- Day 55 is all in the book (Ch. 209-220, to the Valk's landing at Fourteen ~0155 day 56); the tally in archive.md.
+
+## Day 56
+
+- Day 56 is all in the book (Ch. 221-232); the tally in archive.md.
+
+## Day 57
+
+Written up as Chapters 233-242 (book-season-2.md); the tally's in archive.md. Cleared at the day's end.
+
+## Day 58
+
+Written up as Chapters 243-253 (book-season-2.md); the tally's in archive.md. Cleared at the day's end.
+
+## Day 59
+
+Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cleared at the day's end.
+
+## Day 60
+
+- ~0000-0600 All night on the wire with Ferro: twenty-five of forty-one. Kell with the rundown. Dray's broken his wrist on the lock.
+- ~0600-0645 'Guess you'll never know now.' Orrel's slate. One guard on site at all times. Down the line of vaults. The axe man, and 'Bring me Wick.'
+- ~0645-0736 Strake: a bit of meat for a dog, and twelve Thrones. 'You hear things?' Tick, tick, tick. Teal, and his brother Lorne. The Fair Dealing, behind the outer moon.
+- ~0737-0806 The hellgun man to Cell 1, Brix to Cell 2. The believer: Perrin Alder, forty carvings, and his mum. 'How many people was it?' Back to the last two raiders.

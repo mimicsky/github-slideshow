@@ -1,0 +1,8059 @@
+[
+ {
+  "name": "Lasgun, Kantrael M36",
+  "tv": 1,
+  "cat": "las",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, Lucius No.98 (hotter, eats packs)",
+  "tv": 1.5,
+  "cat": "las",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Laspistol, Kantrael",
+  "tv": 0.5,
+  "cat": "las",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lascarbine, Accatran Mk IV",
+  "tv": 1.5,
+  "cat": "las",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, Accatran Mk XIV (short, fast)",
+  "tv": 2,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy laspistol",
+  "tv": 2,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, Agripinaa (sturdy, slow)",
+  "tv": 1.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Recon lascarbine, folding stock",
+  "tv": 2.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, Mezoa 'Lucius' long-barrel",
+  "tv": 2.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hellgun, Ryza pattern",
+  "tv": 5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hellpistol, Kantrael",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hellgun, Accatran (compact)",
+  "tv": 5.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Long-las, Mezoa (sniper)",
+  "tv": 6,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Long-las, Helbore (heavy, single-shot)",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hot-shot volley gun",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Lasgun, Mars pattern (Skitarii, galvanic-ready)",
+  "tv": 6,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Lascarbine, Accatran Mk VI (burst fire)",
+  "tv": 2,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-scattergun 'shotlas' (wide spread, short range)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Multi-laser, man-portable (braced, drains packs fast)",
+  "tv": 15,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Las-SMG, 'Sterl' pattern (side-mounted pack; 6-shot chains, misses don't penalise the chain; 2 hits = 1 vs carapace; eats packs)",
+  "tv": 3,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-box, 'Kasr Barr' pattern light las-LMG (box pack; 6-shot chains; through carapace on a solid hit; heat: chain of 4+ = 1 heat, vent at 3; bipod)",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Las-box pack (for the Kasr Barr)",
+  "tv": 0.75,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy laspistol, 'Nocturne Ember' pattern (side pack, long barrel; ignites on a raw 17+; heavy trigger: -1 quick-draw, chains of 3 max)",
+  "tv": 14,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "FA"
+ },
+ {
+  "name": "Lasgun, 'Kasr Duet' twin-focus pattern (two crystals, one barrel: a hit lands like a hellgun; 2 charge a pull; chains of 2; braced pad stock; rail)",
+  "tv": 7,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MFA"
+ },
+ {
+  "name": "Long-las, 'Kasr Sprinter' stripped pattern (skeleton stock and grip, 3x sight; +1 aimed 20-60 m; move and aim; light trigger, NO SAFETY: drop-prone)",
+  "tv": 4.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las machine pistol, 'Kasr Wasp' pattern (one-handed; pack in the grip, 30 shots; chains of 10 at -1 each; laspistol punch)",
+  "tv": 3,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, Ryza Mechanicus cable pattern (needs a backpack cell; chains of 5, misses free; light)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Las backpack cell, Mechanicus pattern (120 shots; pack heat; powers cable-fed las)",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Lasgun, Krieg pattern (Mars-built; through flak on any hit, 15 shots a pack; fixed bayonet; scope mount; stock pack slot)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "Las-LMG, 'Kasr Rain' suppression pattern (100-shot box; chains of 12; lasgun punch; suppression -2; heat on 8+)",
+  "tv": 6,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Charge long-las, 'Kasr Lance' pattern (charge to level 3 over two beats; built-in scope; pack in the stock; vent after level 3)",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Duelling laspistol, noble-house pattern",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Archeotech lasgun 'sunfire' (worn, works)",
+  "tv": 30,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Pipe pistol (zip gun; one shot, a beat to reload; may burst on a 1)",
+  "tv": 0.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Nailer (scrap scattergun; one blast, hits 2 within 5 m; carrier always has a bag of scrap)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Rivet gun (scrap; chains of 3, heavy stub punch within 15 m; tank can burst)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Torch-thrower (scrap flamer; 5 m line, sets alight; 4 bursts; can ruptures on 1-2)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Sump harpoon (scrap spear-gun; silent; pins on a through-hit; cut the cable to free)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Battery las (scrap; hellgun punch, one shot a beat, 15 shots; heat; shocks on a 1)",
+  "tv": 2,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Pipe-bomb mortar (scrap tube lobber; open ground only; frag over cover to 40 m; crew of two)",
+  "tv": 0.75,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Bolt-pipe (scrap; one bolt round, hits like a boltgun; -2 recoil; splits on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Pipe rifle (scrap bolt-action; 5 rounds, chains of 2; falls apart on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Rattler (scrap SMG; 20-round stick, chains of 5; runs away on a 1)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Junk shotgun (scrap double-pipe; one or both barrels; both fire on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Stub rifle, 'Teapot' pattern (scrap) (a gas bottle for a magazine; strings of 4; the lid pops off on a 1)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Seamstress' pattern (scrap) (a flywheel off a sewing machine; strings of 5, recoil 4; the belt slips on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Stub pistol, 'Hatpin' pattern (scrap) (an oil-filter silencer; one shot a beat; +1 aimed; the filter splits on a 1)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autopistol, 'Poacher' twin pattern (scrap) (two barrels on one trigger; autogun rounds; five pulls; one side hangs on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Rattlecan' pattern (scrap) (a welded-in magazine, fed two at a time; strings of 5; something shakes loose on a 1)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Break-action rifle, 'Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; +1 aimed; Handling -1; it spits back on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Ditty' burst pattern (scrap) (a clock gear for a trigger: bursts of 3 at recoil 2; the gear sticks on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; it runs away on a 1)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Lever-action autogun, 'Deserter' pattern (scrap) (a real Guard barrel on a door hinge; +1 aimed past ~30 m; strings of 2; the lever comes off on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Hand cannon, 'Blacksmith' pattern (scrap) (one block of steel; +1 aimed; strings of 2, recoil 2; Handling -1; it spits sideways on a 1)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, Agripinaa",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Autopistol",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Stub revolver",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Stub automatic",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat shotgun, pump",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat shotgun, semi-auto",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ripper gun / drum-fed shotgun",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sawn-off shotgun",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hand cannon, 'Magnum Six' pattern",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Scrap autogun with drum",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silenced stub pistol",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Holdout stub pistol",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Hive-gang 'scattergun'",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Ganger's chain-fed autopistol",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Auto-revolver, 'Hammerfall' pattern, stub barrel (8-round cylinder, autogun rounds; hold-trigger chains up to 8, no hit bonuses in the chain)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-revolver, 'Hammerfall' pattern, long barrel (as stub; +1 on single aimed shots past 20 m)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Speedloader (auto-revolver)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Compact autogun, 'Solid Hive' pattern (top 50-round mag; chains of 8; +1 within 10 m, -2 past 30 m)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Anti-materiel rifle, 'Siege Breaker' pattern (heavy belt stubber rounds, 5-round box, bolt action; +1 aimed, no -2 until ~150 m; braced)",
+  "tv": 15,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lever-action stub rifle, 'Ironside Frontier' pattern (12-round tube; never jams; chains of 6, or 3 double-lever shots)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Twin-barrel autopistol, 'Ironside Hydra' pattern (stub; 40-round mag; strings of 16; heat 1 per 8; jams on a 1-2; +1 quick-draw)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Silenced submachine gun, 'Ironside Whisper' pattern (subsonic stub; not heard past 10 m; strings of 6, no recoil)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Boarding SMG, Navy 'Gyre' pattern (gyro: no recoil in zero-g; caseless; strings of 8)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Rotary SMG, 'Hive Spinner' pattern (spin up a beat, then strings of 12; 60-round drum; loud)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Riot SMG, Arbites pattern (shock rounds: CON 13 or stunned; 50-round drum; strings of 6)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Orlock' pattern (steel and wood; heavy stub, through flak on any hit; 45-round mag; strings of 8; never jams; no attachments)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Bullpup SMG, 'Ironside Adder' pattern (stub; 32-round mag behind the grip; strings of 10, first 4 shots no recoil; +1 quick-draw; reload a full beat)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Scorpion' pattern (fastest: strings of 18, recoil 2; 40-round mag; every attachment slot)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle SMG, Venenum Temple pattern (silent toxin darts; strings of 4; the dart decides the save)",
+  "tv": 120,
+  "cat": "stub",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Las bullpup SMG, 'Kasr Volt' pattern (lasgun punch; strings of 8; 40 shots a pack; heat 1 per 10)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Stamped submachine gun, 'Munitorum Mk I' pattern (mass-produced stub SMG; safe and auto only, strings of 8; wire stock; threaded muzzle; cannibalise two into one)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Locust' pattern (stub; 30-round mag; auto strings of 8, bursts of 4 as two rounds, semi +1 stock out; folding stock)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Phosphor blast pistol (Mechanicus; 6-chamber phosphor cylinder; strings of 3; a hit lights them up, +1 to shots at them; solid hit sets alight)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Phosphor cylinder (6 rounds, phosphor blast pistol)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "A"
+ },
+ {
+  "name": "Combi-pistol, 'Ironside Trident' pattern (twin autogun barrels, 40-round mag, chains of 6; under-barrel bolt shot last, -1)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Infantry autogun, 'Columnus' pattern (30-round curved mag; single/burst/auto)",
+  "tv": 1.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Braced autogun, 'Graia' pattern (60-round box, bipod; full auto chains of 8; suppression braced; heat)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vigilante autogun, 'Solid Warden' pattern (20-round straight mag; semi-auto chains of 4; light trigger, drop-prone; vented; threaded muzzle; rails)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shredder autopistol, Ius pattern (Darktide; 30-round mag; full-auto chains of 8, no hit bonuses; autopistol punch)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Headhunter autogun, Agripaa pattern (Darktide; 15-round mag; semi-auto marksman; +2 aimed past 30 m; chains of 2)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Sweeper' duckbill pattern (one-piece metal body; 8-shell tube; semi-auto chains of 4; flat spread hits up to 3 abreast within 10 m; -2 past 15 m)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Solid Hornet' pattern (autogun rounds, 40-round mag; chains of 10, no hit bonuses; hair trigger; jams on shot dice 1-4 from the 13th continuous round; dumps the mag when dropped)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Muzzle brake (threaded muzzles: a miss in a chain gives no -1; the flash gives you away in the dark)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Web pistol, Arbites pattern (entangles, no damage; 4 shots a canister)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MB"
+ },
+ {
+  "name": "Web canister (4 shots)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Needle rifle (silent, ~150 m, 8-dart magazine; +2 aimed, +1 more past 30 m; the dart sets the save)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle rifle toxin darts (8)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, black-tip (10)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, panic (10)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, tracker (5)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, shard (10; through carapace on any hit, heavy carapace on a solid hit)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, widow (10)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needle darts, truth (5)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stub/auto rounds, HP (box)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub/auto rounds, AP (box; through carapace on a solid hit inside ~15 m)",
+  "tv": 1.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub/auto rounds, HV (box)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub rounds, flat-tip (box)",
+  "tv": 0.75,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun rounds, CAP ceramite-tipped armour-piercing (box; through carapace on a solid hit at any range)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vraks-pattern sniper autorifle",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lucius-pattern 'Ironclad' shotgun (heavy pump; tight choke, recoil 0; Slam jams only on 1-3)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Arbites combat shotgun (shock shells)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Bolt pistol, Godwyn-Deaz (officer)",
+  "tv": 12,
+  "cat": "bolt",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Boltgun, Godwyn pattern (the baseline boltgun, a human-sized copy: strings of 3, recoil 2, STR 30; 15-round box)",
+  "tv": 25,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Boltgun, Phobos pattern",
+  "tv": 28,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Bolt pistol, Ryza pattern",
+  "tv": 14,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Boltgun, Locke Mk IIb 'Spearhead' (Darktide; full auto from the hip, semi-auto aimed; 20 rounds)",
+  "tv": 26,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Bolt-shotgun, 'Breacher' pattern (single-shot breech, loose bolt rounds; 1-2 shots a beat by recoil)",
+  "tv": 10,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sororitas bolt pistol (Godwyn-De'az; STR 15; blessed against daemons; 8 rounds)",
+  "tv": 16,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "EF"
+ },
+ {
+  "name": "Sororitas boltgun (Godwyn-De'az pattern; STR 25; blessed against daemons; 20-round box)",
+  "tv": 30,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "EF"
+ },
+ {
+  "name": "Bolt pistol, rebored (unstable)",
+  "tv": 8,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Astartes bolt carbine (Space Marine; human: braced only, -4)",
+  "tv": 55,
+  "cat": "bolt",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Astartes bolt rifle (Space Marine; human: braced only, -4)",
+  "tv": 60,
+  "cat": "bolt",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Astartes auto bolt rifle (Space Marine; human: braced only, -4)",
+  "tv": 65,
+  "cat": "bolt",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Astartes heavy bolt rifle (Space Marine; human: braced only, -4)",
+  "tv": 90,
+  "cat": "bolt",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Astartes heavy bolter (Space Marine; human: mounted only, -4)",
+  "tv": 120,
+  "cat": "bolt",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Storm bolter, 'Throne Armageddon' pattern (twin bolter: strings of 6, recoil 2; STR 40+ one-handed; 30-round twin box; Handling -1)",
+  "tv": 45,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combi-flamer, 'Throne Twinfire' pattern (boltgun with one flamer gout under it)",
+  "tv": 35,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combi-melta, 'Throne Twinfire' pattern (boltgun with one meltagun shot under it)",
+  "tv": 50,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combi-plasma, 'Throne Twinfire' pattern (boltgun with two plasma shots under it)",
+  "tv": 50,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Condemnor boltgun, 'Throne Inquest' pattern (boltgun and a stake crossbow: witch-killer stakes)",
+  "tv": 55,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Officer's bolt carbine, 'Throne Patrician' pattern (short boltgun: STR 25, +1 quick-draw, -2 past ~40 m, 15 rounds)",
+  "tv": 18,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Bolt marksman rifle, 'Throne Recluse' pattern (based on the REC7)",
+  "tv": 20,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Macragge service pistol (Ultramarines; heavy stub, 12 rounds, laser/light module, compensator)",
+  "tv": 35,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Exitus pistol (Vindicare; silent, +1; may self-destruct when first picked up)",
+  "tv": 60,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Exitus rounds: shield-breaker (each)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Exitus rounds: turbo-penetrator (each)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Exitus rounds: hellfire (each)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Exitus rifle (Vindicare; +3 aimed, no range or weather penalty)",
+  "tv": 150,
+  "cat": "stub",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Neural shredder (Callidus; 10 m cone, CON save or two health steps)",
+  "tv": 180,
+  "cat": "stub",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Executioner pistol (Eversor; bolt pistol + toxin needler)",
+  "tv": 150,
+  "cat": "stub",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Needlespine blaster (Adamus; silent, ~200 m, +3 aimed, strings of 2; Temple venom darts)",
+  "tv": 140,
+  "cat": "stub",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Poison blades, concealed (Callidus; toxin, hidden on a search)",
+  "tv": 50,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Phase sword (Callidus; C'tan blade, ignores armour and shields)",
+  "tv": 200,
+  "cat": "melee",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Neuro gauntlet (Eversor; stun + CON save or two health steps)",
+  "tv": 160,
+  "cat": "melee",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Nemesii blade (Adamus; +2 strike first and parry; power edge, solid hit two steps; can't be disarmed)",
+  "tv": 150,
+  "cat": "melee",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Psyk-out grenade (Culexus; no powers for 2 turns in the burst)",
+  "tv": 20,
+  "cat": "explosive",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Animus speculum (Culexus; pariah only)",
+  "tv": 250,
+  "cat": "gear",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Venenum toxin kit (injectors and poison globes)",
+  "tv": 120,
+  "cat": "gear",
+  "rarity": "L",
+  "sellers": "BF"
+ },
+ {
+  "name": "Plasma SMG, 'Sol Spark' pattern (low-yield bolts; strings of 8, hits like a hellgun; 30 shots a standard cell; heat 1 per 6)",
+  "tv": 22,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Plasma pistol, Ryza pattern",
+  "tv": 25,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma gun, Mars pattern",
+  "tv": 30,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma gun, Ryza pattern",
+  "tv": 32,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma cell",
+  "tv": 6,
+  "cat": "plasma",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma repeater, 'Sol Furnace' break-action lever pattern (one plasma cell in the breech: 8 shots, 12 tuned; 2 lever actions a beat (shot or pump, any mix), up to 3 pumps for a charged shot, each pump uses a shot; held charge builds heat)",
+  "tv": 30,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Tuned plasma cell (12 shots, not 8)",
+  "tv": 10,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Plasma blaster, twin-cell 'Lumen' pattern (2 cells; chains up to 4; heat 1 per 4 shots; pistol punch)",
+  "tv": 35,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Plasma pistol, 'Needle' pattern (compact, long barrel; slow heat: 1 per 4 shots; 12 shots a cell; lighter punch)",
+  "tv": 18,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma carbine, 'Sol Mutant' pattern (based on the MK47 Mutant)",
+  "tv": 30,
+  "cat": "plasma",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Meltagun (two steps through any armour inside ~15 m; any vehicle; 6 shots a canister)",
+  "tv": 35,
+  "cat": "melta",
+  "rarity": "R",
+  "sellers": "MAFE"
+ },
+ {
+  "name": "Inferno pistol (Sororitas; meltagun hit within 8 m, two steps; 6 shots a canister; heat vents at 2)",
+  "tv": 40,
+  "cat": "melta",
+  "rarity": "R",
+  "sellers": "MAFE"
+ },
+ {
+  "name": "Melta charge (spare)",
+  "tv": 5,
+  "cat": "melta",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Multi-melta (heavy: two-man team or braced; two steps through any armour inside ~25 m; 2 hull points; 3 shots a canister)",
+  "tv": 60,
+  "cat": "melta",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Mining melta-cutter (a ~3 m cutting beam: through any armour, one step; cuts a door or lock in a beat; 6 cuts a melta charge)",
+  "tv": 6,
+  "cat": "melta",
+  "rarity": "U",
+  "sellers": "AB"
+ },
+ {
+  "name": "Improvised melta, 'pot-cooker' (scrap; blows up on a natural 1-10, else two steps through any armour inside ~10 m; vents after every shot; 3 shots)",
+  "tv": 3,
+  "cat": "melta",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Flamer, Ryza pattern (~13 m gout, ~5 m wide; no roll to hit; 6 bursts a tank)",
+  "tv": 8,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBEF"
+ },
+ {
+  "name": "Hand flamer",
+  "tv": 6,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBEF"
+ },
+ {
+  "name": "Promethium canister",
+  "tv": 1,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBEF"
+ },
+ {
+  "name": "Ecclesiarchy 'cleansing' flamer",
+  "tv": 9,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBEF"
+ },
+ {
+  "name": "Heavy flamer (~20 m gout; two steps in the ~6 m core; 8 bursts; STR 30+ to move)",
+  "tv": 20,
+  "cat": "flame",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Incinerator (blessed fuel)",
+  "tv": 25,
+  "cat": "flame",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Torch-pistol (scrap hand flamer: a lighter on a pressurised can; ~4 m; 3 bursts; flares back on a 1)",
+  "tv": 0.5,
+  "cat": "flame",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Hose-fed hand flamer, Militarum pattern (armoured hose and back tank; 8 bursts; only a crit bursts the tank; -1 dodges)",
+  "tv": 9,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hose-fed hand flamer, 'Pyre' pattern (Mechanicus regulator: ~10 m line or ~4 m fan; 10 bursts; the tank can't burst)",
+  "tv": 18,
+  "cat": "flame",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Wrist flamer (strapped to the forearm, hands free; ~6 m gout; 3 bursts)",
+  "tv": 7,
+  "cat": "flame",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grenade launcher, stand-alone",
+  "tv": 5,
+  "cat": "launcher",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Grenade launcher, revolver-drum",
+  "tv": 8,
+  "cat": "launcher",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy belt stubber",
+  "tv": 4,
+  "cat": "heavy",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy belt stubber, tripod",
+  "tv": 5,
+  "cat": "heavy",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Brute stubber, 'Bone'ead Deddog' pattern (brutes only, STR 50+; heavy belt stubber belts; strings of 8; recoil 1 on the move; -2 past ~30 m)",
+  "tv": 6,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Twin-linked heavy belt stubber, 'Bullgryn' pattern (brutes only, STR 50+; strings of 16, -1 a shot, no sight; -3 suppression; belt box, 3 strings, 2 beats to seat)",
+  "tv": 12,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Twin-linked belt box (two heavy belt stubber belts)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hellstrike launcher, 'Bone'ead' pattern (Ogryn; brutes only, STR 50+; one Valkyrie Hellstrike a shot, reload a beat; two steps through power armour, ~4 m blast; backblast)",
+  "tv": 30,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Shock shells (box; Arbites combat shotgun)",
+  "tv": 1.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Subsonic stub rounds (box; Ironside Whisper)",
+  "tv": 0.75,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Shock-round drum (50; Arbites riot SMG)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Caseless stub rounds (box; Navy Gyre boarding SMG)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Frag missile (missile launcher)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy bolter belt (.998 heavy bolts: heavy bolters only; a hit drops two steps)",
+  "tv": 10,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Autocannon shells (belt)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Krak missile (missile launcher)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar rounds (6)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "RPG rounds (2)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lascannon power pack",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MA"
+ },
+ {
+  "name": "Valkyrie bolt-rocket reload (6 rockets)",
+  "tv": 12,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mining charge",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Rivets (hopper of 20; rivet gun)",
+  "tv": 0.1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Spare harpoon spear (sump harpoon; when a cable is cut)",
+  "tv": 0.2,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Pipe-bomb (pipe-bomb mortar or thrown)",
+  "tv": 0.1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Vehicle battery (battery las: 15 shots; recharges at a coupling in ~2 hours)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Hellstrike missile (Valkyrie or Bone'ead launcher)",
+  "tv": 8,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar with 6 rounds",
+  "tv": 12,
+  "cat": "heavy",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy bolter, Guard pattern, 1 belt (crew-served; strings of 6; a hit +1 step; braced or tripod)",
+  "tv": 40,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Missile launcher (2 frag, 1 krak; one a beat; krak through power armour; backblast)",
+  "tv": 25,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Autocannon (strings of 3; two steps on a person, power armour on a solid hit; APCs; braced or tripod)",
+  "tv": 35,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Lascannon, man-portable (two steps on a person; 1 hull point; braced or tripod; 6-shot packs)",
+  "tv": 45,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Multilaser (crew)",
+  "tv": 30,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Rocket-propelled grenade tube (2 rounds)",
+  "tv": 10,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Frag grenade",
+  "tv": 1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Smoke grenade",
+  "tv": 1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Krak grenade",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Photon flash grenade",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Choke gas grenade",
+  "tv": 1.5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Breaching charge (door blown in; ~2 m behind: a step and -2)",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Det-tape (5 m)",
+  "tv": 1,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Demolition satchel (~4 m blast, two steps; dive halves)",
+  "tv": 4,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Incendiary grenade",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Melta bomb (planted on mag-clamps; 3 hull points; through anything)",
+  "tv": 6,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma grenade",
+  "tv": 6,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Haywire grenade (machine-killer)",
+  "tv": 8,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Stun grenade (Arbites)",
+  "tv": 2.5,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Plasma tripwire mine (laser trip, plasma-cell charge)",
+  "tv": 10,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Thrown demo satchel with paired detonator (mag-clamp, throw or set; beeps when armed)",
+  "tv": 5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Air-frag 'blender' grenade (heavy shrapnel, 2-second fuse, ricochets)",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Phosphex canister (forbidden)",
+  "tv": 15,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Shrapnel mine (claymore: ~60 degree fan to ~8 m, frag punch, +10 within ~3 m; wire or clicker)",
+  "tv": 3,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Jaw trap (bear trap: holds one leg, 2d6+1 and a limb wound; STR 15 to get out)",
+  "tv": 0.5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Wire kit (turns any grenade you own into a trap)",
+  "tv": 0.25,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Fire mine (~4 m alight; the ground burns 2 beats)",
+  "tv": 3,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MB"
+ },
+ {
+  "name": "Melta trap (one person, 4d6+8 through any armour)",
+  "tv": 8,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "AB"
+ },
+ {
+  "name": "Nightmare gas grenade (hallucinogen, ~5 m, 2 beats; CON 13; masks immune)",
+  "tv": 4,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stummer (swallows sound ~5 m: +3 Stealth; nobody inside can hear or talk)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Spotter skull (servo-skull: marks one target a beat, +1 for your side; finds traps at d20+4)",
+  "tv": 25,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Las pack",
+  "tv": 0.25,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub/auto rounds (box)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shotgun shells (box)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy belt stubber belt",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hot-shot pack (Guard)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hot-shot pack (Mechanicus pattern; one armour tier harder, 20 shots)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Bolt rounds (10)",
+  "tv": 8,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Stubber drum magazine",
+  "tv": 1.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Man-stopper shells (box; armour-piercing slugs: one target, through carapace on a solid hit inside ~15 m)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Dragon's breath shells (box; incendiary: shot at -1 on his next shot, hit -2; a raw 17+ sets him alight)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Extended las pack",
+  "tv": 0.75,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Extended hot-shot pack",
+  "tv": 1.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Kraken-pattern bolt rounds (10, Astartes; through an APC's armour, +1 aimed past ~30 m)",
+  "tv": 20,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Hellfire shells (box; bio-acid: a hit that gets through, CON vs 10 or one more step)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy belt stubber belt, hollow point (expanding: brutal on flesh and flak, carapace shrugs it)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy belt stubber belt, inferno (incendiary: a raw 17+ sets them alight)",
+  "tv": 3,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy belt stubber belt, tungsten-core (AP: through heavy carapace at any range)",
+  "tv": 6,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Heavy belt stubber belt, hellfire (bio-acid: a hit that gets through, CON vs 10 or one more step)",
+  "tv": 10,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combat knife",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Bayonet",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Entrenching tool",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Trench club",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Cadian machete",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Navy cutlass",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chainsword",
+  "tv": 6,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chain axe",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shock maul",
+  "tv": 7,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mono-knife",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Krieg trench shovel (sharpened)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Officer's sabre",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chain knife",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shock baton (Arbites)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Power maul",
+  "tv": 25,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Power sword",
+  "tv": 30,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Power axe",
+  "tv": 30,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Power knife",
+  "tv": 15,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Chainsword, Lucius heavy",
+  "tv": 10,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Eviscerator (two-handed chainsword)",
+  "tv": 22,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Thunder hammer (damaged)",
+  "tv": 40,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combat chain-knife, 'Forge Gnaw' pattern (combat-knife frame, chain blade, spine motor, hilt lever; +1 strike first; through carapace, heavy carapace only on a crit)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Injector stiletto, 'Forge Sting' pattern (straight stiletto blade with an injection channel; pommel vial, 1 dose; skeleton hilt, green cord wrap; throwable)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Injector vial: toxin (1 dose; CON save or drop a health step)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Injector vial: paralytic (1 dose; CON save or can't move or act next beat)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Psy-ward amulet (blessed parchment; burns to take one hit that would hurt the wearer)",
+  "tv": 45,
+  "cat": "gear",
+  "rarity": "X",
+  "sellers": "EF"
+ },
+ {
+  "name": "Chaos ward-mark (cult charm; takes one hit, the god's way, at a price)",
+  "tv": 15,
+  "cat": "goods",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Chaos psyker staff (cultist witch's focus; psyker only; touching it is dangerous)",
+  "tv": 25,
+  "cat": "goods",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Chaos grimoire (forbidden book; the DM decides what it does; the Inquisition wants it)",
+  "tv": 12,
+  "cat": "goods",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Cult gas bottle (glass, plastek cage and sealed cap; shatters on impact; gas by cult: plague, rage, euphoria or visions)",
+  "tv": 1.5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Power fist, Guard pattern (human-sized; through power armour; slow, +2 to block or parry it)",
+  "tv": 35,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Astartes power fist (Space Marine; too big for a human hand: trade or trophy)",
+  "tv": 70,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Neo Scar scimitar (White Scars neophyte training blade, one-handed; ceramite edge, +1 strike first, no hilt)",
+  "tv": 45,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Fenrisian gift-blade (Space Wolf ceremonial longsword; pelt grip, gold mountain pommel)",
+  "tv": 55,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "The 2nd Fist (Imperial Fists huntsman knife; plasteel, saw back, choil, gold guard, yellow grip)",
+  "tv": 30,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Blood Blade of Baal (Blood Angels trial short sword; ceramite, gold wing hilt, ruby blood drop, full tang)",
+  "tv": 45,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Las-fist, 'Kasr Knuckle' pattern (power fist with a lasgun barrel and crystal; trigger in the fist; -3 to shoot, none point-blank)",
+  "tv": 40,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Power claw, 'Forge Talon' pattern (four curved power blades; charge and expel into a stabbed target)",
+  "tv": 60,
+  "cat": "melee",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Force wakizashi, 'Forge Veil' pattern (psyker only; skeleton grip, no guard; warp-shield intake, Perils 1-3 each beat)",
+  "tv": 35,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "F"
+ },
+ {
+  "name": "Plasteel throwing knives, 'Callidus' pattern, wavy blade (set of 6; through carapace on a solid hit; wound -2 to treat)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Hive shank (scrap knife)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Scrap throwing knives (set of 4)",
+  "tv": 0.4,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat axe, Rashad pattern (fast, light)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Pipe pick (scrap war pick; two-handed; through carapace on a solid hit; the point snaps off in the plate on a d6 of 1)",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Railroad spike knife (scrap; +2 to hide; stab only; a hit forces CON 12 or the wound festers, -1 till cleaned)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Syringe spike (scrap injector; long needle, stab only, no parry; 3 doses, one a hit)",
+  "tv": 0.75,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Scrap axe (hull-plate blade on a pipe; through flak on a solid hit; head shears on a natural 1)",
+  "tv": 0.2,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy scrap axe (girder head on a pipe; two-handed, STR 25+; through flak, carapace on 18+; head flies off on a natural 1)",
+  "tv": 0.4,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Chain-flail (scrap; wraps a block or parry: next swing +1; disarms on a raw 17+)",
+  "tv": 0.3,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Rivet knuckles (rail plate; can't be disarmed; +2 to hide)",
+  "tv": 0.2,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Rivet knuckle spike attachment (stabs through flak; carapace on a raw 19-20)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Saw-cleaver (scrap; +1 step on flesh and flak; sticks in carapace)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Grox-prod (farm shock prod; two-handed, long; CON 13 or stunned; 6 jolts)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Cogitator shield (scrap; +2 block, half cover; sparks; one shock bash a fight; -1 DEX rolls)",
+  "tv": 1.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Mag-strip holster, small (pistols, knives; +2 first draw)",
+  "tv": 0.75,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "AMF"
+ },
+ {
+  "name": "Mag-strip holster, medium (carbines, machine pistols, swords; +2 first draw)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "AMF"
+ },
+ {
+  "name": "Mag-strip holster, large (long guns, heavy blades; +2 first draw)",
+  "tv": 1.5,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "AMF"
+ },
+ {
+  "name": "Compact power shield, 'Praesidium' pattern (folds to a buckler; on: +2 block, 3/4 cover, refractor from the front; 2 cells, 60 charge, 1 a beat and 1 a hit)",
+  "tv": 35,
+  "cat": "kit",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Fire bottle (scrap firebomb; ~15 m; 2 m pool, dive 12 or alight; dud on a d6 of 1)",
+  "tv": 0.1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Sticky warp-shock grenade (Mechanicus; 3 s fuse; can't be thrown back; ~10 m warp shockwave: blown back and knocked flat, ~3 m also a step; daemons two steps)",
+  "tv": 25,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Thunder hammer, Crucis pattern (intact; heavy, slow; thunderclap: two steps and knocked flat)",
+  "tv": 50,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Power falchion (duelling blade)",
+  "tv": 28,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Omnissian power sword (Mechanicus)",
+  "tv": 32,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Transonic blades, paired (Skitarii)",
+  "tv": 30,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Relic blade, 'Thorian' pattern (two-handed ceramite greatblade; charge a beat: 3 swings as a power weapon, +1 step a hit; zealot champions and the Sororitas)",
+  "tv": 40,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AEF"
+ },
+ {
+  "name": "Omnissian axe (Mechanicus power axe; cog head; +1 step on machines; +2 tech rolls for a tech-priest)",
+  "tv": 38,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Hydraulic push axe, 'Forge Ram' pattern (two-handed; after a hit, punch: one armour tier more and +1 step, once a beat, 6 a canister; STR 30+)",
+  "tv": 12,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AM"
+ },
+ {
+  "name": "Pressure canister (hydraulic push axe, 6 punches)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AM"
+ },
+ {
+  "name": "Heavy war axe, 'Forge Gate' pattern (two-handed plasteel, double head: a missed or blocked swing returns at +1; spear butt +1 strike first; STR 30+)",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Tactical hand axe, 'Fenris' pattern (light bearded plasteel axe; chains of 4; hook disarms on a raw 18+; throwable)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Tactical breaching axe, 'Forge Sapper' pattern (plasteel, full tang; one or two hands; +2 STR to force doors; can't break)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Great chain axe, 'Butcher' pattern (two-handed; through heavy carapace, power armour on 18+; +1 step on flesh; STR 30+)",
+  "tv": 18,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Power odachi, 'Eversor' pattern (light curved ceramite blade, shredding teeth; power stud; one or two hands; CON 13 or a step more)",
+  "tv": 50,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Seeker shurikens, Mechanicus pattern (4; folding plasteel stars; ~15 m; dig in on a hit, -1 till torn out; return on a miss)",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Collapsing spear, 'Ordo Sicarius' pattern (folds to a forearm cylinder, +2 hide; reach +1 strike first; thrown ~20 m)",
+  "tv": 12,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Blaze force sword (psyker only)",
+  "tv": 45,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "F"
+ },
+ {
+  "name": "Blaze force greatsword (psyker only)",
+  "tv": 60,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "F"
+ },
+ {
+  "name": "Witch-knife (scrap; a psyker focus; +1 Perils trigger on charged powers)",
+  "tv": 5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Scrap force sword (Catachan-style short sword with a crystal; psyker focus; burns daemons; +1 Perils trigger)",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Psykana force stave (sanctioned issue; through carapace on a solid hit; -1 Perils trigger)",
+  "tv": 20,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "Captain's force stave (gold-chased; through carapace on any hit; +1 power rolls; -1 Perils trigger; marks an officer)",
+  "tv": 40,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Librarius aide's stave (Astartes-forged gift; WIS 50+ psykers only; no charge, no Perils; hits as a power weapon)",
+  "tv": 150,
+  "cat": "melee",
+  "rarity": "L",
+  "sellers": "F"
+ },
+ {
+  "name": "Blessed power maul (Ecclesiarchy)",
+  "tv": 28,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Sororitas power sword",
+  "tv": 32,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Assassin's mono-wire garrotte",
+  "tv": 6,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Needle-blade (toxin)",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Flak vest",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Flak armour set",
+  "tv": 1,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Flak helmet",
+  "tv": 0.25,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Rebreather (mouth and nose: immune to breathed gas)",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Carapace armour set",
+  "tv": 8,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Carapace chest plate",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mesh armour (light, quiet)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Boarding shield",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Void-suit, Navy (sealed, ~2 h air, mag-boots; counts as flak; a tear leaks)",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hazard suit (plague-rated)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Arbites carapace",
+  "tv": 10,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Makeshift shield (wood and scrap; +1 block, 1/3 cover, breaks after 2-3 heavy hits)",
+  "tv": 1,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Forged shield (+2 block, half cover)",
+  "tv": 6,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shield viewing slot (shoot a pistol through without losing cover)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shield spikes (charge shield-first: +3 on the charge, +1 shield melee after)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Arbitrator shield (Adeptus Arbites riot shield; +2 block, portable cover, pistol notch)",
+  "tv": 10,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MB"
+ },
+ {
+  "name": "Storm trooper carapace set",
+  "tv": 15,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Storm shield (power field)",
+  "tv": 30,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Refractor field",
+  "tv": 25,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Conversion field (damaged)",
+  "tv": 35,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Skitarii war plate, heavy plasteel (augmetic fit; heavy carapace tier)",
+  "tv": 18,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Iron halo, human pattern (field ring on a back or belt frame; stops what power armour stops, heavier hits on 5-6; 5 hits a beat)",
+  "tv": 150,
+  "cat": "armour",
+  "rarity": "L",
+  "sellers": "AF"
+ },
+ {
+  "name": "Tempestus Scion helmet (rebreather, auspex; +2 Perception, +1 shooting)",
+  "tv": 25,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Primary holster (carry gear: 1 primary across the back)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy harness (carry gear: 1 heavy weapon + 4 minis of its feed)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mag belt / bandolier (+4 packs or mags ready)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Melee sheath / scabbard (fits the weapon)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Belt side-pouch (2 grenades or small kit)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Arm pouch (tied round the bicep: 1 mini; one an arm)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Forearm band (1 mini, a mag usually; one an arm)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Calf wrap (1 mini, or a light blade or holdout pistol; one a leg)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Helmet band (1 small flat mini)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Fanny pouch (2 minis or 1 sidearm-size thing; front or back)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Thigh belt (4 small pouches: 4 minis; one a leg)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sling pouch (across the chest: 4 minis)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dump pouch (6 empty mags, or 4 minis; the empty goes in as part of the reload)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Rig (chest: 1 sidearm + 4 minis)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Armour rig (over armour: 1 sidearm + 8 minis)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Satchel (6 minis)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Backpack (1 primary + 10 minis)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Big backpack (2 primaries + 15 minis)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol holster (hip or chest)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sororitas power armour, damaged",
+  "tv": 50,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Rosarius (blessed field, small)",
+  "tv": 30,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Reflex sight",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "10x scope (was the telescopic sight: +2 long shots, +1 more past ~150 m; -1 hip/snap and inside 15 m)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Photo-visor (low-light)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Magnoculars (+4 Perception past ~50 m)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Weapon sling, padded",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Quick-draw holster",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silencer (stub/auto; quieter; recoil -1; -1 quick-draw; fouls faster)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Bayonet lug kit",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Laser designator (the beat's main thing: the next mortar, launcher, rocket or Valkyrie shot at what he paints is +2)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pressure-pin safety (hair triggers: not drop-prone while pinned)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol drum, auto/machine pistol (2x shots; -1 quick-draw)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol drum, stub (2x shots; -1 quick-draw)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las drum, pistol double-cell (2x shots; -1 quick-draw)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Laser sight (+1 hip within ~20 m or +1 after a swap within ~30 m; beam shows)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Laser and lumen combo module",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol reflex sight (+2 aimed pistol shots within ~30 m; -1 past 30 m)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Under-mount lumen",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Ergo grip sleeve (never slips; -2 to disarm you)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heavy foregrip (+2 aimed; misses -2; Handling -1)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Handstop foregrip (+2 first shot; Handling +1; -1 aimed)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy suppressor (stub/auto; near-silent; recoil -2; -1 quick-draw; Handling -1; fouls faster)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Compensator (recoil -2; +1 more after hits; -1 aimed)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Tac rifle stock (+1 first, +1 aimed, Handling -2)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Custom barrel, stub pistol/SMG (+1 aimed)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Offset backup sight (cancels scope close penalty; -1 quick-draw)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Low-light optic (no darkness penalty; flash blinds 1 beat)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Match trigger (+1 aimed; -1 hip/snap)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hair trigger (+1 first shot; drop-prone unless pinned)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Underslung shotgun, masterkey (1-2 blasts; -1 aimed)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Underslung grenade launcher (one grenade shot; -1 aimed)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Burst limiter (recoil -1; strings max 3)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Folding stock (+1 quick-draw; -1 aimed)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Flash hider (no muzzle flash in the dark)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Weighted grip (recoil -1; -1 quick-draw)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Ergo foregrip (+1 first shot only)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Light rifle stock (Handling +2; -1 aimed)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Bipod (+2 aimed braced or prone; a beat to set)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Holo sight (+1 aimed within ~50 m; -1 hip shots)",
+  "tv": 2.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grenade bandolier (+6 grenades ready; half-beat drum reload)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Extended magazine kit, autogun or stub (+50% rounds)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Diamantine whetstone (any edged blade: +1 pierce for the next 2 hits; ~10 uses)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Underslung chain-bayonet (rifle-mounted chainsword)",
+  "tv": 10,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Range-finder sight (mount: +1 shooting past ~30 m; stacks with the optic)",
+  "tv": 10,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Power weapon tuning kit (steadies the field; +1 parry; cell lasts twice as long)",
+  "tv": 12,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Shock-coil kit (any weapon: +1 on your next roll against a target you hit, +2 for heavy weapons; 6 charges a fight)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hot-shot conversion kit (lasgun)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Overcharge capacitor (called before he fires: one shot in the string goes one armour tier harder; it takes 2 pack and builds 1 heat)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Mechanicus focusing lens (+1 aimed, and no -2 until past ~60 m)",
+  "tv": 10,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Auto-targeter (+1 on every shot, aimed or hip; it goes blind in heavy smoke or a jamming field)",
+  "tv": 12,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Heat-sink shroud (it sheds 1 heat at the end of every beat he doesn't fire)",
+  "tv": 4,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Chainsword teeth, adamantium (set)",
+  "tv": 12,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Motor housing, high-tolerance (a natural 1 never throws the chain or burns out the motor)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Micro-bead",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Chrono",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lumen (torch)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Field rations (crate)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Water purifier",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Rope (20 m)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lho-sticks (carton)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Imperial Infantryman's Uplifting Primer",
+  "tv": 0.1,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Map-slate",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auspex (hand)",
+  "tv": 6,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vox-caster (manpack; ~50 km and orbit; relays beads)",
+  "tv": 5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Flares (box of 10)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grav-chute",
+  "tv": 6,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Climbing rig and grapnel (20 m rope; climb 5 m a beat, -2 on shots)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Demolitions kit / bag",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Large field pack",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Drag harness",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Multi-key / lockbreaker",
+  "tv": 2,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Cutting torch",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Med-kit (10 uses; Hurt to Fine outside a fight; +2 on plague saves)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Trauma pack (one use, a whole beat: Down to 30 HP, or +20 HP; once a day per person; anyone can use it)",
+  "tv": 5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Synthskin patch (short move: +5 HP and stops bleeding; one per person a fight)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Counterseptic salve (tin of 5; short move: +2 on rot and fester saves, cleans a festering wound)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Antitox injector (short move: purges early poison, gas or plague; -1 next beat)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stimm (dose)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Antitoxin (dose)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Spook (dose; wakes latent psychic power, Perils 1-6)",
+  "tv": 6,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Obscura (dose; hive narcotic, trade value)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Spur (dose; ganger stimulant, +1 everything, early crash)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Kalma (dose; nerve calmer, fearless, -1 strike first)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Morphia (dose; painkiller, one health step better)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Onslaught (dose; two moves a turn, -2 shooting)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Glanding implant (needs an augmetic surgeon; one combat-drug effect a fight)",
+  "tv": 20,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Concentrated stimm (dose)",
+  "tv": 2,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Concentrated antitoxin (dose)",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combat drug 'Frenzon', concentrated (+3 melee; backfire 1-2)",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "SCIHU stim (knockout: coma 2-4 days; unwilling target needs a melee hit, CON 15+ resists; wake one health step better; lasting injuries heal in half the time)",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Combat drug 'Quicksilver' (speed: +2 Athletics and moving)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat drug 'Dead Shot' (focus: +2 shooting)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat drug 'Frenzon' (rage: +2 melee)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat drug 'Slaught' (reflexes: +2 strike first and dodge, +1 STR)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Combat drug 'Adrenaline' (senses: +4 Perception, +1 shooting)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Servo-skull, burner (built-in micro-flamer)",
+  "tv": 35,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Forged Munitorum ID chits",
+  "tv": 2,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Lock-picks, hive pattern",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Spoof-tag (a false transponder code: a hail or an auspex reads the wrong name; INT vs 15 to see through it)",
+  "tv": 6,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Black-market data-slate",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Cogitator spike",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Servo-skull (utility, used)",
+  "tv": 20,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Servo-skull (medicae)",
+  "tv": 25,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Gun-skull (armed servo-skull; fires d20+3 a beat; eye feed)",
+  "tv": 30,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Bio-scanner (finds life within 30 m; +2 medic treatment up close)",
+  "tv": 8,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Psy-occulus (warp detector, 50 m; strength and direction)",
+  "tv": 15,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Jump pack (Guard pattern)",
+  "tv": 30,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Jump pack, Kasrkin pattern",
+  "tv": 45,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Chameleoline cloak (+5 hide in the dark, +2 moving; reflects in bright light; over flak)",
+  "tv": 12,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Medicae servitor (old)",
+  "tv": 30,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Aquila rosary",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Reliquary fragment",
+  "tv": 10,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Blessed sacred oils (flask)",
+  "tv": 2,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Vial of shrine water",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Augmetic eye (basic)",
+  "tv": 8,
+  "cat": "augmetic",
+  "rarity": "U",
+  "sellers": "AB"
+ },
+ {
+  "name": "Augmetic hand (basic)",
+  "tv": 8,
+  "cat": "augmetic",
+  "rarity": "U",
+  "sellers": "AB"
+ },
+ {
+  "name": "Respirator implant",
+  "tv": 6,
+  "cat": "augmetic",
+  "rarity": "U",
+  "sellers": "AB"
+ },
+ {
+  "name": "Augmetic arm, Mechanicus",
+  "tv": 20,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Subdermal armour",
+  "tv": 25,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Augmetic legs (pair)",
+  "tv": 30,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Mind-impulse link",
+  "tv": 22,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Blessed incense grenade (5 m holy smoke, 3 beats: warp things -2 and burn; allies +2 vs fear)",
+  "tv": 4,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "E"
+ },
+ {
+  "name": "Vox-jammer grenade (30 m, 3 beats: all vox and data-links dead, both sides)",
+  "tv": 5,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Spec flash grenade (impact; room ~8 m blinded and deafened 1 beat: -3 shots, no block or parry; anyone looking at it 2 beats, -6)",
+  "tv": 3,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Web grenade, Arbites pattern (3 m; webbed: no moving, -2; harmless)",
+  "tv": 2,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Psyker overload grenade (psykers in 5 m roll: 1-10 down 3 beats then Badly hurt; 11-17 bleed, no powers 2 beats)",
+  "tv": 10,
+  "cat": "explosive",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Hand scanner, Ordo pattern (threat level of one person or object up close)",
+  "tv": 12,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Thunder hammer, one-handed officer's pattern (stagger; thunderclap once a fight)",
+  "tv": 45,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "MAE"
+ },
+ {
+  "name": "Thumper (Catachan break-action grenade launcher; one round a beat; never jams)",
+  "tv": 3,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Catachan butcher knife (mercury-filled; hits like a short sword)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Catachan shotgun (semi-auto 16-gauge, 8-round tube, chains of 4)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Catachan mercury shells, 16-gauge (box of 10; poison on a flesh hit)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Bionic eye (+1 aimed; face recognition)",
+  "tv": 15,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Sensor eye (+2 sight; scanner; +2 scanned/long shots)",
+  "tv": 22,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Shooting eye (+2 long, +3 aimed; gun-link HUD)",
+  "tv": 30,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Commissar eye (flash-proof; infrared; +1 shots; tactical scan; data sync)",
+  "tv": 40,
+  "cat": "augmetic",
+  "rarity": "R",
+  "sellers": "MA"
+ },
+ {
+  "name": "Helm pict-capture (brass helm lens + belt spool; records a day; live feed to linked HUD eyes)",
+  "tv": 1,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "Champion eye (all eye features; +5 shots and sight)",
+  "tv": 90,
+  "cat": "augmetic",
+  "rarity": "X",
+  "sellers": "AF"
+ },
+ {
+  "name": "Scrap metal (crate)",
+  "tv": 0.5,
+  "cat": "salvage",
+  "rarity": "C",
+  "sellers": "MBA"
+ },
+ {
+  "name": "Plasteel ingot",
+  "tv": 2,
+  "cat": "salvage",
+  "rarity": "C",
+  "sellers": "MBA"
+ },
+ {
+  "name": "Ceramite plate",
+  "tv": 3,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Servo-motor",
+  "tv": 3,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Machine-core",
+  "tv": 6,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Mechanicus sacred oils (flask)",
+  "tv": 1,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Spare coupling (Mechanicus)",
+  "tv": 2,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Power cell (station)",
+  "tv": 0.5,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Adamantium shard",
+  "tv": 6,
+  "cat": "salvage",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Cogitator relic",
+  "tv": 12,
+  "cat": "salvage",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Machine-spirit core (old weapon)",
+  "tv": 15,
+  "cat": "salvage",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Promethium crucible charge",
+  "tv": 10,
+  "cat": "salvage",
+  "rarity": "R",
+  "sellers": "A"
+ },
+ {
+  "name": "Valkyrie multilaser charge pack",
+  "tv": 3,
+  "cat": "vehicle",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Valkyrie fuel (load)",
+  "tv": 2,
+  "cat": "vehicle",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Chimera spare track section",
+  "tv": 3,
+  "cat": "vehicle",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Valkyrie bolt-rocket pods, pair (6 rockets that burst into bolt rounds)",
+  "tv": 35,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Las-cannon, medium tripod emplacement (man-portable lascannon punch; +2 a shot; a beam a beat on a coupling or battery)",
+  "tv": 35,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Junker' pattern (scrap; strings of 6; jams on 1-3; suppression -2)",
+  "tv": 2,
+  "cat": "heavy",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Rattler' light pattern (one man, STR 40+, fires on the move; 50-round box; strings of 6)",
+  "tv": 5,
+  "cat": "heavy",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Whirlwind' rotary pattern (spin-up a beat, then strings of 16; suppression -3; a belt lasts 3 strings)",
+  "tv": 15,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Pintle' mounted pattern (mounted only; strings of 10; suppression -3; a barrel swap every 30 shots)",
+  "tv": 20,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Valkyrie rocket pod (the pod ~4 TV and 2 Hellstrikes loaded; reloads 8 TV a missile)",
+  "tv": 20,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Valkyrie heavy bolter door-guns (pair)",
+  "tv": 45,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Void-shield emitter (salvage)",
+  "tv": 40,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Augur array (small ship)",
+  "tv": 30,
+  "cat": "vehicle",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Amasec (case)",
+  "tv": 2,
+  "cat": "goods",
+  "rarity": "C",
+  "sellers": "BFE"
+ },
+ {
+  "name": "Recaff (sack)",
+  "tv": 0.5,
+  "cat": "goods",
+  "rarity": "C",
+  "sellers": "BFE"
+ },
+ {
+  "name": "Spire wine (case)",
+  "tv": 2,
+  "cat": "goods",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Off-world spice",
+  "tv": 3,
+  "cat": "goods",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Noble's signet (fence)",
+  "tv": 4,
+  "cat": "goods",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Silk bolt",
+  "tv": 2,
+  "cat": "goods",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grox-hide leather",
+  "tv": 1,
+  "cat": "goods",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Gemstones (pouch)",
+  "tv": 10,
+  "cat": "goods",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Ancient coin hoard",
+  "tv": 15,
+  "cat": "goods",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Ork 'shoota' (confiscated, crude, loud)",
+  "tv": 3,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Ork 'choppa' (crude cleaver)",
+  "tv": 2,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Eldar shuriken pistol (1 magazine)",
+  "tv": 40,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Eldar shuriken catapult (no ammo)",
+  "tv": 35,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Tau pulse carbine (half charge)",
+  "tv": 35,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Tau pulse rifle (no charge)",
+  "tv": 30,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Kroot rifle (bladed stocks)",
+  "tv": 12,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Dark Eldar splinter pistol (poison, 1 mag)",
+  "tv": 35,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Necron gauss flayer fragment (inert)",
+  "tv": 50,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Archeotech laspistol (Dark Age, unknown maker)",
+  "tv": 60,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Astartes combat knife (Space Marine)",
+  "tv": 15,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Astartes bolt pistol (huge, heavy)",
+  "tv": 45,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Sororitas inferno pistol (no charge)",
+  "tv": 30,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Needle pistol (noble's, 6 darts)",
+  "tv": 20,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Digital weapon ring (one shot, Jokaero)",
+  "tv": 60,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Webber (Mechanicus, rare)",
+  "tv": 20,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Arc rifle (Skitarii)",
+  "tv": 25,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Radium carbine (Skitarii, toxic)",
+  "tv": 20,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Volkite serpenta (Dark Age pistol)",
+  "tv": 70,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Grav-pistol (no charge)",
+  "tv": 55,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Ork 'burna' (flamer, leaks)",
+  "tv": 8,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Genestealer cult mining laser (heavy)",
+  "tv": 15,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Hrud fusil (temporal, unstable)",
+  "tv": 50,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Squat plasma axe (heirloom)",
+  "tv": 45,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Inquisitorial hexagrammic ward",
+  "tv": 25,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Tarot of the Emperor (deck, psychic)",
+  "tv": 30,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Xenos crystal shard (Eldar, warm)",
+  "tv": 40,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Rogue Trader's warrant fragment (forged)",
+  "tv": 20,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Mechadendrite (single, salvage)",
+  "tv": 15,
+  "cat": "exotic",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
+  "name": "Repeater crystal, las (strings up to 7; no chain bonuses in the string)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Ancient plasma cell (through power armour on any hit, +1 step; 1 heat a shot; can't be refilled)",
+  "tv": 25,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Big flamer tank (twice the bursts; -1 dodges; bursts catch ~3 m)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sulphur fuel (a can; flamers: +1 step on a hit; choking fumes)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Thermite fuel (a can; flamers: +1 step, through ceramite, power armour on a solid hit; half reach)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Cut phosphex (a can; forbidden: can't be beaten out, burns 2 beats; the ground burns)",
+  "tv": 20,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Astartes melta canister (a hit on a vehicle: 2 hull points; -1 on the next melta shot)",
+  "tv": 15,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BAF"
+ },
+ {
+  "name": "Big melta canister (14 shots; -1 quick-draw; Handling -1)",
+  "tv": 8,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Mechanicus melta canister (3 steps inside ~8 m; -1 on the next melta shot; 4 shots)",
+  "tv": 12,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BAF"
+ },
+ {
+  "name": "Incinerator canister (3 steps inside ~8 m, 2 hull points, sets alight; a crit: straight to Down; -2 next shot; 3 shots)",
+  "tv": 25,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BAF"
+ },
+ {
+  "name": "Off-brand bolt rounds (25; less pen: power armour shrugs them, a crit just one step)",
+  "tv": 2.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Meltacore bolt rounds (10; through tank armour; +1 heat a string; +1 recoil)",
+  "tv": 25,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BAF"
+ },
+ {
+  "name": "Storm bolt rounds (10; a near miss still hits; hits land like frags)",
+  "tv": 10,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Vengeance bolt rounds (5; +1 step against power armour; through APC armour; a natural 1 cooks off)",
+  "tv": 30,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Las eco pack (120 shots; weaker: flak shrugs it past ~15 m)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las auto-fire crystal (basic lasgun: strings up to 12; heat on 8+)",
+  "tv": 10,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Mechanicus lascannon pack (a vehicle hit: 2 hull points; +1 heat a shot)",
+  "tv": 20,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Extended lascannon pack (10 shots; Handling -1)",
+  "tv": 8,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Lascannon battery pack (40 shots; set down, the gunner stays within ~3 m)",
+  "tv": 15,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Autocannon flak shells (belt; airborne: ignore -3, near misses clip; no extra step on the ground)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Autocannon penetrator shells (belt; through a tank's side or rear; +1 recoil)",
+  "tv": 8,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Autocannon incendiary HE shells (belt; ~2 m splash, raw 17+ sets alight; no extra step)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Overcharged multi-laser pack (one armour tier harder; 6 shots)",
+  "tv": 6,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Extended multi-laser pack (36 shots; Handling -1)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Sweep emitter (multi-laser or las-LMG: one string across up to 3 abreast)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Pump shotgun, 'Harrow' pattern (6-shell tube; no attachment slots)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Service stub pistol, 'Steadfast' pattern (12-round mag; threaded barrel only)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Pocket revolver, 'Trinity' pattern (tiny 3-shot revolver; +2 to hide; no attachment slots)",
+  "tv": 0.4,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hunting rifle, 'Solid Stag' pattern (bolt action, autogun rounds, 5-round magazine; strings of 2; +1 aimed past ~30 m)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Recurve bow, 'Reedhawk' pattern (silent; strings of 2; -2 past ~40 m)",
+  "tv": 0.5,
+  "cat": "bow",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Quiver (20 arrows)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Compound bow, 'Hunter Kestrel' pattern (STR 30+; strings of 1; arrows a step further; +1 aimed)",
+  "tv": 2,
+  "cat": "bow",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stake crossbow, 'Condemnor' pattern (silver-cored stakes: a hit on a psyker +1 step and no powers next beat; a solid hit near a wall pins; 6 stakes; silent)",
+  "tv": 10,
+  "cat": "bow",
+  "rarity": "R",
+  "sellers": "EF"
+ },
+ {
+  "name": "Crossbow, 'Hunter Windlass' pattern (silent; re-span is the short move; bolts are arrows, one armour step further; +1 aimed; no slots)",
+  "tv": 2.5,
+  "cat": "bow",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Scrap arrows (5; break on any armour; made from scrap)",
+  "tv": 0.05,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Metal arrows (10; dent flak; can break on carapace)",
+  "tv": 0.25,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Steel arrows (10; through flak; dent carapace)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Burst pistol, 'Ironside Trice' pattern (3-round bursts; 15-round mag; full slots)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Holdout stub pistol, 'Cutpurse' pattern (derringer: one round, +3 to hide)",
+  "tv": 0.25,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Revolving shotgun, 'Breach Turnstile' pattern (14-shell cylinder, semi-auto, chains 4; recoil 0; optic and under-barrel only; reload 4 a half beat)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Over-under pump shotgun, 'Breach Twinstack' pattern (stacked barrels, tube between, 8 shells; long pump chambers both; strings of 3; both barrels once a string; -2 past ~25 m; optic and two muzzles)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Switchback' dual-mode pattern (semi: strings of 4, recoil 2; pump: strings of 3, no recoil; 9-shell tube; skeleton stock; every slot but the stock)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Thresher' drum pattern (full auto, strings of 6, recoil 2; jams on 1-4 in strings of 4+; 30-round drum, reload takes the beat; -2 past ~10 m)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shot-revolver, 'Breach Magistrate' officer's pattern (gilded six-shell revolver; also takes stub revolver rounds; close blast inside ~10 m; Fan the Hammer)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Longshot' long-barrel pattern (semi-auto, strings of 4; close blast to ~20 m, -2 past ~30 m; 30-round ergo mag, a reload is the short move)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Bullpup pump shotgun, 'Breach Carousel' rotary-tube pattern (bullpup pump; three tubes of 5 on a turning carrier, a load in each, twist free once a beat; strings of 3; +1 quick-draw)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Folding breaching shotgun, 'Breach Jackknife' pattern (folds to pistol size, +2 to hide; flip and fire the same beat; 4-shell tube, pump; recoil 2; a shot opens a lock or hinge; no slots)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy line shotgun, 'Breach Ironhound' pattern (a line of 8 heavy pellets; turning choke-collar: flat hits 3 abreast, upright makes cover one level lighter; 4-shell pump, strings of 2)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "AFB"
+ },
+ {
+  "name": "Boarding shotgun, 'Breach Breakwater' bayonet pattern (12-shell pump, strings of 3; reload half a beat per 3; close blast to ~20 m, -2 past ~20 m; heavy, Handling -1; fixed bayonet)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lever-action shotgun, 'Breach Outrider' pattern (stockless lever shotgun: 5-shell tube, strings of 3, never jams; recoil 2; laser and muzzle only; Spin-cock)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Wrist stub gun, 'Ironside Sleeve' pattern (under the sleeve, +5 to hide; 3-round mag; weak past ~10 m)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Needle pistol, 'Asp Doc' pattern (single-shot needle pistol: a dart a beat, silent; stim darts: shoot any dose into an ally; ~20 m)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Anti-materiel rifle, 'Siege Longreach' semi-auto pattern (.50; no -2 until ~200 m; scope +2 past ~60 m; strings of 2; 10-round box; braced; STR 40)",
+  "tv": 25,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Siege Bulldog' pattern (.50; recoil 1; a Dirty one jams only on a 1; 20-round mag; STR 40; every slot)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy pipe rifle (scrap .50; one round; crude scope; the chamber blows on a 1; under STR 40 the kick knocks him flat)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy belt stubber pistol, 'Siege Ping' pattern (.50; a 5-round clip from the top; the ping; STR 40, 50 one-handed)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Break-action rifle, 'Siege Hinge' pattern (.50; one round; never jams; +1 aimed; STR 35)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Universal' pattern (heavy stub)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Block' pattern (heavy stub)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Alpine' pattern (heavy stub)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Centurion' pattern (heavy stub)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Vanguard' pattern (heavy stub)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Piston' pattern (heavy stub)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Utility' pattern (heavy stub)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Dart' pattern (heavy stub)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Knight' pattern (heavy stub)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Gutter SMG (scrap) (heavy stub)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Grease gun (scrap SMG) (heavy stub)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Commissar's carbine, 'Magnum Tempest' pattern (heavy stub)",
+  "tv": 20,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Commissar's machine pistol, 'Magnum Firebrand' pattern (heavy stub)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Lieutenant's carbine, 'Magnum Warrant' pattern (heavy stub)",
+  "tv": 15,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Autogun, 'Solid Viper' bullpup pattern (based on the Tavor X95)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Workhorse' pattern (based on the M27 IAR)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Ripsaw' pattern (based on the KCR 556)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Patriot' pattern (based on the M4)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Piston' pattern (based on the SIG516)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Czech' pattern (based on the CZ Bren 2)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Solid Stripper' pattern (based on the SKS)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Autogun, 'Twelve' pattern (scrap) (based on the AK-12)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Bottle-opener' pattern (scrap) (based on the Galil)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Bullpup autogun, 'Thunder' pattern (scrap) (based on the Groza)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Spear' pattern (based on the MCX Spear)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Scarab' pattern (based on the SCAR)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Sergeant' pattern (based on the AK-308)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Bronze' close pattern (based on the G3)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Rightarm' pattern (based on the FAL)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Longwatch' pattern (based on the RSASS)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Chassis' pattern (based on the MK14 EBR)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Marksman rifle, 'Siege Twinshot' pattern (based on the M400 SDIX)",
+  "tv": 30,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Hush' suppressed pattern (based on the UTS-15)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Squire' bullpup pattern (based on the Escort BTS)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Tin-can bomb (light it; ~3 m weak frag; the timing's off, duds on a 1)",
+  "tv": 0.1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Smoke can (scrap smoke grenade: ~4 m for 2 beats; duds on a 1, slow on 2-3; -1 coughing in it)",
+  "tv": 0.1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Cracker bundle (firecracker flashbang: -2 within ~4 m; duds on 1-2)",
+  "tv": 0.1,
+  "cat": "explosive",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Kitchen steak knife (no armour; bends, dulls after 5 hits)",
+  "tv": 0.05,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Taped flashlight (a lumen on any gun; the beat's move to flick)",
+  "tv": 0.1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lumen foregrip (+1 first shot; a lumen with a free switch)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Floodbeam lumen (a powerful lumen: ~50 m beam; blinds -3; strobe)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy stub rounds (crate; hand cannon, Orlock, Macragge calibre: flak at any range)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mortar smoke rounds (6)",
+  "tv": 2,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "M"
+ },
+ {
+  "name": "Mortar flare rounds (6; light ~50 m for 3 beats)",
+  "tv": 1.5,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "M"
+ },
+ {
+  "name": "Mortar incendiary rounds (6; ~5 m alight, burns 2 beats)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar choke gas rounds (6; ~8 m cloud, 3 beats)",
+  "tv": 3.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar airburst rounds (6; ~8 m, only a solid roof helps; duds on a 1)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar krak rounds (3; one target, as a krak; -2 to land)",
+  "tv": 4,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Mortar cluster rounds (3; bomblets over ~15 m; duds on a 1)",
+  "tv": 6,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Power cell, weapon (power weapons: 30 power-mode swings; recharges on the ship's charging station, about an hour)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Magazine, 1-10 rounds (stub pistols, holdouts, box-fed shotguns; empty)",
+  "tv": 0.1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Magazine, 11-19 rounds (service pistols, autopistols; empty)",
+  "tv": 0.2,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Magazine, 20-40 rounds (autoguns, SMGs, machine pistols; empty)",
+  "tv": 0.3,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Magazine, 41-100 rounds (drums and extended mags; empty)",
+  "tv": 0.5,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Magazine, 100+ rounds (heavy belt stubber and LMG box mags; empty)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Seeker arrow, Mechanicus pattern (heat-seeking explosive: +3 on warm targets; cover light and half ignored; bursts: 2 steps through carapace)",
+  "tv": 5,
+  "cat": "ammo",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Scrap explosive arrows (2; a tin-can bomb on a shaft: -2, half reach; tin-can timing)",
+  "tv": 0.1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy auto rounds (crate; Rampart guns: flak and reinforced flak at any range, carapace inplate on a hit, carapace 2 toward wear-down)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Reinforced flak helmet",
+  "tv": 0.75,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Reinforced flak vest",
+  "tv": 2,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Reinforced flak set",
+  "tv": 3,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Carapace helmet (open)",
+  "tv": 1.5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Carapace full helmet (-1 Perception without a lens)",
+  "tv": 3,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy carapace helmet (open)",
+  "tv": 3,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy carapace full helmet (-1 Perception without a lens)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy carapace chest plate",
+  "tv": 8,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy carapace set",
+  "tv": 14,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite-forged helmet (open)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite-forged full helmet (-1 Perception without a lens)",
+  "tv": 8,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite-forged chest plate",
+  "tv": 12,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite-forged set",
+  "tv": 22,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Gas mask (whole face: immune to breathed gas, eyes covered; -1 Perception)",
+  "tv": 0.25,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Gas mask or rebreather filter (about an hour of heavy gas)",
+  "tv": 0.1,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Void-suit air bottle (~2 hours)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MF"
+ },
+ {
+  "name": "Void-suit patch kit (5 patches)",
+  "tv": 0.25,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MF"
+ },
+ {
+  "name": "Conversion field (intact; blocks on 4-6 with a flash)",
+  "tv": 60,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Range-finder magnoculars (+4 Perception past ~50 m; a called range gives +1 on the next shot past ~30 m)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Leather-wrap grip (melee: never slips; -2 to disarm him)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Wrist pommel strap (melee: knocked from the hand, back in it next beat)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Wide hilt (swords: +1 parry; -1 on the first swing of a chain)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Scrap spikes (blunt: a solid hit at 2+ over, not 3+)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Basket hilt (swords: +1 parry)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Serrated edge (blades: +1 step against no armour; -2 on the survival d6)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "10-degree edge (blades: +1 step against no armour; on armour it can dull or break)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Flanged head (blunt: a solid hit goes one armour step further)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Spiked pommel (a pommel strike after every chain: staggers, wears armour)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Longer grip or blade (melee: 7 m between swings, not 5)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Skeleton grip, melee (Handling +2, +1 parries; +2 to disarm him)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Fullered blade (blades: Handling +1; -1 parry)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Skeletonized haft (axes, hammers, maces: Handling +2; cracks on a natural 1)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shortened haft (two-handed: Handling +2; STR 60+ for Strength behind the blow)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Counterweight pommel (blades, chainswords: Handling +1)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Weighted head (blunt: Handling -2; Strength behind the blow at STR 40+)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lightened chain bar (chain weapons: Handling +1; -1 on Saw Lock)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Throwing balance (knives, hatchets: thrown once like a throwing knife, ~10 m)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sharpened rim (shields: a bash counts as a blade hit)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Tri-stand (shields: planted, full cover from the front, hands free)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shield extender (shields: one more level of cover)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ceramite-capped head (blunt: a shrugged hit counts 2 toward wear-down)",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Tsuka grip (swords: +1 swings, +1 parry, +1 disarms)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Staff regulator (psyker staffs: +1 beat to charge, no Perils roll)",
+  "tv": 12,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Chain teeth, ceramite (set; through ceramite-forged; power armour on a raw 18+)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Chain teeth, long spike (set; +1 step on flesh and flak; one armour step less)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chain teeth, flat (set; one armour step further; flesh only on a solid hit)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Double chain band (a hit drops one more step; -2 on swings)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Spike guard (chain weapons: a guard punch after every chain: staggers)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sprayer barrel (flamers: half the reach, twice as wide)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Reinforced mortar barrel (half as far again)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Anti-dud breech (mortars: a dud only on a second d6 of 1-3)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MB"
+ },
+ {
+  "name": "Long shotgun barrel (any shotgun: the close blast reaches ~20 m, not ~15; -1 quick-draw)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy bowstring (bows and crossbows: the -2 starts 20 m later; a bow needs 5 more STR)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Bow sight (pin sights: +1 on aimed shots past ~20 m)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
+  "name": "Tube stock (a bare buffer tube: Handling +2, +1 inside ~10 m, +1 recoil)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Cheek rest (+1 aimed with an optic; -1 aimed with iron sights)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat scope, 3.5x (+1 aimed past ~15 m; -1 hip inside ~10 m)",
+  "tv": 2.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "CQC scope, 1.5x (+1 aimed inside ~30 m, +1 first shot after a swap; -1 aimed past ~60 m)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Variable scope, 1-6x (1x: +1 aimed inside ~30 m; 6x: +1 aimed past ~30 m; switch in the short move)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Variable scope, 1-7x (1x: +1 aimed inside ~30 m; 7x: +2 aimed past ~30 m; switch in the short move)",
+  "tv": 3.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Variable scope, 1-9x (1x: +2 aimed inside ~30 m; 9x: +2 past ~30 m, +1 more past ~150 m; switch free)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Grip monopod (+1 aimed braced; drops in the move; Handling -1 while down)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "IR laser (+1 hip inside ~20 m with low-light gear; beam unseen without it)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Green laser (+2 hip inside ~30 m, day or night; spotted +2)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Blue laser (+1 hip inside ~20 m; +2 out to ~30 m in dark or smoke; nothing in bright daylight)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Scrap scope (+1 long; -1 hip and inside ~15 m; slips on a natural 1)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Scrap vertical grip (+1 first shot; works loose on a natural 1)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Scrap V grip (+1 hip; snaps off on a natural 1)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Scrap cushioned stock (recoil -1; -1 aimed past ~30 m)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Rifle round sleeve (lever- and bolt-actions: 10 rounds on the stock; top-ups +2)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shotgun shell sleeve (7 shells on the stock; top-ups +2)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Skeleton handguard (Handling +2; +1 recoil)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Fitted chameleoline cloak (cut for one set of armour: the cloak's bonus over carapace or heavier)",
+  "tv": 25,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grapnel launcher (hook to ~30 m; winch 10 m a beat)",
+  "tv": 4,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Rappel harness (over any armour; down 10 m a beat, no penalty on shots)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Haemostat (clot stim; stops bleeding; parched after)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vitae regen stim (+0.5 now, +0.5 next beat; one healing stim a day; ravenous after)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Analgesia stim (one step better for the dose and 0.5 back; one healing stim a day; drowsy after)",
+  "tv": 1.5,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Trip beam, 'Tattletale' pattern (pair of posts: no bang, buzzes the owner when anyone breaks the beam)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Vox-jammer rig, Mark 1 (belt box, on and off: everyone's vox within ~30 m dead, yours too)",
+  "tv": 8,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "ABF"
+ },
+ {
+  "name": "Vox-jammer rig, Mark 2 (belt box: ~30 m, jams everything but sets keyed to your phrase)",
+  "tv": 20,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Interceptor ward, 'Little Saint' pattern (set it down: stops 3 grenades within ~10 m; a d6 of 1 gets through)",
+  "tv": 8,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Auto-sentry, 'Siege Sentry' pattern (tripod heavy belt stubber with an auspex trigger; fires on its own each beat; 2 belts)",
+  "tv": 12,
+  "cat": "gear",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Remote detonator (4 receivers; wires into any charge or trip wire; ~300 m)",
+  "tv": 1.5,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MAB"
+ },
+ {
+  "name": "Detonator receiver (spare)",
+  "tv": 0.25,
+  "cat": "explosive",
+  "rarity": "U",
+  "sellers": "MAB"
+ },
+ {
+  "name": "Auto laspistol, 'Kasr Swarm' pattern (full-auto only: strings of 8, no hit bonuses; laspistol punch)",
+  "tv": 2,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman laspistol, 'Kasr Longeye' pattern (+1 on shots; through reinforced flak; 30 shots a pack)",
+  "tv": 3,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Tac laspistol, 'Kasr Tether' pattern (corded to a belt pack; all slots open; +1 shot a string; built-in laser)",
+  "tv": 6,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Commissar's laspistol, 'Exemplar' pattern (ornate; round counter, better crystal, 3x scope built in)",
+  "tv": 10,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Officer's las luger (no slots; +2 shots a string; hair trigger, ghost rings, wooden grip built in)",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hell revolver, 'Hell Sixfold' pattern (strings of 6; corded to a belt or backpack; long barrel; top and bottom slots only)",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Dual hellpistol, 'Hell Twin' pattern (double bolts: strings of 3, two rolls a shot; 2 of the pack a shot)",
+  "tv": 10,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Smart hellpistol, 'Hell Cognis' pattern (strings of 4 at +5; a raw 1-3 on the first shot shorts it)",
+  "tv": 20,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Hell shotgun, 'Hell Cluster' pattern (double-barrel hellgun: a tight group of 5-6 beams; strings of 2; close blast; 10 shots a hot-shot pack)",
+  "tv": 12,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "AFB"
+ },
+ {
+  "name": "Las shotgun, 'Kasr Hailstorm' bullpup pattern (~18 light las pellets a pull; close blast; -2 past ~10 m; pack in the stock; spare-pack holder; every slot but the stock)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-shot pistol, 'Kasr Flicker' pattern (a las pistol shotgun: ~6 pellets a pull; close blast inside ~10 m; strings of 3; +2 quick-draw)",
+  "tv": 2.5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Clarion' bullpup pattern (based on the FAMAS)",
+  "tv": 1.5,
+  "cat": "las",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Sentinel' pattern (based on the G36)",
+  "tv": 3,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Augur' bullpup pattern (based on the AUG)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Arrow' marksman pattern (based on the ARX160)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hellgun, 'Hell Complete' pattern (based on the XM8)",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hellgun, 'Hell Modular' pattern (based on the HK433)",
+  "tv": 8,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Scrap chainsword (scrap teeth: carapace on a solid hit; -1 parry; pull-cord start, d4 1 won't catch; stalls on a raw 1)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Chain glove (punches as a chain weapon; can't be disarmed; a raw 1 bites the wearer)",
+  "tv": 6,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Scrap saw-axe (buzz-saw on a pipe, runs off a las pack: +1 step on flesh; carapace shrugs it, no wear; flat, a club)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Chain short-sword (light, chains of 3; bites like a chainsword; STR or DEX)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Steel mace, Munitorum pattern (one-handed flanged mace; a solid hit staggers, -1 on their next roll)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Sledgehammer (two hands, STR 30+; through carapace on a solid hit; -1 to strike first; +2 to force doors)",
+  "tv": 0.75,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Pry-bar, 'Forge Jemmy' pattern (iron bar with a claw; +2 to force crates and hatches; fights as a club)",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Enforcer's truncheon (non-lethal: stops at Down, never kills; +1 to parry)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Cosh, 'Quiet Night' pattern (weighted sap; +3 to hide; knocks out an unaware target from behind, no roll)",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "War hammer, 'Forge Anvil' pattern (hammer face and spike: spike through carapace on a solid hit; hammer knocks flat on a solid hit)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Crusher (two-handed mace, a Zealot's crowd-breaker; sweeps up to 3; carapace on a solid hit, a solid hit knocks flat; -1 strike first)",
+  "tv": 5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBE"
+ },
+ {
+  "name": "Studded jian (scrap iron bar-club: a four-sided iron bar with studs on a sword's grip; a solid hit at 2+ over)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Blacksmith's hammer (one-handed, heavy: -1 to parry; a shrugged hit still counts 2 toward wear-down)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Scrap thunder hammer (scrap; a sledge with a jury-rigged field on a station power cell: on a hit, d6 4-6 the field fires)",
+  "tv": 6,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "B"
+ },
+ {
+  "name": "Flanged mace (scrap; rebar haft, hatch-plate flanges: a solid hit one armour step further; a flange can tear off)",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Spiked club (scrap; rusty nails and wire: +1 step on no armour; a hit means a CON save vs 13 or sickened; sticks on a d6 of 1)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Ball mace (scrap; a pipe with a welded weight: a solid hit staggers; a shrugged hit counts 2 toward wear-down; -1 parry; the head can fly off)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "War maul, Militarum pattern (two-handed great hammer, STR 30+; through carapace on a solid hit, a solid hit drops an extra step; -1 strike first)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Morning star, Militarum pattern (spiked ball mace: +1 step on no armour or flak; a solid hit staggers)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Officer's pernach, Militarum pattern (winged mace: chains 3; a solid hit one armour step further; ergo grip; banner: his group reads break checks one closer to fighting on)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "M"
+ },
+ {
+  "name": "Riot shield (+1 block; half cover from the front)",
+  "tv": 2,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Scrap shield (+1 block; light cover from the front)",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Carapace inplate set (flak with carapace plates slotted in)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ceramite helmet (open)",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite full helmet (-1 Perception without a lens)",
+  "tv": 6.5,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite chest plate",
+  "tv": 10,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ceramite plate set",
+  "tv": 18,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Adamantium helmet (open)",
+  "tv": 8,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Adamantium full helmet (-1 Perception without a lens)",
+  "tv": 12,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Adamantium chest plate",
+  "tv": 18,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Adamantium plate set",
+  "tv": 35,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Heavy adamantium full helmet (-1 Perception without a lens)",
+  "tv": 20,
+  "cat": "armour",
+  "rarity": "L",
+  "sellers": "AF"
+ },
+ {
+  "name": "Heavy adamantium chest plate",
+  "tv": 32,
+  "cat": "armour",
+  "rarity": "L",
+  "sellers": "AF"
+ },
+ {
+  "name": "Heavy adamantium set",
+  "tv": 60,
+  "cat": "armour",
+  "rarity": "L",
+  "sellers": "AF"
+ },
+ {
+  "name": "Autogun, 'Solid Kestrel' short pattern (based on the SIG MCX RSAR)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Mantis' pattern (based on the B&T APC9)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Jaguar' pattern (based on the IMBEL IA2)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Frost' pattern (based on the AK 5)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Ranger' carbine pattern (based on the Remington R5 RGP)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Simoom' pattern (based on the IWI Negev)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Reaper' pattern (based on the FN M249)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Sidewinder' PDW pattern (based on the SIG MCX Rattler)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy carbine, 'Magnum Shade' suppressed pattern (based on the AS VAL)",
+  "tv": 15,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Halberd' pattern (based on the XM7 NGSW-R)",
+  "tv": 25,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Dragoon' pattern (based on the SVD Dragunov)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Overwatch' pattern (based on the M110 SASS)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Ballista' pattern (based on the FN Ballista)",
+  "tv": 30,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Falcon' pattern (based on the CZ 700)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Arctic' pattern (based on the Accuracy International AWP)",
+  "tv": 20,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Pump shotgun, 'Breach Mainstay' pattern (based on the Remington 870)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Breaching shotgun, 'Breach Latchkey' pattern (based on the 870 breacher)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Bulwark' pattern (based on the Mossberg 590A1)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Cyclone' pattern (based on the Benelli M1014)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (the grenade flies flat: dive 17; Handling +1)",
+  "tv": 20,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sniper rifle, 'Siege Burden' pattern (.50: folds its whole magazine into one shot; 4 rounds)",
+  "tv": 38,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; +1 aimed past ~60 m; 5 rounds)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Redhand' burst pattern (heretical, Khorne: a Down gives him 5 HP; being hurt makes him shoot better; it whispers)",
+  "tv": 17,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Bramble' pattern (heretical, Slaanesh: the third hit on one person sets off every thorn; it whispers)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Stampede' pattern (strings of 6, 9, then 12 as he keeps firing)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Squall' pattern (+1 aimed; a clip that reloads his other pistol for free)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Two-handed chainsword, 'Requiem' pattern (heavy; winds up as it hits; its hot guard closes a wound once a fight)",
+  "tv": 18,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Galvan' pattern (shooting it builds charge; 2 charges stun, disarm or kill powered gear)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Glutton' pattern (a machine spirit that wakes up after 6 hits)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Wake' pattern (a sight that corrects itself after each headshot; Handling +2)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Firstborn' pattern (parts swap in ten minutes; +25% to roll attachments; strings of 7)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grenade launcher, 'Blightmother' pattern (heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
+  "tv": 22,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Autogun, 'Solid Garrison' pattern (Howa Type 89: strings of 7, a bipod; cleans in ten minutes)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a 3.5x scope; a different slug in each barrel)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Valhalla' heavy-barrel pattern (Colt Canada C7: a heavy barrel; weather never fouls it)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a 7-inch barrel; strings of 8; Handling +2; recoil 4)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Leftarm' folding pattern (FN FAL Para: folding stock, a gas regulator; strings of 4)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Plunge' pattern (a KRISS Vector in heavy auto: recoil 1, 50 rounds)",
+  "tv": 13,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: a hand-made bullpup, never jams from dirt; Handling +1; few slots)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Hermit' frame pattern (CAA RONI: a pistol in a carbine frame; quick reloads)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol grenade launcher, 'Handful' pattern (one-handed, one grenade; rides in a holster)",
+  "tv": 5,
+  "cat": "launcher",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Tiptoe' pattern (Beretta M12: recoil 1; +1 Stealth in hand; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Carom' pattern (ricochet analysis: banks shots off walls round cover, at -3; strings of 3)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; Handling -1)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Smart stub pistol, 'Ironside Argus' pattern (a machine spirit that marks four people, scans, remembers faces and hacks)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Foreman' rifle-frame pattern (an autogun that fires shells: strings of 4, 15 rounds)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Lunchbox' folding pattern (Magpul FDC-9: folds into a box, +4 to hide; strings of 12)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Fishhawk' twin-barrel pattern (a twin receiver: both barrels at once; two magazines; Handling -1)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Hipshot' light pattern (a laser and a 1-6x scope; run and gun at -1; Handling +2)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
+  "tv": 5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-LMG, 'Kasr Wellspring' pattern (its pack fills itself; strings of 8; 100 shots)",
+  "tv": 14,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Stutter' burst pattern (3-round bursts on one roll; strings of 2 pulls)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Ruckus' pattern (an MSMC: strings of 8, recoil 4, a compensator)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autopistol, 'Solid Quickstep' burst pattern (FN Five-seveN: 3-round bursts on one roll; autogun rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Encore' pattern (a KRISS Kard: strings of 9 at recoil 2; fits a holster)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical, Nurgle: a hit costs 5 more HP next beat; it whispers)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Courier' pattern (light stock and grip: short move 8 m; strings of 3)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Leech' burst pattern (heretical, Khorne: a Down gives him 5 HP; bursts of 3; it whispers)",
+  "tv": 15,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Slug shotgun, 'Breach Governess' lever pattern (slugs only; good to ~60 m)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Moonhare' pattern (two body hits, then a headshot at +3, not +5)",
+  "tv": 11,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Ratcatcher' gang pattern (a kill gives a free reload and a cloud of smoke to vanish in; each hit in a row goes one armour level further; +1 near a friend with a pack link)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Four-barrel autogun, 'Solid Kennel' pattern (four barrels: damage twice inside ~10 m; strings of 2)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Autogun, 'Solid Primer' pattern (recoil 2; strings of 6)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Gambler' bayonet pattern (bayonet fitted; +1 on the first thrust at somebody he has shot)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Plotter' marksman pattern (Handling +2; +1 aimed past ~30 m; strings of 3)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (heretical, Nurgle: stand still, and a solid hit has dead hands hold them; it whispers)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Grenade launcher, 'Ninefold' false-light pattern (heretical, Tzeentch: they see the grenade land in the wrong place; it whispers)",
+  "tv": 18,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Sniper rifle, 'Siege Murmur' pattern (heretical, Tzeentch: .50; every hit puts its round back; it whispers)",
+  "tv": 35,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "B"
+ },
+ {
+  "name": "Missile launcher, 'Siege Dirge' pattern (overhead fuse-setter fitted: frag missiles burst above, open-topped cover does not count)",
+  "tv": 30,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Firefly' pattern (shatter crown fitted: hits splash ~2 m for half, AP 5; strings of 2)",
+  "tv": 22,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Grenade launcher, 'Voltaic Snare' pattern (arc-stake rack fitted: two stakes make a shock fence for 4 beats; stakes are picked up and used again)",
+  "tv": 20,
+  "cat": "launcher",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (strings of 6, 9, 12 while he keeps firing; arc coil fitted: a Down shocks another)",
+  "tv": 28,
+  "cat": "heavy",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Bolt pistol, 'Throne Herald' pattern (a bolt sidearm with a muzzle brake; strings of 2)",
+  "tv": 20,
+  "cat": "bolt",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Rapier' burst pattern (a hair trigger; strings of 4, recoil 3)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Rosary' pattern (+1 quick-draw; quick after a run)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Gilder' pattern (snare spool fitted: a solid hit snags, -1 and no sprint next beat)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Shrike' pattern (strings of 10, first 5 no recoil; 20 rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Beacon' pattern (recoil 1; strings of 5)",
+  "tv": 4.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Flatiron' pattern (full-auto heavy auto: strings of 5, recoil 4)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Starter' pattern (two at once: no off-hand penalty; 10 rounds)",
+  "tv": 0.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Hound' pattern (a duckbill: a hit clips the man beside him)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat)",
+  "tv": 45,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Kettle' pattern (up to +2 on the same target; strings of 7)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Hemstitch' pattern (bursts of 3 at recoil 2)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Twin-barrel SMG, 'Ironside Seesaw' pattern (a jam only stops one barrel; strings of 8)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Magpie' pattern (takes stub or heavy stub magazines; strings of 8)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shotgun pistol, 'Breach Triplet' pattern (a shotgun in a holster; strings of 3; -2 past ~10 m)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-SMG, 'Kasr Current' pattern (a Mechanicus lens: good to ~60 m; strings of 6)",
+  "tv": 4,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Rattlesnake' pattern (fits a holster; strings of 7)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Las-LMG, 'Kasr Crescendo' pattern (strings of 4, 8, 12 while he keeps firing)",
+  "tv": 13,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; +1 aimed past ~60 m)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Burst PDW, 'Ironside Lynx' SMG pattern (5-round bursts on one roll; strings of 2 pulls)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 1; strings of 3; 8-shell drum)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hellgun, 'Hell Warbrand' beam pattern (strings of 2, then 6 while he keeps firing)",
+  "tv": 10,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, Handling 0; strings of 8)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Flank' pattern (60 rounds, a brass catcher; strings of 9)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (+1 aimed on the same person after the first shot; 3.5x scope; strings of 3)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern (not heard past ~10 m; +1 aimed; 12 rounds)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Shotgun pistol, 'Breach Bruiser' drum pattern (one-handed; a blade under the grip)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Barb' bladed pattern (furnace barrel fitted: a solid hit burns for 3 more next beat; blades fitted)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Adjutant' officer's pattern (holo sight; chrome)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Legend' pattern (good to ~60 m; holo sight; 12 rounds)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Triad' burst pattern (two hits, then a headshot at +3, not +5; strings of 3)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Mirage' pattern (sprinting, he blurs: +3 to hit him; strings of 7)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Smart heavy stub pistol, 'Magnum Wedge' xenos pattern (xenos tech: 6 shots a day curve round cover, shields and friends; round a corner at -3; hits like any heavy stub)",
+  "tv": 45,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Pump shotgun, 'Breach Thunderclap' double pattern (two shells a pull: + 5 damage; strings of 2)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Serf' pattern (AKM; slow to foul; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Runt' pattern (AKS-74U; short: Handling +2, strings of 7; folding stock; -1 past ~40 m; big flash)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Echo' pattern (AN-94; the second shot of a string has no recoil)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Alpinist' pattern (SG 550; an underslung grapnel, clamped magazines, +1 from above; strings of 5)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Tadpole' bullpup pattern (FN F2000; no peeking penalty; strings of 6)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Regent' bullpup pattern (L85A2; a 3.5x scope built in; right shoulder only)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 2; +1 aimed past ~30 m)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Ancestor' pattern (StG 44; recoil 2; strings of 5; Handling -1)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Dynasty' bullpup pattern (QBZ-95; +1 inside ~15 m, Handling +1; -1 aimed past ~60 m)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Cousin' pattern (vz. 58; clamped magazines; jams clear in half a beat; strings of 5)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 1, Handling +2; -2 past ~60 m; strings of 3)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Autogun, 'Solid Chameleon' convertible pattern (Stoner 63; carbine, rifle or belt gun: ten minutes to change)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Solid Harvester' pattern (RPK; 75-round drum, strings of 8; braced recoil 2; takes Serf mags)",
+  "tv": 6,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Conscript' bolt-action pattern (Mosin-Nagant; bayonet fitted; +1 aimed past ~30 m; strings of 2; 5 rounds)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Minute' bolt-action pattern (Lee-Enfield SMLE; the fastest bolt: strings of 3; 10 rounds)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Relic' clip-fed pattern (relic, gold and silver: silver-lined barrel (blessed against daemons) and a chapel bell (+1 for every friend near when it runs dry); reload is the short move)",
+  "tv": 40,
+  "cat": "stub",
+  "rarity": "X",
+  "sellers": "BF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Angel' jumper's pattern (FG 42; airborne penalty 1 less; +1 prone; strings of 4)",
+  "tv": 9,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Rampart Scout' bolt-action pattern (Steyr Scout; Handling +1; 3.5x scope and a hair trigger; strings of 2)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Rampart Huntsman' bolt-action pattern (Remington 700; a match trigger; strings of 2; 5 rounds)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no -2 until past ~250 m, no weather penalty; one shot a beat)",
+  "tv": 28,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Tractor' pattern (PKM; 100-round belt; Handling -1; strings of 8)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Zipper' pattern (MG 42; strings of 16, suppression -3; barrel swap every 50)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Light machine gun, 'Rampart Platter' pattern (DP-27; 47-round pan; never seizes; strings of 6)",
+  "tv": 8,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Rampart Walker' pattern (BAR; walks 10 m and fires from the hip; strings of 4)",
+  "tv": 7,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Brick' pattern (Uzi; one-handed at no penalty (STR 20); strings of 8)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Burper' drum pattern (PPSh-41; 71-round drum, strings of 12; -2 past ~40 m)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Helix' pattern (PP-19 Bizon; 64 rounds, Handling +1; no under-barrel slot)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Machine pistol, 'Ironside Gnat' pattern (Skorpion vz. 61; fits a holster, +2 to hide; strings of 6)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Steady' pattern (MP 40; recoil 1; strings of 5; jams on 1-2)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Owl' top-fed pattern (Owen gun; +1 prone; weather never dirties it; strings of 7)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Hopper' pattern (Calico M960A; 100 rounds; a reload takes 2 beats; strings of 8)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Scorpion Mk II' compact pattern (the Scorpion cut short: strings of 12, Handling +2, fits a holster, +2 to hide; -2 past ~30 m; 20 rounds, takes the big one's 40s)",
+  "tv": 3.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Ironside Ledger' folding pattern (Kel-Tec SUB-2000; folds in half: +3 to hide; strings of 4, recoil 1)",
+  "tv": 1.5,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Duty' pattern (Beretta 92; Dirty, it still does not jam; 15 rounds)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Clerk' pattern (Makarov; +2 to hide; 8 rounds)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Sculpt' pattern (CZ 75; recoil 1, strings of 4; 15 rounds)",
+  "tv": 2.5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub pistol, 'Ironside Broomhandle' clip-fed pattern (Mauser C96; the holster is a stock; 10 rounds)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stub revolver, 'Ironside Samovar' pattern (Nagant M1895; the only revolver that takes a silencer; 7 rounds)",
+  "tv": 0.75,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Silent stub pistol, 'Ironside Vesper' bolt pattern (Welrod; not heard past ~3 m; one shot a beat; +3 to hide)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Hose' pattern (MAC-10; strings of 14; -2 past ~15 m; one-handed)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 2; Handling -2)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub pistol, 'Magnum Sandhawk' pattern (shot accelerator fitted: AP 3, + 10 inside ~15 m; STR 35; 7 rounds)",
+  "tv": 14,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Constrictor' pattern (Colt Python; a match trigger; never jams; 6 rounds)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heavy stub revolver, 'Magnum Colonel' top-break pattern (Webley Mk VI; with a speedloader the reload is the short move)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Semi-auto carbine, 'Magnum Bargain' pattern (Hi-Point carbine; swung, it is a medium club; strings of 3; 10 rounds)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Combat shotgun, 'Breach Sickle' box-fed pattern (Saiga-12; 8-shell box; slow to foul; strings of 4)",
+  "tv": 4,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pump shotgun, 'Breach Duckboard' trench pattern (Winchester 1897 trench gun; strings of 5; bayonet lug; 5-shell tube)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Double-barrel shotgun, 'Breach Coachman' pattern (coach gun; both barrels: + 10 damage inside ~10 m; STR 30)",
+  "tv": 1,
+  "cat": "stub",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Auto-shotgun, 'Breach Cassette' bullpup pattern (Pancor Jackhammer; 10-shell cassette, strings of 4; a full one sets as a mine)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Triple-barrel shotgun, 'Breach Trefoil' pattern (Chiappa Triple Threat; three barrels, three loads, his pick; strings of 3)",
+  "tv": 2,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Battle rifle, 'Siege Ursa' bullpup pattern (ASh-12.7; .50 for corridors: strings of 3; -2 past ~100 m; STR 40)",
+  "tv": 18,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hunting rifle, 'Siege Elephant' double pattern (a double express rifle; .50 double: the second shot has no recoil; two rounds; STR 40)",
+  "tv": 12,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lasgun, 'Kasr Prophet' burst pattern (HK G11; every pull a 3-beam burst; strings of 2 pulls)",
+  "tv": 9,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Grenade launcher, 'Thumper' pattern (based on the M320A1)",
+  "tv": 5,
+  "cat": "launcher",
+  "rarity": "U",
+  "sellers": "MF"
+ },
+ {
+  "name": "Kris dagger, 'Forge Serpent' pattern (light; wavy blade: anyone it downs -2 on the survival d6)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Knuckle knife, 'Forge Trench' pattern (light; can't be knocked loose; a knuckle punch ends every chain (staggers))",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dirk, 'Forge Thistle' pattern (light; a solid hit goes one armour step further)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Tiger claws, 'Forge Tigris' pattern (light; worn: can't be disarmed, +3 hidden; extra step on no armour, flak shrugs them)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Kukri, 'Forge Bend' pattern (light; weighted tip: Strength behind the blow at STR 40+)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Karambit, 'Forge Talon' pattern (light; finger ring: can't be disarmed; +1 on his disarms)",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Gladius, 'Forge Legion' pattern (light; +1 on swings with a shield in the other hand)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Dao sabre, 'Forge Willow' pattern (medium; switching targets mid-chain costs nothing)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Boarding cutlass, 'Forge Corsair' pattern (medium; built-in basket guard (+1 parry); no penalty in corridors and doorways)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Longsword, 'Forge Oath' pattern (medium; two-handed: +1 on swings and Wide Slash)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ninjato, 'Forge Shroud' pattern (medium; +2 hidden; +2 first swing on someone who hasn't seen him)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Jian straight sword, 'Forge Crane' pattern (medium; STR or DEX; +1 to parry)",
+  "tv": 2.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Falchion, 'Forge Reaver' pattern (medium; Wide Slash one-handed)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Scimitar, 'Forge Crescent' pattern (medium; extra step on no armour or flak; one armour step less)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Claymore greatsword, 'Forge Cairn' pattern (heavy; +1 to strike first; 7 m between swings)",
+  "tv": 4,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dadao two-handed sabre, 'Forge Broadback' pattern (heavy; +1 on Heavy Attacks)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Butcher's cleaver (scrap) (light; extra step on no armour, flak shrugs it; throw once ~5 m)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Billhook (scrap) (light; the hook: +1 disarms, drags 2 m out of cover; bends on a natural 1)",
+  "tv": 0.25,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Sickle (farm tool) (light; -1 on swings; everyone has one)",
+  "tv": 0.1,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Kama pair, 'Forge Reap' pattern (light; a pair: two-weapon bonus and +1 parry; +1 disarms)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sai, 'Forge Prong' pattern (light; +2 parry; a parry can trap and disarm (STR contest))",
+  "tv": 1,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Tanto, 'Forge Needle' pattern (light; +2 hidden; shrugged hits count 2 toward wear-down)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Scrumball bat (medium; a solid hit knocks back ~2 m, they lose their next short move)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "PDF-issue baton (medium; +1 parry; a solid hit on an arm disarms)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Battle axe, 'Forge Beard' pattern (medium; hooks a shield aside: no shield cover against his next swing)",
+  "tv": 1.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Raider axe (medium; Strength behind the blow at STR 40+; head flies off on a natural 1)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Katana, 'Forge Dusk' pattern (medium; +2 on the first swing of the fight)",
+  "tv": 5,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Wakizashi, 'Forge Dawn' pattern (medium; with a katana or longsword: also +1 to parry)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Trident, 'Forge Tine' pattern (medium; +1 disarms; throw once ~10 m)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Whip-sword, 'Forge Coil' pattern (light; sword, or a whip that hits out to ~5 m (-1, no parry; tangles on a natural 1))",
+  "tv": 10,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Bastard sword, 'Forge Warden' pattern (heavy; two-handed heavy (+1 Heavy Attacks); one-handed a medium sword at -1)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Bardiche, 'Forge Moon' pattern (heavy; hooks a shield aside; +1 to strike first)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Glaive, 'Forge Reach' pattern (heavy; +1 to strike first; anyone closing on him takes a free swing)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Danish axe, 'Forge Jarl' pattern (heavy; +1 to strike first; Heavy Attack one armour step further)",
+  "tv": 3,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mechanicus quarterstaff, 'Forge Rod' pattern (heavy; both ends: chains of 3; +1 parry)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "AF"
+ },
+ {
+  "name": "Double-bladed chainsword, 'Forge Twinbite' pattern (heavy; chains of 3 and Wide Slash; -2 to parry)",
+  "tv": 8,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Ogryn zweihander, 'Bone'ead Longchop' pattern (heavy; Ogryn-sized: STR 60+ or -3; Wide Slash hits up to 3)",
+  "tv": 6,
+  "cat": "melee",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Buckler (fist shield) (+2 parry only; no cover; doesn't slow his weapon)",
+  "tv": 1,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Target shield (targe) (+1 block, light cover; spiked boss bash staggers)",
+  "tv": 1.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Round shield (+2 block, light cover)",
+  "tv": 1.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Oval shield (+2 block, light cover; swapping to it is the short move)",
+  "tv": 2,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "African hide shield (Zulu-style) (+1 block, half cover; after a block, his next swing ignores their shield)",
+  "tv": 1.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Celtic shield (+2 block, half cover; boss bash staggers)",
+  "tv": 2,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heater shield (+2 block, half cover; light cover after 4 heavy hits until fixed)",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Kite shield (+2 block, half cover; covers called shots at the legs)",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Wankel shield (rounded triangle) (+2 block, light cover; a bash counts as a blade hit)",
+  "tv": 3,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Aspis shield (Greek round) (+3 block, half cover; -1 DEX; can't be knocked away; +1 next to another aspis)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Scutum shield (Roman) (+2 block, heavy cover; -1 DEX; +1 block side by side)",
+  "tv": 6,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Coffin shield (tall six-sided) (+2 block, heavy cover; -1 DEX)",
+  "tv": 6,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pavise (standing shield) (+1 block; planted (short move) heavy cover, hands free; on the back light cover from behind)",
+  "tv": 5,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Palisade (portable wall shield) (a portable wall: full cover for up to 3 behind it; two carry it; a beat to plant)",
+  "tv": 4,
+  "cat": "armour",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "War door shield (scrap) (+1 block, heavy cover; STR 40; -2 DEX; breaks after 3 heavy hits)",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Norman shield (scrap) (+1 block, half cover; -1 DEX; breaks after 2-3 heavy hits)",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Polish shield (scrap) (+1 block, light cover; pistol through the notch; breaks after 2-3 heavy hits)",
+  "tv": 0.5,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "B"
+ },
+ {
+  "name": "Swiss wooden shield (+1 block, light cover; breaks after 3 heavy hits)",
+  "tv": 0.25,
+  "cat": "armour",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Commissar's shield, Gothic engrailed pattern (+2 block, half cover; battle-map screen; vox-mic: his side within ~100 m +3 on break checks)",
+  "tv": 18,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Lieutenant's shield, Victorian pattern (+2 block, half cover; pistol port; lumen)",
+  "tv": 15,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Captain's heraldic shield (coat of arms) (+3 block, half cover; the first hit each fight rolls a refractor)",
+  "tv": 25,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Leader's shield, lozenge pattern (+2 block, light cover; sheath and pack; rally (short move): allies who see it +1 next roll)",
+  "tv": 15,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "MF"
+ },
+ {
+  "name": "Ember-glass sight (sees heat: no darkness or smoke penalty on warm targets; blind to cold ones servitors, the walking dead, machines)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Deflection-ring sight (aimed shots count a moving target one band slower running +2 as +1, walking +1 as nothing, abnormally fast +3 as +2; -1 aimed past ~60 m)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Servo-lens sight (+1 aimed at any range, +1 more past ~60 m; no close-range penalty; -1 quick-draw)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Glow-bead sights (+1 aimed inside ~15 m in the dark or in smoke he sees his sights; the darkness penalty on the target still applies; nothing in daylight)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Corner-glass periscope (from full cover a corner, a parapet he shoots without peeking out, so there's no window for their 2 shots)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Leather cheek-weld (+1 on aimed shots after the first in a string, at the same target; -1 on swap shots his face is glued to the stock)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Pencil-beam lumen (no darkness penalty on the one target in the beam, out to ~30 m; he isn't lit up only someone in the beam's line sees it; can't blind)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Pull-and-release sear (fires on the pull and again on the release: +1 shot on every string; +1 recoil; Dirty after ~20 shots, not ~30)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Grip-safety lever (a lever in the back of the grip: the gun fires only while it's squeezed, so it's never drop-prone hair trigger or not)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Heat governor (strings capped at 2; heat builds 1 per 3 shots, not 1 per 2)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Underslung igniter spout (a hand flamer's gout ~6 m line, targets catch fire as the beat's main thing, no swap; 2 gouts a canister, a beat to change it; -1 aimed)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hatch-claw foregrip (+2 on STR to force a hatch, door, crate or grate the claw; no bonus to shots)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Trench spike (a spear thrust in melee as the bayonet chains 2; Bayonet Charge, but no +1 to strike first; a thrust that lands gets one armour step further)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Spade stock (the butt unfolds into a spade: in loose ground earth, rubble, ash a beat of digging makes light cover where he lies, half cover after 3 beats)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pistol shoulder-stock (+1 aimed past ~15 m; Handling -1; clipping it on or off is the short move)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Duckbill spreader (inside ~10 m a hit also clips one man within ~1 m of the target for half a step 0.5, where his armour doesn't shrug it; -1 more past ~15 m)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shot-through dust cap (capped, the gun can't go Neglected from mud, grit, sand, vacuum or a gale; the first shot blows it off no penalty; one cap a fight)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Clamped twin magazines (two loaded magazines clamped together: every second reload flipping to the other is only the short move, and he keeps the old magazine and its rounds)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Crank-dynamo las pack (40 shots, not 45; cranked by hand, a dead pack is back to 10 shots in ~10 minutes, anywhere, no charging station)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Brace-cuff grip (a cuff locks the gun to his forearm: a long gun fired one-handed Handling +4, Spin-cock takes 1 less on every shot; -1 quick-draw)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Knuckle-bow grip (a punch with the gun hand hits as rivet knuckles, the pistol still in hand; -1 quick-draw it snags)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Ash-weave grip wrap (an overheat burns him for half a step 0.5, not a full one the gun's still out of the fight)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Rail-clad handguard (a second laser-slot part fits on its side rail a laser and a lumen, say; their bonuses stack; Handling -1)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dart-quiver saddle (holds 6 darts of a second load: switching the gun to them or back is the short move)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Quick-change barrel and spare (once a fight, swapping in the cool spare the beat's main thing clears Dirty and any heat)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Polished pump action (Slam jams only on a natural 3 or below, not 5 or below)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hydraulic recoil buffer (the STR it needs is 10 less a boltgun 20, a bolt pistol 10; Handling -1)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Racking hook (clearing a jam is half a beat, one-handed clear and fire one shot the same beat, not the whole beat)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Jet-needle igniter (a tight jet: reaches half as far again, but catches only the first body in the line)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Feed chute and link guide (with a loader beside him, the loader links on the next belt: the gunner's reload costs him no beat it's the loader's main thing)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Coolant bulb (once a fight, a squeeze drops heat to 0 the short move; refilled between fights)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Aiming stakes and bubble level (the first round at a new spot is -1, not -2; resetting the stakes is a beat each time the mortar moves)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hive-silk bowstring (+1 arrow to every string; the -2 starts 10 m sooner)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Taped knife (a thrust in melee: chains 1, at -1; no Bayonet Charge; works loose on a natural 1 half a beat to re-tape)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Field-trim governor (only swings that land draw on the cell misses, blocks and parries are free; the field never fully blooms: no Field Burst)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shock boss (a shield bash that lands stuns: -2 on their next roll; 6 charges a fight)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Plasteel-sleeved haft (a chain weapon can't Saw Lock it the teeth skid off; Handling -1)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Overbored motor (+2 on Saw Lock's STR contest; the scream carries: everyone within ~100 m knows where he is; Handling -1)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Catching quillons (a parry with it by 5 or more traps their weapon and twists it away it lands ~2 m off; Handling -1)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Mono-ground edge (a hit gets through one armour step further; a natural 1-2 on a parry with it chips the edge: no bonus until a smith regrinds it a day)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Hooked beak (the swing after any block his or theirs ignores the defender's shield bonus; Handling -1)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hollow pommel (a screw-cap cache for a stimm, one dose or anything that size: +2 to keep it hidden in a search; a stimm from it needs no bag)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hexagrammic wire-wrap (the staff's Perils trigger is one smaller 1-3 becomes 1-2; every quick power -1 the wire chokes those too)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Long barrel (+1 aimed past ~30 m; -1 inside ~5 m)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heavy long barrel (+2 aimed; -1 hip, snap and on the move)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Cut-down short barrel (+1 inside ~15 m; -1 past ~30 m)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Long flamer barrel (reach ~10 m; -1 quick-draw)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Long needle barrel (reach ~35 m; +1 aimed; -1 quick-draw)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heavy buffer spring and new bolt (jams only from the 25th straight round)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lightened slide and tower grip (strings up to 5; recoil stays 0)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Light reciprocating parts and plasteel spring (strings up to 10, no hit bonuses in the string)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heavy grip and recoil stock (recoil 0 braced)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "One-piece crossdraw rig (+1 quick-draw)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Skeleton grip (Handling +1; -1 aimed past ~30 m)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Stock magazine slot (the first reload each fight costs no beat)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Heavy shotgun stock with grenade loops (+1 aimed; Handling -1; 3 grenade loops)",
+  "tv": 1.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hollow medicine-cabinet stock (a stimm, a bandage and a tourniquet inside: he patches from the gun; -1 aimed past ~30 m)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Hollow pop-lock grip (one more stimm or bandage inside)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Ergonomic grip cover (+1 quick-draw; fits a holster)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Angled handguard grip (no -1 on the second grenade)",
+  "tv": 0.75,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Push-loaders (refill a tube in the beat's move)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "100-round box mags (100 rounds; a loaded box: Handling -1 and -1 quick-draw)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dual riser mount with a canted reflex (the scope's close penalty never applies the reflex: +2 aimed inside ~30 m; one optic at a time; -1 quick-draw)",
+  "tv": 2.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Curved hardwood grip (can't be knocked from his hand by a solid hit)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Leather wrist-sheath (can't be disarmed; +5 to keep it hidden; +3 on the first swing against each target the surprise, even mid-melee)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chain guard (+1 to parry; his chain can't be jammed by a lost Saw Lock)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Chain-linked cord (+1 on the first swing; thrown on its chain ~5 m, back in his hand next beat; the chain caps every throw at 5 m a throwing balance too)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Plasteel teeth (through heavy carapace on any hit, ceramite-forged on a solid hit)",
+  "tv": 4,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Underslung grapnel (a hook and 20 m of line: he fires it into a wall or a ledge DEX against the spot; the beat's main thing and climbs ~5 m a beat)",
+  "tv": 4,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Downhill sight (+1 on shots from above)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Drop-trooper's stock (the penalty for firing in the air is 1 less; -1 on quick-draws)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Walking cup (he can walk 10 m, not 5, and still fire his whole string, but from the hip: no aimed shots that beat)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Brass catcher (no empties left on the floor: anyone tracking him or reading the spot afterwards is -2)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Open-topped slide (a Dirty gun still doesn't jam; a Neglected one does, as normal)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Loose-fit bolt (it goes Dirty after ~60 shots, not ~30)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Dancer's grip (+1 on quick-draws, and after a run his first shot is -1, not -2)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Under-grip blade (a light blade under the hand: after a string he gets one swing with it, at -1, at somebody right in front of him)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Oversized bolt handle (clearing a jam is half a beat, not a whole one clear it and fire one shot the same beat)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lanyard ring (knocked out of his hand, the pistol hangs on its cord: it's back in his hand for nothing)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Lunge plate (stiffens a fixed bayonet: +1 on his first thrust at somebody he's already hit with the gun)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MB"
+ },
+ {
+  "name": "Quick pins (any part on the gun goes on or comes off in ten minutes, anywhere, with no bench)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Gas regulator (turned up for a fight, a Dirty gun fires as if it were Clean and a Neglected one as if it were Dirty; +1 recoil while it's up)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Carbine frame (a pistol clips into it or out of it as the short move: in it, +1 on aimed shots, it takes a rifle's optic and a foregrip, and Handling -1; out of it, it's a plain sidearm again)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Refractor field, 'Aegis' pattern (5 light hits a beat; heavy on 5-6, or 4-6 from the front only; a power cell, 30 stopped hits; it hums)",
+  "tv": 45,
+  "cat": "armour",
+  "rarity": "R",
+  "sellers": "AF"
+ },
+ {
+  "name": "Shell hilt (after a hit lands he pulls the trigger: +10 HP; one shotgun shell, and reloading it is the beat's main thing; loud; Handling -1)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dose groove (holds 3 doses toxin, sleep, any needle-dart load: a hit that gets through armour gives one, one a beat, with the dose's own save)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Sawback spine (after he blocks with it, their next swing is -1 the teeth snag their edge; it saws through rope, wire or wood in a beat)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Half-sword grip (choked up free to switch: 3 swings a beat, not 2, each 3 HP less)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Piston head (a solid hit throws them ~3 m onto their back nothing Ogryn-sized; 3 gas charges)",
+  "tv": 9,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Telescoping haft (short: Handling +1, +2 to hide it; long: +1 on the first swing of a chain; free to switch, once a beat; a natural 1 folds it a beat to lock it out again)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Quiet field (no glow or hum till it hits: +2 on the first swing at anyone who hasn't seen it lit)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "BF"
+ },
+ {
+  "name": "Muffler box (heard at ~15 m, not across the field; -2 on Saw Lock's STR contest)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Flash strip (3 flashes a fight, each the beat's short move: everyone in front looking, within ~8 m, is -2 on their next roll)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Breakaway plates (3 plates: each takes one whole hit that got past the shield from the front; gone, a smith bolts new ones on)",
+  "tv": 7,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Carbine notch (an SMG or a short carbine one-handed over the shield, at -2)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ }
+]
