@@ -304,6 +304,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Heavy SMG, 'Magnum Ruckus' pattern](stub.md#heavy-smg-magnum-ruckus-pattern) (MPC-25, Call of Duty)
 - [Autopistol, 'Solid Quickstep' burst pattern](stub.md#autopistol-solid-quickstep-burst-pattern) (Velox 5.7, Call of Duty)
 - [Machine pistol, 'Ironside Encore' pattern](stub.md#machine-pistol-ironside-encore-pattern) (Coda 9, Call of Duty)
+- [Autogun, 'Solid Stray' pattern](stub.md#autogun-solid-stray-pattern) (Gnawing Hunger, Destiny 2; the third list, day 60)
 - [Combat shotgun, 'Breach Hush' suppressed pattern](stub.md#combat-shotgun-breach-hush-suppressed-pattern) (UTS-15)
 - [Combat shotgun, 'Breach Squire' bullpup pattern](stub.md#combat-shotgun-breach-squire-bullpup-pattern) (Escort BTS)
 - [Pump shotgun, 'Breach Mainstay' pattern](stub.md#pump-shotgun-breach-mainstay-pattern) (Remington 870)

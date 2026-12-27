@@ -6202,6 +6202,13 @@
   "sellers": "MBF"
  },
  {
+  "name": "Autogun, 'Solid Stray' pattern (a side magazine that fills the main one while he isn't firing; strings of 6; Dirty at 60 shots)",
+  "tv": 10,
+  "cat": "stub",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
   "tv": 5,
   "cat": "las",

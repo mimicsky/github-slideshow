@@ -1376,6 +1376,14 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 **Machine pistol, 'Ironside Encore' pattern** (rare, 8 TV; after the Coda 9 in Call of Duty; the player's list, Ash on Ostrava day 56; numbers the DM's). **A whole string out of one hand.** With the bolt under the barrel it sits low in his fist, and it rides in a holster (a sidearm). A pistol-length barrel: -2 past ~25 m. Strings of 9, recoil 2; 20 rounds. **Built in, for good:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2.
 
+## Guns from the player's games, the third list (day 60)
+
+One at a time with him: a draft on the armory book's card, his changes, then in. The second list's rules hold: **the ammo family decides the punch and the damage; everything else is the gun, and every bonus has a physical reason.** No lore in the entry (the player, day 60).
+
+### Autogun, 'Solid Stray' pattern
+
+**Autogun, 'Solid Stray' pattern** (rare, 10 TV; after the Gnawing Hunger in Destiny 2; the player's list, Ash on Ostrava day 60; the second mouth's his design, the numbers the DM's). **It eats off other people's plates.** It's thick and heavy, so it doesn't jump: recoil 2. The parts fit loosely, so grit falls straight through: it takes 60 shots to get Dirty, not 30. The same loose fit makes it scatter: -2 past ~50 m. Strings of 6, recoil 2; 36 rounds. **Built in, for good:** **Second mouth** (magazine): the gun has two breeches, and a magazine for each: the first one fires; the side one only feeds: in any beat he doesn't fire, up to 12 rounds go out of the side magazine and into the main one, on top, so they come out first and stay what they were (AP is AP); any auto magazine fits the side, his or a dead man's, and putting one in is the short move; while a side magazine's feeding it, a Dirty gun jams on 1-3, not just on a 1.
+
 ## Shotgun shells (special loads)
 
 **Shotgun shells, special loads** (rules written with the player, Ash on Ostrava day 47; the shops already sold
