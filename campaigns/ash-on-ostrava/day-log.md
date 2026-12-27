@@ -37,3 +37,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 ## Day 60
 
 - ~0000-0600 All night on the wire with Ferro: twenty-five of forty-one. Kell with the rundown. Dray's broken his wrist on the lock.
+- ~0600-0645 'Guess you'll never know now.' Orrel's slate. One guard on site at all times. Down the line of vaults. The axe man, and 'Bring me Wick.'
