@@ -18,7 +18,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
-    guns=[("Vigil", HG, [("", "New coil", ""), ("", "Korren's breath (blessing)", "Crits on 17-20. Each crit adds 1 heat; at 3 heat it vents a beat."), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
+    guns=[("Vigil", HG, [("", "New coil", ""), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
           ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh."),
           ("Stinger", "Solid Hornet", [("barrel", "Custom barrel", "+1 on aimed shots, +1 past 30 m."), ("bolt", "New bolt and heavy buffer spring", "Only jams past 25 straight rounds."), ("trigger", "Hair trigger with a pressure-pin safety", HAIR + " Safe if it's dropped."), ("", "New frame, rails top and bottom", "")], "2 sticks of 40", "Machine pistol. Off weapon."),
           ("Silenced stub pistol", "Silenced stub pistol", [], "6 AP in it, 3 magazines of 8 AP", "The quiet kit's gun."),
@@ -26,7 +26,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
           ("Columnus", "Columnus", [], "30 a magazine", "Infantry autogun. Off weapon.")],
     melee=[("Shameholder", "Chainsword", "On his back.", [("overdrive", "Overdrive", "Once a mission: armor one step lighter, then it's spent for that fight.")]), ("Kasr Holn knife", "Combat knife", "Fits Vigil's bayonet lug."), ("Kukri", "Forge Bend", "Left-hand draw, small of the back. Fresh edge: +1 AP on its next 2 hits. Dace has started its weighted tip."), ("Varo's power sword", "Power sword", "Off weapon, for when he needs heavier than Shameholder.")],
     armor=["Full carapace with Dace's ceramite front: heavy carapace from the front", "Refractor field", "Helm with pict lens", "Quiet kit: mesh armor under a dockhand's coat"],
-    carry=["Void-mask, plague rebreather", "The warrant, the rosette, his Cadian medal", "Storm Wardens' token", "Shoulder rig, thigh holster, blade frog, back scabbard"],
+    carry=["Void-mask, plague rebreather", "The warrant and the rosette", "His Cadian medal, with a purity seal on it: wax only, no words", "Storm Wardens' token", "Shoulder rig, thigh holster, blade frog, back scabbard"],
     builds=[(17, "Ironside Frontier, rebuilt", "Waiting"), (18, "Columnus, rebuilt", "Waiting")], group="Command")
 
 add("kell", "Kell", "Kell", "Lieutenant, Light-bringer", 3, "flag", "Leader", "he/him", "41", "Founder",

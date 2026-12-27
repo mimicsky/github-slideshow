@@ -1,10 +1,11 @@
 """Builds the team manual's two data files. Run after every tally or kit change:  python3 -B build.py
 crew.json  = crew.py + stats, health (campaign sheet) + last growth (archive.md)
+story.json = everybody by day: story.py + world.md's day notes. Seals and blessings: story.py, SEALS
 bench.json = every weapon in weapons.json, its slots, and every part that fits (wh40k_gear/attachments.py)"""
 import json, re, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); C = os.path.dirname(H); R = os.path.dirname(os.path.dirname(C))
 sys.path[:0] = [H, R + '/wh40k_gear']
-import attachments as AT, crew
+import attachments as AT, crew, story
 norm = lambda s: re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
 STATS = ['STR', 'DEX', 'CON', 'INT', 'WIS', 'CHA']
 # ---------- crew
@@ -66,7 +67,9 @@ for p in crew.P:
             if base and not src:
                 w = weapon(base)
                 if w: guns.append(dict(n=base[0].upper() + base[1:], k='', c='', r='', p=0, s=[], d='', hide=1, **w)); by[base] = len(guns) - 1; src = guns[-1]
-            if src: g[0]['w'] = len(own); own.append(dict(n=g[0]['n'], o=p['id'], b=by[base], f=[x for x in fit], s=stats, k=over.get('Kind') or guns[by[base]]['k'] or guns[by[base]]['n'].split(',')[0].split(" '")[0]))
+            z = story.SEALS.pop((p['id'], g[0]['n']), None)
+            if z: g[0]['z'] = z
+            if src: g[0]['w'] = len(own); own.append(dict(**({'z': z} if z else {}), n=g[0]['n'], o=p['id'], b=by[base], f=[x for x in fit], s=stats, k=over.get('Kind') or guns[by[base]]['k'] or guns[by[base]]['n'].split(',')[0].split(" '")[0]))
         L[:] = [g[0] for g in L]
 sl_used = {p['s'] for p in parts} | {'laser2'} | {b[0] for g in guns for b in g['b']}
 order = [s for s in ORDER if s in sl_used] + sorted(sl_used - set(ORDER)); main = [s for s in ORDER if s in sl_used]
@@ -76,6 +79,10 @@ for p in crew.P:
     st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
     p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
 json.dump(dict(asof=crew.AS_OF, where=crew.WHERE, day=day, crew=crew.P), open(H + '/crew.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+S = story.story([p['id'] for p in crew.P], open(C + '/world.md', encoding='utf-8').read())
+json.dump(S, open(H + '/story.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+assert not story.SEALS, ('no such gun for these seals', list(story.SEALS))
+print('story', os.path.getsize(H + '/story.json') // 1024, 'KB;', {k: len(v) for k, v in S.items()})
 print(len(crew.P), 'people;', len(guns), 'weapons;', len(own), "of the Light's own;", len(parts), 'parts;', len(fits), 'fit lists; bench', os.path.getsize(H + '/bench.json') // 1024, 'KB; crew', os.path.getsize(H + '/crew.json') // 1024, 'KB')
 print('no bench:', [(p['name'], g['n']) for p in crew.P for g in p['guns'] + p['melee'] if 'w' not in g]); print('needs:', {p['nd'] for p in parts if 'nd' in p}); print('unnamed slots:', [s for s in order if s not in NAMES])
 for p in crew.P: print(p['name'], p['st'], p['hp'], p['hs'], p['grew'])
