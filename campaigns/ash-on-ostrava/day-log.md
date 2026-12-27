@@ -42,3 +42,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~0737-0806 The hellgun man to Cell 1, Brix to Cell 2. The believer: Perrin Alder, forty carvings, and his mum. 'How many people was it?' Back to the last two raiders.
 - ~0806-0838 The bald one, who's deaf, to Cell 1. Brody, the shield man: 'That's a ramp, not a gate.' Wolf or sheep; breakfast for thirty; the seven's names. The vaults are empty.
 - ~0838-1020 'We're on track to leave.' Nessa to take Sculley the keys, when the Valk's left engine starts. The Tender, with Arlo and Dannel: the shovel's not to blame; nineteen names; 'Korren.' Dray's got a fever.
+- ~1020-1044 Dray's fever, and Sallow: 'I'd like you to pick.' Outside, off the chain. He sat there. 'I have no need for you.' The boots. Tamsin to his cabin.
