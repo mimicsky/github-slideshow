@@ -44,7 +44,7 @@ def check(g):
     if not f and re.search(r'after (the )?' + re.escape(g['after']) + r' in', allc): bad.append(f"we already have a gun after the {g['after']}: parts.py gun")
     if ' platform' not in g['look']: bad.append("the look should start 'A ... platform turned into ...'")
     fam = FAM.get(g['name'].split()[0])
-    if fam and g['kind'].lower().find('laspistol') < 0 and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
+    if fam and g['kind'].lower().find('laspistol') < 0 and ' or ' not in s['Damage'] and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
     # the card's format (references/where-it-goes.md)
     if [x[0] for x in g['s']] != ['Damage', 'Punch', 'Shots', 'Kick', 'Rounds']: bad.append(f"the boxes are Damage, Punch, Shots, Kick, Rounds, in that order; this has {[x[0] for x in g['s']]}")
     if not re.match(r'\d+ [A-Z]', s.get('Rounds', '')): bad.append(f"Rounds says how many and of what ('12 Heavy stub'), not '{s.get('Rounds')}'")
@@ -78,7 +78,7 @@ def add(g):
     s = dict(g['s']); f = exists(g) or g['file']; new = not exists(g); day = g.get('day', '?')
     def ref(q): return next(p for p in g['new'] if p['key'] == q)
     parts = ' '.join(f"**{n}** ({sl}): {('heretical, ' + god + chr(39) + 's; ') if god else ''}{ru[0].lower() if not ru[0].isdigit() else ru[0]}{ru[1:]}" for n, sl, ru, god in built(g))
-    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; {('after ' + ('' if g['after'].startswith('The ') else 'the ') + g['after'] + ' in ' + g['game']) if g['game'] else g['after'].lower()}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Kick']}; {s['Rounds']}. **Built in, for good:** {parts}" + (f" ({g['note']})" if g.get('note') else '')
+    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; {('after ' + ('' if g['after'].startswith('The ') else 'the ') + g['after'] + ' in ' + g['game']) if g['game'] else g['after'].lower()}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Kick']}; {s['Rounds']}." + (f" **Built in, for good:** {parts}" if parts else '') + (f" ({g['note']})" if g.get('note') else '')
     t = rd(CAT + f)
     if new: t = put(t, g['before'], f"### {g['pattern']}\n\n{e}\n\n")
     else: t = re.sub(r'^\*\*' + re.escape(g['pattern']) + r'\*\*[^\n]*(?:\n(?!\n|#|- )[^\n]*)*', lambda m: e, t, count=1, flags=re.M)
@@ -96,9 +96,10 @@ def add(g):
         if not c:
             k = '  "name": "Heavy foregrip (+2 aimed; misses -2; Handling -1)",'; i = pools.rindex(' {\n', 0, pools.index(k)); pools = pools[:i] + ' ' + json.dumps({'name': f"{q['name']} ({q['rule']})", 'tv': q['tv'], 'cat': 'mod', 'rarity': RAR[q['rarity']], 'sellers': q.get('sellers', 'MBF')}, indent=1, ensure_ascii=False).replace('\n', '\n ') + ',\n' + pools[i:]
     line = f' "{g["name"]}": [' + ', '.join(json.dumps(k, ensure_ascii=False) if isinstance(k, str) else '(' + ', '.join(json.dumps(x, ensure_ascii=False) for x in k) + ')' for k in g['perm']) + '],'
-    py = re.sub(r'^ "' + re.escape(g['name']) + r'": \[.*\],$', lambda m: line, py, count=1, flags=re.M) if f' "{g["name"]}": [' in py else put(py, ' "Solid Stray": [', line + '\n')
+    if g['perm']: py = re.sub(r'^ "' + re.escape(g['name']) + r'": \[.*\],$', lambda m: line, py, count=1, flags=re.M) if f' "{g["name"]}": [' in py else put(py, ' "Solid Stray": [', line + '\n')
     wr(W + 'attachments.py', py); b = f"- **{g['name']}:** " + ' · '.join(f'**{n}** ({sl})' for n, sl, _, _ in built(g)); i = next((i for i, x in enumerate(md) if x.startswith(f"- **{g['name']}:**")), None)
-    if i is None: md.insert(at('- **Solid Stray:**') + 1, b)
+    if not g['perm']: pass
+    elif i is None: md.insert(at('- **Solid Stray:**') + 1, b)
     else: md[i] = b
     for n, *_ in built(g):                                                      # a part's own line says which guns it comes on
         j = next((j for j, x in enumerate(md) if x.startswith(f'- **{n}** (') and 'Comes on ' in x and f"**{g['name']}**" not in x), None)
@@ -127,7 +128,7 @@ def add(g):
     elif g['chapter'] < 11: h = f"## {ch[g['chapter']]}\n\n| Gun | Based on |\n|---|---|\n"; assert t.count(h) == 1; t = t.replace(h, h + row + '\n')
     wr(CAT + 'origins.md', t)
     import subprocess
-    t = "import sys,json;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;p=%r;x=dict(A.permanent(p));assert x,'IT TURNS UP WITH NOTHING ON IT';print('turns up with',[(n,s) for n,s,_ in list(x.values())[0]]);print(len(A.open_slots(p)),'slots open:',A.open_slots(p));e=json.load(open(%r));import role_weapons as R;c=[k for k in e if isinstance(e[k],dict) and any(y[0]==p for l in ('weapon','sidearm') for y in e[k].get(l,[]))]+[k for k in R.ROLE_WEAPONS if any(y[0]==p for y in R.ROLE_WEAPONS[k])];print('carried by',c);E=[y['name'] for y in json.load(open(A.__file__.replace('attachments.py','pools.json'))) if y['rarity']=='X' and y['name'].startswith(p)];print('epic: a rich enemy or a lucky find' if E else '');assert c or E,'NOBODY CARRIES IT'" % (W, g['pattern'], W + 'enemies.json')
+    t = "import sys,json;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;p=%r;x=dict(A.permanent(p));assert x or %r,'IT TURNS UP WITH NOTHING ON IT';print('turns up with',[(n,s) for n,s,_ in list(x.values())[0]] if x else 'nothing built in');print(len(A.open_slots(p)),'slots open:',A.open_slots(p));e=json.load(open(%r));import role_weapons as R;c=[k for k in e if isinstance(e[k],dict) and any(y[0]==p for l in ('weapon','sidearm') for y in e[k].get(l,[]))]+[k for k in R.ROLE_WEAPONS if any(y[0]==p for y in R.ROLE_WEAPONS[k])];print('carried by',c);E=[y['name'] for y in json.load(open(A.__file__.replace('attachments.py','pools.json'))) if y['rarity']=='X' and y['name'].startswith(p)];print('epic: a rich enemy or a lucky find' if E else '');assert c or E,'NOBODY CARRIES IT'" % (W, g['pattern'], not g['perm'], W + 'enemies.json')
     o = subprocess.run([sys.executable, '-B', '-c', t], capture_output=True, text=True); print(o.stdout + o.stderr)
     if o.returncode: sys.exit('IT DID NOT GO IN RIGHT: git diff, and fix it before anything else')
 def bench(g):

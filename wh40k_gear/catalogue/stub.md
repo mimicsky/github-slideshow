@@ -1125,7 +1125,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Submachine gun, 'Ironside Shrike' pattern
 
-**Submachine gun, 'Ironside Shrike' pattern** (uncommon, 4 TV; after the R-99 in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Twenty rounds in the time it takes to say it: strings of 10.** 20 rounds: two strings and it's dry. -2 past ~30 m. **Built in, for good:** **Floating bolt** (bolt): no recoil on the first 5 shots of a string; Dirty after ~20 shots.
+**Submachine gun, 'Ironside Shrike' pattern** (uncommon, 4 TV; after the R-99 in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An SMG platform turned into something small and square, plain black, with a stubby barrel, a long straight magazine that slants back toward his hand, and a stock that's only a plate on a sliding rod. Twenty rounds in the time it takes to say it: two strings and it's dry. It's -2 past ~30 m. Shots 10, recoil none for 5, then 3; 20 Stub. **Built in, for good:** **Floating bolt** (bolt): no recoil on the first 5 shots of a string; Dirty after ~20 shots. **Collapsible stock** (stock): folded, Handling +1; extended, +1 on aimed shots; switching is free. (look and parts off the player's picture, day 60)
 
 ### Autogun, 'Solid Beacon' pattern
 
@@ -1137,11 +1137,11 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Stub pistol, 'Ironside Starter' pattern
 
-**Stub pistol, 'Ironside Starter' pattern** (common, 0.5 TV; after the P2020 in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **The cheapest honest gun there is, and light: with one in each hand, the off hand costs nothing.** Strings of 2; 10 rounds.
+**Stub pistol, 'Ironside Starter' pattern** (common, 0.5 TV; after the P2020 in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A stub pistol platform turned into one solid black block: ribs all down the slide, three slots cut near the front, a flat, straight trigger, and a tall rubber grip with a thick foot on the magazine. It's the cheapest honest gun there is, and it's light: with one in each hand, the off hand costs nothing. Shots 2, recoil 2; 14 Stub. (look off the player's picture, day 60)
 
 ### Combat shotgun, 'Breach Hound' pattern
 
-**Combat shotgun, 'Breach Hound' pattern** (rare, 8 TV; after the Mastiff in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A wide, flat spread of heavy balls.** Strings of 2; 5 shells, two loaded at a time. **Built in, for good:** **Duckbill spreader** (muzzle): inside ~10 m a hit also clips one man within ~1 m of the target for half a step (0.5), where his armour doesn't shrug it; -1 more past ~15 m. **Shotgun shell sleeve** (side of the stock): holds 7 shells; every top-up from it loads 2 more (4 a half beat becomes 6).
+**Combat shotgun, 'Breach Hound' pattern** (rare, 8 TV; after the Mastiff in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A combat shotgun platform turned into something long and solid, plain black: a thick barrel with a second tube under it, a rail down the whole of the top, a heavy handguard, and a stock with a hole cut through it for his hand. A wide, flat spread of heavy balls. He loads the shells two at a time. Shots 2, recoil 3; 5 Shells. **Built in, for good:** **Duckbill spreader** (muzzle): inside ~10 m a hit also clips one man within ~1 m of the target for half a step (0.5), where his armor doesn't shrug it; -1 more past ~15 m. **Shotgun shell sleeve** (side of the stock): holds 7 shells; every top-up from it loads 2 more (4 a half beat becomes 6). **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Anti-materiel rifle, 'Siege Judgement' pattern
 
@@ -1157,19 +1157,19 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Twin-barrel SMG, 'Ironside Seesaw' pattern
 
-**Twin-barrel SMG, 'Ironside Seesaw' pattern** (uncommon, 3 TV; after the Alternator in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Two barrels taking turns.** Strings of 8, recoil 3; 26 rounds. **Built in, for good:** **Twin barrels** (barrel): when it jams only one of them does, and he keeps firing half strings on the other.
+**Twin-barrel SMG, 'Ironside Seesaw' pattern** (uncommon, 3 TV; after the Alternator in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An SMG platform turned into something more like a fat pistol, plain black: two barrels in one square housing, a long magazine pushed up through the grip, and a thick wedge of a back end with a hole through it where a stock would go. The barrels take turns. Shots 8, recoil 3; 19 Stub. **Built in, for good:** **Twin barrels** (barrel): when it jams only one of them does, and he keeps firing half strings on the other. **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Submachine gun, 'Ironside Magpie' pattern
 
-**Submachine gun, 'Ironside Magpie' pattern** (uncommon, 4 TV; after the C.A.R. SMG in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It eats anything.** Strings of 8; 27 rounds. **Built in, for good:** **Two-size magazine well** (magazine): takes stub or heavy stub magazines, whichever he puts in; the round decides what it does.
+**Submachine gun, 'Ironside Magpie' pattern** (uncommon, 4 TV; after the C.A.R. SMG in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An SMG platform turned into a long, boxy gun, plain black: a deep, square magazine well in front of the trigger with a short magazine in it, slots down the top half, and a solid stock with a big hole through it. It eats anything. Shots 8, recoil 3; 20 Stub or Heavy stub. **Built in, for good:** **Two-size magazine well** (magazine): takes stub or heavy stub magazines, whichever he puts in; the round decides what it does. (look and parts off the player's picture, day 60)
 
 ### Shotgun pistol, 'Breach Triplet' pattern
 
-**Shotgun pistol, 'Breach Triplet' pattern** (uncommon, 2.5 TV; after the Mozambique in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A shotgun that rides in a holster (a sidearm): three barrels, a small spread.** Strings of 3, recoil 3; -2 past ~10 m; 6 shells.
+**Shotgun pistol, 'Breach Triplet' pattern** (uncommon, 2.5 TV; after the Mozambique in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A shotgun platform cut down into a pistol, plain black: three short barrels in one fat housing with vents down the side, a little sight at each end, and a rubber grip set at a slant. It rides in a holster (a sidearm). The spread's small, and it's -2 past ~10 m. Shots 3, recoil 3; 6 Shells. (look off the player's picture, day 60)
 
 ### Machine pistol, 'Ironside Rattlesnake' pattern
 
-**Machine pistol, 'Ironside Rattlesnake' pattern** (uncommon, 2.5 TV; after the RE-45 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A pistol that won't stop: strings of 7, one-handed, +1 on quick-draws.** In a holster (a sidearm). 20 rounds.
+**Machine pistol, 'Ironside Rattlesnake' pattern** (uncommon, 2.5 TV; after the RE-45 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A machine pistol platform turned into a long, heavy pistol in plain gray: a big square block round the muzzle, pieces cut out of the sides to save weight, and a magazine that sticks a hand's width out of the bottom of the grip. It won't stop: strings of 7, one-handed, and +1 on quick-draws. It rides in a holster (a sidearm). Shots 7, recoil 3; 16 Stub. (look off the player's picture, day 60)
 
 ### Marksman rifle, 'Rampart Yeoman' pattern
 
@@ -1177,11 +1177,11 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Burst PDW, 'Ironside Lynx' SMG pattern
 
-**Burst PDW, 'Ironside Lynx' SMG pattern** (uncommon, 4 TV; after the Prowler Burst PDW in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Five rounds a pull, close enough to cover with a hand.** Strings of 2 pulls; 25 rounds; -2 past ~25 m. **Built in, for good:** **Burst cam** (switch): every pull is a burst on one roll; a solid hit rolls its damage twice; 2 pulls a beat at most.
+**Burst PDW, 'Ironside Lynx' SMG pattern** (uncommon, 4 TV; after the Prowler Burst PDW in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An SMG platform turned into a short, fat bullpup, plain black. The whole bottom of it's one smooth piece with a big hole through it for each hand, there's a carry handle over the top, and the magazine's right at the back. Five rounds a pull, close enough to cover with a hand. It's -2 past ~25 m. Shots 2 bursts of 5, recoil none; 20 Stub. **Built in, for good:** **Burst cam** (switch): every pull is a burst on one roll; a solid hit rolls its damage twice; 2 pulls a beat at most. **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Auto-shotgun, 'Breach Metronome' pattern
 
-**Auto-shotgun, 'Breach Metronome' pattern** (uncommon, 5 TV; after the EVA-8 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Slow, steady and it never bucks: recoil 1.** Strings of 3; an 8-shell drum.
+**Auto-shotgun, 'Breach Metronome' pattern** (uncommon, 5 TV; after the EVA-8 Auto in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An auto-shotgun platform in plain black: two tubes out of the front, one over the other, a heavy square body, a wide ribbed box of a magazine, and a stock that slides in and out. Slow and steady, and it never bucks. Shots 3, recoil 1; 8 Shells. **Built in, for good:** **Collapsible stock** (stock): folded, Handling +1; extended, +1 on aimed shots; switching is free. (look and parts off the player's picture, day 60)
 
 **Halo**
 

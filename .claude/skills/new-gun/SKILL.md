@@ -83,3 +83,5 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **A beam done as one roll a beat** lost to a plain lasgun: one big hit wastes most of itself. A gun that fires 1,000 rounds a minute is a fast string (Shots 8, no kick) that *looks* like a beam. Test a new gun against the plain one of its kind before he sees it.
 - **Parts nobody could see:** guns written without a picture had a scope, a holo sight and a bipod the real ones haven't got, and three folding stocks and grips were missing. Built in means it's in the picture and it doesn't come off.
 - **Copied the skin, not the gun:** 51 looks had somebody's paint, tape, cloth or stickers in them. The picture shows one person's gun; the list is every gun of that kind.
+- **A picture only shows one side.** The DM took a shell sleeve and a duckbill off a gun because he couldn't see them; they were on the other side. Take something off only if the picture shows it isn't there; otherwise ask.
+- **Magazine sizes with the best upgrade on** (a gold mag): use the plain one.

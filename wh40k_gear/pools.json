@@ -6447,7 +6447,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Shrike' pattern (strings of 10, first 5 no recoil; 20 rounds)",
+  "name": "Submachine gun, 'Ironside Shrike' pattern (strings of 10, first 5 no recoil; a collapsible stock; 20 rounds)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6468,14 +6468,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Stub pistol, 'Ironside Starter' pattern (two at once: no off-hand penalty; 10 rounds)",
+  "name": "Stub pistol, 'Ironside Starter' pattern (two at once: no off-hand penalty; 14 rounds)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Combat shotgun, 'Breach Hound' pattern (a duckbill: a hit clips the man beside him)",
+  "name": "Combat shotgun, 'Breach Hound' pattern (a duckbill: a hit clips the man beside him; a shell sleeve)",
   "tv": 8,
   "cat": "stub",
   "rarity": "R",
@@ -6503,14 +6503,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Twin-barrel SMG, 'Ironside Seesaw' pattern (a jam only stops one barrel; strings of 8)",
+  "name": "Twin-barrel SMG, 'Ironside Seesaw' pattern (a jam only stops one barrel; strings of 8; 19 rounds)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Magpie' pattern (takes stub or heavy stub magazines; strings of 8)",
+  "name": "Submachine gun, 'Ironside Magpie' pattern (takes stub or heavy stub magazines; strings of 8; 20 rounds)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6531,7 +6531,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Machine pistol, 'Ironside Rattlesnake' pattern (fits a holster; strings of 7)",
+  "name": "Machine pistol, 'Ironside Rattlesnake' pattern (fits a holster; strings of 7; 16 rounds)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -6552,14 +6552,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Burst PDW, 'Ironside Lynx' SMG pattern (5-round bursts on one roll; strings of 2 pulls)",
+  "name": "Burst PDW, 'Ironside Lynx' SMG pattern (a bullpup; 5-round bursts on one roll; strings of 2 pulls; 20 rounds)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 1; strings of 3; 8-shell drum)",
+  "name": "Auto-shotgun, 'Breach Metronome' pattern (recoil 1; strings of 3; an 8-shell box magazine; a collapsible stock)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",

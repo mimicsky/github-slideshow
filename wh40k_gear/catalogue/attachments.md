@@ -925,14 +925,14 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Rampart Rapier:** **Bullpup body** (stock) · **Hair trigger** (trigger)
 - **Magnum Rosary:** **Dancer's grip** (grip)
 - **Solid Gilder:** **Handstop foregrip** (under-barrel) · **Snare spool** (muzzle)
-- **Ironside Shrike:** **Floating bolt** (bolt)
-- **Breach Hound:** **Duckbill spreader** (muzzle) · **Shotgun shell sleeve** (side of the stock)
+- **Ironside Shrike:** **Floating bolt** (bolt) · **Collapsible stock** (stock)
+- **Breach Hound:** **Duckbill spreader** (muzzle) · **Shotgun shell sleeve** (side of the stock) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Siege Judgement:** **Charge coil** (coil)
 - **Solid Kettle:** **Tracking gyro** (side rail)
 - **Rampart Hemstitch:** **Burst limiter** (trigger group) · **Ergo foregrip** (under-barrel)
 - **Kasr Current:** **Mechanicus focusing lens** (barrel)
 - **Kasr Crescendo:** **Wind-up drive** (action)
-- **Ironside Lynx:** **Burst cam** (switch)
+- **Ironside Lynx:** **Burst cam** (switch) · **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Hell Warbrand:** **Wind-up drive** (action)
 - **Ironside Flank:** **Folding foregrip** (under-barrel) · **Brass catcher** (side rail)
 - **Rampart Picket:** **Bullpup body** (stock) · **Leather cheek-weld** (cheek rest) · **Combat scope (3.5x)** (optic)
@@ -981,7 +981,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Kasr Exemplar:** **Round counter** (breech): he always knows his shots: never caught empty · **3x scope** (optic): +2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m · **Better crystal** (crystal): gets through reinforced flak
 - **Solid Thunder:** **Bullpup body** (stock) · **Scrap launcher** (under-barrel): one pipe-bomb to ~40 m; refilling it is the beat's main thing
 - **Ironside Magpie:** **Two-size magazine well** (magazine)
-- **Ironside Seesaw:** **Twin barrels** (barrel): when it jams only one of them does, and he keeps firing half strings on the other
+- **Ironside Seesaw:** **Twin barrels** (barrel) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Ironside Samovar:** **Sealed cylinder** (action): a silencer works on it, and on no other revolver
 - **Magnum Colonel:** **Top-break ejector** (action): it breaks open and throws its empties over his shoulder: with a speedloader, all six go in with the short move
 - **Solid Chameleon:** **Swap-out receiver** (action): out of a fight, ten minutes and the parts in its case make it a carbine (Handling +2, strings of 6), a rifle (+1 aimed, strings of 5) or a belt gun (100-round belt, strings of 9, Handling -2, Pinned Fire)
@@ -1035,6 +1035,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Fishhawk:** **Twin receiver** (action)
 - **Solid Hipshot:** **Laser sight** (laser) · **Variable scope (1-6x)** (optic)
 - **Solid Stray:** **Second mouth** (magazine)
+- **Breach Metronome:** **Collapsible stock** (stock)
 - **Rampart Apprentice:** **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Kasr Mandate:** **Mite hive** (optic) · **Extended las pack** (magazine) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Siege Ursa:** **Bullpup body** (stock)
