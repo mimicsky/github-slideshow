@@ -162,10 +162,25 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 | **Folding pulse carbine** | 6 | 2d6 + 5 | 3 | folds: one-handed at -1; past ~60 m: -4 | Strike and Gue'vesa | E-11 |
 | **Hunter's pulse carbine** | 7 | 2d6 + 5 | 3 | +1 on the first shot; past ~60 m: -4 | Pathfinders | EE-3 |
 | **Long pulse rifle** | 7 | 2d6 + 5 | 2 | two bands nearer if he's braced or hasn't moved | Strike | DC-15A |
-| **Assault pulse carbine** | 7 | 2d6 + 5 | 3 | past ~60 m: -2 | Strike | DC-15S |
+| **Assault pulse carbine** | 7 | 2d6 + 5 | 3 | folds: one-handed at -1; past ~60 m: -2 | Strike | DC-15S |
 | **Marksman's pulse rifle** | 8 | 2d6 + 5 | 2 | one band nearer; +1 aimed | Strike | A280 |
 | **Heavy pulse repeater** | 7 | 2d6 + 5 | 5 | braced or -2; -2 on the shots of whoever it's firing at | one in a Strike Team | DLT-19 |
-| **Honour rifle** | 7 | 2d6 + 5 | 3 | white and gold; one band nearer | an Ethereal's guard | Mk II Paladin (the Senate Guard's ceremonial rifle) |
+| **Honour rifle** | 7 | 2d6 + 5 | 3 | one band nearer | an Ethereal's guard | Mk II Paladin (the Senate Guard's ceremonial rifle) |
+
+**How they look** (off the player's pictures, day 60; the factory gun, no paint):
+
+- **Scout's pulse pistol:** A little flat pistol, plain black: two ribbed tubes side by side on top, a thin needle of a muzzle, and a guard that runs from the front right down to the bottom of the grip.
+- **Boarding pulse pistol:** A long pistol, plain black: a round body with a row of rivets down it, a fluted barrel that comes to a cone at the end, and a short checkered grip set well back.
+- **Duellist's pulse pistol:** A pistol with a wide, flared muzzle full of little holes, plain black: a stack of cooling fins ahead of the trigger, and a round wooden grip shaped like a teardrop.
+- **Heavy pulse pistol:** A pistol as long as his forearm, plain gray: a fat barrel cover punched full of round holes with rails running down it, a short nozzle out of the front, a hinged strut folded under the muzzle, and a thick, ribbed grip.
+- **Rapid pulse carbine:** A short, thick carbine, plain black: a grip for each hand, a ringed muzzle like a stack of washers, and a fat, ridged drum along the top of the back end.
+- **Folding pulse carbine:** A carbine that's one long, straight tube, plain black: slots and holes down the front half, a square pack sticking out of the side, a slanted grip, and a thin stock folded flat underneath.
+- **Hunter's pulse carbine:** A short, fat rifle, plain black: a wide fluted barrel that comes to a blunt cone, a ribbed middle, a loop for his hand behind the trigger, and a wooden stock.
+- **Long pulse rifle:** A rifle nearly as long as he is, plain black: a long, smooth body, a thick fluted cover over the end of the barrel with a blade along the top, a slanted grip, and a stock that flares out like a fish's tail.
+- **Assault pulse carbine:** A stubby carbine, plain black: a square body, a fluted barrel with a thick ring at the end, a big slanted grip, and a stock folded forward, flat under the barrel.
+- **Marksman's pulse rifle:** A long, thin rifle, plain black: a bare barrel with a tall front sight, a ribbed handguard, a deep square pack ahead of the trigger, and a stock that's only a plate on a rod.
+- **Heavy pulse repeater:** A long, heavy gun, plain black: a barrel in a sleeve full of round holes, a bipod folded back under it, a flat square cover on the body, a slanted grip, and a straight stock.
+- **Honour rifle:** A long, slim rifle, plain gray, as smooth as a carving: a thin barrel with a wedge under it for his front hand, a curved grip, and a stock like a hook.
 
 How often: Strike, Breacher, Pathfinder and Gue'vesa teams carry a newer one on the uncommon roll. **On a d6 of 5-6 one of a Strike Team has the heavy repeater.** A Shas'ui's pistol is rolled too. **An Ethereal's team has two honour guards with honour rifles.**
 
