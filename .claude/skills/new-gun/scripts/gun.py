@@ -13,7 +13,7 @@ rd = lambda f: open(f, encoding='utf-8').read()
 def wr(f, t): open(f, 'w', encoding='utf-8').write(t)
 RAR = {'Common': 'C', 'Uncommon': 'U', 'Rare': 'R', 'Epic': 'X'}; WHO = {'cultist': 'cultists', 'raider': 'raiders', 'pirate': 'pirates', 'traitor': 'traitors', 'traitor_elite': 'elites'}
 FAM = {'Ironside': ('2d6 + 2', '1', 'stub'), 'Magnum': ('2d6 + 5', '2', 'heavy stub'), 'Solid': ('2d6 + 3', '4', 'auto'), 'Rampart': ('2d6 + 5', '5', 'heavy auto'), 'Kasr': ('2d6 + 3', '3', 'las'), 'Hell': ('2d6 + 5', '6', 'hot-shot')}
-FITS = {'smg': 'SMGs', 'sr': 'autoguns and stub rifles', 'sp': 'stub pistols', 'sg': 'shotguns', 'lr': 'las rifles', 'lp': 'las pistols', 'hs': 'heavy belt stubbers', 'gl': 'grenade launchers', 'bp': 'bolt pistols', 'br': 'boltguns', 'nr': 'needle rifles'}
+FITS = {'smg': 'SMGs', 'sr': 'autoguns and stub rifles', 'sp': 'stub pistols', 'sg': 'shotguns', 'lr': 'las rifles', 'lp': 'las pistols', 'hs': 'heavy belt stubbers', 'gl': 'grenade launchers', 'bp': 'bolt pistols', 'br': 'boltguns', 'nr': 'needle rifles', 'np': 'needle pistols', 'pp': 'plasma pistols', 'pg': 'plasma guns', 'mg': 'meltaguns', 'fl': 'flamers', 'hf': 'hand flamers'}
 ROUND = {'Ironside': 'Stub', 'Solid': 'Auto', 'Magnum': 'Heavy stub', 'Rampart': 'Heavy auto', 'Siege': 'Heavy belt', 'Breach': 'Shells', 'Kasr': 'Las', 'Hell': 'Hot-shot', 'Throne': 'Bolt', 'Sol': 'Plasma', 'Bastion': ('Grenade', 'Missile'), 'Cinder': '', 'Hunter': '', 'Asp': '', "Bone'ead": ''}
 def load(p):
     g = json.load(open(p, encoding='utf-8')); g['new'] = []; g['perm'] = []
@@ -143,9 +143,48 @@ def page(g, p):
         if k is not None: D['i'][k] = x
         else: D['i'].insert(max(k for k, y in enumerate(D['i']) if y['c'] == x['c']) + 1, x)
     t = t[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + t[i + n:]; wr(p, t.replace(f'{old:,} guns', f"{len(D['i']):,} guns")); print(f"{g['name']}: page has {len(D['i']):,} things in it (was {old:,})")
+# ---- an attachment with no gun of its own: a spec with "part": true (key, name, rarity, tv, slot, fits, custom, god, rule, look, why)
+def pload(p):
+    q = json.load(open(p, encoding='utf-8')); q['full'] = (f"HERETICAL ({q['god']}). " if q.get('god') else '') + q['rule'] + ("; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps)" if q.get('god') else ''); return q
+def pfits(q): f = ', '.join(FITS.get(x, x) for x in q['fits']); return f[0].upper() + f[1:]
+def pcard(q):
+    c = dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', {'under': 'Under the barrel'}.get(q['slot'], A.SLOTNAME.get(q['slot'], q['slot']).capitalize())], ['Fits', pfits(q)]], d=words(re.sub(r'^HERETICAL \(\w+\)\. ', '', q['full'])), m=[x[0].upper() + x[1:].rstrip('.') + '.' for x in (q['look'], q['why'])])
+    if q.get('custom'): c['k'] = 'Heretical custom build: only on cultists and traitors' if q.get('god') else 'Custom, never sold: found or built'
+    return c
+def pcheck(q):
+    bad = [f"we already have a part called {q['name']}"] if any(x[1].lower() == q['name'].lower() and x[0] != q['key'] for x in A.A) else []; print(f"NEW PART {q['name']} ({q['slot']}). Is it really none of these?")
+    for x in A.A:
+        if x[3] == q['slot'] and x[0] != q['key'] and set(q['fits']) & (x[4] or set()): print('   ', x[1], '|', x[8][:130])
+    if re.search(r'counted|already|included', q['rule'], re.I): bad.append("'already' or 'counted in' reads wrong on another gun")
+    if re.search(r'\b(kill|Down)\b', q['rule']) and re.search(r'\breload|loads?\b', q['rule']): bad.append("a kill can't load a gun")
+    if not (q.get('look') and q.get('why')): bad.append('say what it looks like, and why it works')
+    print('PROBLEMS:' if bad else 'Nothing wrong that a script can see.'); [print(' -', b) for b in bad]; return bad
+def padd(q):
+    py = rd(W + 'attachments.py'); md = rd(CAT + 'attachments.md').split('\n'); pools = rd(W + 'pools.json'); at = lambda p: next(i for i, x in enumerate(md) if x.startswith(p)); c = 1 if q.get('custom') else 0; assert f'("{q["key"]}",' not in py, 'it is in already'
+    link = 'the-odd-guns-parts-day-56' if c else 'regular-parts-priced-and-ruled-day-56'; fits = '{' + ', '.join(f'"{x}"' for x in q['fits']) + '}'
+    py = put(py, ' ("c_twinrcv", "Twin receiver",', f' ("{q["key"]}", "{q["name"]}", "{RAR[q["rarity"]]}", "{q["slot"]}", {fits}, {("r" + chr(34) + q["only"] + chr(34)) if q.get("only") else None}, None, {c}, "{q["full"]}", C + "{link}"),\n')
+    if q.get('god'): py = py.replace('GODS = {', f'GODS = {{"{q["key"]}": "{q["god"].lower()}", ', 1)
+    md.insert(at('| **Trickle charger** *(Custom)*') if c else at('| **Heavy foregrip** | uncommon | under |') + 1, f"| **{q['name']}**{' *(Custom)*' if c else ''} | {q['rarity'].lower()} | {q['slot']} | {pfits(q)} | {q['full']} | [attachments.md](attachments.md#{link}) |")
+    md.insert(at('- **Quick pins** (takedown pins;' if c else '- **Heat-sink shroud** (vent;') + 1, f"- **{q['name']}** ({A.SLOTNAME.get(q['slot'], q['slot'])}; **{q['rarity'].lower()}**" + (") *(Custom, not traditional: no trader carries this.)*" if c else f", {q['tv']} TV; day {q.get('day', '?')})") + f": {q['by']}{q['look'].rstrip('.')}. {q['why'][0].upper() + q['why'][1:].rstrip('.')}. **{q['full'][0].upper() + q['full'][1:]}.**")
+    if not c: k = '  "name": "Heavy foregrip (+2 aimed; misses -2; Handling -1)",'; i = pools.rindex(' {\n', 0, pools.index(k)); pools = pools[:i] + ' ' + json.dumps({'name': f"{q['name']} ({q['rule']})", 'tv': q['tv'], 'cat': 'mod', 'rarity': RAR[q['rarity']], 'sellers': q.get('sellers', 'MBF')}, indent=1, ensure_ascii=False).replace('\n', '\n ') + ',\n' + pools[i:]; json.loads(pools); wr(W + 'pools.json', pools); w = json.load(open(TM + 'weapons.json', encoding='utf-8')); w['prices'][q['name']] = round(q['tv'] * 100); json.dump(w, open(TM + 'weapons.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    wr(W + 'attachments.py', py); wr(CAT + 'attachments.md', '\n'.join(md)); import subprocess
+    t = "import sys;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;x=A.ROW[%r];print('in the roller:',x[1],'|',x[2],x[3],sorted(x[4]),'| god',A.GODS.get(x[0]),'| heretical',x[0] in A.HERETICAL)" % (W, q['key']); o = subprocess.run([sys.executable, '-B', '-c', t], capture_output=True, text=True); print(o.stdout + o.stderr)
+def ppage(q, p):
+    t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); x = pcard(q); k = next((k for k, y in enumerate(D['i']) if y['n'] == x['n'] and y['c'] == 16), None)
+    if k is None: D['i'].insert(max(k for k, y in enumerate(D['i']) if y['c'] == 16) + 1, x)
+    else: D['i'][k] = x
+    t = t[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + t[i + n:]; wr(p, t.replace(f'{old:,} guns', f"{len(D['i']):,} guns")); print(f"{q['name']}: page has {len(D['i']):,} things in it (was {old:,})")
 if __name__ == '__main__':
     if len(sys.argv) < 3: sys.exit(__doc__)
-    c, g = sys.argv[1], load(sys.argv[2])
+    c = sys.argv[1]
+    if json.load(open(sys.argv[2], encoding='utf-8')).get('part'):
+        q = pload(sys.argv[2])
+        if c == 'check': sys.exit(1 if pcheck(q) else 0)
+        elif c == 'card': print(json.dumps(pcard(q), ensure_ascii=False))
+        elif c == 'add': assert not pcheck(q), 'fix the problems first'; padd(q)
+        elif c == 'page': ppage(q, sys.argv[3])
+        sys.exit()
+    g = load(sys.argv[2])
     if c == 'check': sys.exit(1 if check(g) else 0)
     elif c == 'card': print(json.dumps(card(g), ensure_ascii=False))
     elif c == 'add': assert not check(g), 'fix the problems first'; add(g)

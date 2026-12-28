@@ -1,0 +1,30 @@
+{
+ "part": true,
+ "key": "c_poxbells",
+ "name": "Pox bells",
+ "rarity": "Rare",
+ "tv": 0,
+ "day": 60,
+ "slot": "sleeve",
+ "custom": true,
+ "god": "Nurgle",
+ "by": "the player's design, day 60: ",
+ "fits": [
+  "sp",
+  "smg",
+  "sr",
+  "sg",
+  "lp",
+  "lr",
+  "bp",
+  "br",
+  "np",
+  "nr",
+  "pp",
+  "pg",
+  "mg"
+ ],
+ "look": "dirty rope wound round and round the grip, with three or four little cracked brass bells hanging off the end of it, the kind you'd find round a poxwalker's neck",
+ "why": "the dead follow a bell; that's how the herders drive them, and this puts one in his gun hand",
+ "rule": "he shakes it (his short move), and every poxwalker that can hear the bells does what he wants till he rings again (~50 m, or ~25 m in a loud fight); if he goes Down, or they can't hear him any more, they turn on whatever's alive and nearest, him too; if a herder's ringing against him, they follow the nearer bell; it jingles when he moves: -2 to sneak"
+}
