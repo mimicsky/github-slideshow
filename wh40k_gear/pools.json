@@ -6195,21 +6195,21 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Lunchbox' folding pattern (Magpul FDC-9: folds into a box, +4 to hide; strings of 12)",
+  "name": "Submachine gun, 'Ironside Lunchbox' folding pattern (Magpul FDC-9: folds into a box, +4 to hide; strings of 12; 28 rounds)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Fishhawk' twin-barrel pattern (a twin receiver: both barrels at once; two magazines; Handling -1)",
-  "tv": 11,
+  "name": "Autogun, 'Solid Fishhawk' pattern (strings of 7; 30 rounds)",
+  "tv": 4.5,
   "cat": "stub",
-  "rarity": "R",
+  "rarity": "U",
   "sellers": "BF"
  },
  {
-  "name": "Autogun, 'Solid Hipshot' light pattern (a laser and a 1-6x scope; run and gun at -1; Handling +2)",
+  "name": "Autogun, 'Solid Hipshot' light pattern (a bullpup with a 1-6x scope; run and gun at -1; Handling +2)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6272,14 +6272,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Stutter' burst pattern (3-round bursts on one roll; strings of 2 pulls)",
+  "name": "Submachine gun, 'Ironside Stutter' burst pattern (3-round bursts on one roll; strings of 2 pulls; a collapsible stock)",
   "tv": 3.5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Heavy SMG, 'Magnum Ruckus' pattern (an MSMC: strings of 8, recoil 4, a compensator)",
+  "name": "Heavy SMG, 'Magnum Ruckus' pattern (an MSMC: strings of 8, recoil 4; a collapsible stock and a knuckle-bow grip)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",

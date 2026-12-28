@@ -296,7 +296,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Smart stub pistol, 'Ironside Argus' pattern](stub.md#smart-stub-pistol-ironside-argus-pattern) (Genjiroh, Cyberpunk 2077)
 - [Auto-shotgun, 'Breach Foreman' rifle-frame pattern](stub.md#auto-shotgun-breach-foreman-rifle-frame-pattern) (Riveter, Call of Duty)
 - [Submachine gun, 'Ironside Lunchbox' folding pattern](stub.md#submachine-gun-ironside-lunchbox-folding-pattern) (CSG-35, Call of Duty)
-- [Autogun, 'Solid Fishhawk' twin-barrel pattern](stub.md#autogun-solid-fishhawk-twin-barrel-pattern) (Cronen Osprey, Call of Duty)
+- [Autogun, 'Solid Fishhawk' pattern](stub.md#autogun-solid-fishhawk-pattern) (Cronen Osprey, Call of Duty)
 - [Autogun, 'Solid Hipshot' light pattern](stub.md#autogun-solid-hipshot-light-pattern) (KBAR-32, Call of Duty)
 - [Las-SMG, 'Kasr Crowbar' pattern](las.md#las-smg-kasr-crowbar-pattern) (Erad, Call of Duty)
 - [Las-LMG, 'Kasr Wellspring' pattern](las.md#las-lmg-kasr-wellspring-pattern) (R.A.W., Call of Duty)

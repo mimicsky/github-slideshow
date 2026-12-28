@@ -833,7 +833,7 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Tithe needle** (grip; **rare**) *(Custom, not traditional: no trader carries this.)*: a brass needle in the grip, with a tube for his blood on one side and a tube of combat drug on the other. **A needle goes into his palm: it takes some of his blood (5 HP) and gives him a combat drug back, so his hands go dead steady and every shot in that string is +2; it works on him, not on the bullet; not when he's Badly hurt or worse.** Comes on the **Magnum Tithe**.
 - **Stacking coil** (coil; **rare**) *(Custom, not traditional: no trader carries this.)*: coils down the slide that hold the rounds in the barrel until there's a queue. **Charge it for the short move, and the next pull lets go three rounds at once: one roll, and a hit rolls its damage twice; once a beat.** Comes on the **Magnum Velvet**.
 - **Spirit analyzer** (optic; **rare**) *(Custom, not traditional: no trader carries this.)*: four small lenses with a nosy little machine spirit behind them. It likes names, and it likes locks. **MARK, the short move: up to four people he can see; for 3 beats his shots at them take no -1 for switching between them. SCAN: it reads an item or a face and sends it to a slate; once it has a name for a face it never forgets it, whatever they're wearing. LINK: it can talk to nearly any machine (a lock, a cogitator, a vox, a turret), and the spirit hacks it by itself: d20 + 4 against 15, the beat's main thing, one try a day on each; miss by 5 or more and the machine knows it was touched. Blind in a jamming field.** Comes on the **Ironside Argus**.
-- **Twin receiver** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: two barrels, one over the other, and a switch that wakes the second one up. **TWIN (a switch, free): both barrels fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull, 2 more recoil, strings of 3 at the most.** Comes on the **Solid Fishhawk**.
+- **Twin receiver** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: two barrels, one over the other, and a switch that wakes the second one up. **TWIN (a switch, free): both barrels fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull, 2 more recoil, strings of 3 at the most.** Off no gun any more (day 60): it bolts onto an autogun.
 - **Trickle charger** (inside the gun; **rare**) *(Custom, not traditional: no trader carries this.)*: a humming brick under the pack that drinks heat out of the air. **The pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat.** Comes on the **Kasr Wellspring**.
 
 **Regular** (15):
@@ -1030,10 +1030,9 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Magnum Tithe:** **Tithe needle** (grip)
 - **Magnum Velvet:** **Stacking coil** (coil)
 - **Ironside Argus:** **Spirit analyzer** (optic) · **Shock-coil kit** (coil)
-- **Breach Foreman:** **Rifle lower** (action): an autogun's stock, grip, trigger and magazine well: whatever fits an autogun there fits this
-- **Ironside Lunchbox:** **Flick-open frame** (stock): folded, it's a flat box the size of a lunch tin: +4 to keep it hidden; one shake and it's a gun, as part of the draw
-- **Solid Fishhawk:** **Twin receiver** (action)
-- **Solid Hipshot:** **Laser sight** (laser) · **Variable scope (1-6x)** (optic)
+- **Breach Foreman:** **Rifle lower** (action)
+- **Ironside Lunchbox:** **Flick-open frame** (stock)
+- **Solid Hipshot:** **Variable scope (1-6x)** (optic) · **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Solid Stray:** **Second mouth** (magazine)
 - **Rampart Yeoman:** **Bipod** (under-barrel)
 - **Rampart Flatiron:** **Bullpup body** (stock) · **One-piece grip** (grip)
@@ -1052,12 +1051,12 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Kasr Kindler:** **Fire crystal** (barrel)
 - **Hell Tinker:** **Return line** (magazine)
 - **Ironside Bellona Mk I**, **Magnum Bellona Mk II:** **Raked foregrip** (under-barrel)
-- **Kasr Crowbar:** **Underslung shotgun (masterkey)** (under-barrel)
+- **Kasr Crowbar:** **Underslung shotgun (masterkey)** (under-barrel) · **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Kasr Wellspring:** **Trickle charger** (inside the gun)
-- **Ironside Stutter:** **Burst cam** (switch)
-- **Magnum Ruckus:** **Compensator** (muzzle)
+- **Ironside Stutter:** **Burst cam** (switch) · **Collapsible stock** (stock)
+- **Magnum Ruckus:** **Collapsible stock** (stock) · **Knuckle-bow grip** (grip)
 - **Solid Quickstep:** **Burst cam** (switch)
-- **Ironside Encore:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2
+- **Ironside Encore:** **The Super V** (action)
 - **Ironside Hatpin:** **Standard silencer** (muzzle)
 - **Solid Poacher:** **Twin barrels** (barrel): both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull
 - **Solid Ditty:** **Burst limiter** (trigger group)
