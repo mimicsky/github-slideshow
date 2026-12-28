@@ -6636,7 +6636,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Mirage' pattern (sprinting, he blurs: +3 to hit him; strings of 7)",
+  "name": "Submachine gun, 'Ironside Mirage' pattern (sprinting, he blurs: +3 to hit him; a collapsible stock; strings of 7; 28 rounds)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6650,7 +6650,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Pump shotgun, 'Breach Thunderclap' double pattern (two shells a pull: + 5 damage; strings of 2)",
+  "name": "Pump shotgun, 'Breach Thunderclap' double pattern (double-barrel: two shells a pull: + 5 damage; strings of 2; a tac stock)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
