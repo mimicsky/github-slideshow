@@ -17,6 +17,7 @@ It prints four lines (five with a bag):
 Quick test: python3 carry.py "kit text" [WEALTH]
 """
 import random, re
+import attachments
 from attachments import TYPES, MTYPES
 
 # --- carry gear (the codex table): primary, sidearm and mini slots, and what it takes (None: anything that size) ---
@@ -521,6 +522,9 @@ def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
                 notes.append(f"{name}: none (its arrows are in the kit)")
                 continue
             s, pl, tags, shells = a
+            if name in attachments.CRADLED and s in ("las pack", "hot-shot pack"):  # he rolled a cell cradle (the player, day 60)
+                s = "las cell" if s == "las pack" else "hell cell"
+                pl = s + "s"
             r = random.randint(1, 4)
             got = [item("M", s, *tags, plural=pl, shells=shells) for _ in range(r)]
             ammo += got

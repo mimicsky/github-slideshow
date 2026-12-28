@@ -474,7 +474,7 @@ BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-ba
 # AND a laser slot, so a gun that takes only some slots (SLOTLIMIT) has to take both.
 NEEDS_BOTH = {"c_autotarget"}
 # Parts that never share a gun (day 52): the hot-shot supercharger or the Mechanicus pattern hot-shot pack, one or the other.
-EXCLUDES = {"c_supercharge": {"a_mechpack"}}
+EXCLUDES = {"c_supercharge": {"a_mechpack"}, "c_cellcradle": {"a_mechpack", "a_eco", "a_hotshot"}}
 # Parts that open a second slot of a kind (day 52): the rail-clad handguard's side rail takes a second laser-slot part
 # (a laser and a lumen, say; their bonuses stack). {part key: (the slot it doubles, the name of the second one)}
 OPENS = {"railclad": ("laser", "laser2")}
@@ -932,10 +932,14 @@ def icon_note(d, chance, icon, was):
             f"IT A NAME AND A STORY: who carried it before, what's carved on it, why it matters")
 
 
+CRADLED = set()  # the guns this person rolled a cell cradle for: carry.py gives them cells, not packs (the player, day 60)
+
+
 def describe(text, level, team, weights, icon=False, others=True):
     """One line listing what every weapon in this kit rolled, or '' if nothing. icon: the kit's first gun or blade is
     the person's Icon and gets 4 to 7 parts (d4 + 3); others=False rolls only the Icon (Sisters roll no attachments)."""
     parts = []
+    CRADLED.clear()
     ws = guns_in(text, odd=True)
     main = next((j for j, w in enumerate(ws) if armed(w)), None) if icon else None
     for j, (t, label, n, taken, src) in enumerate(ws):
@@ -943,12 +947,14 @@ def describe(text, level, team, weights, icon=False, others=True):
             name = label + (f" #{i + 1}" if n > 1 else "")
             if j == main and i == 0:
                 d, got = fill(t, src, taken, level, weights)
+                CRADLED.update({name} if any(a[0] == "c_cellcradle" for a in got) else ())
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"ICON {name}: " + (f"{len(got)} parts (d4 {d} + 3{'' if len(got) == d + 3 else f' = {d + 3}, all that fit'}): {bits}" if got else "no attachment slots"))
                 continue
             if not others or t is None:  # a no-slot weapon rolls nothing
                 continue
             rolls, got = roll_gun(t, src, taken, level, team, weights)
+            CRADLED.update({name} if any(a[0] == "c_cellcradle" for a in got) else ())
             if got:
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"{name}: {bits} [d100 {', '.join(map(str, rolls))}]")

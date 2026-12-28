@@ -1,0 +1,18 @@
+{
+ "part": true,
+ "key": "c_cellcradle",
+ "name": "Cell cradle",
+ "rarity": "Uncommon",
+ "tv": 1.5,
+ "day": 60,
+ "slot": "mag",
+ "fits": [
+  "lp",
+  "lr"
+ ],
+ "only": "^(?!.*(las-lmg|las-box|light machine|crescendo|wellspring|backpack|tether|krieg)).*",
+ "by": "the player's design, day 60: ",
+ "look": "a round steel socket where the pack used to go, open on both sides like the window for a revolver's cylinder",
+ "why": "a cell's a ball, right out where his hand can get at it: a twist and it drops into his palm, and the new one snaps in",
+ "rule": "it takes a round cell, not a pack: a las cell (36 charges) on a las gun, a hell cell (24) on a hell gun; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing)"
+}
