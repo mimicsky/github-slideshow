@@ -26,7 +26,7 @@ def load(p):
                 x = (q['key'], q['name'], RAR[q['rarity']], q['slot'], set(q['fits']), q.get('only'), None, 1 if q.get('custom') else 0, q['rule'], ''); A.A.append(x); A.ROW[q['key']] = x
     A.PERMANENT[g['name']] = g['perm']; return g
 def words(t):
-    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b(?! less)', r'Punch \1')): t = re.sub(a, b, t)
+    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1')): t = re.sub(a, b, t)
     return t[0].upper() + t[1:].rstrip('.') + '.'
 def built(g):
     o = []
@@ -45,6 +45,18 @@ def check(g):
     if ' platform' not in g['look']: bad.append("the look should start 'A ... platform turned into ...'")
     fam = FAM.get(g['name'].split()[0])
     if fam and g['kind'].lower().find('laspistol') < 0 and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
+    # the card's format (references/where-it-goes.md)
+    if [x[0] for x in g['s']] != ['Damage', 'Punch', 'Shots', 'Kick', 'Rounds']: bad.append(f"the boxes are Damage, Punch, Shots, Kick, Rounds, in that order; this has {[x[0] for x in g['s']]}")
+    if not re.match(r'\d+ [A-Z]', s.get('Rounds', '')): bad.append(f"Rounds says how many and of what ('12 Heavy stub'), not '{s.get('Rounds')}'")
+    if re.search(r'string|AP', s.get('Shots', '') + s.get('Punch', '')): bad.append('Shots and Punch are bare numbers')
+    d = g['look'] + ' ' + g['how']; m = re.search(r'\bAP \d|\b(armour|grey|colour|centre|calibre|metre)\w*|\btactical\b|perfect for', d + ' ' + g['use'])
+    if m: bad.append(f"'{m[0]}' on the card: it's Punch, American spelling, plain words")
+    if len(d.split()) > 130: bad.append(f'the description is {len(d.split())} words: 60 to 100, so something is said twice')
+    if not g.get('use') or g['use'][0].islower(): bad.append('best use: one line, starting with a capital')
+    if not (g.get('who') or g.get('who_text')): bad.append('nobody carries it: who (leagues), roles (jobs)')
+    if not exists(g) and not (g.get('who') or g.get('roles')): bad.append('a new gun needs who or roles, or no enemy ever turns up with it')
+    for n, sl, ru, _ in built(g):
+        if len(ru) > 40 and ru[:40].lower() in d.lower(): bad.append(f'{n}: the description already says what it does')
     w = g['name'].split()[0]; rr = ROUND.get(w)
     if rr is None: bad.append(f"no bullet name on the front: {', '.join(ROUND)}")
     elif rr and not any(x in s.get('Rounds', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Rounds')}")
@@ -84,6 +96,9 @@ def add(g):
     wr(W + 'attachments.py', py); b = f"- **{g['name']}:** " + ' · '.join(f'**{n}** ({sl})' for n, sl, _, _ in built(g)); i = next((i for i, x in enumerate(md) if x.startswith(f"- **{g['name']}:**")), None)
     if i is None: md.insert(at('- **Solid Stray:**') + 1, b)
     else: md[i] = b
+    for n, *_ in built(g):                                                      # a part's own line says which guns it comes on
+        j = next((j for j, x in enumerate(md) if x.startswith(f'- **{n}** (') and 'Comes on ' in x and f"**{g['name']}**" not in x), None)
+        if j is not None: md[j] = re.sub(r'(Comes on [^.]*)\.', lambda m: f"{m[1]}, the **{g['name']}**.", md[j], count=1)
     wr(CAT + 'attachments.md', '\n'.join(md))
     if new:
         n = json.dumps(g['pattern'], ensure_ascii=False); t = rd(W + 'enemies.json'); mk = "   [\n    \"Autogun, 'Solid Hipshot' light pattern\",\n    \"U\"\n   ],\n" if g['list'] == 'weapon' else "   [\n    \"Heavy stub pistol, 'Magnum Squall' pattern\",\n    \"U\"\n   ],\n"; ps = t.split(mk); assert len(ps) == 6; o = ps[0]
@@ -118,6 +133,8 @@ def page(g, p):
     t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); its = [card(g)]
     for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['rule']), m=[q['why'][0].upper() + q['why'][1:].rstrip('.') + '.', f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'Custom, never sold: found or built'} if q.get('custom') else {})))
     for x in its:
+        for z in ('m', 'ab', 'b'):                                                     # an empty list still draws a 'Read the rest' with nothing behind it
+            if not x.get(z): x.pop(z, None)
         k = next((k for k, y in enumerate(D['i']) if y['n'] == x['n'] and y['c'] == x['c']), None)
         if k is not None: D['i'][k] = x
         else: D['i'].insert(max(k for k, y in enumerate(D['i']) if y['c'] == x['c']) + 1, x)

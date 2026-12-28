@@ -9,6 +9,8 @@ Day 60 is why this exists. In one evening the DM drafted in the wrong format, in
 
 Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec is `assets/example.json`.
 
+**`references/where-it-goes.md` says what goes in every box and every file, and how it looks there; `assets/how-it-looks.png` shows one finished gun in each place.** Read it at step 5 and again at step 7, even if you think you know the format: the first draft on day 60 was the rules file's paragraph, and he had to send it back.
+
 ## 1. Have we got it already?
 - `parts.py gun NAME`, once by the game's name and once by ours. It's in: show him the card it has and ask what he wants changed. Don't draft a second one.
 - **He says one's wrong? Look for the rest of that kind before you answer.** Fixing five bullpups left sixteen older ones without the rule, and the DM had just told him they were all the same. Search every gun for it (the armory's data, `parts.py find`, the catalogue), and give him the list.
@@ -37,8 +39,8 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 - One thing that makes the gun itself is enough. Most guns need no new part.
 
 ## 5. Write the spec, check it, draw it
-- Look first ("A ... platform turned into ..."), then how it shoots. Plain words, short. **No lore.**
-- Who carries it: `"who"` is the leagues, `"roles"` is the jobs. Heavy guns, launchers, sniper rifles and flamers go by job (heavy gunner, grenadier, sniper ...), or no enemy ever turns up with one.
+- Fill the card box by box off `references/where-it-goes.md`. Look first ("A ... platform turned into ..."), then how it shoots. Plain words, short. **No lore.**
+- Who carries it: `"who"` is the leagues, `"roles"` is the jobs. Heavy guns, launchers and flamers go by job (heavy gunner, grenadier, flamer ...), or no enemy ever turns up with one. Sniper rifles go by league: there's no sniper job.
 - Keep the spec in `drafts/` and commit it, so it's still there if the session dies while he's thinking. Delete it once the gun's in.
 - `gun.py check spec.json`, and read the list of near parts it prints.
 - `node card.js spec.json out.png`, then look at the picture yourself: anything cut off, wrong or said twice?
@@ -53,7 +55,7 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 2. `gun.py page spec.json index.html` on a fresh copy of the armory book (artifact slug `06388234-729b-4dff-910a-9507bb0e5dde`; read the live one first), check it on a phone screen, and update the artifact.
 3. **The new guns page** (slug `540b2b0d-d735-4db1-b1c3-b9296b9af749`) is where he reads a batch: the same card, with a "What changed" box on top of any gun that was fixed. Take the old batch off once he's read it.
 4. `python3 -B campaigns/ash-on-ostrava/team-manual/build.py`, then update the team manual's `bench.json` and `crew.json` (slug `d3c370dc-80d2-4fde-a3e4-42bc7e890322`; read its comments first), so it's on the workbench.
-5. The part's own line in catalogue `attachments.md` ("Comes on the ...") names the new gun too.
+5. Go down the table in `references/where-it-goes.md` (Every place it goes) and see it in each one, then do the **Last look** at the bottom on a phone screen.
 6. A ruling came out of it? One CALL line in `dm-calls.md`.
 7. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.
 
@@ -68,3 +70,5 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **Described a gun off an unpainted model** (Monte Carlo): find the finished picture.
 - **The page and the files disagreed** (the Skeleton grip had the melee grip's rule): the files win; fix the page.
 - **Half a rule didn't fit** (a tube-fed shotgun has no magazine to change): read the gun's own entry before giving it a rule.
+- **A button that opened onto nothing** (55 cards had an empty "Read the rest"), **and a box squashed into eight lines:** the page was tested for errors, not looked at. Open the live card on a phone and tap everything on it.
+- **"AP" on a card that says Punch:** the parts list says AP, the pages say Punch. The script changes it; read the words it couldn't.
