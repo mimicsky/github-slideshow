@@ -680,7 +680,7 @@ PERMANENT = {
  "Rampart Platter": [("47-round pan", "mag", "it sits on top like a dinner plate; changing it takes the whole beat")],
  "Sol Furnace": [("One-piece stock", "stock", "part of the body: nothing else fits there")],
  "Throne Inquest": [("Stake crossbow", "mount", "one stake on top: firing it is the beat's main thing, loading the next is the short move; a hit on a psyker drops an extra step and stops his powers next beat")],
- "Ironside Trident": [("Bolt barrel", "under", "one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat")],
+ "Solid Trident": [("Bolt barrel", "under", "one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat")],
  "Combi-flamer": [("Flamer", "under", "one flamer gout, then it's empty")],
  "Combi-melta": [("Meltagun", "under", "one meltagun shot, then it's empty")],
  "Combi-plasma": [("Plasma gun", "under", "two plasma shots, then it's empty")],
@@ -898,7 +898,7 @@ def open_slots(text):
 
 # Guns and blades that take no attachments (the SKIP guns, and blades the melee types miss): no slots, but each can be an
 # Icon or take a finish (the player, day 52). guns_in(text, odd=True) lists them, as type None.
-ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|(?<!ironside )trident|"
+ODD = re.compile(r"rivet gun|harpoon|bolt-pipe|web pistol|flare (?:gun|pistol)|shuriken|throwing star|knives|spear|(?<!solid )trident|"
                  r"entrenching tool|\bjian\b|zappa")
 
 

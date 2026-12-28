@@ -117,3 +117,5 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **The spares didn't match the gun** (a converted lasgun carried las packs): anything that changes what a gun eats goes through `pack_for()`.
 - **A gun's name read as two guns** ("Hellpistol, built like a revolver, 'Hell Daybreak'"), so the workbench had the wrong slots: build a gun's name with `named()`.
 - **Cut a gun's entry out by accident** while rewriting the text above it: check the headings before and after.
+- **Clones** (nine las guns with the same five boxes and only a different name, and descriptions that promised a difference the numbers didn't have): a gun needs one thing it does that the plain one of its kind doesn't, and the box has to say it. Read the words against the boxes: 'through carapace on a solid hit' is Punch 5, whatever the box says.
+- **Three layouts in one book:** hidden rules on some cards, rules in the description on others, highlighted blocks on the newest. One format, checked by the audit.

@@ -1034,7 +1034,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Rampart Platter:** **47-round pan** (magazine): it sits on top like a dinner plate; changing it takes the whole beat
 - **Sol Furnace:** **One-piece stock** (stock): part of the body: nothing else fits there
 - **Throne Inquest:** **Stake crossbow** (second sight): one stake on top: firing it is the beat's main thing, loading the next is the short move; a hit on a psyker drops an extra step and stops his powers next beat
-- **Ironside Trident:** **Bolt barrel** (under-barrel): one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat
+- **Solid Trident:** **Bolt barrel** (under-barrel): one bolt round, loaded by hand: it hits like a boltgun, at -1, and ends his shots for that beat
 - **Combi-flamer:** **Flamer** (under-barrel): one flamer gout, then it's empty
 - **Combi-melta:** **Meltagun** (under-barrel): one meltagun shot, then it's empty
 - **Combi-plasma:** **Plasma gun** (under-barrel): two plasma shots, then it's empty

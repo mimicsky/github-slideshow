@@ -26,7 +26,8 @@ Top to bottom, in this order. Nothing gets added, dropped or moved: he reads a l
 | **Rounds** | How many, then the ammo's name | 12 Heavy stub · 45 Las · 5 Grenades, in a magazine · 120 Hot-shot, backpack | 12 · 12 rounds |
 | **Rarity and price** | Common, Uncommon or Rare, then Thrones | Uncommon, 500 Thrones | 5 TV |
 | **Slots** | How many are open, then their names. The script works these out: never type them | 7 open: Optic, laser, muzzle ... | |
-| **Description** | See below | | |
+| **Description** | What it looks like and what it is. No numbers | | |
+| **How it shoots** | See below: its own highlighted block | | |
 | **Attachments** | See below | | |
 | **Best use** | One line on when you'd want it. No period (the page adds it) | Rooms, stairs and doorways | Good at close range because of its high fire rate. |
 | **Who carries it** | Leagues or a job, plain words | Pirates, traitors, elites · Heavy gunners | traitor_elite |
@@ -45,8 +46,10 @@ Top to bottom, in this order. Nothing gets added, dropped or moved: he reads a l
 | Las and hellguns | 100, **150**, 150 | 150, **400**, 600 | 400, **950**, 3,000 |
 | Heavy weapons, launchers | 400, **450**, 500 | 200, **600**, 1,200 | 600, **2,000**, 4,500 |
 
-## 2. The description
-One paragraph, in this order, about 60 to 100 words. If it's longer, something's being said twice.
+## 2. The description, and How it shoots
+**One format for the whole book** (the player, day 60: 'combine the two and clean it up'; the cards used to be done three ways): the look in plain text, then **everything it does in highlighted blocks,** then its attachments the same way, best use, who carries it. No 'Read the rest', nothing hidden, and nothing said in two places. Guns, blades, parts and gear all the same (`h` in the page's data: `[["How it shoots", "..."], ["Loud", "..."]]`). `audit.py` checks it.
+
+1 to 3 go in the description, 4 goes in **How it shoots**; about 60 to 100 words in all. If it's longer, something's being said twice.
 
 1. **What it looks like,** off the real gun's picture: "A heavy stub pistol platform in plain steel, with a long, curved knife built in under the barrel." What it started as, its shape, then the one odd thing you'd remember. Always the factory gun: plain black or plain gray, no paint, tape, crests, stickers or wear (`how-it-looks.png` is from before that rule).
 2. **Its one line** (short, no numbers): "It drinks." · "Every hit comes apart."
@@ -78,8 +81,9 @@ Same page, chapter "Gun parts".
 | Goes on | Under the barrel |
 | Fits | SMGs, autoguns and stub rifles, shotguns |
 | Rarity and price | Uncommon, 150 Thrones |
-| The rule | Recoil -1; -1 on quick-draws. |
-| Read the rest | What it looks like and why it works, one sentence. Then "Comes on the Ironside Bellona Mk I, for good." |
+| Description | What it looks like and why it works, one or two sentences |
+| **What it does** (highlighted) | Recoil -1; -1 on quick-draws. |
+| Gray line | Comes on the Ironside Bellona Mk I, for good. |
 
 ## 5. Every place it goes
 `gun.py add` writes 1 to 9 and tests them (`build.py` finishes 9). `gun.py page` does 10; 11 to 13 are yours. Check them all the same: a gun that's on the page but on no enemy never turns up.

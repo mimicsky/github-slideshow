@@ -1412,9 +1412,9 @@ Ostrava day 48, for the Hell Cluster first). A longer barrel for any shotgun (no
 close blast reaches ~20 m, not ~15** (codex Part 8, Armour). Longer to bring up: **-1 on quick-draws.** Fits the
 [Hell Cluster](las.md#hell-shotgun-hell-cluster-pattern) and the shotlas too.
 
-## Combi-pistol, 'Ironside Trident' pattern
+## Combi-pistol, 'Solid Trident' pattern
 
-**Combi-pistol, 'Ironside Trident' pattern** (player design, Ash on Ostrava session 9;
+**Combi-pistol, 'Solid Trident' pattern** (player design, Ash on Ostrava session 9;
 rare, 12 TV; black market, Free Traders). Underhive gunsmith work, chunky and a little
 Ork-looking: one-handed, no stock, a metal grip, **three barrels**. **Twin barrels**
 fire autogun rounds from a **40-round magazine**, a pair per pull (2 rounds a shot:

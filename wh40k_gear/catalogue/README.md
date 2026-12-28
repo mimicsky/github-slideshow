@@ -82,7 +82,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Phosphor blast pistol (Mechanicus)](stub.md#phosphor-blast-pistol-mechanicus) (lights targets up; burns on a solid hit)
 - [Silenced stub pistol](stub.md#silenced-stub-pistol)
 - [Combat shotgun, 'Breach Sweeper' duckbill pattern](stub.md#combat-shotgun-breach-sweeper-duckbill-pattern)
-- [Combi-pistol, 'Ironside Trident' pattern](stub.md#combi-pistol-ironside-trident-pattern)
+- [Combi-pistol, 'Solid Trident' pattern](stub.md#combi-pistol-solid-trident-pattern)
 - [Compact autogun, 'Solid Hive' pattern](stub.md#compact-autogun-solid-hive-pattern)
 - [Anti-materiel rifle, 'Siege Longreach'](stub.md#anti-materiel-rifle-siege-longreach-semi-auto-pattern) (semi-auto .50; reach)
 - [Battle rifle, 'Siege Bulldog'](stub.md#battle-rifle-siege-bulldog-pattern) (.50, 20 rounds; control)

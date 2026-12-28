@@ -21,7 +21,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 | Solid Hammerfall | Player made |
 | Ironside Hydra | Player made |
 | Phosphor blast pistol | Warhammer 40k |
-| Ironside Trident | Player made |
+| Solid Trident | Player made |
 | Shredder autopistol, Ius pattern | Warhammer 40k: Darktide |
 | Web pistol, Arbites pattern | Warhammer 40k |
 | Magnum Macragge | Player made |

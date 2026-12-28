@@ -37,7 +37,7 @@ def exists(g): return next((f for f in os.listdir(CAT) if f"**{g['pattern']}**" 
 def card(g):
     sl = [A.SLOTNAME.get(s, s) for s in A.open_slots(g['pattern'])]; sl = [s[0].upper() + s[1:] if i == 0 else s for i, s in enumerate(sl)]
     who = g.get('who_text') or ', '.join(WHO[w] for w in g['who'])
-    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], d=g['look'] + ' ' + g['how'], m=[], ab=[], a=g['after'] + (', ' + g['game'] if g['game'] else ''), u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
+    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], d=g['look'], h=[['How it shoots', g['how']]] if g.get('how') else [], a=g['after'] + (', ' + g['game'] if g['game'] else ''), u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
 def check(g):
     bad = []; s = dict(g['s']); f = exists(g); allc = ''.join(rd(CAT + x) for x in os.listdir(CAT))
     print(('FIXING' if f else 'NEW:') + f" {g['pattern']}" + (f' in {f}' if f else ''))
@@ -132,7 +132,7 @@ def add(g):
     o = subprocess.run([sys.executable, '-B', '-c', t], capture_output=True, text=True); print(o.stdout + o.stderr)
     if o.returncode: sys.exit('IT DID NOT GO IN RIGHT: git diff, and fix it before anything else')
 def bench(g):
-    c = card(g); w = json.load(open(TM + 'weapons.json', encoding='utf-8')); it = {k: c[k] for k in ('n', 'k', 'c', 'r', 'p', 's', 'd')}; i = next((i for i, x in enumerate(w['items']) if x['n'] == c['n']), None)
+    c = card(g); w = json.load(open(TM + 'weapons.json', encoding='utf-8')); it = {k: c[k] for k in ('n', 'k', 'c', 'r', 'p', 's')}; it['d'] = ' '.join([g['look'], g['how']]).strip(); i = next((i for i, x in enumerate(w['items']) if x['n'] == c['n']), None)
     if i is None: w['items'].append(it)
     else: w['items'][i] = it
     for q in g['new']:
@@ -140,9 +140,9 @@ def bench(g):
     json.dump(w, open(TM + 'weapons.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 def page(g, p):
     t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); its = [card(g)]
-    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['rule']), m=[words(q['why']), f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'One of a kind: nobody can make another' if q['rarity'] == 'Epic' else 'Custom, never sold: found or built'} if q.get('custom') else {})))
+    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['why']), h=[['What it does', words(q['rule'])]], co=f"Comes on the {g['name']}, for good.", **({'k': 'One of a kind: nobody can make another' if q['rarity'] == 'Epic' else 'Custom, never sold: found or built'} if q.get('custom') else {})))
     for x in its:
-        for z in ('m', 'ab', 'b'):                                                     # an empty list still draws a 'Read the rest' with nothing behind it
+        for z in ('h', 'b'):
             if not x.get(z): x.pop(z, None)
         k = next((k for k, y in enumerate(D['i']) if y['n'] == x['n'] and y['c'] == x['c']), None)
         if k is not None: D['i'][k] = x
@@ -153,7 +153,7 @@ def pload(p):
     q = json.load(open(p, encoding='utf-8')); q['full'] = (f"HERETICAL ({q['god']}). " if q.get('god') else '') + q['rule'] + ("; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps)" if q.get('god') else ''); return q
 def pfits(q): f = ', '.join(FITS.get(x, x) for x in q['fits']); return f[0].upper() + f[1:]
 def pcard(q):
-    c = dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', {'under': 'Under the barrel'}.get(q['slot'], A.SLOTNAME.get(q['slot'], q['slot']).capitalize())], ['Fits', pfits(q)]], d=words(re.sub(r'^HERETICAL \(\w+\)\. ', '', q['full'])), m=[x[0].upper() + x[1:].rstrip('.') + '.' for x in (q['look'], q['why'])])
+    c = dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', {'under': 'Under the barrel'}.get(q['slot'], A.SLOTNAME.get(q['slot'], q['slot']).capitalize())], ['Fits', pfits(q)]], d=' '.join(x[0].upper() + x[1:].rstrip('.') + '.' for x in (q['look'], q['why'])), h=[['What it does', words(re.sub(r'^HERETICAL \(\w+\)\. ', '', q['full']))]])
     if q.get('custom'): c['k'] = 'Heretical custom build: only on cultists and traitors' if q.get('god') else 'Custom, never sold: found or built'
     return c
 def pcheck(q):

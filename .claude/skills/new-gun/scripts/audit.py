@@ -101,8 +101,11 @@ if len(sys.argv) > 1:
     prices = {re.sub(r' \(.*', '', p['name']): p for p in json.load(open(W + 'pools.json'))}
     dup = [k for k, v in collections.Counter((x['n'], x['c'], x.get('k')) for x in I).items() if v > 1]
     for d in dup: no('the same card twice', d[0])
-    for x in I:
-        if x['c'] == 16 and x['n'] not in real and not x.get('k'): pass
+    for x in I:                                              # one format: look, what it does, what's on it, best use, who
+        if set(x) & {'m', 'ab', 'pk', 'sq'}: no("a card in an old format ('Read the rest' and the like)", x['n'])
+        if not x['d'] and not x.get('h') and not x.get('x'): no('a card that says nothing', x['n'])
+        if x['c'] <= 10 and re.search(r'(?<!\w)[+-]\d', x['d']): no('a rule in the description, not in its own block', f"{x['n']}: {x['d'][:70]}")
+        if x['c'] <= 10 and x.get('b') and re.search(r'built[- ]in (?:scope|sight|laser|suppressor|bayonet|stock)|fills? the \w+ slot', x['d'] + ' '.join(t for _, t in x.get('h', []))): no("a built-in part described twice", x['n'])
         if x['c'] == 16:
             a = next((a for a in A.A if a[1] == x['n']), None); p = prices.get(x['n'])
             if a and {'C': 'Common', 'U': 'Uncommon', 'R': 'Rare', 'X': 'Epic'}[a[2]] != x['r']: no('a part whose rarity differs from the roller', x['n'])
