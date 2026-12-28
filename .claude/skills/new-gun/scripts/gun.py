@@ -107,7 +107,7 @@ def bench(g):
     json.dump(w, open(TM + 'weapons.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 def page(g, p):
     t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); its = [card(g)]
-    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', ', '.join(FITS.get(x, x) for x in q['fits']).capitalize()]], d=words(q['rule']), m=[q['why'][0].upper() + q['why'][1:].rstrip('.') + '.', f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'Custom, never sold: found or built'} if q.get('custom') else {})))
+    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['rule']), m=[q['why'][0].upper() + q['why'][1:].rstrip('.') + '.', f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'Custom, never sold: found or built'} if q.get('custom') else {})))
     for x in its:
         k = next((k for k, y in enumerate(D['i']) if y['n'] == x['n'] and y['c'] == x['c']), None)
         if k is not None: D['i'][k] = x
