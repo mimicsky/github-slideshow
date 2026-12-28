@@ -44,6 +44,7 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 - Keep the spec in `drafts/` and commit it, so it's still there if the session dies while he's thinking. Delete it once the gun's in.
 - `gun.py check spec.json`, and read the list of near parts it prints.
 - `node card.js spec.json out.png`, then look at the picture yourself: anything cut off, wrong or said twice?
+- **A new rule with dice in it gets test-fired** before he plays with it: a few strings rolled in the open, then thousands by script, against no armor, flak, carapace and a Space Marine, with and without the part. It shows what's too strong, and he likes seeing it.
 
 ## 6. Show him
 - Send the card picture, and in the chat write the card out the same way: name, what it's after, the numbers, the open slots, the description, each attachment, best use, who carries it. **Never the rules file's paragraph.**
@@ -73,3 +74,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **A button that opened onto nothing** (55 cards had an empty "Read the rest"), **and a box squashed into eight lines:** the page was tested for errors, not looked at. Open the live card on a phone and tap everything on it.
 - **"AP" on a card that says Punch:** the parts list says AP, the pages say Punch. The script changes it; read the words it couldn't.
 - **Asked him whose the Sleeve was when his own words for it were in dm-notes:** search for what the thing *is* ("wrist gun"), not just its name.
+- **A slow script stalled him, and a cancel looked like a crash** (the before-and-after snapshot): keep every step under a few seconds, and never sit waiting on one.

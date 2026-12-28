@@ -6,9 +6,7 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 
 ## Las bullpup SMG, 'Kasr Volt' pattern
 
-**Las bullpup SMG, 'Kasr Volt' pattern** (Ash on Ostrava day 45; uncommon, ~4 TV; Munitorum, Free Traders). A
-compact lasgun with the **pack behind the grip** and a **finned heat sink** along the top.
-**Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
+**Las bullpup SMG, 'Kasr Volt' pattern** (rare, 9 TV; the DM's, Ash on Ostrava day 45, with the player's Kinetic concentrator since day 60; numbers the DM's). **Look:** A lasgun platform cut down into a short bullpup, with the pack behind the grip and a row of cooling fins along the top. It gets hot: 1 heat for every 10 shots, and at 3 it has to vent for a beat. Shots 8, recoil 1; 40 Las. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Kinetic concentrator** (side rail): every 3rd shot in a string carries a shock (every 2nd on a las gun); when that one hits, roll a d5, even if armor stops the bullet: 1, they're shocked, -2 on everything next beat, then it's gone; 2, their gun malfunctions, and the DM says how; 3, it zaps them for 2 damage that no armor stops, on top of whatever the bullet did; 4, nothing; 5, it locks them up, and they lose their short move next beat, the DM says how.
 - Strings of up to **8**; **no recoil** (las). **Hits like a lasgun.** **40 shots a pack.**
 - **Heat sink:** **heat 1 per 10 shots** in a fight; at **3 heat** it vents a beat. Heat clears after venting or
   when the fight ends.

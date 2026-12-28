@@ -12,7 +12,12 @@ def walk(v,path):
         for i,x in enumerate(v): walk(x,path+f'[{i}]')
     elif isinstance(v,str) and len(v)>3: L.append((path,v))
 walk(e,'e'); walk(p,'p'); walk(R.ROLE_WEAPONS,'r')
-r=[(pa,s,[(t,sorted(k),n) for t,l,n,k,src in A.guns_in(s)],A.open_slots(s),[[q[1:] and [list(z) for z in q[1]]] for q in A.permanent(s)], sorted(a[0] for a in A.A for g in A.guns_in(s) if g[0] and a[4] and g[0] in a[4] and (a[5] is None or re.search(a[5],g[4])))) for pa,s in L]
+memo={}                                                      # the same gun is on many lists: work it out once
+def look(s):
+    if s not in memo:
+        gs=A.guns_in(s); memo[s]=[[(t,sorted(k),n) for t,l,n,k,src in gs],A.open_slots(s),[[q[1:] and [list(z) for z in q[1]]] for q in A.permanent(s)],sorted({a[0] for a in A.A for g in gs if g[0] and a[4] and g[0] in a[4] and (a[5] is None or re.search(a[5],g[4]))})]
+    return memo[s]
+r=[(pa,s,*look(s)) for pa,s in L]
 r=json.loads(json.dumps(r))
 if how=='save': json.dump(r,open(out,'w')); print(len(r),'saved')
 else:

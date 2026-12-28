@@ -581,10 +581,10 @@
   "sellers": "BF"
  },
  {
-  "name": "Las bullpup SMG, 'Kasr Volt' pattern (lasgun punch; strings of 8; 40 shots a pack; heat 1 per 10)",
-  "tv": 4,
+  "name": "Las bullpup SMG, 'Kasr Volt' pattern (bullpup; kinetic concentrator: every 2nd shot shocks; strings of 8; heat)",
+  "tv": 9,
   "cat": "las",
-  "rarity": "U",
+  "rarity": "R",
   "sellers": "MF"
  },
  {
@@ -6048,7 +6048,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Galvan' pattern (shooting it builds charge; 2 charges stun, disarm or kill powered gear)",
+  "name": "Submachine gun, 'Ironside Galvan' pattern (kinetic concentrator: every 3rd shot shocks; strings of 9; recoil 2)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",

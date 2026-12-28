@@ -27,7 +27,7 @@ def load(p):
     A.PERMANENT[g['name']] = g['perm']; return g
 def words(t):
     for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1')): t = re.sub(a, b, t)
-    return t[0].upper() + t[1:].rstrip('.') + '.'
+    t = t.replace('armour', 'armor'); return t[0].upper() + t[1:].rstrip('.') + '.'
 def built(g):
     o = []
     for k in g['perm']:
@@ -107,6 +107,10 @@ def add(g):
         k = "  \"name\": \"Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)\","; i = pools.rindex(' {\n', 0, pools.index(k)); pools = pools[:i] + ' ' + json.dumps({'name': f"{g['pattern']} ({g['short']})", 'tv': g['tv'], 'cat': g['cat'], 'rarity': RAR[g['rarity']], 'sellers': g['sellers']}, indent=1, ensure_ascii=False).replace('\n', '\n ') + ',\n' + pools[i:]
     elif g.get('short'):                                          # a fix: the shop's one-line summary has to change too
         rx = re.compile(r'("name": ")' + re.escape(g['pattern']) + r' \([^\n]*\)"'); assert len(rx.findall(pools)) == 1, 'not in the shops list once'; pools = rx.sub(lambda m: m[1] + f"{g['pattern']} ({g['short']})\"", pools)
+    if not new:                                                                 # a fix can change what it costs and how rare it is: every list has its own copy
+        q = re.escape(g['pattern']); r = RAR[g['rarity']]; en = rd(W + 'enemies.json'); en = re.sub(r'("' + q + r'",\n\s*)"[CURX]"', lambda m: m[1] + f'"{r}"', en); json.loads(en); wr(W + 'enemies.json', en)
+        pools = re.sub(r'("name": "' + q + r' \([^\n]*\n\s*"tv": )[\d.]+(,\n\s*"cat": "\w+",\n\s*"rarity": )"[CURX]"', lambda m: f'{m[1]}{g["tv"]}{m[2]}"{r}"', pools)
+        rw = rd(W + 'role_weapons.py'); wr(W + 'role_weapons.py', re.sub(r'\("' + q + r'", "[CURX]"\)', lambda m: f'("{g["pattern"]}", "{r}")', rw))
     json.loads(pools); wr(W + 'pools.json', pools); bench(g)
     rw = rd(W + 'role_weapons.py'); rm = rd(W + 'bestiary/roles.md')                        # guns that come with a job (heavy gunner, grenadier, sniper ...), not a league
     for x in g.get('roles', []):
