@@ -20,6 +20,7 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 - **His picture first.** No picture: Destinypedia and Halopedia open from here (their pictures are on destiny.wiki.gallery and halo.wiki.gallery). For any other game, ask him for one; don't describe a gun you haven't seen.
 - Write down, off the picture: **how it's fed** (magazine, drum, belt box, loose), **where the magazine is** (behind the grip = a bullpup), **front grip? blade? long or short barrel? stock and grip in one piece?**, then the colors and the odd bits.
 - Search the web for what it *does*. Say which facts are sourced; anything you made up, say that too.
+- **Its numbers in the game too** (the player asked, day 60): fire rate goes to Shots, magazine size to Rounds, how it handles to Kick and Handling. Damage and Punch still come from the bullet. Apex, Halo, Fortnite and about half of the Destiny guns were written on day 56 without looking theirs up one by one: when a picture of one comes in, check its numbers with it.
 - **Lights, lasers, sights, and anything screwed onto the muzzle** (a flash hider, a brake, a compensator) in a picture are add-ons (the player, day 60: 'that's an attachment, not a permanent'). Leave their slots open unless he says otherwise. **An integral silencer is the barrel:** one piece, so it closes the barrel slot and the muzzle slot both.
 
 ## 3. Does it make sense as a machine?
