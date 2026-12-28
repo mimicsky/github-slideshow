@@ -1026,7 +1026,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Bastion Handful:** **Arming pin** (feed) · **Wire stock** (stock)
 - **Ironside Tiptoe:** **Grip-safety lever** (pin) · **Ergo foregrip** (under-barrel) · **Folding stock** (stock)
 - **Ironside Bronco:** **Ergo foregrip** (under-barrel)
-- **Rampart Carom:** **Ricochet analysis** (optic)
+- **Rampart Carom:** **Ricochet analysis** (optic) · **Collapsible stock** (stock)
 - **Magnum Tithe:** **Tithe needle** (grip)
 - **Magnum Velvet:** **Stacking coil** (coil)
 - **Ironside Argus:** **Spirit analyzer** (optic) · **Shock-coil kit** (coil)

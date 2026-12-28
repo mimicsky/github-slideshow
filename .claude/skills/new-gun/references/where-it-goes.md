@@ -48,7 +48,7 @@ Top to bottom, in this order. Nothing gets added, dropped or moved: he reads a l
 ## 2. The description
 One paragraph, in this order, about 60 to 100 words. If it's longer, something's being said twice.
 
-1. **What it looks like,** off the real gun's picture: "A heavy stub pistol platform turned into a showpiece: silver, with curling patterns cut into every inch of it ..." What it started as, its shape, its colors, then the one odd thing you'd remember.
+1. **What it looks like,** off the real gun's picture: "A heavy stub pistol platform in plain steel, with a long, curved knife built in under the barrel." What it started as, its shape, then the one odd thing you'd remember. Always the factory gun: plain black or plain gray, no paint, tape, crests, stickers or wear (`how-it-looks.png` is from before that rule).
 2. **Its one line** (short, no numbers): "It drinks." · "Every hit comes apart."
 3. **A god's gun says so:** "Khorne's gun. The Inquisition burns it, and whoever's holding it."
 4. **How it shoots differently, each with its reason:** "There's not much barrel in it: -2 past ~35 m." Range, Handling, STR, how it loads. Leave out anything a box or an attachment already says.
@@ -129,7 +129,7 @@ What he sees for a finished one:
 
 ## 8. Last look
 Before you send a draft, and again on the live page:
-1. Cover the name. Could he pick the real gun out of a lineup from the look alone?
+1. Cover the name. Could he pick the real gun out of a lineup from its shape alone? Is there any paint, tape or wear left in the look? Take it out.
 2. Is anything said twice (a box and the text, the text and an attachment)?
 3. Does every plus and minus have a reason you could point at on the gun?
 4. Do the slots and the attachments agree? A part that's built in isn't in the open list.

@@ -699,7 +699,7 @@ PERMANENT = {
  "Bastion Handful": [("Arming pin", "feeder", "a grenade won't go off within ~5 m of him: it just hits like a club"), ("Wire stock", "stock", "+1 on aimed shots")],
  "Ironside Tiptoe": ["gripsafety", "ergofg", "foldstock"],
  "Ironside Bronco": ["ergofg"],
- "Rampart Carom": ["c_banksight"],
+ "Rampart Carom": ["c_banksight", ("Collapsible stock", "stock", "folded, Handling +1; extended, +1 on aimed shots; switching is free")],
  "Magnum Tithe": ["c_titheneedle"],
  "Magnum Velvet": ["c_stackcoil"],
  "Ironside Argus": ["c_foureye", "shockcoil"],

@@ -6160,14 +6160,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Carom' pattern (ricochet analysis: banks shots off walls round cover, at -3; strings of 3)",
+  "name": "Battle rifle, 'Rampart Carom' pattern (ricochet analysis: banks shots off walls round cover, at -3; a collapsible stock; strings of 3; 30 rounds)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2)",
+  "name": "Heavy stub pistol, 'Magnum Tithe' pattern (pay 5 HP, and the whole string is +2; 10 rounds)",
   "tv": 11,
   "cat": "stub",
   "rarity": "R",
@@ -6181,7 +6181,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Smart stub pistol, 'Ironside Argus' pattern (a machine spirit that marks four people, scans, remembers faces and hacks)",
+  "name": "Smart stub pistol, 'Ironside Argus' pattern (a machine spirit that marks four people, scans, remembers faces and hacks; 32 rounds)",
   "tv": 18,
   "cat": "stub",
   "rarity": "R",

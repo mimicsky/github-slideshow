@@ -51,6 +51,8 @@ def check(g):
     if re.search(r'string|AP', s.get('Shots', '') + s.get('Punch', '')): bad.append('Shots and Punch are bare numbers')
     d = g['look'] + ' ' + g['how']; m = re.search(r'\bAP \d|\b(armour|grey|colour|centre|calibre|metre)\w*|\btactical\b|perfect for', d + ' ' + g['use'])
     if m: bad.append(f"'{m[0]}' on the card: it's Punch, American spelling, plain words")
+    m = re.search(r'\b(paint\w*|tape|taped|cloth|stickers?|crests?|stripe\w*|camou\w*|rust\w*|scratch\w*|scuff\w*|engrav\w*|white|red|blue|yellow|orange|purple|pink|gold\w*|bronze|silver|sand-colored|brown|cream\w*)\b', g['look'])
+    if m and not g.get('look_ok'): bad.append(f"'{m[0]}' in the look: write the factory gun, plain black or gray (if the gun really does that, say why in \"look_ok\")")
     if len(d.split()) > 130: bad.append(f'the description is {len(d.split())} words: 60 to 100, so something is said twice')
     if not g.get('use') or g['use'][0].islower(): bad.append('best use: one line, starting with a capital')
     if not (g.get('who') or g.get('who_text')): bad.append('nobody carries it: who (leagues), roles (jobs)')
