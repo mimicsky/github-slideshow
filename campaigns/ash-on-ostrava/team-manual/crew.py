@@ -3,7 +3,7 @@ build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
 AS_OF = "Day 60, about 0600"
 WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
-HG, LP = "Hellgun, Accatran", "Laspistol, Kantrael"
+HG, LP = "Hellgun, Cadian", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
 HAIR = "+1 on the first shot of a string."
 CARA, HEAVY, HELM = "Carapace", "Heavy carapace", "Helm"
@@ -19,7 +19,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
     guns=[("Vigil", HG, [("", "New coil", ""), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
-          ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh."),
+          ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh. +3 if it's your only shot that beat."),
           ("Stinger", "Solid Hornet", [("barrel", "Custom barrel", "+1 on aimed shots, +1 past 30 m."), ("bolt", "New bolt and heavy buffer spring", "Only jams past 25 straight rounds."), ("trigger", "Hair trigger with a pressure-pin safety", HAIR + " Safe if it's dropped."), ("", "New frame, rails top and bottom", "")], "2 sticks of 40", "Machine pistol. Off weapon."),
           ("Silenced stub pistol", "Silenced stub pistol", [], "6 AP in it, 3 magazines of 8 AP", "The quiet kit's gun."),
           ("Ironside Frontier", "Ironside Frontier", [], "Standard, HP or HV rounds", "Lever-action rifle. Off weapon."),

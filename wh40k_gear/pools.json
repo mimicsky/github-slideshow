@@ -63,6 +63,13 @@
   "sellers": "MBF"
  },
  {
+  "name": "Hellgun, Cadian (the plain one)",
+  "tv": 5,
+  "cat": "las",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
   "name": "Hellgun, Ryza pattern",
   "tv": 5,
   "cat": "las",
@@ -196,7 +203,7 @@
   "sellers": "AF"
  },
  {
-  "name": "Lasgun, Krieg pattern (Mars-built; through flak on any hit, 15 shots a pack; fixed bayonet; scope mount; stock pack slot)",
+  "name": "Lasgun, Krieg pattern (Mars-built; Punch 5, 15 shots a pack; fixed bayonet; scope mount; stock pack slot)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",

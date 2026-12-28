@@ -721,6 +721,10 @@ PERMANENT = {
  "Solid Hive": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing")],
  "Solid Viper": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing")],
  "Solid Dynasty": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing")],
+ "Recon lascarbine, folding stock": ["foldstock"],
+ "Lasgun, Mezoa 'Lucius' long-barrel": ["c_longbarrel"],
+ "Lasgun, Mars pattern": ["focuslens"],
+ "Long-las, Mezoa": [("Scope", "optic", "+2 on aimed shots past ~60 m")],
  "Lasgun, Accatran Mk XIV": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing")],
  "Kasr Volt": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), "c_kinetic"],
  "Kasr Clarion": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing")],
@@ -747,7 +751,7 @@ PERMANENT = {
  "Solid Poacher": ["c_burstcam"],
  "Solid Ditty": ["limiter"],
 }
-BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv", "lasgun, ryza mechanicus cable pattern"}  # names with no 'Pattern' in quotes
+BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv", "lasgun, ryza mechanicus cable pattern", "recon lascarbine, folding stock", "lasgun, mezoa 'lucius' long-barrel", "lasgun, mars pattern", "long-las, mezoa"}  # names with no 'Pattern' in quotes
 SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
             "stock": "stock", "stockmag": "stock", "grip": "grip", "sleeve": "grip wrap", "mag": "magazine", "trigger": "trigger", "limiter": "trigger group", "counter": "breech",
             "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "cord": "lanyard", "lug": "bayonet lug", "saddle": "side of the stock", "handguard": "handguard", "housing": "motor", "pins": "takedown pins", "gas": "gas system", "heatguard": "motor guard", "mselector": "second trigger", "generator": "inside the gun", "holster": "holster", "saddle": "side of the stock", "arc": "sight dial", "cheek": "cheek rest", "hiltgun": "hilt", "spine": "back of the blade", "ricasso": "above the guard", "face": "shield face", "palmlock": "grip"}
@@ -768,7 +772,9 @@ HOW = {k: re.compile(v) for k, v in {
     "belt": r"solid (simoom|reaper)|rampart (tractor|zipper)",
     "boxgun": r"ripper|drum|thresher|longshot|breach (hush|squire|foreman|bruiser|sickle|cassette|metronome|triplet)|box-fed",
     "boxbelt": r"siege (firefly|thunderhead)|with drum",
-    "burst": r"\bburst\b|solid (trice|quickstep|poacher|grunt|ditty)|magnum leech|ironside (lynx|stutter)|rampart (redhand|rapier|triad)",
+    "burst": r"\bburst\b|accatran mk vi\b|solid (trice|quickstep|poacher|grunt|ditty)|magnum leech|ironside (lynx|stutter)|rampart (redhand|rapier|triad)",
+    "fast": r"kasr (volt|clarion|crowbar|rain|crescendo|wellspring|mandate|swarm|wasp)|volley gun",
+    "slow": r"helbore",
     "slug": r"slug shotgun|breach (gavel|governess)",
     "many": r"twin-barrel|double-barrel|double pattern|triple-barrel|four-barrel|over-under|coachman|trefoil|gavel|twinstack|thunderclap|elephant|kennel|hydra|seesaw|spinner|breach triplet|boarding pistol|junk shotgun",
     "stubby": r"sawn-off|shotgun pistol",
@@ -792,7 +798,9 @@ NEVER = [  # (the parts, how the gun works, why not)
     ({"cheek", "cheekweld", "shellsleeve"}, {"stubby"}, "there's no stock to put it on"),
     ({"c_stockmag"}, {"bullpup"}, "the works are in the stock"),
     ({"c_cellcradle"}, {"bullpup"}, "the cell sits behind his hand, so it's fewer shots and no quicker"),
-    ({"c_burstcam", "limiter"}, {"burst"}, "it fires bursts as it is"),
+    ({"c_burstcam", "limiter", "c_burst3"}, {"burst"}, "it fires bursts as it is"),
+    ({"c_charger", "repeater"}, {"fast"}, "it's faster than that already"),
+    ({"c_charger", "repeater", "autocrystal", "sear", "c_burst3", "c_twin", "c_charge", "c_chargehold", "c_firecrystal", "a_hotshot"}, {"slow"}, "it's one big shot, and that's the gun"),
     (BULLET_LOADS | {"c_rotgland"}, {"shellpistol"}, "it fires shells, not bullets"),
     (SHELL_LOADS, {"nails"}, "it fires nails"),
     ({"c_twintray", "feedchute", "c_openbolt"}, {"boxbelt"}, "the belt's shut up in a box"),

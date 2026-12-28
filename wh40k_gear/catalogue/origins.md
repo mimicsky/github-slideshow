@@ -287,6 +287,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 | Lasgun, Agripinaa | Warhammer 40k |
 | Recon lascarbine, folding stock | Warhammer 40k |
 | Lasgun, Mezoa 'Lucius' long-barrel | Warhammer 40k |
+| Hellgun, Cadian | Warhammer 40k |
 | Hellgun, Ryza pattern | Warhammer 40k |
 | Hellgun, Accatran | Warhammer 40k |
 | Long-las, Mezoa | Warhammer 40k |

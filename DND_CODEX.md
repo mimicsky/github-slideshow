@@ -1413,8 +1413,8 @@ load has an Armour Piercing level (AP).** Compare the hit's AP with the AL of wh
 | --- | --- |
 | **0** | Weak: bare hands, pipe guns, scrap and metal arrows, the tin-can bomb |
 | **1** | Stub (pistols, revolvers, rifles, SMGs and machine pistols), needles, shotgun shells past ~15 m |
-| **2** | Heavy stub (the player's call), laspistols, steel arrows |
-| **3** | Lasguns and lascarbines |
+| **2** | Heavy stub (the player's call), laspistols (a heavy laspistol 5), steel arrows |
+| **3** | Lasguns and lascarbines (day 60: Accatran Mk XIV 2; Lucius and Mars 4; Krieg and the Mezoa long-las 5; Helbore 7) |
 | **4** | Autoguns and autopistols (the player's call), frags, plain blades and clubs |
 | **5** | Heavy auto (the player's call), shotguns inside ~15 m (the close blast) |
 | **6** | Hellguns, hellpistols and hot-shot, heavy belt stubbers, multi-lasers, flamers, chain weapons (the player's call) |

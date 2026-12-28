@@ -40,6 +40,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Lasgun, Krieg pattern (Mars-built)](las.md#lasgun-krieg-pattern-mars-built)
 - [Lasgun, Ryza Mechanicus cable pattern](las.md#lasgun-ryza-mechanicus-cable-pattern)
 - [Las backpack cell (Mechanicus pattern)](las.md#las-backpack-cell-mechanicus-pattern)
+- [The Guard's las guns, day 60](las.md#the-guards-las-guns-day-60): [Lasgun, Kantrael M36](las.md#lasgun-kantrael-m36), [Lasgun, Lucius No.98](las.md#lasgun-lucius-no98), [Lascarbine, Accatran Mk IV](las.md#lascarbine-accatran-mk-iv), [Lascarbine, Accatran Mk VI](las.md#lascarbine-accatran-mk-vi), [Lasgun, Accatran Mk XIV](las.md#lasgun-accatran-mk-xiv), [Lasgun, Agripinaa](las.md#lasgun-agripinaa), [Recon lascarbine, folding stock](las.md#recon-lascarbine-folding-stock), [Lasgun, Mezoa 'Lucius' long-barrel](las.md#lasgun-mezoa-lucius-long-barrel), [Lasgun, Mars pattern](las.md#lasgun-mars-pattern), [Long-las, Helbore](las.md#long-las-helbore), [Hellgun, Cadian](las.md#hellgun-cadian), [Hellgun, Ryza pattern](las.md#hellgun-ryza-pattern), [Hellgun, Accatran](las.md#hellgun-accatran), [Hot-shot volley gun](las.md#hot-shot-volley-gun), [Heavy laspistol](las.md#heavy-laspistol), [Duelling laspistol, noble-house pattern](las.md#duelling-laspistol-noble-house-pattern)
 - [Long-las, Mezoa pattern (sniper)](las.md#long-las-mezoa-pattern-sniper)
 - [Lasgun, 'Kasr Clarion' bullpup pattern](las.md#lasgun-kasr-clarion-bullpup-pattern) (FAMAS)
 - [Lasgun, 'Kasr Sentinel' pattern](las.md#lasgun-kasr-sentinel-pattern) (G36)

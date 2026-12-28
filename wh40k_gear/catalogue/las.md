@@ -96,13 +96,81 @@ group): everyone in the arc not behind hard cover keeps their head down, **-2 on
 shots next beat**, and anyone who breaks cover in the arc **draws a free shot**.
 **Heat:** a chain of 8+ adds 1 heat; at 3 it vents for a beat.
 
+## The Guard's las guns (day 60)
+
+The player: 'most of these Warhammer las guns are no different, just a different name.' Now each one does something the plain one doesn't. **A gun named without a pattern:** a lasgun is a Kantrael, a lascarbine an Accatran Mk IV, a long-las a Mezoa, a hellgun a Cadian, a laspistol or a hellpistol a Kantrael. Somebody's own rebuilt gun keeps the numbers on its own row.
+
+### Lasgun, Kantrael M36
+
+**Lasgun, Kantrael M36** (common, 1 TV; his numbers, Ash on Ostrava day 60, the las rework). The Guard's everyday rifle, and the most common gun in the Imperium. Cheap, tough, and it recharges off almost anything: a socket, a generator, even a campfire. **How it shoots:** Light and well balanced: Handling +1. damage 2d6 + 3, punch 3, shots 3, kick 1, rounds 45 Las a pack.
+
+### Lasgun, Lucius No.98
+
+**Lasgun, Lucius No.98** (common, 1.5 TV; his numbers, Ash on Ostrava day 60, the las rework). The Krieg regiments' lasgun. **How it shoots:** A hotter beam: Punch 4, so it goes through a carapace chest plate. It eats the pack for it: 30 shots, not 45. damage 2d6 + 3, punch 4, shots 3, kick 1, rounds 30 Las a pack.
+
+### Lascarbine, Accatran Mk IV
+
+**Lascarbine, Accatran Mk IV** (common, 1.5 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A short lasgun for vehicle crews and tight quarters. **How it shoots:** Short and quick to bring round: Handling +2. The short barrel loses it further out: -2 past ~40 m. damage 2d6 + 3, punch 3, shots 3, kick 1, rounds 45 Las a pack.
+
+### Lascarbine, Accatran Mk VI
+
+**Lascarbine, Accatran Mk VI** (uncommon, 2 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A lascarbine with a burst setting: a quick handful of beams on one pull. **How it shoots:** Every pull is a burst of 3, one roll; a solid hit rolls its damage twice. A pack's 15 pulls. damage 2d6 + 3, punch 3, shots 2 bursts, kick 1, rounds 45 Las, 3 a shot.
+
+### Lasgun, Accatran Mk XIV
+
+**Lasgun, Accatran Mk XIV** (uncommon, 2 TV; his numbers, Ash on Ostrava day 60, the las rework). A compact bullpup lasgun, made for drop troops. Short and fast to swing around. **How it shoots:** Full auto: strings of 6, no hit bonuses (misses still -1). The beam's thinner for it: Punch 2. damage 2d6 + 3, punch 2, shots 6, kick 1, rounds 45 Las a pack.
+
+### Lasgun, Agripinaa
+
+**Lasgun, Agripinaa** (uncommon, 1.5 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A heavy, sturdy lasgun off the Agripinaa forges. **How it shoots:** All that steel soaks up the kick, so there isn't any. It's slow to swing round: Handling -1. **Nearly impossible to break:** It never jams, a fall or a blow never hurts it, and he can swing it as a club. damage 2d6 + 3, punch 3, shots 3, kick none, rounds 45 Las a pack.
+
+### Recon lascarbine, folding stock
+
+**Recon lascarbine, folding stock** (uncommon, 2.5 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A scout's lascarbine. The stock folds flat so it sits under a cloak or on a pack. **How it shoots:** A hood over the lens hides the flash: in the dark, his shots don't give him away. Folded, it's +2 to hide. damage 2d6 + 3, punch 3, shots 3, kick 1, rounds 45 Las a pack. **Built in, for good:** **Folding stock** (stock): +1 on quick-draws; -1 on aimed shots.
+
+### Lasgun, Mezoa 'Lucius' long-barrel
+
+**Lasgun, Mezoa 'Lucius' long-barrel** (uncommon, 2.5 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A lasgun with a long barrel for open ground. Made for picking people off, not for doorways. **How it shoots:** It holds the beam together a long way out: no -2 until past ~100 m. damage 2d6 + 3, punch 3, shots 3, kick 1, rounds 45 Las a pack. **Built in, for good:** **Long barrel** (barrel): +1 on aimed shots past ~30 m; -1 inside ~5 m.
+
+### Lasgun, Mars pattern
+
+**Lasgun, Mars pattern** (rare, 6 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A Mechanicus lasgun built for Skitarii hands, with fittings no Guardsman knows the use of. **How it shoots:** Cleaner work than a Guard gun: Punch 4, and it costs the pack nothing extra. damage 2d6 + 3, punch 4, shots 3, kick 1, rounds 45 Las a pack. **Built in, for good:** **Mechanicus focusing lens** (barrel): +1 on aimed shots, and no -2 until past ~60 m.
+
+### Long-las, Helbore
+
+**Long-las, Helbore** (rare, 8 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A heavy, slow long-las that puts everything into one shot, then has to build up again. **How it shoots:** One shot, then a beat to build up; 4 charges each. A solid hit rolls its damage twice. +2 on aimed shots, and no -2 until past ~200 m. **Heavy:** Handling -2. damage 3d6 + 10, punch 7, shots 1 every other beat, kick none, rounds 11 Las a pack.
+
+### Hellgun, Cadian
+
+**Hellgun, Cadian** (uncommon, 5 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). The Guard's own hellgun, and the one most people mean by the word: a lasgun turned up until the barrel glows. **How it shoots:** The plain one, and what the others get measured against. It goes through full carapace. damage 2d6 + 5, punch 6, shots 3, kick 1, rounds 30 Hot-shot a pack.
+
+### Hellgun, Ryza pattern
+
+**Hellgun, Ryza pattern** (uncommon, 5 TV; his numbers, Ash on Ostrava day 60, the las rework). The storm trooper's rifle: a long, heavy hellgun off the Ryza forges. **How it shoots:** +1 on aimed shots; Handling -2. It goes through full carapace. damage 2d6 + 5, punch 6, shots 3, kick 1, rounds 30 Hot-shot a pack.
+
+### Hellgun, Accatran
+
+**Hellgun, Accatran** (uncommon, 5.5 TV; his numbers, Ash on Ostrava day 60, the las rework). A cut-down hellgun for boarding and drops. All of the punch, less of the length. **How it shoots:** Short and light: Handling +2. The short coil needs a moment between shots: strings of 2, not 3. damage 2d6 + 5, punch 6, shots 2, kick 1, rounds 30 Hot-shot a pack.
+
+### Hot-shot volley gun
+
+**Hot-shot volley gun** (rare, 12 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A squad support hellgun with several barrels. It fires hot-shot beams in heavy volleys and drinks packs. **How it shoots:** Full auto: strings of 8, no hit bonuses (misses still -1). It's a lot of gun: Handling -3. A pack's gone in four beats. **Runs hot:** Every string builds 1 heat; at 3 it vents for a beat. damage 2d6 + 5, punch 6, shots 8, kick 1, rounds 30 Hot-shot a pack.
+
+### Heavy laspistol
+
+**Heavy laspistol** (uncommon, 2 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A laspistol with a bigger focusing chamber and a fatter grip. **How it shoots:** Two charges a shot for Punch 5: carapace takes half of it, and a solid hit goes right through. It kicks for a laspistol, and it's a brick in the hand: Handling -1. damage 2d6 + 2, punch 5, shots 3, kick 2, rounds 22 Las a pack.
+
+### Duelling laspistol, noble-house pattern
+
+**Duelling laspistol, noble-house pattern** (rare, 8 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A noble's laspistol, balanced for one perfect shot at twenty paces. Usually sold as half of a pair. **How it shoots:** +3 if it's the only shot he fires that beat. damage 2d6 + 2, punch 2, shots 3, kick 1, rounds 45 Las a pack.
+
 ## Lasgun, Krieg pattern (Mars-built)
 
 **Lasgun, Krieg pattern (Mars-built)** (player design, Ash on Ostrava session 9;
 uncommon, 4 TV; Munitorum). Death Korps issue: a Mars-pattern lasgun with a long
 barrel and handguard, **stock and body one solid piece** like an SKS, and a **scope
-mount** that takes any scope. **Harsh crystal:** hits harder than a lasgun, **through
-reinforced flak on any hit** (changed with the player, day 36 cleanup), but eats power:
+mount** that takes any scope. **Harsh crystal: Punch 5** (day 60, the las rework; it was through
+reinforced flak, which every lasgun is now), and 3 charges a shot:
 **15 shots a standard pack.** **+1 on aimed shots
 past ~30 m.** **Integrated bayonet**, always fixed: in melee it hits like a short
 spear, and a charge with it gets +1. **Stock magazine slot:** a spare pack rides in
@@ -133,9 +201,9 @@ unhurt).
 ## Long-las, Mezoa pattern (sniper)
 
 **Long-las, Mezoa pattern** (rare, 6 TV; Munitorum, Mechanicus, Free Traders). The standard Guard sniper's las: a long barrel
-on a lasgun action with a fixed scope. Lasgun punch; **+1 on aimed shots past ~30 m**; takes a hot-shot conversion. (DM default,
-Ash on Ostrava day 34, written for the stolen one the customs house sniper carried, now Isk's off weapon; moved here from his kit
-row in the day-36 cleanup.)
+on a lasgun action. **Two charges a shot for AP 5;** strings of 2, 22 shots a pack; 2d6 + 3, recoil 1; no -2 until past ~150 m; takes a hot-shot
+conversion. **Built in, for good:** **Scope** (optic): +2 on aimed shots past ~60 m. (The las rework, day 60; it was lasgun punch and +1 past ~30 m, written day 34
+for the stolen one, now Isk's off weapon.)
 
 ## Las rifles and hellguns (day 48)
 
