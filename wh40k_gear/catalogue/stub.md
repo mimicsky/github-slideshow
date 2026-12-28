@@ -465,9 +465,8 @@ into the receiver and the pump pushes the tube in.**
 ## Heavy line shotgun, 'Breach Ironhound' pattern
 
 **Heavy line shotgun, 'Breach Ironhound' pattern** (rare, 7 TV; Mechanicus, Free Traders, black market; the player's pick, Ash on Ostrava day 48: the Apex
-Mastiff done as 40k, with a twist; name, price and numbers the DM's). Gilt-bound plasteel, an aquila on the receiver,
-and a **Mechanicus choke-collar** on the muzzle that shapes each shot into **a line of 8 heavy pellets**.
-- **The twist: the choke-collar turns** (free, once a beat):
+Mastiff done as 40k, with a twist; name, price and numbers the DM's; **it's the Mastiff's Gold and Venom version: the player, day 60, his picture**). **Look:** A combat shotgun platform made for showing off: gold trim all over, a gold snake's head round the muzzle with the barrel coming out of its mouth, scaled bands down the front, snakes cut into the sides, and a spiked stock and grip in one piece. The snake's head turns, and it shapes each shot into **a line of 8 heavy pellets**.
+- **The twist: the snake's head turns** (it's the choke-collar; free, once a beat):
   - **Flat:** the line sweeps sideways: **within ~10 m one roll can hit up to 3 people side by side** (checked against
     each).
   - **Upright:** the line climbs: **cover counts one level lighter against it** (heavy to half, half to light, light to
@@ -480,7 +479,7 @@ and a **Mechanicus choke-collar** on the muzzle that shapes each shot into **a l
 
 **Boarding shotgun, 'Breach Breakwater' bayonet pattern** (uncommon, 4 TV; Munitorum, black market, Free Traders; the player's pick, Ash on Ostrava day 48: the
 original Halo shotgun done as 40k, with a built-in bayonet; name, price and the numbers he didn't set: the DM's). A long,
-heavy pump with a boxy receiver and a broad handguard, **a bayonet fixed under the barrel**.
+heavy pump with a boxy receiver and a broad handguard, **a bayonet fixed under the barrel**. **Look** (the player's picture, day 60): A pump shotgun platform, long and heavy and plain black: a barrel poking out from under a long, flat shell tube, a flashlight built in right under the barrel, a thick, ribbed pump as big as his forearm, a bayonet fixed below it, and a solid, padded stock.
 - **12-shell tube, pump: strings of 3, recoil 1.** [Slam](abilities.md#slam-push-pull), as any pump.
 - **Shell by shell: half a beat per 3 shells** (the player, day 48); it can be topped up from the string (stop
   mid-reload and fire).
@@ -488,7 +487,8 @@ heavy pump with a boxy receiver and a broad handguard, **a bayonet fixed under t
 - **Range 20** (the player, day 48): **the close blast reaches ~20 m** (codex Part 8, Armour), and **-2 only past ~20 m.**
 - **Built-in bayonet:** always fixed (no beat to fit it); it fights as a [bayonet](kit.md#bayonet): shoot and stab with
   the same gun.
-- **Every attachment slot but the under-barrel** (the bayonet sits there).
+- **Built-in flashlight** (the player, day 60), right under the barrel: an [under-mount lumen](kit.md#laser-sight-under-mount-lumen-or-both): no darkness penalty in the beam; he's lit up too; in a face inside ~5 m in the dark, -2 on their next roll.
+- **Every attachment slot but the under-barrel** (the bayonet sits there) **and the laser slot** (the light).
 
 ## Lever-action shotgun, 'Breach Outrider' pattern
 
@@ -532,7 +532,7 @@ wears off after the fight). Takes the special darts below.
 
 **Needle pistol, 'Asp Doc' pattern** (uncommon, 3 TV; medicae suppliers, Free Traders, black market; the player's design, Ash on Ostrava day 48,
 after Doc's stim pistol in Rainbow Six; numbers the DM's). **Asp** is the needle family's maker name (the player, day
-48). A skeleton frame, a grip and a trigger, with a cage around the needle tube and a gas cartridge in the frame.
+48). **Look** (the player's picture, day 60): A needle pistol platform with a clear tube where the barrel should be, so he can see the dart sitting in it: a plain black frame, a gas cartridge slotted in under the tube, and a simple trigger and grip.
 - **Single shot:** one dart in the top slot; **slipping in the next is the short move,** so it fires every beat.
   **Silent.** A gas cartridge does 20 shots.
 - **~20 m; -2 past ~20 m.**

@@ -143,7 +143,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 | Breach Longshot | Player made |
 | Breach Carousel | Player made |
 | Breach Jackknife | Player made |
-| Breach Ironhound | Mastiff, Apex Legends |
+| Breach Ironhound | Mastiff (Gold and Venom), Apex Legends |
 | Breach Breakwater | M90 shotgun, Halo |
 | Breach Outrider | Player made |
 | Breach Hush | UTS-15 |

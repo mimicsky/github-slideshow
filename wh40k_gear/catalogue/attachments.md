@@ -954,7 +954,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Breach Thresher:** **30-round drum** (magazine): 30 shells; a reload takes the whole beat
 - **Breach Longshot:** **Long barrel** (barrel): the close blast reaches ~20 m, and the -2 starts past ~30 m
 - **Breach Carousel:** **Bullpup body** (stock)
-- **Breach Breakwater:** **Bayonet** (under-barrel): always fixed: a spear thrust in melee; Bayonet Charge
+- **Breach Breakwater:** **Bayonet** (under-barrel): always fixed: a spear thrust in melee; Bayonet Charge · **Under-mount lumen** (laser)
 - **Magnum Universal:** **Ghost-ring sights** (iron sights): +1 on shots inside ~15 m; an optic still fits above them · **Ergo grip sleeve** (grip wrap)
 - **Magnum Centurion:** **Hair trigger** (trigger)
 - **Magnum Shade:** **Integral barrel** (barrel): the barrel and the silencer are one piece: not heard past ~10 m; 1 less recoil · **Silenced to the end** (muzzle)

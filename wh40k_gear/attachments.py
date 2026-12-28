@@ -627,7 +627,7 @@ PERMANENT = {
  "Breach Thresher": [("30-round drum", "mag", "30 shells; a reload takes the whole beat")],
  "Breach Longshot": [("Long barrel", "barrel", "the close blast reaches ~20 m, and the -2 starts past ~30 m")],
  "Breach Carousel": [("Bullpup body", "stock", "short and tight: Handling +1")],
- "Breach Breakwater": [("Bayonet", "under", "always fixed: a spear thrust in melee; Bayonet Charge")],
+ "Breach Breakwater": [("Bayonet", "under", "always fixed: a spear thrust in melee; Bayonet Charge"), "lumen"],
  "Magnum Universal": [("Ghost-ring sights", "iron sights", "+1 on shots inside ~15 m; an optic still fits above them"), "sleeve"],
  "Magnum Centurion": ["hair"],
  "Magnum Shade": [("Integral barrel", "barrel", "the barrel and the silencer are one piece: not heard past ~10 m; 1 less recoil"), ("Silenced to the end", "muzzle", "the silencer runs right to the tip: nothing else fits there")],
