@@ -26,7 +26,7 @@ def load(p):
                 x = (q['key'], q['name'], RAR[q['rarity']], q['slot'], set(q['fits']), q.get('only'), None, 1 if q.get('custom') else 0, q['rule'], ''); A.A.append(x); A.ROW[q['key']] = x
     A.PERMANENT[g['name']] = g['perm']; return g
 def words(t):
-    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1')): t = re.sub(a, b, t)
+    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1'), (r'\bAP ([+-]\d)\b', r'Punch \1')): t = re.sub(a, b, t)
     t = t.replace('armour', 'armor'); return t[0].upper() + t[1:].rstrip('.') + '.'
 def built(g):
     o = []

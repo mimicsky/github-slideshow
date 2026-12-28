@@ -6293,7 +6293,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical, Nurgle: a hit costs 5 more HP next beat; it whispers)",
+  "name": "Heavy stub revolver, 'Magnum Nettle' pattern (heretical, Nurgle: every hit infects, 1 HP a beat each, stacking, and glows green; it whispers)",
   "tv": 12,
   "cat": "stub",
   "rarity": "R",
