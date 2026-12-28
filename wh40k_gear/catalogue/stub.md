@@ -617,7 +617,7 @@ The player's picks, Ash on Ostrava day 48: guns he likes, done as **heavy stub**
 
 ### Heavy carbine, 'Magnum Shade' suppressed pattern
 
-**Heavy carbine, 'Magnum Shade' suppressed pattern** (rare, 15 TV; based on the AS VAL; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Silent:** an integral suppressor (**a shot past ~10 m isn't heard**; it fills the muzzle slot), and the can soaks the kick: **-1 recoil.** Subsonic heavy stub: **-2 past ~100 m.** Strings of 6; 20 rounds.
+**Heavy carbine, 'Magnum Shade' suppressed pattern** (rare, 15 TV; based on the AS VAL; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Silent:** the barrel and the silencer are one piece (**a shot past ~10 m isn't heard**; it fills the barrel slot and the muzzle slot: the player, day 60), and it soaks the kick: **-1 recoil.** Subsonic heavy stub: **-2 past ~100 m.** Strings of 6; 20 rounds.
 
 ### Scrap SMG, 'Magnum Gutter' pattern
 
@@ -754,7 +754,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Battle rifle, 'Rampart Halberd' pattern
 
-**Battle rifle, 'Rampart Halberd' pattern** (rare, 25 TV; based on the XM7 NGSW-R, the Militarum issue of the Spear; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Issued complete:** a **fire-control scope** built in (it rules as the 1-7x variable scope with a range-finder: 1x +1 on aimed shots inside ~30 m; 7x +2 past ~30 m and the range-finder's +1; switching zoom is the short move; it fills the optic and mount slots) and a **suppressor** fitted (it rules as the standard silencer: quieter, recoil -1; it fills the muzzle slot). Heavy with it all on: **Handling -1.** Strings of 3; 20 rounds. Recoil is its kind's (codex, Gear rules); 'more' or 'less' recoil is against that.
+**Battle rifle, 'Rampart Halberd' pattern** (rare, 23 TV; based on the XM7 NGSW-R, the Militarum issue of the Spear; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Issued complete:** a **fire-control scope** built in (it rules as the 1-7x variable scope with a range-finder: 1x +1 on aimed shots inside ~30 m; 7x +2 past ~30 m and the range-finder's +1; switching zoom is the short move; it fills the optic and mount slots). The scope's heavy: **Handling -1.** (No silencer built in any more: it screws on, so it's an add-on: the player, day 60.) Strings of 3; 20 rounds. Recoil is its kind's (codex, Gear rules); 'more' or 'less' recoil is against that.
 
 ### Marksman rifle, 'Rampart Dragoon' pattern
 
@@ -762,7 +762,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Marksman rifle, 'Rampart Overwatch' pattern
 
-**Marksman rifle, 'Rampart Overwatch' pattern** (uncommon, 18 TV; based on the M110 SASS; the player's pick, Ash on Ostrava day 48; numbers the DM's; the DM raised the price from the draft's 12, since the kit's own parts are worth ~8). **Issued as a kit:** it comes with a **10x scope** and a **heavy suppressor** fitted (both count in their slots, as their kit.md entries). Semi-auto; **Trigger Finger.** Strings of 2; 20 rounds.
+**Marksman rifle, 'Rampart Overwatch' pattern** (uncommon, 15 TV; based on the M110 SASS; the player's pick, Ash on Ostrava day 48; numbers the DM's; the DM raised the price from the draft's 12, since the kit's own parts are worth ~8). **Issued as a kit:** it comes with a **10x scope** fitted (it counts in its slot, as its kit.md entry; no suppressor built in any more: it screws on, so it's an add-on: the player, day 60). Semi-auto; **Trigger Finger.** Strings of 2; 20 rounds.
 
 ### Sniper rifle, 'Rampart Ballista' pattern
 
@@ -999,7 +999,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Silent stub pistol, 'Ironside Vesper' bolt pattern
 
-**Silent stub pistol, 'Ironside Vesper' bolt pattern** (uncommon, 3 TV; based on the Welrod; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The quietest gun there is.** A bolt at the back: one shot a beat. With the grip off it's a length of pipe: **+3 to hide, and most searches miss it.** 6 rounds. **Built in, for good:** **Built-in suppressor** (muzzle): nobody past ~3 m hears it.
+**Silent stub pistol, 'Ironside Vesper' bolt pattern** (uncommon, 3 TV; based on the Welrod; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **The quietest gun there is.** A bolt at the back: one shot a beat. With the grip off it's a length of pipe: **+3 to hide, and most searches miss it.** 6 rounds. **Built in, for good:** **Integral barrel** (barrel): the barrel and the silencer are one piece: nobody past ~3 m hears it. **Silenced to the end** (muzzle): the silencer runs right to the tip: nothing else fits there.
 
 **The Magnum ones: [Heavy stub rounds](#heavy-stub-rounds).**
 

@@ -5923,7 +5923,7 @@
  },
  {
   "name": "Battle rifle, 'Rampart Halberd' pattern (based on the XM7 NGSW-R)",
-  "tv": 25,
+  "tv": 23,
   "cat": "stub",
   "rarity": "R",
   "sellers": "MF"
@@ -5937,7 +5937,7 @@
  },
  {
   "name": "Marksman rifle, 'Rampart Overwatch' pattern (based on the M110 SASS)",
-  "tv": 18,
+  "tv": 15,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MF"
@@ -6419,7 +6419,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Bolt pistol, 'Throne Herald' pattern (a bolt sidearm with a muzzle brake; strings of 2)",
+  "name": "Bolt pistol, 'Throne Herald' pattern (a bolt sidearm; strings of 2)",
   "tv": 20,
   "cat": "bolt",
   "rarity": "R",

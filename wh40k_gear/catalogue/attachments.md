@@ -900,7 +900,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Gnat:** **Pistol shoulder-stock** (stock)
 - **Ironside Steady:** **Folding stock** (stock)
 - **Ironside Broomhandle:** **Pistol shoulder-stock** (stock) · **Lanyard ring** (lanyard)
-- **Ironside Vesper:** **Built-in suppressor** (muzzle): nobody past ~3 m hears it
+- **Ironside Vesper:** **Integral barrel** (barrel): the barrel and the silencer are one piece: nobody past ~3 m hears it · **Silenced to the end** (muzzle)
 - **Ironside Duty:** **Open-topped slide** (slide)
 - **Magnum Constrictor:** **Match trigger** (trigger)
 - **Magnum Sandhawk:** **Shot accelerator** (barrel)
@@ -922,7 +922,6 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Siege Firefly:** **Shatter crown** (muzzle) · **Heavy long barrel** (barrel)
 - **Bastion Voltaic Snare:** **Arc-stake rack** (under-barrel)
 - **Siege Thunderhead:** **60-round drum** (magazine) · **Wind-up drive** (action) · **Arc coil** (coil)
-- **Throne Herald:** **Muzzle brake** (muzzle)
 - **Rampart Rapier:** **Bullpup body** (stock) · **Hair trigger** (trigger)
 - **Magnum Rosary:** **Dancer's grip** (grip)
 - **Solid Gilder:** **Handstop foregrip** (under-barrel) · **Snare spool** (muzzle)
@@ -958,13 +957,13 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Breach Breakwater:** **Bayonet** (under-barrel): always fixed: a spear thrust in melee; Bayonet Charge
 - **Magnum Universal:** **Ghost-ring sights** (iron sights): +1 on shots inside ~15 m; an optic still fits above them · **Ergo grip sleeve** (grip wrap)
 - **Magnum Centurion:** **Hair trigger** (trigger)
-- **Magnum Shade:** **Integral suppressor** (muzzle): not heard past ~10 m; 1 less recoil
+- **Magnum Shade:** **Integral barrel** (barrel): the barrel and the silencer are one piece: not heard past ~10 m; 1 less recoil · **Silenced to the end** (muzzle)
 - **Solid Stripper:** **Bayonet (fixed)** (bayonet)
 - **Solid Frost:** **Folding stock** (stock): folded, +1 on quick-draws · **Cheek rest** (cheek rest): +1 on aimed shots with an optic
 - **Rampart Longwatch:** **Scope** (optic): +2 on aimed shots past ~60 m
-- **Rampart Halberd:** **Fire-control scope** (optic): 1x: +1 on aimed shots inside ~30 m; 7x: +2 past it · **Standard silencer** (muzzle)
+- **Rampart Halberd:** **Fire-control scope** (optic): 1x: +1 on aimed shots inside ~30 m; 7x: +2 past it
 - **Rampart Dragoon:** **4x scope** (optic): +1 on aimed shots past ~30 m, no close penalty
-- **Rampart Overwatch:** **10x scope** (optic) · **Heavy suppressor** (muzzle)
+- **Rampart Overwatch:** **10x scope** (optic)
 - **Breach Hush:** **Full suppressor** (muzzle): not heard past ~10 m
 - **Breach Cyclone:** **Collapsible stock** (stock): folded, Handling +1; extended, +1 on aimed shots; switching is free
 - **Breach Latchkey:** **Standoff** (muzzle): pressed to a lock or a hinge, one shot opens it, no roll
