@@ -75,3 +75,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **"AP" on a card that says Punch:** the parts list says AP, the pages say Punch. The script changes it; read the words it couldn't.
 - **Asked him whose the Sleeve was when his own words for it were in dm-notes:** search for what the thing *is* ("wrist gun"), not just its name.
 - **A slow script stalled him, and a cancel looked like a crash** (the before-and-after snapshot): keep every step under a few seconds, and never sit waiting on one.
+- **A test that left out a rule** (wear-down: every 6 shrugged hits cost 10 HP, 10 for power armor), so the plain gun looked worse than it is: list the rules a shot goes through (to hit, chain, recoil, AP against AL, half and shrug, crit, wear-down, reload) and tick them off before showing a number.
