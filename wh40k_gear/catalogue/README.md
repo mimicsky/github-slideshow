@@ -356,7 +356,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Stub rifle, 'Ironside Teapot' pattern (scrap)](scrap.md#stub-rifle-ironside-teapot-pattern-scrap) (Kettle, ARC Raiders)
 - [Submachine gun, 'Ironside Seamstress' pattern (scrap)](scrap.md#submachine-gun-ironside-seamstress-pattern-scrap) (Stitcher, ARC Raiders)
 - [Stub pistol, 'Ironside Hatpin' pattern (scrap)](scrap.md#stub-pistol-ironside-hatpin-pattern-scrap) (Hairpin, ARC Raiders)
-- [Autopistol, 'Solid Poacher' twin pattern (scrap)](scrap.md#autopistol-solid-poacher-twin-pattern-scrap) (Venator, ARC Raiders)
+- [Autopistol, 'Solid Poacher' burst pattern (scrap)](scrap.md#autopistol-solid-poacher-burst-pattern-scrap) (Venator, ARC Raiders)
 - [Autogun, 'Solid Rattlecan' pattern (scrap)](scrap.md#autogun-solid-rattlecan-pattern-scrap) (Rattler, ARC Raiders)
 - [Break-action rifle, 'Rampart Ingot' pattern (scrap)](scrap.md#break-action-rifle-rampart-ingot-pattern-scrap) (Ferro, ARC Raiders)
 - [Autogun, 'Solid Ditty' burst pattern (scrap)](scrap.md#autogun-solid-ditty-burst-pattern-scrap) (Arpeggio, ARC Raiders)

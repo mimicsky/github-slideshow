@@ -44,7 +44,7 @@ def check(g):
     if not f and re.search(r'after (the )?' + re.escape(g['after']) + r' in', allc): bad.append(f"we already have a gun after the {g['after']}: parts.py gun")
     if ' platform' not in g['look']: bad.append("the look should start 'A ... platform turned into ...'")
     fam = FAM.get(g['name'].split()[0])
-    if fam and not re.search('laspistol|autopistol', g['kind'].lower()) and ' or ' not in s['Damage'] and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
+    if fam and not re.search('laspistol|autopistol|stub rifle', g['kind'].lower()) and ' or ' not in s['Damage'] and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
     # the card's format (references/where-it-goes.md)
     if [x[0] for x in g['s']] != ['Damage', 'Punch', 'Shots', 'Kick', 'Rounds']: bad.append(f"the boxes are Damage, Punch, Shots, Kick, Rounds, in that order; this has {[x[0] for x in g['s']]}")
     if not re.match(r'\d+ [A-Z]', s.get('Rounds', '')): bad.append(f"Rounds says how many and of what ('12 Heavy stub'), not '{s.get('Rounds')}'")

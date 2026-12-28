@@ -490,7 +490,7 @@ NOT_ROLLED = [
 ]
 
 # Guns with limited attachment slots (day 47): only these slots roll (special ammo always can).
-SLOTLIMIT = [(re.compile(r"'ironside teapot'"), {"load", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
+SLOTLIMIT = [(re.compile(r"'ironside teapot'"), {"load", "mag", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
              (re.compile(r"'ironside seamstress'"), {"load", "mag", "muzzle", "stock", "tape", "under"}),  # homemade: no rails (day 56)
              (re.compile(r"'ironside hatpin'"), {"load", "mag", "tape"}),  # homemade: no rails (day 56)
              (re.compile(r"'solid poacher'"), {"load", "mag", "tape"}),  # homemade: no rails (day 56)
@@ -731,8 +731,8 @@ PERMANENT = {
  "Magnum Ruckus": [("Collapsible stock", "stock", "folded, Handling +1; extended, +1 on aimed shots; switching is free"), "knucklebow"],
  "Solid Quickstep": ["c_burstcam"],
  "Ironside Encore": [("The Super V", "action", "the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2")],
- "Ironside Hatpin": ["silencer"],
- "Solid Poacher": [("Twin barrels", "barrel", "both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull")],
+ "Ironside Hatpin": [("Integral barrel", "barrel", "the barrel and the silencer are one piece: not heard past ~10 m"), ("Silenced to the end", "muzzle", "the silencer runs right to the tip: nothing else fits there")],
+ "Solid Poacher": ["c_burstcam"],
  "Solid Ditty": ["limiter"],
 }
 BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv"}  # names with no 'Pattern' in quotes

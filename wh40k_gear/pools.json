@@ -308,28 +308,28 @@
   "sellers": "B"
  },
  {
-  "name": "Stub rifle, 'Ironside Teapot' pattern (scrap) (a gas bottle for a magazine; strings of 4; the lid pops off on a 1)",
+  "name": "Stub rifle, 'Ironside Teapot' pattern (scrap) (a gas bottle on top, a magazine out the side; strings of 4; +1 prone; the hose pops off on a 1)",
   "tv": 0.75,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Ironside Seamstress' pattern (scrap) (a flywheel off a sewing machine; strings of 5, recoil 4; the belt slips on a 1)",
+  "name": "Submachine gun, 'Ironside Seamstress' pattern (scrap) (built out of a gas bottle, a magazine out the side; strings of 5, recoil 4; +1 prone; the magazine drops out on a 1)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Stub pistol, 'Ironside Hatpin' pattern (scrap) (an oil-filter silencer; one shot a beat; +1 aimed; the filter splits on a 1)",
+  "name": "Stub pistol, 'Ironside Hatpin' pattern (scrap) (a silencer for a barrel; one shot a beat; +1 aimed; the packing burns through on a 1)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Autopistol, 'Solid Poacher' twin pattern (scrap) (two barrels on one trigger; autogun rounds; five pulls; one side hangs on a 1)",
+  "name": "Autopistol, 'Solid Poacher' burst pattern (scrap) (2-round bursts on one roll; autogun rounds; five pulls; the second round hangs on a 1)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
@@ -357,7 +357,7 @@
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Ironside Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; it runs away on a 1)",
+  "name": "Submachine gun, 'Ironside Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; +1 prone; it runs away on a 1)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
