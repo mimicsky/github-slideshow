@@ -304,6 +304,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Heavy SMG, 'Magnum Ruckus' pattern](stub.md#heavy-smg-magnum-ruckus-pattern) (MPC-25, Call of Duty)
 - [Autopistol, 'Solid Quickstep' burst pattern](stub.md#autopistol-solid-quickstep-burst-pattern) (Velox 5.7, Call of Duty)
 - [Machine pistol, 'Ironside Encore' pattern](stub.md#machine-pistol-ironside-encore-pattern) (Coda 9, Call of Duty)
+- [Lasgun, 'Kasr Mandate' twin-barrel pattern](las.md#lasgun-kasr-mandate-twin-barrel-pattern) (Final Directive, Destiny 2; day 60)
 - [Autogun, 'Solid Stray' pattern](stub.md#autogun-solid-stray-pattern) (Gnawing Hunger, Destiny 2; the third list, day 60)
 - [Lasgun, 'Kasr Kindler' beam pattern](las.md#lasgun-kasr-kindler-beam-pattern) (Prometheus Lens, Destiny 2; the third list, day 60)
 - [Hellpistol, 'Hell Tinker' pattern](las.md#hellpistol-hell-tinker-pattern) (Modified B-7 Pistol, Destiny 2; the third list, day 60)

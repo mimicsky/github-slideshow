@@ -42,6 +42,7 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 ## 5. Write the spec, check it, draw it
 - Fill the card box by box off `references/where-it-goes.md`. Look first ("A ... platform turned into ..."), then how it shoots. Plain words, short. **No lore.**
 - Who carries it: `"who"` is the leagues, `"roles"` is the jobs. Heavy guns, launchers and flamers go by job (heavy gunner, grenadier, flamer ...), or no enemy ever turns up with one. Sniper rifles go by league: there's no sniper job.
+- **An Epic** (ancient tech, xenos, one of a kind) goes on no enemy list: no `"who"`, `"who_text": "Almost nobody. A rich enemy, once in a long while"`, `"sellers": "BFAEM"`, 45 to 70 TV, and its own part is Epic too with `"only"` set to the gun's name. The roller hands it out by itself (a rich enemy, or a natural 20 at a market).
 - Keep the spec in `drafts/` and commit it, so it's still there if the session dies while he's thinking. Delete it once the gun's in.
 - `gun.py check spec.json`, and read the list of near parts it prints.
 - `node card.js spec.json out.png`, then look at the picture yourself: anything cut off, wrong or said twice?
@@ -77,3 +78,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **Asked him whose the Sleeve was when his own words for it were in dm-notes:** search for what the thing *is* ("wrist gun"), not just its name.
 - **A slow script stalled him, and a cancel looked like a crash** (the before-and-after snapshot): keep every step under a few seconds, and never sit waiting on one.
 - **A test that left out a rule** (wear-down: every 6 shrugged hits cost 10 HP, 10 for power armor), so the plain gun looked worse than it is: list the rules a shot goes through (to hit, chain, recoil, AP against AL, half and shrug, crit, wear-down, reload) and tick them off before showing a number.
+- **A beam done as one roll a beat** lost to a plain lasgun: one big hit wastes most of itself. A gun that fires 1,000 rounds a minute is a fast string (Shots 8, no kick) that *looks* like a beam. Test a new gun against the plain one of its kind before he sees it.

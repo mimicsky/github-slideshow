@@ -125,7 +125,7 @@ def add(g):
     elif g['chapter'] < 11: h = f"## {ch[g['chapter']]}\n\n| Gun | Based on |\n|---|---|\n"; assert t.count(h) == 1; t = t.replace(h, h + row + '\n')
     wr(CAT + 'origins.md', t)
     import subprocess
-    t = "import sys,json;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;p=%r;x=dict(A.permanent(p));assert x,'IT TURNS UP WITH NOTHING ON IT';print('turns up with',[(n,s) for n,s,_ in list(x.values())[0]]);print(len(A.open_slots(p)),'slots open:',A.open_slots(p));e=json.load(open(%r));import role_weapons as R;c=[k for k in e if isinstance(e[k],dict) and any(y[0]==p for l in ('weapon','sidearm') for y in e[k].get(l,[]))]+[k for k in R.ROLE_WEAPONS if any(y[0]==p for y in R.ROLE_WEAPONS[k])];print('carried by',c);assert c,'NOBODY CARRIES IT'" % (W, g['pattern'], W + 'enemies.json')
+    t = "import sys,json;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;p=%r;x=dict(A.permanent(p));assert x,'IT TURNS UP WITH NOTHING ON IT';print('turns up with',[(n,s) for n,s,_ in list(x.values())[0]]);print(len(A.open_slots(p)),'slots open:',A.open_slots(p));e=json.load(open(%r));import role_weapons as R;c=[k for k in e if isinstance(e[k],dict) and any(y[0]==p for l in ('weapon','sidearm') for y in e[k].get(l,[]))]+[k for k in R.ROLE_WEAPONS if any(y[0]==p for y in R.ROLE_WEAPONS[k])];print('carried by',c);E=[y['name'] for y in json.load(open(A.__file__.replace('attachments.py','pools.json'))) if y['rarity']=='X' and y['name'].startswith(p)];print('epic: a rich enemy or a lucky find' if E else '');assert c or E,'NOBODY CARRIES IT'" % (W, g['pattern'], W + 'enemies.json')
     o = subprocess.run([sys.executable, '-B', '-c', t], capture_output=True, text=True); print(o.stdout + o.stderr)
     if o.returncode: sys.exit('IT DID NOT GO IN RIGHT: git diff, and fix it before anything else')
 def bench(g):
@@ -137,7 +137,7 @@ def bench(g):
     json.dump(w, open(TM + 'weapons.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 def page(g, p):
     t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); its = [card(g)]
-    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['rule']), m=[q['why'][0].upper() + q['why'][1:].rstrip('.') + '.', f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'Custom, never sold: found or built'} if q.get('custom') else {})))
+    for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['rule']), m=[words(q['why']), f"Comes on the {g['name']}, for good."], ab=[], **({'k': 'One of a kind: nobody can make another' if q['rarity'] == 'Epic' else 'Custom, never sold: found or built'} if q.get('custom') else {})))
     for x in its:
         for z in ('m', 'ab', 'b'):                                                     # an empty list still draws a 'Read the rest' with nothing behind it
             if not x.get(z): x.pop(z, None)

@@ -6251,6 +6251,13 @@
   "sellers": "MBF"
  },
  {
+  "name": "Lasgun, 'Kasr Mandate' twin-barrel pattern (ancient; strings of 8, no kick, no heat; 60 shots; a Mite hive: 1 load eats the armour off somebody alive, 3 loads is one impact frag; Handling -1)",
+  "tv": 60,
+  "cat": "las",
+  "rarity": "X",
+  "sellers": "BFAEM"
+ },
+ {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
   "tv": 5,
   "cat": "las",

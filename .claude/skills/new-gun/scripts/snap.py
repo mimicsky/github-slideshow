@@ -21,5 +21,8 @@ r=[(pa,s,*look(s)) for pa,s in L]
 r=json.loads(json.dumps(r))
 if how=='save': json.dump(r,open(out,'w')); print(len(r),'saved')
 else:
-    b=json.load(open(out)); d=[(x[1],y[1],[w for w,i in (('built in',2),('open slots',3),('comes with',4),('what fits',5)) if x[i]!=y[i]]) for x,y in zip(b,r) if x[2:]!=y[2:]]
+    b=json.load(open(out))
+    if len(b)!=len(r):                                       # something new went in, so line the lists up by name, not by place
+        o={x[1]:x for x in b}; print('new:',sorted({y[1][:70] for y in r if y[1] not in o})); r=[y for y in r if y[1] in o]; b=[o[y[1]] for y in r]
+    d=[(x[1],y[1],[w for w,i in (('built in',2),('open slots',3),('comes with',4),('what fits',5)) if x[i]!=y[i]]) for x,y in zip(b,r) if x[2:]!=y[2:]]
     print(len(b),len(r),'entries;',len(d),'behave differently'); [print(' -',a[:70],'->' if a!=c else '',c[:70] if a!=c else '',w) for a,c,w in d]

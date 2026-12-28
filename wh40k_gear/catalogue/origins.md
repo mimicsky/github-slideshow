@@ -278,6 +278,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 
 | Gun | Based on |
 |---|---|
+| Kasr Mandate | Final Directive, Destiny 2 |
 | Lasgun, Kantrael M36 | Warhammer 40k |
 | Lasgun, Lucius No.98 | Warhammer 40k |
 | Lascarbine, Accatran Mk IV | Warhammer 40k |
