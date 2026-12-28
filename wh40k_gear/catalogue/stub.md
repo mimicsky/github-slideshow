@@ -1188,7 +1188,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Light machine gun, 'Solid Drumfire' pattern
 
-**Light machine gun, 'Solid Drumfire' pattern** (uncommon, 8 TV; after the M739 SAW in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a machine gun: smooth gray steel with holes punched in the side, a big black drum with an orange stripe on it, and a stock and grip cut from one piece. **A machine gun no bigger than a rifle: Handling 0.** Strings of 8, recoil 4 on the move, 3 braced. No barrel swaps. **Pinned Fire.** **Built in, for good:** **72-round drum** (magazine): 72 rounds; changing it takes the whole beat.
+**Light machine gun, 'Solid Drumfire' pattern** (uncommon, 8 TV; after the M739 SAW in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a machine gun: smooth gray steel with holes punched in the side, a big black drum with an orange stripe on it, and a stock and grip cut from one piece. A machine gun no bigger than a rifle: Handling 0. Strings of 8, recoil 4 on the move, 3 braced. No barrel swaps. Pinned Fire. Shots 8, recoil 3 braced, 4 moving; 72 Auto. **Built in, for good:** **72-round drum** (magazine): 72 rounds; changing it takes the whole beat. **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the stock: nothing else fits there.
 
 ### Submachine gun, 'Ironside Flank' pattern
 
@@ -1196,7 +1196,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Picket' bullpup pattern
 
-**Marksman rifle, 'Rampart Picket' bullpup pattern** (uncommon, 9 TV; after the M392 DMR in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A marksman rifle platform turned into a long black bullpup, with ridges down the top, a slim barrel with a forked end, and a trigger guard big enough for a glove. **He stays on one person until they drop.** Strings of 3, recoil 2; 15 rounds. Bullpup. **Built in, for good:** **Leather cheek-weld** (cheek rest): +1 on aimed shots after the first in a string, at the same target; -1 on swap shots (his face is glued to the stock). **Combat scope (3.5x)** (optic): +1 aimed past ~15 m; -1 hip inside ~10 m.
+**Marksman rifle, 'Rampart Picket' bullpup pattern** (uncommon, 9 TV; after the M392 DMR in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A marksman rifle platform turned into a long black bullpup, with ridges down the top, a slim barrel with a forked end, and a trigger guard big enough for a glove. He stays on one person until they drop. Shots 3, recoil 2; 15 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Leather cheek-weld** (cheek rest): +1 on aimed shots after the first in a string, at the same target; -1 on swap shots (his face is glued to the stock). **Combat scope (3.5x)** (optic): +1 on aimed shots past ~15 m; -1 on hip shots inside ~10 m.
 
 ### Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern
 

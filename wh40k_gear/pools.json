@@ -6566,7 +6566,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, Handling 0; strings of 8)",
+  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, one-piece stock and grip, Handling 0; strings of 8)",
   "tv": 8,
   "cat": "stub",
   "rarity": "U",
@@ -6580,7 +6580,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (+1 aimed on the same person after the first shot; 3.5x scope; strings of 3)",
+  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (bullpup; +1 aimed on the same person after the first shot; 3.5x scope; strings of 3)",
   "tv": 9,
   "cat": "stub",
   "rarity": "U",

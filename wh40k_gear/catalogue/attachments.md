@@ -928,7 +928,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Lynx:** **Burst cam** (switch)
 - **Hell Warbrand:** **Wind-up drive** (action)
 - **Ironside Flank:** **Folding foregrip** (under-barrel) · **Brass catcher** (side rail)
-- **Rampart Picket:** **Leather cheek-weld** (cheek rest) · **Combat scope (3.5x)** (optic)
+- **Rampart Picket:** **Bullpup body** (stock) · **Leather cheek-weld** (cheek rest) · **Combat scope (3.5x)** (optic)
 - **Magnum Hushpuppy:** **Heavy suppressor** (muzzle) · **Holo sight** (optic)
 - **Breach Bruiser:** **Under-grip blade** (bayonet)
 - **Solid Barb:** **Furnace barrel** (barrel) · **Twin blades** (bayonet): two blades under the barrel: a medium blade in melee
@@ -938,7 +938,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Mirage:** **Shroud coil** (grip wrap)
 - **Magnum Wedge:** **Bending wedge** (under-barrel)
 - **Breach Thunderclap:** **Twin-shell lifter** (action)
-- **Solid Drumfire:** **72-round drum** (magazine): 72 rounds; changing it takes the whole beat
+- **Solid Drumfire:** **72-round drum** (magazine) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Ironside Whisper:** **Integral silencer** (muzzle): not heard past ~10 m
 - **Silenced stub pistol:** **Standard silencer** (muzzle)
 - **Macragge service pistol:** **Laser and lumen** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too · **Compensator** (muzzle): a miss in a string gives no -1
