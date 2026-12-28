@@ -1149,7 +1149,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Light machine gun, 'Solid Kettle' pattern
 
-**Light machine gun, 'Solid Kettle' pattern** (uncommon, 8 TV; after the M600 Spitfire in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a light machine gun, plain gray: two tubes out of the front, one over the other, a carry handle, a rounded box of rounds hanging under the middle, a little dial on the side, and a heavy, solid stock. It settles in. It's heavy: Handling -2. Pinned Fire. Shots 7, recoil 3; 35 Auto. **Built in, for good:** **Tracking gyro** (side rail): +1 once he's kept it on the same person for a full beat, +2 after two; a new target starts it over; Handling -1. (look and parts off the player's picture, day 60)
+**Light machine gun, 'Solid Kettle' pattern** (uncommon, 8 TV; after the M600 Spitfire in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a light machine gun, plain gray: two tubes out of the front, one over the other, a carry handle, a rounded box of rounds hanging under the middle, a round knob on the side to pull the bolt back, and a heavy, solid stock. It settles in. It's heavy: Handling -2. Pinned Fire. Shots 7, recoil 3; 35 Auto. **Built in, for good:** **Tracking gyro** (side rail): +1 once he's kept it on the same person for a full beat, +2 after two; a new target starts it over; Handling -1. (look and parts off the player's picture, day 60)
 
 ### Battle rifle, 'Rampart Hemstitch' pattern
 
