@@ -1129,11 +1129,11 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Autogun, 'Solid Beacon' pattern
 
-**Autogun, 'Solid Beacon' pattern** (uncommon, 4.5 TV; after the R-301 Carbine in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **The easiest rifle there is to shoot: recoil 1.** Strings of 5; 28 rounds.
+**Autogun, 'Solid Beacon' pattern** (uncommon, 4.5 TV; after the R-301 Carbine in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a long, clean service rifle in plain gray: a rough grip cut into the tip of the barrel, a deep magazine well that slants back with a long magazine in it, rails over and under the front, and a solid stock. It's the easiest rifle there is to shoot. Shots 6, recoil 1; 28 Auto. (look and parts off the player's picture, day 60)
 
 ### Battle rifle, 'Rampart Flatiron' pattern
 
-**Battle rifle, 'Rampart Flatiron' pattern** (uncommon, 7 TV; after the VK-47 Flatline in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Heavy auto on full auto: strings of 5,** where every other Rampart rifle manages 3 or 4. It kicks like it: recoil 4. 20 rounds.
+**Battle rifle, 'Rampart Flatiron' pattern** (uncommon, 7 TV; after the VK-47 Flatline in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A battle rifle platform turned into a bullpup: plain gray steel, with wood under the front and round the grip, a curved magazine right behind his hand, and a short stock that's only a frame. It's heavy auto on full auto, where every other Rampart rifle manages 3 or 4 shots, and it kicks like it. Shots 5, recoil 4; 20 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Stub pistol, 'Ironside Starter' pattern
 
@@ -1145,15 +1145,15 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Anti-materiel rifle, 'Siege Judgement' pattern
 
-**Anti-materiel rifle, 'Siege Judgement' pattern** (rare, 45 TV; after the Kraber .50-Cal in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **One round, one man.** Ordinary .50, and a bolt like a bank vault: with the coil to charge, it's one shot every other beat. 4 rounds; braced; STR 45; Handling -3. **Built in, for good:** **Charge coil** (coil): a beat to charge it (the main thing), then the next shot does + 10 damage, and + 10 more on a headshot; 5 charges a las pack.
+**Anti-materiel rifle, 'Siege Judgement' pattern** (rare, 45 TV; after the Kraber .50-Cal in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An anti-materiel rifle platform nearly as long as he is, in plain black: a long bare barrel with a big open block on the end, square holes cut all through the front and the stock to save weight, and a grip cut from the same frame as the stock. One round, one man. Ordinary .50, and a bolt like a bank vault: with the coil to charge, it's one shot every other beat. Even with the holes in it, it's very heavy: Handling -3; braced; STR 45. Shots 1 every other beat, recoil none; 4 Heavy belt. **Built in, for good:** **Charge coil** (coil): a beat to charge it (the main thing), then the next shot does + 10 damage, and + 10 more on a headshot; 5 charges a las pack. **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Light machine gun, 'Solid Kettle' pattern
 
-**Light machine gun, 'Solid Kettle' pattern** (uncommon, 8 TV; after the M600 Spitfire in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **It settles in.** A 50-round box; strings of 7; Handling -2. **Pinned Fire.** **Built in, for good:** **Tracking gyro** (side rail): +1 once he's kept it on the same person for a full beat, +2 after two; a new target starts it over; Handling -1.
+**Light machine gun, 'Solid Kettle' pattern** (uncommon, 8 TV; after the M600 Spitfire in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** An autogun platform turned into a light machine gun, plain gray: two tubes out of the front, one over the other, a carry handle, a rounded box of rounds hanging under the middle, a little dial on the side, and a heavy, solid stock. It settles in. It's heavy: Handling -2. Pinned Fire. Shots 7, recoil 3; 35 Auto. **Built in, for good:** **Tracking gyro** (side rail): +1 once he's kept it on the same person for a full beat, +2 after two; a new target starts it over; Handling -1. (look and parts off the player's picture, day 60)
 
 ### Battle rifle, 'Rampart Hemstitch' pattern
 
-**Battle rifle, 'Rampart Hemstitch' pattern** (uncommon, 6 TV; after the Hemlok Burst AR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Bursts of three that barely climb:** strings of 3, recoil 2. 24 rounds. **Built in, for good:** **Burst limiter** (trigger group): recoil -1; strings capped at 3. **Ergo foregrip** (under-barrel): +1 on the first shot.
+**Battle rifle, 'Rampart Hemstitch' pattern** (uncommon, 6 TV; after the Hemlok Burst AR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A battle rifle platform turned into something square and solid, plain gray: a short barrel, a cage of slots round the front with a little hooked grip molded in under it, a deep magazine well, and a stock that sits on a rail. Bursts of three that barely climb. Shots 3, recoil 2; 18 Heavy auto. **Built in, for good:** **Burst limiter** (trigger group): recoil -1; strings capped at 3. **Ergo foregrip** (under-barrel): +1 on the first shot. (look and parts off the player's picture, day 60)
 
 ### Twin-barrel SMG, 'Ironside Seesaw' pattern
 
@@ -1173,7 +1173,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Yeoman' pattern
 
-**Marksman rifle, 'Rampart Yeoman' pattern** (uncommon, 10 TV; after the Longbow DMR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **A sniper's rifle that doesn't wait for a bolt: strings of 3 at recoil 2, and +1 on aimed shots past ~60 m.** Handling -1; 10 rounds.
+**Marksman rifle, 'Rampart Yeoman' pattern** (uncommon, 10 TV; after the Longbow DMR in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A marksman rifle platform turned into a long, straight rifle in plain black: a thin barrel with a bipod folded up under it, a deep magazine well with a short magazine, and a big stock with a pad for his cheek. A sniper's rifle that doesn't wait for a bolt: +1 on aimed shots past ~60 m. It's long: Handling -1. Shots 3, recoil 2; 6 Heavy auto. **Built in, for good:** **Bipod** (under-barrel): +2 on aimed shots braced or prone; a beat to set up. (look and parts off the player's picture, day 60)
 
 ### Burst PDW, 'Ironside Lynx' SMG pattern
 

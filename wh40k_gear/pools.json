@@ -6454,14 +6454,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Beacon' pattern (recoil 1; strings of 5)",
+  "name": "Autogun, 'Solid Beacon' pattern (recoil 1; strings of 6; 28 rounds)",
   "tv": 4.5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Flatiron' pattern (full-auto heavy auto: strings of 5, recoil 4)",
+  "name": "Battle rifle, 'Rampart Flatiron' pattern (a bullpup; full-auto heavy auto: strings of 5, recoil 4)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
@@ -6482,21 +6482,21 @@
   "sellers": "BF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat)",
+  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat; Handling -3)",
   "tv": 45,
   "cat": "stub",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Light machine gun, 'Solid Kettle' pattern (up to +2 on the same target; strings of 7)",
+  "name": "Light machine gun, 'Solid Kettle' pattern (up to +2 on the same target; strings of 7; 35 rounds)",
   "tv": 8,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Hemstitch' pattern (bursts of 3 at recoil 2)",
+  "name": "Battle rifle, 'Rampart Hemstitch' pattern (bursts of 3 at recoil 2; 18 rounds)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -6524,7 +6524,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Las-SMG, 'Kasr Current' pattern (a Mechanicus lens: good to ~60 m; strings of 6)",
+  "name": "Las-SMG, 'Kasr Current' pattern (a Mechanicus lens: good to ~60 m; a tac stock; strings of 6)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",
@@ -6538,14 +6538,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Las-LMG, 'Kasr Crescendo' pattern (strings of 4, 8, 12 while he keeps firing)",
+  "name": "Las-LMG, 'Kasr Crescendo' pattern (strings of 4, 8, 12 while he keeps firing; a bipod and a tac stock)",
   "tv": 13,
   "cat": "las",
   "rarity": "R",
   "sellers": "BF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; +1 aimed past ~60 m)",
+  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; +1 aimed past ~60 m; a bipod; 6 rounds)",
   "tv": 10,
   "cat": "stub",
   "rarity": "U",
@@ -6566,7 +6566,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Hellgun, 'Hell Warbrand' beam pattern (strings of 2, then 6 while he keeps firing)",
+  "name": "Hellgun, 'Hell Warbrand' beam pattern (a bullpup; strings of 2, then 6 while he keeps firing)",
   "tv": 10,
   "cat": "las",
   "rarity": "R",
