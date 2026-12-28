@@ -11,13 +11,13 @@ it they had none); arrows roll in the load slot ([attachment sheet](attachments.
 
 ## Recurve bow, 'Hunter Reedhawk' pattern
 
-**Recurve bow, 'Hunter Reedhawk' pattern** (common, 0.5 TV, DM's price; feral-world traders, poachers' markets, black market).
+**Recurve bow, 'Hunter Reedhawk' pattern** (the player's design; common, 0.5 TV, DM's price; feral-world traders, poachers' markets, black market).
 A light, fast bow. **Strings of 2** (nock and draw fast). **-2 past ~40 m.** Silent, no recoil, STR 50+ counts (above).
 Feral worlders, poachers and quiet hunters carry it.
 
 ## Compound bow, 'Hunter Kestrel' pattern
 
-**Compound bow, 'Hunter Kestrel' pattern** (uncommon, 2 TV, DM's price; Free Traders, hunters' outfitters, black market).
+**Compound bow, 'Hunter Kestrel' pattern** (the player's design; uncommon, 2 TV, DM's price; Free Traders, hunters' outfitters, black market).
 Pulleys and cams: more power and accuracy, less speed. **Needs STR 30+ to draw** (the player, day 47): below that he
 can't use it. **Strings of 1.** **Hits harder: the arrow goes one armour step further** (stacks with STR 50+). **+1 on
 aimed shots**; **-2 past ~60 m.** Silent, no recoil. Slots as a bow: string, sight and tracker (Bow parts, below).

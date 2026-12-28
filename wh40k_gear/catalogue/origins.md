@@ -29,7 +29,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 | Solid Trice | Player made |
 | Ironside Cutpurse | Player made |
 | Breach Magistrate | Taurus Judge (player made) |
-| Ironside Sleeve | Made for this game |
+| Ironside Sleeve | Player made |
 | Asp Doc | Doc's stim pistol, Rainbow Six Siege (player made) |
 | Siege Ping | the M1 Garand's clip (player made) |
 | Magnum Universal | USP |
@@ -76,9 +76,9 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 | Gun | Based on |
 |---|---|
 | Kasr Wasp | Player made |
-| Ironside Whisper | Made for this game |
-| Ironside Gyre | Made for this game |
-| Ironside Hive Spinner | Made for this game |
+| Ironside Whisper | MP5SD (Echo's), Rainbow Six Siege |
+| Ironside Gyre | Player made |
+| Ironside Hive Spinner | Player made |
 | Riot SMG, Arbites pattern | Made for this game |
 | Magnum Orlock | House Orlock's guns, Necromunda (player made) |
 | Ironside Adder | Player made |
@@ -419,8 +419,8 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 
 | Gun | Based on |
 |---|---|
-| Hunter Reedhawk | Made for this game |
-| Hunter Kestrel | Made for this game |
+| Hunter Reedhawk | Player made |
+| Hunter Kestrel | Player made |
 | Hunter Condemnor | Warhammer 40k: Darktide |
 | Hunter Windlass | Player made |
 

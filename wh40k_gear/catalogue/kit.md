@@ -1044,7 +1044,7 @@ main thing. **A small tank: 3 bursts a canister.**
 
 ### Wrist stub gun, 'Ironside Sleeve' pattern
 
-**Wrist stub gun, 'Ironside Sleeve' pattern** (uncommon, 2 TV; black market). A tiny stub gun strapped under the sleeve.
+**Wrist stub gun, 'Ironside Sleeve' pattern** (uncommon, 2 TV; black market; the player's design, day 48). A tiny stub gun strapped under the sleeve.
 **+5 to keep it hidden.** **A 3-round magazine** (codex Gear rules, Magazines: a spare is 0.1 TV), fired as a string
 of up to 3. **Weak: past ~10 m a hit is half a step (0.5)**; standard stub against armour. **Reloading the strapped gun
 takes the whole beat.**

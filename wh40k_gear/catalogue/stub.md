@@ -118,12 +118,12 @@ your hands, and it does, on purpose.
 
 ## Silenced submachine gun, 'Ironside Whisper' pattern
 
-**Silenced submachine gun, 'Ironside Whisper' pattern** (Ash on Ostrava day 45; uncommon, ~4 TV; black market, Free
+**Silenced submachine gun, 'Ironside Whisper' pattern** (after Echo's MP5SD in Rainbow Six Siege: the player, day 60; Ash on Ostrava day 45; uncommon, ~4 TV; black market, Free
 Traders). An infiltrator's SMG: a fat **integral silencer** the length of the barrel and **subsonic stub
 rounds** from a 30-round magazine.
 - Strings of up to **6**, no hit bonuses in the string (misses still -1); **no recoil** (heavy, slow rounds).
 - **Quiet:** it **can't be heard past ~10 m**, and the muzzle doesn't flash.
-- **Subsonic:** weaker than ordinary stub: **flak stops it except on a raw 18+**; carapace stops it.
+- Stub rounds: **through flak on a solid hit,** like any stub SMG (the player, day 60: the old flak penalty is gone).
 
 ## Riot SMG, Arbites pattern
 
@@ -136,7 +136,7 @@ for taking people alive: a **50-round drum of shock rounds** (or standard stub d
 
 ## Rotary SMG, 'Ironside Hive Spinner' pattern
 
-**Rotary SMG, 'Ironside Hive Spinner' pattern** (Ash on Ostrava day 45; uncommon, ~3 TV; black market). A ganger's mini
+**Rotary SMG, 'Ironside Hive Spinner' pattern** (the player's design, Ash on Ostrava day 45; uncommon, ~3 TV; black market). A ganger's mini
 rotary: **three barrels that spin** on a little motor, fed from a **60-round drum**.
 - **Spin-up:** the first beat it only spins (no shots); after that, while you keep it spinning, strings of up to
   **12**, no hit bonuses in the string; **recoil 1.**
@@ -145,7 +145,7 @@ rotary: **three barrels that spin** on a little motor, fed from a **60-round dru
 
 ## Boarding SMG, Navy 'Ironside Gyre' pattern
 
-**Boarding SMG, Navy 'Ironside Gyre' pattern** (Ash on Ostrava day 45; uncommon, ~5 TV; Navy stores, Free Traders). A void
+**Boarding SMG, Navy 'Ironside Gyre' pattern** (the player's design, Ash on Ostrava day 45; uncommon, ~5 TV; Navy stores, Free Traders). A void
 boarding gun: a **gyro in the stock** and **caseless** rounds in a 40-round magazine.
 - Strings of up to **8**, no hit bonuses in the string; **recoil 1**, but **no recoil in zero-g, on a pitching deck
   or on mag-boots** (the gyro holds it).

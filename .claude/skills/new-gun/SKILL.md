@@ -72,3 +72,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **Half a rule didn't fit** (a tube-fed shotgun has no magazine to change): read the gun's own entry before giving it a rule.
 - **A button that opened onto nothing** (55 cards had an empty "Read the rest"), **and a box squashed into eight lines:** the page was tested for errors, not looked at. Open the live card on a phone and tap everything on it.
 - **"AP" on a card that says Punch:** the parts list says AP, the pages say Punch. The script changes it; read the words it couldn't.
+- **Asked him whose the Sleeve was when his own words for it were in dm-notes:** search for what the thing *is* ("wrist gun"), not just its name.
