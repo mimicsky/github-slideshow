@@ -152,7 +152,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Plotter' marksman pattern
 
-**Lasgun, 'Kasr Plotter' marksman pattern** (uncommon, 4 TV; after the Conspirator in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A lasgun platform turned into something for a parade: long and slim, white on top and black below, with gold stripes like a tiger's down both, and a forked gold muzzle. The grip's a hole cut through the stock, and the little gold pack sits just behind it. **A light, handsome marksman lasgun: Handling +2, and +1 on aimed shots past ~30 m.** Strings of 3. A regular las pack.
+**Lasgun, 'Kasr Plotter' marksman pattern** (uncommon, 4 TV; after the Conspirator in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A lasgun platform turned into something for a parade: long and slim, white on top and black below, with gold stripes like a tiger's down both, and a forked gold muzzle. The grip's a hole cut through the stock, and the little gold pack sits just behind it. It's a light gun: Handling +1, or +2 with the short body. The long barrel gives it +1 on aimed shots past ~30 m. A regular las pack. Shots 3, recoil 1; 45 Las. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **One-piece stock** (grip): part of the body: nothing else fits there.
 
 ### Las-SMG, 'Kasr Current' pattern
 

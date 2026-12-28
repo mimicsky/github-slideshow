@@ -47,7 +47,9 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 
 ## 7. His yes, and only then
 1. `gun.py add spec.json`. Read its last lines: it has to turn up *with* its parts, with the slots the card says, on the right people.
-2. `gun.py page spec.json index.html` on a fresh copy of the armory book (read the live one first; slug in the README), check it on a phone screen, and update the artifact.
-3. `python3 -B team-manual/build.py`, so it's on the workbench.
-4. A ruling came out of it? One CALL line in `dm-calls.md`.
-5. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.
+2. `gun.py page spec.json index.html` on a fresh copy of the armory book (artifact slug `06388234-729b-4dff-910a-9507bb0e5dde`; read the live one first), check it on a phone screen, and update the artifact.
+3. **The new guns page** (slug `540b2b0d-d735-4db1-b1c3-b9296b9af749`) is where he reads a batch: the same card, with a "What changed" box on top of any gun that was fixed. Take the old batch off once he's read it.
+4. `python3 -B campaigns/ash-on-ostrava/team-manual/build.py`, then update the team manual's `bench.json` and `crew.json` (slug `d3c370dc-80d2-4fde-a3e4-42bc7e890322`; read its comments first), so it's on the workbench.
+5. The part's own line in catalogue `attachments.md` ("Comes on the ...") names the new gun too.
+6. A ruling came out of it? One CALL line in `dm-calls.md`.
+7. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.

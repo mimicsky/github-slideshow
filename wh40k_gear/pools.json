@@ -5992,7 +5992,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (the grenade flies flat: dive 17; Handling +1)",
+  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (front grip; the grenade flies flat: dive 17; Handling +1)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
@@ -6013,7 +6013,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Redhand' burst pattern (heretical, Khorne: a Down gives him 5 HP; being hurt makes him shoot better; it whispers)",
+  "name": "Battle rifle, 'Rampart Redhand' burst pattern (fixed bayonet; heretical, Khorne: a Down gives him 5 HP; being hurt makes him shoot better; it whispers)",
   "tv": 17,
   "cat": "stub",
   "rarity": "R",
@@ -6055,7 +6055,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Glutton' pattern (a machine spirit that wakes up after 6 hits)",
+  "name": "Submachine gun, 'Ironside Glutton' pattern (front grip; a machine spirit that wakes up after 6 hits)",
   "tv": 9,
   "cat": "stub",
   "rarity": "R",
@@ -6076,7 +6076,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Grenade launcher, 'Blightmother' pattern (heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
+  "name": "Grenade launcher, 'Blightmother' pattern (front grip; heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
   "tv": 22,
   "cat": "launcher",
   "rarity": "R",
@@ -6300,14 +6300,14 @@
   "sellers": "B"
  },
  {
-  "name": "Marksman rifle, 'Rampart Courier' pattern (light stock and grip: short move 8 m; strings of 3)",
+  "name": "Marksman rifle, 'Rampart Courier' pattern (bullpup, light grip; strings of 3)",
   "tv": 9,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Leech' burst pattern (heretical, Khorne: a Down gives him 5 HP; bursts of 3; it whispers)",
+  "name": "Heavy stub pistol, 'Magnum Leech' burst pattern (heretical, Khorne: a Down gives him 5 HP; bursts of 3; a blade under it; it whispers)",
   "tv": 15,
   "cat": "stub",
   "rarity": "R",
@@ -6321,7 +6321,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Moonhare' pattern (two body hits, then a headshot at +3, not +5)",
+  "name": "Marksman rifle, 'Rampart Moonhare' pattern (bullpup; two body hits, then a headshot at +3, not +5)",
   "tv": 11,
   "cat": "stub",
   "rarity": "R",
@@ -6356,21 +6356,21 @@
   "sellers": "BF"
  },
  {
-  "name": "Lasgun, 'Kasr Plotter' marksman pattern (Handling +2; +1 aimed past ~30 m; strings of 3)",
+  "name": "Lasgun, 'Kasr Plotter' marksman pattern (bullpup; Handling +2; +1 aimed past ~30 m; strings of 3)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (heretical, Nurgle: stand still, and a solid hit has dead hands hold them; it whispers)",
+  "name": "Marksman rifle, 'Rampart Gravedigger' pattern (bullpup; heretical, Nurgle: stand still, and a solid hit has dead hands hold them; it whispers)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
   "sellers": "B"
  },
  {
-  "name": "Grenade launcher, 'Ninefold' false-light pattern (heretical, Tzeentch: they see the grenade land in the wrong place; it whispers)",
+  "name": "Grenade launcher, 'Ninefold' false-light pattern (heretical, Tzeentch: they see the grenade land in the wrong place; magazine of 5; front grip; it whispers)",
   "tv": 18,
   "cat": "launcher",
   "rarity": "R",
@@ -6391,7 +6391,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy belt stubber, 'Siege Firefly' pattern (shatter crown fitted: hits splash ~2 m for half, AP 5; strings of 2)",
+  "name": "Heavy belt stubber, 'Siege Firefly' pattern (shatter crown: hits splash ~2 m for half, AP 5; heavy long barrel; strings of 2)",
   "tv": 22,
   "cat": "heavy",
   "rarity": "R",
@@ -6405,7 +6405,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (strings of 6, 9, 12 while he keeps firing; arc coil fitted: a Down shocks another)",
+  "name": "Heavy belt stubber, 'Siege Thunderhead' pattern (60-round drum; strings of 6, 9, 12 while he keeps firing; arc coil fitted: a Down shocks another)",
   "tv": 28,
   "cat": "heavy",
   "rarity": "R",
@@ -6419,7 +6419,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Rapier' burst pattern (a hair trigger; strings of 4, recoil 3)",
+  "name": "Battle rifle, 'Rampart Rapier' burst pattern (bullpup; a hair trigger; strings of 4, recoil 3)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
@@ -6433,7 +6433,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Gilder' pattern (snare spool fitted: a solid hit snags, -1 and no sprint next beat)",
+  "name": "Autogun, 'Solid Gilder' pattern (front grip; snare spool fitted: a solid hit snags, -1 and no sprint next beat)",
   "tv": 7,
   "cat": "stub",
   "rarity": "R",
@@ -6573,7 +6573,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Flank' pattern (60 rounds, a brass catcher; strings of 9)",
+  "name": "Submachine gun, 'Ironside Flank' pattern (folding front grip; 60 rounds, a brass catcher; strings of 9)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6622,7 +6622,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Triad' burst pattern (two hits, then a headshot at +3, not +5; strings of 3)",
+  "name": "Battle rifle, 'Rampart Triad' burst pattern (bullpup; two hits, then a headshot at +3, not +5; strings of 3)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
