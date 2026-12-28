@@ -57,6 +57,8 @@ def check(g):
     if not exists(g) and not (g.get('who') or g.get('roles')): bad.append('a new gun needs who or roles, or no enemy ever turns up with it')
     for n, sl, ru, _ in built(g):
         if len(ru) > 40 and ru[:40].lower() in d.lower(): bad.append(f'{n}: the description already says what it does')
+    gods = {x[3] for x in built(g) if x[3]}
+    if len(gods) > 1: bad.append(f"two gods on one gun ({', '.join(sorted(gods))}): it belongs to one at the most")
     w = g['name'].split()[0]; rr = ROUND.get(w)
     if rr is None: bad.append(f"no bullet name on the front: {', '.join(ROUND)}")
     elif rr and not any(x in s.get('Rounds', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Rounds')}")

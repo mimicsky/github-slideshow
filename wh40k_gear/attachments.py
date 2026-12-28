@@ -830,6 +830,12 @@ def heretic_ok(god):
     return LEAGUE in HERETICS and GODNOW in (None, "undivided", god)
 
 
+def gods_on(src, have):
+    """The god (or none) a gun belongs to: what's built into it and what it has been given."""
+    low = src.lower()
+    return {GODS[k] for k in have if k in GODS} | {GODS[p] for gun, parts in PERMANENT.items() for p in parts if isinstance(p, str) and p in GODS and f"'{gun.lower()}'" in low}
+
+
 def may_carry(text):
     """False for a heretic gun in the wrong hands (another league, an ally, another god's cult): the rollers skip that row."""
     low = text.lower()
@@ -838,9 +844,11 @@ def may_carry(text):
 
 def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
+    gods = gods_on(src, have)  # a gun belongs to one god at the most (the player, day 60): once it has a thing of his, nobody else's goes on it
     cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
              and all(slots_needed(a) <= ok for rx, ok in SLOTLIMIT if rx.search(src))
              and (a[0] not in HERETICAL or heretic_ok(GODS[a[0]]))
+             and (a[0] not in GODS or not gods or gods == {GODS[a[0]]})
              and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
              and not (a[3] in RELOAD_SLOTS and re.search(r"\bork\b", src))
              and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken) and not clashes(a, have)]

@@ -36,6 +36,7 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 - **We've got it, or near enough: use ours,** by our name and our rule, even if you'd have worded it better.
 - **It's just the gun's shape** (a bullpup body, a one-piece stock): a `"shape"` in the spec. Nobody can bolt that on, so it isn't in the roller.
 - **We really haven't:** a new part, and it goes in the roller, the parts list and the shops (or it's custom). It has to be *better* on any gun it goes on, read right on any gun (never "counted in already"; the gun's Kick box says "3, 2 with the grip"), and have its own reason.
+- **One god a gun.** A heretical part belongs to a god, and a gun belongs to one god at the most, built in or rolled. A plague cultist only has Nurgle's; an undivided one can have any god's, but never two on the same gun. The roller and the workbench hold to it.
 - One thing that makes the gun itself is enough. Most guns need no new part.
 
 ## 5. Write the spec, check it, draw it

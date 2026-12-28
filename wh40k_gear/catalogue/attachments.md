@@ -776,7 +776,7 @@ what's built into which gun is below; the roller prints it as `++ BUILT IN`.
 **Custom or regular (the player, day 56):** a simple part a shop would carry (a trigger, a stock, a grip, a barrel) is **regular**: sold, and rolled like any other. **Custom** is a new
 mechanism, a new way of firing or something heretical: found or built, never sold.
 
-**The heretical ones are rare custom builds (the player, day 56), and each belongs to a god.** Only cultists and traitors roll them, and a cult only its own god's. **They all whisper:** a WIS
+**The heretical ones are rare custom builds (the player, day 56), and each belongs to a god.** Only cultists and traitors roll them, and a cult only its own god's. **One god a gun (the player, day 60):** built in or rolled, a gun only ever has one god's things on it; an undivided cult can have any god's, but never two on the same gun. **They all whisper:** a WIS
 save against 12 each night in the god's voice, or -1 the next day (a purity seal helps).
 
 **Heretical** (8):

@@ -44,8 +44,9 @@ def weapon(text, item=None):
     ws = AT.guns_in(text)
     if not ws: return None
     t, _, _, taken, src = ws[0]; taken = set(taken); perm = [(n, sl, ru) for g, ps in AT.permanent(text) for n, sl, ru in ps]
+    gods = AT.gods_on(text, set())                                                     # a gun belongs to one god at the most (day 60)
     both = lambda a: a[0] not in AT.NEEDS_BOTH or not (AT.BLOCKS.get(a[0], set()) & taken)
-    f = [i for i, a in enumerate(AT.A) if t in a[4] and (a[5] is None or re.search(a[5], src)) and a[3] not in taken and both(a) and all(AT.slots_needed(a) <= ok for rx, ok in AT.SLOTLIMIT if rx.search(src))]
+    f = [i for i, a in enumerate(AT.A) if t in a[4] and (a[5] is None or re.search(a[5], src)) and a[3] not in taken and both(a) and (a[0] not in AT.GODS or not gods or gods == {AT.GODS[a[0]]}) and all(AT.slots_needed(a) <= ok for rx, ok in AT.SLOTLIMIT if rx.search(src))]
     if not f: return None
     if f not in fits: fits.append(f)
     b = [[sl, n, rule(ru)[0]] for n, sl, ru in perm]
@@ -74,7 +75,7 @@ for p in crew.P:
 sl_used = {p['s'] for p in parts} | {'laser2'} | {b[0] for g in guns for b in g['b']}
 order = [s for s in ORDER if s in sl_used] + sorted(sl_used - set(ORDER)); main = [s for s in ORDER if s in sl_used]
 json.dump(dict(parts=parts, fits=fits, guns=guns, own=own, order=order, main=main, names={s: (lambda x: x[0].upper() + x[1:])(NAMES.get(s, s)) for s in order}, ch=WE['ch'],
-     blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(v) for k, v in AT.EXCLUDES.items()}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+     blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(set(AT.EXCLUDES.get(k, ())) | ({x for x in AT.GODS if AT.GODS[k] != AT.GODS[x]} if k in AT.GODS else set())) for k in {**AT.EXCLUDES, **AT.GODS}}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for p in crew.P:
     st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
     p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
