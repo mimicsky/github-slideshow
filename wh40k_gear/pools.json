@@ -6097,28 +6097,28 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Valhalla' heavy-barrel pattern (Colt Canada C7: a heavy barrel; weather never fouls it)",
+  "name": "Autogun, 'Solid Valhalla' heavy-barrel pattern (Colt Canada C7: a heavy barrel and a tac stock; weather never fouls it; 25 rounds)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a 7-inch barrel; strings of 8; Handling +2; recoil 4)",
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a short barrel, a collapsible stock; strings of 8; Handling +2; recoil 4)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Leftarm' folding pattern (FN FAL Para: folding stock, a gas regulator; strings of 4)",
+  "name": "Battle rifle, 'Rampart Leftarm' folding pattern (FN FAL Para: folding stock, quick pins, a gas regulator; cleans in ten minutes; strings of 4)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Plunge' pattern (a KRISS Vector in heavy auto: recoil 1, 50 rounds)",
+  "name": "Battle rifle, 'Rampart Plunge' pattern (a KRISS Vector in heavy auto: recoil 1, a 50-round drum)",
   "tv": 13,
   "cat": "stub",
   "rarity": "R",
@@ -6139,7 +6139,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Pistol grenade launcher, 'Bastion Handful' pattern (one-handed, one grenade; rides in a holster)",
+  "name": "Pistol grenade launcher, 'Bastion Handful' pattern (one grenade; a wire stock; hangs at the hip; -2 past ~60 m)",
   "tv": 5,
   "cat": "launcher",
   "rarity": "U",

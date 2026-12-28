@@ -33,7 +33,7 @@ dust).
 
 ## Pistol grenade launcher, 'Bastion Handful' pattern
 
-**Pistol grenade launcher, 'Bastion Handful' pattern** (uncommon, 5 TV; after the GONNE-6 in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **One grenade, one hand.** It's a short tube on a pistol grip, so it rides in a holster (a sidearm). No stock and hardly any barrel: -2 past ~40 m. One shot, then the beat's main thing to load the next. **Built in, for good:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club.
+**Pistol grenade launcher, 'Bastion Handful' pattern** (uncommon, 5 TV; after the GONNE-6 (made up for Siege) in Rainbow Six Siege; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A grenade launcher platform turned into a giant's pistol: a long, square gray barrel with three big slots cut in the side at the front, a red front sight, a ribbed gray grip set at a slant, and a bent steel rod out of the back of the grip for a stock. It holds one grenade, and loading the next takes the beat's main thing. It hangs at his hip (a sidearm). It's -2 past ~60 m. Shots 1, recoil none; 1 Grenade. **Built in, for good:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club. **Wire stock** (stock): +1 on aimed shots. (look and parts off the player's picture, day 60)
 
 ## Traps (day 56)
 

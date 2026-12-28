@@ -850,7 +850,7 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Oversized bolt handle** (bolt; **common**) *(Regular: shops carry it.)*: a knob the size of a plum, so a stuck bolt gives up when he hits it. **Clearing a jam is half a beat, not a whole one (clear it and fire one shot the same beat).** Comes on the **Solid Cousin**.
 - **Lanyard ring** (lanyard; **common**) *(Regular: shops carry it.)*: a steel ring in the butt and a cord to his belt. **Knocked out of his hand, the pistol hangs on its cord: it's back in his hand for nothing.** Comes on the **Ironside Broomhandle**.
 - **Lunge plate** (bayonet lug; **common**) *(Regular: shops carry it.)*: a steel plate behind the lug, so the blade doesn't fold when he throws his weight behind it. **Stiffens a fixed bayonet: +1 on his first thrust at somebody he's already hit with the gun.** Comes on the **Solid Gambler**.
-- **Quick pins** (takedown pins; **uncommon**) *(Regular: shops carry it.)*: push-pins with ring pulls, where the screws used to be. **Any part on the gun goes on or comes off in ten minutes, anywhere, with no bench.** Comes on the **Solid Firstborn**.
+- **Quick pins** (takedown pins; **uncommon**) *(Regular: shops carry it.)*: push-pins with ring pulls, where the screws used to be. **Any part on the gun goes on or comes off in ten minutes, anywhere, with no bench.** Comes on the **Solid Firstborn**, the **Rampart Leftarm**.
 - **Mite hive** (optic; **epic**) *(Custom, not traditional: no trader carries this.)*: old machines nobody can make any more: the tank's where they live, and armour's what they eat. **A second barrel, and a tank of mites: tiny machines that eat metal and make more of themselves; it holds 5 loads; a body he puts Down with the gun is 1 load by the next beat (they follow the light to it, eat the metal and come back; the armour and guns are scrap), and so is a gun, blade or plate he feeds it by hand, as his main thing; 1 LOAD, his short move: they go after somebody alive that he's hit this beat and eat 1 off their armour level every beat, up to carapace, nothing heavier; they come home when it's all gone or that person's Down, and they're lost if that person spends the main thing getting them off; 3 LOADS, his short move: one shot out of the top barrel, which goes off where it hits like an impact frag (2d6 + 3, AP 4, ~5 m, nobody can dive clear) and takes 1 off everybody's armour level.** Comes on the **Kasr Mandate**.
 - **Rapture grip** (grip; **rare**) *(Custom, not traditional: no trader carries this.)*: the player's design, day 60: a smooth, pretty grip, warm like skin, with a row of little holes round the inside of the trigger guard where the spikes come out. The spikes pin his hand to the gun, so it can't move about, and whatever's on them turns pain into something he likes. **HERETICAL (Slaanesh). when anybody grabs it, spikes come out of the guard and go right through his hand, glove and all: 5 HP, every time; while he's holding it he feels no pain (being Hurt or Badly hurt takes nothing off his rolls, and he can still sprint) and every shot's +1; once he's held it for 3 whole beats of a fight, all of it feels wonderful, the noise, the blood, the dying, even his own wounds: +2 on every roll he makes, on top of the +1; he lets go and it all stops; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).**
 - **Rot barrel** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: the player's design, day 60: a barrel with no rifling, rotten all the way down the inside, with zigzags and scripture that glow green when you look in the end of it. The bullet comes out coated in rot, and the rot goes on eating after it hits; with nothing to spin it, it goes all over the place. **HERETICAL (Nurgle). -4 on every shot; AP +1; the rot burns into armour like acid: every 3rd hit on the same person takes 1 off his armour level, even if the armour stopped the bullet, and it stays off for everybody till it's mended; at 0 there's a hole in it; it only burns worn armour up to carapace, nothing heavier, and not hide, force fields or vehicles; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).**
@@ -1018,12 +1018,12 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Bastion Blightmother:** **Ergo foregrip** (under-barrel) · **Blight cradle** (feed)
 - **Solid Garrison:** **Folding stock** (stock)
 - **Breach Gavel:** **Dead-true barrel** (barrel)
-- **Solid Valhalla:** **Heavy long barrel** (barrel)
-- **Solid Overture:** **Cut-down short barrel** (barrel) · **Dancer's grip** (grip)
-- **Rampart Leftarm:** **Folding stock** (stock) · **Gas regulator** (gas system)
-- **Rampart Plunge:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why it kicks 1, not 3
+- **Solid Valhalla:** **Heavy long barrel** (barrel) · **Tac rifle stock** (stock)
+- **Solid Overture:** **Cut-down short barrel** (barrel) · **Collapsible stock** (stock)
+- **Rampart Leftarm:** **Folding stock** (stock) · **Quick pins** (takedown pins) · **Gas regulator** (gas system)
+- **Rampart Plunge:** **The Super V** (action) · **50-round drum** (magazine)
 - **Ironside Hermit:** **Carbine frame** (stock) · **Folding foregrip** (under-barrel)
-- **Bastion Handful:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club
+- **Bastion Handful:** **Arming pin** (feed) · **Wire stock** (stock)
 - **Ironside Tiptoe:** **Grip-safety lever** (pin) · **Ergo foregrip** (under-barrel) · **Folding stock** (stock)
 - **Ironside Bronco:** **Ergo foregrip** (under-barrel)
 - **Rampart Carom:** **Ricochet analysis** (optic)
@@ -1035,6 +1035,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Fishhawk:** **Twin receiver** (action)
 - **Solid Hipshot:** **Laser sight** (laser) · **Variable scope (1-6x)** (optic)
 - **Solid Stray:** **Second mouth** (magazine)
+- **Rampart Apprentice:** **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Kasr Mandate:** **Mite hive** (optic) · **Extended las pack** (magazine) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Siege Ursa:** **Bullpup body** (stock)
 - **Breach Squire:** **Bullpup body** (stock)
