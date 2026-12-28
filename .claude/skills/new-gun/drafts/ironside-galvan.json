@@ -1,0 +1,56 @@
+{
+ "name": "Ironside Galvan",
+ "pattern": "Submachine gun, 'Ironside Galvan' pattern",
+ "after": "Riskrunner",
+ "game": "Destiny 2",
+ "kind": "Submachine gun",
+ "rarity": "Rare",
+ "tv": 10,
+ "day": 56,
+ "chapter": 1,
+ "s": [
+  [
+   "Damage",
+   "2d6 + 2"
+  ],
+  [
+   "Punch",
+   "1"
+  ],
+  [
+   "Shots",
+   "9"
+  ],
+  [
+   "Kick",
+   "2"
+  ],
+  [
+   "Rounds",
+   "42 Stub"
+  ]
+ ],
+ "look": "An SMG platform turned into a lightning rod: green and white, with three long steel prongs out in front where most guns have a barrel, and brass coils set into the top. The magazine slants forward, ahead of the grip.",
+ "how": "It makes its own lightning. All that metal's up front, so the muzzle stays down, even on a long string. A short barrel under it: -2 past ~40 m.",
+ "parts": [
+  {
+   "key": "c_kinetic",
+   "name": "Kinetic concentrator",
+   "rarity": "Rare",
+   "tv": 0,
+   "slot": "siderail",
+   "custom": true,
+   "fits": [
+    "smg",
+    "sr",
+    "lr"
+   ],
+   "rule": "every 3rd shot in a string carries a shock (every 2nd on a las gun); when that one hits, roll a d3: 1, they're shocked, -2 on everything next beat, then it's gone; 2, their gun malfunctions, and the DM says how; 3, it zaps them for 2 more damage on top of the hit",
+   "why": "a magnet inside a copper coil: the kick of every shot pushes it through and makes current, and a las gun's pack feeds the coil too, so it fills up faster"
+  }
+ ],
+ "use": "Keeping somebody from shooting back",
+ "who": [],
+ "who_text": "Traitors, elites",
+ "short": "kinetic concentrator: every 3rd shot shocks; strings of 9; recoil 2"
+}
