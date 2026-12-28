@@ -1729,6 +1729,13 @@
   "sellers": "MAF"
  },
  {
+  "name": "Hell cell (24 charges; only for hell guns built to take one)",
+  "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
   "name": "Extended hot-shot pack",
   "tv": 1.5,
   "cat": "ammo",
@@ -6258,6 +6265,13 @@
   "sellers": "BFAEM"
  },
  {
+  "name": "Hellpistol, 'Hell Daybreak' cell pattern (a hellpistol built like a revolver: 2 shots a beat through ceramite-forged; 8 shots a hell cell; Handling +1)",
+  "tv": 16,
+  "cat": "las",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
   "tv": 5,
   "cat": "las",
@@ -6566,7 +6580,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Hellgun, 'Hell Warbrand' beam pattern (a bullpup; strings of 2, then 6 while he keeps firing)",
+  "name": "Hellgun, 'Hell Warbrand' beam pattern (a bullpup; a hell cell, 24 shots; strings of 2, then 6 while he keeps firing)",
   "tv": 10,
   "cat": "las",
   "rarity": "R",

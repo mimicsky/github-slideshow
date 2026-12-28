@@ -6,6 +6,7 @@ The player (day 60): every gun says what it's based on: the real gun or the game
 
 | Gun | Based on |
 |---|---|
+| Hell Daybreak | Sunshot, Destiny 2 |
 | Laspistol, Kantrael | Warhammer 40k |
 | Heavy laspistol | Warhammer 40k |
 | Hellpistol, Kantrael | Warhammer 40k |

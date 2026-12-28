@@ -54,6 +54,8 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Hot-shot conversion kit](las.md#hot-shot-conversion-kit) (a las gun becomes a hellgun-type; hot-shot packs at the normal rate)
 - [Las eco pack](las.md#las-eco-pack)
 - [Hot-shot pack, Mechanicus pattern](las.md#hot-shot-pack-mechanicus-pattern)
+- [Hell cell](las.md#hell-cell) (24 charges; the Hell Daybreak and the Hell Warbrand)
+- [Las cell](las.md#las-cell) (36 charges; no gun takes one yet)
 - [Extended hot-shot pack](las.md#extended-hot-shot-pack)
 
 ## [Solid-shot and special guns (autoguns, shotguns, pistols, web, needle)](stub.md)
@@ -305,6 +307,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Autopistol, 'Solid Quickstep' burst pattern](stub.md#autopistol-solid-quickstep-burst-pattern) (Velox 5.7, Call of Duty)
 - [Machine pistol, 'Ironside Encore' pattern](stub.md#machine-pistol-ironside-encore-pattern) (Coda 9, Call of Duty)
 - [Lasgun, 'Kasr Mandate' twin-barrel pattern](las.md#lasgun-kasr-mandate-twin-barrel-pattern) (Final Directive, Destiny 2; day 60)
+- [Hellpistol, 'Hell Daybreak' cell pattern](las.md#hellpistol-hell-daybreak-cell-pattern) (Sunshot, Destiny 2; day 60)
 - [Autogun, 'Solid Stray' pattern](stub.md#autogun-solid-stray-pattern) (Gnawing Hunger, Destiny 2; the third list, day 60)
 - [Lasgun, 'Kasr Kindler' beam pattern](las.md#lasgun-kasr-kindler-beam-pattern) (Prometheus Lens, Destiny 2; the third list, day 60)
 - [Hellpistol, 'Hell Tinker' pattern](las.md#hellpistol-hell-tinker-pattern) (Modified B-7 Pistol, Destiny 2; the third list, day 60)

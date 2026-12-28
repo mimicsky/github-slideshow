@@ -86,3 +86,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **A picture only shows one side.** The DM took a shell sleeve and a duckbill off a gun because he couldn't see them; they were on the other side. Take something off only if the picture shows it isn't there; otherwise ask.
 - **Magazine sizes with the best upgrade on** (a gold mag): use the plain one.
 - **Built an unlock into the gun** (the Cronen Osprey's double barrel is something you earn and put on): a game's special attachments and epic versions aren't the gun. Make the plain one, and give the special thing its own part.
+- **Offered a hell gun a las cell:** the name says what it eats. A Hell gun takes hot-shot and nothing else, a Kasr gun takes las, all down the list.

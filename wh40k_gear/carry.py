@@ -268,7 +268,7 @@ def ammo_for(it, t):
                 return s, s + "s", {"ammo", "feed"}, 0
         return "feed box", "feed boxes", {"ammo", "feed"}, 0
     if t in ("lp", "lr") or re.search(r"\blas|hellgun|hellpistol|long-las", low):
-        s = "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
+        s = "hell cell" if re.search(r"hell daybreak|hell warbrand", src) else "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
         return s, s + "s", {"ammo"}, 0
     if t in ("pp", "pg") or "plasma" in low:
         return "plasma cell", "plasma cells", {"ammo"}, 0
