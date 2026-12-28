@@ -78,6 +78,8 @@ json.dump(dict(parts=parts, fits=fits, guns=guns, own=own, order=order, main=mai
 for p in crew.P:
     st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
     p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
+import feel
+for p in crew.P: p['feel'] = feel.feel(p['id'], [q['id'] for q in crew.P])      # how they feel about the team
 json.dump(dict(asof=crew.AS_OF, where=crew.WHERE, day=day, new=story.NEW, bar=story.BAR, close=story.CLOSE, crew=crew.P), open(H + '/crew.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 assert not story.SEALS, ('no such gun for these seals', list(story.SEALS))
 print(len(crew.P), 'people;', len(guns), 'weapons;', len(own), "of the Light's own;", len(parts), 'parts;', len(fits), 'fit lists; bench', os.path.getsize(H + '/bench.json') // 1024, 'KB; crew', os.path.getsize(H + '/crew.json') // 1024, 'KB')
