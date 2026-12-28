@@ -1,0 +1,10 @@
+{"name": "Magnum Bellona Mk II", "pattern": "Submachine gun, 'Magnum Bellona Mk II' long pattern", "after": "Enyo-D", "game": "Destiny 2", "kind": "Submachine gun, long barrel",
+ "rarity": "Uncommon", "tv": 5, "day": 60, "chapter": 1,
+ "s": [["Damage", "2d6 + 5"], ["Punch", "2"], ["Shots", "6"], ["Kick", "3, 2 with the grip"], ["Rounds", "27 Heavy stub"]],
+ "look": "An SMG platform turned into a boxy gun with a grip for each hand, orange on top and off-white underneath, with black at both ends and a long, thick barrel that runs right back inside the body.",
+ "how": "All that weight sits over the front hand, so the kick only goes one way, straight up, and he can hold it down. The long barrel keeps it honest out to ~60 m, and it's -2 past that. It's slower to swing round: Handling -1.",
+ "parts": ["rakedfg"],
+ "use": "Short, steady strings down a long corridor", "who": ["pirate", "traitor", "traitor_elite"], "list": "weapon", "roles": [],
+ "file": "stub.md", "before": "## Shotgun shells (special loads)\n", "cat": "stub", "sellers": "MBF", "short": "heavy stub; a raked foregrip; strings of 6; Handling -1; good to ~60 m",
+ "_a new part instead of a key": {"key": "rakedfg", "name": "Raked foregrip", "rarity": "Uncommon", "tv": 1.5, "slot": "under", "fits": ["smg", "sr", "sg", "lr"], "rule": "recoil -1; -1 on quick-draws", "why": "it leans back toward him, so his front hand pulls the gun down while the kick's pushing it up"},
+ "_the gun's own shape": {"shape": true, "name": "Bullpup body", "slot": "stock", "rule": "..."}}

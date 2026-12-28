@@ -1,0 +1,43 @@
+{
+ "name": "Magnum Leech",
+ "pattern": "Heavy stub pistol, 'Magnum Leech' burst pattern",
+ "after": "Crimson",
+ "game": "Destiny 2",
+ "kind": "Heavy stub pistol, burst",
+ "rarity": "Rare",
+ "tv": 15,
+ "day": 56,
+ "chapter": 0,
+ "s": [
+  [
+   "Damage",
+   "2d6 + 5"
+  ],
+  [
+   "Punch",
+   "2"
+  ],
+  [
+   "Shots",
+   "2 bursts"
+  ],
+  [
+   "Kick",
+   "3"
+  ],
+  [
+   "Rounds",
+   "12 Heavy stub"
+  ]
+ ],
+ "look": "A heavy stub pistol platform turned into a showpiece: silver, with curling patterns cut into every inch of it, gold round the muzzle and the trigger, a pale bone grip, and a long, curved knife under the barrel.",
+ "how": "It drinks. Khorne's gun. The Inquisition burns it, and whoever's holding it. Every pull is a burst of 3, one roll; a solid hit rolls its damage twice.",
+ "parts": [
+  "c_bloodcup",
+  "c_gripblade"
+ ],
+ "use": "Staying alive by dropping people, close up most of all",
+ "who": [],
+ "who_text": "Cultists and traitors of its own god",
+ "short": "heretical, Khorne: a Down gives him 5 HP; bursts of 3; a blade under it; it whispers"
+}

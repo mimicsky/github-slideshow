@@ -137,6 +137,7 @@ Like the gear catalogue: don't read these up front. When the trigger happens, op
 
 | When this comes up | Open |
 | --- | --- |
+| A gun, a blade or a part gets made, fixed or drafted | **The `new-gun` skill first** (`.claude/skills/new-gun/SKILL.md`; the player, day 60): look at the real one, our own parts before new ones, the armory's own card, his yes, then its script puts it on every list and tests it |
 | A fight starts or is on | **The `fight-setup` skill first** (`.claude/skills/fight-setup/SKILL.md`), then **the Fight checklist above, every step** (it lists every file and section), with [`fight-card.md`](fight-card.md) open |
 | A fight beat: to hit, strings, the exchange, armour, heat, gun condition, roles | [`fight-card.md`](fight-card.md) first (one screen, every line anchored); then the codex section the line names when it's unclear |
 | A match, a bout or a knife bout on the mat | Codex Part 6, Matches, bouts and knife bouts |
