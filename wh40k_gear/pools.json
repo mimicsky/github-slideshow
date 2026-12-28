@@ -2814,6 +2814,13 @@
   "sellers": "MB"
  },
  {
+  "name": "Raked foregrip (recoil -1; -1 on quick-draws)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
   "name": "Heavy foregrip (+2 aimed; misses -2; Handling -1)",
   "tv": 1.5,
   "cat": "mod",
@@ -6228,6 +6235,20 @@
   "cat": "las",
   "rarity": "R",
   "sellers": "BF"
+ },
+ {
+  "name": "Submachine gun, 'Ironside Bellona Mk I' pattern (a raked foregrip; strings of 6; Handling +1; -2 past ~35 m)",
+  "tv": 3,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Submachine gun, 'Magnum Bellona Mk II' long pattern (heavy stub; a raked foregrip; strings of 6; Handling -1; good to ~60 m)",
+  "tv": 5,
+  "cat": "stub",
+  "rarity": "U",
+  "sellers": "MBF"
  },
  {
   "name": "Las-SMG, 'Kasr Crowbar' pattern (strings of 7, with a shotgun under the barrel)",
