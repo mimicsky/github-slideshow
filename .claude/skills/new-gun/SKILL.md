@@ -9,6 +9,8 @@ Day 60 is why this exists. In one evening the DM drafted in the wrong format, in
 
 Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec is `assets/example.json`.
 
+**The armory's too big to keep in your head** (1,300 things, 370 parts, 290 of them for guns), so one small change breaks something three lists away. `audit.py` builds every gun in the game over and over and checks every card against the game. **Run it before you start and again when you're done. It has to say CLEAN,** or name only what you've already told him about.
+
 **`references/where-it-goes.md` says what goes in every box and every file, and how it looks there; `assets/how-it-looks.png` shows one finished gun in each place.** Read it at step 5 and again at step 7, even if you think you know the format: the first draft on day 60 was the rules file's paragraph, and he had to send it back.
 
 ## 1. Have we got it already?
@@ -36,10 +38,28 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 ## 4. Parts: ours first
 For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 - **We've got it, or near enough: use ours,** by our name and our rule, even if you'd have worded it better.
-- **It's just the gun's shape** (a bullpup body, a one-piece stock): a `"shape"` in the spec. Nobody can bolt that on, so it isn't in the roller.
+- **It's just the gun's shape** (a bullpup body, a one-piece stock, the Daybreak's open jaws): a `"shape"` in the spec. Nobody can bolt that on and no gun ever rolls it. The card calls it **Part of the gun**, never an attachment.
+- **Could another gun have it?** Then it's a real part, not a shape (the player, day 60, on the cell cradle: 'what if a gun rolls it?'). A real part goes in the roller, so other guns can roll it.
+- **Built in for good closes that one slot.** Every other open slot still rolls and takes parts as normal.
 - **We really haven't:** a new part, and it goes in the roller, the parts list and the shops (or it's custom). It has to be *better* on any gun it goes on, read right on any gun (never "counted in already"; the gun's Kick box says "3, 2 with the grip"), and have its own reason.
 - **One god a gun.** A heretical part belongs to a god, and a gun belongs to one god at the most, built in or rolled. A plague cultist only has Nurgle's; an undivided one can have any god's, but never two on the same gun. The roller and the workbench hold to it.
 - One thing that makes the gun itself is enough. Most guns need no new part.
+
+### What makes sense on what
+One rule answers "can this part go on this gun": `fits()` in `attachments.py`. The roller, the open slots, the workbench and the audit all ask it, so **never write a second copy.** It works off two lists there:
+- **`HOW`**: how each gun's loaded and fired (a cylinder, a lever, a bolt, a pump, a clip, a belt, bursts, slugs, a cord ...). **A new gun that isn't plain magazine-fed: check that its name lands in the right ones.**
+- **`NEVER`**: which parts are nonsense on which of those, and why (no silencer on a revolver: the noise gets out round the cylinder). **A new part: ask it of every kind in `HOW`,** and add a line if one's nonsense.
+- **`EXCLUDES`**: two parts that can't share a gun (a burst limiter and something that makes the string longer).
+
+**What a las gun eats** (the player, day 60; `pack_for()`, written once):
+
+| The gun | It takes |
+|---|---|
+| A las gun as it comes | las packs |
+| with the hot-shot conversion | hot-shot packs, never las: it's a hellgun now, and takes a hellgun's parts |
+| with a cell cradle | las cells (36) |
+| with both | hell cells (24) |
+| A Hell gun | hot-shot packs; hell cells with a cradle. **Never rolls the conversion** |
 
 ## 5. Write the spec, check it, draw it
 - Fill the card box by box off `references/where-it-goes.md`. Look first ("A ... platform turned into ..."), then how it shoots. Plain words, short. **No lore.**
@@ -60,9 +80,13 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 2. `gun.py page spec.json index.html` on a fresh copy of the armory book (artifact slug `06388234-729b-4dff-910a-9507bb0e5dde`; read the live one first), check it on a phone screen, and update the artifact.
 3. **The new guns page** (slug `540b2b0d-d735-4db1-b1c3-b9296b9af749`) is where he reads a batch: the same card, with a "What changed" box on top of any gun that was fixed. Take the old batch off once he's read it.
 4. `python3 -B campaigns/ash-on-ostrava/team-manual/build.py`, then update the team manual's `bench.json` and `crew.json` (slug `d3c370dc-80d2-4fde-a3e4-42bc7e890322`; read its comments first), so it's on the workbench.
-5. Go down the table in `references/where-it-goes.md` (Every place it goes) and see it in each one, then do the **Last look** at the bottom on a phone screen.
-6. A ruling came out of it? One CALL line in `dm-calls.md`.
-7. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.
+5. **`audit.py index.html`** on the copy you're about to put up. Fix what it finds before it goes live; if it's right and the audit's wrong, fix the audit.
+6. Go down the table in `references/where-it-goes.md` (Every place it goes) and see it in each one, then do the **Last look** at the bottom on a phone screen.
+7. A ruling came out of it? One CALL line in `dm-calls.md`.
+8. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.
+
+## Changing a rule or a part that's in already
+`snap.py save`, change it, `snap.py diff` (only what you meant?), `build.py`, then `audit.py index.html`. Before you cut or swap a block of text, print the whole block: check that every heading that was in the file is still there after.
 
 ## Renaming one
 `snap.py save before.json`, then `rename.py map.json` (it leaves the book and the old notes alone), then `snap.py diff before.json`. The roller knows some guns by the exact words in their name, so a new name can quietly give one slots it never had. Then the armory page, the workbench and the new guns page.
@@ -87,3 +111,9 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **Magazine sizes with the best upgrade on** (a gold mag): use the plain one.
 - **Built an unlock into the gun** (the Cronen Osprey's double barrel is something you earn and put on): a game's special attachments and epic versions aren't the gun. Make the plain one, and give the special thing its own part.
 - **Offered a hell gun a las cell:** the name says what it eats. A Hell gun takes hot-shot and nothing else, a Kasr gun takes las, all down the list.
+- **A real part written as a shape** (the cell cradle, on two guns): the first question for anything new on a gun is whether another gun could have it.
+- **Three copies of one rule** (the roller, the open slots and the workbench each had their own "does it fit"): they drifted. One function, and everybody asks it.
+- **Las SMGs were filed as bullet guns,** so a Volt could roll AP rounds and a silencer and could never be converted: a gun's kind says its shape, `HOW` says how it works.
+- **The spares didn't match the gun** (a converted lasgun carried las packs): anything that changes what a gun eats goes through `pack_for()`.
+- **A gun's name read as two guns** ("Hellpistol, built like a revolver, 'Hell Daybreak'"), so the workbench had the wrong slots: build a gun's name with `named()`.
+- **Cut a gun's entry out by accident** while rewriting the text above it: check the headings before and after.

@@ -330,6 +330,7 @@ balance, throwbal, rig, chguard, point, stand, regulator, enhancer, length, band
 | **Handstop foregrip** | uncommon | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | +2 on the first shot; Handling +1; -1 aimed | [kit.md](kit.md#foregrips-under-barrel-slot) |
 | **Hatch-claw foregrip** | common | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | +2 on STR to force a hatch, door, crate or grate (the claw); no bonus to shots | [attachments.md](attachments.md#new-parts-the-player-day-52) |
 | **Heavy foregrip** | uncommon | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | +2 aimed; a chain miss costs -2; Handling -1 | [kit.md](kit.md#foregrips-under-barrel-slot) |
+| **Cell cradle** | uncommon | mag | Las pistols, las rifles | it takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing) | [attachments.md](attachments.md#regular-parts-priced-and-ruled-day-56) |
 | **Raked foregrip** | uncommon | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | recoil -1; -1 on quick-draws | [attachments.md](attachments.md#regular-parts-priced-and-ruled-day-56) |
 | **Lumen foregrip** | uncommon | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | +1 on the first shot; a lumen (no darkness penalty in the beam, can blind); the switch is free | [kit.md](kit.md#foregrips-under-barrel-slot) |
 | **Scrap V grip** | common | under | SMGs, autoguns and stub rifles, boltguns, las rifles, needle rifles, plasma guns, shotguns | +1 hip; snaps off for good on a natural 1 | [kit.md](kit.md#optics-lasers-grips-and-sleeves-the-player-day-48) |
@@ -527,6 +528,42 @@ fits). **Sidearm** marks a part for pistols (the coolant bulb fits plasma pistol
 | **Hooked beak** | uncommon | head | blunt weapons (hammers, maces, picks, morning stars; not clubs or batons) | the swing after any block (his or theirs) ignores the defender's shield bonus; Handling -1 | A curved spike on the back of the head, for hooking a shield rim and pulling the man behind it onto the next blow. |
 | **Hollow pommel** | common | pommel | blades, blunt weapons, power weapons (one-handed, with a pommel; not gloves, fists or knuckles) | a screw-cap cache for a stimm, one dose or anything that size: +2 to keep it hidden in a search; a stimm from it needs no bag | A smuggler's trick from the hive docks: the pommel unscrews, and what's inside never turns up in a pat-down. |
 | **Hexagrammic wire-wrap** | rare | regulator | psyker staffs | the staff's Perils trigger is one smaller (1-3 becomes 1-2); every quick power -1 (the wire chokes those too) | Silver wire wound in warding hexagrams down the staff; it chokes the warp a little, both ways. |
+
+### What makes no sense on what (the player, day 60)
+
+His words: 'make sure some things make sense.' The roller, the workbench and the audit all read this off `attachments.py` (`HOW`, `NEVER`, `EXCLUDES`); this table is a copy. A part that's built into a gun for good is there because it was put there, so this never takes one off.
+
+| These | Never on | Why |
+|---|---|---|
+| 100-round box mags, Clamped twin magazines, Extended magazine, Partner's clip, Pistol drum, Smoke-capsule well | revolvers and anything with a cylinder, lever-actions, break-actions and one-shot guns, pumps, clip-fed guns, belt-fed machine guns | it has no magazine to swap |
+| Burst cam, Burst limiter, Floating bolt, Front ejector, Gas regulator, Lightened slide and tower grip, Open-topped slide, Pull-and-release sear, Stacking coil, Two-shot hammer, Wind-up drive | revolvers and anything with a cylinder, lever-actions, bolt-actions, break-actions and one-shot guns, pumps | his hand works the action, so there's nothing in there to speed up or slow down |
+| Brass catcher, Loose-fit bolt, Oversized bolt handle | revolvers and anything with a cylinder, break-actions and one-shot guns | no bolt, and nothing thrown on the floor |
+| Full-barrel suppressor, Heavy suppressor, Standard silencer | revolvers and anything with a cylinder | the noise gets out round the cylinder |
+| Duckbill spreader, Full-barrel suppressor, Heavy suppressor, Standard silencer | guns with more than one barrel | it goes on one barrel, and there's more than one |
+| Duckbill spreader, Long shotgun barrel | slug shotguns | a slug doesn't spread |
+| Shotgun shell sleeve | box- and drum-fed shotguns | loose shells don't go in a box or a drum |
+| Cheek rest, Leather cheek-weld, Shotgun shell sleeve | sawn-offs and shotgun pistols | there's no stock to put it on |
+| Stock magazine slot | bullpups | the works are in the stock |
+| Cell cradle | bullpups (the Hell Warbrand has one built in) | the cell sits behind his hand, so it's fewer shots and no quicker |
+| Burst cam, Burst limiter | burst guns | it fires bursts as it is |
+| AP rounds (armour-piercing), CAP rounds (ceramite-tipped AP), Flat-tip rounds, HP rounds (hollow point), HV rounds (high velocity), Rot gland | pistols that fire shells | it fires shells, not bullets |
+| Dragon's breath shells, Hellfire shells, Man-stopper shells (armour-piercing slug) | the nailer | it fires nails |
+| Feed chute and link guide, Open-bolt feeder, Twin feed tray | stubbers with the belt in a box or a drum | the belt's shut up in a box |
+| Cell cradle, Hot-shot conversion and hot-shot packs, Las eco pack, Mechanicus pattern hot-shot pack, Stock magazine slot | las guns on a cord or a backpack | it runs off a cord, not a pack |
+
+- **Las SMGs** (Wasp, Volt, Crowbar, Current, Sterl) take SMG furniture and las parts, never anything for bullets: no silencers, no brakes, no AP rounds.
+- **A las gun with the hot-shot conversion** is a hellgun for every part after that. **A Hell gun never rolls the conversion:** it's rolled again.
+- **Built in for good** closes its own slot and nothing else. A gun's own shape (the Daybreak's open jaws) is never rolled for anybody.
+
+**Never on the same gun:**
+
+- **Hot-shot supercharger** never with: Mechanicus pattern hot-shot pack
+- **Cell cradle** never with: Las eco pack, Mechanicus pattern hot-shot pack
+- **Fire crystal** never with: Charge trigger and capacitor, Las auto-fire crystal, Pull-and-release sear, Repeater crystal, Three-round burst with its tower grip, Tuned charger, Twin-shot switch, Wind-up drive
+- **Three-round burst with its tower grip** never with: Las auto-fire crystal, Pull-and-release sear, Repeater crystal, Tuned charger, Wind-up drive
+- **Burst limiter** never with: Pull-and-release sear, The Super V, Wind-up drive
+- **Burst cam** never with: Floating bolt, Lightened slide and tower grip, Pull-and-release sear, Stacking coil, Three-way selector with a rapid feeder, Two-shot hammer
+- **Return line** never with: Mechanicus pattern hot-shot pack, Stock magazine slot
 
 ## Custom builds
 
@@ -869,6 +906,7 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Mechanicus focusing lens** (barrel; **rare**, 10 TV): +1 aimed, and no -2 until past ~60 m.
 - **Auto-targeter** (optic; **rare**, 12 TV): +1 on every shot, aimed or hip; it goes blind in heavy smoke or a jamming field.
 - **Heat-sink shroud** (vent; **rare**, 4 TV): it sheds 1 heat at the end of every beat he doesn't fire.
+- **Cell cradle** (magazine; **uncommon**, 1.5 TV; day 60): the player's design, day 60: a round steel socket where the pack used to go, open on both sides like the window for a revolver's cylinder. A cell's a ball, right out where his hand can get at it: a twist and it drops into his palm, and the new one snaps in. **It takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing).**
 - **Open heat sink** (vent; **rare**, 5 TV; the player's word, day 60): the gun holds 6 heat before it has to vent, not 3; he can thumb it open any time and dump all of it: the short move, not a whole beat, and anybody right in front of him gets it in the face for 5 HP; at 6 it opens by itself, and he can't shoot next beat; no use on a gun fed by a backpack: the heat's in the pack.
 - **Raked foregrip** (under-barrel; **uncommon**, 1.5 TV; day 60): it leans back toward him, so his front hand pulls the gun down while the kick's pushing it up; it sticks out underneath. **Recoil -1; -1 on quick-draws.** Comes on the **Ironside Bellona Mk I** and the **Magnum Bellona Mk II**.
 - **Motor housing, high-tolerance** (motor; **rare**, 9 TV): a natural 1 never throws the chain or burns out the motor.
@@ -933,11 +971,11 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Kasr Current:** **Mechanicus focusing lens** (barrel) · **Tac rifle stock** (stock)
 - **Kasr Crescendo:** **Wind-up drive** (action) · **Bipod** (under-barrel) · **Tac rifle stock** (stock)
 - **Ironside Lynx:** **Burst cam** (switch) · **Bullpup body** (stock) · **One-piece grip** (grip)
-- **Hell Warbrand:** **Wind-up drive** (action) · **Cell cradle** (magazine) · **Bullpup body** (stock) · **One-piece grip** (grip)
+- **Hell Warbrand:** **Wind-up drive** (action) · **Cell cradle** (magazine) · **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing · **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there
 - **Ironside Flank:** **Folding foregrip** (under-barrel) · **Brass catcher** (side rail)
 - **Rampart Picket:** **Bullpup body** (stock) · **Leather cheek-weld** (cheek rest) · **Combat scope (3.5x)** (optic)
 - **Magnum Hushpuppy:** **Heavy suppressor** (muzzle) · **Holo sight** (optic)
-- **Breach Bruiser:** **Under-grip blade** (bayonet)
+- **Breach Bruiser:** **Under-grip blade** (bayonet) · **5-shell drum** (magazine): 5 shells, and nothing else fits there
 - **Solid Barb:** **Furnace barrel** (barrel) · **Twin blades** (bayonet): two blades under the barrel: a medium blade in melee
 - **Magnum Adjutant:** **Knuckle-bow grip** (grip)
 - **Magnum Legend:** **Dead-true barrel** (barrel) · **Holo sight** (optic)
@@ -961,7 +999,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Stripper:** **Bayonet (fixed)** (bayonet)
 - **Solid Frost:** **Folding stock** (stock): folded, +1 on quick-draws · **Cheek rest** (cheek rest): +1 on aimed shots with an optic
 - **Rampart Longwatch:** **Scope** (optic): +2 on aimed shots past ~60 m
-- **Rampart Halberd:** **Fire-control scope** (optic): 1x: +1 on aimed shots inside ~30 m; 7x: +2 past it
+- **Rampart Halberd:** **Fire-control scope** (optic): 1x: +1 on aimed shots inside ~30 m; 7x: +2 past it · **Range-finder** (second sight): it's in the scope: +1 more past ~30 m
 - **Rampart Dragoon:** **4x scope** (optic): +1 on aimed shots past ~30 m, no close penalty
 - **Rampart Overwatch:** **10x scope** (optic)
 - **Breach Hush:** **Full suppressor** (muzzle): not heard past ~10 m
@@ -973,10 +1011,10 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Kasr Sentinel:** **Scope** (optic): +1 on aimed shots
 - **Kasr Augur:** **Bullpup body** (stock) · **Optic** (optic): +1 on aimed shots · **Folding foregrip** (under-barrel): +1 on the first shot of every string
 - **Hell Complete:** **Sight** (optic): +1 on aimed shots · **Grip** (grip): +1 on the first shot of every string
-- **Kasr Hailstorm:** **Bullpup body** (stock) · **Spare-pack holder** (stock): a spare pack clips on, and swapping to it is only the short move
-- **Kasr Tether:** **Laser sight** (laser)
-- **Kasr Luger:** **Hair trigger** (trigger): +1 on the first shot of every string
-- **Hell Cognis:** **Auto-locator and laser** (optic): +5 on every shot; a raw 1-3 on the first shot of a string shorts it
+- **Kasr Hailstorm:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing · **Spare-pack holder** (stock): a spare pack clips on, and swapping to it is only the short move
+- **Kasr Tether:** **Laser sight** (laser) · **Belt cord** (magazine): no pack slot: a short cord runs to one las pack on his belt
+- **Kasr Luger:** **Hair trigger** (trigger): +1 on the first shot of every string · **Belt cord** (magazine): no magazine well: a short cord runs to a las pack on his belt
+- **Hell Cognis:** **Verifying laser** (laser): it checks what the locator sees · **Auto-locator and laser** (optic): +5 on every shot; a raw 1-3 on the first shot of a string shorts it
 - **Kasr Sprinter:** **3x sight** (optic): +1 on aimed shots, 20 to 60 m
 - **Kasr Exemplar:** **Round counter** (breech): he always knows his shots: never caught empty · **3x scope** (optic): +2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m · **Better crystal** (crystal): gets through reinforced flak
 - **Solid Thunder:** **Bullpup body** (stock) · **Scrap launcher** (under-barrel): one pipe-bomb to ~40 m; refilling it is the beat's main thing
@@ -1034,7 +1072,10 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Lunchbox:** **Flick-open frame** (stock)
 - **Solid Hipshot:** **Variable scope (1-6x)** (optic) · **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Solid Stray:** **Second mouth** (magazine)
-- **Hell Daybreak:** **Intensified laser generator** (inside the gun) · **Cell cradle** (magazine) · **Open barrel** (barrel) · **Open jaws** (muzzle)
+- **Hell Daybreak:** **Intensified laser generator** (inside the gun) · **Cell cradle** (magazine) · **Open barrel** (barrel): it sits bare between two slabs of steel: nothing else fits there · **Open jaws** (muzzle): the slabs stick out past the barrel: nothing fits on the end
+- **Lasgun, Ryza Mechanicus cable pattern:** **Cable socket** (magazine): no pack slot: it only runs off a las backpack cell · **Muzzle brake** (muzzle): one piece with the barrel: a miss in a string costs no -1
+- **Magnum Warrant:** **50-round drum** (magazine): 50 rounds, in a flared well: a reload is only the short move
+- **Hell Sixfold:** **Belt cord** (magazine): no pack slot: a cord runs to a belt pack or a backpack
 - **Rampart Yeoman:** **Bipod** (under-barrel)
 - **Rampart Flatiron:** **Bullpup body** (stock) · **One-piece grip** (grip)
 - **Breach Metronome:** **Collapsible stock** (stock)

@@ -1729,8 +1729,15 @@
   "sellers": "MAF"
  },
  {
-  "name": "Hell cell (24 charges; only for hell guns built to take one)",
+  "name": "Hell cell (24 charges; for a hell gun with a cell cradle)",
   "tv": 1,
+  "cat": "ammo",
+  "rarity": "U",
+  "sellers": "MAF"
+ },
+ {
+  "name": "Las cell (36 charges; for a las gun with a cell cradle)",
+  "tv": 0.5,
   "cat": "ammo",
   "rarity": "U",
   "sellers": "MAF"
@@ -2822,6 +2829,13 @@
  },
  {
   "name": "Raked foregrip (recoil -1; -1 on quick-draws)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Cell cradle (it takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing))",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",

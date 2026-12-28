@@ -25,7 +25,7 @@ Icon weapons and finishes (the player, Ash on Ostrava day 52; DND_CODEX Part 8, 
     25% a weapon (an Icon always has one); a d10 gives the type and a hint, the DM picks the details
 Print the list for the sheet: python3 attachments.py md
 """
-import random, re
+import functools, random, re
 
 CHANCE = {"poor": 20, "steady": 25, "good": 30, "rich": 40, "wealthy": 50}
 ICON_CHANCE = {"poor": 2, "steady": 2, "good": 2, "rich": 3, "wealthy": 4}  # d100 on the main weapon; special teams +2
@@ -440,6 +440,7 @@ A = [
  ("c_rotbarrel", "Rot barrel", "R", "barrel", {"sp", "smg", "sr"}, None, None, 1, "HERETICAL (Nurgle). -4 on every shot; AP +1; the rot burns into armour like acid: every 3rd hit on the same person takes 1 off his armour level, even if the armour stopped the bullet, and it stays off for everybody till it's mended; at 0 there's a hole in it; it only burns worn armour up to carapace, nothing heavier, and not hide, force fields or vehicles; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps)", C + "the-odd-guns-parts-day-56"),
  ("c_rapture", "Rapture grip", "R", "grip", {"bp", "br", "lp", "lr", "mg", "np", "nr", "pg", "pp", "sg", "smg", "sp", "sr"}, None, None, 1, "HERETICAL (Slaanesh). when anybody grabs it, spikes come out of the guard and go right through his hand, glove and all: 5 HP, every time; while he's holding it he feels no pain (being Hurt or Badly hurt takes nothing off his rolls, and he can still sprint) and every shot's +1; once he's held it for 3 whole beats of a fight, all of it feels wonderful, the noise, the blood, the dying, even his own wounds: +2 on every roll he makes, on top of the +1; he lets go and it all stops; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps)", C + "the-odd-guns-parts-day-56"),
  ("c_mitehive", "Mite hive", "X", "optic", {"lr"}, r"kasr mandate", None, 1, "a second barrel, and a tank of mites: tiny machines that eat metal and make more of themselves; it holds 5 loads; a body he puts Down with the gun is 1 load by the next beat (they follow the light to it, eat the metal and come back; the armour and guns are scrap), and so is a gun, blade or plate he feeds it by hand, as his main thing; 1 LOAD, his short move: they go after somebody alive that he's hit this beat and eat 1 off their armour level every beat, up to carapace, nothing heavier; they come home when it's all gone or that person's Down, and they're lost if that person spends the main thing getting them off; 3 LOADS, his short move: one shot out of the top barrel, which goes off where it hits like an impact frag (2d6 + 3, AP 4, ~5 m, nobody can dive clear) and takes 1 off everybody's armour level", C + "the-odd-guns-parts-day-56"),
+ ("c_cellcradle", "Cell cradle", "U", "mag", {"lp", "lr"}, r"^(?!.*(las-lmg|las-box)).*", None, 0, "it takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing)", C + "regular-parts-priced-and-ruled-day-56"),
  ("c_twinrcv", "Twin receiver", "R", "action", {"sr"}, r"autogun", None, 1, "TWIN (a switch, free): both barrels fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull, 2 more recoil, strings of 3 at the most", C + "the-odd-guns-parts-day-56"),
  ("c_trickle", "Trickle charger", "R", "generator", {"lr", "lp"}, None, None, 1, "the pack fills itself, 5 shots for every beat he doesn't fire; left alone overnight it fills 3 dead packs as well; changing its pack takes the whole beat", C + "the-odd-guns-parts-day-56"),
  # day 57 (the player approved the draft): 11 regular melee and shield parts and 3 custom (attachments.md, Melee and shield parts)
@@ -474,7 +475,14 @@ BLOCKS = {"c_intsupp": {"muzzle"},  # parts that fill a second slot (the full-ba
 # AND a laser slot, so a gun that takes only some slots (SLOTLIMIT) has to take both.
 NEEDS_BOTH = {"c_autotarget"}
 # Parts that never share a gun (day 52): the hot-shot supercharger or the Mechanicus pattern hot-shot pack, one or the other.
-EXCLUDES = {"c_supercharge": {"a_mechpack"}, "c_cellcradle": {"a_mechpack", "a_eco", "a_hotshot"}}
+# Day 60 (the player: 'make sure some things make sense'): a cell cradle takes no packs; one beam has no string to change; a burst cam or a
+# limiter doesn't share a gun with a part that makes the string longer; a gun on a backpack has no pack to reload.
+EXCLUDES = {"c_supercharge": {"a_mechpack"}, "c_cellcradle": {"a_mechpack", "a_eco"},
+            "c_firecrystal": {"autocrystal", "repeater", "c_charger", "sear", "c_burst3", "c_twin", "c_windup", "c_charge"},
+            "c_burst3": {"autocrystal", "repeater", "c_charger", "c_windup", "sear"},
+            "limiter": {"c_superv", "c_windup", "sear"},
+            "c_burstcam": {"sear", "c_select3", "c_slide", "c_stackcoil", "c_twohammer", "c_floatbolt"},
+            "c_returnline": {"a_mechpack", "c_stockmag"}}
 # Parts that open a second slot of a kind (day 52): the rail-clad handguard's side rail takes a second laser-slot part
 # (a laser and a lumen, say; their bonuses stack). {part key: (the slot it doubles, the name of the second one)}
 OPENS = {"railclad": ("laser", "laser2")}
@@ -539,7 +547,7 @@ MTYPES = [("sh", r"shield"), ("pw", r"power (sword|axe|maul|knife|fist|mace|blad
           ("bl", r"knife|machete|cutlass|sabre|sword|cleaver|axe|shank|blade|stiletto|shovel|dagger|dirk|kukri|karambit|gladius|ninjato|falchion|scimitar|tiger claws|billhook|sickle|\bkama\b|\bsai\b|tanto|katana|wakizashi|bardiche|glaive|zweihander"),
           ("bt", r"club|maul|mace|hammer|flail|baton|prod|knuckle|girder|pick\b|pry-bar|crowbar|truncheon|cosh|morning star|pernach|\bbat\b|quarterstaff|claw-pole"),
           ("st", r"^(?!.*goad).*(\bstaff\b|\bstave\b)")]
-BUILTIN = [("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|kasr luger|hell revolver"),
+BUILTIN = [("mag", r"cable pattern|kasr tether"), ("muzzle", r"cable pattern"), ("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|kasr luger|hell revolver"),
            ("laser", r"kasr tether|cognis"), ("counter", r"exemplar"),
            ("muzzle", r"silenced|suppressed|breach hush"), ("bayonet", r"bayonet|krieg"), ("tripod", r"tripod"),
            ("barrel", r"heavy barrel|long barrel|long-barrel|stub barrel"), ("stock", r"folding stock"),
@@ -606,11 +614,11 @@ PERMANENT = {
  "Kasr Current": ["focuslens", "tacstock"],
  "Kasr Crescendo": ["c_windup", "bipod", "tacstock"],
  "Ironside Lynx": ["c_burstcam", ("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("One-piece grip", "grip", "cut from the same piece as the body: nothing else fits there")],
- "Hell Warbrand": ["c_windup", ("Cell cradle", "mag", "it takes a round hell cell, 24 charges, and nothing else: no packs"), ("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("One-piece grip", "grip", "cut from the same piece as the body: nothing else fits there")],
+ "Hell Warbrand": ["c_windup", "c_cellcradle", ("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("One-piece grip", "grip", "cut from the same piece as the body: nothing else fits there")],
  "Ironside Flank": [("Folding foregrip", "under", "+1 on the first shot of every string"), "c_brass"],
  "Rampart Picket": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), "cheekweld", "acog"],
  "Magnum Hushpuppy": ["suppressor", "holo"],
- "Breach Bruiser": ["c_gripblade"],
+ "Breach Bruiser": ["c_gripblade", ("5-shell drum", "mag", "5 shells, and nothing else fits there")],
  "Solid Barb": ["c_furnace", ("Twin blades", "bayonet", "two blades under the barrel: a medium blade in melee")],
  "Magnum Adjutant": ["knucklebow"],
  "Magnum Legend": ["c_deadtrue", "holo"],
@@ -634,7 +642,7 @@ PERMANENT = {
  "Solid Stripper": ["bayonet"],
  "Solid Frost": [("Folding stock", "stock", "folded, +1 on quick-draws"), ("Cheek rest", "cheek", "+1 on aimed shots with an optic")],
  "Rampart Longwatch": [("Scope", "optic", "+2 on aimed shots past ~60 m")],
- "Rampart Halberd": [("Fire-control scope", "optic", "1x: +1 on aimed shots inside ~30 m; 7x: +2 past it")],
+ "Rampart Halberd": [("Fire-control scope", "optic", "1x: +1 on aimed shots inside ~30 m; 7x: +2 past it"), ("Range-finder", "mount", "it's in the scope: +1 more past ~30 m")],
  "Rampart Dragoon": [("4x scope", "optic", "+1 on aimed shots past ~30 m, no close penalty")],
  "Rampart Overwatch": ["tele"],
  "Breach Hush": [("Full suppressor", "muzzle", "not heard past ~10 m")],
@@ -646,10 +654,13 @@ PERMANENT = {
  "Kasr Sentinel": [("Scope", "optic", "+1 on aimed shots")],
  "Kasr Augur": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("Optic", "optic", "+1 on aimed shots"), ("Folding foregrip", "under", "+1 on the first shot of every string")],
  "Hell Complete": [("Sight", "optic", "+1 on aimed shots"), ("Grip", "grip", "+1 on the first shot of every string")],
- "Kasr Hailstorm": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("Spare-pack holder", "stock", "a spare pack clips on, and swapping to it is only the short move")],
- "Kasr Tether": ["laser"],
- "Kasr Luger": [("Hair trigger", "trigger", "+1 on the first shot of every string")],
- "Hell Cognis": [("Auto-locator and laser", "optic", "+5 on every shot; a raw 1-3 on the first shot of a string shorts it")],
+ "Kasr Hailstorm": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("Spare-pack holder", "stockmag", "a spare pack clips on, and swapping to it is only the short move")],
+ "Kasr Tether": ["laser", ("Belt cord", "mag", "no pack slot: a short cord runs to one las pack on his belt")],
+ "Hell Sixfold": [("Belt cord", "mag", "no pack slot: a cord runs to a belt pack or a backpack")],
+ "Magnum Warrant": [("50-round drum", "mag", "50 rounds, in a flared well: a reload is only the short move")],
+ "Lasgun, Ryza Mechanicus cable pattern": [("Cable socket", "mag", "no pack slot: it only runs off a las backpack cell"), ("Muzzle brake", "muzzle", "one piece with the barrel: a miss in a string costs no -1")],
+ "Kasr Luger": [("Hair trigger", "trigger", "+1 on the first shot of every string"), ("Belt cord", "mag", "no magazine well: a short cord runs to a las pack on his belt")],
+ "Hell Cognis": [("Verifying laser", "laser", "it checks what the locator sees"), ("Auto-locator and laser", "optic", "+5 on every shot; a raw 1-3 on the first shot of a string shorts it")],
  "Kasr Sprinter": [("3x sight", "optic", "+1 on aimed shots, 20 to 60 m")],
  "Kasr Exemplar": [("Round counter", "counter", "he always knows his shots: never caught empty"), ("3x scope", "optic", "+2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m"), ("Better crystal", "crystal", "gets through reinforced flak")],
  "Solid Thunder": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("Scrap launcher", "under", "one pipe-bomb to ~40 m; refilling it is the beat's main thing")],
@@ -720,7 +731,7 @@ PERMANENT = {
  "Breach Metronome": [("Collapsible stock", "stock", "folded, Handling +1; extended, +1 on aimed shots; switching is free")],
  "Rampart Flatiron": [("Bullpup body", "stock", "short and tight: Handling +1; a fresh magazine always takes the main thing"), ("One-piece grip", "grip", "cut from the same piece as the body: nothing else fits there")],
  "Rampart Yeoman": ["bipod"],
- "Hell Daybreak": ["c_generator", ("Cell cradle", "mag", "it takes a round hell cell, 24 charges, and nothing else: no packs"), ("Open barrel", "barrel", "it sits bare between two slabs of steel: nothing else fits there"), ("Open jaws", "muzzle", "the slabs stick out past the barrel: nothing fits on the end")],
+ "Hell Daybreak": ["c_generator", "c_cellcradle", ("Open barrel", "barrel", "it sits bare between two slabs of steel: nothing else fits there"), ("Open jaws", "muzzle", "the slabs stick out past the barrel: nothing fits on the end")],
  "Solid Stray": ["c_secondmouth"],
  "Kasr Kindler": ["c_firecrystal"],
  "Hell Tinker": ["c_returnline"],
@@ -736,12 +747,128 @@ PERMANENT = {
  "Solid Poacher": ["c_burstcam"],
  "Solid Ditty": ["limiter"],
 }
-BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv"}  # names with no 'Pattern' in quotes
+BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv", "lasgun, ryza mechanicus cable pattern"}  # names with no 'Pattern' in quotes
 SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
             "stock": "stock", "stockmag": "stock", "grip": "grip", "sleeve": "grip wrap", "mag": "magazine", "trigger": "trigger", "limiter": "trigger group", "counter": "breech",
             "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "cord": "lanyard", "lug": "bayonet lug", "saddle": "side of the stock", "handguard": "handguard", "housing": "motor", "pins": "takedown pins", "gas": "gas system", "heatguard": "motor guard", "mselector": "second trigger", "generator": "inside the gun", "holster": "holster", "saddle": "side of the stock", "arc": "sight dial", "cheek": "cheek rest", "hiltgun": "hilt", "spine": "back of the blade", "ricasso": "above the guard", "face": "shield face", "palmlock": "grip"}
 MAIN_SLOTS = ("optic", "mount", "laser", "muzzle", "barrel", "under", "bayonet", "stock", "grip", "mag", "trigger", "string", "bowsight", "tracker")  # the ones a gun's stats list
 ROW = {a[0]: a for a in A}
+
+
+# WHAT MAKES SENSE ON WHAT (the player, day 60). How a gun is loaded and fired, off its own entry; then the parts that are nonsense on it, and
+# why. fits() is the one answer to "can this part go on this gun": the roller, the open slots, the workbench and the new-gun skill all ask it.
+HOW = {k: re.compile(v) for k, v in {
+    "las_smg": r"las-smg|las machine pistol|las bullpup smg|kasr (wasp|volt|crowbar|current|sterl)",
+    "wheel": r"revolver(?!-drum)|hand cannon(?!.*slugga)|hammerfall|turnstile|six shoota|magnum six\b",
+    "lever": r"\blever|ironside frontier|breach outrider|breach governess|solid deserter|rampart wake",
+    "bolt": r"bolt-action|hunting rifle|hunting stub rifle|solid stag|siege (breaker|judgement|burden|murmur)|sniper rifle|pipe rifle|ironside vesper",
+    "break": r"break-action|sawn-off|double-barrel|coachman|trefoil|siege hinge|rampart ingot|breach gavel|siege elephant|boarding pistol|junk shotgun|'scattergun'|boomstikk|pipe pistol|nailer|heavy pipe rifle|cutpurse",
+    "pump": r"\bpump\b|mainstay|duckboard|harrow|thunderclap|twinstack|carousel|ironclad|breakwater|jackknife|ironhound",
+    "clip": r"solid stripper|rampart relic|broomhandle|siege ping|solid stag|huntsman|rampart conscript|hunting (stub )?rifle(?!.*rampart scout)|pipe rifle",
+    "belt": r"solid (simoom|reaper)|rampart (tractor|zipper)",
+    "boxgun": r"ripper|drum|thresher|longshot|breach (hush|squire|foreman|bruiser|sickle|cassette|metronome|triplet)|box-fed",
+    "boxbelt": r"siege (firefly|thunderhead)|with drum",
+    "burst": r"\bburst\b|solid (trice|quickstep|poacher|grunt|ditty)|magnum leech|ironside (lynx|stutter)|rampart (redhand|rapier|triad)",
+    "slug": r"slug shotgun|breach (gavel|governess)",
+    "many": r"twin-barrel|double-barrel|double pattern|triple-barrel|four-barrel|over-under|coachman|trefoil|gavel|twinstack|thunderclap|elephant|kennel|hydra|seesaw|spinner|breach triplet|boarding pistol|junk shotgun",
+    "stubby": r"sawn-off|shotgun pistol",
+    "bullpup": r"bullpup|hailstorm|kasr (clarion|augur|plotter|volt|crowbar)|hell warbrand",
+    "shellpistol": r"boarding pistol|shot-revolver|breach magistrate",
+    "nails": r"nailer",
+    "corded": r"cable pattern|kasr tether|hell tinker|backpack",
+}.items()}
+SHELL_LOADS = {"a_manstopper", "a_dragon", "a_hellshell"}
+BULLET_LOADS = {"a_hp", "a_ap", "a_hv", "a_flat", "a_cap"}
+MAG_PARTS = {"extmag", "drum", "twinmags", "c_smokewell", "c_partnerclip", "c_box100"}
+SELF_LOADERS = {"c_floatbolt", "c_frontej", "c_gasreg", "c_burstcam", "c_stackcoil", "limiter", "c_twohammer", "c_windup", "c_slide", "c_openslide", "sear"}
+NEVER = [  # (the parts, how the gun works, why not)
+    (MAG_PARTS, {"wheel", "lever", "break", "pump", "clip", "belt"}, "it has no magazine to swap"),
+    (SELF_LOADERS, {"wheel", "lever", "bolt", "break", "pump"}, "his hand works the action, so there's nothing in there to speed up or slow down"),
+    ({"c_loosebolt", "c_bolthandle", "c_brass"}, {"wheel", "break"}, "no bolt, and nothing thrown on the floor"),
+    ({"silencer", "suppressor", "c_intsupp"}, {"wheel"}, "the noise gets out round the cylinder"),
+    ({"silencer", "suppressor", "c_intsupp", "duckbill"}, {"many"}, "it goes on one barrel, and there's more than one"),
+    ({"duckbill", "sglong"}, {"slug"}, "a slug doesn't spread"),
+    ({"shellsleeve"}, {"boxgun"}, "loose shells don't go in a box or a drum"),
+    ({"cheek", "cheekweld", "shellsleeve"}, {"stubby"}, "there's no stock to put it on"),
+    ({"c_stockmag"}, {"bullpup"}, "the works are in the stock"),
+    ({"c_cellcradle"}, {"bullpup"}, "the cell sits behind his hand, so it's fewer shots and no quicker"),
+    ({"c_burstcam", "limiter"}, {"burst"}, "it fires bursts as it is"),
+    (BULLET_LOADS | {"c_rotgland"}, {"shellpistol"}, "it fires shells, not bullets"),
+    (SHELL_LOADS, {"nails"}, "it fires nails"),
+    ({"c_twintray", "feedchute", "c_openbolt"}, {"boxbelt"}, "the belt's shut up in a box"),
+    ({"a_hotshot", "a_eco", "a_mechpack", "c_stockmag", "c_cellcradle"}, {"corded"}, "it runs off a cord, not a pack"),
+]
+
+
+@functools.lru_cache(None)
+def how(src):
+    """How this gun is loaded and fired: {'wheel', 'lever', ...}."""
+    return {k for k, rx in HOW.items() if rx.search(src)}
+
+
+def now(src, have):
+    """The gun as it is now: a las gun with the hot-shot conversion on it is a hot-shot gun, for every part after that."""
+    return src + " (hot-shot)" if "a_hotshot" in have and "hot-shot" not in src else src
+
+
+def why_not(a, gtype, src):
+    """Why this part can't go on this gun, or None if it can. Slots, gods and what's on it already are asked elsewhere."""
+    h, kinds = how(src), a[4]
+    if "las_smg" in h and gtype == "smg":  # a las gun that's an SMG: SMG furniture and las works, never bullet parts
+        if not (("smg" in kinds and kinds & {"lp", "lr"}) or kinds <= {"lp", "lr"}):
+            return "it's a las gun: no bullets, no kick, no bang"
+    elif "shellpistol" in h and a[0] in SHELL_LOADS:
+        pass
+    elif gtype not in kinds:
+        return "wrong kind of gun"
+    if a[5] is not None and not re.search(a[5], src):
+        return "not on this one"
+    return next((why for parts, ways, why in NEVER if a[0] in parts and ways & h), None)
+
+
+def fits(a, gtype, src):
+    """True if this part makes sense on this gun at all."""
+    k = (a[0], gtype, src)
+    if k not in _FIT:
+        _FIT[k] = why_not(a, gtype, src) is None
+    return _FIT[k]
+
+
+_FIT = {}
+
+
+@functools.lru_cache(None)
+def limits(src):
+    """The slots a gun with few slots takes (SLOTLIMIT), one set for each rule on it."""
+    return [ok for rx, ok in SLOTLIMIT if rx.search(src)]
+
+
+@functools.lru_cache(None)
+def _perm_keys(text):
+    """The keys of the real parts a gun comes with for good (its own shape has no key)."""
+    low = text.lower()
+    return {p for gun, ps in PERMANENT.items() for p in ps if isinstance(p, str) and (gun.lower() if gun.lower() in BARE else f"'{gun.lower()}'") in low}
+
+
+def perm_keys(text):
+    return set(_perm_keys(text))
+
+
+def pack_for(src, have=()):
+    """What a las or hell gun eats (the player, day 60): las packs; hot-shot packs once it's converted (or it's a Hell gun); las cells
+    with a cell cradle; hell cells with both. None = it runs off a backpack, so there's nothing to carry spare."""
+    have = set(have) | perm_keys(src)
+    if "c_returnline" in have or re.search(r"cable pattern", src):
+        return None
+    hot = "a_hotshot" in have or bool(re.search(r"\bhell\b|hellgun|hellpistol|hot-shot|volley", src))
+    return ("hell " if hot else "las ") + "cell" if "c_cellcradle" in have else "hot-shot pack" if hot else "las pack"
+
+
+def named(n, k=''):
+    """A card's name and kind as one gun the roller can read: ('Hell Daybreak', 'Hellpistol, built like a revolver') is
+    "Hellpistol, 'Hell Daybreak' built like a revolver". With the name last it read as two guns (day 60)."""
+    head, _, rest = k.partition(", ")
+    return f"{head}, '{n}'" + (f" {rest}" if rest else "") if k else n
 
 
 def permanent(text):
@@ -766,7 +893,7 @@ def open_slots(text):
         return []
     t, label, n, taken, src = ws[0]
     return [sl for sl in MAIN_SLOTS if sl not in taken and all(sl in ok for rx, ok in SLOTLIMIT if rx.search(src))
-            and any(a[3] == sl and t in a[4] and (a[5] is None or re.search(a[5], src)) for a in A)]
+            and any(a[3] == sl and fits(a, t, src) for a in A)]
 
 
 # Guns and blades that take no attachments (the SKIP guns, and blades the melee types miss): no slots, but each can be an
@@ -805,7 +932,7 @@ def guns_in(text, odd=False):
 
 def fitted(taken, src):
     """What a gun starts with: (slots its own parts fill, parts it has)."""
-    taken, have = set(taken), set()
+    taken, have = set(taken), perm_keys(src)  # what it comes with counts (day 60): a pin for its hair trigger, a second laser for its rail
     if "optic" in taken and re.search(r"scope|sprinter|kasr lance", src):
         have.add("scope")
     return taken, have
@@ -850,12 +977,14 @@ def may_carry(text):
 
 def one_part(gtype, src, taken, have, level, weights, skip=()):
     """One attachment that fits this gun and a free slot, rarity by wealth, fitted (taken and have updated); None if none fits."""
-    gods = gods_on(src, have)  # a gun belongs to one god at the most (the player, day 60): once it has a thing of his, nobody else's goes on it
-    cands = [a for a in A if gtype in a[4] and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
-             and all(slots_needed(a) <= ok for rx, ok in SLOTLIMIT if rx.search(src))
+    raw, src = src, now(src, have)  # converted to hot-shot, it takes a hellgun's parts from here on
+    gods = gods_on(raw, have)  # a gun belongs to one god at the most (the player, day 60): once it has a thing of his, nobody else's goes on it
+    cands = [a for a in A if fits(a, gtype, src) and free_slot(a, taken, have) and a[3] not in skip and a[0] not in have
+             and all(slots_needed(a) <= ok for ok in limits(src))
              and (a[0] not in HERETICAL or heretic_ok(GODS[a[0]]))
              and (a[0] not in GODS or not gods or gods == {GODS[a[0]]})
-             and (a[5] is None or re.search(a[5], src)) and (a[6] is None or a[6] in have)
+             and (a[6] is None or a[6] in have)
+             and (a[0] != "a_hotshot" or all(ROW[k][5] is None or re.search(ROW[k][5], now(src, {"a_hotshot"})) for k in have if k in ROW))  # nothing on it that only a las gun takes
              and not (a[3] in RELOAD_SLOTS and re.search(r"\bork\b", src))
              and not (level == "poor" and a[2] == "R") and not (BLOCKS.get(a[0], set()) & taken) and not clashes(a, have)]
     tiers = [t for t in weights if weights[t] and any(a[2] == t for a in cands)]
@@ -932,14 +1061,14 @@ def icon_note(d, chance, icon, was):
             f"IT A NAME AND A STORY: who carried it before, what's carved on it, why it matters")
 
 
-CRADLED = set()  # the guns this person rolled a cell cradle for: carry.py gives them cells, not packs (the player, day 60)
+EATS = {}  # las guns in this kit, by name, and what they eat with what they rolled: carry.py rolls the spares off it (the player, day 60)
 
 
 def describe(text, level, team, weights, icon=False, others=True):
     """One line listing what every weapon in this kit rolled, or '' if nothing. icon: the kit's first gun or blade is
     the person's Icon and gets 4 to 7 parts (d4 + 3); others=False rolls only the Icon (Sisters roll no attachments)."""
     parts = []
-    CRADLED.clear()
+    EATS.clear()
     ws = guns_in(text, odd=True)
     main = next((j for j, w in enumerate(ws) if armed(w)), None) if icon else None
     for j, (t, label, n, taken, src) in enumerate(ws):
@@ -947,14 +1076,14 @@ def describe(text, level, team, weights, icon=False, others=True):
             name = label + (f" #{i + 1}" if n > 1 else "")
             if j == main and i == 0:
                 d, got = fill(t, src, taken, level, weights)
-                CRADLED.update({name} if any(a[0] == "c_cellcradle" for a in got) else ())
+                EATS[name] = pack_for(src, {a[0] for a in got})
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"ICON {name}: " + (f"{len(got)} parts (d4 {d} + 3{'' if len(got) == d + 3 else f' = {d + 3}, all that fit'}): {bits}" if got else "no attachment slots"))
                 continue
             if not others or t is None:  # a no-slot weapon rolls nothing
                 continue
             rolls, got = roll_gun(t, src, taken, level, team, weights)
-            CRADLED.update({name} if any(a[0] == "c_cellcradle" for a in got) else ())
+            EATS[name] = pack_for(src, {a[0] for a in got})
             if got:
                 bits = "; ".join(f"{'CUSTOM ' if a[7] else ''}{a[1]} ({a[2]}: {a[8]})" for a in got)
                 parts.append(f"{name}: {bits} [d100 {', '.join(map(str, rolls))}]")

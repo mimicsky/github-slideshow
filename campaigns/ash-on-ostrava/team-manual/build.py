@@ -39,21 +39,25 @@ def rule(ru):
 parts = []
 for a in AT.A:
     e, g = rule(a[8]); parts.append(dict(k=a[0], n=a[1], s=a[3], r=a[2], p=price.get(norm(a[1]), 0), e=e, **({'g': g} if g else {}), **({'x': 1} if 'XENOS' in a[8] else {}), **({'c': 1} if a[7] else {}), **({'nd': a[6]} if a[6] else {})))
-fits, guns = [], []
+fits, guns, hots = [], [], []
 def weapon(text, item=None):
     ws = AT.guns_in(text)
     if not ws: return None
     t, _, _, taken, src = ws[0]; taken = set(taken); perm = [(n, sl, ru) for g, ps in AT.permanent(text) for n, sl, ru in ps]
     gods = AT.gods_on(text, set())                                                     # a gun belongs to one god at the most (day 60)
     both = lambda a: a[0] not in AT.NEEDS_BOTH or not (AT.BLOCKS.get(a[0], set()) & taken)
-    f = [i for i, a in enumerate(AT.A) if t in a[4] and (a[5] is None or re.search(a[5], src)) and a[3] not in taken and both(a) and (a[0] not in AT.GODS or not gods or gods == {AT.GODS[a[0]]}) and all(AT.slots_needed(a) <= ok for rx, ok in AT.SLOTLIMIT if rx.search(src))]
+    f = [i for i, a in enumerate(AT.A) if AT.fits(a, t, src) and a[3] not in taken and both(a) and (a[0] not in AT.GODS or not gods or gods == {AT.GODS[a[0]]}) and all(AT.slots_needed(a) <= ok for rx, ok in AT.SLOTLIMIT if rx.search(src))]
     if not f: return None
     if f not in fits: fits.append(f)
-    b = [[sl, n, rule(ru)[0]] for n, sl, ru in perm]
+    hot = [i for i, a in enumerate(AT.A) if i not in f and AT.fits(a, t, AT.now(src, {'a_hotshot'})) and a[0] != 'a_hotshot' and a[3] not in taken] if any(AT.A[i][0] == 'a_hotshot' for i in f) else []   # what a converted las gun can take on top (day 60)
+    if hot not in hots: hots.append(hot)
+    las = t in ('lp', 'lr') or 'las_smg' in AT.how(src); eat = {'las pack': 'las', 'las cell': 'las', None: 'back'}.get(AT.pack_for(src), 'hot') if las else ''
+    key = {n: k for k in AT.perm_keys(src) for n in (AT.ROW[k][1],)}                   # a real part it comes with has a key; its own shape has none
+    b = [[sl, n, rule(ru)[0]] + ([key[n]] if n in key else []) for n, sl, ru in perm]
     for sl in sorted(taken - {x[0] for x in b}): b.append([sl, 'Built in', 'Part of the gun.'])
-    return dict(f=fits.index(f), b=b, sc=int('optic' in taken and bool(re.search(r'scope|sprinter|kasr lance', src))))
+    return dict(f=fits.index(f), h=hots.index(hot), **({'e': eat} if eat else {}), b=b, sc=int('optic' in taken and bool(re.search(r'scope|sprinter|kasr lance', src))))
 for it in WE['items']:
-    full = (it.get('k', '') + f", '{it['n']}'") if it.get('k') else it['n']
+    full = AT.named(it['n'], it.get('k', ''))
     w = weapon(full + (' (' + it['sx'] + ')' if it.get('sx') else ''))
     if w: guns.append(dict(n=it['n'], k=it.get('k', ''), c=it['c'], r=it['r'], p=it['p'], s=it['s'], d=it['d'], **w))
 by = {g['n']: i for i, g in enumerate(guns)}
@@ -74,8 +78,9 @@ for p in crew.P:
         L[:] = [g[0] for g in L]
 sl_used = {p['s'] for p in parts} | {'laser2'} | {b[0] for g in guns for b in g['b']}
 order = [s for s in ORDER if s in sl_used] + sorted(sl_used - set(ORDER)); main = [s for s in ORDER if s in sl_used]
-json.dump(dict(parts=parts, fits=fits, guns=guns, own=own, order=order, main=main, names={s: (lambda x: x[0].upper() + x[1:])(NAMES.get(s, s)) for s in order}, ch=WE['ch'],
-     blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(set(AT.EXCLUDES.get(k, ())) | ({x for x in AT.GODS if AT.GODS[k] != AT.GODS[x]} if k in AT.GODS else set())) for k in {**AT.EXCLUDES, **AT.GODS}}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+LASONLY = sorted(a[0] for a in AT.A if a[4] and a[4] & {'lp', 'lr'} and a[5] and re.search(a[5], 'lasgun lascarbine laspistol') and not re.search(a[5], 'lasgun lascarbine laspistol (hot-shot)') and a[0] != 'a_hotshot')
+json.dump(dict(parts=parts, fits=fits, hot=hots, guns=guns, own=own, order=order, main=main, names={s: (lambda x: x[0].upper() + x[1:])(NAMES.get(s, s)) for s in order}, ch=WE['ch'],
+     blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(set(AT.EXCLUDES.get(k, ())) | (set(LASONLY) if k == 'a_hotshot' else set()) | ({x for x in AT.GODS if AT.GODS[k] != AT.GODS[x]} if k in AT.GODS else set())) for k in {**AT.EXCLUDES, **AT.GODS, 'a_hotshot': 0}}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for p in crew.P:
     st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
     p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]

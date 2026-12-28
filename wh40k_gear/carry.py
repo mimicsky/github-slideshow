@@ -269,7 +269,9 @@ def ammo_for(it, t):
                 return s, s + "s", {"ammo", "feed"}, 0
         return "feed box", "feed boxes", {"ammo", "feed"}, 0
     if t in ("lp", "lr") or re.search(r"\blas|hellgun|hellpistol|long-las", low):
-        s = "hell cell" if re.search(r"hell daybreak|hell warbrand", src) else "hot-shot pack" if re.search(r"hell|hot-shot|volley", low) else "las pack"
+        s = attachments.pack_for(src)  # what a gun eats is written once, in attachments.py (day 60)
+        if s is None:
+            return "backpack cell", "backpack cells", {"ammo"}, 0
         return s, s + "s", {"ammo"}, 0
     if t in ("pp", "pg") or "plasma" in low:
         return "plasma cell", "plasma cells", {"ammo"}, 0
@@ -522,8 +524,11 @@ def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
                 notes.append(f"{name}: none (its arrows are in the kit)")
                 continue
             s, pl, tags, shells = a
-            if name in attachments.CRADLED and s in ("las pack", "hot-shot pack"):  # he rolled a cell cradle (the player, day 60)
-                s = "las cell" if s == "las pack" else "hell cell"
+            if t in ("lp", "lr", "smg") and s.endswith((" pack", " cell")) and s != "plasma cell":  # a las gun: what it eats with what it rolled (day 60)
+                s = attachments.EATS.get(name, s)
+                if s in (None, "backpack cell"):
+                    notes.append(f"{name}: none (it runs off the cell on his back)")
+                    continue
                 pl = s + "s"
             r = random.randint(1, 4)
             got = [item("M", s, *tags, plural=pl, shells=shells) for _ in range(r)]

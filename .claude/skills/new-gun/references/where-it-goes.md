@@ -62,7 +62,11 @@ Only what's built in for good, one block each, and the script writes the line ro
 
 - What it does, then the numbers. A god's part also says *heretical* and whose.
 - The rule reads right on **any** gun, so it never talks about this one.
-- The gun's own shape (Bullpup body, One-piece stock, a drum) gets a block too, because it closes a slot.
+- **The gun's own shape** (Bullpup body, One-piece stock, a drum) gets a block too, because it closes a slot, but it's not an attachment and the card doesn't call it one:
+
+> **Part of the gun: Open jaws** (muzzle). The slabs stick out past the barrel: nothing fits on the end.
+
+- **Every closed slot has a block that says why.** He should never have to guess where a slot went.
 
 ## 4. A part's own card
 Same page, chapter "Gun parts".
@@ -86,6 +90,7 @@ Same page, chapter "Gun parts".
 | 2 | `catalogue/README.md` | One index line | `- [Submachine gun, 'Magnum Bellona Mk II' long pattern](stub.md#...) (Enyo-D, Destiny 2; day 60)` |
 | 3 | `catalogue/origins.md` | One row: where it's from | `\| Magnum Bellona Mk II \| Enyo-D, Destiny 2 \|` |
 | 4 | `attachments.py`, `PERMANENT` | The parts it comes with | `"Magnum Bellona Mk II": ["rakedfg"],` |
+| 4b | `attachments.py`, `HOW` and `NEVER` | Only if it isn't a plain magazine-fed gun, or a new part is nonsense on some kind of gun | `"wheel": r"revolver..."` |
 | 5 | `attachments.py`, list `A` | **New parts only:** the roller hands these out | `("rakedfg", "Raked foregrip", "U", "under", {...}, None, None, 0, "recoil -1; -1 on quick-draws", ...)` |
 | 6 | `catalogue/attachments.md` | New part: a table row and a bullet with its reason. Every gun: its "built in" bullet, and its name on the part's "Comes on the ..." | `- **Magnum Bellona Mk II:** **Raked foregrip** (under-barrel)` |
 | 7 | `enemies.json` (by league), or `role_weapons.py` and `bestiary/roles.md` (by job) | Name and rarity letter: who turns up with it | `["Submachine gun, 'Magnum Bellona Mk II' long pattern", "U"]` |

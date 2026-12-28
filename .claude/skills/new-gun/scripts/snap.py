@@ -15,7 +15,7 @@ walk(e,'e'); walk(p,'p'); walk(R.ROLE_WEAPONS,'r')
 memo={}                                                      # the same gun is on many lists: work it out once
 def look(s):
     if s not in memo:
-        gs=A.guns_in(s); memo[s]=[[(t,sorted(k),n) for t,l,n,k,src in gs],A.open_slots(s),[[q[1:] and [list(z) for z in q[1]]] for q in A.permanent(s)],sorted({a[0] for a in A.A for g in gs if g[0] and a[4] and g[0] in a[4] and (a[5] is None or re.search(a[5],g[4]))})]
+        gs=A.guns_in(s); memo[s]=[[(t,sorted(k),n) for t,l,n,k,src in gs],A.open_slots(s),[[q[1:] and [list(z) for z in q[1]]] for q in A.permanent(s)],sorted({a[0] for a in A.A for g in gs if g[0] and A.fits(a,g[0],g[4])})]
     return memo[s]
 r=[(pa,s,*look(s)) for pa,s in L]
 r=json.loads(json.dumps(r))

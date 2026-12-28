@@ -225,21 +225,25 @@ function find(k){
  if(own)return{k,n:own.n,base:B.guns[own.b],fit:own.f,s:own.s,own,kind:own.k,z:own.z};
  const g=B.guns.find(g=>'book:'+g.n===k);return g?{k,n:g.n,base:g,fit:[],s:g.s,own:null,kind:g.k}:null;
 }
-const partBy=k=>by[k];
+const partBy=k=>by[k],hotOnly=(G,k)=>(B.hot[G.base.h]||[]).some(i=>B.parts[i].k===k);
+/* what a las gun eats: a conversion makes it hot-shot, a cradle makes it cells */
+const eats=(G,S)=>{const e=G.base.e,c=S.have.has('c_cellcradle'),h=e==='hot'||S.have.has('a_hotshot');if(!e||G.own&&!c&&!S.have.has('a_hotshot'))return'';return e==='back'||S.have.has('c_returnline')?'the cell on his back':c?(h?'hell cells, 24 charges each':'las cells, 36 charges each'):h?'hot-shot packs':'las packs'};
 /* what sits in each slot right now, and which slots another part shuts */
 function state(G){
  const s={},shut={},have=new Set();
- G.base.b.forEach(([sl,n,e])=>s[sl]={t:'built',n,e});
+ G.base.b.forEach(([sl,n,e,k])=>s[sl]={t:'built',n,e,k});
  G.fit.forEach(([sl,n,e])=>{if(sl)s[sl]={t:'on',n,e}});
  Object.entries(cur.slots).forEach(([sl,k])=>{if(s[sl]?.t==='built')return;if(k==='none'){delete s[sl];return}const p=partBy(k);if(p)s[sl]={t:'new',n:p.n,e:p.e,k,p}});
  if(G.base.sc)have.add('scope');
- Object.values(s).forEach(x=>{if(x.k)have.add(x.k);if(B.scopes.includes(x.k)||/scope|low-light/i.test(x.n)&&x.t!=='new')have.add('scope');if(/hair trigger/i.test(x.n))have.add('hair');if(/bayonet/i.test(x.n))have.add('bayonet')});
+ Object.values(s).forEach(x=>{if(x.k)have.add(x.k);if(B.scopes.includes(x.k)||/scope|low-light/i.test(x.n)&&x.t!=='new')have.add('scope');if(/hair trigger/i.test(x.n))have.add('hair');if(/bayonet/i.test(x.n))have.add('bayonet');if(/hot-shot conversion/i.test(x.n))have.add('a_hotshot')});
+ /* parts only a hot-shot gun takes come off again with the conversion */
+ if(!have.has('a_hotshot'))Object.entries(s).forEach(([sl,x])=>{if(x.t==='new'&&hotOnly(G,x.k)){delete s[sl];have.delete(x.k)}});
  Object.entries(s).forEach(([sl,x])=>(B.blocks[x.k]||[]).forEach(o=>shut[o]=x.n));
  return{s,shut,have};
 }
 function slotsOf(G){
  const m={};B.fits[G.base.f].forEach(i=>{const p=B.parts[i];(m[p.s]??=[]).push(p)});
- const S=state(G);Object.entries(B.opens).forEach(([k,[a,b]])=>{if(S.have.has(k)&&m[a])m[b]=m[a]});
+ const S=state(G);if(S.have.has('a_hotshot'))(B.hot[G.base.h]||[]).forEach(i=>{const p=B.parts[i];(m[p.s]??=[]).push(p)});Object.entries(B.opens).forEach(([k,[a,b]])=>{if(S.have.has(k)&&m[a])m[b]=m[a]});
  [...G.base.b.map(x=>x[0]),...G.fit.map(x=>x[0]).filter(Boolean)].forEach(sl=>m[sl]??=[]);
  return{m,S,order:B.order.filter(s=>m[s])};
 }
@@ -266,11 +270,11 @@ function bench(){
  let G=find(cur.g);if(!G){cur.g='own:tamsin:Vigil';cur.slots={};G=find(cur.g)}
  const{m,S,order}=slotsOf(G);
  const owner=G.own&&D.crew.find(p=>p.id===G.own.o);
- $('top').innerHTML=`${draw(G,order,S)}<div><h2>${E(G.n)}</h2><p>${owner?E(owner.name+"'s"+(G.kind&&G.kind!==G.n?'. '+G.kind:'')):E(G.kind||G.base.r)}</p>${!G.own&&G.base.d?`<p>${E(G.base.d)}</p>`:''}<div class="nums">${G.s.filter(x=>x[0]!=='Kind').map(([k,v])=>`<div>${E(k)}<b>${E(v)}</b></div>`).join('')}</div>${G.fit.some(f=>!f[0])?`<p>Already done to it: ${E(G.fit.filter(f=>!f[0]).map(f=>f[1]).join(', '))}.</p>`:''}${wax(G.z)}</div>`;
+ $('top').innerHTML=`${draw(G,order,S)}<div><h2>${E(G.n)}</h2><p>${owner?E(owner.name+"'s"+(G.kind&&G.kind!==G.n?'. '+G.kind:'')):E(G.kind||G.base.r)}</p>${!G.own&&G.base.d?`<p>${E(G.base.d)}</p>`:''}<div class="nums">${G.s.filter(x=>x[0]!=='Kind').map(([k,v])=>`<div>${E(k)}<b>${E(v)}</b></div>`).join('')}</div>${(t=>t?`<p>It takes <b>${t}</b>.</p>`:'')(eats(G,S))}${G.fit.some(f=>!f[0])?`<p>Already done to it: ${E(G.fit.filter(f=>!f[0]).map(f=>f[1]).join(', '))}.</p>`:''}${wax(G.z)}</div>`;
  const main=order.filter(s=>B.main.includes(s)),small=order.filter(s=>!B.main.includes(s));
  const row=sl=>{
   const x=S.s[sl],sh=S.shut[sl],n=m[sl].length,open=openSlot===sl;
-  if(x?.t==='built')return`<div class="sl full" id="s-${E(sl)}"><div class="fix"><b>${E(B.names[sl])}</b><span class="v">${E(x.n)}<small>${E(x.e)}</small></span><span class="n sm">Part of the gun</span></div></div>`;
+  if(x?.t==='built')return`<div class="sl full" id="s-${E(sl)}"><div class="fix"><b>${E(B.names[sl])}</b><span class="v">${E(x.n)}<small>${E(x.e)}</small></span><span class="n sm">${x.k?'Built in for good':'Part of the gun'}</span></div></div>`;
   if(sh)return`<div class="sl full" id="s-${E(sl)}"><div class="fix"><b>${E(B.names[sl])}</b><span class="v">Taken up<small>By the ${E(sh.toLowerCase())}</small></span><span></span></div></div>`;
   const on=G.fit.find(f=>f[0]===sl);
   const opt=(k,t,d,meta,dis,pr)=>`<li><button data-sl="${E(sl)}" data-k="${E(k)}" aria-pressed="${pr}"${dis?' disabled':''}><span class="hd"><b>${E(t)}</b><small>${E(meta)}</small></span>${d?`<p>${E(d)}</p>`:''}${dis?`<p><b>${E(dis)}.</b></p>`:''}</button></li>`;

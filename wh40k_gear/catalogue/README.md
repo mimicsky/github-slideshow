@@ -54,8 +54,8 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Hot-shot conversion kit](las.md#hot-shot-conversion-kit) (a las gun becomes a hellgun-type; hot-shot packs at the normal rate)
 - [Las eco pack](las.md#las-eco-pack)
 - [Hot-shot pack, Mechanicus pattern](las.md#hot-shot-pack-mechanicus-pattern)
-- [Hell cell](las.md#hell-cell) (24 charges; the Hell Daybreak and the Hell Warbrand)
-- [Las cell](las.md#las-cell) (36 charges; no gun takes one yet)
+- [Hell cell](las.md#hell-cell) (24 charges; hell guns with a cell cradle, or converted ones)
+- [Las cell](las.md#las-cell) (36 charges; las guns with a cell cradle; what each las gun eats)
 - [Extended hot-shot pack](las.md#extended-hot-shot-pack)
 
 ## [Solid-shot and special guns (autoguns, shotguns, pistols, web, needle)](stub.md)

@@ -163,7 +163,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Hellgun, 'Hell Warbrand' beam pattern
 
-**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A hellgun platform turned into a heavy bullpup, plain black: a long square front with three windows down the side where you can see the beam charge, a handle under it, and a round cell in a socket behind the grip. It has to wake up: two shots on the first beat, then six. Shots 2, then 6, recoil 1; 24 Hot-shot, a hell cell. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers). **Cell cradle** (magazine): it takes a round hell cell, 24 charges, and nothing else: no packs. **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
+**Hellgun, 'Hell Warbrand' beam pattern** (rare, 10 TV; after the HAVOC in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A hellgun platform turned into a heavy bullpup, plain black: a long square front with three windows down the side where you can see the beam charge, a handle under it, and a round cell in a socket behind the grip. It has to wake up: two shots on the first beat, then six. Shots 2, then 6, recoil 1; 24 Hot-shot, a hell cell. **Built in, for good:** **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers). **Cell cradle** (magazine): it takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing). **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60)
 
 ### Las-SMG, 'Kasr Crowbar' pattern
 
@@ -273,15 +273,25 @@ not 30.** On the [attachment sheet](attachments.md#the-rollable-list) as a speci
 
 ## Hell cell
 
-**Hell cell** (uncommon, 1 TV; Munitorum, Mechanicus, Free Traders; the player's design, Ash on Ostrava day 60; numbers the DM's). A round hot-shot battery as big as a fist: **24 charges**, the same punch as a hot-shot pack. It goes **only in a hell gun built with a cell cradle** (the Hell Daybreak: 3 charges a shot, so 8 shots; the Hell Warbrand: 24 shots), and **those take nothing else**: no packs. It recharges like a pack.
+**Hell cell** (uncommon, 1 TV; Munitorum, Mechanicus, Free Traders; the player's design, Ash on Ostrava day 60; numbers the DM's). A round hot-shot battery as big as a fist: **24 charges**, the same punch as a hot-shot pack. It goes in **a hell gun with a [cell cradle](attachments.md)**, or a las gun with the cradle **and** the hot-shot conversion (the Hell Daybreak: 3 charges a shot, so 8 shots; the Hell Warbrand: 24 shots). A gun with a cradle takes no packs. It recharges like a pack.
 
 ## Las cell
 
-**Las cell** (uncommon, 0.5 TV; the player's design, Ash on Ostrava day 60; numbers the DM's). The las version: **36 charges**, a lasgun's punch. **Only las guns built with a cell cradle** take one, never a hell gun (the player, day 60). No gun has one yet, so no shop carries it.
+**Las cell** (uncommon, 0.5 TV; Munitorum, Mechanicus, Free Traders; the player's design, Ash on Ostrava day 60; numbers the DM's). The las version: **36 charges**, a las pack's punch. It goes in **a las gun with a cell cradle**, never a hell gun or a converted one. A gun that burns more than one charge a shot gets fewer shots out of it. It recharges like a pack.
+
+**What a las gun eats (the player, day 60):**
+
+| The gun | What it takes |
+|---|---|
+| A lasgun as it comes | las packs |
+| with the hot-shot conversion | hot-shot packs, never las |
+| with a cell cradle | las cells |
+| with both | hell cells |
+| A Hell gun | hot-shot packs; with a cradle, hell cells. It never rolls the conversion: it's hot-shot already |
 
 ### Hellpistol, 'Hell Daybreak' cell pattern
 
-**Hellpistol, 'Hell Daybreak' cell pattern** (rare, 16 TV; after the Sunshot in Destiny 2; the player's list, Ash on Ostrava day 60; numbers the DM's). **Look:** A hellpistol platform turned into a huge revolver, plain gray: two long slabs of steel, one over the other, with a bare twisted barrel in the gap between them. Where the cylinder should be there's a round black cell, as big as a fist and covered in little studs, and the bottom slab comes to a point. It squeezes three shots' worth of heat into one, so it goes through things a hellgun can't. The barrel's out in the open, so the heat goes straight out: it never has to vent. The weight sits right over his hand: Handling +1. Shots 2, recoil 1; 8 Hot-shot, a hell cell. **Built in, for good:** **Intensified laser generator** (inside the gun): 3 pack a shot: +1 on aimed shots, through ceramite-forged; a string of 3 adds 1 heat. **Cell cradle** (magazine): it takes a round hell cell, 24 charges, and nothing else: no packs. **Open barrel** (barrel): it sits bare between two slabs of steel: nothing else fits there. **Open jaws** (muzzle): the slabs stick out past the barrel: nothing fits on the end.
+**Hellpistol, 'Hell Daybreak' cell pattern** (rare, 16 TV; after the Sunshot in Destiny 2; the player's list, Ash on Ostrava day 60; numbers the DM's). **Look:** A hellpistol platform turned into a huge revolver, plain gray: two long slabs of steel, one over the other, with a bare twisted barrel in the gap between them. Where the cylinder should be there's a round black cell, as big as a fist and covered in little studs, and the bottom slab comes to a point. It squeezes three shots' worth of heat into one, so it goes through things a hellgun can't. The barrel's out in the open, so the heat goes straight out: it never has to vent. The weight sits right over his hand: Handling +1. Shots 2, recoil 1; 8 Hot-shot, a hell cell. **Built in, for good:** **Intensified laser generator** (inside the gun): 3 pack a shot: +1 on aimed shots, through ceramite-forged; a string of 3 adds 1 heat. **Cell cradle** (magazine): it takes a round cell, not a pack: a las cell (36 charges), or a hell cell (24) if it's a hell gun or it's been converted to hot-shot; a reload that keeps the old cell is only the short move (on a bullpup it's still the main thing). **Open barrel** (barrel): it sits bare between two slabs of steel: nothing else fits there. **Open jaws** (muzzle): the slabs stick out past the barrel: nothing fits on the end.
 
 ## Extended hot-shot pack
 

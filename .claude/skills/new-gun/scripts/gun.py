@@ -26,12 +26,12 @@ def load(p):
                 x = (q['key'], q['name'], RAR[q['rarity']], q['slot'], set(q['fits']), q.get('only'), None, 1 if q.get('custom') else 0, q['rule'], ''); A.A.append(x); A.ROW[q['key']] = x
     A.PERMANENT[g['name']] = g['perm']; return g
 def words(t):
-    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1'), (r'\bAP ([+-]\d)\b', r'Punch \1')): t = re.sub(a, b, t)
+    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip/snap(?: shots)?', r'\1 on hip and snap shots'), (r'([+-]\d) (hip|long) shots', r'\1 on \2 shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1'), (r'\bAP ([+-]\d)\b', r'Punch \1')): t = re.sub(a, b, t)
     t = t.replace('armour', 'armor'); return t[0].upper() + t[1:].rstrip('.') + '.'
 def built(g):
     o = []
     for k in g['perm']:
-        n, sl, ru = (A.ROW[k][1], A.ROW[k][3], A.ROW[k][8]) if isinstance(k, str) else k; m = re.match(r'HERETICAL \((\w+)\)\. ', ru); o.append([n, A.SLOTNAME.get(sl, sl), words(ru[m.end():] if m else ru), m[1] if m else ''])
+        n, sl, ru = (A.ROW[k][1], A.ROW[k][3], A.ROW[k][8]) if isinstance(k, str) else k; m = re.match(r'HERETICAL \((\w+)\)\. ', ru); o.append([n, A.SLOTNAME.get(sl, sl), words(ru[m.end():] if m else ru), m[1] if m else '', 0 if isinstance(k, str) else 1])   # the last one: 1 = the gun's own shape, not a part
     return o
 def exists(g): return next((f for f in os.listdir(CAT) if f"**{g['pattern']}**" in rd(CAT + f)), None)
 def card(g):
@@ -57,7 +57,7 @@ def check(g):
     if not g.get('use') or g['use'][0].islower(): bad.append('best use: one line, starting with a capital')
     if not (g.get('who') or g.get('who_text')): bad.append('nobody carries it: who (leagues), roles (jobs)')
     if not exists(g) and g['rarity'] != 'Epic' and not (g.get('who') or g.get('roles')): bad.append('a new gun needs who or roles, or no enemy ever turns up with it')
-    for n, sl, ru, _ in built(g):
+    for n, sl, ru, *_ in built(g):
         if len(ru) > 40 and ru[:40].lower() in d.lower(): bad.append(f'{n}: the description already says what it does')
     gods = {x[3] for x in built(g) if x[3]}
     if len(gods) > 1: bad.append(f"two gods on one gun ({', '.join(sorted(gods))}): it belongs to one at the most")
@@ -65,7 +65,7 @@ def check(g):
     if rr is None: bad.append(f"no bullet name on the front: {', '.join(ROUND)}")
     elif rr and not any(x in s.get('Rounds', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Rounds')}")
     if 'bullpup' in (g['look'] + g['how'] + g['kind']).lower() and not any(x[0] == 'Bullpup body' for x in built(g)): bad.append('a bullpup with no Bullpup body: Handling +1; a fresh magazine always takes the main thing')
-    for n, sl, ru, _ in built(g):
+    for n, sl, ru, *_ in built(g):
         if re.search(r'counted|already|included', ru, re.I): bad.append(f"{n}: 'already' or 'counted in' reads wrong on another gun; say it in the Kick box")
         if re.search(r'\b(kill|Down)\b', ru) and re.search(r'\breload|loads?\b', ru) and not any(q['name'] == n and q.get('kill_ok') for q in g['new']): bad.append(f"{n}: a kill can't load a gun")
     for q in g['new']:
@@ -97,7 +97,7 @@ def add(g):
             k = '  "name": "Heavy foregrip (+2 aimed; misses -2; Handling -1)",'; i = pools.rindex(' {\n', 0, pools.index(k)); pools = pools[:i] + ' ' + json.dumps({'name': f"{q['name']} ({q['rule']})", 'tv': q['tv'], 'cat': 'mod', 'rarity': RAR[q['rarity']], 'sellers': q.get('sellers', 'MBF')}, indent=1, ensure_ascii=False).replace('\n', '\n ') + ',\n' + pools[i:]
     line = f' "{g["name"]}": [' + ', '.join(json.dumps(k, ensure_ascii=False) if isinstance(k, str) else '(' + ', '.join(json.dumps(x, ensure_ascii=False) for x in k) + ')' for k in g['perm']) + '],'
     if g['perm']: py = re.sub(r'^ "' + re.escape(g['name']) + r'": \[.*\],$', lambda m: line, py, count=1, flags=re.M) if f' "{g["name"]}": [' in py else put(py, ' "Solid Stray": [', line + '\n')
-    wr(W + 'attachments.py', py); b = f"- **{g['name']}:** " + ' · '.join(f'**{n}** ({sl})' for n, sl, _, _ in built(g)); i = next((i for i, x in enumerate(md) if x.startswith(f"- **{g['name']}:**")), None)
+    wr(W + 'attachments.py', py); b = f"- **{g['name']}:** " + ' · '.join(f'**{n}** ({sl})' for n, sl, *_ in built(g)); i = next((i for i, x in enumerate(md) if x.startswith(f"- **{g['name']}:**")), None)
     if not g['perm']: pass
     elif i is None: md.insert(at('- **Solid Stray:**') + 1, b)
     else: md[i] = b

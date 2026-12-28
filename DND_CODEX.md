@@ -2140,7 +2140,13 @@ the entry that comes up in play.
 already hot-shot can take a hot-shot conversion kit: **it becomes a hellgun-type gun.** It **hits one step harder**
 (a lasgun hits like a hellgun) and **takes only hot-shot packs, used at the normal rate** (30 shots; 40 extended):
 the smaller pack is the cost, so there's **no double drain and no extra heat** (dropped day 47). A smith fits it or
-takes it out in an hour (catalogue las.md, Hot-shot conversion kit).
+takes it out in an hour (catalogue las.md, Hot-shot conversion kit). **A converted gun is a hellgun for every part after
+that** (the player, day 60): it takes a hellgun's parts, no las pack fits it, and a Hell gun never rolls the conversion.
+
+**What a las gun eats (the player, Ash on Ostrava day 60):** as it comes, **las packs**; converted, **hot-shot packs**; with a
+**cell cradle** (a part any las or hell gun can have but a machine gun, a bullpup or a corded one), **las cells** (36 charges); with both, **hell cells**
+(24). A Hell gun takes hot-shot packs, or hell cells with a cradle. **Reloading a cradle and keeping the old cell is only the short move**
+(a bullpup's still the main thing); fast reloads are as normal (Pack sizes, Two kinds of reload).
 
 #### Drop-prone guns
 
