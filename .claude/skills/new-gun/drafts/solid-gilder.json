@@ -1,0 +1,57 @@
+{
+ "name": "Solid Gilder",
+ "pattern": "Autogun, 'Solid Gilder' pattern",
+ "after": "Auric Disabler",
+ "game": "Destiny 2",
+ "kind": "Autogun",
+ "rarity": "Rare",
+ "tv": 10,
+ "day": 60,
+ "chapter": 3,
+ "s": [
+  [
+   "Damage",
+   "2d6 + 3"
+  ],
+  [
+   "Punch",
+   "4"
+  ],
+  [
+   "Shots",
+   "5"
+  ],
+  [
+   "Kick",
+   "2"
+  ],
+  [
+   "Rounds",
+   "39 Auto"
+  ]
+ ],
+ "look": "An autogun platform turned into a palace ornament: black and gold in stripes, like the sun coming through a blind, with bright blue-green on both grips. There's a pale round glass in the side of it, and you can watch the wire spin inside.",
+ "how": "Every bullet leaves on a string. It only ever kicks one way, straight up, so it's easy to hold down.",
+ "parts": [
+  "handstop",
+  {
+   "key": "c_snarenew",
+   "name": "Snare spool (new)",
+   "rarity": "Rare",
+   "tv": 0,
+   "slot": "muzzle",
+   "custom": true,
+   "fits": [
+    "smg",
+    "sp",
+    "sr"
+   ],
+   "rule": "every shot drags a loop of wire, and a hit leaves it on them, even if armour stops the bullet; 3 loops on one person tie his legs: no short move, no sprint and no diving clear till he cuts loose (his short move with a blade in hand, his main thing without one); hit two people in one string and they're tied to each other, and neither gets more than ~3 m from the other till one of them cuts it; STR 40 or more just snaps it; a spool lasts one magazine",
+   "why": "a drum of hair-thin steel wire behind the muzzle; every bullet pulls a loop of it out, and the loop goes round whatever it hits"
+  }
+ ],
+ "use": "Stopping somebody from getting away",
+ "who": [],
+ "who_text": "Cultists, raiders, pirates, traitors, elites",
+ "short": "front grip; snare spool: 3 hits tie his legs, and two people can be tied together; strings of 5; 39 rounds"
+}
