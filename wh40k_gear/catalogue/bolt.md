@@ -92,7 +92,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ## Bolt pistol, 'Throne Herald' pattern
 
-**Bolt pistol, 'Throne Herald' pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **A sidearm that throws bolts.** Strings of 2, recoil 3; STR 20; 8 rounds. It's usually found with two magazines: ordinary bolts, and storm bolt rounds that hit like a frag (any bolt gun can fire them). **Built in, for good:** **Muzzle brake** (muzzle): a chain miss costs no -1; the flash places him after his first string. (The recoil is the real number: don't add 2.)
+**Bolt pistol, 'Throne Herald' pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A bolt pistol platform turned into something for a chapel: thick cream-colored casing with a green crest painted on the side, a red panel under the barrel, bronze fittings, and a smooth pale grip. **A sidearm that throws bolts.** Strings of 2, recoil 3; STR 20; 8 rounds. It's usually found with two magazines: ordinary bolts, and storm bolt rounds that hit like a frag (any bolt gun can fire them). **Built in, for good:** **Muzzle brake** (muzzle): a chain miss costs no -1; the flash places him after his first string. (The recoil is the real number: don't add 2.)
 
 ## Storm bolter, 'Throne Armageddon' pattern
 
