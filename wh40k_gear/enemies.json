@@ -6,7 +6,7 @@
     "C"
    ],
    [
-    "Rattler (scrap SMG)",
+    "Scrap SMG, 'Solid Rattler' pattern",
     "C"
    ],
    [
@@ -102,11 +102,11 @@
     "U"
    ],
    [
-    "Gutter SMG (scrap)",
+    "Scrap SMG, 'Magnum Gutter' pattern",
     "C"
    ],
    [
-    "Grease gun (scrap SMG)",
+    "Scrap SMG, 'Magnum Grease Gun' pattern",
     "C"
    ],
    [
@@ -114,15 +114,15 @@
     "U"
    ],
    [
-    "Autogun, 'Twelve' pattern (scrap)",
+    "Autogun, 'Solid Twelve' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Bottle-opener' pattern (scrap)",
+    "Autogun, 'Solid Bottle-opener' pattern (scrap)",
     "C"
    ],
    [
-    "Bullpup autogun, 'Thunder' pattern (scrap)",
+    "Bullpup autogun, 'Solid Thunder' pattern (scrap)",
     "U"
    ],
    [
@@ -270,7 +270,7 @@
     "U"
    ],
    [
-    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
     "C"
    ],
    [
@@ -282,7 +282,7 @@
     "U"
    ],
    [
-    "Rotary SMG, 'Hive Spinner' pattern",
+    "Rotary SMG, 'Ironside Hive Spinner' pattern",
     "U"
    ],
    [
@@ -458,7 +458,7 @@
     "R"
    ],
    [
-    "Las-SMG, 'Sterl' pattern",
+    "Las-SMG, 'Kasr Sterl' pattern",
     "U"
    ],
    [
@@ -662,7 +662,7 @@
     "R"
    ],
    [
-    "Grenade launcher, 'Blightmother' pattern",
+    "Grenade launcher, 'Bastion Blightmother' pattern",
     "R"
    ],
    [
@@ -722,31 +722,31 @@
     "U"
    ],
    [
-    "Stub rifle, 'Teapot' pattern (scrap)",
+    "Stub rifle, 'Ironside Teapot' pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "Submachine gun, 'Ironside Seamstress' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Rattlecan' pattern (scrap)",
+    "Autogun, 'Solid Rattlecan' pattern (scrap)",
     "C"
    ],
    [
-    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "Break-action rifle, 'Rampart Ingot' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Ditty' burst pattern (scrap)",
+    "Autogun, 'Solid Ditty' burst pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "Submachine gun, 'Ironside Alleycat' pattern (scrap)",
     "C"
    ],
    [
-    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "Lever-action autogun, 'Solid Deserter' pattern (scrap)",
     "C"
    ]
   ],
@@ -1508,7 +1508,7 @@
     "U"
    ],
    [
-    "Burst pistol, 'Ironside Trice' pattern",
+    "Burst pistol, 'Solid Trice' pattern",
     "U"
    ],
    [
@@ -1556,15 +1556,15 @@
     "U"
    ],
    [
-    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "Stub pistol, 'Ironside Hatpin' pattern (scrap)",
     "C"
    ],
    [
-    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "Autopistol, 'Solid Poacher' twin pattern (scrap)",
     "C"
    ],
    [
-    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "Hand cannon, 'Magnum Blacksmith' pattern (scrap)",
     "C"
    ]
   ]
@@ -1576,7 +1576,7 @@
     "C"
    ],
    [
-    "Rattler (scrap SMG)",
+    "Scrap SMG, 'Solid Rattler' pattern",
     "C"
    ],
    [
@@ -1632,7 +1632,7 @@
     "U"
    ],
    [
-    "Auto-revolver, 'Hammerfall' pattern, stub barrel",
+    "Auto-revolver, 'Solid Hammerfall' pattern, stub barrel",
     "U"
    ],
    [
@@ -1696,11 +1696,11 @@
     "U"
    ],
    [
-    "Gutter SMG (scrap)",
+    "Scrap SMG, 'Magnum Gutter' pattern",
     "C"
    ],
    [
-    "Grease gun (scrap SMG)",
+    "Scrap SMG, 'Magnum Grease Gun' pattern",
     "C"
    ],
    [
@@ -1716,15 +1716,15 @@
     "C"
    ],
    [
-    "Autogun, 'Twelve' pattern (scrap)",
+    "Autogun, 'Solid Twelve' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Bottle-opener' pattern (scrap)",
+    "Autogun, 'Solid Bottle-opener' pattern (scrap)",
     "C"
    ],
    [
-    "Bullpup autogun, 'Thunder' pattern (scrap)",
+    "Bullpup autogun, 'Solid Thunder' pattern (scrap)",
     "U"
    ],
    [
@@ -1860,7 +1860,7 @@
     "U"
    ],
    [
-    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
     "C"
    ],
    [
@@ -1872,7 +1872,7 @@
     "U"
    ],
    [
-    "Rotary SMG, 'Hive Spinner' pattern",
+    "Rotary SMG, 'Ironside Hive Spinner' pattern",
     "U"
    ],
    [
@@ -2044,7 +2044,7 @@
     "R"
    ],
    [
-    "Las-SMG, 'Sterl' pattern",
+    "Las-SMG, 'Kasr Sterl' pattern",
     "U"
    ],
    [
@@ -2296,31 +2296,31 @@
     "U"
    ],
    [
-    "Stub rifle, 'Teapot' pattern (scrap)",
+    "Stub rifle, 'Ironside Teapot' pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "Submachine gun, 'Ironside Seamstress' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Rattlecan' pattern (scrap)",
+    "Autogun, 'Solid Rattlecan' pattern (scrap)",
     "C"
    ],
    [
-    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "Break-action rifle, 'Rampart Ingot' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Ditty' burst pattern (scrap)",
+    "Autogun, 'Solid Ditty' burst pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "Submachine gun, 'Ironside Alleycat' pattern (scrap)",
     "C"
    ],
    [
-    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "Lever-action autogun, 'Solid Deserter' pattern (scrap)",
     "C"
    ]
   ],
@@ -2571,7 +2571,7 @@
     "U"
    ],
    [
-    "Speedloader and spare Hammerfall cylinder",
+    "Speedloader and spare Solid Hammerfall cylinder",
     "U"
    ],
    [
@@ -2583,7 +2583,7 @@
     "R"
    ],
    [
-    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "Auto-revolver, 'Solid Hammerfall' pattern, long barrel",
     "R"
    ],
    [
@@ -2670,7 +2670,7 @@
      "U"
     ],
     [
-     "Hammerfall long barrel + chainsword",
+     "Solid Hammerfall long barrel + chainsword",
      "U"
     ],
     [
@@ -2900,7 +2900,7 @@
    ],
    "gunslinger": [
     [
-     "Gunslinger: two Hammerfall stub revolvers",
+     "Gunslinger: two Solid Hammerfall stub revolvers",
      "U"
     ],
     [
@@ -3037,7 +3037,7 @@
     "U"
    ],
    [
-    "Auto-revolver, 'Hammerfall' pattern, stub barrel",
+    "Auto-revolver, 'Solid Hammerfall' pattern, stub barrel",
     "U"
    ],
    [
@@ -3105,7 +3105,7 @@
     "U"
    ],
    [
-    "Burst pistol, 'Ironside Trice' pattern",
+    "Burst pistol, 'Solid Trice' pattern",
     "U"
    ],
    [
@@ -3141,15 +3141,15 @@
     "U"
    ],
    [
-    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "Stub pistol, 'Ironside Hatpin' pattern (scrap)",
     "C"
    ],
    [
-    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "Autopistol, 'Solid Poacher' twin pattern (scrap)",
     "C"
    ],
    [
-    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "Hand cannon, 'Magnum Blacksmith' pattern (scrap)",
     "C"
    ]
   ]
@@ -3161,7 +3161,7 @@
     "C"
    ],
    [
-    "Rattler (scrap SMG)",
+    "Scrap SMG, 'Solid Rattler' pattern",
     "C"
    ],
    [
@@ -3213,7 +3213,7 @@
     "U"
    ],
    [
-    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "Auto-revolver, 'Solid Hammerfall' pattern, long barrel",
     "U"
    ],
    [
@@ -3445,7 +3445,7 @@
     "U"
    ],
    [
-    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
     "C"
    ],
    [
@@ -3457,7 +3457,7 @@
     "U"
    ],
    [
-    "Rotary SMG, 'Hive Spinner' pattern",
+    "Rotary SMG, 'Ironside Hive Spinner' pattern",
     "U"
    ],
    [
@@ -3629,7 +3629,7 @@
     "R"
    ],
    [
-    "Las-SMG, 'Sterl' pattern",
+    "Las-SMG, 'Kasr Sterl' pattern",
     "U"
    ],
    [
@@ -3689,7 +3689,7 @@
     "U"
    ],
    [
-    "Boarding SMG, Navy 'Gyre' pattern",
+    "Boarding SMG, Navy 'Ironside Gyre' pattern",
     "U"
    ],
    [
@@ -3889,31 +3889,31 @@
     "U"
    ],
    [
-    "Stub rifle, 'Teapot' pattern (scrap)",
+    "Stub rifle, 'Ironside Teapot' pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Seamstress' pattern (scrap)",
+    "Submachine gun, 'Ironside Seamstress' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Rattlecan' pattern (scrap)",
+    "Autogun, 'Solid Rattlecan' pattern (scrap)",
     "C"
    ],
    [
-    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "Break-action rifle, 'Rampart Ingot' pattern (scrap)",
     "C"
    ],
    [
-    "Autogun, 'Ditty' burst pattern (scrap)",
+    "Autogun, 'Solid Ditty' burst pattern (scrap)",
     "C"
    ],
    [
-    "Submachine gun, 'Alleycat' pattern (scrap)",
+    "Submachine gun, 'Ironside Alleycat' pattern (scrap)",
     "C"
    ],
    [
-    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "Lever-action autogun, 'Solid Deserter' pattern (scrap)",
     "C"
    ]
   ],
@@ -4214,7 +4214,7 @@
      "R"
     ],
     [
-     "Bosun: chainsword + Hammerfall long barrel",
+     "Bosun: chainsword + Solid Hammerfall long barrel",
      "U"
     ],
     [
@@ -4428,7 +4428,7 @@
      "U"
     ],
     [
-     "Gunslinger: two Hammerfall long revolvers",
+     "Gunslinger: two Solid Hammerfall long revolvers",
      "C"
     ],
     [
@@ -4547,7 +4547,7 @@
     "C"
    ],
    [
-    "Auto-revolver, 'Hammerfall' pattern, long barrel",
+    "Auto-revolver, 'Solid Hammerfall' pattern, long barrel",
     "U"
    ],
    [
@@ -4623,7 +4623,7 @@
     "U"
    ],
    [
-    "Burst pistol, 'Ironside Trice' pattern",
+    "Burst pistol, 'Solid Trice' pattern",
     "U"
    ],
    [
@@ -4663,15 +4663,15 @@
     "U"
    ],
    [
-    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "Stub pistol, 'Ironside Hatpin' pattern (scrap)",
     "C"
    ],
    [
-    "Autopistol, 'Poacher' twin pattern (scrap)",
+    "Autopistol, 'Solid Poacher' twin pattern (scrap)",
     "C"
    ],
    [
-    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "Hand cannon, 'Magnum Blacksmith' pattern (scrap)",
     "C"
    ]
   ]
@@ -4855,7 +4855,7 @@
     "U"
    ],
    [
-    "Grenade launcher, 'Thumper' pattern",
+    "Grenade launcher, 'Bastion Thumper' pattern",
     "U"
    ],
    [
@@ -4927,7 +4927,7 @@
     "U"
    ],
    [
-    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
     "C"
    ],
    [
@@ -4939,7 +4939,7 @@
     "U"
    ],
    [
-    "Rotary SMG, 'Hive Spinner' pattern",
+    "Rotary SMG, 'Ironside Hive Spinner' pattern",
     "U"
    ],
    [
@@ -5143,7 +5143,7 @@
     "R"
    ],
    [
-    "Las-SMG, 'Sterl' pattern",
+    "Las-SMG, 'Kasr Sterl' pattern",
     "U"
    ],
    [
@@ -5215,7 +5215,7 @@
     "U"
    ],
    [
-    "Lucius-pattern 'Ironclad' shotgun",
+    "Lucius-pattern 'Breach Ironclad' shotgun",
     "R"
    ],
    [
@@ -5395,7 +5395,7 @@
     "R"
    ],
    [
-    "Grenade launcher, 'Blightmother' pattern",
+    "Grenade launcher, 'Bastion Blightmother' pattern",
     "R"
    ],
    [
@@ -6001,7 +6001,7 @@
      "U"
     ],
     [
-     "Gunslinger: two Hammerfall stub revolvers",
+     "Gunslinger: two Solid Hammerfall stub revolvers",
      "C"
     ],
     [
@@ -6142,11 +6142,11 @@
     "R"
    ],
    [
-    "Officer's las luger",
+    "Officer's laspistol, 'Kasr Luger' pattern",
     "R"
    ],
    [
-    "Commissar's laspistol, 'Exemplar' pattern",
+    "Commissar's laspistol, 'Kasr Exemplar' pattern",
     "R"
    ],
    [
@@ -6214,7 +6214,7 @@
     "U"
    ],
    [
-    "Burst pistol, 'Ironside Trice' pattern",
+    "Burst pistol, 'Solid Trice' pattern",
     "U"
    ],
    [
@@ -6310,7 +6310,7 @@
     "C"
    ],
    [
-    "Holdout stub pistol, 'Cutpurse' pattern",
+    "Holdout stub pistol, 'Ironside Cutpurse' pattern",
     "C"
    ],
    [
@@ -6318,15 +6318,15 @@
     "C"
    ],
    [
-    "Pump shotgun, 'Harrow' pattern",
+    "Pump shotgun, 'Breach Harrow' pattern",
     "C"
    ],
    [
-    "Service stub pistol, 'Steadfast' pattern",
+    "Service stub pistol, 'Ironside Steadfast' pattern",
     "C"
    ],
    [
-    "Pocket revolver, 'Trinity' pattern",
+    "Pocket revolver, 'Ironside Trinity' pattern",
     "C"
    ],
    [
@@ -6346,7 +6346,7 @@
     "U"
    ],
    [
-    "Stamped submachine gun, 'Munitorum Mk I' pattern",
+    "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
     "U"
    ],
    [
@@ -6390,7 +6390,7 @@
     "U"
    ],
    [
-    "Grease gun (scrap SMG)",
+    "Scrap SMG, 'Magnum Grease Gun' pattern",
     "U"
    ],
    [
@@ -6446,23 +6446,23 @@
     "C"
    ],
    [
-    "Stub rifle, 'Teapot' pattern (scrap)",
+    "Stub rifle, 'Ironside Teapot' pattern (scrap)",
     "C"
    ],
    [
-    "Stub pistol, 'Hatpin' pattern (scrap)",
+    "Stub pistol, 'Ironside Hatpin' pattern (scrap)",
     "C"
    ],
    [
-    "Break-action rifle, 'Ingot' pattern (scrap)",
+    "Break-action rifle, 'Rampart Ingot' pattern (scrap)",
     "C"
    ],
    [
-    "Lever-action autogun, 'Deserter' pattern (scrap)",
+    "Lever-action autogun, 'Solid Deserter' pattern (scrap)",
     "C"
    ],
    [
-    "Hand cannon, 'Blacksmith' pattern (scrap)",
+    "Hand cannon, 'Magnum Blacksmith' pattern (scrap)",
     "C"
    ]
   ],
@@ -6763,15 +6763,15 @@
    ],
    "bow master": [
     [
-     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 metal arrows",
+     "Bow hunter: recurve bow, 'Hunter Reedhawk' pattern + a quiver of 20 metal arrows",
      "C"
     ],
     [
-     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 15 metal and 5 steel arrows",
+     "Bow hunter: recurve bow, 'Hunter Reedhawk' pattern + a quiver of 15 metal and 5 steel arrows",
      "U"
     ],
     [
-     "Bow hunter: recurve bow, 'Reedhawk' pattern + a quiver of 20 steel arrows and 2 scrap explosive arrows",
+     "Bow hunter: recurve bow, 'Hunter Reedhawk' pattern + a quiver of 20 steel arrows and 2 scrap explosive arrows",
      "R"
     ]
    ],
@@ -7051,7 +7051,7 @@
     "U"
    ],
    [
-    "Rotary SMG, 'Hive Spinner' pattern",
+    "Rotary SMG, 'Ironside Hive Spinner' pattern",
     "U"
    ],
    [
@@ -7187,7 +7187,7 @@
     "R"
    ],
    [
-    "Las-SMG, 'Sterl' pattern",
+    "Las-SMG, 'Kasr Sterl' pattern",
     "U"
    ],
    [
@@ -7259,7 +7259,7 @@
     "U"
    ],
    [
-    "Lucius-pattern 'Ironclad' shotgun",
+    "Lucius-pattern 'Breach Ironclad' shotgun",
     "R"
    ],
    [
@@ -7987,7 +7987,7 @@
      "U"
     ],
     [
-     "Gunslinger: two Nocturne Ember heavy laspistols",
+     "Gunslinger: two Kasr Nocturne Ember heavy laspistols",
      "R"
     ],
     [
@@ -8100,7 +8100,7 @@
     "U"
    ],
    [
-    "Officer's las luger",
+    "Officer's laspistol, 'Kasr Luger' pattern",
     "U"
    ],
    [
@@ -8108,7 +8108,7 @@
     "U"
    ],
    [
-    "Commissar's laspistol, 'Exemplar' pattern",
+    "Commissar's laspistol, 'Kasr Exemplar' pattern",
     "R"
    ],
    [
@@ -8168,7 +8168,7 @@
     "U"
    ],
    [
-    "Burst pistol, 'Ironside Trice' pattern",
+    "Burst pistol, 'Solid Trice' pattern",
     "U"
    ],
    [

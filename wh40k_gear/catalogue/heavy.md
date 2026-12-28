@@ -61,9 +61,9 @@ ship's door (the Valkyrie's would take one). **Strings of 10, recoil 0, suppress
 belts). **It runs hot, counted by shots: every 30 shots the barrel must be swapped** (the player: a real swap, not a
 vent): **with the spare barrel it carries, a beat; with no spare, it has to cool for 2 beats.**
 
-## Missile launcher, 'Siege Dirge' pattern
+## Missile launcher, 'Bastion Dirge' pattern
 
-**Missile launcher, 'Siege Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A missile launcher platform turned into a dead bird. The front opens like a long, broken beak, the grips are claws bound in red cord, and purple light leaks out of it all down the back. **He fires it at the sky.** Ordinary frag missiles, ~5 m. One shot, a beat to reload; 4 missiles. **Built in, for good:** **Overhead fuse-setter** (sight dial): the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling.
+**Missile launcher, 'Bastion Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A missile launcher platform turned into a dead bird. The front opens like a long, broken beak, the grips are claws bound in red cord, and purple light leaks out of it all down the back. **He fires it at the sky.** Ordinary frag missiles, ~5 m. One shot, a beat to reload; 4 missiles. **Built in, for good:** **Overhead fuse-setter** (sight dial): the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling.
 
 ## Heavy belt stubber, 'Siege Firefly' pattern
 
@@ -82,7 +82,7 @@ special belt beside a standard one and switch with the lever.) A standard belt i
   Against **flak or less**, a **solid hit drops one extra step**. They flatten on hard plate:
   **carapace and heavier shrug them** (worse than a standard belt against armour).
 - **Inferno belt** (uncommon, 3 TV; Munitorum, Mechanicus, Free Traders): incendiary rounds, the
-  Nocturne Ember's ignite: **a hit on a raw 17+ sets the target alight** (next beat they spend it
+  Kasr Nocturne Ember's ignite: **a hit on a raw 17+ sets the target alight** (next beat they spend it
   putting the fire out or drop a step; anything flammable nearby can catch). Armour as a standard belt.
 - **Tungsten-core belt** (rare, 6 TV; Munitorum, Mechanicus, Free Traders): armour-piercing.
   **Gets through heavy carapace at any range** (the standard belt's weakness); ceramite-forged and
@@ -107,9 +107,9 @@ feeds **heavy belt stubber belts from a box mag through an LMG-style feed tray**
 - **Hits as a heavy belt stubber:** gets through flak and carapace; heavy carapace shrugs it at range. **Suppression** as the heavy belt stubber (-2 on the target's shots while it fires; counts once).
 - **Belts:** any heavy belt stubber belt, the special belts included.
 
-## Twin-linked heavy belt stubber, 'Bullgryn' pattern
+## Twin-linked heavy belt stubber, 'Bone'ead Bullgryn' pattern
 
-**Twin-linked heavy belt stubber, 'Bullgryn' pattern** (player design, Ash on Ostrava day 45; rare, ~12 TV;
+**Twin-linked heavy belt stubber, 'Bone'ead Bullgryn' pattern** (player design, Ash on Ostrava day 45; rare, ~12 TV;
 Munitorum, black market, Free Traders). Named for the Ogryn shock troops. Two heavy belt stubber barrels side by
 side firing twice as fast, fed from a **belt box** that sits underneath and feeds up into the guns. A
 **skeleton chainsaw-style handgrip** at the back, a **horizontal handle** at the front, a **carry handle** on

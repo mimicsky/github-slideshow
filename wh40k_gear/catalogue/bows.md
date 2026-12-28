@@ -9,9 +9,9 @@ as a thrown weapon: codex Part 8, Strength behind the blow). **Arrows are carrie
 it is free. **After a fight, each unbroken arrow is found on a d6 4-6.** **Bows and crossbows have three slots: string, sight and tracker** ([Bow parts](#bow-parts-day-48); day 48: before
 it they had none); arrows roll in the load slot ([attachment sheet](attachments.md#the-rollable-list)).
 
-## Recurve bow, 'Reedhawk' pattern
+## Recurve bow, 'Hunter Reedhawk' pattern
 
-**Recurve bow, 'Reedhawk' pattern** (common, 0.5 TV, DM's price; feral-world traders, poachers' markets, black market).
+**Recurve bow, 'Hunter Reedhawk' pattern** (common, 0.5 TV, DM's price; feral-world traders, poachers' markets, black market).
 A light, fast bow. **Strings of 2** (nock and draw fast). **-2 past ~40 m.** Silent, no recoil, STR 50+ counts (above).
 Feral worlders, poachers and quiet hunters carry it.
 
@@ -22,9 +22,9 @@ Pulleys and cams: more power and accuracy, less speed. **Needs STR 30+ to draw**
 can't use it. **Strings of 1.** **Hits harder: the arrow goes one armour step further** (stacks with STR 50+). **+1 on
 aimed shots**; **-2 past ~60 m.** Silent, no recoil. Slots as a bow: string, sight and tracker (Bow parts, below).
 
-## Stake crossbow, 'Condemnor' pattern
+## Stake crossbow, 'Hunter Condemnor' pattern
 
-**Stake crossbow, 'Condemnor' pattern** (rare, 10 TV; Ecclesiarchy, Free Traders; the player's pick, Ash on Ostrava day 48, after Darktide's Sisters
+**Stake crossbow, 'Hunter Condemnor' pattern** (rare, 10 TV; Ecclesiarchy, Free Traders; the player's pick, Ash on Ostrava day 48, after Darktide's Sisters
 Novitiate and their Condemnor stake thrower; in the lore the Condemnor is a witch-hunter's weapon whose stakes carry
 psychic-disrupting cores). A compact crossbow firing blessed, silver-cored stakes. It has its own stakes, not arrows.
 - **One stake a beat; re-spanning it is the short move.** **Silent,** no recoil. **6 stakes** in its quiver; picked up

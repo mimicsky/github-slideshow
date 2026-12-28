@@ -6,7 +6,7 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 
 
 **Every bolter has a STR need (set by the player, Ash on Ostrava day 48).** **Bolt pistols 20 · the bolt-pipe 25 ·
-the Sororitas bolt pistol 15 · the bolt carbine and the Sororitas boltgun 25 · boltguns, combi-bolters, the Condemnor boltgun and the 'Breacher' bolt-shotgun 30 · the storm bolter 30 with two hands, 40 one-handed · the Guard heavy
+the Sororitas bolt pistol 15 · the bolt carbine and the Sororitas boltgun 25 · boltguns, combi-bolters, the Condemnor boltgun and the 'Throne Breacher' bolt-shotgun 30 · the storm bolter 30 with two hands, 40 one-handed · the Guard heavy
 bolter none braced or on a tripod, 50 from the hip.** Astartes bolters as their entry says (braced only, -4). **Under
 the need he can still fire it, badly: -2 on every shot and +1 recoil** (the kick throws him about; unlike a bow, which
 he can't draw at all).
@@ -130,7 +130,7 @@ boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilit
 **Condemnor boltgun, 'Throne Inquest' pattern** (rare, 55 TV; Inquisition, Ecclesiarchy, Free Traders; the lore's
 witch-hunter's gun, drafted with the player, day 48). **A boltgun with a stake crossbow on top.** As a boltgun, **STR
 30.** **One stake loaded: firing it is the main thing; loading the next is the short move.** **The stake is the
-[Condemnor's](bows.md#stake-crossbow-condemnor-pattern):** a hit on a psyker drops an extra step and stops his powers
+[Condemnor's](bows.md#stake-crossbow-hunter-condemnor-pattern):** a hit on a psyker drops an extra step and stops his powers
 next beat; a solid hit near a wall pins him. **Who carries it:** zealots and leaders (witch-hunters; rare).
 
 ## Officer's bolt carbine, 'Throne Patrician' pattern
@@ -152,9 +152,9 @@ written with the player, Ash on Ostrava day 48, after Darktide's: it fires by ho
 - **A 20-round box magazine** (a spare is 0.3 TV; codex Gear rules, Magazines).
 - **Who carries it:** veterans; traitor elites (rare).
 
-## Bolt-shotgun, 'Breacher' pattern
+## Bolt-shotgun, 'Throne Breacher' pattern
 
-**Bolt-shotgun, 'Breacher' pattern** (player design, rare, 10 TV). A short,
+**Bolt-shotgun, 'Throne Breacher' pattern** (player design, rare, 10 TV). A short,
 single-shot breech-loader that fires one bolt round as a slug: hits like a
 boltgun. **Recoil:** at most 2 shots a beat; the second shot only if the first
 roll was 10 or more (raw), otherwise the beat is spent recovering. **Simple:**

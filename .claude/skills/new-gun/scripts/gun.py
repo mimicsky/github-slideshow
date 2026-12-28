@@ -14,6 +14,7 @@ def wr(f, t): open(f, 'w', encoding='utf-8').write(t)
 RAR = {'Common': 'C', 'Uncommon': 'U', 'Rare': 'R', 'Epic': 'X'}; WHO = {'cultist': 'cultists', 'raider': 'raiders', 'pirate': 'pirates', 'traitor': 'traitors', 'traitor_elite': 'elites'}
 FAM = {'Ironside': ('2d6 + 2', '1', 'stub'), 'Magnum': ('2d6 + 5', '2', 'heavy stub'), 'Solid': ('2d6 + 3', '4', 'auto'), 'Rampart': ('2d6 + 5', '5', 'heavy auto'), 'Kasr': ('2d6 + 3', '3', 'las'), 'Hell': ('2d6 + 5', '6', 'hot-shot')}
 FITS = {'smg': 'SMGs', 'sr': 'autoguns and stub rifles', 'sp': 'stub pistols', 'sg': 'shotguns', 'lr': 'las rifles', 'lp': 'las pistols', 'hs': 'heavy belt stubbers', 'gl': 'grenade launchers', 'bp': 'bolt pistols', 'br': 'boltguns', 'nr': 'needle rifles'}
+ROUND = {'Ironside': 'Stub', 'Solid': 'Auto', 'Magnum': 'Heavy stub', 'Rampart': 'Heavy auto', 'Siege': 'Heavy belt', 'Breach': 'Shells', 'Kasr': 'Las', 'Hell': 'Hot-shot', 'Throne': 'Bolt', 'Sol': 'Plasma', 'Bastion': ('Grenade', 'Missile'), 'Cinder': '', 'Hunter': '', 'Asp': '', "Bone'ead": ''}
 def load(p):
     g = json.load(open(p, encoding='utf-8')); g['new'] = []; g['perm'] = []
     for q in g['parts']:
@@ -36,7 +37,7 @@ def exists(g): return next((f for f in os.listdir(CAT) if f"**{g['pattern']}**" 
 def card(g):
     sl = [A.SLOTNAME.get(s, s) for s in A.open_slots(g['pattern'])]; sl = [s[0].upper() + s[1:] if i == 0 else s for i, s in enumerate(sl)]
     who = g.get('who_text') or ', '.join(WHO[w] for w in g['who'])
-    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], d=g['look'] + ' ' + g['how'], m=[], ab=[], a=g['after'] + ', ' + g['game'], u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
+    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], d=g['look'] + ' ' + g['how'], m=[], ab=[], a=g['after'] + (', ' + g['game'] if g['game'] else ''), u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
 def check(g):
     bad = []; s = dict(g['s']); f = exists(g); allc = ''.join(rd(CAT + x) for x in os.listdir(CAT))
     print(('FIXING' if f else 'NEW:') + f" {g['pattern']}" + (f' in {f}' if f else ''))
@@ -44,6 +45,10 @@ def check(g):
     if ' platform' not in g['look']: bad.append("the look should start 'A ... platform turned into ...'")
     fam = FAM.get(g['name'].split()[0])
     if fam and g['kind'].lower().find('laspistol') < 0 and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
+    w = g['name'].split()[0]; rr = ROUND.get(w)
+    if rr is None: bad.append(f"no bullet name on the front: {', '.join(ROUND)}")
+    elif rr and not any(x in s.get('Rounds', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Rounds')}")
+    if 'bullpup' in (g['look'] + g['how'] + g['kind']).lower() and not any(x[0] == 'Bullpup body' for x in built(g)): bad.append('a bullpup with no Bullpup body: Handling +1; a fresh magazine always takes the main thing')
     for n, sl, ru, _ in built(g):
         if re.search(r'counted|already|included', ru, re.I): bad.append(f"{n}: 'already' or 'counted in' reads wrong on another gun; say it in the Kick box")
         if re.search(r'\b(kill|Down)\b', ru) and re.search(r'\breload|loads?\b', ru): bad.append(f"{n}: a kill can't load a gun")
@@ -57,7 +62,7 @@ def add(g):
     s = dict(g['s']); f = exists(g) or g['file']; new = not exists(g); day = g.get('day', '?')
     def ref(q): return next(p for p in g['new'] if p['key'] == q)
     parts = ' '.join(f"**{n}** ({sl}): {('heretical, ' + god + chr(39) + 's; ') if god else ''}{ru[0].lower() if not ru[0].isdigit() else ru[0]}{ru[1:]}" for n, sl, ru, god in built(g))
-    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; after {'' if g['after'].startswith('The ') else 'the '}{g['after']} in {g['game']}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Kick']}; {s['Rounds']}. **Built in, for good:** {parts}" + (f" ({g['note']})" if g.get('note') else '')
+    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; {('after ' + ('' if g['after'].startswith('The ') else 'the ') + g['after'] + ' in ' + g['game']) if g['game'] else g['after'].lower()}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Kick']}; {s['Rounds']}. **Built in, for good:** {parts}" + (f" ({g['note']})" if g.get('note') else '')
     t = rd(CAT + f)
     if new: t = put(t, g['before'], f"### {g['pattern']}\n\n{e}\n\n")
     else: t = re.sub(r'^\*\*' + re.escape(g['pattern']) + r'\*\*[^\n]*(?:\n(?!\n|#|- )[^\n]*)*', lambda m: e, t, count=1, flags=re.M)
@@ -94,6 +99,10 @@ def add(g):
         a, b = f' "{x}": [', f'- **{x}:** '; assert rw.count(a) == 1 and rm.count(b) == 1, f'no job called {x}'
         rw = rw.replace(a, a + f'("{g["pattern"]}", "{RAR[g["rarity"]]}"), '); rm = rm.replace(b, b + f"{g['pattern']} ({g['rarity'].lower()}); ")
     wr(W + 'role_weapons.py', rw); wr(W + 'bestiary/roles.md', rm)
+    t = rd(CAT + 'origins.md'); ch = ['Pistols', 'Submachine guns', 'Shotguns', 'Autoguns and stub rifles', 'Battle rifles and sniper rifles', 'Las guns and hellguns', 'Bolt weapons', 'Plasma, melta and fire', 'Machine guns and heavy weapons', 'Bows and crossbows', 'Scrap guns']; row = f"| {g['name']} | {card(g)['a']} |"      # where it comes from
+    if f"| {g['name']} |" in t: t = re.sub(r'^\| ' + re.escape(g['name']) + r' \|.*$', lambda m: row, t, flags=re.M)
+    elif g['chapter'] < 11: h = f"## {ch[g['chapter']]}\n\n| Gun | Based on |\n|---|---|\n"; assert t.count(h) == 1; t = t.replace(h, h + row + '\n')
+    wr(CAT + 'origins.md', t)
     import subprocess
     t = "import sys,json;sys.dont_write_bytecode=True;sys.path.insert(0,%r);import attachments as A;p=%r;x=dict(A.permanent(p));assert x,'IT TURNS UP WITH NOTHING ON IT';print('turns up with',[(n,s) for n,s,_ in list(x.values())[0]]);print(len(A.open_slots(p)),'slots open:',A.open_slots(p));e=json.load(open(%r));import role_weapons as R;c=[k for k in e if isinstance(e[k],dict) and any(y[0]==p for l in ('weapon','sidearm') for y in e[k].get(l,[]))]+[k for k in R.ROLE_WEAPONS if any(y[0]==p for y in R.ROLE_WEAPONS[k])];print('carried by',c);assert c,'NOBODY CARRIES IT'" % (W, g['pattern'], W + 'enemies.json')
     o = subprocess.run([sys.executable, '-B', '-c', t], capture_output=True, text=True); print(o.stdout + o.stderr)

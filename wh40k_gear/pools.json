@@ -133,7 +133,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Las-SMG, 'Sterl' pattern (side-mounted pack; 6-shot chains, misses don't penalise the chain; 2 hits = 1 vs carapace; eats packs)",
+  "name": "Las-SMG, 'Kasr Sterl' pattern (side-mounted pack; 6-shot chains, misses don't penalise the chain; 2 hits = 1 vs carapace; eats packs)",
   "tv": 3,
   "cat": "las",
   "rarity": "U",
@@ -154,7 +154,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Heavy laspistol, 'Nocturne Ember' pattern (side pack, long barrel; ignites on a raw 17+; heavy trigger: -1 quick-draw, chains of 3 max)",
+  "name": "Heavy laspistol, 'Kasr Nocturne Ember' pattern (side pack, long barrel; ignites on a raw 17+; heavy trigger: -1 quick-draw, chains of 3 max)",
   "tv": 14,
   "cat": "las",
   "rarity": "R",
@@ -308,70 +308,70 @@
   "sellers": "B"
  },
  {
-  "name": "Stub rifle, 'Teapot' pattern (scrap) (a gas bottle for a magazine; strings of 4; the lid pops off on a 1)",
+  "name": "Stub rifle, 'Ironside Teapot' pattern (scrap) (a gas bottle for a magazine; strings of 4; the lid pops off on a 1)",
   "tv": 0.75,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Seamstress' pattern (scrap) (a flywheel off a sewing machine; strings of 5, recoil 4; the belt slips on a 1)",
+  "name": "Submachine gun, 'Ironside Seamstress' pattern (scrap) (a flywheel off a sewing machine; strings of 5, recoil 4; the belt slips on a 1)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Stub pistol, 'Hatpin' pattern (scrap) (an oil-filter silencer; one shot a beat; +1 aimed; the filter splits on a 1)",
+  "name": "Stub pistol, 'Ironside Hatpin' pattern (scrap) (an oil-filter silencer; one shot a beat; +1 aimed; the filter splits on a 1)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Autopistol, 'Poacher' twin pattern (scrap) (two barrels on one trigger; autogun rounds; five pulls; one side hangs on a 1)",
+  "name": "Autopistol, 'Solid Poacher' twin pattern (scrap) (two barrels on one trigger; autogun rounds; five pulls; one side hangs on a 1)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Autogun, 'Rattlecan' pattern (scrap) (a welded-in magazine, fed two at a time; strings of 5; something shakes loose on a 1)",
+  "name": "Autogun, 'Solid Rattlecan' pattern (scrap) (a welded-in magazine, fed two at a time; strings of 5; something shakes loose on a 1)",
   "tv": 0.75,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Break-action rifle, 'Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; +1 aimed; Handling -1; it spits back on a 1)",
+  "name": "Break-action rifle, 'Rampart Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; +1 aimed; Handling -1; it spits back on a 1)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Autogun, 'Ditty' burst pattern (scrap) (a clock gear for a trigger: bursts of 3 at recoil 2; the gear sticks on a 1)",
+  "name": "Autogun, 'Solid Ditty' burst pattern (scrap) (a clock gear for a trigger: bursts of 3 at recoil 2; the gear sticks on a 1)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; it runs away on a 1)",
+  "name": "Submachine gun, 'Ironside Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; it runs away on a 1)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Lever-action autogun, 'Deserter' pattern (scrap) (a real Guard barrel on a door hinge; +1 aimed past ~30 m; strings of 2; the lever comes off on a 1)",
+  "name": "Lever-action autogun, 'Solid Deserter' pattern (scrap) (a real Guard barrel on a door hinge; +1 aimed past ~30 m; strings of 2; the lever comes off on a 1)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Hand cannon, 'Blacksmith' pattern (scrap) (one block of steel; +1 aimed; strings of 2, recoil 2; Handling -1; it spits sideways on a 1)",
+  "name": "Hand cannon, 'Magnum Blacksmith' pattern (scrap) (one block of steel; +1 aimed; strings of 2, recoil 2; Handling -1; it spits sideways on a 1)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
@@ -476,14 +476,14 @@
   "sellers": "B"
  },
  {
-  "name": "Auto-revolver, 'Hammerfall' pattern, stub barrel (8-round cylinder, autogun rounds; hold-trigger chains up to 8, no hit bonuses in the chain)",
+  "name": "Auto-revolver, 'Solid Hammerfall' pattern, stub barrel (8-round cylinder, autogun rounds; hold-trigger chains up to 8, no hit bonuses in the chain)",
   "tv": 2,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Auto-revolver, 'Hammerfall' pattern, long barrel (as stub; +1 on single aimed shots past 20 m)",
+  "name": "Auto-revolver, 'Solid Hammerfall' pattern, long barrel (as stub; +1 on single aimed shots past 20 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -532,14 +532,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Boarding SMG, Navy 'Gyre' pattern (gyro: no recoil in zero-g; caseless; strings of 8)",
+  "name": "Boarding SMG, Navy 'Ironside Gyre' pattern (gyro: no recoil in zero-g; caseless; strings of 8)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "BF"
  },
  {
-  "name": "Rotary SMG, 'Hive Spinner' pattern (spin up a beat, then strings of 12; 60-round drum; loud)",
+  "name": "Rotary SMG, 'Ironside Hive Spinner' pattern (spin up a beat, then strings of 12; 60-round drum; loud)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
@@ -588,7 +588,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Stamped submachine gun, 'Munitorum Mk I' pattern (mass-produced stub SMG; safe and auto only, strings of 8; wire stock; threaded muzzle; cannibalise two into one)",
+  "name": "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern (mass-produced stub SMG; safe and auto only, strings of 8; wire stock; threaded muzzle; cannibalise two into one)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
@@ -791,7 +791,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Lucius-pattern 'Ironclad' shotgun (heavy pump; tight choke, recoil 0; Slam jams only on 1-3)",
+  "name": "Lucius-pattern 'Breach Ironclad' shotgun (heavy pump; tight choke, recoil 0; Slam jams only on 1-3)",
   "tv": 4,
   "cat": "stub",
   "rarity": "R",
@@ -840,7 +840,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Bolt-shotgun, 'Breacher' pattern (single-shot breech, loose bolt rounds; 1-2 shots a beat by recoil)",
+  "name": "Bolt-shotgun, 'Throne Breacher' pattern (single-shot breech, loose bolt rounds; 1-2 shots a beat by recoil)",
   "tv": 10,
   "cat": "bolt",
   "rarity": "R",
@@ -952,7 +952,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Macragge service pistol (Ultramarines; heavy stub, 12 rounds, laser/light module, compensator)",
+  "name": "Service pistol, 'Magnum Macragge' pattern (Ultramarines; heavy stub, 12 rounds, laser/light module, compensator)",
   "tv": 35,
   "cat": "stub",
   "rarity": "X",
@@ -1113,14 +1113,14 @@
   "sellers": "AF"
  },
  {
-  "name": "Plasma blaster, twin-cell 'Lumen' pattern (2 cells; chains up to 4; heat 1 per 4 shots; pistol punch)",
+  "name": "Plasma blaster, twin-cell 'Sol Lumen' pattern (2 cells; chains up to 4; heat 1 per 4 shots; pistol punch)",
   "tv": 35,
   "cat": "plasma",
   "rarity": "R",
   "sellers": "AF"
  },
  {
-  "name": "Plasma pistol, 'Needle' pattern (compact, long barrel; slow heat: 1 per 4 shots; 12 shots a cell; lighter punch)",
+  "name": "Plasma pistol, 'Sol Needle' pattern (compact, long barrel; slow heat: 1 per 4 shots; 12 shots a cell; lighter punch)",
   "tv": 18,
   "cat": "plasma",
   "rarity": "R",
@@ -1232,7 +1232,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Hose-fed hand flamer, 'Pyre' pattern (Mechanicus regulator: ~10 m line or ~4 m fan; 10 bursts; the tank can't burst)",
+  "name": "Hose-fed hand flamer, 'Cinder Pyre' pattern (Mechanicus regulator: ~10 m line or ~4 m fan; 10 bursts; the tank can't burst)",
   "tv": 18,
   "cat": "flame",
   "rarity": "R",
@@ -1281,7 +1281,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Twin-linked heavy belt stubber, 'Bullgryn' pattern (brutes only, STR 50+; strings of 16, -1 a shot, no sight; -3 suppression; belt box, 3 strings, 2 beats to seat)",
+  "name": "Twin-linked heavy belt stubber, 'Bone'ead Bullgryn' pattern (brutes only, STR 50+; strings of 16, -1 a shot, no sight; -3 suppression; belt box, 3 strings, 2 beats to seat)",
   "tv": 12,
   "cat": "heavy",
   "rarity": "R",
@@ -4277,21 +4277,21 @@
   "sellers": "MAF"
  },
  {
-  "name": "Pump shotgun, 'Harrow' pattern (6-shell tube; no attachment slots)",
+  "name": "Pump shotgun, 'Breach Harrow' pattern (6-shell tube; no attachment slots)",
   "tv": 0.75,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MB"
  },
  {
-  "name": "Service stub pistol, 'Steadfast' pattern (12-round mag; threaded barrel only)",
+  "name": "Service stub pistol, 'Ironside Steadfast' pattern (12-round mag; threaded barrel only)",
   "tv": 0.75,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MB"
  },
  {
-  "name": "Pocket revolver, 'Trinity' pattern (tiny 3-shot revolver; +2 to hide; no attachment slots)",
+  "name": "Pocket revolver, 'Ironside Trinity' pattern (tiny 3-shot revolver; +2 to hide; no attachment slots)",
   "tv": 0.4,
   "cat": "stub",
   "rarity": "C",
@@ -4305,7 +4305,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Recurve bow, 'Reedhawk' pattern (silent; strings of 2; -2 past ~40 m)",
+  "name": "Recurve bow, 'Hunter Reedhawk' pattern (silent; strings of 2; -2 past ~40 m)",
   "tv": 0.5,
   "cat": "bow",
   "rarity": "C",
@@ -4326,7 +4326,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Stake crossbow, 'Condemnor' pattern (silver-cored stakes: a hit on a psyker +1 step and no powers next beat; a solid hit near a wall pins; 6 stakes; silent)",
+  "name": "Stake crossbow, 'Hunter Condemnor' pattern (silver-cored stakes: a hit on a psyker +1 step and no powers next beat; a solid hit near a wall pins; 6 stakes; silent)",
   "tv": 10,
   "cat": "bow",
   "rarity": "R",
@@ -4361,14 +4361,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Burst pistol, 'Ironside Trice' pattern (3-round bursts; 15-round mag; full slots)",
+  "name": "Burst pistol, 'Solid Trice' pattern (3-round bursts; 15-round mag; full slots)",
   "tv": 2,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Holdout stub pistol, 'Cutpurse' pattern (derringer: one round, +3 to hide)",
+  "name": "Holdout stub pistol, 'Ironside Cutpurse' pattern (derringer: one round, +3 to hide)",
   "tv": 0.25,
   "cat": "stub",
   "rarity": "C",
@@ -4564,14 +4564,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Gutter SMG (scrap) (heavy stub)",
+  "name": "Scrap SMG, 'Magnum Gutter' pattern (heavy stub)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Grease gun (scrap SMG) (heavy stub)",
+  "name": "Scrap SMG, 'Magnum Grease Gun' pattern (heavy stub)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
@@ -4648,21 +4648,21 @@
   "sellers": "MB"
  },
  {
-  "name": "Autogun, 'Twelve' pattern (scrap) (based on the AK-12)",
+  "name": "Autogun, 'Solid Twelve' pattern (scrap) (based on the AK-12)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Autogun, 'Bottle-opener' pattern (scrap) (based on the Galil)",
+  "name": "Autogun, 'Solid Bottle-opener' pattern (scrap) (based on the Galil)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Bullpup autogun, 'Thunder' pattern (scrap) (based on the Groza)",
+  "name": "Bullpup autogun, 'Solid Thunder' pattern (scrap) (based on the Groza)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "U",
@@ -5523,14 +5523,14 @@
   "sellers": "MAF"
  },
  {
-  "name": "Commissar's laspistol, 'Exemplar' pattern (ornate; round counter, better crystal, 3x scope built in)",
+  "name": "Commissar's laspistol, 'Kasr Exemplar' pattern (ornate; round counter, better crystal, 3x scope built in)",
   "tv": 10,
   "cat": "las",
   "rarity": "R",
   "sellers": "MF"
  },
  {
-  "name": "Officer's las luger (no slots; +2 shots a string; hair trigger, ghost rings, wooden grip built in)",
+  "name": "Officer's laspistol, 'Kasr Luger' pattern (no slots; +2 shots a string; hair trigger, ghost rings, wooden grip built in)",
   "tv": 8,
   "cat": "las",
   "rarity": "R",
@@ -5992,7 +5992,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Grenade launcher, 'Highcrag' flat-shot pattern (front grip; the grenade flies flat: dive 17; Handling +1)",
+  "name": "Grenade launcher, 'Bastion Highcrag' flat-shot pattern (front grip; the grenade flies flat: dive 17; Handling +1)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
@@ -6076,7 +6076,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Grenade launcher, 'Blightmother' pattern (front grip; heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
+  "name": "Grenade launcher, 'Bastion Blightmother' pattern (front grip; heretical, Nurgle: leaves a pool of rot for 3 beats; it whispers)",
   "tv": 22,
   "cat": "launcher",
   "rarity": "R",
@@ -6139,7 +6139,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Pistol grenade launcher, 'Handful' pattern (one-handed, one grenade; rides in a holster)",
+  "name": "Pistol grenade launcher, 'Bastion Handful' pattern (one-handed, one grenade; rides in a holster)",
   "tv": 5,
   "cat": "launcher",
   "rarity": "U",
@@ -6370,7 +6370,7 @@
   "sellers": "B"
  },
  {
-  "name": "Grenade launcher, 'Ninefold' false-light pattern (heretical, Tzeentch: they see the grenade land in the wrong place; magazine of 5; front grip; it whispers)",
+  "name": "Grenade launcher, 'Bastion Ninefold' false-light pattern (heretical, Tzeentch: they see the grenade land in the wrong place; magazine of 5; front grip; it whispers)",
   "tv": 18,
   "cat": "launcher",
   "rarity": "R",
@@ -6384,7 +6384,7 @@
   "sellers": "B"
  },
  {
-  "name": "Missile launcher, 'Siege Dirge' pattern (overhead fuse-setter fitted: frag missiles burst above, open-topped cover does not count)",
+  "name": "Missile launcher, 'Bastion Dirge' pattern (overhead fuse-setter fitted: frag missiles burst above, open-topped cover does not count)",
   "tv": 30,
   "cat": "heavy",
   "rarity": "R",
@@ -6398,7 +6398,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Grenade launcher, 'Voltaic Snare' pattern (arc-stake rack fitted: two stakes make a shock fence for 4 beats; stakes are picked up and used again)",
+  "name": "Grenade launcher, 'Bastion Voltaic Snare' pattern (arc-stake rack fitted: two stakes make a shock fence for 4 beats; stakes are picked up and used again)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
@@ -7021,7 +7021,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Grenade launcher, 'Thumper' pattern (based on the M320A1)",
+  "name": "Grenade launcher, 'Bastion Thumper' pattern (based on the M320A1)",
   "tv": 5,
   "cat": "launcher",
   "rarity": "U",

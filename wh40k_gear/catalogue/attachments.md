@@ -66,7 +66,7 @@ so the two always match. Each row links to the full entry; **custom rows** link 
 poor C80/U20, steady C70/U25/R5, good C55/U35/R10, rich C40/U45/R15, wealthy C25/U50/R25; **poor never rare**), then
 **one attachment of that rarity that fits the gun and a free slot** (one per slot; a gun's own scope, drum, silencer
 or bayonet already fills its slot). Then roll again. A part that needs another (an offset sight needs a scope, a
-pressure pin needs a hair trigger) only comes once the first is on. **Every weapon rolls** (a gun with **no attachment slots**, like the 'Harrow' farmer's pump, the 'Trinity' pocket revolver or the 'Cutpurse' holdout, rolls only special ammo and a taped flashlight (tape needs no slot), as does the officer's las luger; the hell revolver takes only an optic, a laser or lumen, and special loads; the 'Steadfast' service pistol only its threaded barrel and ammo; a gunslinger's pair, a
+pressure pin needs a hair trigger) only comes once the first is on. **Every weapon rolls** (a gun with **no attachment slots**, like the 'Breach Harrow' farmer's pump, the 'Ironside Trinity' pocket revolver or the 'Ironside Cutpurse' holdout, rolls only special ammo and a taped flashlight (tape needs no slot), as does the officer's 'Kasr Luger'; the hell revolver takes only an optic, a laser or lumen, and special loads; the 'Ironside Steadfast' service pistol only its threaded barrel and ammo; a gunslinger's pair, a
 rifle and a sidearm, a machete and a shield). **Melee weapons roll too** (the player, day 47); **26 more melee parts added day 48** (psyker staffs now roll too) (kit.md, Melee attachments (day 48)). **43 more parts added day 52** (the player approved all 43 from [the draft](attachments-draft.md): 34 gun parts, four of them for pistols only, and 9 melee parts; full entries with their flavour: [New parts (day 52)](#new-parts-the-player-day-52)). **Three custom parts too** (the player's design, day 52; rare): the hot-shot supercharger, the scan-lock targeter and the auto-sensor ([Custom builds, The player's designs](#the-players-designs-day-52)).
 
 **Handling** (codex Gear rules, day 48): every '+X or -X on swapping' below is the part's Handling (plus Handling also adds to every string's first shot and +1 m a point to the short move and run and gun; +4 or more fires a two-handed gun one-handed at -2; minus Handling hurts swaps only; parts add up, no cap). Aim aids (the laser sight, the CQC scope) keep their own swap bonus.
@@ -783,10 +783,10 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Rot gland** (magazine; **rare**) *(Custom, not traditional: no trader carries this.)*: something soft and alive, grown round the magazine. It has to be fed. Only cultists and traitors have one. **HERETICAL (Nurgle). it wets every bullet: a hit costs 5 more HP at the start of their next beat, once a beat (antitoxin or a medic's patch stops it); it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Magnum Nettle**.
 - **Blood cup** (grip; **rare**) *(Custom, not traditional: no trader carries this.)*: a little bowl of hammered brass under the hand, always wet. The Inquisition burns people for less. **HERETICAL (Khorne). when it puts somebody Down he gets 5 HP back, once a beat, never above his full HP; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Magnum Leech**, the **Rampart Redhand**.
 - **Whispering bolt** (action; **rare**) *(Custom, not traditional: no trader carries this.)*: a bolt with something written inside it in blue. Nobody's read it and slept well. **HERETICAL (Tzeentch). every hit puts its round back in the magazine; a miss uses it up; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Siege Murmur**.
-- **False-light cradle** (feed; **rare**) *(Custom, not traditional: no trader carries this.)*: a cradle of blue glass that hums as the grenade goes in. Everybody watching sees it land, and nobody sees it land in the same place. **HERETICAL (Tzeentch). everybody near sees the grenade land where it isn't: a CON save against 13 (a purity seal helps), or he dives right onto it and takes the whole blast; pass it and he can dive clear as normal; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Ninefold**.
+- **False-light cradle** (feed; **rare**) *(Custom, not traditional: no trader carries this.)*: a cradle of blue glass that hums as the grenade goes in. Everybody watching sees it land, and nobody sees it land in the same place. **HERETICAL (Tzeentch). everybody near sees the grenade land where it isn't: a CON save against 13 (a purity seal helps), or he dives right onto it and takes the whole blast; pass it and he can dive clear as normal; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Bastion Ninefold**.
 - **Red leash** (grip wrap; **rare**) *(Custom, not traditional: no trader carries this.)*: a strip of red hide wound round the grip. It tightens when he bleeds, and he likes it. **HERETICAL (Khorne). being hurt makes him better with it, not worse: Hurt is +1 on his shots, not -1, and Badly hurt is +2, not -2; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Rampart Redhand**.
 - **Sweet-thorn cylinder** (magazine; **rare**) *(Custom, not traditional: no trader carries this.)*: a cylinder of something like coral, with a thorn growing in every chamber. It hurts, and then it doesn't, and then it really does. **HERETICAL (Slaanesh). every hit leaves a thorn in them; the third in the same person sets them all off: + 10 damage, and he loses his next short move; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Magnum Bramble**.
-- **Blight cradle** (feed; **rare**) *(Custom, not traditional: no trader carries this.)*: a cradle grown shut with black mould. The grenades come out of it wet. **HERETICAL (Nurgle). where the grenade bursts it leaves a pool of rot ~3 m wide for 3 beats: anybody in it takes 5 HP a beat, whatever he's wearing (a CON save against 13 stops it for that beat), and somebody who goes Down in it leaves another; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Blightmother**.
+- **Blight cradle** (feed; **rare**) *(Custom, not traditional: no trader carries this.)*: a cradle grown shut with black mould. The grenades come out of it wet. **HERETICAL (Nurgle). where the grenade bursts it leaves a pool of rot ~3 m wide for 3 beats: anybody in it takes 5 HP a beat, whatever he's wearing (a CON save against 13 stops it for that beat), and somebody who goes Down in it leaves another; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps).** Comes on the **Bastion Blightmother**.
 
 **Custom** (41):
 
@@ -795,9 +795,9 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Chapel bell** (breech; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a silver bell the size of a fingernail, hung inside the breech. The last round out rings it. **Rings when the gun runs dry: every friend within ~20 m gets +1 on his next roll (+2 on a break check); everybody else hears he's empty too.** Comes on the **Rampart Relic**.
 - **Furnace barrel** (barrel; **uncommon**) *(Custom, not traditional: no trader carries this.)*: heater coils wound round the barrel. Ordinary bullets come out red-hot. **Bullets come out glowing: a solid hit burns on, 3 more damage at the start of their next beat unless somebody digs it out; Dirty after ~20 shots.** Comes on the **Solid Barb**.
 - **Snare spool** (muzzle; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a drum of hair-thin wire clamped under the muzzle. Each bullet pulls a length of it along. **Every shot drags a line of wire: a solid hit snags them, -1 on everything next beat and no sprint; a spool lasts one fight.** Comes on the **Solid Gilder**.
-- **Overhead fuse-setter** (sight dial; **rare**) *(Custom, not traditional: no trader carries this.)*: a dial on the sight that sets the fuse for the distance, so an ordinary round goes off above their heads. **The round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling.** Comes on the **Siege Dirge**.
+- **Overhead fuse-setter** (sight dial; **rare**) *(Custom, not traditional: no trader carries this.)*: a dial on the sight that sets the fuse for the distance, so an ordinary round goes off above their heads. **The round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling.** Comes on the **Bastion Dirge**.
 - **Shatter crown** (muzzle; **rare**) *(Custom, not traditional: no trader carries this.)*: a crown of hard teeth on the muzzle. It cuts grooves in every round on the way out, and the round comes apart in whatever it hits. **Scores each round so it breaks up when it hits: anyone within ~2 m of the target takes half; AP 1 less.** Comes on the **Siege Firefly**.
-- **Arc-stake rack** (under-barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: a rack under the launcher with six stakes in it. They aren't ammunition: he collects them and uses them again. **6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack.** Comes on the **Voltaic Snare**.
+- **Arc-stake rack** (under-barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: a rack under the launcher with six stakes in it. They aren't ammunition: he collects them and uses them again. **6 steel stakes, fired off the muzzle in place of a grenade: two that land within ~5 m of each other make a shock fence for 4 beats (crossing it: 2d6 + 3 and no short move); picked up after the fight and charged off a las pack.** Comes on the **Bastion Voltaic Snare**.
 - **Arc coil** (coil; **rare**) *(Custom, not traditional: no trader carries this.)*: a coil in the frame that charges every bullet. When one stops a man, the charge goes looking for somebody else. **When a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack.** Comes on the **Siege Thunderhead**, the **Rampart Orphan**.
 - **Smoke-capsule well** (magazine; **rare**) *(Custom, not traditional: no trader carries this.)*: a magazine well that presses a smoke capsule into the base of every magazine. **Put somebody Down and the next reload is free, once a beat: a capsule cracks and black smoke rolls off him (~3 m, till the end of his next beat); he gets a free short move in it, nobody can aim at him, and if he's behind cover when it clears they have to find him again (d20 + WIS against his d20 + DEX and Stealth); needs a loaded spare.** Comes on the **Ironside Ratcatcher**.
 - **Rat-tooth rifling** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: rifling cut so that every bullet follows the last one into the same hole. **Each hit in a row on the same person, in one string, gets through one armour level more than the last; a miss or a new target starts it over.** Comes on the **Ironside Ratcatcher**.
@@ -817,7 +817,7 @@ save against 12 each night in the god's voice, or -1 the next day (a purity seal
 - **Ballistic cogitator** (optic; **rare**) *(Custom, not traditional: no trader carries this.)*: a thinking scope that does the sums. **No -2 until past ~250 m, and wind, rain and haze cost him nothing; Handling -1, and -1 on quick-draws.** Comes on the **Rampart Farsight**.
 - **Mine cassette** (magazine; **rare**) *(Custom, not traditional: no trader carries this.)*: ten shells welded into a steel can with a wire loop on it. **Sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat).** Comes on the **Breach Cassette**.
 - **Two-size magazine well** (magazine; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a well with a sliding wall in it, so either size of magazine clicks home. **Takes stub or heavy stub magazines, whichever he puts in; the round decides what it does.** Comes on the **Ironside Magpie**.
-- **Flat-shot tube** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: a long rifled tube with a rocket cup in it. The grenade's gone before the bang gets to you. **The grenade flies flat and fast, like a bullet: roll it like a shot, and the dive is 17, not 15; it digs in before it goes off, so the burst is ~2 m wide, not ~5.** Comes on the **Highcrag**.
+- **Flat-shot tube** (barrel; **rare**) *(Custom, not traditional: no trader carries this.)*: a long rifled tube with a rocket cup in it. The grenade's gone before the bang gets to you. **The grenade flies flat and fast, like a bullet: roll it like a shot, and the dive is 17, not 15; it digs in before it goes off, so the burst is ~2 m wide, not ~5.** Comes on the **Bastion Highcrag**.
 - **Stacking breech** (breech; **rare**) *(Custom, not traditional: no trader carries this.)*: a breech deep enough for four rounds in a row. Somebody very patient worked out the timing. **For the beat's main thing he loads the rest of the magazine nose to tail and fires it all at once: + 5 damage for each round past the first (+ 15 at the most); four charges push it faster, so there's no penalty for distance; and the kick costs him his next short move.** Comes on the **Siege Burden**.
 - **Partner's clip** (holster; **uncommon**) *(Custom, not traditional: no trader carries this.)*: a spring clip on the outside of the holster, set at the angle of a pistol's grip. **It holds a loaded magazine for his other pistol, point up: he pushes the empty pistol down onto it and it's loaded; as long as he has a loaded spare for it, that reload is free.** Comes on the **Magnum Squall**.
 - **Rev trigger** (second trigger; **rare**) *(Custom, not traditional: no trader carries this.)*: a second trigger behind the first. The scream goes up a note every time it bites. **He holds it down and the motor climbs while the teeth are biting: every swing that lands winds it up, to 3 at the most; he can spend them all on one swing: +1 to hit for each, and the teeth climb over a shield's rim, so it gives no bonus; a beat without a hit and it winds down.** Comes on the **Requiem**.
@@ -875,8 +875,8 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Runt:** **Folding stock** (stock)
 - **Solid Echo:** **Two-shot hammer** (action)
 - **Solid Alpinist:** **Underslung grapnel** (under-barrel) · **Downhill sight** (second sight) · **Clamped twin magazines** (magazine)
-- **Solid Tadpole:** **Front ejector** (action)
-- **Solid Regent:** **Combat scope (3.5x)** (optic)
+- **Solid Tadpole:** **Bullpup body** (stock) · **Front ejector** (action)
+- **Solid Regent:** **Bullpup body** (stock) · **Combat scope (3.5x)** (optic)
 - **Solid Grunt:** **Burst limiter** (trigger group) · **Long barrel** (barrel)
 - **Solid Cousin:** **Clamped twin magazines** (magazine) · **Oversized bolt handle** (bolt)
 - **Solid Harvester:** **Bipod** (under-barrel) · **75-round drum** (magazine): 75 rounds; changing it takes the whole beat
@@ -898,7 +898,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Magnum Sandhawk:** **Shot accelerator** (barrel)
 - **Breach Sickle:** **Loose-fit bolt** (bolt)
 - **Breach Duckboard:** **Polished pump action** (action)
-- **Breach Cassette:** **Mine cassette** (magazine)
+- **Breach Cassette:** **Bullpup body** (stock) · **Mine cassette** (magazine)
 - **Kasr Prophet:** **Three-round burst with its tower grip** (switch)
 - **Magnum Nettle:** **Rot gland** (magazine)
 - **Rampart Courier:** **Bullpup body** (stock) · **Skeleton grip** (grip)
@@ -908,11 +908,11 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Ratcatcher:** **Smoke-capsule well** (magazine) · **Rat-tooth rifling** (barrel) · **Pack link** (breech)
 - **Solid Gambler:** **Bayonet (fixed)** (bayonet) · **Lunge plate** (bayonet lug)
 - **Rampart Gravedigger:** **Bullpup body** (stock) · **Gravebone muzzle** (muzzle)
-- **Ninefold:** **False-light cradle** (feed) · **Ergo foregrip** (under-barrel) · **One-piece stock** (grip)
+- **Bastion Ninefold:** **False-light cradle** (feed) · **Ergo foregrip** (under-barrel) · **One-piece stock** (grip)
 - **Siege Murmur:** **Whispering bolt** (action)
-- **Siege Dirge:** **Overhead fuse-setter** (sight dial)
+- **Bastion Dirge:** **Overhead fuse-setter** (sight dial)
 - **Siege Firefly:** **Shatter crown** (muzzle) · **Heavy long barrel** (barrel)
-- **Voltaic Snare:** **Arc-stake rack** (under-barrel)
+- **Bastion Voltaic Snare:** **Arc-stake rack** (under-barrel)
 - **Siege Thunderhead:** **60-round drum** (magazine) · **Wind-up drive** (action) · **Arc coil** (coil)
 - **Throne Herald:** **Muzzle brake** (muzzle)
 - **Rampart Rapier:** **Bullpup body** (stock) · **Hair trigger** (trigger)
@@ -941,12 +941,12 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Drumfire:** **72-round drum** (magazine) · **One-piece stock** (stock) · **One-piece grip** (grip)
 - **Ironside Whisper:** **Integral silencer** (muzzle): not heard past ~10 m
 - **Silenced stub pistol:** **Standard silencer** (muzzle)
-- **Macragge service pistol:** **Laser and lumen** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too · **Compensator** (muzzle): a miss in a string gives no -1
+- **Magnum Macragge:** **Laser and lumen** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too · **Compensator** (muzzle): a miss in a string gives no -1
 - **Breach Sweeper:** **Duckbill** (muzzle): the pellets spread flat: up to 3 people standing side by side · **One-piece stock** (stock): part of the body: nothing else fits there
 - **Breach Switchback:** **Skeleton stock** (stock): +1 on quick-draws
 - **Breach Thresher:** **30-round drum** (magazine): 30 shells; a reload takes the whole beat
 - **Breach Longshot:** **Long barrel** (barrel): the close blast reaches ~20 m, and the -2 starts past ~30 m
-- **Breach Carousel:** **Bullpup body** (stock): short and tight: the body is the stock
+- **Breach Carousel:** **Bullpup body** (stock)
 - **Breach Breakwater:** **Bayonet** (under-barrel): always fixed: a spear thrust in melee; Bayonet Charge
 - **Magnum Universal:** **Ghost-ring sights** (iron sights): +1 on shots inside ~15 m; an optic still fits above them · **Ergo grip sleeve** (grip wrap)
 - **Magnum Centurion:** **Hair trigger** (trigger)
@@ -964,15 +964,15 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Kasr Lance:** **Scope** (optic): +2 on aimed shots past ~30 m
 - **Lasgun, Krieg pattern:** **Fixed bayonet** (bayonet): always fixed: a spear thrust in melee, and +1 on a charge · **Stock pack slot** (stock): the first reload each fight costs nothing
 - **Kasr Sentinel:** **Scope** (optic): +1 on aimed shots
-- **Kasr Augur:** **Optic** (optic): +1 on aimed shots · **Folding foregrip** (under-barrel): +1 on the first shot of every string
+- **Kasr Augur:** **Bullpup body** (stock) · **Optic** (optic): +1 on aimed shots · **Folding foregrip** (under-barrel): +1 on the first shot of every string
 - **Hell Complete:** **Sight** (optic): +1 on aimed shots · **Grip** (grip): +1 on the first shot of every string
-- **Kasr Hailstorm:** **Spare-pack holder** (stock): a spare pack clips on, and swapping to it is only the short move
+- **Kasr Hailstorm:** **Bullpup body** (stock) · **Spare-pack holder** (stock): a spare pack clips on, and swapping to it is only the short move
 - **Kasr Tether:** **Laser sight** (laser)
-- **Officer's las luger:** **Hair trigger** (trigger): +1 on the first shot of every string
+- **Kasr Luger:** **Hair trigger** (trigger): +1 on the first shot of every string
 - **Hell Cognis:** **Auto-locator and laser** (optic): +5 on every shot; a raw 1-3 on the first shot of a string shorts it
 - **Kasr Sprinter:** **3x sight** (optic): +1 on aimed shots, 20 to 60 m
-- **Exemplar:** **Round counter** (breech): he always knows his shots: never caught empty · **3x scope** (optic): +2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m · **Better crystal** (crystal): gets through reinforced flak
-- **Thunder:** **Scrap launcher** (under-barrel): one pipe-bomb to ~40 m; refilling it is the beat's main thing
+- **Kasr Exemplar:** **Round counter** (breech): he always knows his shots: never caught empty · **3x scope** (optic): +2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m · **Better crystal** (crystal): gets through reinforced flak
+- **Solid Thunder:** **Bullpup body** (stock) · **Scrap launcher** (under-barrel): one pipe-bomb to ~40 m; refilling it is the beat's main thing
 - **Ironside Magpie:** **Two-size magazine well** (magazine)
 - **Ironside Seesaw:** **Twin barrels** (barrel): when it jams only one of them does, and he keeps firing half strings on the other
 - **Ironside Samovar:** **Sealed cylinder** (action): a silencer works on it, and on no other revolver
@@ -996,7 +996,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Graia:** **Folding bipod** (under-barrel): set down, it suppresses: the target takes -2 on its shots
 - **Siege Rattler:** **Bipod** (under-barrel): set down, it hardly kicks
 - **Siege Breaker:** **Bipod** (under-barrel): set down there's no penalty; without it, -3
-- **Highcrag:** **Ergo foregrip** (under-barrel) · **Flat-shot tube** (barrel)
+- **Bastion Highcrag:** **Ergo foregrip** (under-barrel) · **Flat-shot tube** (barrel)
 - **Siege Burden:** **Stacking breech** (breech)
 - **Rampart Orphan:** **Arc coil** (coil)
 - **Rampart Redhand:** **Bayonet (fixed)** (bayonet) · **Red leash** (grip wrap) · **Blood cup** (grip)
@@ -1008,7 +1008,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Ironside Glutton:** **Ergo foregrip** (under-barrel) · **Caged spirit** (inside the gun)
 - **Rampart Wake:** **Self-zeroing sight** (optic)
 - **Solid Firstborn:** **Quick pins** (takedown pins)
-- **Blightmother:** **Ergo foregrip** (under-barrel) · **Blight cradle** (feed)
+- **Bastion Blightmother:** **Ergo foregrip** (under-barrel) · **Blight cradle** (feed)
 - **Solid Garrison:** **Bipod** (under-barrel)
 - **Breach Gavel:** **Dead-true barrel** (barrel) · **Combat scope (3.5x)** (optic)
 - **Solid Valhalla:** **Heavy long barrel** (barrel)
@@ -1016,7 +1016,7 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Rampart Leftarm:** **Folding stock** (stock) · **Gas regulator** (gas system)
 - **Rampart Plunge:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why it kicks 1, not 3
 - **Ironside Hermit:** **Carbine frame** (stock)
-- **Handful:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club
+- **Bastion Handful:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club
 - **Ironside Tiptoe:** **Grip-safety lever** (pin) · **Ergo foregrip** (under-barrel)
 - **Ironside Bronco:** **Ergo foregrip** (under-barrel)
 - **Rampart Carom:** **Ricochet analysis** (optic)
@@ -1028,6 +1028,14 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Solid Fishhawk:** **Twin receiver** (action)
 - **Solid Hipshot:** **Laser sight** (laser) · **Variable scope (1-6x)** (optic)
 - **Solid Stray:** **Second mouth** (magazine)
+- **Siege Ursa:** **Bullpup body** (stock)
+- **Breach Squire:** **Bullpup body** (stock)
+- **Kasr Clarion:** **Bullpup body** (stock)
+- **Kasr Volt:** **Bullpup body** (stock)
+- **Lasgun, Accatran Mk XIV:** **Bullpup body** (stock)
+- **Solid Dynasty:** **Bullpup body** (stock)
+- **Solid Viper:** **Bullpup body** (stock)
+- **Solid Hive:** **Bullpup body** (stock)
 - **Kasr Plotter:** **Bullpup body** (stock) · **One-piece stock** (grip)
 - **Kasr Kindler:** **Fire crystal** (barrel)
 - **Hell Tinker:** **Return line** (magazine)
@@ -1038,6 +1046,6 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Magnum Ruckus:** **Compensator** (muzzle)
 - **Solid Quickstep:** **Burst cam** (switch)
 - **Ironside Encore:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why a string of nine only kicks 2
-- **Hatpin:** **Standard silencer** (muzzle)
-- **Poacher:** **Twin barrels** (barrel): both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull
-- **Ditty:** **Burst limiter** (trigger group)
+- **Ironside Hatpin:** **Standard silencer** (muzzle)
+- **Solid Poacher:** **Twin barrels** (barrel): both fire on every pull: one roll, and a solid hit rolls its damage twice; 2 rounds a pull
+- **Solid Ditty:** **Burst limiter** (trigger group)

@@ -8,13 +8,14 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 
 **Las bullpup SMG, 'Kasr Volt' pattern** (Ash on Ostrava day 45; uncommon, ~4 TV; Munitorum, Free Traders). A
 compact lasgun with the **pack behind the grip** and a **finned heat sink** along the top.
+**Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 - Strings of up to **8**; **no recoil** (las). **Hits like a lasgun.** **40 shots a pack.**
 - **Heat sink:** **heat 1 per 10 shots** in a fight; at **3 heat** it vents a beat. Heat clears after venting or
   when the fight ends.
 
-## Las-SMG, 'Sterl' pattern
+## Las-SMG, 'Kasr Sterl' pattern
 
-**Las-SMG, 'Sterl' pattern** (player design, uncommon, 3 TV). Side-mounted pack.
+**Las-SMG, 'Kasr Sterl' pattern** (player design, uncommon, 3 TV). Side-mounted pack.
 Shot chains up to 6; low recoil: a miss doesn't give -1 to the next shot. Small
 punch (laspistol punch): against flak a hit is half a step (0.5); against carapace it's shrugged and counts half toward wear-down
 (the old '2 hits count as one lasgun hit'); useless against power armour. **Takes a regular las pack: 45 shots** (about 7 strings of 6; audit C8, day 47).
@@ -27,9 +28,9 @@ through carapace on a solid hit (beats the shot by 3+). Chains up to 6; good for
 suppression. **Heat:** each chain of 4+ shots adds 1; at 3 it must vent one beat;
 firing anyway at 3: d20, 1-5 cracks the coil. Heavy: -2 from the hip, none braced.
 
-## Heavy laspistol, 'Nocturne Ember' pattern
+## Heavy laspistol, 'Kasr Nocturne Ember' pattern
 
-**Heavy laspistol, 'Nocturne Ember' pattern** (player design, rare, 14 TV; Free
+**Heavy laspistol, 'Kasr Nocturne Ember' pattern** (player design, rare, 14 TV; Free
 Traders, Mechanicus). A heavy laspistol with a longer barrel and a side-loading
 pack, focused through a crystal forged from a gem of Nocturne. Heavy laspistol
 punch (through carapace on a solid hit). **Ignite:** a hit on a raw 17+ sets the
@@ -144,7 +145,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Clarion' bullpup pattern
 
-**Lasgun, 'Kasr Clarion' bullpup pattern** (common, 1.5 TV; based on the FAMAS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Cheap and fast:** a bullpup lasgun, **strings of 7** (the player). A regular las pack (45); las punch; no recoil.
+**Lasgun, 'Kasr Clarion' bullpup pattern** (common, 1.5 TV; based on the FAMAS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Cheap and fast:** a bullpup lasgun, **strings of 7** (the player). A regular las pack (45); las punch; no recoil. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Lasgun, 'Kasr Prophet' burst pattern
 
@@ -184,7 +185,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Augur' bullpup pattern
 
-**Lasgun, 'Kasr Augur' bullpup pattern** (uncommon, 4 TV; based on the AUG; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in optic and a folding foregrip:** +1 on aimed shots, +1 on the first shot of every string (they fill the optic and under-barrel slots). Bullpup. A regular las pack.
+**Lasgun, 'Kasr Augur' bullpup pattern** (uncommon, 4 TV; based on the AUG; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A built-in optic and a folding foregrip:** +1 on aimed shots, +1 on the first shot of every string (they fill the optic and under-barrel slots). A regular las pack. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Lasgun, 'Kasr Arrow' marksman pattern
 
@@ -211,6 +212,7 @@ here from his kit row in the day-36 cleanup. His rebuild is schematic 11 on the 
 name, price and the numbers he didn't set: the DM's). A bullpup las shotgun: **the pack seats in the stock, right
 behind the pistol grip**, and the stock runs on further down. **Each pull throws ~18 light las pellets that scatter
 everywhere.**
+**Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 - **A shotgun with las punch:** the close blast (codex Part 8, Armour): **inside ~15 m, a clean hit on no armour or
   flak drops 2 steps**; las against armour as any las (reinforced flak shrugs a glancing hit; carapace inplate only on
   a solid hit; carapace shrugs it).
@@ -298,17 +300,17 @@ against flak and reinforced flak, not a plain laspistol's half** (settled by the
 cord plugs it into **one las pack on his belt** (any standard or special pack; no backpack needed). **Every other
 attachment slot is open.** **+1 shot a string.** **A laser sight built in** (its laser slot is filled).
 
-### Commissar's laspistol, 'Exemplar' pattern
+### Commissar's laspistol, 'Kasr Exemplar' pattern
 
-**Commissar's laspistol, 'Exemplar' pattern** (rare, 10 TV; Munitorum (Commissariat issue), Free Traders). Ornate:
+**Commissar's laspistol, 'Kasr Exemplar' pattern** (rare, 10 TV; Munitorum (Commissariat issue), Free Traders). Ornate:
 gilded furniture, the Commissariat's skull on the grip, made to be seen. **Built in:** a **round-counter screen** on the
 back (he always knows his shots and is never caught empty), a **better crystal** (it **gets through reinforced flak: a full step, 1.0, against flak and reinforced flak**; the player, day 48),
 and a **3x scope** (**+2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m**). Its optic and counter slots are
 filled.
 
-### Officer's las luger
+### Officer's laspistol, 'Kasr Luger' pattern
 
-**Officer's las luger** (rare, 8 TV; Munitorum, black market, Free Traders). An officer's sidearm with a toggle-lock
+**Officer's laspistol, 'Kasr Luger' pattern** (rare, 8 TV; Munitorum, black market, Free Traders). An officer's sidearm with a toggle-lock
 action, everything built in and **no attachment slots** (special loads only). **+2 shots a string.** **No magazine well:** like the tac
 laspistol it runs off a las pack on his belt by a short cord (the cord can also plug straight into a pack in his hand). **Built in:** a **hair
 trigger** (+1 on the first shot of every string; drop-prone), **ghost-ring sights** (+1 on the first shot) and a

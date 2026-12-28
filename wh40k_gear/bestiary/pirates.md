@@ -8,7 +8,7 @@ Letters of marque gone bad: a ship and crew that stopped hunting pirates and
 became them.
 - **Look:** faded Navy greatcoats, mismatched flak, boarding helms, captain's
   feathers.
-- **Weapons:** semi-auto shotguns, Hammerfall long-barrel revolvers, lascarbines,
+- **Weapons:** semi-auto shotguns, Solid Hammerfall long-barrel revolvers, lascarbines,
   cutlasses.
 - **Tactics:** boarding experts: breach, flood the corridor, take the bridge. They'd
   rather capture a ship than destroy it.

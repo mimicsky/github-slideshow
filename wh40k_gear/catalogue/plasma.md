@@ -4,9 +4,9 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 
 **Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
 
-## Plasma pistol, 'Needle' pattern
+## Plasma pistol, 'Sol Needle' pattern
 
-**Plasma pistol, 'Needle' pattern** (player design, rare, 18 TV). Smaller frame,
+**Plasma pistol, 'Sol Needle' pattern** (player design, rare, 18 TV). Smaller frame,
 longer barrel. **Heat: 1 per 4 shots.** Gets **12 shots from a standard cell**
 (not 8). Lighter punch than a full plasma pistol: through carapace on any hit,
 but power armour only on a solid hit (beats the shot by 3+).
@@ -33,9 +33,9 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Plasma carbine, 'Sol Mutant' pattern** (rare, 30 TV; based on the MK47 Mutant; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Something cool** (the player): a plasma carbine fed by **AK-style cell magazines** (a cell swaps like a magazine: the main thing; 8 shots a standard cell). **Strings of 3**; plasma punch and plasma heat (1 per 2 shots; vent at 3). **The mutation mode:** hold it a beat to charge (the main thing): **the next shot goes through power armour on any hit, for +2 heat.**
 
-## Plasma blaster, twin-cell 'Lumen' pattern
+## Plasma blaster, twin-cell 'Sol Lumen' pattern
 
-**Plasma blaster, twin-cell 'Lumen' pattern** (player design, rare, 35 TV). A
+**Plasma blaster, twin-cell 'Sol Lumen' pattern** (player design, rare, 35 TV). A
 plasma SMG fed by **two cells at once** (16 shots with standard cells, 24 with
 tuned). Shot chains **up to 4**. Two cells share the load, so **heat is halved: 1
 per 4 shots.** Punch like a plasma pistol: through carapace on any hit, power

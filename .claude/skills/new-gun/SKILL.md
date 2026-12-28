@@ -11,6 +11,7 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 
 ## 1. Have we got it already?
 - `parts.py gun NAME`, once by the game's name and once by ours. It's in: show him the card it has and ask what he wants changed. Don't draft a second one.
+- **He says one's wrong? Look for the rest of that kind before you answer.** Fixing five bullpups left sixteen older ones without the rule, and the DM had just told him they were all the same. Search every gun for it (the armory's data, `parts.py find`, the catalogue), and give him the list.
 - Somebody in the Light carries it (grep the campaign sheet)? Say so; a change is a change to their gun.
 
 ## 2. Look at the real one
@@ -22,7 +23,9 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 ## 3. Does it make sense as a machine?
 - What did somebody start from? "A hellpistol platform turned into...", and it has to be the nearest thing: nobody saws up a rifle to get a pistol they could have modded.
 - **The bullet does the damage and the punch;** the gun does everything else, and every bonus needs a reason you could point at (heavy barrel: less kick; short barrel: worse past ~35 m).
-- The ammo names the family: **Ironside** stub, **Magnum** heavy stub, **Solid** auto, **Rampart** heavy auto, **Kasr** las, **Hell** hot-shot. `gun.py check` knows the numbers.
+- **Every bullet has its own name, and it goes on the front of every gun that fires it:** Ironside stub · Magnum heavy stub · Solid auto · Rampart heavy auto · Siege heavy belt · Breach shells · Kasr las · Hell hot-shot · Throne bolts · Sol plasma · Bastion grenades and missiles · Cinder flame · Hunter bows · Asp needles · Bone'ead Ogryn guns. Plain 40k guns (a Kantrael laspistol) and homemade junk (a pipe pistol) keep their own names. `gun.py check` knows them.
+- **Every gun says where it's from:** the real gun, the game, `Warhammer 40k`, or `Player made` for his own (`"after": "Player made", "game": ""`). Not sure? The catalogue entry's brackets usually say "player design" or "after the ..."; then dm-notes. Still nothing: ask him, don't guess.
+- **A bullpup is a bullpup:** Handling +1, a fresh magazine always takes the main thing, and the body's the stock. The Adder is his own design and keeps its own rule. A gun with a Handling number already keeps its total.
 - Where's the heat? A backpack-fed gun's heat is in the pack, not the gun.
 - A kill can't load a gun. A hand can.
 
@@ -53,3 +56,15 @@ For every feature on it: `parts.py slot SLOT`, then `parts.py find WORDS`.
 5. The part's own line in catalogue `attachments.md` ("Comes on the ...") names the new gun too.
 6. A ruling came out of it? One CALL line in `dm-calls.md`.
 7. Commit the files by name and push. Tell him it's in, who gets it, and what it costs. Then ask what's next.
+
+## Renaming one
+`snap.py save before.json`, then `rename.py map.json` (it leaves the book and the old notes alone), then `snap.py diff before.json`. The roller knows some guns by the exact words in their name, so a new name can quietly give one slots it never had. Then the armory page, the workbench and the new guns page.
+
+## Slips so far
+He's said to keep this list going: when something goes wrong with a gun, add a line here (what happened, then what to do), and put it in `gun.py check` if a script could've caught it.
+- **Made up parts we had** (a front grip, a barrel, a knife): `parts.py` first.
+- **Said a rule was "the same on all of them" without checking all of them:** look, then say it.
+- **Said Brenner's gun would change off the word "Accatran":** there are three of them. Read the person's row before naming their gun.
+- **Described a gun off an unpainted model** (Monte Carlo): find the finished picture.
+- **The page and the files disagreed** (the Skeleton grip had the melee grip's rule): the files win; fix the page.
+- **Half a rule didn't fit** (a tube-fed shotgun has no magazine to change): read the gun's own entry before giving it a rule.

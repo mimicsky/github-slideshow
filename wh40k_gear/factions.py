@@ -23,7 +23,7 @@ F = [
   "units":[["Screamer: howling horn rig + autopistol (cultists.md, Screamers)","C"],["Duellist: duelling sabre + laspistol (roles.md, Duelist)","C"],["Dose-giver: 3 combat drugs + laspistol (roles.md, Chem-doctor)","U"]]},
  {"name":"The Iron-Bound (Iron Warriors cult)","type":"cultist","god":"undivided","favoured":["Heavy belt stubber","Autogun, Agripinaa","Pump shotgun, 'Breach Mainstay' pattern"],
   "units":[["Siege-shield man: boarding shield + pump shotgun (roles.md, Shield trooper)","C"],["Sapper: 2 mines + breaching charge + autopistol (roles.md, Demolitions)","C"],["Mortar man: mortar with 6 rounds (two-man team) (roles.md, Mortar team)","U"]]},
- {"name":"The Night Kin (Night Lords cult)","type":"cultist","god":"undivided","favoured":["Stamped submachine gun, 'Munitorum Mk I' pattern","Autopistol","Crossbow, 'Hunter Windlass' pattern"],
+ {"name":"The Night Kin (Night Lords cult)","type":"cultist","god":"undivided","favoured":["Stamped submachine gun, 'Ironside Munitorum Mk I' pattern","Autopistol","Crossbow, 'Hunter Windlass' pattern"],
   "units":[["Flayer: flensing knife + chain knife (roles.md, Blademaster)","C"],["Shadow: silenced stub pistol + combat knife (roles.md, Assassin)","U"],["Vox-wailer: vox-caster + autopistol (cultists.md, Vox-wailers)","U"]]},
  {"name":"The Butcher's Brood (World Eaters cult)","type":"cultist","god":"khorne","melee":0.75,"favoured":["Sawn-off shotgun","Autopistol","Stub revolver"],
   "units":[["Nailed one: chain axe + machete (cultists.md, Nailed ones)","C"],["Skull-taker: heavy axe (roles.md, Brute)","U"],["Berserker: chainsword + 3 doses of Frenzon (roles.md, Berserker)","C"]]},
@@ -40,13 +40,13 @@ F = [
  {"name":"The Renegade 14th Volpone 'Bluebloods'","type":"traitor","favoured":["Lasgun, Accatran Mk XIV","Hellgun, Ryza pattern","Long-las, Mezoa"]},
  {"name":"The Urdeshi Deserter Storm Troops","type":"traitor","favoured":["Hellgun, Accatran (compact)","Lasgun, 'Kasr Duet' twin-focus pattern","Combat shotgun, semi-auto"]},
  # Pirates
- {"name":"Renegade Privateers","type":"pirate","favoured":["Combat shotgun, semi-auto","Auto-revolver, 'Hammerfall' pattern, long barrel","Lascarbine, Accatran Mk IV"]},
+ {"name":"Renegade Privateers","type":"pirate","favoured":["Combat shotgun, semi-auto","Auto-revolver, 'Solid Hammerfall' pattern, long barrel","Lascarbine, Accatran Mk IV"]},
  {"name":"The Kanak Skull Takers (renegade)","type":"pirate","favoured":["Autogun, Agripinaa","Combat shotgun, pump","Scrap autogun with drum"]},
  {"name":"The Savlar Chem-Dog deserters","type":"pirate","favoured":["Lasgun, Kantrael M36 (stolen, patched)","Autogun, Agripinaa","Sawn-off shotgun"]},
  {"name":"Red Corsair reavers","type":"pirate","favoured":["Boltgun, Godwyn pattern (stolen)","Combat shotgun, semi-auto","Hellgun, Ryza pattern"]},
  # Raiders
  {"name":"Renegade Void-Raiders","type":"raider","favoured":["Lascarbine, Accatran Mk IV","Combat shotgun, semi-auto","Heavy laspistol"]},
- {"name":"Crangor's Buccaneers","type":"raider","favoured":["Auto-revolver, 'Hammerfall' pattern, stub barrel","Ripper gun / drum-fed shotgun","Hand cannon, 'Magnum Six' pattern"]},
+ {"name":"Crangor's Buccaneers","type":"raider","favoured":["Auto-revolver, 'Solid Hammerfall' pattern, stub barrel","Ripper gun / drum-fed shotgun","Hand cannon, 'Magnum Six' pattern"]},
  {"name":"The Fallen Maelstrom Wardens","type":"raider","favoured":["Hellgun, Ryza pattern","Boltgun, Godwyn pattern (stolen)","Vigilante autogun, 'Solid Warden' pattern"]},
  # The Bounty Hunters (the player, day 53-54): a raider special team like the 6th, a small crew (d3) after one mark;
  # +10 STR/DEX (not +5), Clean guns, the bounty kit each, one plan d6 for the crew (bestiary raiders.md).

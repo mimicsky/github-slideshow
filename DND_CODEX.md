@@ -438,7 +438,7 @@ and half steps set by the player, day 48**):
   a near-miss "half effect" where the full effect is a step (Hollis's grenades, a mortar's near-miss); laspistol-punch
   guns against flak (las.md); **bare hands** (a fist, a kick, a shoulder: knuckles, a pommel or anything in the hand make
   it a full step); **the tin-can bomb**; **scrap arrows**; **a flak shell's near miss**; and **the worst guns past their
-  range: the pipe pistol and the 'Cutpurse' holdout past ~10 m, the 'Trinity' pocket revolver past ~20 m, the rivet gun
+  range: the pipe pistol and the 'Ironside Cutpurse' holdout past ~10 m, the 'Ironside Trinity' pocket revolver past ~20 m, the rivet gun
   past ~15 m, the nailer past ~5 m and the junk shotgun past ~8 m.** (The
   plasma charge's "half an armour step" in plasma.md is armour punch, not health.)
 

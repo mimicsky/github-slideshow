@@ -15,7 +15,7 @@ Hit-and-run crews who strike stations and outposts, strip them and leave.
 The band of a famous raider-chief, Crangor, who pays well and hangs cowards.
 - **Look:** gaudy stolen finery over armour, gold teeth, Crangor's crossed-axes
   badge.
-- **Weapons:** Hammerfall stub revolvers, ripper guns, hand cannons, axes.
+- **Weapons:** Solid Hammerfall stub revolvers, ripper guns, hand cannons, axes.
 - **Tactics:** loud and greedy: they push hard at the start, and they fight harder
   near loot. A dead lieutenant often breaks the rest.
 

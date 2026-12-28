@@ -2,7 +2,7 @@
 
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
-**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Revolvers** (stub revolvers and any hammer revolver; not the Hammerfall auto-revolver) **also have [Fan the Hammer](abilities.md#fan-the-hammer)** (the whole cylinder in one string, -2 each; day 47). **Autoguns and SMGs that fire full auto also have [Pinned Fire](abilities.md#pinned-fire)** (spray an area: -1 on their shots next beat, breaking cover draws a shot; day 47). **Semi-auto guns (stub automatics, autopistols and autoguns on single, semi-auto shotguns; not revolvers or manual actions) have [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47). **Pump shotguns have [Slam (push-pull)](abilities.md#slam-push-pull)** (+1 shot, -2 every shot, no recoil, a natural 5 or below jams; day 47). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
+**Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Revolvers** (stub revolvers and any hammer revolver; not the Solid Hammerfall auto-revolver) **also have [Fan the Hammer](abilities.md#fan-the-hammer)** (the whole cylinder in one string, -2 each; day 47). **Autoguns and SMGs that fire full auto also have [Pinned Fire](abilities.md#pinned-fire)** (spray an area: -1 on their shots next beat, breaking cover draws a shot; day 47). **Semi-auto guns (stub automatics, autopistols and autoguns on single, semi-auto shotguns; not revolvers or manual actions) have [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47). **Pump shotguns have [Slam (push-pull)](abilities.md#slam-push-pull)** (+1 shot, -2 every shot, no recoil, a natural 5 or below jams; day 47). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
 
 ## Infantry autogun, 'Columnus' pattern
 
@@ -99,9 +99,9 @@ magazine**, a **select-fire switch**, a front grip and a **folding stock**. Stub
   like a carbine.
 - **30 rounds in the magazine; every round fired comes off it:** a full-auto shot 1, **a burst 2**, a semi shot 1 (three full-auto strings of 8 = 24, then 6 left); a magazine swap mid-fight is **the beat's main thing** (codex, Pack sizes, day 48). **Count the rounds** (codex Gear rules, Pack sizes).
 
-## Stamped submachine gun, 'Munitorum Mk I' pattern
+## Stamped submachine gun, 'Ironside Munitorum Mk I' pattern
 
-**Stamped submachine gun, 'Munitorum Mk I' pattern** (player design, Ash on Ostrava day 45; common, ~1 TV;
+**Stamped submachine gun, 'Ironside Munitorum Mk I' pattern** (player design, Ash on Ostrava day 45; common, ~1 TV;
 Munitorum mass issue, black market). Made by the million in forge-world manufactories with only the parts it
 needs: a stamped tube receiver, a **barrel that screws onto the front** (threaded at the muzzle), a
 **30-round stub magazine** that feeds straight into the receiver, a **wire stock** that folds flat along it, and
@@ -134,18 +134,18 @@ for taking people alive: a **50-round drum of shock rounds** (or standard stub d
   their next beat.** Flak doesn't help; **carapace gives +2 on the save**; power armour ignores them.
 - With a standard drum it's an ordinary stub SMG (through flak on a solid hit).
 
-## Rotary SMG, 'Hive Spinner' pattern
+## Rotary SMG, 'Ironside Hive Spinner' pattern
 
-**Rotary SMG, 'Hive Spinner' pattern** (Ash on Ostrava day 45; uncommon, ~3 TV; black market). A ganger's mini
+**Rotary SMG, 'Ironside Hive Spinner' pattern** (Ash on Ostrava day 45; uncommon, ~3 TV; black market). A ganger's mini
 rotary: **three barrels that spin** on a little motor, fed from a **60-round drum**.
 - **Spin-up:** the first beat it only spins (no shots); after that, while you keep it spinning, strings of up to
   **12**, no hit bonuses in the string; **recoil 1.**
 - **Loud:** the whine carries across a hab block.
 - Stub rounds: **through flak on a solid hit.** Natural 1: it jams (a beat to clear).
 
-## Boarding SMG, Navy 'Gyre' pattern
+## Boarding SMG, Navy 'Ironside Gyre' pattern
 
-**Boarding SMG, Navy 'Gyre' pattern** (Ash on Ostrava day 45; uncommon, ~5 TV; Navy stores, Free Traders). A void
+**Boarding SMG, Navy 'Ironside Gyre' pattern** (Ash on Ostrava day 45; uncommon, ~5 TV; Navy stores, Free Traders). A void
 boarding gun: a **gyro in the stock** and **caseless** rounds in a 40-round magazine.
 - Strings of up to **8**, no hit bonuses in the string; **recoil 1**, but **no recoil in zero-g, on a pitching deck
   or on mag-boots** (the gyro holds it).
@@ -212,9 +212,9 @@ a crate of a few hundred is ~1 TV). **The bullet does the job, not the gun** (th
 - **Heavy and steady:** the wooden stock makes single aimed shots **+1** when it's shouldered.
 - A magazine is about five strings; a fresh one takes half a beat.
 
-## Macragge service pistol
+## Service pistol, 'Magnum Macragge' pattern
 
-**Macragge service pistol** (player design, epic: an exotic find, natural 20 only;
+**Service pistol, 'Magnum Macragge' pattern** (player design, epic: an exotic find, natural 20 only;
 35 TV; black market, Free Traders). An Ultramarines stub pistol, given to the
 aspirants who reach the Fortress of Hera in their trials, so it is **human-sized**.
 **Full plasteel body in black, blue-painted slide, blue plastek grip panels, a
@@ -231,9 +231,9 @@ under the barrel, and a **compensator** on the muzzle.
   within 20 m, but while it's on, everyone can see where you are.
 - Anyone from Ultramar knows what it means; the service number says whose it was.
 
-## Auto-revolver, 'Hammerfall' pattern
+## Auto-revolver, 'Solid Hammerfall' pattern
 
-**Auto-revolver, 'Hammerfall' pattern** (player design, uncommon; stub 2 TV, long
+**Auto-revolver, 'Solid Hammerfall' pattern** (player design, uncommon; stub 2 TV, long
 2.5 TV). Full-metal frame, built-in iron sights, an 8-round cylinder of autogun
 rounds (autogun punch: carapace shrugs it; a crit gets through). Holding the trigger
 hammers the cylinder: a shot chain of up to 8. Recoil: in that rapid chain, hits
@@ -275,18 +275,18 @@ flak up close, carapace only on a solid hit). Tough: it can be swung as a club a
 is never damaged by a drop or fall.
 
 
-## Burst pistol, 'Ironside Trice' pattern
+## Burst pistol, 'Solid Trice' pattern
 
-**Burst pistol, 'Ironside Trice' pattern** (uncommon, 2 TV, DM's price; Munitorum, black market, Free Traders; the player's
+**Burst pistol, 'Solid Trice' pattern** (uncommon, 2 TV, DM's price; Munitorum, black market, Free Traders; the player's
 design, Ash on Ostrava day 47). An autopistol that fires **3-round bursts**: **a string is one burst of 3, and a miss in
 it costs no -1** (the burst rule, as the Columnus); **recoil 1**. **15-round magazine** (5 bursts). Autopistol punch;
 special auto rounds load. **Full attachment slots.**
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
-## Holdout stub pistol, 'Cutpurse' pattern
+## Holdout stub pistol, 'Ironside Cutpurse' pattern
 
-**Holdout stub pistol, 'Cutpurse' pattern** (common, 0.25 TV, DM's price; pawn-stalls, black market; the player's
+**Holdout stub pistol, 'Ironside Cutpurse' pattern** (common, 0.25 TV, DM's price; pawn-stalls, black market; the player's
 design, Ash on Ostrava day 47: a derringer). Palm-sized: **super easy to smuggle (+3 to hide it).** **One round:** it
 loads one and fires one; **reloading is the beat's move** (spare rounds carried loose on him). Big-bore: **hits like a
 stub revolver**; **-2 past ~10 m, and a hit out there is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**.** **No attachment slots** (a taped flashlight aside; special stub rounds load).
@@ -304,9 +304,9 @@ slots** (a scope is the usual fit). Commoners and hunters carry it.
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun). No Trigger Finger (a manual action).
 
-## Pocket revolver, 'Trinity' pattern
+## Pocket revolver, 'Ironside Trinity' pattern
 
-**Pocket revolver, 'Trinity' pattern** ('the three-shooter'; common, 0.4 TV, DM's price; hive traders, pawn-stalls, black market; the player's design,
+**Pocket revolver, 'Ironside Trinity' pattern** ('the three-shooter'; common, 0.4 TV, DM's price; hive traders, pawn-stalls, black market; the player's design,
 Ash on Ostrava day 47). A small **double-action-only revolver** with a **triangular 3-round cylinder** and a stubby
 barrel: **very hideable (+2 to hide it)**. Stub revolver punch; the stub nose: **+1 within ~10 m, -2 past ~20 m, and a hit past ~20 m is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48).
 Reloading 3 loose rounds takes a beat. **Too small for any attachment slot** (special stub rounds still load).
@@ -315,9 +315,9 @@ commoners for the walk home, and by anyone who wants a gun nobody finds.
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
-## Service stub pistol, 'Steadfast' pattern
+## Service stub pistol, 'Ironside Steadfast' pattern
 
-**Service stub pistol, 'Steadfast' pattern** (the PDF's issue pistol; common, 0.75 TV, DM's price; Munitorum, PDF quartermasters, hive and agri-world
+**Service stub pistol, 'Ironside Steadfast' pattern** (the PDF's issue pistol; common, 0.75 TV, DM's price; Munitorum, PDF quartermasters, hive and agri-world
 traders; the player's design, Ash on Ostrava day 47). A fine-looking, well-made sidearm: the **Planetary Defence
 Force's service pistol**, and a cheap gun for anyone who wants to defend themselves. Semi-auto, **12-round magazine**,
 **iron sights**, stub pistol punch (good on flesh, poor on flak at range, carapace shrugs it). **Threaded barrel: the
@@ -327,9 +327,9 @@ stub rounds still load: ammo isn't an attachment). PDF troopers, militia and com
 **Abilities:** [Trigger Finger](abilities.md#trigger-finger) (semi-auto); [Precision
 Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
-## Pump shotgun, 'Harrow' pattern
+## Pump shotgun, 'Breach Harrow' pattern
 
-**Pump shotgun, 'Harrow' pattern** ('the farmer's pump'; common, 0.75 TV, DM's price; agri-world markets, hive traders, black market; the player's
+**Pump shotgun, 'Breach Harrow' pattern** ('the farmer's pump'; common, 0.75 TV, DM's price; agri-world markets, hive traders, black market; the player's
 design, Ash on Ostrava day 47). A cheap, basic pump shotgun: **a 6-shell tube** (reloading: half a beat per 2 shells),
 standard shotgun rules (brutal on flesh and flak up close, carapace only on a solid hit, -2 past ~15 m). **No
 attachment slots:** nothing fits it (special shells still load: ammo isn't an attachment). Farmers, militia and
@@ -338,9 +338,9 @@ commoners carry it.
 **Abilities:** [Slam (push-pull)](abilities.md#slam-push-pull) (jams on a natural 1-5, as any pump); [Precision
 Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
-## Lucius-pattern 'Ironclad' shotgun
+## Lucius-pattern 'Breach Ironclad' shotgun
 
-**Lucius-pattern 'Ironclad' shotgun** (rare, 4 TV; Munitorum, black market, Free Traders; it was a name in the shop
+**Lucius-pattern 'Breach Ironclad' shotgun** (rare, 4 TV; Munitorum, black market, Free Traders; it was a name in the shop
 list with no entry until the player set it, Ash on Ostrava day 47). A **heavy pump shotgun** of thick Lucius forge-world
 steel with an **8-shell tube** (reloading: half a beat per 2 shells). **Long choked barrel:** the spread stays tight,
 so **the -2 starts past ~25 m**, not ~15 m. **The weight soaks the kick: recoil 0**, but **Handling -1**. Standard
@@ -440,6 +440,7 @@ and a tube stock, and a magwell for a **30-round ergo magazine** (PMAG style).
 price and the numbers he didn't set: the DM's). A bullpup pump with no magazine: **three tubes of 5 shells each**
 (the player, day 48: three tubes of 5, not one of 15) on a carrier that turns inside the stock and runs the length of
 the gun.
+**Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1.
 - **Three tubes of 5.** When one runs dry, **twist the carrier to the next: free, once a beat.**
 - **A load in each tube:** each tube can hold a different load (standard in one, man-stopper slugs in the next,
   dragon's breath in the third): **the twist picks the load.**
@@ -566,7 +567,7 @@ magazine holds one load at a time.
 
 **Heavy stub rounds** (common, 1 TV a crate of a few hundred; Munitorum, black market, Free Traders; set by the player,
 Ash on Ostrava day 47: **a thicker, harder-hitting round than standard stub, as a .45 is to a 9 mm**). Their own
-calibre: they fit **hand cannons, the Orlock heavy SMG and the Macragge service pistol**, not standard stub guns (stub
+calibre: they fit **hand cannons, the Orlock heavy SMG and the 'Magnum Macragge' service pistol**, not standard stub guns (stub
 revolvers, stub automatics). **The bullet does the job, not the gun:** whatever fires them, **through flak at any
 range** (standard stub: flak shrugs it at range), **reinforced flak inside ~15 m**, and **carapace only on a crit**
 (codex, Armour; audit A2 and C1). Heavier armour shrugs them; too weak to matter against ceramite-forged and power
@@ -620,13 +621,13 @@ The player's picks, Ash on Ostrava day 48: guns he likes, done as **heavy stub**
 
 **Heavy carbine, 'Magnum Shade' suppressed pattern** (rare, 15 TV; based on the AS VAL; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Silent:** an integral suppressor (**a shot past ~10 m isn't heard**; it fills the muzzle slot), and the can soaks the kick: **-1 recoil.** Subsonic heavy stub: **-2 past ~100 m.** Strings of 6; 20 rounds.
 
-### Gutter SMG (scrap)
+### Scrap SMG, 'Magnum Gutter' pattern
 
-**Gutter SMG (scrap)** (common, 1 TV). Based on the C1. A long tube with **a 34-round magazine out the side**: **no sights: -2 on every shot**; but the side mag lets it **shoot lying flat: +1 prone.** **Strings of 6, recoil 1.** **Scrap quirk: jams on a natural 1-3.** No slots but special loads and tape.
+**Scrap SMG, 'Magnum Gutter' pattern** (common, 1 TV). Based on the C1. A long tube with **a 34-round magazine out the side**: **no sights: -2 on every shot**; but the side mag lets it **shoot lying flat: +1 prone.** **Strings of 6, recoil 1.** **Scrap quirk: jams on a natural 1-3.** No slots but special loads and tape.
 
-### Grease gun (scrap SMG)
+### Scrap SMG, 'Magnum Grease Gun' pattern
 
-**Grease gun (scrap SMG)** (common, 0.5 TV). Based on the M3. A stamped tube with a wire stock: **crude but steady:** a slow rate: **strings of 4, recoil 0**; **30 rounds.** **Jams on a natural 1-2, and anyone clears a jam in a beat, no roll.** No slots but special loads and tape.
+**Scrap SMG, 'Magnum Grease Gun' pattern** (common, 0.5 TV). Based on the M3. A stamped tube with a wire stock: **crude but steady:** a slow rate: **strings of 4, recoil 0**; **30 rounds.** **Jams on a natural 1-2, and anyone clears a jam in a beat, no roll.** No slots but special loads and tape.
 
 ### Commissar's carbine, 'Magnum Tempest' pattern
 
@@ -646,7 +647,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Autogun, 'Solid Viper' bullpup pattern
 
-**Autogun, 'Solid Viper' bullpup pattern** (uncommon, 3 TV; based on the Tavor X95; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Fast but jam-prone:** strings of 8; 30 rounds; **jams on a natural 1-2 in strings of 6 or more.** Bullpup.
+**Autogun, 'Solid Viper' bullpup pattern** (uncommon, 3 TV; based on the Tavor X95; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Fast but jam-prone:** strings of 8; 30 rounds; **jams on a natural 1-2 in strings of 6 or more.** **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Autogun, 'Solid Workhorse' pattern
 
@@ -700,17 +701,17 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 **Light machine gun, 'Solid Reaper' pattern** (rare, 12 TV; based on the FN M249; the player's pick, Ash on Ostrava day 48; numbers the DM's). **The squad's gun:** a **200-round belt** or **autogun magazines**. Full-auto strings of 10; **+1 recoil on the move** (braced, as an autogun's); **Handling -2.** It heats like any belt gun: **a barrel swap every 100 shots**, and its **quick-change barrel makes the swap only the short move.** **Pinned Fire.** Autogun rounds.
 
-### Autogun, 'Twelve' pattern (scrap)
+### Autogun, 'Solid Twelve' pattern (scrap)
 
-**Autogun, 'Twelve' pattern (scrap)** (common, 1 TV; based on the AK-12; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Tough:** mud and water never jam it. **Loose sights: -1 on aimed shots.** Auto strings of 6; 30 rounds. Scrap.
+**Autogun, 'Solid Twelve' pattern (scrap)** (common, 1 TV; based on the AK-12; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Tough:** mud and water never jam it. **Loose sights: -1 on aimed shots.** Auto strings of 6; 30 rounds. Scrap.
 
-### Autogun, 'Bottle-opener' pattern (scrap)
+### Autogun, 'Solid Bottle-opener' pattern (scrap)
 
-**Autogun, 'Bottle-opener' pattern (scrap)** (common, 1 TV; based on the Galil (which really had one); the player's pick, Ash on Ostrava day 48; numbers the DM's). **Fast, jam-prone:** strings of 8; **scrap quirk: jams on a natural 1-3.** 35 rounds.
+**Autogun, 'Solid Bottle-opener' pattern (scrap)** (common, 1 TV; based on the Galil (which really had one); the player's pick, Ash on Ostrava day 48; numbers the DM's). **Fast, jam-prone:** strings of 8; **scrap quirk: jams on a natural 1-3.** 35 rounds.
 
-### Bullpup autogun, 'Thunder' pattern (scrap)
+### Bullpup autogun, 'Solid Thunder' pattern (scrap)
 
-**Bullpup autogun, 'Thunder' pattern (scrap)** (uncommon, 1.5 TV; based on the Groza; the player's pick, Ash on Ostrava day 48; numbers the DM's). A scrap bullpup with **an under-barrel scrap launcher** (a one-shot pipe-bomb tube: a pipe-bomb to ~40 m; refilled as the main thing). Auto strings of 6; **scrap quirk: jams on a natural 1-3.**
+**Bullpup autogun, 'Solid Thunder' pattern (scrap)** (uncommon, 1.5 TV; based on the Groza; the player's pick, Ash on Ostrava day 48; numbers the DM's). A scrap bullpup with **an under-barrel scrap launcher** (a one-shot pipe-bomb tube: a pipe-bomb to ~40 m; refilled as the main thing). Auto strings of 6; **scrap quirk: jams on a natural 1-3.** **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ## Heavy auto rounds
 
@@ -782,7 +783,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 **Stub and autogun rounds, special loads** (player picks, Ash on Ostrava day 36; Munitorum, black market,
 Free Traders). Each load comes in its own box and fits any gun of its
 calibre: **stub** (stub revolvers, stub automatics, the Ironside Frontier; heavy stub guns, such as hand cannons, take the heavy stub versions) or **auto** (autoguns,
-autopistols, Hammerfall auto-revolvers, the Solid Hornet). **Standard rounds** (Stub/auto rounds, box): flak
+autopistols, Solid Hammerfall auto-revolvers, the Solid Hornet). **Standard rounds** (Stub/auto rounds, box): flak
 shrugs them at range, reinforced flak and carapace shrug them. A magazine holds one load at a time. **In the enemy
 roll, AP and CAP count as rare** (only there; the shop rarity below stands: the player, day 47;
 [attachments.md](attachments.md#enemy-attachments)).
@@ -818,7 +819,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Combat shotgun, 'Breach Squire' bullpup pattern
 
-**Combat shotgun, 'Breach Squire' bullpup pattern** (uncommon, 5 TV; based on the Escort BTS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A bullpup semi-auto:** strings of 4, recoil 1; **a 20-round box.**
+**Combat shotgun, 'Breach Squire' bullpup pattern** (uncommon, 5 TV; based on the Escort BTS; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A bullpup semi-auto:** strings of 4, recoil 1; **a 20-round box.** **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Pump shotgun, 'Breach Mainstay' pattern
 
@@ -860,11 +861,11 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Autogun, 'Solid Tadpole' bullpup pattern
 
-**Autogun, 'Solid Tadpole' bullpup pattern** (uncommon, 4 TV; based on the FN F2000; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It works from either shoulder.** Strings of 6; 30 rounds. Bullpup. **Built in, for good:** **Front ejector** (action): no -1 on the first shot when he peeks out of full cover.
+**Autogun, 'Solid Tadpole' bullpup pattern** (uncommon, 4 TV; based on the FN F2000; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It works from either shoulder.** Strings of 6; 30 rounds. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Front ejector** (action): no -1 on the first shot when he peeks out of full cover.
 
 ### Autogun, 'Solid Regent' bullpup pattern
 
-**Autogun, 'Solid Regent' bullpup pattern** (uncommon, 3 TV; based on the L85A2 (SA80); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Heavy and dead straight.** **Right shoulder only: -2 when he peeks round the left side of anything.** Handling -1. Strings of 5; 30 rounds. Bullpup. **Built in, for good:** **Combat scope (3.5x)** (optic): +1 aimed past ~15 m; -1 hip inside ~10 m.
+**Autogun, 'Solid Regent' bullpup pattern** (uncommon, 3 TV; based on the L85A2 (SA80); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Heavy and dead straight.** **Right shoulder only: -2 when he peeks round the left side of anything.** It's heavy: Handling -2, or -1 with the short body. Strings of 5; 30 rounds. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Combat scope (3.5x)** (optic): +1 aimed past ~15 m; -1 hip inside ~10 m.
 
 ### Autogun, 'Solid Grunt' burst pattern
 
@@ -876,7 +877,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Autogun, 'Solid Dynasty' bullpup pattern
 
-**Autogun, 'Solid Dynasty' bullpup pattern** (common, 2 TV; based on the QBZ-95; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Made for doorways: Handling +1, and +1 on shots inside ~15 m.** The sight sits up on the carry handle: -1 on aimed shots past ~60 m. Strings of 6; 30 rounds. Bullpup.
+**Autogun, 'Solid Dynasty' bullpup pattern** (common, 2 TV; based on the QBZ-95; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Made for doorways: the short body makes it Handling +1, and it's +1 on shots inside ~15 m.** The sight sits up on the carry handle: -1 on aimed shots past ~60 m. Strings of 6; 30 rounds. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Autogun, 'Solid Cousin' pattern
 
@@ -1044,7 +1045,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Auto-shotgun, 'Breach Cassette' bullpup pattern
 
-**Auto-shotgun, 'Breach Cassette' bullpup pattern** (rare, 12 TV; based on the Pancor Jackhammer; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ten shells in a sealed cassette, full auto: strings of 4, recoil 3.** Handling -1. Bullpup. **Built in, for good:** **Mine cassette** (magazine): sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat).
+**Auto-shotgun, 'Breach Cassette' bullpup pattern** (rare, 12 TV; based on the Pancor Jackhammer; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Ten shells in a sealed cassette, full auto: strings of 4, recoil 3.** It's heavy: Handling -2, or -1 with the short body. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Mine cassette** (magazine): sealed magazines: a spare full one can be set on the floor as a shrapnel mine (a beat).
 
 ### Triple-barrel shotgun, 'Breach Trefoil' pattern
 
@@ -1054,7 +1055,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Battle rifle, 'Siege Ursa' bullpup pattern
 
-**Battle rifle, 'Siege Ursa' bullpup pattern** (rare, 18 TV; based on the ASh-12.7; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A .50 made for corridors: Handling 0 for all its size, strings of 3, recoil 4.** -2 past ~100 m. STR 40. 10 rounds. Bullpup.
+**Battle rifle, 'Siege Ursa' bullpup pattern** (rare, 18 TV; based on the ASh-12.7; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **A .50 made for corridors: Handling 0 for all its size (-1 without the short body), strings of 3, recoil 4.** -2 past ~100 m. STR 40. 10 rounds. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ### Hunting rifle, 'Siege Elephant' double pattern
 
@@ -1238,7 +1239,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ## Guns from the player's games, the second list (day 56)
 
-His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. **The ammo family decides the punch and the damage; everything else is the gun:** range, handling, reliability, rate of fire, recoil, reload, fire mode. **Every bonus has a physical reason, written with it** (the player, day 56: 'better rifling so +1, optimal weight so +1 handling'); only a bare gun gets a perk, like the Patriot. The recoil is the real number: don't add 2. The Anarchy, the Xenophage and The Colony were on it too: they're the 'Voltaic Snare', the 'Siege Firefly' and the 'Ninefold'.
+His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. **The ammo family decides the punch and the damage; everything else is the gun:** range, handling, reliability, rate of fire, recoil, reload, fire mode. **Every bonus has a physical reason, written with it** (the player, day 56: 'better rifling so +1, optimal weight so +1 handling'); only a bare gun gets a perk, like the Patriot. The recoil is the real number: don't add 2. The Anarchy, the Xenophage and The Colony were on it too: they're the 'Bastion Voltaic Snare', the 'Siege Firefly' and the 'Bastion Ninefold'.
 
 **Destiny 2**
 
@@ -1434,7 +1435,7 @@ uncommon, 3 TV; Munitorum, black market, Free Traders). A tiny bullpup with a **
 50-round autogun magazine lying on top**. **Chains of up to 8.** **Made for tight
 spaces: +1 on shots within ~10 m; -2 past ~30 m.** Autogun punch: good on flesh,
 through flak on a solid hit. **Top magazine:** the shooter can see the rounds, so the
-first reload each fight costs no time.
+first reload each fight costs no time. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 
 ## Anti-materiel rifle, 'Siege Longreach' semi-auto pattern
 
