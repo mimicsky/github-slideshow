@@ -307,7 +307,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Autogun, 'Solid Stray' pattern](stub.md#autogun-solid-stray-pattern) (Gnawing Hunger, Destiny 2; the third list, day 60)
 - [Lasgun, 'Kasr Kindler' beam pattern](las.md#lasgun-kasr-kindler-beam-pattern) (Prometheus Lens, Destiny 2; the third list, day 60)
 - [Hellpistol, 'Hell Tinker' pattern](las.md#hellpistol-hell-tinker-pattern) (Modified B-7 Pistol, Destiny 2; the third list, day 60)
-- [Submachine gun, 'Ironside Bellona Mk I' pattern](stub.md#submachine-gun-ironside-bellona-mk-i-pattern) (Enyo-D, Destiny 2, the plain one; the third list, day 60)
+- [Submachine gun, 'Ironside Bellona Mk I' pattern](stub.md#submachine-gun-ironside-bellona-mk-i-pattern) (Antiope-D, Destiny 2; the third list, day 60)
 - [Submachine gun, 'Magnum Bellona Mk II' long pattern](stub.md#submachine-gun-magnum-bellona-mk-ii-long-pattern) (Enyo-D, Destiny 2; the third list, day 60)
 - [Combat shotgun, 'Breach Hush' suppressed pattern](stub.md#combat-shotgun-breach-hush-suppressed-pattern) (UTS-15)
 - [Combat shotgun, 'Breach Squire' bullpup pattern](stub.md#combat-shotgun-breach-squire-bullpup-pattern) (Escort BTS)
