@@ -1,0 +1,75 @@
+{
+ "name": "Kasr Mandate",
+ "pattern": "Lasgun, 'Kasr Mandate' twin-barrel pattern",
+ "after": "Final Directive",
+ "game": "Destiny 2",
+ "kind": "Lasgun, twin-barrel",
+ "rarity": "Rare",
+ "tv": 14,
+ "day": 60,
+ "chapter": 5,
+ "s": [
+  [
+   "Damage",
+   "2d6 + 3"
+  ],
+  [
+   "Punch",
+   "3"
+  ],
+  [
+   "Shots",
+   "8"
+  ],
+  [
+   "Kick",
+   "none"
+  ],
+  [
+   "Rounds",
+   "60 Las"
+  ]
+ ],
+ "look": "A lasgun platform turned into a long black gun with two barrels. The long one's underneath, with holes down both sides and a row of silver cooling vents along the top. The fat one sits over it, with an eight-sided mouth. There's a red mesh window down the side with something always moving behind it, a dial with a red eye in it on top, wires hanging loose, and a gray stock and grip cut from one piece, with a red mark painted on by hand.",
+ "how": "It fires so fast that it looks like one long red beam: strings of 8, and it doesn't kick. The vents keep it cool, so it never has to stop. It's a lot of gun to swing round: Handling -1.",
+ "parts": [
+  {
+   "key": "c_mitehive",
+   "name": "Mite hive",
+   "rarity": "Rare",
+   "tv": 0,
+   "slot": "optic",
+   "custom": true,
+   "fits": [
+    "lr"
+   ],
+   "rule": "a second barrel and a tank full of mites, tiny machines that eat metal and make more of themselves; when he puts somebody Down with the gun, they follow the light to the body, eat the metal off it (his armour and his guns are scrap after) and are back by the next beat as 1 more load, 5 at the most; 3 loads is one shot out of the top barrel, as his short move: it goes off where it hits like an impact frag (2d6 + 3, AP 4, ~5 m, nobody can dive clear), and everybody in it loses 1 off his armour level till it's mended, up to carapace, nothing heavier",
+   "why": "the tank's where they live, and a body in armour is a meal: more metal, more mites"
+  },
+  "extlas",
+  {
+   "shape": true,
+   "name": "One-piece stock",
+   "slot": "stock",
+   "rule": "part of the body: nothing else fits there"
+  },
+  {
+   "shape": true,
+   "name": "One-piece grip",
+   "slot": "grip",
+   "rule": "cut from the same piece as the stock: nothing else fits there"
+  }
+ ],
+ "use": "A crowd in flak, one body at a time",
+ "who": [
+  "traitor",
+  "traitor_elite"
+ ],
+ "list": "weapon",
+ "roles": [],
+ "file": "las.md",
+ "before": "### Lasgun, 'Kasr Sentinel' pattern\n",
+ "cat": "las",
+ "sellers": "",
+ "short": "strings of 8, no kick; 60 shots; a Mite hive: 3 kills is one impact frag out of the top barrel; Handling -1"
+}
