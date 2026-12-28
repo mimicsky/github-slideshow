@@ -525,7 +525,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Silenced submachine gun, 'Ironside Whisper' pattern (subsonic stub; not heard past 10 m; strings of 6, no recoil)",
+  "name": "Silenced submachine gun, 'Ironside Whisper' pattern (subsonic stub; an integral barrel, not heard past 10 m; strings of 6, recoil 1)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6083,14 +6083,14 @@
   "sellers": "B"
  },
  {
-  "name": "Autogun, 'Solid Garrison' pattern (Howa Type 89: strings of 7, a bipod; cleans in ten minutes)",
+  "name": "Autogun, 'Solid Garrison' pattern (Howa Type 89: strings of 7, a folding stock; cleans in ten minutes)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a 3.5x scope; a different slug in each barrel)",
+  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a different slug in each barrel)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -6132,7 +6132,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Machine pistol, 'Ironside Hermit' frame pattern (CAA RONI: a pistol in a carbine frame; quick reloads)",
+  "name": "Machine pistol, 'Ironside Hermit' frame pattern (CAA RONI: a pistol in a carbine frame; a folding foregrip; quick reloads)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6146,14 +6146,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Tiptoe' pattern (Beretta M12: recoil 1; +1 Stealth in hand; strings of 5)",
+  "name": "Submachine gun, 'Ironside Tiptoe' pattern (Beretta M12: recoil 1; +1 Stealth in hand; a folding stock; strings of 5)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4)",
+  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4; -2 past ~35 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -6615,7 +6615,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Adjutant' officer's pattern (holo sight; chrome)",
+  "name": "Heavy stub pistol, 'Magnum Adjutant' officer's pattern (chrome; a knuckle-bow grip)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",

@@ -234,7 +234,7 @@ add("arlo", "Arlo", "Arlo Grebe", "Light Trainee", .5, "", "Berserker", "he/him"
     "A gravedigger's son from a small farm town upriver, the youngest of seven boys. He dug alongside his pa from the age of nine. Joined the PDF at 17 because they feed you.",
     "Quiet, very polite, doesn't blink as much as he should. Asks how things are done. Says exactly what he means.", "\"My lord\". Soft and short.",
     ["Swordsman", "Shooter born in heaven", "Weak arc"], "",
-    guns=[("Squall", "Magnum Squall", [], "3 magazines of 9", "Sea green. +1 on aimed shots, strings of 2."), ("Adjutant", "Magnum Adjutant", [], "1 magazine of 8", "Chrome. Says FAIR WARNING. Strings of 3.")],
+    guns=[("Squall", "Magnum Squall", [], "3 magazines of 9", "Sea green. +1 on aimed shots, strings of 2."), ("Adjutant", "Magnum Adjutant", [], "1 magazine of 8", "Chrome. Says FAIR WARNING. Strings of 3. It has a holo sight on it.")],
     melee=[("Chainsword", "Chainsword", "", [("pommel", "Counterweight pommel", "Handling +1.")])], armor=[CARA, HELM], group="Trainees")
 
 add("orrel", "Orrel", "Orrel Quillon", "Light Trainee", .5, "", "Grunt, a rifle on the line", "he/him", "22", "Day 56",

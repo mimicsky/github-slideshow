@@ -20,7 +20,7 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 - **His picture first.** No picture: Destinypedia and Halopedia open from here (their pictures are on destiny.wiki.gallery and halo.wiki.gallery). For any other game, ask him for one; don't describe a gun you haven't seen.
 - Write down, off the picture: **how it's fed** (magazine, drum, belt box, loose), **where the magazine is** (behind the grip = a bullpup), **front grip? blade? long or short barrel? stock and grip in one piece?**, then the colors and the odd bits.
 - Search the web for what it *does*. Say which facts are sourced; anything you made up, say that too.
-- Lights, lasers and sights in a picture are add-ons. Leave their slots open unless he says otherwise.
+- **Lights, lasers, sights, and anything screwed onto the muzzle** (a flash hider, a brake, a compensator) in a picture are add-ons (the player, day 60: 'that's an attachment, not a permanent'). Leave their slots open unless he says otherwise. **An integral silencer is the barrel:** one piece, so it closes the barrel slot and the muzzle slot both.
 
 ## 3. Does it make sense as a machine?
 - What did somebody start from? "A hellpistol platform turned into...", and it has to be the nearest thing: nobody saws up a rifle to get a pistol they could have modded.
@@ -79,3 +79,4 @@ He's said to keep this list going: when something goes wrong with a gun, add a l
 - **A slow script stalled him, and a cancel looked like a crash** (the before-and-after snapshot): keep every step under a few seconds, and never sit waiting on one.
 - **A test that left out a rule** (wear-down: every 6 shrugged hits cost 10 HP, 10 for power armor), so the plain gun looked worse than it is: list the rules a shot goes through (to hit, chain, recoil, AP against AL, half and shrug, crit, wear-down, reload) and tick them off before showing a number.
 - **A beam done as one roll a beat** lost to a plain lasgun: one big hit wastes most of itself. A gun that fires 1,000 rounds a minute is a fast string (Shots 8, no kick) that *looks* like a beam. Test a new gun against the plain one of its kind before he sees it.
+- **Parts nobody could see:** guns written without a picture had a scope, a holo sight and a bipod the real ones haven't got, and three folding stocks and grips were missing. Built in means it's in the picture and it doesn't come off.

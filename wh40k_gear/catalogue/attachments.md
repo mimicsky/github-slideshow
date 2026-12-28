@@ -940,14 +940,14 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Magnum Hushpuppy:** **Heavy suppressor** (muzzle) · **Holo sight** (optic)
 - **Breach Bruiser:** **Under-grip blade** (bayonet)
 - **Solid Barb:** **Furnace barrel** (barrel) · **Twin blades** (bayonet): two blades under the barrel: a medium blade in melee
-- **Magnum Adjutant:** **Holo sight** (optic)
+- **Magnum Adjutant:** **Knuckle-bow grip** (grip)
 - **Magnum Legend:** **Dead-true barrel** (barrel) · **Holo sight** (optic)
 - **Rampart Triad:** **Bullpup body** (stock) · **Walk-up cam** (trigger group) · **Combat scope (3.5x)** (optic)
 - **Ironside Mirage:** **Shroud coil** (grip wrap)
 - **Magnum Wedge:** **Bending wedge** (under-barrel)
 - **Breach Thunderclap:** **Twin-shell lifter** (action)
 - **Solid Drumfire:** **72-round drum** (magazine) · **One-piece stock** (stock) · **One-piece grip** (grip)
-- **Ironside Whisper:** **Integral silencer** (muzzle): not heard past ~10 m
+- **Ironside Whisper:** **Integral barrel** (barrel) · **Silenced to the end** (muzzle)
 - **Silenced stub pistol:** **Standard silencer** (muzzle)
 - **Magnum Macragge:** **Laser and lumen** (laser): +1 from the hip inside ~20 m, or +1 after a swap inside ~30 m; a light too · **Compensator** (muzzle): a miss in a string gives no -1
 - **Breach Sweeper:** **Duckbill** (muzzle): the pellets spread flat: up to 3 people standing side by side · **One-piece stock** (stock): part of the body: nothing else fits there
@@ -1017,15 +1017,15 @@ Printed from `wh40k_gear/attachments.py` (PERMANENT; `python3 attachments.py bui
 - **Rampart Wake:** **Self-zeroing sight** (optic)
 - **Solid Firstborn:** **Quick pins** (takedown pins)
 - **Bastion Blightmother:** **Ergo foregrip** (under-barrel) · **Blight cradle** (feed)
-- **Solid Garrison:** **Bipod** (under-barrel)
-- **Breach Gavel:** **Dead-true barrel** (barrel) · **Combat scope (3.5x)** (optic)
+- **Solid Garrison:** **Folding stock** (stock)
+- **Breach Gavel:** **Dead-true barrel** (barrel)
 - **Solid Valhalla:** **Heavy long barrel** (barrel)
 - **Solid Overture:** **Cut-down short barrel** (barrel) · **Dancer's grip** (grip)
 - **Rampart Leftarm:** **Folding stock** (stock) · **Gas regulator** (gas system)
 - **Rampart Plunge:** **The Super V** (action): the bolt drops down instead of coming back at him: it's why it kicks 1, not 3
-- **Ironside Hermit:** **Carbine frame** (stock)
+- **Ironside Hermit:** **Carbine frame** (stock) · **Folding foregrip** (under-barrel)
 - **Bastion Handful:** **Arming pin** (feed): a grenade won't go off within ~5 m of him: it just hits like a club
-- **Ironside Tiptoe:** **Grip-safety lever** (pin) · **Ergo foregrip** (under-barrel)
+- **Ironside Tiptoe:** **Grip-safety lever** (pin) · **Ergo foregrip** (under-barrel) · **Folding stock** (stock)
 - **Ironside Bronco:** **Ergo foregrip** (under-barrel)
 - **Rampart Carom:** **Ricochet analysis** (optic)
 - **Magnum Tithe:** **Tithe needle** (grip)
