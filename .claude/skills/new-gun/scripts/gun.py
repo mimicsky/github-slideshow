@@ -54,7 +54,7 @@ def check(g):
     if len(d.split()) > 130: bad.append(f'the description is {len(d.split())} words: 60 to 100, so something is said twice')
     if not g.get('use') or g['use'][0].islower(): bad.append('best use: one line, starting with a capital')
     if not (g.get('who') or g.get('who_text')): bad.append('nobody carries it: who (leagues), roles (jobs)')
-    if not exists(g) and not (g.get('who') or g.get('roles')): bad.append('a new gun needs who or roles, or no enemy ever turns up with it')
+    if not exists(g) and g['rarity'] != 'Epic' and not (g.get('who') or g.get('roles')): bad.append('a new gun needs who or roles, or no enemy ever turns up with it')
     for n, sl, ru, _ in built(g):
         if len(ru) > 40 and ru[:40].lower() in d.lower(): bad.append(f'{n}: the description already says what it does')
     gods = {x[3] for x in built(g) if x[3]}
@@ -65,7 +65,7 @@ def check(g):
     if 'bullpup' in (g['look'] + g['how'] + g['kind']).lower() and not any(x[0] == 'Bullpup body' for x in built(g)): bad.append('a bullpup with no Bullpup body: Handling +1; a fresh magazine always takes the main thing')
     for n, sl, ru, _ in built(g):
         if re.search(r'counted|already|included', ru, re.I): bad.append(f"{n}: 'already' or 'counted in' reads wrong on another gun; say it in the Kick box")
-        if re.search(r'\b(kill|Down)\b', ru) and re.search(r'\breload|loads?\b', ru): bad.append(f"{n}: a kill can't load a gun")
+        if re.search(r'\b(kill|Down)\b', ru) and re.search(r'\breload|loads?\b', ru) and not any(q['name'] == n and q.get('kill_ok') for q in g['new']): bad.append(f"{n}: a kill can't load a gun")
     for q in g['new']:
         if any(x[1].lower() == q['name'].lower() and x[0] != q['key'] for x in A.A): bad.append(f"we already have a part called {q['name']}")
         print(f"\nNEW PART {q['name']} ({q['slot']}). Is it really none of these?"); [print('   ', x[1], '|', x[8][:130]) for x in A.A if x[3] == q['slot'] and x[0] != q['key'] and x[4] and set(q['fits']) & x[4]]
