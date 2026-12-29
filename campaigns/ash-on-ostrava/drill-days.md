@@ -1,6 +1,6 @@
 # Drill days
 
-**The rule (the player, session 8; codex house rule 7, Specialty days):** a day with 3 hours or more on the person's own specialty is a drill day; every 10 add +1, to +5. Everybody starts at +2 (a grunt's focus starts at +0).
+**The rule (the player, session 8; codex house rule 7, Specialty days):** a day with 3 hours or more on the person's own specialty is a drill day; every 10 add +1, to +5. A Light-bringer's specialty starts at +2; a grunt or trainee's focus starts at +0, and becomes a specialty at +2 the day they make Light-bringer, with their focus days counted (the player, day 60).
 
 **Counted day 60, back to day 15,** from the day tallies (archive.md) and the training plan of each day (the sheet's history). Only what's written: a mission day, a watch or the wrong drill isn't one, and a drill shared with another counts only if its half came to 3 hours. **Add to it at every day's end** (README, End of every in-game day), and move the number on the sheet when a ten fills.
 
@@ -20,7 +20,7 @@
 | Mira | 3 | +2 | flying drills (none since: the warp, then missions) | 15, 34-35 |
 | Teo | 3 | +2 | flying drills (none since: the warp, then missions) | 15, 34-35 |
 | Dace | 0 | +2 | no shield drills: he has been at the forge | none |
-| Sorel | 0 | +2 | tracking and shooting, no hive clearing | none |
+| Sorel | 14 | +3 | tracking with Nessa (his specialty since day 60; it was hive clearance, never drilled) | 15, 34-40, 43-44, 51-52, 58-59 |
 | Tey | 36 | +3 | pistol drill | 30 by day 45 (counted as they went), then 51-53, 57-59 |
 | Arlo | 3 | +0 | the mat (a focus from +0) | 57-59 |
 | Tamsin | 0 | +2 | rifles (from day 60) | none |

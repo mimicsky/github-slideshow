@@ -150,7 +150,7 @@ add("nessa", "Nessa", "Nessa", "Light-bringer", 1, "dagger", "Infiltrator", "she
     builds=[(13, "Black Widow", "Done, day 58")], group="Light-bringers")
 
 add("sorel", "Sorel", "Sorel", "Light-bringer", 1, "recon", "Tracker", "he/him", "47", "Day 14. A Light-bringer since day 34",
-    "Hive clearance: +2 in hives.", "Tracking with Nessa (3 h), shooting (3 h)", "Training.",
+    "Tracking: finding tracks, traps and people who are hiding: +3, and +2 more from his role.", "Tracking with Nessa (3 h), shooting (3 h)", "Training.",
     "Valhallan. Ten years in the Guard with the 49th, two of them clearing the underhive on Tarsus Secundus. Watch-Captain Merrick gave him to you: \"If you took him, I'd miss him.\"",
     "Quiet, slow and honest, and doesn't boast. A hunter: tracks, breath, weight. Back to the wall, door in view. Takes a compliment with pride. Close with Tey, and a patient coach.",
     "\"Sir\", \"boss\" on the bead. Few words, low and plain. Dry, small humor.",

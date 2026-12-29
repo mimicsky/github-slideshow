@@ -170,9 +170,9 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 
 **Titles (Tamsin's honours, galley, day 34):** Kell **MVFW** (Most Valuable Frontline Warrior); Corvane **SMVFW** (Second, called "Lieutenant" by Kell); Varga **MVSH** (Most Valuable Shooter); Isk **SMVSH** (Second Most Valuable Shooter) and **MVR** (Most Valuable Recon); Sallow **MVS** (Most Valuable Support); Brenner **SMVS** (Second Most Valuable Support); Morcant **MVH** (Most Valuable Heavy); Nessa **MVA** (Most Valuable Assassin); Mira **MVF** (Most Valuable Flyer); Teo **SMVF** (Second Most Valuable Flyer); Dace **"the Protector"**. Commended: Hollis, Tavi, Ferro-Ashe, Ollin, Dannel, Joren. Sorel and Tey made full Light-bringers. **Medals:** all 12 given out ~2041-2058 day 36 (Dace's LP = the Light's Pride).
 
-**BECOMING A LIGHT-BRINGER (the player, day 60): STR 30 and DEX 30.** Penitents come out of the penal legion first: a moment of bravery, or something extraordinary, on Tamsin's word. They get a specialist role, a pauldron and a custom kit (a role already held still gets the rest). At the day-59 tally: ARLO has the stats (30.9 / 31); WICK needs 4.9 STR; LEW 6.6 STR and 0.9 DEX.
+**BECOMING A LIGHT-BRINGER (the player, day 60): STR 30 and DEX 30.** Penitents come out of the penal legion first: a moment of bravery, or something extraordinary, on Tamsin's word. They get a specialist role (their class), **a specialty at +2 in it (the player, day 60: 'when our trainees get to bringer they get a class and specialty')**, a pauldron and a custom kit (a role already held still gets the rest). Drill days they'd already put into a focus count toward the specialty's growth. At the day-59 tally: ARLO has the stats (30.9 / 31); WICK needs 4.9 STR; LEW 6.6 STR and 0.9 DEX.
 
-**Grunts (set by the player, session 9).** Not every recruit has a role or a specialty. A **grunt** starts with neither. When they find their thing in play (a moment, a drill, a talent that shows), they choose a focus and train it like a specialty from **+0** (+1 per 10 drill days, to +5), and take a role when they've earned it in the fiction.
+**Grunts (set by the player, session 9).** Not every recruit has a role or a specialty. A **grunt** starts with neither. When they find their thing in play (a moment, a drill, a talent that shows), they choose a focus and train it like a specialty from **+0** (+1 per 10 drill days, to +5), and take a role when they've earned it in the fiction. **The day they make Light-bringer they get both for certain: a role, and a specialty at +2 (day 60; above).**
 
 **Specialties (set session 8, at the player's request).** Each member of the Light has a role specialty: **+2 on rolls of that kind**. Drilling the specialty as the day's training adds progress: **every 10 drill days, +1, to a max of +5**.
 
@@ -245,9 +245,9 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Tey | **+3** · Pistol focus: pistol shots (his grunt focus, trained from +0; +3 at drill day 30, day 45) · *36 of 40 drill days* |
 | Arlo | **+0** · Melee focus (from +0, day 56) · *3 of 10 drill days* |
 | **Tamsin** | **+2** · **Rifles: any rifle or hellgun** (the player, day 60; the fighting style he never picked at level 1). Vigil d20 + 17 · *0 of 10 drill days (counted from day 60)* |
-| Sorel | **+2** · Hive clearance: +2 in hives (added to this table day 36 cleanup) · *0 of 10 drill days* |
+| Sorel | **+3** · Tracking: finding tracks, traps and people who are hiding (the player, day 60; was hive clearance, which he never drilled). On top of his Tracker role's +2: d20 + 3 WIS + 5 = **+8**, +2 more with his blacklight visor · *14 of 20 drill days* |
 
-**Counted back to day 15 on day 60 (only Tey's ever had been); which days, for each: `drill-days.md`.** A drill day is 3 hours or more on that exact specialty. **Sallow's +4 on patches and care rolls has her first +2 in it: her +3 of growth goes on top, so d20 + WIS + 7.** No specialty yet: Pim, V, Orrel, Dag, Wick, Lew.
+**Counted back to day 15 on day 60 (only Tey's ever had been); which days, for each: `drill-days.md`.** A drill day is 3 hours or more on that exact specialty. **Sallow's +4 on patches and care rolls has her first +2 in it: her +3 of growth goes on top, so d20 + WIS + 7.** No specialty yet: Pim, V, Orrel, Dag, Wick, Lew (theirs comes with the pauldron, when they make Light-bringer).
 
 **The Light's traits (codex house rule 9; rolled day 35; important characters: 3 rolls at 75/25; check them on every roll they touch):**
 
@@ -379,7 +379,7 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | **Kell** | 47.8 | 44.0 | 30.4 | 10 | 37.4 | 10.3 | 50 HP (Fine) (day 36 morning; Hurt from the mast, day 33, to then). |
 | **Varga** | 28.4 | 59.0 | 25.4 | 10 | 30.3 | 5.2 | 50 HP (Fine) since ~1300 day 59 (the bruises off the mat gone). Was 50 HP (Fine). |
 | **Dace** | 29.5 | 23.6 | 20.1 | 38.7 | 8.7 | 5.4 | **40 HP (Grazed) since ~1100 day 56** (the raid's marksman, 30; Sallow's patch); **FINE ~2115 day 59.** Was 50 HP (Fine) (hip healed by day 33). |
-| **Sorel** | 42.4 | 40.2 | 29.1 | 18 | 37.1 | 14.1 | 50 HP (Fine). Tracker; hive clearance +2. |
+| **Sorel** | 42.4 | 40.2 | 29.1 | 18 | 37.1 | 14.1 | 50 HP (Fine). Tracker; tracking +3 (day 60). |
 | **Tey** | 20.1 | 59.8 | 28.6 | 14.1 | 10.7 | 14.1 | **50 HP (Fine) since ~0800 day 57.** Was 3.0 (Hurt) from ~0800 day 52 (a quick-draw drill: his own round through the meat of the left calf; Sallow cleaned and stitched it). **Healing (rolled end of day 52): 2d4 [1, 4] = 5 days; Sallow's care d20 1 + 5 WIS + 4 = 10 vs 15: missed (she may try again, as Corvane's on day 49): 40 HP (Grazed) ~0800 day 53, Fine ~0800 day 57** (a day sooner if her care lands). Was 50 HP (Fine). **Pistol focus (gunslinger) +3** (day 45 = drill day 30: up from +2, nightly drill confirmed by the player; next +1 at drill day 40; day 36 = drill day 21; +1 per 10 drill days to +5). Pistol drill nightly; 5 for 5 under Varga at dawn on day 32. His flinch came from a long trigger pull (a hair trigger would beat it; not fitted). **At Tamsin's side from day 16: goes everywhere with him, into the action.** |
 | **Hollis** | 29.7 | 56.8 | 32.6 | 17.3 | 27.6 | 12.1 | 50 HP (Fine). |
 | **Brenner** | 22.3 | 32.2 | 26.4 | 55.1 | 20.9 | 10 | 50 HP (Fine) from waking, day 50 (three SMG crits through his carapace's gaps, day 49, left shoulder, left hip x2; Sallow, then Tamsin; healing d4 1 - Sallow's care day). |
