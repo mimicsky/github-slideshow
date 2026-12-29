@@ -79,7 +79,7 @@ once and write the ruling into the roster** before rolling. Then:
 
 **5. Each weapon's and attachment's own rules.** [The catalogue index](../../wh40k_gear/catalogue/README.md), then
 the entry for each gun, melee weapon, attachment and eye in play (`las.md`, `heavy.md`, `stub.md`, `melee.md`;
-`kit.md` for eyes and "Pistol and gun attachments"): string limits, recoil, what armour it gets through, quirks.
+`kit.md` for eyes and "Pistol and gun attachments"): string limits, recoil, what armour it gets through, quirks. **And its own numbers: accuracy (HP a hit), Handling and range** (the roller's GUN STATS line; the sheet's table for the Light; `catalogue/guns.md`; the player, day 60).
 **A bonus not written anywhere** (a named gun's part with no catalogue entry): rule it once and **write the number into
 that person's Full kit row**, so it's never worked out again.
 Then codex Part 8, **Gear rules**: hot-shot, swapping, recoil, slots (**a gun's optic and an eye's aim bonus

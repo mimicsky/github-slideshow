@@ -19,16 +19,19 @@ Top to bottom, in this order. Nothing gets added, dropped or moved: he reads a l
 | **Name** | The bullet's word, then its own word | Magnum Leech | Leech · Heavy stub pistol, 'Magnum Leech' pattern |
 | **Red line** | What it's based on, then the game | Crimson, Destiny 2 · Taurus Judge (player made) · Player made · Warhammer 40k | after the Crimson |
 | **Gray, beside it** | What kind of gun, two to four words | Heavy stub pistol, burst · Marksman rifle, bullpup | A sidearm for cultists |
-| **Damage** | The bullet's own dice | 2d6 + 5 | 2d6+5 (+2 up close) |
-| **Punch** | The bullet's number, bare. If it changes: each one in order | 2 · 5 close, 1 far · 3, 5, 7 | AP 2 |
+| **AP** | The base round's, bare. If it changes: each one in order | 2 · 5 close, 1 far · 3, 5, 7 | AP 2 |
+| **Damage** | The base round's own dice | 2d6 + 5 | 2d6+5 (+2 up close) |
+| **Accuracy** | HP on every hit, -2 to +3 | +1 HP · 0 · -2 HP · a blast | +1 on aimed shots |
+| **Handling** | The bare gun's | -1 · 0 · +2 | -2, or -1 with the short body |
+| **Range** | How far it shoots true | 60 m · 15 m, nothing past 25 m | -2 past ~60 m |
+| **Recoil** | The bare gun's real number | 3 · none · 3 braced, 4 moving | 3, 2 with the grip |
 | **Shots** | The most in one string | 3 · 2 bursts · 6, then 9, then 12 | Strings of 3 |
-| **Kick** | The real number. If a built-in part changes it, both | 3 · none · 3, 2 with the grip · 3 braced, 4 moving | 1 (counted in already) |
-| **Rounds** | How many, then the ammo's name | 12 Heavy stub · 45 Las · 5 Grenades, in a magazine · 120 Hot-shot, backpack | 12 · 12 rounds |
+| **Magazine** | How many, then the ammo's name | 12 Heavy stub · 45 Las · 5 Grenades, in a magazine · 120 Hot-shot, backpack | 12 · 12 rounds |
 | **Rarity and price** | Common, Uncommon or Rare, then Thrones | Uncommon, 500 Thrones | 5 TV |
-| **Slots** | How many are open, then their names. The script works these out: never type them | 7 open: Optic, laser, muzzle ... | |
 | **Description** | What it looks like and what it is. No numbers | | |
 | **How it shoots** | See below: its own highlighted block | | |
-| **Attachments** | See below | | |
+| **On it for good** | Its permanent parts, one block each (below). Then the script adds them up: 'With it on: recoil 2.' | | |
+| **Open slots** | How many, then their names. The script works these out: never type them | Open slots, 7: Optic, laser, muzzle ... | |
 | **Best use** | One line on when you'd want it. No period (the page adds it) | Rooms, stairs and doorways | Good at close range because of its high fire rate. |
 | **Who carries it** | Leagues or a job, plain words | Pirates, traitors, elites · Heavy gunners | traitor_elite |
 
@@ -54,14 +57,14 @@ Top to bottom, in this order. Nothing gets added, dropped or moved: he reads a l
 1. **What it looks like,** off the real gun's picture: "A heavy stub pistol platform in plain steel, with a long, curved knife built in under the barrel." What it started as, its shape, then the one odd thing you'd remember. Always the factory gun: plain black or plain gray, no paint, tape, crests, stickers or wear (`how-it-looks.png` is from before that rule).
 2. **Its one line** (short, no numbers): "It drinks." · "Every hit comes apart."
 3. **A god's gun says so:** "Khorne's gun. The Inquisition burns it, and whoever's holding it."
-4. **How it shoots differently, each with its reason:** "There's not much barrel in it: -2 past ~35 m." Range, Handling, STR, how it loads. Leave out anything a box or an attachment already says.
+4. **How it shoots differently, and why:** "There's not much barrel in it." The reason goes here; the number's in its box. STR, how it loads, what's odd about it. Leave out anything a box or an attachment already says.
 
-Words: *he* is whoever's holding it. Contractions. American spelling (armor, gray, color). `~35 m`, `+1 on aimed shots`, `Handling -1`, `Punch 5`. **No lore,** no "tactical", no "perfect for". A normal person should be able to picture it and then use it.
+Words: *he* is whoever's holding it. Contractions. American spelling (armor, gray, color). `~35 m`, `+1 on aimed shots`, `Handling -1`, `AP 5`. **No lore,** no "tactical", no "perfect for". A normal person should be able to picture it and then use it.
 
 ## 3. Attachments on the card
 Only what's built in for good, one block each, and the script writes the line round it:
 
-> **Attachment: Under-grip blade** (bayonet, permanent). A light blade under the hand: after a string he gets one swing with it, at -1, at somebody right in front of him.
+> **Attachment: Under-grip blade** (bayonet). A light blade under the hand: after a string he gets one swing with it, at -1, at somebody right in front of him.
 
 - What it does, then the numbers. A god's part also says *heretical* and whose.
 - The rule reads right on **any** gun, so it never talks about this one.
@@ -124,14 +127,17 @@ What he sees for a finished one:
 
 > **Magnum Leech**
 > **Crimson, Destiny 2** · Heavy stub pistol, burst
-> Damage 2d6 + 5 | Punch 2 | Shots 2 bursts
-> Kick 3 | Rounds 12 Heavy stub | Rare, 1,500 Thrones
-> Attachment slots, 7 open: Optic, laser, muzzle, barrel, stock, magazine, trigger
+> AP 2 | Damage 2d6 + 5 | Accuracy 0
+> Handling 0 | Range 30 m | Recoil 3
+> Shots 2 bursts | Magazine 12 Heavy stub | Rare, 1,500 Thrones
 >
 > A heavy stub pistol platform turned into a showpiece: silver, with curling patterns cut into every inch of it, gold round the muzzle and the trigger, a pale bone grip, and a long, curved knife under the barrel. It drinks. Khorne's gun. The Inquisition burns it, and whoever's holding it. Every pull is a burst of 3, one roll; a solid hit rolls its damage twice.
 >
-> **Attachment: Blood cup** (grip, permanent, heretical, Khorne). When it puts somebody Down he gets 5 HP back, once a beat, never above his full HP; it whispers ...
-> **Attachment: Under-grip blade** (bayonet, permanent). A light blade under the hand: after a string he gets one swing with it, at -1, at somebody right in front of him.
+> **On it for good**
+> **Attachment: Blood cup** (grip, heretical, Khorne). When it puts somebody Down he gets 5 HP back, once a beat, never above his full HP; it whispers ...
+> **Attachment: Under-grip blade** (bayonet). A light blade under the hand: after a string he gets one swing with it, at -1, at somebody right in front of him.
+>
+> **Open slots, 7:** Optic, laser, muzzle, barrel, stock, magazine, trigger
 >
 > **Best use: Staying alive by dropping people, close up most of all.**
 > Who carries it: Cultists and traitors of its own god

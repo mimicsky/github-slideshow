@@ -15,8 +15,8 @@ import sys
 
 # name: (AP, damage, shots, note)
 GUNS = {
-    "Shuriken catapult": (5, "2d6 + 3", 3, "BLADES; past ~60 m: -4"),
-    "Avenger shuriken catapult": (6, "2d6 + 3", 4, "BLADES; past ~60 m: -4"),
+    "Shuriken catapult": (5, "2d6 + 3", 3, "BLADES; range 60 m"),
+    "Avenger shuriken catapult": (6, "2d6 + 3", 4, "BLADES; range 60 m"),
     "Shuriken pistol": (5, "2d6 + 3", 2, "BLADES; nothing past ~30 m"),
     "Shuriken rifle": (5, "2d6 + 3", 2, "BLADES; one band nearer"),
     "Ranger long rifle": (6, "2d6 + 5", 1, "two bands nearer; a solid hit finds the gap: armour doesn't count"),

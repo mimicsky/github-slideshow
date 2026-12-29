@@ -1,5 +1,7 @@
 # Heavy and vehicle weapons
 
+**Every gun's accuracy, Handling and range: [guns.md](guns.md)** (the player, day 60). It wins over anything a gun's entry here says about them.
+
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
 **Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Heavy belt stubbers, heavy bolters, autocannons and multi-lasers also have [Pinned Fire](abilities.md#pinned-fire)** (spray an area: -1 on their shots next beat, breaking cover draws a shot; day 47).
@@ -23,7 +25,7 @@ human weapon (the Astartes one is a legendary trophy: bolt.md).
 ## Heavy belt stubber
 
 **Heavy belt stubber** (common, ~4 TV; Munitorum, black market; belts ~1 TV; rules set by the player, Ash on
-Ostrava session 10). A belt-fed heavy stub gun, carried by one strong trooper or set on a tripod.
+Ostrava session 10). A belt-fed heavy stub gun, carried by one strong trooper or set on a tripod. **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling -3, range 150 m.
 **Strings of up to 8,** with no hit bonuses in the string (a miss still costs -1 on the next shot).
 **Recoil 1 when braced** (on a wall, a crate, a bipod or a tripod), **2 on the move.** Gets through flak and
 carapace; heavy carapace shrugs it at range (codex Part 8, Armour). **Suppression:** whoever it is firing
@@ -33,7 +35,7 @@ Morcant's specialty: it counts once).
 ## Heavy belt stubber, 'Siege Junker' pattern (scrap)
 
 **Heavy belt stubber, 'Siege Junker' pattern** (uncommon, scrap, 2 TV; black market; drafted with the player, Ash on Ostrava
-day 48; numbers the DM's). Pipes, a hand-crank feed and a car-battery motor: **the cultist's and raider's machine gun.**
+day 48; numbers the DM's). Pipes, a hand-crank feed and a car-battery motor: **the cultist's and raider's machine gun.** **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling -3, range 60 m.
 **Strings of up to 6,** no hit bonuses (misses still -1); **recoil 1 braced, 2 on the move.** Heavy belt stubber punch and
 **suppression -2** (as the heavy belt stubber). **Scrap quirk: it jams on a natural 1-3** (a beat to clear). Takes heavy
 stubber belts.
@@ -44,14 +46,14 @@ stubber belts.
 player, day 48). **The squad machine gun:** lighter, with a bipod and a **50-round box** (a spare is 0.5 TV: codex Gear
 rules, Magazines). **One strong trooper (STR 40+) carries it and fires on the move: recoil 1**; on the bipod, recoil 0.
 Under STR 40: -2 on every shot and +1 recoil. **Strings of up to 6,** no hit bonuses; heavy belt stubber punch; **suppression
--2.**
+-2.** **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling -1, range 100 m.
 
 ## Heavy belt stubber, 'Siege Whirlwind' rotary pattern
 
 **Heavy belt stubber, 'Siege Whirlwind' rotary pattern** (rare, 15 TV; Mechanicus, Free Traders; drafted with the player, day
 48). Six barrels and a spinning drive: a minigun. **Spin-up: the first beat it only spins** (its main thing); **then
 strings of up to 16,** no hit bonuses; **recoil 1 braced.** **Suppression -3** (not -2). **It eats belts: a belt lasts 3
-strings.** **Braced or on its frame; carried only at STR 60+** (an Ogryn). Heavy belt stubber punch.
+strings.** **Braced or on its frame; carried only at STR 60+** (an Ogryn). Heavy belt stubber punch. **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling -4, range 100 m.
 
 ## Heavy belt stubber, 'Siege Pintle' mounted pattern
 
@@ -59,19 +61,19 @@ strings.** **Braced or on its frame; carried only at STR 60+** (an Ogryn). Heavy
 Ash on Ostrava day 48, after the M2 Browning). **It must be mounted:** a vehicle's pintle, a tripod, an emplacement, a
 ship's door (the Valkyrie's would take one). **Strings of 10, recoil 0, suppression -3.** Belt-fed (heavy belt stubber
 belts). **It runs hot, counted by shots: every 30 shots the barrel must be swapped** (the player: a real swap, not a
-vent): **with the spare barrel it carries, a beat; with no spare, it has to cool for 2 beats.**
+vent): **with the spare barrel it carries, a beat; with no spare, it has to cool for 2 beats.** **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, range 150 m.
 
 ## Missile launcher, 'Bastion Dirge' pattern
 
-**Missile launcher, 'Bastion Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A missile launcher platform turned into a dead bird. The front opens like a long, broken beak, the grips are claws, and purple light leaks out of it all down the back. **He fires it at the sky.** Ordinary frag missiles, ~5 m. One shot, a beat to reload; 4 missiles. **Built in, for good:** **Overhead fuse-setter** (sight dial): the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling.
+**Missile launcher, 'Bastion Dirge' pattern** (rare, 30 TV; after the Deathbringer in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A missile launcher platform turned into a dead bird. The front opens like a long, broken beak, the grips are claws, and purple light leaks out of it all down the back. **He fires it at the sky.** Ordinary frag missiles, ~5 m. One shot, a beat to reload; 4 missiles. **Built in, for good:** **Overhead fuse-setter** (sight dial): the round bursts over the spot, not on it: cover with no roof doesn't count; no use under a ceiling. **Its own numbers (day 60; they win over the words above):** Handling -3, range 150 m.
 
 ## Heavy belt stubber, 'Siege Firefly' pattern
 
-**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A heavy stubber platform turned into something nearly as long as he is. Half of it's barrel, in a thick black steel cover with slots down the side. The belt's folded up in a steel box underneath. Every hit comes apart. It's slow: strings of 2, recoil 4. Punch 5 with the crown on. STR 40 on the move. Shots 2, recoil 4; 24 Heavy belt, in a box. **Built in, for good:** **Shatter crown** (muzzle): scores each round so it breaks up when it hits: anyone within ~2 m of the target takes half; AP 1 less. **Heavy long barrel** (barrel): +2 on aimed shots; -1 hip, snap and on the move. (The recoil is the real number: don't add 2.)
+**Heavy belt stubber, 'Siege Firefly' pattern** (rare, 22 TV; after the Xenophage in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A heavy stubber platform turned into something nearly as long as he is. Half of it's barrel, in a thick black steel cover with slots down the side. The belt's folded up in a steel box underneath. Every hit comes apart. It's slow: strings of 2, recoil 4. Punch 5 with the crown on. STR 40 on the move. Shots 2, recoil 4; 24 Heavy belt, in a box. **Built in, for good:** **Shatter crown** (muzzle): scores each round so it breaks up when it hits: anyone within ~2 m of the target takes half; AP 1 less. **Heavy long barrel** (barrel): +2 on aimed shots; range half as far again; -1 hip, snap and on the move. (The recoil is the real number: don't add 2.) **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -2, range 150 m.
 
 ## Heavy belt stubber, 'Siege Thunderhead' pattern
 
-**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A heavy stubber platform, all plain gray, with rings like cooling fins the whole way down the barrel, a second pipe slung underneath it, and a round steel drum the size of a dinner plate. The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12. It's an ordinary belt, coiled up inside the drum. Braced, or STR 45. Shots 6, then 9, then 12, recoil 3 braced; 60 Heavy belt. **Built in, for good:** **60-round drum** (magazine): 60 rounds; changing it takes the whole beat. **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers). **Arc coil** (coil): when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack.
+**Heavy belt stubber, 'Siege Thunderhead' pattern** (rare, 28 TV; after the Thunderlord in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A heavy stubber platform, all plain gray, with rings like cooling fins the whole way down the barrel, a second pipe slung underneath it, and a round steel drum the size of a dinner plate. The longer he holds the trigger, the faster it goes: strings of 6, then 9, then 12. It's an ordinary belt, coiled up inside the drum. Braced, or STR 45. Shots 6, then 9, then 12, recoil 3 braced; 60 Heavy belt. **Built in, for good:** **60-round drum** (magazine): 60 rounds; changing it takes the whole beat. **Wind-up drive** (action): the string starts 2 shorter, then grows by 3 every beat he keeps firing, up to 6 longer than normal; stop for a beat and it starts over (a gun that comes with one uses its own numbers). **Arc coil** (coil): when a shot puts somebody Down, a shock jumps to one more person within ~5 m: 2d6 + 3; once a beat; 6 jumps a las pack. **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling -3, range 150 m.
 
 ## Heavy belt stubber belts, special
 
@@ -98,7 +100,7 @@ special belt beside a standard one and switch with the lever.) A standard belt i
 black market, Free Traders; or built by a smith from a heavy belt stubber as a schematic). Named for Nork
 Deddog, the Ogryn who guarded Lord Castellan Creed of Cadia. A heavy belt stubber cut down into a rifle
 shape for a big man's hands: **no stock, a short barrel**, a top carry handle and a forward grip; it
-feeds **heavy belt stubber belts from a box mag through an LMG-style feed tray**.
+feeds **heavy belt stubber belts from a box mag through an LMG-style feed tray**. **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling -3, range 30 m.
 - **Brutes only: STR 50+** (Ogryns; a human that strong). Anyone weaker can fire it **only braced, at -3**.
 - **Strings of up to 8**, no hit bonuses in the string (a miss still costs -1 on the next shot), as the heavy belt stubber.
 - **Recoil 1, standing or on the move:** a heavy belt stubber a brute can walk and fire (a heavy belt stubber is 2 on the move).
@@ -113,7 +115,7 @@ feeds **heavy belt stubber belts from a box mag through an LMG-style feed tray**
 Munitorum, black market, Free Traders). Named for the Ogryn shock troops. Two heavy belt stubber barrels side by
 side firing twice as fast, fed from a **belt box** that sits underneath and feeds up into the guns. A
 **skeleton chainsaw-style handgrip** at the back, a **horizontal handle** at the front, a **carry handle** on
-top, and **no sight at all**: it's made to spray and pray.
+top, and **no sight at all**: it's made to spray and pray. **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling -4, range 100 m.
 - **Brutes only: STR 50+** (Ogryn-sized). Anyone weaker can only fire it from a mount, at -3.
 - **Strings of up to 16** (twice a heavy belt stubber), no hit bonuses in the string, and **-1 on every shot** (no
   sight). **Recoil 2 standing, 3 on the move.**
@@ -127,7 +129,7 @@ top, and **no sight at all**: it's made to spray and pray.
 
 **Hellstrike launcher, 'Bone'ead' pattern** (player design, Ash on Ostrava day 45; rare, ~30 TV; Munitorum,
 Free Traders; **Hellstrike missiles ~8 TV each**; a Valkyrie rocket pod, 20 TV, is the pod (~4 TV) with 2 loaded: audit C13). Named for the Ogryn sergeants who get the brain implant. A
-shoulder tube the size of a man, built for an Ogryn, that fires **the Valkyrie's own Hellstrike missiles**.
+shoulder tube the size of a man, built for an Ogryn, that fires **the Valkyrie's own Hellstrike missiles**. **Its own numbers (day 60; they win over the words above):** Handling -4, range 100 m.
 - **Brutes only: STR 50+.** Anyone weaker can only fire it from a mount (a vehicle, a sandbagged tripod), at -3.
 - **One missile, one shot;** reloading the tube takes a beat. No strings.
 - **Hellstrike:** the target is hit **through power armour and light vehicles and drops two steps.** The
@@ -207,7 +209,7 @@ every 3 strings it must vent for a beat** (no shots), or the next string jams it
 ## Las-cannon, medium tripod emplacement
 
 **Las-cannon, medium tripod emplacement** (rare, 35 TV; re-tuned with the player, day 47, so the bigger gun
-isn't worse than the man-portable one). A lascannon on a heavy tripod. Set up in a beat.
+isn't worse than the man-portable one). A lascannon on a heavy tripod. Set up in a beat. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, range 400 m.
 - **Punch:** as the man-portable lascannon: **through anything a person wears, APCs, and tanks from the front.**
 - **Steady mount: +2 on every shot**, and no recoil; it can't move once set up (a beat to pack it).
 - **One beam a beat** on a coupling or a lascannon battery pack; **every other beat** on a plain lascannon pack.
@@ -216,7 +218,7 @@ isn't worse than the man-portable one). A lascannon on a heavy tripod. Set up in
 ## Autocannon
 
 **Autocannon** (rare, 35 TV; belts 4 TV; Munitorum, black market, Free Traders; usually a two-man team; rules written
-with the player, Ash on Ostrava day 47, audit C14).
+with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -4, range 300 m.
 - **Strings up to 3** (heavy, slow-firing shells). **Braced or on its tripod only:** he can't move while firing.
   **Recoil 2 braced, 0 on the tripod.**
 - **On people:** through everything up to ceramite-forged on any hit, **power armour on a solid hit**; **a hit drops
@@ -247,7 +249,7 @@ step; it gets through APC armour. A standard belt of 20 shells: 4 TV. Fits autoc
 ## Missile launcher
 
 **Missile launcher** (rare, 25 TV with 2 frag and 1 krak missile; frag missiles 2 TV, krak missiles 4 TV; Munitorum,
-black market, Free Traders; rules written with the player, Ash on Ostrava day 47, audit C14).
+black market, Free Traders; rules written with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** Handling -3, range 150 m.
 - **Shoulder-fired, one missile a beat;** he can't move that beat. **Reloading takes a beat** (a loader: the beat's
   move). **Rolled like a shot**, out to **~150 m**.
 - **Frag missile:** a **~5 m blast:** everyone in it drops a step; a **dive roll** (DEX) gets them clear (the frag
@@ -261,7 +263,7 @@ black market, Free Traders; rules written with the player, Ash on Ostrava day 47
 ## Lascannon, man-portable
 
 **Lascannon, man-portable** (rare, 45 TV; a standard pack 6 shots, 5 TV; Munitorum, black market, Free Traders;
-usually a two-man team; rules written with the player, Ash on Ostrava day 47, audit C14).
+usually a two-man team; rules written with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling -4, range 400 m.
 - **Through anything a person wears; on a person, a hit drops two steps** (an anti-tank beam).
 - **Vehicles:** through **APCs**, and **tanks from the front**; a hit takes **1 hull point** (a Mechanicus pack: 2)
   ([vehicles.md](../bestiary/vehicles.md)).

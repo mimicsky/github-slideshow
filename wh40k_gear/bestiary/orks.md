@@ -1,5 +1,7 @@
 # Orks
 
+**Their guns' accuracy, Handling and range:** [guns.md](../catalogue/guns.md), Relic and alien guns (day 60).
+
 (The player, Ash on Ostrava day 55: 'I wanna add orks'; the numbers are the DM's.) The seventh **league**: greenskins, big,
 loud and happy to be here. They fight because they love it. Rolled with `../roll_enemy.py ork COUNT [WEALTH]`; wealth with
 `../roll_enemy.py wealth ork` (the same bands as cultists). **Poor column** (x4-5: codex Part 8, Enemy numbers and tactics), **but one in four of the count is a

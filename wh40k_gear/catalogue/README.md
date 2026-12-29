@@ -2,6 +2,8 @@
 
 **Maker names (the player, day 48):** each family has its own: **Kasr** las · **Hell** hellguns · **Solid** autoguns (autogun rounds only) · **Magnum** heavy stub guns · **Rampart** heavy auto guns · **Siege** heavy belt stubber guns · **Breach** shotguns · **Ironside** stub guns: pistols, SMGs, stub rifles (one family per round, day 48; the Trident combi-pistol excepted) · **Forge** melee · **Sol** plasma · **Hunter** bows and crossbows · **Asp** needle guns · **Throne** human bolt guns · **Bone'ead** Ogryn guns · **Bastion** grenade and missile launchers · **Cinder** flame guns (the last two are the DM's words, day 60: neither had one). Day 60, at his word: every named gun has its bullet's word on the front; plain 40k patterns and homemade junk keep their own names. Where each gun comes from: [origins.md](origins.md). (Until day 48 nearly everything was 'Kasr'; the book keeps the old names.)
 
+**[Every gun's numbers](guns.md)** (the player, day 60): AP, damage, accuracy, Handling, range, recoil, shots and magazine for all 488, in one list. It wins over a gun's own entry. One gun: `python3 -B wh40k_gear/gunstats.py NAME`.
+
 **[Gear abilities](abilities.md)** (day 47): abilities that come from what someone carries (Plant, for shields, and more as they're designed); each lists its items, and each item's entry has an **Abilities:** line pointing back.
 
 

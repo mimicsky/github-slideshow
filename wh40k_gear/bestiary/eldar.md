@@ -87,8 +87,8 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). **They float.** ~60-
 
 | Gun | AP | Damage | Shots | Notes |
 | --- | --- | --- | --- | --- |
-| **Shuriken catapult** | 5 | 2d6 + 3 | 3 | blades; past ~60 m: -4 |
-| **Avenger shuriken catapult** | 6 | 2d6 + 3 | 4 | blades; past ~60 m: -4 |
+| **Shuriken catapult** | 5 | 2d6 + 3 | 3 | blades; range 60 m |
+| **Avenger shuriken catapult** | 6 | 2d6 + 3 | 4 | blades; range 60 m |
 | **Shuriken pistol** | 5 | 2d6 + 3 | 2 | blades; nothing past ~30 m |
 | **Shuriken rifle** | 5 | 2d6 + 3 | 2 | blades; one band nearer |
 | **Ranger long rifle** | 6 | 2d6 + 5 | 1 | two bands nearer; a solid hit finds the gap: armour doesn't count |

@@ -30,7 +30,7 @@ by narrative mode (house rule 4): open them only if the player asks for full rul
 | **A fight is on or starting:** the campaign's **Fight checklist** (Ash on Ostrava: the campaign README), every step, before the first die | **Always, in every fight** |
 | **Part 7:** Describing the world (no option menus, layout is free) | **Always** |
 | **Part 8:** The reskin, Armour, Weapons (incl. named and rebuilt weapons) | **Always** |
-| **Part 8, Gear rules:** "Swapping, recoil and attachment slots" (with Handling) and "Pack sizes" | **Always** |
+| **Part 8, Gear rules:** "Swapping, recoil and attachment slots" (with Handling), "Gun stats" and "Pack sizes" | **Always** |
 | Part 6, house rule 7: stat levels, training reps, the training manual, coaching, books | At the daily tally; training, coaching or a book comes up |
 | Part 6, Food | Food is in doubt (a mission, a siege, a bad jump); a cook; food found on bodies or in places (Part 8, Loot, Food on a body; cult food is untested) |
 | Part 6, house rule 8: Will | An interrogation or a recruiting attempt |
@@ -375,6 +375,8 @@ hits that get through.
   would have shrugged the hit does 10 flat** (one step), as before. **Half a step: half the roll, rounded up.**
 - **Older text on Down and death:** "stopped at exactly 1.0" reads **Down (1-10 HP)**, so every Down enemy rolls the
   survival d6 after the fight; "below 1.0" reads **0 or less**.
+- **A gun's accuracy (the player, Ash on Ostrava day 60):** HP on or off every hit that gets through (Part 8, Gear rules, Gun
+  stats): it goes on the damage roll before armour halves it.
 - **Wear-down:** every 6 shrugged hits (8, 10 for the heavy tiers) **take 10 HP.** **Non-lethal** hits (bare hands, sleep
   darts, limb shots meant to take alive) **stop at 1: Down.**
 - **Patches give back 10 HP** (a near-miss patch 5); **a Down patient comes back at 30 (Hurt)**; never above their full HP.
@@ -1050,7 +1052,7 @@ in the math (`14 + 4 DEX + 2 aimed rifle + 3 eye + 2 order + 2 surprise - 1 airb
 5. **Gear:** every attachment in every slot (the slot list: catalogue attachments.md, Slots) **and every eye** (shooting eye: targeter +3 aimed, rangefinder +2 past ~30 m, gun link:
    misses don't cost the chain's -1). **A gun's optic and a HUD eye's aim bonus stack**
    (Varga: reflex sight +2 inside ~30 m, plus the eye's targeter +3). Weapon blessings, crit ranges, the gun's own
-   entry (string limit, armour it pierces, quirks).
+   entry (string limit, armour it pierces, quirks), **and its range** (-2s past it: Gear rules, Gun stats).
 6. **The string:** **shot chain** (house rule 6: +2 after a first-shot hit, +1 after later hits, -1 after a
    miss; some guns differ: the heavy belt stubber has no hit bonuses), **swapping** (-1 for a different target than
    the last shot in the string), **Handling** (day 48: plus on swaps and the string's first shot; minus on swaps only; Gear rules, Handling), **recoil** (each shot after the first; raised day 48: 1 las and other once-recoilless guns; 2 stub and auto pistols;
@@ -1116,6 +1118,9 @@ What the DM has always done, written down so anyone can run it.
   | Long, 61-100 m | **17** |
   | Far, 101-130 m | **20** |
   | **Extreme, 131 m and beyond** | **25** |
+
+  **Past the gun's own range it's harder still:** -2, and -2 more for every half of its range (Gear rules, Gun stats; the
+  player, day 60).
 
   **Cover adds to it** (+1 / +2 / +4; see Cover above); running and shooting is -2 on the shot (Run and gun), and the
   gun's own sights, scopes, range-finders and blessings still apply on top. **Moving targets** (set by the player, day 47): **still or
@@ -1530,7 +1535,8 @@ ladder a hit moves you.
   by 1-2 still clips the target for half a step (0.5)**, where the armour doesn't shrug it (DM's draft, kept). **A
   slug (man-stopper) has no spread:** no close blast, no clip. **A gun whose hits go weak past its own range** (the
   junk shotgun past ~8 m, the nailer past ~5 m) **has no close blast past it.** Standard shells get through no
-  armour, flak, reinforced flak and carapace inplate up close; carapace only on a solid hit; -2 past ~15 m.
+  armour, flak, reinforced flak and carapace inplate up close; carapace only on a solid hit. **Range** (day 60, Gun stats):
+  most shotguns 20 m, a sawn-off or a shotgun pistol 10, a long barrel 30, a slug gun 40.
 - **Heavy auto rounds (set by the player, Ash on Ostrava day 48):** a heavier autogun calibre (the Rampart guns): **through
   flak and reinforced flak at any range, carapace inplate on a hit; carapace shrugs them but each shrugged hit counts 2
   toward wear-down** (catalogue stub.md, Heavy auto rounds).
@@ -2227,6 +2233,24 @@ move, anti-materiel rifles. **Every catalogue entry that states its own recoil r
 heavy frame or a mount is 2, 'recoil 1' is 3, 'recoil 2' is 4); **an entry that says 'no recoil' reads 1.** **The day-56 guns are the exception: their entries already give the real number** (catalogue stub.md, the second batch and the player's game guns), **and so does every entry that reads 'Shots N, recoil N' after its Look** (the day-60 way of writing one). Bows,
 melta (one shot a beat) and flamers have none. Recoil reducers (compensators, weighted grips, bipods, mounts, Slam
 strings) still take off what they say.
+**Gun stats (set by the player, Ash on Ostrava day 60: 'guns are kinda... displaced? Some have buffs for this or that while
+others do not').** **Every gun has the same eight numbers, for the bare gun with nothing on it;** its permanent parts, then its
+open slots, come under them. The whole list: `wh40k_gear/catalogue/guns.md`; one gun: `python3 -B wh40k_gear/gunstats.py NAME`;
+the enemy roller prints them. **They win over an older entry's own words** about range, Handling or the gun's own aim bonus.
+- **AP and damage** are the **base round's** (house rule 4, HP; Part 8, Armour), and a gun can add or take away with a reason.
+  Special loads change them from there.
+- **Accuracy** is **HP on every hit** (or off it), -2 to +3, not a bonus to hit: an accurate shot is a deadly one. It goes on
+  the damage roll, once a hit (a burst that rolls its damage twice still gets it once), before armour halves it. **A shot
+  the armour shrugs or ignores gets nothing, and no hit drops under 1.** Blasts, gouts and flat 5 HP hits don't use it.
+  A gun's own '+1 on aimed shots' became this; scopes, lasers, barrels and the shooter keep their bonuses to hit.
+- **Range** is how far it shoots true. **Past it, -2 to hit; and another -2 at every half of the gun's range after that:** a
+  100 m gun is -2 at 101 m and -4 at 150; a 30 m pistol -2 at 31, -4 at 45, -6 at 60. On top of the distance's own number
+  (Shots and hits). **'Nothing past X m'** or 'no further' is a hard stop. Usual: holdout 10-20, pistol 30, laspistol 40,
+  shotgun 20, SMG 50, carbine 60-80, autogun and lasgun 100, battle rifle 120, marksman 200, sniper 300, anti-materiel 400.
+  **A part's 'range doubled', 'halved' or 'half as far again'** changes the number, and the steps with it. An ork's own
+  -2 past ~20 m is the ork's, and comes on top.
+- **Handling, recoil, shots, magazine:** as above and below. **An alien gun with no line in guns.md** keeps the distance in its
+  own entry, with accuracy 0 and Handling 0.
 **Handling (set by the player, Ash on Ostrava day 48; replaces the old '+X / -X on swapping' on guns and parts).** A
 gun's **Handling** is the sum of every '+X or -X on swapping' in its own entry and its parts' entries ('swapping costs
 nothing' or 'no swap penalty' counts **+1**). Parts add up: **no cap**. **Plus Handling** (lighter, quicker): **+Handling

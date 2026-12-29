@@ -6,7 +6,7 @@ workbench. Leaves the book, the day log, the archive, dm-notes and dm-calls alon
 import glob, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), *[os.pardir] * 4)) + '/'; C = 'campaigns/ash-on-ostrava/'
 j = json.load(open(sys.argv[1], encoding='utf-8')); M, loose = j['names'], set(j.get('loose', [])); text = j.get('text', {})
-F = [f for f in glob.glob(R + 'wh40k_gear/**/*', recursive=True) if f.endswith(('.md', '.py', '.json')) and not re.search(r'build_pools|audit|-draft', f)] + [R + x for x in (C + 'README.md', C + 'ash-on-ostrava-campaign-sheet.md', C + 'inventory.md', C + 'fight-card.md', C + 'schematics.md', C + 'world.md', C + 'team-manual/weapons.json', 'DND_CODEX.md')]
+F = [f for f in glob.glob(R + 'wh40k_gear/**/*', recursive=True) if f.endswith(('.md', '.py', '.json')) and not re.search(r'build_pools|audit|-draft', f)] + [R + x for x in (C + 'README.md', C + 'ash-on-ostrava-campaign-sheet.md', C + 'inventory.md', C + 'fight-card.md', C + 'schematics.md', C + 'world.md', C + 'team-manual/weapons.json', 'DND_CODEX.md')]      # gunstats.json is in wh40k_gear: its keys are handled below
 slug = lambda h: re.sub(r'[^\w\- ]', '', h.lower()).strip().replace(' ', '-'); T = {f: open(f, encoding='utf-8').read() for f in F}; O = dict(T)
 def sub(s, f):
     for a, b in text.items(): s = s.replace(a, b)
@@ -15,6 +15,7 @@ def sub(s, f):
         s = re.sub(r'\*\*' + re.escape(a) + r'(:?)\*\*', lambda m: f'**{b}{m[1]}**', s)
         if f.endswith('.py'): s = re.sub(r"'" + re.escape(a.lower()) + r"'", lambda m: f"'{b.lower()}'", s); s = re.sub(r'^ "' + re.escape(a) + r'": \[', lambda m: f' "{b}": [', s, flags=re.M)
         if f.endswith('weapons.json'): s = s.replace('"n":' + json.dumps(a, ensure_ascii=False) + ',', '"n":' + json.dumps(b, ensure_ascii=False) + ',')
+        if f.endswith('gunstats.json'): s = re.sub(r'^"' + re.escape(a) + r'(?=["|])', lambda m: '"' + b, s, flags=re.M)
         if a in loose: s = re.sub(r"(?<![\w'/#-])(?<!" + re.escape(b[:-len(a)] if b.endswith(a) else '\0') + r")" + re.escape(a) + r"(?![\w-])", lambda m: b, s)
     return s
 heads = {}

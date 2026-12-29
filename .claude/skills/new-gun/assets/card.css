@@ -38,3 +38,4 @@ details ul{margin:0;padding-left:20px}details li{margin:0 0 6px}
 .go{min-height:48px;border:0;border-radius:6px;background:var(--red);color:#fff;font:600 16px/1.2 Saira,sans-serif;padding:8px 18px;cursor:pointer}
 .end{display:flex;gap:10px;flex-wrap:wrap;padding-block:18px 44px}[hidden]{display:none!important}
 @media(max-width:640px){.arr{display:none}.bar{grid-template-columns:1fr 1fr;padding-block:8px}.bar label:first-child{grid-column:1/-1}.bar label:not(:first-child){font-size:13px}.stuck .bar label:not(:first-child){display:none}#pick button{flex-basis:138px;height:192px}#pick svg{width:130px;height:100px}}
+.hd{font-weight:700;font-size:17px;margin:16px 0 6px;padding-top:12px;border-top:1px solid #e3d6d8}.os{font-weight:600;margin:0 0 12px}

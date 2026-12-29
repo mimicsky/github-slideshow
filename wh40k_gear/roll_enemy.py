@@ -209,6 +209,7 @@ P = E[kind]
 sys.path.insert(0, here)
 from factions import F
 import attachments
+import gunstats
 from attachments import describe as attach, CHANCE as ATT_CHANCE, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
 from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
@@ -541,6 +542,9 @@ for n in range(count):
     fixed = attachments.built_in(" | ".join(x for x in (kit_text, found, epic) if x))  # what his gun comes with for good (day 56)
     if fixed:
         print(f"   ++ BUILT IN (permanent, on top of what's rolled): {fixed}")
+    gs = gunstats.lines(" | ".join(x for x in (kit_text, found, epic) if x))  # accuracy, Handling, range of the plain gun (day 60)
+    if gs:
+        print(f"   ++ GUN STATS (the plain gun; codex Part 8, Gun stats; parts come on top): {gs}")
     fin = finishes([kit_text, found, epic], icon=bool(icon))  # finishes print with the weapons (day 52)
     if fin:
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")

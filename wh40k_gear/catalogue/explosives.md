@@ -1,5 +1,7 @@
 # Explosives, mines and grenades
 
+**The launchers' Handling and range: [guns.md](guns.md)** (the player, day 60).
+
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
 **Throwing any grenade:** ranges, the spot's number, where it lands and crits: codex Part 6/8, Shots and hits, **Throwing grenades** (day 48).

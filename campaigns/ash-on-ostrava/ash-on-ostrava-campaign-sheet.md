@@ -274,6 +274,59 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Joren (penitent) | **Hard to kill** (+1 when a medic patches him up from Down), **Cool under fire** (suppression on him is -1 instead of -2), **Void-sick** (-1 in the open void, on EVA, or in zero gravity). Rolls (d30): good 22, good 22 (duplicate, rerolled 17), bad 17 |
 | Dannel (penitent) | **Lucky** (once a mission, reroll a natural 1), **Sharp memory** (+1 on INT to recall faces, routes, codes and plans), **Glass jaw** (wear-down two hits sooner: every 4 instead of 6; scaled day 47). Rolls (d30): good 10, bad 18, good 23 |
 
+**The Light's guns, with everything that's on them (the player's gun stats, day 60; codex Part 8, Gear rules, Gun stats; built from the team manual's list).** Accuracy: HP on every hit. Past the range: -2, and -2 more every half of it. Bonuses to hit from scopes, lasers, barrels and people are in each one's own row, as before.
+
+| Who | Gun | AP | Damage | Accuracy | Handling | Range | Recoil |
+|---|---|---|---|---|---|---|---|
+| Tamsin | **Vigil** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Tamsin | **Last Word** | 2 | 2d6 + 2 | +2 HP | 0 | 40 m | 1 |
+| Tamsin | **Stinger** | 4 | 2d6 + 2 | -2 HP | 0 | 30 m | 3 |
+| Tamsin | **Silenced stub pistol** | 1 | 2d6 + 2 | 0 | 0 | 30 m | 1 |
+| Tamsin | **Ironside Frontier** | 1, 4 with the double lever | 2d6 + 3 | +1 HP | 0 | 80 m | 3 |
+| Tamsin | **Columnus** | 4 | 2d6 + 3 | +1 HP | 0 | 100 m | 3 |
+| Kell | **Officer** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Kell | **Tessaly's plasma pistol** | 11 | 3d6 + 6 | 0 | 0 | 30 m | 1 |
+| Varga | **Mercy** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Varga | **Laspistol** | 2 | 2d6 + 2 | 0 | 0 | 40 m | 1 |
+| Varga | **Sawn-off** | 5 close, 1 far | 2d6 + 3, + 10 close | -1 HP | +1 | 10 m | 3 |
+| Dace | **Autopistol** | 4 | 2d6 + 2 | -1 HP | 0 | 30 m | 2 |
+| Sallow | **Nurse** | 3 | 2d6 + 3 | 0 | +2 | 60 m | 1 |
+| Corvane | **His revolver** | 1 | 2d6 + 2 | 0 | 0 | 30 m | 3 |
+| Corvane | **Shotlas** | 3 | 2d6 + 3, + 10 close | 0 | 0 | 20 m | 1 |
+| Corvane | **Combat shotgun** | 5 close, 1 far | 2d6 + 3, + 10 close | 0 | 0 | 20 m | 3 |
+| Hollis | **Hellgun** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Hollis | **Six Bells** | by the grenade | by the grenade | a blast | -1 | 60 m | none |
+| Hollis | **Hand flamer** | 6 | 2d6 + 5 | no roll | 0 | 6 m, no further | none |
+| Brenner | **First Entry** | 6 | 2d6 + 5 | 0 | +2 | 60 m | 1 |
+| Isk | **Patience** | 6 | 2d6 + 5 | +1 HP | 0 | 150 m | 1 |
+| Isk | **Laspistol** | 2 | 2d6 + 2 | 0 | 0 | 40 m | 1 |
+| Isk | **Mezoa long-las** | 5 | 2d6 + 3 | +2 HP | -1 | 300 m | 1 |
+| Tavi | **Tiny** | 6 | 2d6 + 5 | 0 | +2 | 60 m | 1 |
+| Morcant | **Heavy belt stubber** | 6 | 2d6 + 5 | -1 HP | -3 | 150 m | 3 |
+| Morcant | **Doorknocker** | 5 close, 1 far | 2d6 + 3, + 10 close | -1 HP | -1 | 20 m | 3 |
+| Morcant | **The Reaper** | 4 | 2d6 + 3 | -1 HP | -2 | 150 m | 3 |
+| Nessa | **Black Widow** | 1 | 2d6 + 2 | 0 | 0 | 35 m | none |
+| Nessa | **Pump shotgun** | 5 close, 1 far | 2d6 + 3, + 10 close | 0 | 0 | 20 m | 3 |
+| Sorel | **Thaw** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Sorel | **Silenced stub pistol** | 1 | 2d6 + 2 | 0 | 0 | 30 m | 1 |
+| Tey | **Hellpistol** | 6 | 2d6 + 5 | 0 | 0 | 40 m | 1 |
+| Tey | **Last Wish** | 6 | 2d6 + 5 | 0 | 0 | 40 m | 1 |
+| Mira | **Laspistol** | 2 | 2d6 + 2 | 0 | 0 | 40 m | 1 |
+| Teo | **Laspistol** | 2 | 2d6 + 2 | 0 | 0 | 40 m | 1 |
+| Ferro-Ashe | **Rite Maker** | 11 | 3d6 + 6 | 0 | 0 | 30 m | 1 |
+| Ferro-Ashe | **Kantrael lasgun** | 3 | 2d6 + 3 | +1 HP | +1 | 100 m | 1 |
+| Ollin | **The captain's las pistol** | 2 | 2d6 + 2 | 0 | 0 | 40 m | 1 |
+| Joren | **Lasgun** | 3 | 2d6 + 3 | +1 HP | +1 | 100 m | 1 |
+| Dannel | **Lasgun** | 3 | 2d6 + 3 | +1 HP | +1 | 100 m | 1 |
+| Pim | **Hellgun** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| V | **Hellgun** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| V | **Stubborn** | 1, and a step further | 2d6 + 3 | +1 HP | 0 | 150 m | 1 |
+| Arlo | **Squall** | 2 | 2d6 + 5 | +1 HP | 0 | 50 m | 3 |
+| Arlo | **Adjutant** | 2 | 2d6 + 5 | 0 | 0 | 30 m | 3 |
+| Orrel | **Hellgun** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+| Dag | **Lasgun** | 3 | 2d6 + 3 | +1 HP | +1 | 100 m | 1 |
+| Wick | **Hellgun** | 6 | 2d6 + 5 | +1 HP | 0 | 100 m | 1 |
+
 **Tamsin's deed-seal tallies (codex, Deed seals; every fight from day 45 to day 60 ~1045 counted back; each event and its source: `deed-seals/events.json`):** **STEADY-HAND FULL (67: a seal WAITING ON A PRIEST; 17/50 toward the next)** · **CHARGE FULL (29: a seal WAITING ON A PRIEST; 9/20 toward the next)** · Purger 28/30 heretic kills · Shadow 10/20 silent takedowns · Shepherd 10/25 innocents saved · Bulwark 0/10 · Mercy 0/15 · Unbroken 0/10. **Rulings (day 60):** only real heretics count (the player): the Sixth, the garden's sworn, the Red Corsairs; at Kettle Ford only Dunn, Haskin, Brack and Aske, nobody who was only fighting for the village. Poxwalkers count as kills, never as heretics; what's over carries on to the next seal (the DM's, told to him). **The Light's tallies:** **Kell** Purger 7, Charge 1, Steady-hand 25, Shepherd 3 · **Varga** Purger 7, Steady-hand 45 · **Dace** Purger 1, Charge 8, Steady-hand 1, Shepherd 9, Bulwark 2 · **Sallow** Shepherd 19, Mercy 1 · **Corvane** Purger 4, Charge 6, Steady-hand 8, Unbroken 1 · **Hollis** Purger 5, Steady-hand 28 · **Brenner** Steady-hand 6, Unbroken 1 · **Isk** Purger 9, Steady-hand 36, Shepherd 5 · **Tavi** Purger 2, Steady-hand 27 · **Morcant** Purger 7, Steady-hand 26, Shepherd 3 · **Nessa** Purger 7, Charge 4, Steady-hand 14, Shadow 7 · **Sorel** Purger 8, Steady-hand 15 · **Tey** Purger 5, Steady-hand 25 · **Mira** Purger 2, Steady-hand 18 · **Teo** Purger 8, Steady-hand 10 · **Ferro-Ashe** Purger 1, Steady-hand 12, Shepherd 14 · **V** Steady-hand 1. Nobody else has any yet. **Burning:** the player calls Tamsin's; the allies call their own.
 
 **Power cells (codex, Power cells; set day 44: 30 power-mode swings a cell):** Corvane's power sword **30/30**; Varga's power knife **30/30**; Nessa's power knife **30/30**.

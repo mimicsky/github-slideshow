@@ -1,5 +1,7 @@
 # Officio Assassinorum gear
 
+**Every gun's accuracy, Handling and range: [guns.md](guns.md)** (the player, day 60). It wins over anything a gun's entry here says about them.
+
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
 **Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
@@ -18,14 +20,14 @@ repeated here: the power sword (Eversor) and the melta bomb.
 micro-sensors that correct for heat, air pressure and gravity. **+3 on aimed
 shots, and no penalty for range, wind or weather.** One shot a beat; each hits
 like a boltgun. On a **raw 18+ aimed shot, a human target goes Down.** Takes
-Exitus rounds (below) and its own standard rounds.
+Exitus rounds (below) and its own standard rounds. **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling -2, any range.
 
 ## Vindicare Temple: Exitus pistol
 
 **Exitus pistol** (epic, 60 TV): the rifle's matched close-quarters sidearm.
 Hits like a bolt pistol, **+1 shooting, and silent** (built-in silencer). Takes
 Exitus rounds. **Self-destruct:** whoever finds one rolls a d20 the first time
-they pick it up; on 1-5 it burns out in their hand and is useless.
+they pick it up; on 1-5 it burns out in their hand and is useless. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 40 m.
 
 ## Vindicare Temple: Exitus rounds
 
@@ -87,7 +89,7 @@ charging there end (wards drop, charges break), and daemons in it take a hit.
 ## Adamus Temple: Needlespine blaster
 
 **Needlespine blaster** (legendary, 140 TV): a precision needle weapon (buffed with the player, day 47, audit C2: a
-legendary has to beat an 18 TV needle rifle).
+legendary has to beat an 18 TV needle rifle). **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling 0, range 200 m.
 - **Silent and flashless:** firing never gives him away, even after the shot.
 - **Effective to ~200 m; +3 on aimed shots, +1 more past ~30 m.** **Strings of 2.**
 - **Precision needles:** through **carapace on any hit**, **heavy carapace on a solid hit**, and **ceramite-forged and

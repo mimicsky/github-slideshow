@@ -1,5 +1,7 @@
 # The T'au
 
+**Their guns' accuracy, Handling and range:** [guns.md](../catalogue/guns.md), Relic and alien guns (day 60).
+
 (The player's queue, Ash on Ostrava day 55, 'T'au' and their Kroot; a draft. The units, guns and lore are 40k's, sized off the models' own datasheets where
 they could be found; the numbers here are the DM's.) The ninth **league**: a young, clever alien empire that wants you to join it. **They ask first. Then they shoot you from very far away.**
 Rolled with `../roll_enemy.py tau COUNT` (add `kroot` for a kinband on its own, `farsight` for the Enclaves).
@@ -98,7 +100,7 @@ a trained dog. **Linked together they get smarter,** and a big enough group figh
 
 | Drone | Rarity | HP | AL | What it does | How to beat it |
 | --- | --- | --- | --- | --- | --- |
-| **Pulse accelerator drone** | C | 20 | 4 | No gun. **Its team's pulse guns count the distance one band nearer still,** and carbines lose the -4 past ~60 m | Shoot it, or close in |
+| **Pulse accelerator drone** | C | 20 | 4 | No gun. **Its team's pulse guns count the distance one band nearer still,** and carbines shoot twice as far (range 120 m) | Shoot it, or close in |
 | **Grav-inhibitor drone** | C | 20 | 4 | No gun. **Pushes back anyone who comes at its team:** nobody can sprint within ~15 m of it, and -2 in melee against its team | Shoot it before you go in |
 | **Recon drone** | U | 30 | 4 | A burst cannon, at -2. **Finds anyone hidden within ~30 m,** and your cover counts one step lighter against its team | The first target if you're sneaking |
 | **Guardian drone** | U | 20 | 4 | No gun. A thin field over its team: **a d6 for each hit on one of them, a 6 stops it** | Shoot it, or shoot more |
@@ -142,27 +144,27 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). They all float: no w
 | Gun | AP | Damage | Shots | Notes |
 | --- | --- | --- | --- | --- |
 | **Pulse rifle** | 7 | 2d6 + 5 | 2 | counts the distance one band nearer |
-| **Pulse carbine** | 6 | 2d6 + 5 | 3 | past ~60 m: -4 |
+| **Pulse carbine** | 6 | 2d6 + 5 | 3 | range 60 m |
 | **Pulse blaster** | 9 | 3d6 + 4 | 2 | inside ~10 m; to ~30 m AP 6, 2d6 + 5; nothing past it |
 | **Pulse pistol** | 6 | 2d6 + 3 | 2 | one-handed |
 | **Rail rifle** | 13 | 3d6 + 6 | 1 | one band nearer |
 | **Ion rifle** | 8 | 2d6 + 5 | 3 | overcharge: AP 10, 3d6 + 4, a natural 1 burns him for 10 |
 | **Longshot pulse rifle** | 8 | 3d6 + 4 | 1 | two bands nearer; picks its man out of a crowd. Sniper drones |
-| **Neutron blaster** | 9 | 2d6 + 5 | 2 | past ~60 m: -4 |
+| **Neutron blaster** | 9 | 2d6 + 5 | 2 | range 60 m |
 
 **The newer pulse guns** (the player's Star Wars list, done as T'au guns; Ash on Ostrava day 56; numbers the DM's). Issue kit: a whole team has the same one.
 
 | Gun | AP | Damage | Shots | Notes | Who has it | After |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Scout's pulse pistol** | 6 | 2d6 + 3 | 2 | one-handed; +2 to hide | Pathfinders | EC-17 |
-| **Boarding pulse pistol** | 6 | 2d6 + 3 | 3 | one-handed; past ~30 m: -4; won't hole a hull | Breachers | DH-17 |
+| **Boarding pulse pistol** | 6 | 2d6 + 3 | 3 | one-handed; range 30 m; won't hole a hull | Breachers | DH-17 |
 | **Duellist's pulse pistol** | 8 | 3d6 + 4 | 1 | one-handed; a natural 1 and it's dead for a beat | leaders | DL-44 |
-| **Heavy pulse pistol** | 9 | 3d6 + 4 | 1 | one-handed at STR 25; past ~30 m: -4 | leaders | T-6 Thunderer |
-| **Rapid pulse carbine** | 5 | 2d6 + 3 | 5 | past ~30 m: -4 | Breachers | CR-2 |
-| **Folding pulse carbine** | 6 | 2d6 + 5 | 3 | folds: one-handed at -1; past ~60 m: -4 | Strike and Gue'vesa | E-11 |
-| **Hunter's pulse carbine** | 7 | 2d6 + 5 | 3 | +1 on the first shot; past ~60 m: -4 | Pathfinders | EE-3 |
+| **Heavy pulse pistol** | 9 | 3d6 + 4 | 1 | one-handed at STR 25; range 30 m | leaders | T-6 Thunderer |
+| **Rapid pulse carbine** | 5 | 2d6 + 3 | 5 | range 30 m | Breachers | CR-2 |
+| **Folding pulse carbine** | 6 | 2d6 + 5 | 3 | folds: one-handed at -1; range 60 m | Strike and Gue'vesa | E-11 |
+| **Hunter's pulse carbine** | 7 | 2d6 + 5 | 3 | +1 on the first shot; range 60 m | Pathfinders | EE-3 |
 | **Long pulse rifle** | 7 | 2d6 + 5 | 2 | two bands nearer if he's braced or hasn't moved | Strike | DC-15A |
-| **Assault pulse carbine** | 7 | 2d6 + 5 | 3 | folds: one-handed at -1; past ~60 m: -2 | Strike | DC-15S |
+| **Assault pulse carbine** | 7 | 2d6 + 5 | 3 | folds: one-handed at -1; range 60 m | Strike | DC-15S |
 | **Marksman's pulse rifle** | 8 | 2d6 + 5 | 2 | one band nearer; +1 aimed | Strike | A280 |
 | **Heavy pulse repeater** | 7 | 2d6 + 5 | 5 | braced or -2; -2 on the shots of whoever it's firing at | one in a Strike Team | DLT-19 |
 | **Honour rifle** | 7 | 2d6 + 5 | 3 | one band nearer | an Ethereal's guard | Mk II Paladin (the Senate Guard's ceremonial rifle) |
@@ -203,7 +205,7 @@ How often: Strike, Breacher, Pathfinder and Gue'vesa teams carry a newer one on 
 | Gun | AP | Damage | Shots | Notes |
 | --- | --- | --- | --- | --- |
 | **Kroot rifle** | 4 | 2d6 + 3 | 2 | bladed stock |
-| **Kroot carbine** | 4 | 2d6 + 3 | 3 | past ~60 m: -4 |
+| **Kroot carbine** | 4 | 2d6 + 3 | 3 | range 60 m |
 | **Tanglebomb launcher** | 4 | 2d6 + 3 | 1 | ~5 m; DEX vs 13 or stuck fast for a beat |
 | **Farstalker firearm** | 4 | 2d6 + 5 | 2 | one band nearer if he hasn't moved |
 | **Kroot hunting rifle** | 6 | 2d6 + 5 | 1 | scoped: two bands nearer if he hasn't moved. He'll lie up for days for one shot |

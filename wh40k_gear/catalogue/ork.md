@@ -1,5 +1,7 @@
 # Ork gear
 
+**Every gun's accuracy, Handling and range: [guns.md](guns.md)** (the player, day 60). It wins over anything a gun's entry here says about them.
+
 (Ash on Ostrava day 55; the numbers are the DM's.) What the ork league carries (bestiary [orks.md](../bestiary/orks.md)). Built out
 of scrap, teef and belief. AP and damage read on the codex tables (Part 8, Armour; house rule 4, HP). **An ork's -2 past ~20 m is
 the ork's, not the gun's.**

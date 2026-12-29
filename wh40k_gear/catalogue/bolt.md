@@ -1,5 +1,7 @@
 # Bolt weapons
 
+**Every gun's accuracy, Handling and range: [guns.md](guns.md)** (the player, day 60). It wins over anything a gun's entry here says about them.
+
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
 **Every gun in this file has [Precision Sacrifice](abilities.md#precision-sacrifice)** (give up shots from a string for +1 each on one shot, up to +3; 3-beat cooldown). **Bolt pistols and boltguns have [Trigger Finger](abilities.md#trigger-finger)** (+1 every shot, +2 shots, a miss -2, +1 recoil; day 47). **Every pistol in this file also has [Deadeye](abilities.md#deadeye)** (DEX 70+ only; the string into heads, up to three targets: 20+ within 30 m, 25+ to 60 m; a hit is a crit; it eats the whole beat and no cover that beat; 3-beat cooldown).
@@ -18,14 +20,14 @@ In the lore, the Sisters' **Godwyn-De'az** pattern: a smaller, human-sized take 
 normal hands** and blessed by the Ecclesiarchy. Strings of 3, recoil 2, bolt punch. **Lighter to fire: STR 25** (other
 boltguns 30). **Blessed: its bolts count as blessed weapons against daemons** (daemon flesh can't shrug them:
 bestiary bosses.md). **A 20-round box.** **Who carries it:** Sisters Novitiate (rare: sworn Sisters carry them more),
-zealots.
+zealots. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 100 m.
 
 ## Sororitas bolt pistol (Godwyn-De'az pattern)
 
 **Sororitas bolt pistol** (rare, 16 TV; shrine sellers, Free Traders; entry written with the player, day 48). The
 Godwyn-De'az pistol: strings of 3, recoil 2, bolt punch. **Lighter to fire: STR 15** (other bolt pistols 20). **Blessed,**
 as the boltgun. **An 8-round magazine.** **Who carries it:** Sisters Novitiate, zealots, Ecclesiarchy-linked commissars
-(rare).
+(rare). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 30 m.
 
 ## Heavy bolt rounds (.998)
 
@@ -72,7 +74,7 @@ the fight. Fits any bolt weapon.
 
 **Boltgun, Godwyn pattern** (rare, 25 TV; Munitorum, Free Traders; entry written with the player, Ash on Ostrava day 48). **The baseline
 boltgun.** In the lore the Godwyn is the Space Marines' pattern; **ours is a human-sized copy** made for Guard officers
-and the Commissariat (the player, day 48: kept human-sized), heavier than the Sisters' Godwyn-De'az.
+and the Commissariat (the player, day 48: kept human-sized), heavier than the Sisters' Godwyn-De'az. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 100 m.
 - **Strings of 3, recoil 2,** [Trigger Finger](abilities.md#trigger-finger).
 - **Bolt punch:** each hit a step, through everything up to semi power armour; Space Marine armour only on a solid hit.
 - **STR 30.**
@@ -88,17 +90,17 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Bolt marksman rifle, 'Throne Recluse' pattern
 
-**Bolt marksman rifle, 'Throne Recluse' pattern** (rare, 20 TV; based on the REC7; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A single-shot bolt marksman:** one bolt; **reloading is the beat's main thing.** **+2 on aimed shots; no -2 until past ~150 m.** STR 30.
+**Bolt marksman rifle, 'Throne Recluse' pattern** (rare, 20 TV; based on the REC7; the player's pick, Ash on Ostrava day 48; numbers the DM's). **A single-shot bolt marksman:** one bolt; **reloading is the beat's main thing.** **+2 on aimed shots; no -2 until past ~150 m.** STR 30. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 200 m.
 
 ## Bolt pistol, 'Throne Herald' pattern
 
-**Bolt pistol, 'Throne Herald' pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A bolt pistol platform with a thick, square casing round the front of it and a smooth grip, all plain gray. **A sidearm that throws bolts.** Strings of 2, recoil 3; STR 20; 8 rounds. It's usually found with two magazines: ordinary bolts, and storm bolt rounds that hit like a frag (any bolt gun can fire them). (No muzzle brake built in any more: it's an add-on: the player, day 60. The recoil is the real number: don't add 2.)
+**Bolt pistol, 'Throne Herald' pattern** (rare, 20 TV; after The Call in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A bolt pistol platform with a thick, square casing round the front of it and a smooth grip, all plain gray. **A sidearm that throws bolts.** Strings of 2, recoil 3; STR 20; 8 rounds. It's usually found with two magazines: ordinary bolts, and storm bolt rounds that hit like a frag (any bolt gun can fire them). (No muzzle brake built in any more: it's an add-on: the player, day 60. The recoil is the real number: don't add 2.) **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 30 m.
 
 ## Storm bolter, 'Throne Armageddon' pattern
 
 **Storm bolter, 'Throne Armageddon' pattern** (rare, 45 TV; Munitorum (Commissariat), Mechanicus, Free Traders; the player's pick, Ash on Ostrava day 48,
 after Commissar Yarrick's storm bolter; **Throne** is the maker name for human bolt guns, day 48; numbers the DM's). Two
-bolters built side by side as one gun, firing together.
+bolters built side by side as one gun, firing together. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 100 m.
 - **Strings of 6** (twice a boltgun's). **Recoil 2.** [Trigger Finger](abilities.md#trigger-finger), as any boltgun.
 - **A bolt's punch:** each hit a step, through everything up to semi power armour; Space Marine armour only on a solid
   hit (codex Part 8, Armour).
@@ -114,8 +116,8 @@ bolters built side by side as one gun, firing together.
 
 **Combi-bolter, 'Throne Twinfire' pattern** (rare; Munitorum, Mechanicus, Free Traders; drafted with the player, Ash on
 Ostrava day 48: the lore's combi-weapons; numbers the DM's). **A boltgun with a special weapon under it.** As a
-boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilities.md#trigger-finger).
-**Firing the special is the beat's main thing** (in place of the bolter string); **it's refilled after the fight.**
+boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilities.md#trigger-finger). **Its own numbers (day 60; they win over the words above):** Combi-flamer: accuracy 0 HP, Handling 0, range 100 m.
+**Firing the special is the beat's main thing** (in place of the bolter string); **it's refilled after the fight.** **Its own numbers (day 60; they win over the words above):** Combi-melta: accuracy 0 HP, Handling 0, range 100 m. **Its own numbers (day 60; they win over the words above):** Combi-plasma: accuracy 0 HP, Handling 0, range 100 m.
 
 | Variant | The special | Price |
 | --- | --- | --- |
@@ -131,19 +133,19 @@ boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilit
 witch-hunter's gun, drafted with the player, day 48). **A boltgun with a stake crossbow on top.** As a boltgun, **STR
 30.** **One stake loaded: firing it is the main thing; loading the next is the short move.** **The stake is the
 [Condemnor's](bows.md#stake-crossbow-hunter-condemnor-pattern):** a hit on a psyker drops an extra step and stops his powers
-next beat; a solid hit near a wall pins him. **Who carries it:** zealots and leaders (witch-hunters; rare).
+next beat; a solid hit near a wall pins him. **Who carries it:** zealots and leaders (witch-hunters; rare). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 100 m.
 
 ## Officer's bolt carbine, 'Throne Patrician' pattern
 
 **Officer's bolt carbine, 'Throne Patrician' pattern** (rare, 18 TV; Munitorum, Free Traders; drafted with the player,
 day 48). **A short, light boltgun** for officers and boarding crews: strings of 3, recoil 2, bolt punch. **Handier:
-STR 25** (between a pistol and a boltgun); **+1 on quick-draws.** **Shorter: -2 past ~40 m; a 15-round magazine.**
+STR 25** (between a pistol and a boltgun); **+1 on quick-draws.** **Shorter: -2 past ~40 m; a 15-round magazine.** **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 60 m.
 **Who carries it:** leaders, commanders, breachers; pirate boarders (rare).
 
 ## Boltgun, Locke Mk IIb 'Spearhead'
 
 **Boltgun, Locke Mk IIb 'Spearhead'** (rare, 26 TV; Munitorum, Free Traders; Darktide's pattern, in the bolt pool since session 10; rules
-written with the player, Ash on Ostrava day 48, after Darktide's: it fires by how it's held). A boltgun: bolt punch,
+written with the player, Ash on Ostrava day 48, after Darktide's: it fires by how it's held). A boltgun: bolt punch, **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 100 m.
 **STR 30**, recoil 2.
 - **From the hip: full auto: strings of up to 6,** no hit bonuses in the string (misses still -1).
 - **Shouldered: semi-auto: strings of 3, +1 on aimed shots;** [Trigger Finger](abilities.md#trigger-finger) works in
@@ -158,7 +160,7 @@ written with the player, Ash on Ostrava day 48, after Darktide's: it fires by ho
 single-shot breech-loader that fires one bolt round as a slug: hits like a
 boltgun. **Recoil:** at most 2 shots a beat; the second shot only if the first
 roll was 10 or more (raw), otherwise the beat is spent recovering. **Simple:**
-no magazines, loose bolt rounds, fast to reload.
+no magazines, loose bolt rounds, fast to reload. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 30 m.
 
 ## Astartes bolters
 

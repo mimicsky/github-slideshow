@@ -190,7 +190,7 @@ function board(){
  $('bar').innerHTML=`<h3>Becoming a Light-bringer</h3><div class="big"><span>STR<b>${D.bar.STR}</b></span><span>DEX<b>${D.bar.DEX}</b></span></div><div><dl><div class="tr"><dt>Out of penal first</dt><dd>A moment of bravery, or something extraordinary. You decide when you've seen it.</dd></div><div class="tr"><dt>What they get</dt><dd>A specialist role, a pauldron, and a custom kit. If they've already got a role, they still get the rest.</dd></div></dl></div><div><h4>Who's close</h4><ul class="near">${D.close.map(P).sort((a,b)=>gap(a)-gap(b)).map(p=>{const n=need(p).filter(x=>x[1]);return`<li><a href="#${p.id}"><b>${E(p.name)}</b><span class="sm">STR ${p.st[0]} · DEX ${p.st[1]}${p.rank==='Penitent'?' · still penal':''}</span><em>${n.length?'needs '+n.map(x=>x[1]+' '+x[0]).join(', '):'has the stats'}</em></a></li>`}).join('')}</ul></div>`;
  $('strip').innerHTML=D.crew.map(p=>`<a href="#${p.id}" data-p="${p.id}">${plates(p)}${E(p.name)}</a>`).join('');
 }
-const nums=s=>s.filter(x=>x[0]!=='Kind').map(([k,v])=>k==='Damage'?v+' damage':k==='Rounds'?(/pack|belt|burst/.test(v)?v:v+' rounds'):k==='Punch'?'punch '+v:k==='Shots'||k==='Swings'?v+' '+k.toLowerCase():k==='Kick'?'kick '+v:k==='Weight'?v.toLowerCase():k.toLowerCase()+' '+v).join(' · ');
+const nums=s=>s.filter(x=>x[0]!=='Kind').map(([k,v])=>k==='AP'?'AP '+v:k==='Damage'?v+' damage':k==='Accuracy'?(/^[+-]/.test(v)?v+' a hit':''):k==='Magazine'?(/pack|belt|burst/.test(v)?v:v+' rounds'):k==='Shots'||k==='Swings'?v+' '+k.toLowerCase():k==='Weight'?v.toLowerCase():k.toLowerCase()+' '+v).filter(Boolean).join(' · ');
 const wax=z=>(z||[]).map(([k,w,by,does])=>`<div class="seal${/^(Bless|Rite)/.test(k)?' g':/black/.test(k)?' k':''}"><b>${E(k)}</b>${w?`<q>${E(w)}</q>`:''}<span>${E(does)}</span><small>${E(by)}</small></div>`).join('');
 const item=(p,g)=>`<div class="it"><div class="hd"><b>${E(g.n)}</b><span class="sm">${E(g.ammo)}</span></div>${g.note?`<p>${E(g.note)}</p>`:''}${g.s.length?`<p class="sm">${E(nums(g.s))}</p>`:''}${g.fit.length?`<ul>${g.fit.map(f=>`<li><b>${E(f[1])}.</b> ${E(f[2])}</li>`).join('')}</ul>`:''}${wax(g.z)}${g.w!=null?`<button class="lk" data-own="${g.w}">Put it on the workbench</button>`:''}</div>`;
 /* how they feel about the team: their own list, then what the team thinks of them */
@@ -228,6 +228,15 @@ function find(k){
 const partBy=k=>by[k],hotOnly=(G,k)=>(B.hot[G.base.h]||[]).some(i=>B.parts[i].k===k);
 /* what a las gun eats: a conversion makes it hot-shot, a cradle makes it cells */
 const eats=(G,S)=>{const e=G.base.e,c=S.have.has('c_cellcradle'),h=e==='hot'||S.have.has('a_hotshot');if(!e||G.own&&!c&&!S.have.has('a_hotshot'))return'';return e==='back'||S.have.has('c_returnline')?'the cell on his back':c?(h?'hell cells, 24 charges each':'las cells, 36 charges each'):h?'hot-shot packs':'las packs'};
+/* what everything on it makes of the gun's own numbers: Handling, range, recoil (a part's rule says 'Handling +1', 'range doubled', 'recoil -1') */
+const numb=(G,k)=>{const v=(G.s.find(x=>x[0]===k)||[])[1]||'';return/^[+-]?\d+/.test(v)?parseInt(v,10):null};
+function sum(G,S){
+ let h=numb(G,'Handling'),r=numb(G,'Range'),c=numb(G,'Recoil');const h0=h,r0=r,c0=c;
+ [...Object.entries(S.s).filter(([sl])=>!S.shut[sl]).map(([,x])=>x),...G.fit.filter(f=>!f[0]).map(f=>({e:f[2]}))].forEach(x=>String(x.e||'').split(/[;.] ?|, and /).forEach(t=>{t=t.trim();if(/^(folded|extended|while|if|when|with|a beat|out of)\b/i.test(t))return;let m;
+  if(h!=null&&(m=t.match(/(?:^|, |: )Handling ([+-]\d)$/)))h+=+m[1];
+  if(c!=null&&(m=t.match(/(?:^|: )recoil ([+-]\d)$/i)))c=Math.max(0,c+ +m[1]);
+  if(r!=null&&(m=t.match(/^range (doubled|halved|half as far again|([+-]\d+) m|(\d+) m)/i)))r=m[1]==='doubled'?r*2:m[1]==='halved'?r/2:m[2]?r+ +m[2]:m[3]?+m[3]:r*1.5}));
+ return[h!==h0?'Handling '+(h>0?'+':'')+h:'',r!==r0?'range '+Math.floor(r)+' m':'',c!==c0?'recoil '+c:''].filter(Boolean).join(', ')}
 /* what sits in each slot right now, and which slots another part shuts */
 function state(G){
  const s={},shut={},have=new Set();
@@ -270,7 +279,7 @@ function bench(){
  let G=find(cur.g);if(!G){cur.g='own:tamsin:Vigil';cur.slots={};G=find(cur.g)}
  const{m,S,order}=slotsOf(G);
  const owner=G.own&&D.crew.find(p=>p.id===G.own.o);
- $('top').innerHTML=`${draw(G,order,S)}<div><h2>${E(G.n)}</h2><p>${owner?E(owner.name+"'s"+(G.kind&&G.kind!==G.n?'. '+G.kind:'')):E(G.kind||G.base.r)}</p>${!G.own&&G.base.d?`<p>${E(G.base.d)}</p>`:''}<div class="nums">${G.s.filter(x=>x[0]!=='Kind').map(([k,v])=>`<div>${E(k)}<b>${E(v)}</b></div>`).join('')}</div>${(t=>t?`<p>It takes <b>${t}</b>.</p>`:'')(eats(G,S))}${G.fit.some(f=>!f[0])?`<p>Already done to it: ${E(G.fit.filter(f=>!f[0]).map(f=>f[1]).join(', '))}.</p>`:''}${wax(G.z)}</div>`;
+ $('top').innerHTML=`${draw(G,order,S)}<div><h2>${E(G.n)}</h2><p>${owner?E(owner.name+"'s"+(G.kind&&G.kind!==G.n?'. '+G.kind:'')):E(G.kind||G.base.r)}</p>${!G.own&&G.base.d?`<p>${E(G.base.d)}</p>`:''}<div class="nums">${G.s.filter(x=>x[0]!=='Kind').map(([k,v])=>`<div>${E(k)}<b>${E(v)}</b></div>`).join('')}</div>${(t=>t?`<p>With everything on it: <b>${t}</b>.</p>`:'')(sum(G,S))}${(t=>t?`<p>It takes <b>${t}</b>.</p>`:'')(eats(G,S))}${G.fit.some(f=>!f[0])?`<p>Already done to it: ${E(G.fit.filter(f=>!f[0]).map(f=>f[1]).join(', '))}.</p>`:''}${wax(G.z)}</div>`;
  const main=order.filter(s=>B.main.includes(s)),small=order.filter(s=>!B.main.includes(s));
  const row=sl=>{
   const x=S.s[sl],sh=S.shut[sl],n=m[sl].length,open=openSlot===sl;

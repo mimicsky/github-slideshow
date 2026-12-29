@@ -7,7 +7,7 @@
 A gun we've already got is fixed in place; a new one is added."""
 import json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), *[os.pardir] * 4)) + '/'; sys.dont_write_bytecode = True
-sys.path.insert(0, R + 'wh40k_gear'); import attachments as A
+sys.path.insert(0, R + 'wh40k_gear'); import attachments as A, gunstats as GS
 W = R + 'wh40k_gear/'; CAT = W + 'catalogue/'; TM = R + 'campaigns/ash-on-ostrava/team-manual/'
 rd = lambda f: open(f, encoding='utf-8').read()
 def wr(f, t): open(f, 'w', encoding='utf-8').write(t)
@@ -26,31 +26,36 @@ def load(p):
                 x = (q['key'], q['name'], RAR[q['rarity']], q['slot'], set(q['fits']), q.get('only'), None, 1 if q.get('custom') else 0, q['rule'], ''); A.A.append(x); A.ROW[q['key']] = x
     A.PERMANENT[g['name']] = g['perm']; return g
 def words(t):
-    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip/snap(?: shots)?', r'\1 on hip and snap shots'), (r'([+-]\d) (hip|long) shots', r'\1 on \2 shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bAP (\d)\b', r'Punch \1'), (r'\bAP ([+-]\d)\b', r'Punch \1')): t = re.sub(a, b, t)
+    for a, b in ((r'([+-]\d) aimed\b(?! shots)', r'\1 on aimed shots'), (r'([+-]\d) hip/snap(?: shots)?', r'\1 on hip and snap shots'), (r'([+-]\d) (hip|long) shots', r'\1 on \2 shots'), (r'([+-]\d) hip\b(?! snap| shots|,)', r'\1 on hip shots'), (r'([+-]\d) quick-draw\b', r'\1 on quick-draws'), (r'\bPunch ([+-]?\d)\b', r'AP \1')): t = re.sub(a, b, t)
     t = t.replace('armour', 'armor'); return t[0].upper() + t[1:].rstrip('.') + '.'
 def built(g):
     o = []
     for k in g['perm']:
         n, sl, ru = (A.ROW[k][1], A.ROW[k][3], A.ROW[k][8]) if isinstance(k, str) else k; m = re.match(r'HERETICAL \((\w+)\)\. ', ru); o.append([n, A.SLOTNAME.get(sl, sl), words(ru[m.end():] if m else ru), m[1] if m else '', 0 if isinstance(k, str) else 1])   # the last one: 1 = the gun's own shape, not a part
     return o
+BOX = ['AP', 'Damage', 'Accuracy', 'Handling', 'Range', 'Recoil', 'Shots', 'Magazine']     # the player, day 60: every gun has all eight, for the gun with nothing on it
 def exists(g): return next((f for f in os.listdir(CAT) if f"**{g['pattern']}**" in rd(CAT + f)), None)
 def card(g):
     sl = [A.SLOTNAME.get(s, s) for s in A.open_slots(g['pattern'])]; sl = [s[0].upper() + s[1:] if i == 0 else s for i, s in enumerate(sl)]
     who = g.get('who_text') or ', '.join(WHO[w] for w in g['who'])
-    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], d=g['look'], h=[['How it shoots', g['how']]] if g.get('how') else [], a=g['after'] + (', ' + g['game'] if g['game'] else ''), u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
+    return dict(n=g['name'], c=g['chapter'], r=g['rarity'], p=round(g['tv'] * 100), s=g['s'], y=GS.withon(g['s'], built(g)), d=g['look'], h=[['How it shoots', g['how']]] if g.get('how') else [], a=g['after'] + (', ' + g['game'] if g['game'] else ''), u=g['use'].rstrip('.'), w=who[0].upper() + who[1:], sl=[len(sl), ', '.join(sl) or 'None'], b=built(g), k=g['kind'])
 def check(g):
     bad = []; s = dict(g['s']); f = exists(g); allc = ''.join(rd(CAT + x) for x in os.listdir(CAT))
     print(('FIXING' if f else 'NEW:') + f" {g['pattern']}" + (f' in {f}' if f else ''))
     if not f and re.search(r'after (the )?' + re.escape(g['after']) + r' in', allc): bad.append(f"we already have a gun after the {g['after']}: parts.py gun")
     if ' platform' not in g['look']: bad.append("the look should start 'A ... platform turned into ...'")
     fam = FAM.get(g['name'].split()[0])
-    if fam and not g.get('punch_ok') and not re.search('laspistol|autopistol|stub rifle', g['kind'].lower()) and ' or ' not in s['Damage'] and (s['Damage'], s['Punch'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, punch {fam[1]}; the card says {s['Damage']}, {s['Punch']}")
+    if fam and not g.get('punch_ok') and not re.search('laspistol|autopistol|stub rifle', g['kind'].lower()) and ' or ' not in s['Damage'] and (s['Damage'], s['AP'].split(',')[0]) != fam[:2]: bad.append(f"{g['name'].split()[0]} guns are {fam[2]}: damage {fam[0]}, AP {fam[1]}; the card says {s['Damage']}, {s['AP']}")
     # the card's format (references/where-it-goes.md)
-    if [x[0] for x in g['s']] != ['Damage', 'Punch', 'Shots', 'Kick', 'Rounds']: bad.append(f"the boxes are Damage, Punch, Shots, Kick, Rounds, in that order; this has {[x[0] for x in g['s']]}")
-    if not re.match(r'\d+ [A-Z]', s.get('Rounds', '')): bad.append(f"Rounds says how many and of what ('12 Heavy stub'), not '{s.get('Rounds')}'")
-    if re.search(r'string|AP', s.get('Shots', '') + s.get('Punch', '')): bad.append('Shots and Punch are bare numbers')
-    d = g['look'] + ' ' + g['how']; m = re.search(r'\bAP \d|\b(armour|grey|colour|centre|calibre|metre)\w*|\btactical\b|perfect for', d + ' ' + g['use'])
-    if m: bad.append(f"'{m[0]}' on the card: it's Punch, American spelling, plain words")
+    if [x[0] for x in g['s']] != BOX: sys.exit(f"the boxes are {', '.join(BOX)}, in that order; this has {[x[0] for x in g['s']]}")
+    if not re.match(r'0$|[+-]\d HP$|a blast|none', s['Accuracy']) or not re.match(r'0$|[+-]\d$|on a mount', s['Handling']) or not re.match(r'\d+ m', s['Range']): bad.append("Accuracy reads '+1 HP' or '0', Handling '-1' or '0', Range '60 m'")
+    if (m := re.match(r'([+-]\d)', s['Accuracy'])) and not -2 <= int(m[1]) <= 3: bad.append('Accuracy runs from -2 to +3')
+    if m := re.search(r'Handling [+-]?\d|-\d (?:on shots )?(?:only )?past|no -2 until|[+-]\d on (?:single )?aimed shots(?! (?:with|braced|until))', g['look'] + ' ' + g['how']): bad.append(f"'{m[0]}' in the words: that's a box now. Say why it's like that, not the number")
+    if ' with ' in s['Recoil']: bad.append('Recoil is the bare gun; the card works out what its parts make of it')
+    if not re.match(r'\d+ [A-Z]', s.get('Magazine', '')): bad.append(f"Magazine says how many and of what ('12 Heavy stub'), not '{s.get('Magazine')}'")
+    if re.search(r'string|AP', s.get('Shots', '') + s.get('AP', '')): bad.append('Shots and AP are bare numbers')
+    d = g['look'] + ' ' + g['how']; m = re.search(r'\bPunch \d|\b(armour|grey|colour|centre|calibre|metre)\w*|\btactical\b|perfect for', d + ' ' + g['use'])
+    if m: bad.append(f"'{m[0]}' on the card: it's AP, American spelling, plain words")
     m = re.search(r'\b(paint\w*|tape|taped|cloth|stickers?|crests?|stripe\w*|camou\w*|rust\w*|scratch\w*|scuff\w*|engrav\w*|white|red|blue|yellow|orange|purple|pink|gold\w*|bronze|silver|sand-colored|brown|cream\w*)\b', g['look'])
     if m and not g.get('look_ok'): bad.append(f"'{m[0]}' in the look: write the factory gun, plain black or gray (if the gun really does that, say why in \"look_ok\")")
     if len(d.split()) > 130: bad.append(f'the description is {len(d.split())} words: 60 to 100, so something is said twice')
@@ -63,10 +68,10 @@ def check(g):
     if len(gods) > 1: bad.append(f"two gods on one gun ({', '.join(sorted(gods))}): it belongs to one at the most")
     w = g['name'].split()[0]; rr = ROUND.get(w)
     if rr is None: bad.append(f"no bullet name on the front: {', '.join(ROUND)}")
-    elif rr and not any(x in s.get('Rounds', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Rounds')}")
+    elif rr and not any(x in s.get('Magazine', '') for x in ((rr,) if isinstance(rr, str) else rr)): bad.append(f"{w} means {rr}, and it's loaded with {s.get('Magazine')}")
     if 'bullpup' in (g['look'] + g['how'] + g['kind']).lower() and not any(x[0] == 'Bullpup body' for x in built(g)): bad.append('a bullpup with no Bullpup body: Handling +1; a fresh magazine always takes the main thing')
     for n, sl, ru, *_ in built(g):
-        if re.search(r'counted|already|included', ru, re.I): bad.append(f"{n}: 'already' or 'counted in' reads wrong on another gun; say it in the Kick box")
+        if re.search(r'counted|already|included', ru, re.I): bad.append(f"{n}: 'already' or 'counted in' reads wrong on another gun; the card adds the parts up by itself")
         if re.search(r'\b(kill|Down)\b', ru) and re.search(r'\breload|loads?\b', ru) and not any(q['name'] == n and q.get('kill_ok') for q in g['new']): bad.append(f"{n}: a kill can't load a gun")
     for q in g['new']:
         if any(x[1].lower() == q['name'].lower() and x[0] != q['key'] for x in A.A): bad.append(f"we already have a part called {q['name']}")
@@ -78,7 +83,7 @@ def add(g):
     s = dict(g['s']); f = exists(g) or g['file']; new = not exists(g); day = g.get('day', '?')
     def ref(q): return next(p for p in g['new'] if p['key'] == q)
     parts = ' '.join(f"**{n}** ({sl}): {('heretical, ' + god + chr(39) + 's; ') if god else ''}{ru[0].lower() if not ru[0].isdigit() else ru[0]}{ru[1:]}" for n, sl, ru, god in built(g))
-    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; {('after ' + ('' if g['after'].startswith('The ') else 'the ') + g['after'] + ' in ' + g['game']) if g['game'] else g['after'].lower()}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Kick']}; {s['Rounds']}." + (f" **Built in, for good:** {parts}" if parts else '') + (f" ({g['note']})" if g.get('note') else '')
+    e = f"**{g['pattern']}** ({g['rarity'].lower()}, {g['tv']} TV; {('after ' + ('' if g['after'].startswith('The ') else 'the ') + g['after'] + ' in ' + g['game']) if g['game'] else g['after'].lower()}; the player's list, Ash on Ostrava day {day}; numbers the DM's). **Look:** {g['look']} {g['how']} Shots {s['Shots']}, recoil {s['Recoil']}; {s['Magazine']}. **Its own numbers (guns.md):** AP {s['AP']}, {s['Damage']}, accuracy {s['Accuracy']}, Handling {s['Handling']}, range {s['Range']}." + (f" **Built in, for good:** {parts}" if parts else '') + (f" ({g['note']})" if g.get('note') else '')
     t = rd(CAT + f)
     if new: t = put(t, g['before'], f"### {g['pattern']}\n\n{e}\n\n")
     else: t = re.sub(r'^\*\*' + re.escape(g['pattern']) + r'\*\*[^\n]*(?:\n(?!\n|#|- )[^\n]*)*', lambda m: e, t, count=1, flags=re.M)
@@ -116,7 +121,7 @@ def add(g):
         q = re.escape(g['pattern']); r = RAR[g['rarity']]; en = rd(W + 'enemies.json'); en = re.sub(r'("' + q + r'",\n\s*)"[CURX]"', lambda m: m[1] + f'"{r}"', en); json.loads(en); wr(W + 'enemies.json', en)
         pools = re.sub(r'("name": "' + q + r' \([^\n]*\n\s*"tv": )[\d.]+(,\n\s*"cat": "\w+",\n\s*"rarity": )"[CURX]"', lambda m: f'{m[1]}{g["tv"]}{m[2]}"{r}"', pools)
         rw = rd(W + 'role_weapons.py'); wr(W + 'role_weapons.py', re.sub(r'\("' + q + r'", "[CURX]"\)', lambda m: f'("{g["pattern"]}", "{r}")', rw))
-    json.loads(pools); wr(W + 'pools.json', pools); bench(g)
+    json.loads(pools); wr(W + 'pools.json', pools); GS.put(g['name'], g['s']); bench(g); GS.ST = json.load(open(W + 'gunstats.json', encoding='utf-8')); GS.table()
     rw = rd(W + 'role_weapons.py'); rm = rd(W + 'bestiary/roles.md')                        # guns that come with a job (heavy gunner, grenadier, sniper ...), not a league
     for x in g.get('roles', []):
         if g['pattern'] in rw: break
@@ -142,7 +147,7 @@ def page(g, p):
     t = rd(p); i = t.index('const D=') + 8; D, n = json.JSONDecoder().raw_decode(t[i:]); old = len(D['i']); its = [card(g)]
     for q in g['new']: its.append(dict(n=q['name'], c=16, r=q['rarity'], p=0 if q.get('custom') else round(q['tv'] * 100), s=[['Goes on', A.SLOTNAME.get(q['slot'], q['slot']).capitalize()], ['Fits', (lambda f: f[0].upper() + f[1:])(', '.join(FITS.get(x, x) for x in q['fits']))]], d=words(q['why']), h=[['What it does', words(q['rule'])]], co=f"Comes on the {g['name']}, for good.", **({'k': 'One of a kind: nobody can make another' if q['rarity'] == 'Epic' else 'Custom, never sold: found or built'} if q.get('custom') else {})))
     for x in its:
-        for z in ('h', 'b'):
+        for z in ('h', 'b', 'y'):
             if not x.get(z): x.pop(z, None)
         k = next((k for k, y in enumerate(D['i']) if y['n'] == x['n'] and y['c'] == x['c']), None)
         if k is not None: D['i'][k] = x

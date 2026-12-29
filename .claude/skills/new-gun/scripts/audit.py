@@ -5,7 +5,7 @@
 It prints what it checked and every problem it found; 'CLEAN' at the end means none. It changes nothing."""
 import collections, json, multiprocessing, os, random, re, sys
 sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
-import gun as K                                              # the card's own words and slots (gun.py), and the roller (attachments.py)
+import gun as K, gunstats as GS                                              # the card's own words and slots (gun.py), and the roller (attachments.py)
 A, W, TM = K.A, K.W, K.TM; sys.path.insert(0, W); import carry as C, role_weapons as RW
 random.seed(60); bad = collections.OrderedDict()
 def no(what, where): bad.setdefault(what, []).append(where)
@@ -125,8 +125,14 @@ if len(sys.argv) > 1:
         why = {'mag': 'drum|box', 'barrel': 'barrel', 'stock': 'stock', 'muzzle': 'suppress|silenc|duckbill', 'tripod': 'tripod', 'bayonet': 'bayonet'}
         for s in set(w[0][3]) - {q[1] for _, ps in A.permanent(full) for q in ps}:
             if not A.limits(w[0][4]) and not re.search(why.get(s, '^$'), full.lower()): no('a closed slot that never says why', f"{x['n']}: {s}")
-        r = dict((q[0], q[1]) for q in x['s']); fam = K.ROUND.get(x['n'].split()[0])
-        if fam and r.get('Rounds') and not any(q in r['Rounds'] for q in ((fam,) if isinstance(fam, str) else fam)) and ' or ' not in r['Rounds']: no('a name that says one bullet and a box that says another', f"{x['n']}: {r['Rounds']}")
+        want = GS.boxes(GS.key(x['n'], x.get('k', ''))) if GS.key(x['n'], x.get('k', '')) else None; have = dict((q[0], q[1]) for q in x['s'])
+        if want is None: no('a gun with no line in gunstats.json', x['n'])
+        elif any(have.get(q, '') != v for q, v in want.items() if q != 'Accuracy' or 'Bursts' not in have): no("a card whose accuracy, Handling or range isn't the list's", f"{x['n']}: card {[have.get(q) for q in want]}, list {list(want.values())}")
+        if 'Bursts' not in have and [q[0] for q in x['s']][:5] != K.BOX[:5]: no('boxes missing or out of order', f"{x['n']}: {[q[0] for q in x['s']]}")
+        if m := re.search(r'Handling [+-]\d(?! )|(?<!ork )-\d (?:on shots )?(?:only )?past ~|[Nn]o -2 until', ' '.join([x['d']] + [t for _, t in x.get('h', [])])): no('a number in the words that is a box now', f"{x['n']}: {m[0]}")
+        if x.get('y', '') != GS.withon(x['s'], x.get('b', [])): no("a 'with it on' line that doesn't add up", x['n'])
+        r = have; fam = K.ROUND.get(x['n'].split()[0])
+        if fam and r.get('Magazine') and not any(q in r['Magazine'] for q in ((fam,) if isinstance(fam, str) else fam)) and ' or ' not in r['Magazine']: no('a name that says one bullet and a box that says another', f"{x['n']}: {r['Magazine']}")
     print(f'{len(I):,} cards on the page, {cards} guns checked against the game')
 for k, v in bad.items(): print(f'\n{len(v)} x {k}'); [print('   -', z) for z in list(dict.fromkeys(map(str, v)))[:int(os.environ.get("SHOW", 12))]]
 print('\n' + ('CLEAN' if not bad else f'{len(bad)} KINDS OF PROBLEM')); sys.exit(1 if bad else 0)

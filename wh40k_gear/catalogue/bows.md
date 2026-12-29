@@ -1,5 +1,7 @@
 # Bows, quivers and arrows
 
+**Every gun's accuracy, Handling and range: [guns.md](guns.md)** (the player, day 60). It wins over anything a gun's entry here says about them.
+
 Item rules for this category (the player's designs, Ash on Ostrava day 47). General rules (going Down, ammo crates) are
 in DND_CODEX Part 8, **Gear rules**.
 
@@ -13,20 +15,20 @@ it they had none); arrows roll in the load slot ([attachment sheet](attachments.
 
 **Recurve bow, 'Hunter Reedhawk' pattern** (the player's design; common, 0.5 TV, DM's price; feral-world traders, poachers' markets, black market).
 A light, fast bow. **Strings of 2** (nock and draw fast). **-2 past ~40 m.** Silent, no recoil, STR 50+ counts (above).
-Feral worlders, poachers and quiet hunters carry it.
+Feral worlders, poachers and quiet hunters carry it. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 40 m.
 
 ## Compound bow, 'Hunter Kestrel' pattern
 
 **Compound bow, 'Hunter Kestrel' pattern** (the player's design; uncommon, 2 TV, DM's price; Free Traders, hunters' outfitters, black market).
 Pulleys and cams: more power and accuracy, less speed. **Needs STR 30+ to draw** (the player, day 47): below that he
 can't use it. **Strings of 1.** **Hits harder: the arrow goes one armour step further** (stacks with STR 50+). **+1 on
-aimed shots**; **-2 past ~60 m.** Silent, no recoil. Slots as a bow: string, sight and tracker (Bow parts, below).
+aimed shots**; **-2 past ~60 m.** Silent, no recoil. Slots as a bow: string, sight and tracker (Bow parts, below). **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 60 m.
 
 ## Stake crossbow, 'Hunter Condemnor' pattern
 
 **Stake crossbow, 'Hunter Condemnor' pattern** (rare, 10 TV; Ecclesiarchy, Free Traders; the player's pick, Ash on Ostrava day 48, after Darktide's Sisters
 Novitiate and their Condemnor stake thrower; in the lore the Condemnor is a witch-hunter's weapon whose stakes carry
-psychic-disrupting cores). A compact crossbow firing blessed, silver-cored stakes. It has its own stakes, not arrows.
+psychic-disrupting cores). A compact crossbow firing blessed, silver-cored stakes. It has its own stakes, not arrows. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 30 m.
 - **One stake a beat; re-spanning it is the short move.** **Silent,** no recoil. **6 stakes** in its quiver; picked up
   after a fight as arrows are (a d6 4-6 each).
 - **Punch:** through flak and reinforced flak; **carapace only on a solid hit.**
@@ -39,7 +41,7 @@ psychic-disrupting cores). A compact crossbow firing blessed, silver-cored stake
 ## Crossbow, 'Hunter Windlass' pattern
 
 **Crossbow, 'Hunter Windlass' pattern** (uncommon, 2.5 TV; hunters' outfitters, black market, Free Traders; the player's pick, Ash on Ostrava day
-48; numbers the DM's). A stock with a steel prod across the front, a trigger and a re-spanning lever.
+48; numbers the DM's). A stock with a steel prod across the front, a trigger and a re-spanning lever. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 60 m.
 - **One bolt, then re-span with the lever as the short move:** it fires every beat. **Silent,** no recoil. It can be
   carried spanned and loaded, ready for the first shot.
 - **Bolts are arrows:** the same types and the same table ([Arrows](#arrows)), in the same quiver. **The steel prod
@@ -53,7 +55,7 @@ psychic-disrupting cores). A compact crossbow firing blessed, silver-cored stake
 
 Designed by the player, Ash on Ostrava day 48 (numbers the DM's). Bows and crossbows; one per slot.
 
-- **Heavy bowstring** (regular, uncommon, 1 TV; string slot): **reaches farther: the -2 starts 20 m later** (a
+- **Heavy bowstring** (regular, uncommon, 1 TV; string slot): **reaches farther: range +20 m** (a
   recurve past ~60 m, not ~40; a compound past ~80 m, not ~60; the Hunter Windlass past ~80 m). **A heavier draw: a
   bow needs 5 more STR** (a recurve STR 25+, a compound 35+). A crossbow's lever does the work: no STR need.
 - **Bow sight** (regular, common, 0.5 TV; sight slot): pin sights on the riser: **+1 on aimed shots past ~20 m**

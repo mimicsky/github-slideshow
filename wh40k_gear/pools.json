@@ -175,7 +175,7 @@
   "sellers": "MFA"
  },
  {
-  "name": "Long-las, 'Kasr Sprinter' stripped pattern (skeleton stock and grip, 3x sight; +1 aimed 20-60 m; move and aim; light trigger, NO SAFETY: drop-prone)",
+  "name": "Long-las, 'Kasr Sprinter' stripped pattern (skeleton stock and grip, 3x sight; move and aim; light trigger, NO SAFETY: drop-prone; accuracy +2 HP, Handling 0, range 200 m)",
   "tv": 4.5,
   "cat": "las",
   "rarity": "U",
@@ -329,7 +329,7 @@
   "sellers": "B"
  },
  {
-  "name": "Stub pistol, 'Ironside Hatpin' pattern (scrap) (a silencer for a barrel; one shot a beat; +1 aimed; the packing burns through on a 1)",
+  "name": "Stub pistol, 'Ironside Hatpin' pattern (scrap) (a silencer for a barrel; one shot a beat; the packing burns through on a 1; accuracy +1 HP, Handling 0, range 20 m)",
   "tv": 0.5,
   "cat": "stub",
   "rarity": "C",
@@ -350,7 +350,7 @@
   "sellers": "B"
  },
  {
-  "name": "Break-action rifle, 'Rampart Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; +1 aimed; Handling -1; it spits back on a 1)",
+  "name": "Break-action rifle, 'Rampart Ingot' pattern (scrap) (one round of heavy auto a beat; never jams; it spits back on a 1; accuracy +1 HP, Handling -1, range 80 m)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
@@ -364,21 +364,21 @@
   "sellers": "B"
  },
  {
-  "name": "Submachine gun, 'Ironside Alleycat' pattern (scrap) (strings of 11, recoil 4; Handling +2; -2 past ~15 m; +1 prone; it runs away on a 1)",
+  "name": "Submachine gun, 'Ironside Alleycat' pattern (scrap) (strings of 11, recoil 4; +1 prone; it runs away on a 1; accuracy -2 HP, Handling +2, range 20 m)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Lever-action autogun, 'Solid Deserter' pattern (scrap) (a real Guard barrel on a door hinge; +1 aimed past ~30 m; strings of 2; the lever comes off on a 1)",
+  "name": "Lever-action autogun, 'Solid Deserter' pattern (scrap) (a real Guard barrel on a door hinge; strings of 2; the lever comes off on a 1; accuracy +1 HP, Handling 0, range 80 m)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
   "sellers": "B"
  },
  {
-  "name": "Hand cannon, 'Magnum Blacksmith' pattern (scrap) (one block of steel; +1 aimed; strings of 2, recoil 2; Handling -1; it spits sideways on a 1)",
+  "name": "Hand cannon, 'Magnum Blacksmith' pattern (scrap) (one block of steel; strings of 2, recoil 2; it spits sideways on a 1; accuracy +1 HP, Handling -1, range 30 m)",
   "tv": 1.25,
   "cat": "stub",
   "rarity": "C",
@@ -504,14 +504,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Compact autogun, 'Solid Hive' pattern (top 50-round mag; chains of 8; +1 within 10 m, -2 past 30 m)",
+  "name": "Compact autogun, 'Solid Hive' pattern (top 50-round mag; chains of 8; +1 within 10 m; accuracy -1 HP, Handling 0, range 30 m)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Breaker' pattern (heavy belt stubber rounds, 5-round box, bolt action; +1 aimed, no -2 until ~150 m; braced)",
+  "name": "Anti-materiel rifle, 'Siege Breaker' pattern (heavy belt stubber rounds, 5-round box, bolt action; braced; accuracy +3 HP, Handling -3, range 400 m)",
   "tv": 15,
   "cat": "stub",
   "rarity": "R",
@@ -658,14 +658,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Headhunter autogun, Agripaa pattern (Darktide; 15-round mag; semi-auto marksman; +2 aimed past 30 m; chains of 2)",
+  "name": "Headhunter autogun, Agripaa pattern (Darktide; 15-round mag; semi-auto marksman; chains of 2; accuracy +2 HP, Handling 0, range 200 m)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Combat shotgun, 'Breach Sweeper' duckbill pattern (one-piece metal body; 8-shell tube; semi-auto chains of 4; flat spread hits up to 3 abreast within 10 m; -2 past 15 m)",
+  "name": "Combat shotgun, 'Breach Sweeper' duckbill pattern (one-piece metal body; 8-shell tube; semi-auto chains of 4; flat spread hits up to 3 abreast within 10 m; accuracy 0 HP, Handling 0, range 20 m)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
@@ -700,7 +700,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Needle rifle (silent, ~150 m, 8-dart magazine; +2 aimed, +1 more past 30 m; the dart sets the save)",
+  "name": "Needle rifle (silent, ~150 m, 8-dart magazine; +1 more past 30 m; the dart sets the save; accuracy +2 HP, Handling -1, range 150 m)",
   "tv": 18,
   "cat": "stub",
   "rarity": "R",
@@ -910,7 +910,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Storm bolter, 'Throne Armageddon' pattern (twin bolter: strings of 6, recoil 2; STR 40+ one-handed; 30-round twin box; Handling -1)",
+  "name": "Storm bolter, 'Throne Armageddon' pattern (twin bolter: strings of 6, recoil 2; STR 40+ one-handed; 30-round twin box; accuracy 0 HP, Handling -1, range 100 m)",
   "tv": 45,
   "cat": "bolt",
   "rarity": "R",
@@ -945,7 +945,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Officer's bolt carbine, 'Throne Patrician' pattern (short boltgun: STR 25, +1 quick-draw, -2 past ~40 m, 15 rounds)",
+  "name": "Officer's bolt carbine, 'Throne Patrician' pattern (short boltgun: STR 25, +1 quick-draw, 15 rounds; accuracy 0 HP, Handling 0, range 60 m)",
   "tv": 18,
   "cat": "bolt",
   "rarity": "R",
@@ -1281,7 +1281,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Brute stubber, 'Bone'ead Deddog' pattern (brutes only, STR 50+; heavy belt stubber belts; strings of 8; recoil 1 on the move; -2 past ~30 m)",
+  "name": "Brute stubber, 'Bone'ead Deddog' pattern (brutes only, STR 50+; heavy belt stubber belts; strings of 8; recoil 1 on the move; accuracy -2 HP, Handling -3, range 30 m)",
   "tv": 6,
   "cat": "heavy",
   "rarity": "R",
@@ -3052,7 +3052,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Mechanicus focusing lens (+1 aimed, and no -2 until past ~60 m)",
+  "name": "Mechanicus focusing lens (+1 aimed; range half as far again)",
   "tv": 10,
   "cat": "mod",
   "rarity": "R",
@@ -4326,14 +4326,14 @@
   "sellers": "MB"
  },
  {
-  "name": "Hunting rifle, 'Solid Stag' pattern (bolt action, autogun rounds, 5-round magazine; strings of 2; +1 aimed past ~30 m)",
+  "name": "Hunting rifle, 'Solid Stag' pattern (bolt action, autogun rounds, 5-round magazine; strings of 2; accuracy +2 HP, Handling 0, range 150 m)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Recurve bow, 'Hunter Reedhawk' pattern (silent; strings of 2; -2 past ~40 m)",
+  "name": "Recurve bow, 'Hunter Reedhawk' pattern (silent; strings of 2; accuracy 0 HP, Handling 0, range 40 m)",
   "tv": 0.5,
   "cat": "bow",
   "rarity": "C",
@@ -4347,7 +4347,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Compound bow, 'Hunter Kestrel' pattern (STR 30+; strings of 1; arrows a step further; +1 aimed)",
+  "name": "Compound bow, 'Hunter Kestrel' pattern (STR 30+; strings of 1; arrows a step further; accuracy +1 HP, Handling 0, range 60 m)",
   "tv": 2,
   "cat": "bow",
   "rarity": "U",
@@ -4361,7 +4361,7 @@
   "sellers": "EF"
  },
  {
-  "name": "Crossbow, 'Hunter Windlass' pattern (silent; re-span is the short move; bolts are arrows, one armour step further; +1 aimed; no slots)",
+  "name": "Crossbow, 'Hunter Windlass' pattern (silent; re-span is the short move; bolts are arrows, one armour step further; no slots; accuracy +1 HP, Handling 0, range 60 m)",
   "tv": 2.5,
   "cat": "bow",
   "rarity": "U",
@@ -4410,7 +4410,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Over-under pump shotgun, 'Breach Twinstack' pattern (stacked barrels, tube between, 8 shells; long pump chambers both; strings of 3; both barrels once a string; -2 past ~25 m; optic and two muzzles)",
+  "name": "Over-under pump shotgun, 'Breach Twinstack' pattern (stacked barrels, tube between, 8 shells; long pump chambers both; strings of 3; both barrels once a string; optic and two muzzles; accuracy 0 HP, Handling 0, range 30 m)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -4424,7 +4424,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Auto-shotgun, 'Breach Thresher' drum pattern (full auto, strings of 6, recoil 2; jams on 1-4 in strings of 4+; 30-round drum, reload takes the beat; -2 past ~10 m)",
+  "name": "Auto-shotgun, 'Breach Thresher' drum pattern (full auto, strings of 6, recoil 2; jams on 1-4 in strings of 4+; 30-round drum, reload takes the beat; accuracy -1 HP, Handling -1, range 10 m)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -4438,7 +4438,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Combat shotgun, 'Breach Longshot' long-barrel pattern (semi-auto, strings of 4; close blast to ~20 m, -2 past ~30 m; 30-round ergo mag, a reload is the short move)",
+  "name": "Combat shotgun, 'Breach Longshot' long-barrel pattern (semi-auto, strings of 4; close blast; 30-round ergo mag, a reload is the short move; accuracy +1 HP, Handling 0, range 20 m)",
   "tv": 7,
   "cat": "stub",
   "rarity": "R",
@@ -4466,7 +4466,7 @@
   "sellers": "AFB"
  },
  {
-  "name": "Boarding shotgun, 'Breach Breakwater' bayonet pattern (12-shell pump, strings of 3; reload half a beat per 3; close blast to ~20 m, -2 past ~20 m; heavy, Handling -1; fixed bayonet and a built-in flashlight)",
+  "name": "Boarding shotgun, 'Breach Breakwater' bayonet pattern (12-shell pump, strings of 3; reload half a beat per 3; close blast; heavy; fixed bayonet and a built-in flashlight; accuracy 0 HP, Handling -1, range 30 m)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -4494,7 +4494,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Longreach' semi-auto pattern (.50; no -2 until ~200 m; scope +2 past ~60 m; strings of 2; 10-round box; braced; STR 40)",
+  "name": "Anti-materiel rifle, 'Siege Longreach' semi-auto pattern (.50; scope +2 past ~60 m; strings of 2; 10-round box; braced; STR 40; accuracy +2 HP, Handling -3, range 400 m)",
   "tv": 25,
   "cat": "stub",
   "rarity": "R",
@@ -4522,7 +4522,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Break-action rifle, 'Siege Hinge' pattern (.50; one round; never jams; +1 aimed; STR 35)",
+  "name": "Break-action rifle, 'Siege Hinge' pattern (.50; one round; never jams; STR 35; accuracy +2 HP, Handling 0, range 150 m)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -5292,14 +5292,14 @@
   "sellers": "MB"
  },
  {
-  "name": "Long shotgun barrel (any shotgun: the close blast reaches ~20 m, not ~15; -1 quick-draw)",
+  "name": "Long shotgun barrel (any shotgun: the close blast reaches ~20 m, not ~15; range half as far again; -1 quick-draw)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Heavy bowstring (bows and crossbows: the -2 starts 20 m later; a bow needs 5 more STR)",
+  "name": "Heavy bowstring (bows and crossbows: range +20 m; a bow needs 5 more STR)",
   "tv": 1,
   "cat": "mod",
   "rarity": "U",
@@ -5593,7 +5593,7 @@
   "sellers": "AFB"
  },
  {
-  "name": "Las shotgun, 'Kasr Hailstorm' bullpup pattern (~18 light las pellets a pull; close blast; -2 past ~10 m; pack in the stock; spare-pack holder; every slot but the stock)",
+  "name": "Las shotgun, 'Kasr Hailstorm' bullpup pattern (~18 light las pellets a pull; close blast; pack in the stock; spare-pack holder; every slot but the stock; accuracy 0 HP, Handling 0, range 10 m)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",
@@ -6020,7 +6020,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Grenade launcher, 'Bastion Highcrag' flat-shot pattern (front grip; the grenade flies flat: dive 17; Handling +1)",
+  "name": "Grenade launcher, 'Bastion Highcrag' flat-shot pattern (front grip; the grenade flies flat: dive 17; Handling +1, range 60 m)",
   "tv": 20,
   "cat": "launcher",
   "rarity": "R",
@@ -6034,7 +6034,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; +1 aimed past ~60 m; 5 rounds)",
+  "name": "Sniper rifle, 'Rampart Orphan' pattern (a Down shocks the next man; 5 rounds; accuracy +3 HP, Handling -1, range 300 m)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
@@ -6062,7 +6062,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Squall' pattern (+1 aimed; a clip that reloads his other pistol for free)",
+  "name": "Heavy stub pistol, 'Magnum Squall' pattern (a clip that reloads his other pistol for free; accuracy +1 HP, Handling 0, range 50 m)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -6090,7 +6090,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Wake' pattern (a sight that corrects itself after each headshot; Handling +2)",
+  "name": "Marksman rifle, 'Rampart Wake' pattern (a sight that corrects itself after each headshot; accuracy +1 HP, Handling +2, range 150 m)",
   "tv": 12,
   "cat": "stub",
   "rarity": "R",
@@ -6118,7 +6118,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; good to ~60 m; a different slug in each barrel)",
+  "name": "Slug shotgun, 'Breach Gavel' over-under pattern (slugs only; a different slug in each barrel; accuracy +1 HP, Handling 0, range 40 m)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -6132,7 +6132,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a short barrel, a collapsible stock; strings of 8; Handling +2; recoil 4)",
+  "name": "Autogun, 'Solid Overture' short pattern (Remington R4-C: stripped down, a short barrel, a collapsible stock; strings of 8; recoil 4; accuracy 0 HP, Handling +2, range 100 m)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6153,7 +6153,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: a hand-made bullpup, never jams from dirt; Handling +1; few slots)",
+  "name": "Battle rifle, 'Rampart Apprentice' pattern (Saritch 308: a hand-made bullpup, never jams from dirt; few slots; accuracy 0 HP, Handling 0, range 120 m)",
   "tv": 8,
   "cat": "stub",
   "rarity": "U",
@@ -6167,7 +6167,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Pistol grenade launcher, 'Bastion Handful' pattern (one grenade; a wire stock; hangs at the hip; -2 past ~60 m)",
+  "name": "Pistol grenade launcher, 'Bastion Handful' pattern (one grenade; a wire stock; hangs at the hip; Handling 0, range 60 m)",
   "tv": 5,
   "cat": "launcher",
   "rarity": "U",
@@ -6181,7 +6181,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4; -2 past ~35 m)",
+  "name": "Machine pistol, 'Ironside Bronco' pattern (Minebea PM-9: fits a holster; strings of 10, recoil 4; accuracy -2 HP, Handling 0, range 30 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -6202,7 +6202,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; Handling -1)",
+  "name": "Heavy stub pistol, 'Magnum Velvet' pattern (charge it, and three rounds go at once; accuracy 0 HP, Handling -1, range 40 m)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6237,7 +6237,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Autogun, 'Solid Hipshot' light pattern (a bullpup with a 1-6x scope; run and gun at -1; Handling +2)",
+  "name": "Autogun, 'Solid Hipshot' light pattern (a bullpup with a 1-6x scope; run and gun at -1; accuracy 0 HP, Handling +1, range 100 m)",
   "tv": 4,
   "cat": "stub",
   "rarity": "U",
@@ -6265,28 +6265,28 @@
   "sellers": "BF"
  },
  {
-  "name": "Submachine gun, 'Ironside Bellona Mk I' pattern (a raked foregrip; strings of 6; Handling +1; -2 past ~35 m)",
+  "name": "Submachine gun, 'Ironside Bellona Mk I' pattern (a raked foregrip; strings of 6; accuracy 0 HP, Handling +1, range 40 m)",
   "tv": 3,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Magnum Bellona Mk II' long pattern (heavy stub; a raked foregrip; strings of 6; Handling -1; good to ~60 m)",
+  "name": "Submachine gun, 'Magnum Bellona Mk II' long pattern (heavy stub; a raked foregrip; strings of 6; accuracy +1 HP, Handling -1, range 60 m)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Lasgun, 'Kasr Mandate' twin-barrel pattern (ancient; strings of 8, no kick, no heat; 60 shots; a Mite hive: 1 load eats the armour off somebody alive, 3 loads is one impact frag; Handling -1)",
+  "name": "Lasgun, 'Kasr Mandate' twin-barrel pattern (ancient; strings of 8, no kick, no heat; 60 shots; a Mite hive: 1 load eats the armour off somebody alive, 3 loads is one impact frag; accuracy 0 HP, Handling -1, range 100 m)",
   "tv": 60,
   "cat": "las",
   "rarity": "X",
   "sellers": "BFAEM"
  },
  {
-  "name": "Hellpistol, 'Hell Daybreak' cell pattern (a hellpistol built like a revolver: 2 shots a beat through ceramite-forged; 8 shots a hell cell; Handling +1)",
+  "name": "Hellpistol, 'Hell Daybreak' cell pattern (a hellpistol built like a revolver: 2 shots a beat through ceramite-forged; 8 shots a hell cell; accuracy 0 HP, Handling +1, range 40 m)",
   "tv": 16,
   "cat": "las",
   "rarity": "R",
@@ -6356,7 +6356,7 @@
   "sellers": "B"
  },
  {
-  "name": "Slug shotgun, 'Breach Governess' lever pattern (slugs only; good to ~60 m)",
+  "name": "Slug shotgun, 'Breach Governess' lever pattern (slugs only; accuracy +1 HP, Handling 0, range 40 m)",
   "tv": 10,
   "cat": "stub",
   "rarity": "R",
@@ -6398,7 +6398,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Lasgun, 'Kasr Plotter' marksman pattern (bullpup; Handling +2; +1 aimed past ~30 m; strings of 3)",
+  "name": "Lasgun, 'Kasr Plotter' marksman pattern (bullpup; strings of 3; accuracy +2 HP, Handling +1, range 150 m)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",
@@ -6517,7 +6517,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat; Handling -3)",
+  "name": "Anti-materiel rifle, 'Siege Judgement' pattern (charge coil fitted: + 10 damage, + 10 more on a headshot; one shot every other beat; accuracy +3 HP, Handling -3, range 400 m)",
   "tv": 45,
   "cat": "stub",
   "rarity": "R",
@@ -6552,14 +6552,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Shotgun pistol, 'Breach Triplet' pattern (a shotgun in a holster; strings of 3; -2 past ~10 m)",
+  "name": "Shotgun pistol, 'Breach Triplet' pattern (a shotgun in a holster; strings of 3; accuracy -1 HP, Handling +1, range 10 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Las-SMG, 'Kasr Current' pattern (a Mechanicus lens: good to ~60 m; a tac stock; strings of 6)",
+  "name": "Las-SMG, 'Kasr Current' pattern (a Mechanicus lens; a tac stock; strings of 6; accuracy 0 HP, Handling 0, range 50 m)",
   "tv": 4,
   "cat": "las",
   "rarity": "U",
@@ -6580,7 +6580,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; +1 aimed past ~60 m; a bipod; 6 rounds)",
+  "name": "Marksman rifle, 'Rampart Yeoman' pattern (semi sniper: strings of 3; a bipod; 6 rounds; accuracy +2 HP, Handling -1, range 200 m)",
   "tv": 10,
   "cat": "stub",
   "rarity": "U",
@@ -6608,7 +6608,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, one-piece stock and grip, Handling 0; strings of 8)",
+  "name": "Light machine gun, 'Solid Drumfire' pattern (72-round drum, one-piece stock and grip; strings of 8; accuracy -1 HP, Handling 0, range 100 m)",
   "tv": 8,
   "cat": "stub",
   "rarity": "U",
@@ -6622,14 +6622,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (bullpup; +1 aimed on the same person after the first shot; 3.5x scope; strings of 3)",
+  "name": "Marksman rifle, 'Rampart Picket' bullpup pattern (bullpup; on the same person after the first shot; 3.5x scope; strings of 3; accuracy +1 HP, Handling 0, range 150 m)",
   "tv": 9,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern (not heard past ~10 m; +1 aimed; 12 rounds)",
+  "name": "Silenced heavy stub pistol, 'Magnum Hushpuppy' pattern (not heard past ~10 m; 12 rounds; accuracy 0 HP, Handling 0, range 30 m)",
   "tv": 8,
   "cat": "stub",
   "rarity": "R",
@@ -6657,7 +6657,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy stub pistol, 'Magnum Legend' pattern (good to ~60 m; holo sight; 12 rounds)",
+  "name": "Heavy stub pistol, 'Magnum Legend' pattern (holo sight; 12 rounds; accuracy +1 HP, Handling 0, range 30 m)",
   "tv": 12,
   "cat": "stub",
   "rarity": "R",
@@ -6699,7 +6699,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Runt' pattern (AKS-74U; short: Handling +2, strings of 7; folding stock; -1 past ~40 m; big flash)",
+  "name": "Autogun, 'Solid Runt' pattern (AKS-74U; short: , strings of 7; folding stock; big flash; accuracy -1 HP, Handling +2, range 40 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
@@ -6734,21 +6734,21 @@
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 2; +1 aimed past ~30 m)",
+  "name": "Autogun, 'Solid Grunt' burst pattern (M16A4; 3-round bursts only, recoil 2; accuracy +1 HP, Handling 0, range 100 m)",
   "tv": 2,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Ancestor' pattern (StG 44; recoil 2; strings of 5; Handling -1)",
+  "name": "Autogun, 'Solid Ancestor' pattern (StG 44; recoil 2; strings of 5; accuracy +1 HP, Handling -1, range 100 m)",
   "tv": 2.5,
   "cat": "stub",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Autogun, 'Solid Dynasty' bullpup pattern (QBZ-95; +1 inside ~15 m, Handling +1; -1 aimed past ~60 m)",
+  "name": "Autogun, 'Solid Dynasty' bullpup pattern (QBZ-95; +1 inside ~15 m; accuracy -1 HP, Handling 0, range 100 m)",
   "tv": 2,
   "cat": "stub",
   "rarity": "C",
@@ -6762,7 +6762,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 1, Handling +2; -2 past ~60 m; strings of 3)",
+  "name": "Semi-auto carbine, 'Solid Errand' pattern (M1 Carbine; recoil 1; strings of 3; accuracy 0 HP, Handling +2, range 60 m)",
   "tv": 1,
   "cat": "stub",
   "rarity": "C",
@@ -6783,7 +6783,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Rampart Conscript' bolt-action pattern (Mosin-Nagant; bayonet fitted; +1 aimed past ~30 m; strings of 2; 5 rounds)",
+  "name": "Battle rifle, 'Rampart Conscript' bolt-action pattern (Mosin-Nagant; bayonet fitted; strings of 2; 5 rounds; accuracy +2 HP, Handling 0, range 150 m)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "C",
@@ -6811,7 +6811,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Hunting rifle, 'Rampart Scout' bolt-action pattern (Steyr Scout; Handling +1; 3.5x scope and a hair trigger; strings of 2)",
+  "name": "Hunting rifle, 'Rampart Scout' bolt-action pattern (Steyr Scout; 3.5x scope and a hair trigger; strings of 2; accuracy +1 HP, Handling +1, range 150 m)",
   "tv": 7,
   "cat": "stub",
   "rarity": "U",
@@ -6825,14 +6825,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no -2 until past ~250 m, no weather penalty; one shot a beat)",
+  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no weather penalty; one shot a beat; accuracy +3 HP, Handling -2, range 300 m)",
   "tv": 28,
   "cat": "stub",
   "rarity": "R",
   "sellers": "MBF"
  },
  {
-  "name": "Light machine gun, 'Rampart Tractor' pattern (PKM; 100-round belt; Handling -1; strings of 8)",
+  "name": "Light machine gun, 'Rampart Tractor' pattern (PKM; 100-round belt; strings of 8; accuracy -1 HP, Handling -1, range 120 m)",
   "tv": 14,
   "cat": "stub",
   "rarity": "R",
@@ -6867,14 +6867,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Burper' drum pattern (PPSh-41; 71-round drum, strings of 12; -2 past ~40 m)",
+  "name": "Submachine gun, 'Ironside Burper' drum pattern (PPSh-41; 71-round drum, strings of 12; accuracy -2 HP, Handling 0, range 40 m)",
   "tv": 1.5,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Helix' pattern (PP-19 Bizon; 64 rounds, Handling +1; no under-barrel slot)",
+  "name": "Submachine gun, 'Ironside Helix' pattern (PP-19 Bizon; 64 rounds; no under-barrel slot; accuracy -1 HP, Handling +1, range 50 m)",
   "tv": 3.5,
   "cat": "stub",
   "rarity": "U",
@@ -6909,7 +6909,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Submachine gun, 'Ironside Scorpion Mk II' compact pattern (the Scorpion cut short: strings of 12, Handling +2, fits a holster, +2 to hide; -2 past ~30 m; 20 rounds, takes the big one's 40s)",
+  "name": "Submachine gun, 'Ironside Scorpion Mk II' compact pattern (the Scorpion cut short: strings of 12, fits a holster, +2 to hide; 20 rounds, takes the big one's 40s; accuracy -2 HP, Handling +2, range 30 m)",
   "tv": 3.5,
   "cat": "stub",
   "rarity": "U",
@@ -6965,14 +6965,14 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy SMG, 'Magnum Hose' pattern (MAC-10; strings of 14; -2 past ~15 m; one-handed)",
+  "name": "Heavy SMG, 'Magnum Hose' pattern (MAC-10; strings of 14; one-handed; accuracy -2 HP, Handling 0, range 20 m)",
   "tv": 2,
   "cat": "stub",
   "rarity": "C",
   "sellers": "MBF"
  },
  {
-  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 2; Handling -2)",
+  "name": "Heavy SMG, 'Magnum Typewriter' drum pattern (Thompson M1928; 50-round drum, strings of 8, recoil 2; accuracy 0 HP, Handling -2, range 50 m)",
   "tv": 5,
   "cat": "stub",
   "rarity": "U",
@@ -7042,7 +7042,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Battle rifle, 'Siege Ursa' bullpup pattern (ASh-12.7; .50 for corridors: strings of 3; -2 past ~100 m; STR 40)",
+  "name": "Battle rifle, 'Siege Ursa' bullpup pattern (ASh-12.7; .50 for corridors: strings of 3; STR 40; accuracy 0 HP, Handling -1, range 100 m)",
   "tv": 18,
   "cat": "stub",
   "rarity": "R",
@@ -7588,7 +7588,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Duckbill spreader (inside ~10 m a hit also clips one man within ~1 m of the target for half a step 0.5, where his armour doesn't shrug it; -1 more past ~15 m)",
+  "name": "Duckbill spreader (inside ~10 m a hit also clips one man within ~1 m of the target for half a step 0.5, where his armour doesn't shrug it; range halved)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -7707,7 +7707,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Hive-silk bowstring (+1 arrow to every string; the -2 starts 10 m sooner)",
+  "name": "Hive-silk bowstring (+1 arrow to every string; range -10 m)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -7784,21 +7784,21 @@
   "sellers": "MAF"
  },
  {
-  "name": "Long barrel (+1 aimed past ~30 m; -1 inside ~5 m)",
+  "name": "Long barrel (+1 aimed past ~30 m; range half as far again; -1 inside ~5 m)",
   "tv": 1,
   "cat": "mod",
   "rarity": "C",
   "sellers": "MB"
  },
  {
-  "name": "Heavy long barrel (+2 aimed; -1 hip, snap and on the move)",
+  "name": "Heavy long barrel (+2 aimed; range half as far again; -1 hip, snap and on the move)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "C",
   "sellers": "MB"
  },
  {
-  "name": "Cut-down short barrel (+1 inside ~15 m; -1 past ~30 m)",
+  "name": "Cut-down short barrel (+1 inside ~15 m; range halved)",
   "tv": 1,
   "cat": "mod",
   "rarity": "C",
@@ -7812,7 +7812,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Long needle barrel (reach ~35 m; +1 aimed; -1 quick-draw)",
+  "name": "Long needle barrel (range 35 m; +1 aimed; -1 quick-draw)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "C",

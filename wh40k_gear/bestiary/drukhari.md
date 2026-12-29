@@ -97,7 +97,7 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). Open skiffs with bla
 | --- | --- | --- | --- | --- |
 | **Splinter rifle** | 4 | 2d6 + 2 | 3 | poison |
 | **Splinter pistol** | 4 | 2d6 + 2 | 2 | poison; nothing past ~30 m |
-| **Shardcarbine** | 4 | 2d6 + 2 | 4 | poison; past ~40 m: -4 |
+| **Shardcarbine** | 4 | 2d6 + 2 | 4 | poison; range 40 m |
 | **Splinter pods** | 4 | 2d6 + 2 | 3 | poison; nothing past ~40 m |
 | **Splinter cannon** | 5 | 2d6 + 5 | 5 | poison |
 | **Twin splinter cannon** | 5 | 2d6 + 5 | 8 | poison |

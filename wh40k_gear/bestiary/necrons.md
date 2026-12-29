@@ -109,8 +109,8 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). (Tested and filled i
 | **Rod of covenant** | 11 | 3d6 + 4 | 1 | also a staff up close, as a Voidblade |
 | **Particle caster** | 6 | 2d6 + 5 | 3 | a pistol: nothing past ~30 m |
 | **Enmitic exterminator** | 7 | 3d6 + 4 | 6 | - |
-| **Enmitic disintegrator pistols** | 7 | 3d6 + 4 | 6 | past ~60 m: -4; cover doesn't count |
-| **Staff of light** | 10 | 3d6 + 4 | 3 | past ~60 m: -4 |
+| **Enmitic disintegrator pistols** | 7 | 3d6 + 4 | 6 | range 60 m; cover doesn't count |
+| **Staff of light** | 10 | 3d6 + 4 | 3 | range 60 m |
 | **Plasmic lance** | 11 | 3d6 + 6 | 2 | a hit jumps to one more person within ~5 m |
 | **Aeonstave** | 6 | 2d6 + 5 | 2 | whoever it hits is -2 on his next beat: time drags on him |
 | **Abyssal lance** | 6 | 2d6 + 5 | 2 | nothing past ~40 m |

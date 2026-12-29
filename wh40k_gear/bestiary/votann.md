@@ -111,12 +111,12 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). **A Sagitaur or a La
 | Gun | AP | Damage | Shots | Notes |
 | --- | --- | --- | --- | --- |
 | **Autoch bolter** | 10 | 3d6 + 4 | 2 | - |
-| **Ion blaster** | 8 | 2d6 + 5 | 3 | past ~40 m: -4 |
-| **Bolt shotgun** | 10 | 3d6 + 4 | 2 | past ~30 m: -4 |
+| **Ion blaster** | 8 | 2d6 + 5 | 3 | range 40 m |
+| **Bolt shotgun** | 10 | 3d6 + 4 | 2 | range 30 m |
 | **Bolt revolver** | 10 | 3d6 + 4 | 2 | nothing past ~30 m |
 | **Volkanite disintegrator** | 8 | 3d6 + 4 | 2 | a heat ray: a solid hit and you're burning, 5 more a beat till it's out |
 | **Heavy volkanite disintegrator** | 9 | 3d6 + 6 | 2 | the same |
-| **EtaCarn plasma gun** | 12 | 3d6 + 6 | 2 | never overheats; past ~40 m: -4 |
+| **EtaCarn plasma gun** | 12 | 3d6 + 6 | 2 | never overheats; range 40 m |
 | **EtaCarn plasma beamer** | 12 | 3d6 + 6 | 1 | a straight line: one roll, and everyone standing in it; nothing past ~40 m |
 | **HYLas auto rifle** | 6 | 2d6 + 5 | 4 | - |
 | **HYLas rotary cannon** | 6 | 2d6 + 5 | 6 | suppresses |

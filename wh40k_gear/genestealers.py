@@ -18,7 +18,7 @@ import sys
 GUNS = {
     "Autogun": (3, "2d6 + 3", 4, ""),
     "Lasgun": (3, "2d6 + 3", 4, ""),
-    "Shotgun": (4, "2d6 + 3", 2, "past ~30 m: -4"),
+    "Shotgun": (4, "2d6 + 3", 2, "range 30 m"),
     "Autopistol": (2, "2d6 + 2", 3, "nothing past ~30 m"),
     "Hand flamer": (5, "2d6 + 5", 1, "fire, ~2 m across: cover doesn't count; nothing past ~10 m"),
     "Flamer": (5, "2d6 + 5", 1, "fire, ~3 m across: cover doesn't count; nothing past ~15 m"),
@@ -26,7 +26,7 @@ GUNS = {
     "Grenade launcher": (4, "2d6 + 3", 1, "a frag, everyone within ~4 m; at a vehicle a krak, AP 13, 4d6 + 8, 2 hull points"),
     "Heavy stubber": (6, "2d6 + 5", 6, "suppresses"),
     "Seismic cannon": (8, "3d6 + 4", 3, "shakes you apart from inside; 1 hull point a hit; past ~40 m: AP 5"),
-    "Mining laser": (13, "4d6 + 8", 1, "cuts rock: 2 hull points; past ~60 m: -4"),
+    "Mining laser": (13, "4d6 + 8", 1, "cuts rock: 2 hull points; range 60 m"),
     "Demolition charge": (13, "4d6 + 8", 1, "thrown ~15 m, everyone within ~4 m; 3 hull points; he has one"),
     "Three stub pistols": (5, "2d6 + 5", 6, "three arms, three guns, two people at once; nothing past ~40 m"),
     "Silent rifle": (8, "3d6 + 4", 1, "no sound, no flash; the distance counts two steps nearer; a solid hit finds a gap, armour doesn't count"),
