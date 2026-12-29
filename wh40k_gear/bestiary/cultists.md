@@ -31,10 +31,10 @@ Munitorum never cured. Now they spread it on purpose.
   regiment. Whoever fights them rarely comes out well.
 - **Poxwalkers (DM default, Ash on Ostrava session 10; the player may change it):** the plague-dead
   the 6th drive ahead of them, people rotted into a moaning swarm. **Slow:** about 5 m a beat, never
-  sprint. **No armour, no guns:** claws, teeth, old tools. **One health step (it starts at 2.0; no state penalties):** any hit drops one,
+  sprint. **No armour, no guns:** claws, teeth, old tools. **20 HP (one good hit; no state penalties):** any hit drops one,
   but they're **disgustingly resilient**: a hit that isn't solid (and isn't a crit or fire) gets back
   up next beat on a d6 6 (roll the batch). **Mindless:** no break checks, never surrender. **In
-  contact,** the swarm makes one attack a beat on each person it reaches (d20 +2): a hit drops a step
+  contact,** the swarm makes one attack a beat on each person it reaches (d20 +2): a hit does its damage
   unless armour stops claws (carapace does, like most blades; flak doesn't), and **a bite that lands
   carries the rot** (CON save vs 13, masks don't help, or sickened). A crowd stays narrative: no
   exchange per body. Usually driven by a **herder** or two of the 6th behind them (an ordinary
@@ -53,15 +53,13 @@ Munitorum never cured. Now they spread it on purpose.
   grunt. A pox hound or a poxburster takes that man's place in the count.
 - **Poxbursters (set by the player, day 47):** walkers bloated to bursting. Unlike the others they
   **sprint** (~30 m a beat) at the nearest living and **burst on contact or when hit**: everyone within
-  ~5 m drops a step (a blast) and makes a **CON save vs 13 or the rot**. Shot down at range, it bursts
-  where it falls. One health step (it starts at 2.0); any hit bursts it. **In a swarm: a d6 for every twenty walkers, 1-2
+  ~5 m loses 10 HP (a blast) and makes a **CON save vs 13 or the rot**. Shot down at range, it bursts
+  where it falls. 20 HP (one good hit); any hit bursts it. **In a swarm: a d6 for every twenty walkers, 1-2
   means one of them is a burster** (seen in the fiction: swollen, glistening, running).
-- **Pox hounds (set by the player, day 47):** the 6th's hounds, rotted with the plague. **2 health
-  steps (they start at 3.0; no state penalties), fast (~40 m a beat).** They **pounce**: a DEX dodge, or the target is knocked flat and
+- **Pox hounds (set by the player, day 47):** the 6th's hounds, rotted with the plague. **30 HP each (a hit or two; no state penalties), fast (~40 m a beat).** They **pounce**: a DEX dodge, or the target is knocked flat and
   **pinned** (can't act until the hound is hit or Down); **bites carry the rot** (CON vs 13). Run by a
   beast handler in packs of 3-6; they go for the wounded and whoever's alone. **This entry beats the general cultist
-  handler note** (4 beasts with 1 step each: bestiary roles, Beast handler) **for the 6th's hounds: packs of 3-6, 2
-  steps each; when the handler dies they still always go wild** (settled by the player, day 48; audit Q20).
+  handler note** (4 beasts of 20 HP each: bestiary roles, Beast handler) **for the 6th's hounds: packs of 3-6, 30 HP each; when the handler dies they still always go wild** (settled by the player, day 48; audit Q20).
 - **Tox flamers (set by the player, day 47):** flamers of the 6th spraying not fire but a choking green
   gas from tanks of rot: **a ~8 m cone, everyone in it makes a CON save vs 13 or is sickened, and the
   cloud lingers 2 beats** (anyone walking into it rolls too). **Masks and rebreathers give +2 on the save

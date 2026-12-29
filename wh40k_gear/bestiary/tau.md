@@ -102,7 +102,7 @@ a trained dog. **Linked together they get smarter,** and a big enough group figh
 | --- | --- | --- | --- | --- | --- |
 | **Pulse accelerator drone** | C | 20 | 4 | No gun. **Its team's pulse guns count the distance one band nearer still,** and carbines shoot twice as far (range 120 m) | Shoot it, or close in |
 | **Grav-inhibitor drone** | C | 20 | 4 | No gun. **Pushes back anyone who comes at its team:** nobody can sprint within ~15 m of it, and -2 in melee against its team | Shoot it before you go in |
-| **Recon drone** | U | 30 | 4 | A burst cannon, at -2. **Finds anyone hidden within ~30 m,** and your cover counts one step lighter against its team | The first target if you're sneaking |
+| **Recon drone** | U | 30 | 4 | A burst cannon, at -2. **Finds anyone hidden within ~30 m,** and your cover counts one level lighter against its team | The first target if you're sneaking |
 | **Guardian drone** | U | 20 | 4 | No gun. A thin field over its team: **a d6 for each hit on one of them, a 6 stops it** | Shoot it, or shoot more |
 
 - **Sniper drones** come three at a time with a **Firesight Marksman** (Support, below).

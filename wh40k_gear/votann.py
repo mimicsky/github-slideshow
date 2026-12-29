@@ -28,7 +28,7 @@ GUNS = {
     "HYLas rotary cannon": (6, "2d6 + 5", 6, "suppresses"),
     "Ion beamer": (9, "2d6 + 5", 1, "a straight line: one roll, and everyone standing in it; nothing past ~40 m"),
     "Magna-rail rifle": (15, "4d6 + 8", 1, "goes through you and into whoever's behind; 3 hull points"),
-    "Magna-coil rifle": (12, "3d6 + 4", 1, "the distance counts one step nearer; cover doesn't count"),
+    "Magna-coil rifle": (12, "3d6 + 4", 1, "the distance counts one band nearer; cover doesn't count"),
     "Missile launcher": (4, "2d6 + 3", 1, "a frag, everyone within ~4 m; at a vehicle a krak, AP 13, 4d6 + 8, 2 hull points"),
     "APM launcher": (5, "2d6 + 5", 1, "everyone within ~4 m; or smoke, or a hole in a wall"),
     "Bolt cannon": (10, "3d6 + 6", 3, "suppresses; 1 hull point a hit"),

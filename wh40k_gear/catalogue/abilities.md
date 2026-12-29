@@ -24,8 +24,8 @@ in a beat (a Plant and a Pinned Fire can't both happen in the same beat; a Field
 ## Not gear, but connected
 
 **Strength behind the blow (STR 50+)** (set by the player, day 47): a body ability, not gear, written in the codex
-(Part 8, Armour). Anyone with STR 50+ drives their **melee or thrown** weapon one armour step further; **power weapons** instead
-**drop two steps a hit.** Who has it: Morcant (STR 51); every Ogryn; the strongest brutes.
+(Part 8, Armour). Anyone with STR 50+ drives their **melee or thrown** weapon +2 AP; **power weapons** instead
+**loses 20 HP a hit.** Who has it: Morcant (STR 51); every Ogryn; the strongest brutes.
 
 ## Plant
 
@@ -67,7 +67,7 @@ back), or **up to high ground.** It's the beat's move. **The main thing that bea
   number), and it STACKS with Airborne's -3 to shots at a flyer** (the player, day 47: for that beat he's like a
   missile in the air, diving and landing). **Once he's landed, he's normal again** from the next beat.
 - The pack's other rules still apply: loud and bright (no stealth), and **a natural 1** on the landing: the field
-  stutters and he drops one step.
+  stutters and he loses 10 HP.
 
 **Items with it** (all in [kit.md](kit.md)):
 - [Jump pack, Kasrkin pattern](kit.md#jump-pack-kasrkin-pattern)
@@ -110,10 +110,9 @@ swing of the chain, swung wide and flat.**
 - **The defender gets +3** on his parry or dodge against it (he sees it coming).
 - **There's no block:** the defender's total **3+ higher is a parry** (as normal: no damage, the initiative flips);
   **anything less, it lands** (a 1-2-higher 'block' counts as a hit).
-- **When it lands, it goes one armour step further and drops the target one extra health step** (two steps).
+- **When it lands, it gets +2 AP and does 10 more HP**.
 - **It's one swing of the chain, and it ends the chain** (the wind-up costs the rest) (confirmed by the player).
-- **It stacks with Strength behind the blow** (STR 50+: one more armour step; with a power weapon, one more
-  health step: three steps a hit) (confirmed by the player).
+- **It stacks with Strength behind the blow** (STR 50+: 2 more AP; with a power weapon, 10 more HP again: 20 more a hit) (confirmed by the player).
 - A raw 17+ still can't be parried or dodged, as always.
 
 **Items with it:** **every melee weapon** in [melee.md](melee.md) (said once at the top of that file, not on each
@@ -203,7 +202,7 @@ by the player, day 47).
 - **Pull the pin, count, then throw:** it **bursts the moment it lands: no diving clear and no throwing it back**
   (as impact frags).
 - **+1 on the throw** (the player: cooking it takes time, and that time lines the throw up properly).
-- **The risk: on a natural 1-2 it goes off in his hand:** he and anyone within ~2 m drop a step (a krak: as its own
+- **The risk: on a natural 1-2 it goes off in his hand:** he and anyone within ~2 m loses 10 HP (a krak: as its own
   rule).
 - Cooldown: 3 beats, like every ability.
 
@@ -216,7 +215,7 @@ carry (Tamsin's 3 frags and smoke, Hollis's frags, Tavi's kraks; Six Bells' roun
 **Knives, hatchets and other light blades not made for throwing** (set by the player, day 47; real throwing knives
 and the [Fan throw](melee.md) keep their own rules).
 - **Throw the melee weapon** out to ~10 m: **d20 + DEX at -2** (it isn't balanced for it).
-- **It hits like the blade does**, and **STR 50+ still drives it a step further** (thrown weapons count: codex
+- **It hits like the blade does**, and **STR 50+ still gives it +2 AP** (thrown weapons count: codex
   Part 8, Strength behind the blow).
 - **Then it's gone:** it lies where it landed until someone picks it up; he's empty-handed of it.
 - Cooldown: 3 beats, like every ability.
@@ -284,8 +283,7 @@ with one hand: hard to do (the player: 'apparently that's super hard').
 
 **Items with it:** **every lever-action gun:** the [Ironside Frontier](stub.md#lever-action-stub-rifle-ironside-frontier-pattern),
 hunters' lever-actions, the [Breach Outrider](stub.md#lever-action-shotgun-breach-outrider-pattern). Not the Sol Furnace
-plasma repeater (its lever runs along the stock). **Owned in Ash on Ostrava:** Tamsin's Ironside Frontier (**STR 32.6: not
-yet**, he needs 35).
+plasma repeater (its lever runs along the stock). **Owned in Ash on Ostrava:** Tamsin's Ironside Frontier (**STR 47.6: he can**, day 60).
 
 ## Deadeye
 
@@ -295,7 +293,7 @@ yet**, he needs 35).
 - **The pistol's normal string, head shots only, split across up to three targets.**
 - **Close to mid range only:** within 30 m (point blank and close) each shot needs a **total of 20 or more**; at mid range
   (31-60 m) **25 or more**. Past 60 m it can't be used.
-- **A hit is a clean headshot and counts as a crit** (the extra step; it gets through armour, except Too weak to matter).
+- **A hit is a clean headshot and counts as a crit** (the extra 10 HP; it gets through armour, except Too weak to matter).
   **A miss is a clean miss:** no body hit on a lower total.
 - **The string's usual modifiers still count** (chain, recoil, swaps, laser, Handling), and **the target's cover adds to
   the 20 or 25** (+1 / +2 / +4) (DM defaults, day 52).

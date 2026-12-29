@@ -47,7 +47,7 @@ wrong, the air thickens, lights flicker. The chant builds over beats, and the
 | 3 | **The big one, DM's choice:** a small daemon or warp-thing torn through, a warp storm in the room (lights out, frost, everyone at -2), the god's gift on the chanter (healed, mutated, stronger), or something the cult's god would do |
 
 - **Backlash:** each beat the chanter rolls a d20; on **1-3** the warp bites them
-  instead (they drop a health step, and on a natural 1 something worse, DM's call).
+  instead (they lose 10 HP, and on a natural 1 something worse, DM's call).
   The book doesn't care who it eats.
 - A **purity seal** gives advantage on saves against the chant, and burns away.
 - A **psyker** in the Light can try to fight the chant (opposed WIS roll; win and
@@ -65,7 +65,7 @@ Perils trigger: **1-3**, then roll the Perils result (Codex, Part 8, Perils of t
 
 | Power | What it does |
 | --- | --- |
-| **Warp-fire** | A gout of fire at one target: hits like a flamer and sets them alight (put it out next beat or drop a health step) |
+| **Warp-fire** | A gout of fire at one target: hits like a flamer and sets them alight (put it out next beat or lose 10 HP) |
 | **Lightning** | Arcs to a target and one person beside them: ignores flak, and anyone hit takes -2 next beat |
 | **Force blast** | Hits like a hellgun and throws the target off their feet: they're **knocked down** (in-hand weapons drop; drop-prone guns roll) |
 | **Warp ward** | Blocks the first shot and the first melee hit at the witch this beat (a raw 17+ still gets through) |
@@ -87,7 +87,7 @@ Down; then they fade at the end of that beat. The god power still rolls the Peri
 
 | God | Summoned while charging | The god power (next beat) |
 | --- | --- | --- |
-| **Nurgle** | **Nurglings:** a swarm of 4-6 giggling little rot-daemons. Each hit kills only one; their bites force a CON save or sickness | **Stream of corruption:** a cone ~8 m long; everyone in it makes a CON save or drops a health step and is sickened (antitoxin cures) |
+| **Nurgle** | **Nurglings:** a swarm of 4-6 giggling little rot-daemons. Each hit kills only one; their bites force a CON save or sickness | **Stream of corruption:** a cone ~8 m long; everyone in it makes a CON save or loses 10 HP and is sickened (antitoxin cures) |
 | **Tzeentch** | **Blue horrors:** 2 sulking blue daemons that throw warp-fire bolts (hit like a lasgun). A slain blue horror **splits into two small brimstone horrors** that burn on touch | **Warp lightning storm:** arcs through up to 3 targets in a chain, ignoring carapace on a solid hit; each hit takes -2 next beat |
 | **Slaanesh** | **Daemonettes:** 1-2 fast, lithe daemons with claws. +2 to strike first; anyone seeing them first makes a WIS save or takes -1 next beat (the allure) | **Lash of Slaanesh:** a whip of warp-force drags one target up to 6 m (into the open, off a ledge, to the daemonettes); WIS save or stunned a beat |
 | **Undivided** | **Furies:** 2 winged, screaming daemons that dive from above (cover from the front doesn't help) | **Warp blast:** hits like a meltagun on one target, or a wave that knocks everyone within ~4 m down |
@@ -104,7 +104,7 @@ they fade when their witch falls. Their loot is nothing: ash and a smell.
 
 (rare, 15 TV on the black market; player design.) A cult charm on a cord: a bone
 disc, a scrap of skin or a brass token carrying the **mark of their god**. **The first
-time a hit would drop the wearer a health step, the mark takes it, the god's way,
+time a hit would hurt the wearer, the mark takes it, the god's way,
 and fades** (the brand, ink or brass goes blank). Then it's spent.
 
 | God | How it takes the hit | The price |

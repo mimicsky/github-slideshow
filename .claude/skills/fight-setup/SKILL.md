@@ -98,7 +98,7 @@ Open `wh40k_gear/bestiary/roles.md` for every role in the fight.
   - traits
 
   **Kell present: +1 to the Light.** New allies in the fight: `roll_ally.py` before their first beat.
-- **The roll call order:** list every Light member present. Every one of them gets a line in every beat, even "holds".
+- **The roll call order:** list every Light member present. Every one of them gets a line in every beat, even "holds". **And everybody's moves** (the roller's MOVES line for the enemy, the sheet's moves table for the Light): write the one each leader, specialist and Light member means to use first. The player's asked three times for both sides to use them.
 
 ## Step 6: save it
 

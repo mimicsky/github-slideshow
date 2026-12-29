@@ -58,7 +58,7 @@ Steady, 61-80 Good, 81-95 Rich, 96-100 Wealthy. Traitors and traitor elites (Goo
 1-50 Good, 51-85 Rich, 86-100 Wealthy. Commoners (player-set, day 45; never past Good): 1-50 Poor, 51-90 Steady,
 91-100 Good. Gear C/U/R: Poor 80/20/0 (found items never rare,
 lots of scrap guns), Steady 70/25/5 (some scrap), Good 55/35/10, Rich 40/45/15 and
-Wealthy 25/50/25 (armour one step better). Epic items: each enemy of a Rich faction has a
+Wealthy 25/50/25 (armour one tier better). Epic items: each enemy of a Rich faction has a
 2% chance, of a Wealthy faction 5%, to carry one (no Assassinorum gear). An elite team is
 one level richer.
 Gun condition (player-set, session 9): cultists and raiders Dirty or Neglected, pirates and orks Dirty,
@@ -93,7 +93,7 @@ Food on a body (the player, day 54; DND_CODEX Part 8, Loot, Food on a body; carr
   (finishes print with the weapons; roll_ally.py prints the traits last).
 Special teams (player-set): before the fight, 2d20 added; 31-40 means the group is
 a named special team of this type (factions.py; bestiary/): +5 STR and DEX levels, +1 on other rolls,
-armour one step better, +3 to the better-armed d20, and half their guns are the
+armour one tier better, +3 to the better-armed d20, and half their guns are the
 team's favoured weapons. Their look and tactics are in the bestiary.
 """
 import json, random, re, sys, os
@@ -209,7 +209,7 @@ P = E[kind]
 sys.path.insert(0, here)
 from factions import F
 import attachments
-import gunstats
+import gunstats, moves
 from attachments import describe as attach, CHANCE as ATT_CHANCE, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
 from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
@@ -255,7 +255,7 @@ TIER_SETS = {1: "Flak armour set", 2: "Reinforced flak set", 3: "Carapace inplat
 DRUGS = {"Frenzon": "+2 melee, -2 to block or parry", "Slaught": "+2 strike first and dodge, +1 STR",
          "Quicksilver": "+2 Athletics and moving", "Dead Shot": "+2 shooting", "Adrenaline": "+4 Perception, +1 shooting",
          "Onslaught": "two moves a beat, -2 shooting", "Rot-stimm": "ignores Hurt and Badly hurt",
-         "Forbidden tonic": "heals a step, +1 on all rolls; the crash is to Down", "Spur": "+1 to everything; crashes a beat early",
+         "Forbidden tonic": "heals 10 HP, +1 on all rolls; the crash is to Down", "Spur": "+1 to everything; crashes a beat early",
          "Blood-stimm": "+3 melee; must attack the nearest body"}
 def pick(rows):
     rows = [r for r in rows if attachments.may_carry(r[0])] or rows  # a heretic's gun only for heretics, and only for its own god's (day 56)
@@ -330,7 +330,7 @@ half = None
 if team and team.get("gear"):  # half-and-half teams (the player, day 48): half the group rolls as the other league, half as this one
     half = set(random.sample(range(count), count // 2))
     print(f"HALF AND HALF: {team['name']}: {len(half)} roll as {team['gear']}, {count - len(half)} as {kind} (gear, stats, guns); they all PLAY as {kind}s (bestiary {kind}s.md)")
-print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): " + ("+10" if team.get("crew") else "+5") + " STR/DEX levels, +1 other rolls, armour one step better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") + crew_note if team else f"(2d20 {team_roll}: a basic group)")
+print(f"SPECIAL TEAM: {team['name']} ({'named by the story' if forced_team else f'2d20 {team_roll}'}): " + ("+10" if team.get("crew") else "+5") + " STR/DEX levels, +1 other rolls, armour one tier better, +3 better-armed" + ("; HEIRLOOMS: gear rolls one wealth level richer" if heirloom else "") + crew_note if team else f"(2d20 {team_roll}: a basic group)")
 print(f"{kind} x{count}, wealth {level.upper()}" + ("" if given else " (default; roll it: roll_enemy.py wealth TYPE)") + (f", god {god}" if kind == "cultist" else "") + f", group d20: {raw} (+{3 if team else 0} = {d20})" + ("  ELITE TEAM" if elite else f"  better-armed: {better}") + ("  + RARE GEAR IN USE (natural 20)" if raw == 20 else "") + f"  Icon: d100 1-{ICON} on the main weapon")
 lucky = set(random.sample(range(count), better))
 SQUAD = 5  # orks (the player, day 55): one specialist at most for every full 5 orks, and he runs that 5 as his squad
@@ -384,7 +384,7 @@ for n in range(count):
             if sk >= 18:
                 k6 = random.randint(1, 6)
                 skit = ("RANGER: galvanic rifle" if k6 <= 3 else "VANGUARD: radium carbine (rad-sickness within ~5 m)" if k6 <= 5 else "SICARIAN: paired transonic blades")
-                skit = f"corrupted SKITARIUS (tech-adept d20 {sk}, kind d6 {k6}), {skit}; augmetic eyes, machine body (starts at 6.0 health), heavy plasteel all over, shock-weak; see roles.md"
+                skit = f"corrupted SKITARIUS (tech-adept d20 {sk}, kind d6 {k6}), {skit}; augmetic eyes, machine body (starts at 60 health), heavy plasteel all over, shock-weak; see roles.md"
         if skit:
             kit = skit
         else:
@@ -477,7 +477,7 @@ for n in range(count):
         pre, kit = head.split("): ", 1)
         head = f"{pre}; icon d100 {icon_d}{': ICON' if icon else ''}): {kit}"
     armour = pick(P['armour'])
-    if better_armour:  # one step better: draw the armour from the top of the list
+    if better_armour:  # one tier better: draw the armour from the top of the list
         armour = random.choice([r[0] for r in P['armour'] if r[1] in ("U", "R")] or [armour])
     # The leader roll (the player, day 48): the league's best armour tier rolls a d20 for a tier better.
     tiers = {r[0]: (r[2] if len(r) > 2 else 0) for r in P['armour']}
@@ -545,6 +545,9 @@ for n in range(count):
     gs = gunstats.lines(" | ".join(x for x in (kit_text, found, epic) if x))  # accuracy, Handling, range of the plain gun (day 60)
     if gs:
         print(f"   ++ GUN STATS (the plain gun; codex Part 8, Gun stats; parts come on top): {gs}")
+    mv = moves.line(" | ".join(x for x in (kit_text, extra, gren, supp, found) if x))  # the player, days 47, 49 and 60: enemies use their moves
+    if mv:
+        print(f"   ++ MOVES (one a beat, each back after 3; the first by beat 2; catalogue/abilities.md): {mv}")
     fin = finishes([kit_text, found, epic], icon=bool(icon))  # finishes print with the weapons (day 52)
     if fin:
         print(f"   ++ FINISH ({FINISH_CHANCE}% a gun or blade, an Icon always; story only, the DM picks the details): {fin}")

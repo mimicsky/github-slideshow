@@ -7,7 +7,7 @@ when it shows up.
 is one of fourteen **leagues** (what we call the types: the cultist league, the raider league, the pirate league, the traitor league, the traitor-elite league, the commoner league, **the ork league, the Tyranid league, the T'au league, the Necron league, the Eldar league, the Dark Eldar league, the Genestealer league and the Votann league (day 55)**; named by the player, day 48) (cultists, raiders, pirates, traitor soldiers,
 traitor elites, orks, and commoners: a militia of ordinary people, with no named teams). Before the fight, **2d20 added**: **2-30** a basic group, **31-40** a
 **named special team** of that league (below), about 1 fight in 7. **A special team never breaks or surrenders: no break checks (the player, day 55).** A special team
-gets **+5 STR and DEX levels** (+1 on other rolls), **armour one step better**, **+3 to their
+gets **+5 STR and DEX levels** (+1 on other rolls), **armour one tier better**, **+3 to their
 better-armed d20**, and half their guns are the team's favoured weapons. Their
 look and tactics are in their entry, and the DM plays them that way. Every enemy
 also rolls its own STR and DEX (ranges in `DND_CODEX.md` Part 8); no per-book bonuses.

@@ -22,7 +22,7 @@ but power armour only on a solid hit (beats the shot by 3+). **Its own numbers (
 
 **Ancient plasma cell** (rare, 25 TV, DM's price; Mechanicus relic-dealers, Free Traders; **rare in the enemy roll**; the
 player's idea, rule written day 47). A cell from before the knowledge decayed. **Through power armour on any hit**
-(not only a solid one), and **a hit drops one extra step** (2 in all). It runs hot: **1 heat per shot**, not 1 per 2
+(not only a solid one), and **a hit does 10 more HP**. It runs hot: **1 heat per shot**, not 1 per 2
 (Plasma heat, codex Part 8). **8 shots**, and it **can't be refilled** outside a Mechanicus forge: once it's empty,
 it's done. Fits any plasma pistol or plasma gun. On the [attachment sheet](attachments.md#the-rollable-list) (it takes
 the cell's place, so not with a tuned cell).
@@ -75,13 +75,13 @@ shot or a pump, in any mix (2 shots, 2 pumps, or a pump then a shot). Normal pla
 A 1-pump shot fits in one beat (pump, fire); a 2-pump shot is two pumps, then
 fire next beat; a full 3-pump shot is **two pumps one beat, then one pump and fire
 the next** (1 heat from waiting). **Each pump draws one extra shot of
-charge from the cell** (a 3-pump shot uses 4). Each pump adds half an armour step of punch (armour, not health):
+charge from the cell** (a 3-pump shot uses 4). Each pump adds 1 AP (armour, not health):
 
 | Pumps | The shot |
 | --- | --- |
 | 1 | Power armour on a hit that beats the target's roll by 2+ |
 | 2 | Power armour on any hit |
-| 3 | Power armour on any hit, and on a solid hit the target drops **one extra health step** |
+| 3 | Power armour on any hit, and on a solid hit the target loses **10 more HP** |
 
 **Holding a charge builds heat:** every beat it stays pumped without being fired,
 it gains **1 heat** (normal plasma heat rules). Fire it fast. Firing a pumped shot
@@ -91,8 +91,8 @@ adds its usual heat too, and venting dumps the charge.
 
 **Meltagun** (rare, 35 TV; standard canisters 6 shots, 5 TV; Munitorum, Mechanicus, black market, Free Traders; rules
 written with the player, Ash on Ostrava day 47, audit C14). A two-handed melta rifle; no brace needed. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 15 m, nothing past ~25 m.
-- **Inside ~15 m: through any armour; a hit drops two steps.** It melts doors and locks.
-- **15-25 m: only one step (and the range's own -2s, day 60). Past ~25 m: nothing.**
+- **Inside ~15 m: through any armour; a hit does 10 more HP.** It melts doors and locks.
+- **15-25 m: only plain damage (and the range's own -2s, day 60). Past ~25 m: nothing.**
 - **Vehicles: through any vehicle armour, tanks from the front included:** 1 hull point (an Astartes canister: 2)
   ([vehicles.md](../bestiary/vehicles.md)).
 - **One shot a beat; 6 shots a canister** (special canisters: [below](#melta-canisters-special-loads)).
@@ -105,7 +105,7 @@ written with the player, Ash on Ostrava day 47, audit C14). A two-handed melta r
 **Multi-melta** (rare, 60 TV; Mechanicus, Free Traders; drafted with the player, Ash on Ostrava day 48; numbers the
 DM's). The heavy melta: twin barrels on a heavy frame, a fuel line to the canister. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -4, range 25 m, nothing past ~40 m.
 - **Heavy: a two-man team, or braced** (on cover or a mount); **no firing on the move.**
-- **Inside ~25 m: through any armour; a hit drops two steps.** **25-40 m: only one step (and the range's own -2s, day 60).** **Past
+- **Inside ~25 m: through any armour; a hit does 10 more HP.** **25-40 m: only plain damage (and the range's own -2s, day 60).** **Past
   ~40 m: nothing.**
 - **Vehicles: 2 hull points** ([vehicles.md](../bestiary/vehicles.md)).
 - **It drinks fuel: 3 shots a standard canister** (special canisters: [below](#melta-canisters-special-loads)).
@@ -116,7 +116,7 @@ DM's). The heavy melta: twin barrels on a heavy frame, a fuel line to the canist
 **Mining melta-cutter** (uncommon, 6 TV; Mechanicus, miners' guild traders, black market; drafted with the player, day 48;
 numbers the DM's). An industrial cutting torch, as tech-priests and boarding crews use on bulkheads (lore). **A ~3 m
 beam.** **Its own numbers (day 60; they win over the words above):** Handling -2, range 3 m, no further.
-- **Through any armour, but one step:** a tight cutting beam, not a weapon.
+- **Through any armor, but only plain damage:** a tight cutting beam, not a weapon.
 - **It cuts through a door, a hatch or a lock in a beat.**
 - **Runs on a melta charge** (the spare charge, 5 TV): **6 cuts a charge.**
 - **Heat: +1 a cut; at 2 it vents a beat.**
@@ -126,9 +126,9 @@ beam.** **Its own numbers (day 60; they win over the words above):** Handling -2
 **Improvised melta, 'pot-cooker'** (uncommon, scrap, 3 TV; black market; the player's design, Ash on Ostrava day 48:
 'a 50/50 gun', 'more of a last-resort thing'; name and numbers the DM's). A stolen melta chamber jammed onto a pipe,
 wired to a fuel can with tape and prayer. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -2, range 10 m, nothing past it.
-- **Every shot: a natural 10 or lower and it blows up:** the bearer drops **2 steps**, anyone within ~2 m drops **1**,
+- **Every shot: a natural 10 or lower and it blows up:** the bearer loses **20 HP**, anyone within ~2 m loses **10**,
   and the gun is gone. **11 or higher, it fires fine.**
-- **When it fires: inside ~10 m, through any armour, two steps.** Past ~10 m: nothing.
+- **When it fires: inside ~10 m, through any armor, and 10 more HP.** Past ~10 m: nothing.
 - **Heat: +2 a shot:** it must vent a beat after every shot; **fired hot, it blows up, no roll.**
 - **3 shots** from a melta charge or a stolen canister.
 - **A last resort:** enemies fire it only when they're desperate (the DM's call). Poor and Steady factions only, as
@@ -140,9 +140,7 @@ wired to a fuel can with tape and prayer. **Its own numbers (day 60; they win ov
 rare, 40 TV; Ecclesiarchy, Mechanicus, Free Traders). A master-crafted melta pistol
 sized for a human hand: the sidearm of the Sisters of Battle and of Inquisitors.
 One-handed, made to pair with a blade. **Within ~8 m it hits like a meltagun:**
-through any armour (carapace and power armour included), **the target drops two
-health steps**, and it melts doors, locks and light vehicles. **8-15 m:** -3 on the
-shot and only one step. **Past 15 m:** no effect. **One shot a beat; 6 shots per
+through any armour (carapace and power armour included), **the target loses 20 HP**, and it melts doors, locks and light vehicles. **8-15 m:** past its range, and only plain damage. **Past 15 m:** no effect. **One shot a beat; 6 shots per
 melta canister** (called a 'charge' before day 47; spare canisters 5 TV; special canisters below). **Heat:** each shot adds 1; at 2 it vents for a
 beat. Fields (refractor, conversion) still roll. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 10 m, nothing past ~15 m.
 
@@ -165,10 +163,10 @@ every shot after the first is -1; a beat without firing clears it.
   player's number). Bulky: **-1 on quick-draws; Handling -1.** It's the canister's size, so any fill can come in one
   (a big Astartes canister).
 - **Mechanicus melta canister** (rare, 12 TV, DM's price; Mechanicus, Free Traders; **rare in the enemy roll**). The
-  player's idea, more damage: **inside ~8 m a hit drops 3 steps** (past that, as standard). **The kick** (-1 on his
+  player's idea, more damage: **inside ~8 m a hit does 20 more HP** (past that, as standard). **The kick** (-1 on his
   next melta shot). It burns fast: **4 shots, not 6** (a big one: 14 x 4/6 = 9).
 - **Incinerator canister** (rare, 25 TV, DM's price; Mechanicus, black market, Free Traders; **rare in the enemy
-  roll**). The player's idea, armour pen and a lot of damage, the top canister: **inside ~8 m a hit drops 3 steps**;
+  roll**). The player's idea, armour pen and a lot of damage, the top canister: **inside ~8 m a hit does 20 more HP**;
   **a hit on a vehicle takes 2 hull points**; it **sets the target alight** and **melts light cover** it hits. **A crit
   puts the target straight to Down** (anyone: the Light, enemies, mini bosses; **never an instant kill**: the player,
   day 47); an enemy downed this way takes **-1 on his survival roll** (very badly hurt; [bosses.md](../bestiary/bosses.md)). **A bigger kick: -2 on his next melta shot.**

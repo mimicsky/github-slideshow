@@ -55,7 +55,7 @@ dust).
 - **Shrapnel mine** (the claymore, but that name is a greatsword's here; rare, 3 TV; Munitorum, black market). Faces one way: **a ~60 degree fan
   out to ~8 m, a frag's punch, 2d6 + 3 to everyone in it, + 10 within ~3 m.** On a wire, or by its own clicker (~50 m). Dive 15; none within ~3 m. Nothing behind it.
 - **Fire mine** (rare, 3 TV; Munitorum, black market). **~4 m of burning promethium:** caught, he's alight (next beat putting it out, or
-  he drops a step). **The ground burns 2 beats.** Dive 13. It closes a doorway more than it kills.
+  he loses 10 HP). **The ground burns 2 beats.** Dive 13. It closes a doorway more than it kills.
 - **Melta trap** (rare, 8 TV; Mechanicus, black market). **One person, ~1 m: 4d6 + 8, through any armour.** A vehicle: 3 hull points. Dive 15 halves it.
   **Never two in one place.**
 
@@ -92,7 +92,7 @@ anything a step away, so **it can't be thrown.** **It fires at the end of the ne
 [remote detonator](#remote-detonator) fires it.
 - **Through anything:** a vehicle loses **3 hull points** ([vehicles.md](../bestiary/vehicles.md)); a door, hatch or
   wall gets a man-sized hole.
-- **A tiny blast, ~1 m:** anyone touching it drops two steps.
+- **A tiny blast, ~1 m:** anyone touching it loses 20 HP.
 
 ## Remote detonator
 
@@ -111,10 +111,9 @@ together or one at a time.
 (Entries written with the player, Ash on Ostrava day 47, audit C14. Both are **set by hand**: the beat's main thing;
 they fire **at the end of the next beat** on a timer, or on a [remote detonator](#remote-detonator).)
 - **Breaching charge** (uncommon, 2 TV): a shaped strip for doors and hatches. **The door blows inward;** anyone within
-  **~2 m behind it drops a step and takes -2 on their next roll** (stunned). On a vehicle: **2 hull points**
+  **~2 m behind it loses 10 HP and takes -2 on their next roll** (stunned). On a vehicle: **2 hull points**
   ([vehicles.md](../bestiary/vehicles.md)).
-- **Demolition satchel** (uncommon, 4 TV): the big one, for walls and bunkers. **A ~4 m blast: everyone in it drops two
-  steps;** a dive roll (DEX) halves it to one. It blows walls, light cover and doors; on a vehicle: **2 hull points**.
+- **Demolition satchel** (uncommon, 4 TV): the big one, for walls and bunkers. **A ~4 m blast: everyone in it loses 20 HP;** a dive roll (DEX) halves it to one. It blows walls, light cover and doors; on a vehicle: **2 hull points**.
   (The [thrown demo satchel](#thrown-demo-satchel) is its throwable cousin.)
 
 ## Thrown demo satchel
@@ -130,7 +129,7 @@ of metres, or further on a good Perception roll.
 ## Mining charges
 
 **Mining charges** (uncommon, 2 TV each, DM's price, day 47; Munitorum, mining guilds, black market; the bomb-runners' and bomb zealots' blast; Ash on Ostrava, day 34, DM default; the player may
-change it). A bomb with a **mining charge** in it hits everyone within **~8 m for two steps**; a fire bomb in the
+change it). A bomb with a **mining charge** in it hits everyone within **~8 m for 20 HP**; a fire bomb in the
 mix sets them alight; choke gas leaves a cloud for 3 beats. Anyone right on top of it (~2 m) gets no dive. In a
 launcher it is an explosive, not a grenade (Grenades and explosives in launchers, below).
 
@@ -145,7 +144,7 @@ thrower's feet. Cultists make them; the gas is their god's:
 
 | Cult | Gas | Anyone in the cloud |
 | --- | --- | --- |
-| Plague (Nurgle) | Rot-spores | CON save or sickened: drops a health step at the end of the fight unless given antitoxin |
+| Plague (Nurgle) | Rot-spores | CON save or sickened: loses 10 HP at the end of the fight unless given antitoxin |
 | Blood (Khorne) | Red rage-mist | WIS save or must attack the nearest person next beat, friend or foe |
 | Excess (Slaanesh) | Sweet euphoric haze | WIS save or lose their next beat, lost in it |
 | Change (Tzeentch) | Shimmering vision-smoke | WIS save or -3 on every shot and throw next beat (they see too many targets) |
@@ -164,7 +163,7 @@ enemy's: d20 + his STR bonus, as every enemy CON save: codex Part 8; audit C4, d
 - **1-10: overloaded.** They drop to the ground fighting it off for **3 beats** (no
   actions), then come out of it **Badly hurt.**
 - **11-17: a minor wound** (eyes and ears bleed): **-1 on all rolls until treated or
-  rested** (no health step lost), and **no powers for 2 beats.**
+  rested** (no HP lost), and **no powers for 2 beats.**
 - **18-20: they shrug it off.**
 
 (The Culexus psyk-out grenade, in the Assassinorum file, is the epic version.)
@@ -193,7 +192,7 @@ find and smash it (a beat).
 **Blessed incense grenade** (player pick, Ash on Ostrava session 9; rare, 4 TV;
 Ecclesiarchy; a priest or the Light's chaplain can bless one). Thick, sweet holy smoke,
 **~5 m, 3 beats**; blocks sight like smoke. **Daemons, blessed cultists and anything
-warp-tainted inside: -2 on all rolls, and they burn (drop a step each beat they stay).**
+warp-tainted inside: -2 on all rolls, and they burn (lose 10 HP each beat they stay).**
 **Allies inside: +2 against fear and the warp.** **Rogue psykers inside: +1 on their
 Perils trigger.** Ordinary people just cough.
 
@@ -208,7 +207,7 @@ room** is **blinded and deafened for 1 beat**: **-3 on shots**, **can't block or
 bursts** (facing the door or the thrower; the DM calls it, or d20 per enemy, 1-10 looking)
 gets it **twice as bad: 2 beats, -6 on shots**. The flares keep burning a beat after: no
 darkness in the room, and anyone in the doorway is lit up. **Counters:** flash-proof gear
-(Commissar eye) ignores it; polarised visors and void-masks cut it one step (looking-at-it
+(Commissar eye) ignores it; polarised visors and void-masks cut it one level (looking-at-it
 becomes the normal effect; normal becomes -1 for 1 beat). **The thrower's side** must be
 outside the room or looking away, or it takes them too. A **natural 1 on the throw** bursts
 it at the thrower's feet.
@@ -217,8 +216,8 @@ it at the thrower's feet.
 
 **Tin-can bomb** (common, 0.1 TV; black market; the player's design, Ash on Ostrava day 47; anyone makes one in minutes
 from a can, gunpowder and a fuse). **Light the fuse yourself** (it needs a flame: lighting it is the beat's move),
-then throw it. A weak frag: **everyone within ~3 m makes a dive roll (DEX) or drops half a step (0.5); flak and
-heavier shrug it** (half steps: the DM's pick at the player's call, day 48)**.** **The timing is off, and it can dud:** a d6 when it lands: **1 a dud** (the fuse fizzles out); **2 early** (it bursts
+then throw it. A weak frag: **everyone within ~3 m makes a dive roll (DEX) or loses 5 HP; flak and
+heavier shrug it** **.** **The timing is off, and it can dud:** a d6 when it lands: **1 a dud** (the fuse fizzles out); **2 early** (it bursts
 ~3 m short, back toward the thrower); **3-4 on time**; **5-6 late** (a beat later: everyone near it dives at +2, or it can
 be kicked or thrown back).
 Not a pin grenade: no [Cook Off](abilities.md#cook-off).
@@ -244,7 +243,7 @@ damage. No [Cook Off](abilities.md#cook-off) (a fuse, not a pin).
 minutes from a bottle, promethium and a rag). A hive gang's firebomb: **weaker than an incendiary grenade.**
 - **Thrown** like a grenade (d20 + DEX against the hidden number for the spot), but only to **~15 m**.
 - **Small splash:** it bursts in a pool **~2 m** across. Anyone in it makes a **dive (DEX) against 12**; a
-  fail **sets them alight** (next beat they spend putting it out, or they drop a step). The pool burns for
+  fail **sets them alight** (next beat they spend putting it out, or they lose 10 HP). The pool burns for
   **2 beats**: anyone crossing it makes the same dive.
 - **Dud:** on a **d6 of 1** the rag goes out in the air: just glass and fuel (a flame nearby can still
   light it).
@@ -259,8 +258,8 @@ Carrying one draws questions from the Ordos, and from any tech-priest who sees i
 - **Sticky:** its skin grips whatever it touches, so it **can't be thrown back or kicked away**.
 - **Shockwave, ~10 m:** everyone in it is **blown back ~5 m and knocked flat** (they spend their next beat
   getting up). Armour doesn't help against the shove, and walls don't stop the wave.
-- **Close in, ~3 m:** they **also drop a step.**
-- **Warp:** a psyker caught in it rolls the Perils trigger; **daemons and warp-things in it drop two steps.**
+- **Close in, ~3 m:** they **also lose 10 HP.**
+- **Warp:** a psyker caught in it rolls the Perils trigger; **daemons and warp-things in it lose 20 HP.**
 - It doesn't care whose side you're on: indoors, it hits the thrower's own people too.
 
 ## Grenades: throwing and the standard types
@@ -269,8 +268,8 @@ Set by the player, Ash on Ostrava session 10.
 
 - **Throwing:** d20 + DEX (+ the grenadier specialty, e.g. Hollis +2) against the DM's hidden number for
   the spot you want (codex, Shots and hits). **Hollis's near-miss:** miss by 1-2 and it still lands close,
-  at half effect (half a step, 0.5, where the full hit drops a step). Miss by more and it lands somewhere else. **A natural 1 lands at the thrower's feet.**
-- **Frag:** everyone within **~5 m** drops a step. Anyone who sees it coming gets a **dive roll** (d20 + DEX vs 15) to get
+  at half effect (5 HP, 0.5, where the full hit does its damage). Miss by more and it lands somewhere else. **A natural 1 lands at the thrower's feet.**
+- **Frag:** everyone within **~5 m** takes 2d6 + 3. Anyone who sees it coming gets a **dive roll** (d20 + DEX vs 15) to get
   clear. Cover that doesn't close over them doesn't help.
 - **Impact frag** (Ottrick's conversion; two red tape bands on the cap, standard frags have one): bursts on
   contact, so **no dive and no throwing it back**.

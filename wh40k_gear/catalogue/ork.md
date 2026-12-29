@@ -23,7 +23,7 @@ Sold as curios or scrap: a quarter of the like-for-like price; the Ordo Xenos an
 
 ## The Boys' guns (the player's list, day 55)
 
-What a Boy rolls, by rarity (a poor band gets no rares, unless it rolls as an elite team, one step better, or it's a clan's favourite gun). The names are the player's; the numbers and rarities are the DM's.
+What a Boy rolls, by rarity (a poor band gets no rares, unless it rolls as an elite team, one tier better, or it's a clan's favourite gun). The names are the player's; the numbers and rarities are the DM's.
 
 | Gun | Rarity | What it is | AP | Damage | String and notes |
 | --- | --- | --- | --- | --- | --- |

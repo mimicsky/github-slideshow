@@ -5,7 +5,7 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 ## Stimm
 
 **Stimm** (0.5 TV): keeps you on your feet; ignore the slowing of Hurt while it
-lasts. **Concentrated stimm** (rare, 2 TV): one step better while it lasts (Badly
+lasts. **Concentrated stimm** (rare, 2 TV): 10 HP better while it lasts (Badly
 hurt fights as Hurt) and stabilises someone Down. How long a dose lasts, chaining
 doses and the crash: Codex, Gear rules (Doses).
 
@@ -27,7 +27,7 @@ grabbed, pinned or unaware. They then roll **d20 + CON, 15+ fights it off** (gro
 beats)** and can still act until then. Astartes, daemon-touched and heavily augmented targets
 shrug it off. **One dose puts the patient into a coma: d6, 1-2
 for 4 days, 3-4 for 3 days, 5-6 for 2 days.** They're helpless the whole time and need a
-medic's watch (fluids, turning). **They wake one health step better**, and **lasting injuries
+medic's watch (fluids, turning). **They wake 10 HP better**, and **lasting injuries
 heal in half the time** (a healing eye socket, broken bones, surgery recovery: Varga's 1-2
 weeks becomes 4-7 days). **Risk:** on a Down or dying patient the medic rolls d20 at the
 injection: 1-3 the heart can't take it (they stay Down; the next beat decides). One course
@@ -44,7 +44,7 @@ says it lasts.
 | --- | --- | --- | --- |
 | **Haemostat** (clot stim) | **Stops bleeding at once** (codex HR4, Bleeding), and he **can't start bleeding again this fight.** | **Parched:** -1 on rolls until he drinks | uncommon, 1 TV |
 | **Vitae regen stim** | **Minor healing: +0.5 now and +0.5 next beat** (1.0 in all). **The day's healing stim.** | **Ravenous:** -1 on rolls until he eats (within the hour) | uncommon, 1.5 TV |
-| **Analgesia stim** | **A painkiller and a little healing:** he fights as one health step better for the dose (as Morphia), **and 0.5 back.** **The day's healing stim.** | **Drowsy:** when it wears off, -1 on Perception and shots for the rest of the fight | uncommon, 1.5 TV |
+| **Analgesia stim** | **A painkiller and a little healing:** he fights as 10 HP better for the dose (as Morphia), **and 0.5 back.** **The day's healing stim.** | **Drowsy:** when it wears off, -1 on Perception and shots for the rest of the fight | uncommon, 1.5 TV |
 
 ## Combat drugs
 
@@ -86,7 +86,7 @@ otherwise. Player-approved, session 8.
 | **Spook** | rare, 6 TV, black market | Wakes latent psychic power: anyone gets one random power from the psyker chart (Codex) for the dose, with a Perils trigger of 1-6 |
 | **Obscura** | common, 0.5 TV, black market | The hive narcotic: euphoria and dreams, addictive, illegal and everywhere. No fight bonus; a user is dazed (-2) for the dose. Trade value, and a lead into the underhive and the syndicates |
 | **Kalma** | uncommon, 1 TV | Guard-issue nerve calmer: immune to fear, panic and wavering for the dose, but -1 to strike first |
-| **Morphia** | uncommon, 1 TV | Field painkiller: fight as one health step better, but you can't feel how hurt you are (the DM tracks it secretly) |
+| **Morphia** | uncommon, 1 TV | Field painkiller: fight as 10 HP better, but you can't feel how hurt you are (the DM tracks it secretly) |
 | **Spur** | common, 0.5 TV, black market | Cheap ganger stimulant: +1 to everything, but you crash on the last beat instead of one beat after |
 | **Onslaught** | uncommon, 1.5 TV, black market | Speed: two moves in one beat, but -2 shooting |
 | **Glanding** | rare, 20 TV, needs an augmetic surgeon | An implanted gland, no doses: once a fight, trigger any one combat drug's effect for 2 beats |
@@ -100,9 +100,9 @@ dose rules (Codex, Gear rules: Doses) unless said otherwise.
 | Drug | Who carries it | What it does |
 | --- | --- | --- |
 | **Rot-stimm** | Nurgle cultists | Works like a stimm, but the user ignores Hurt *and* Badly hurt. Anyone not marked by Nurgle who takes one makes a CON save or catches sickness |
-| **The god's "medicine"** | Cultists | Heals one health step. Anyone outside the cult makes a WIS save or hears the god for a day |
-| **Forbidden tonic** | Raiders | Heals one health step and gives +1 to all rolls while it lasts. The crash is straight to Down |
-| **Heretic cure-all** | Pirates | Cures poison or sickness. d20: on 1-5 it's poison instead (drop a health step) |
+| **The god's "medicine"** | Cultists | Heals 10 HP. Anyone outside the cult makes a WIS save or hears the god for a day |
+| **Forbidden tonic** | Raiders | Heals 10 HP and gives +1 to all rolls while it lasts. The crash is straight to Down |
+| **Heretic cure-all** | Pirates | Cures poison or sickness. d20: on 1-5 it's poison instead (loses 10 HP) |
 
 ## Servo-skull, gun
 

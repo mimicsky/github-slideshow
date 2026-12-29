@@ -42,7 +42,7 @@ force's numbers.**
 | --- | --- | --- | --- | --- |
 | **Light** (buggy, technical, Sentinel walker) | **3** | **Carapace-grade:** hellguns, heavy belt stubbers, **heavy bolters**, plasma, melta, kraks, power and chain weapons, demo charges, the ship. Not las, stub or autogun. | One heavy weapon (heavy belt stubber, autocannon, multilaser) | Fast, ~60 m a beat; a Sentinel ~30 m but over walls |
 | **APC** (Chimera, Taurox, armoured hauler) | **5** | **Heavy:** only kraks, melta, plasma, autocannons and lascannons, **Kraken bolts** (catalogue bolt.md, day 47), demo charges, melta bombs, the ship's turret, the Valk's rockets. Hellguns and heavy belt stubbers don't. | A turret (multilaser or heavy bolter) and a hull gun (heavy belt stubber or flamer) | ~50 m a beat |
-| **Tank** (Leman Russ, scrap crawler) | **8** | **Tank:** from the **front** only melta, lascannons, demo charges or melta bombs set on it, the ship's turret and rockets. From the **side or rear**, kraks and plasma work too. | A battle cannon (a blast: everyone within ~8 m drops **two** steps; cover in the blast is gone) plus sponsons and a hull gun | ~30 m a beat |
+| **Tank** (Leman Russ, scrap crawler) | **8** | **Tank:** from the **front** only melta, lascannons, demo charges or melta bombs set on it, the ship's turret and rockets. From the **side or rear**, kraks and plasma work too. | A battle cannon (a blast: everyone within ~8 m loses 20 HP; cover in the blast is gone) plus sponsons and a hull gun | ~30 m a beat |
 
 **Shots at a vehicle get +2** (a big target; a Sentinel +1).
 
@@ -62,7 +62,7 @@ force's numbers.**
   satchel or a breaching charge set on it: 2. A krak through a hatch or into the rear: 2.**
 - **Open crews** (technicals, buggies, a Sentinel's open cab, a gunner up in a hatch) can be shot directly
   (+1, a small target): kill the gunner and that gun stops.
-- **0 hull: wrecked.** A d6 6 and it **explodes** (everyone within ~5 m drops a step; each crewman inside
+- **0 hull: wrecked.** A d6 6 and it **explodes** (everyone within ~5 m loses 10 HP; each crewman inside
   rolls a d6, 1-3 dead). **A wreck is heavy cover (+4).**
 
 ## What it does
@@ -70,7 +70,7 @@ force's numbers.**
 - **Moves and fires all its weapons every beat** (its crew's DEX; each weapon's recoil and string); a battle
   cannon fires once a beat.
 - **Rams and runs over:** anyone in its path makes a **DEX dodge against the driver's roll**; a fail and
-  they're knocked flat and drop a step (a tank: two).
+  they're knocked flat and lose 10 HP (a tank: two).
 - **An APC drops its squad** out of the back in one beat, then pulls back to cover them with its guns.
 - **The enemy's commander uses it like a chess piece** (codex: the enemy plays smart): to cut off a retreat,
   to carry a squad round a flank, to stand off at range where small arms can't hurt it.
@@ -87,14 +87,14 @@ and a **fighter pilot's** strafing run and evasive flying work in all four (role
 | --- | --- | --- | --- | --- | --- | --- |
 | **The bus** ('Sky Talon' pattern, troop-hauler fit; in the lore the Sky Talon is the heavy-lift Valkyrie) | 2 pilots + **30 comfortable, 40 at most** | **6** | APC | A nose heavy belt stubber, two door guns; **no hardpoints** (all lift, no fight) | **Slow:** shots at it **+1**; evasive flying only -1 | **~350 TV** |
 | **The Regular** ('Valkyrie' pattern: the Light's) | 2 pilots + **15 comfortable, 20 at most** (the player, day 53) | **5** | APC | A nose gun (the Light's: a multi-laser), **two hardpoints** (rocket or Hellstrike pods), two door guns | Normal | **~300 TV** |
-| **The attack Valk** ('Vulture' pattern gunship, from the lore) | **2: pilot and gunner, no passengers** | **5** | APC | A nose heavy bolter, **four hardpoints** (pods, twin autocannons or a twin lascannon); **fires everything every beat** | Normal; **its strafing run drops a mob two steps** (a squad: a d6 + 2 hit) | **~400 TV** |
+| **The attack Valk** ('Vulture' pattern gunship, from the lore) | **2: pilot and gunner, no passengers** | **5** | APC | A nose heavy bolter, **four hardpoints** (pods, twin autocannons or a twin lascannon); **fires everything every beat** | Normal; **its strafing run costs a mob 20 HP** (a squad: a d6 + 2 hit) | **~400 TV** |
 | **The zippy** ('Sparrow' pattern light lifter: the DM's name, not from the lore) | 2 pilots + **4** | **3** | Light | **One light gun:** a nose heavy belt stubber or a light multi-laser | **Fast:** shots at it an extra **-1**; evasive flying **-3**; in and out in one beat for a light extraction | **~120 TV** (cheap to buy and to run) |
 
 - **Armour** reads off the three classes above: **APC** (only kraks, melta, plasma, autocannons, lascannons, demo charges,
   the heavy rockets get through) or **Light** (carapace-grade: hellguns and heavy belt stubbers get through too). The zippy
   is paper next to the others: that's the price of speed.
 - **Hurting them, wrecks, fire:** as any vehicle (Hurting it, above). **A downed aircraft crashes:** everyone aboard rolls
-  a d6, 1-2 a step, and the wreck burns (on fire).
+  a d6, 1-2 loses 10 HP, and the wreck burns (on fire).
 - **Door guns** are the passengers' to work (a heavy belt stubber or a heavy bolter on a pintle each side).
 
 ## The Light's answers

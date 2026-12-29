@@ -36,7 +36,7 @@ hunters who work for a price on one head. **Usually alone, or a crew of two or t
 wh40k_gear/roll_enemy.py raider N WEALTH team=bounty`; **when a raider band's 2d20 picks them, they come as a crew of d3**
 (the roller sets it), riding with the band for the same mark or on their own (the DM's call).
 
-- **The team's edge (instead of a team's usual +5): +10 STR and DEX levels**, +1 other rolls, armour one step better, +3
+- **The team's edge (instead of a team's usual +5): +10 STR and DEX levels**, +1 other rolls, armour one tier better, +3
   better-armed; **guns always Clean**; **no scrap**, and half their guns are the favoured ones. **Every hunter carries the
   bounty kit** (the roller prints it): manacles, a bounty slate (the mark's pict, the price, dead or alive), two smoke
   grenades for the exit, magnoculars.

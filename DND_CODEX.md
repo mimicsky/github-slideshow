@@ -120,7 +120,7 @@ Standing preferences, set during play. They apply to every campaign.
 - **Full name and role on every mention, everywhere** (set by the player, Ash on Ostrava session 10). Every ally carries their full tag from the kit table each time they appear: in the math lines, the dice lists and the scene, not only the first time: *Tavi (Light-bringer, demolitions)*, *Kell (Light-bringer sergeant, leader)*, *Tey (Light-bringer, gunslinger)*. A short 'Tavi 1, Sorel 14: missed' is wrong. **The name is the one in the Full kit's first column** (Dace, Isk, Kell): never add a surname the table doesn't give (set by the player, Ash on Ostrava day 34, after made-up surnames slipped in). Enemies use their bestiary class, never a made-up word: *Grate man (assassin)*, not *(blade)*.
 - **Detail the scenes** (set by the player, same session). Show what it looks, sounds and smells like, and what each person in the shot is doing, so the player can picture it; keep the math lines compact and the detail in the scene.
 - **'Still up' board at the end of every fight beat** (set by the player, Ash on Ostrava session 10). After the scene's math, list every enemy still standing (tag, health number and state, where, what they hold), the Down count, and the Light's hurt and key states (heat, ammo, hazards), so the player can plan the next beat.
-- **Narrate each roll line** (set by the player, Ash on Ostrava session 10). A math line says what happened in a few words, not just the numbers: *Kell (Light-bringer sergeant, leader) puts one round into Knife crank man (grunt): 16 + 4 DEX + 2 chain + 1 sight = 23, it rips through him: 3.0 (Hurt).* The full scene still follows.
+- **Narrate each roll line** (set by the player, Ash on Ostrava session 10). A math line says what happened in a few words, not just the numbers: *Kell (Light-bringer sergeant, leader) puts one round into Knife crank man (grunt): 16 + 4 DEX + 2 chain + 1 sight = 23, it rips through him: 30 (Hurt).* The full scene still follows.
 - **Dialogue as a script.** Speech is written in play format, one line per
   speaker: `Kell (Light-bringer sergeant, leader): "line"` (speech inside quotation marks; the player, Ash on Ostrava day 36). Action and description stay as prose
   around it. Set by the player, session 4.
@@ -156,7 +156,7 @@ Standing preferences, set during play. They apply to every campaign.
     | 8-14 | **Nothing big.** |
     | 15 | **A windfall.** Something useful turns up: spare stock found, a gift from someone the Light helped, a trader's good deal, food, ammo, coin. |
     | 16 | **A helping hand.** An ally or someone the Light did right by does something useful unasked: a warning, a repair, a watch kept, a ride, a door opened. |
-    | 17 | **A fast heal.** Someone hurt (the worst hurt, or roll among the hurt) heals faster than anyone expected: one step better at once, and the rest of their recovery is halved. |
+    | 17 | **A fast heal.** Someone hurt (the worst hurt, or roll among the hurt) heals faster than anyone expected: 10 HP better at once, and the rest of their recovery is halved. |
     | 18 | **Someone talked.** A prisoner, contact or witness gives something real and useful, from what they actually know: a slip, a deal, a change of heart. Not a Will break; it has to fit who they are. |
     | 19 | **Major progress.** Something in the works jumps ahead: a build's next stage done, a cipher cracked, a schematic finished, the cure work moving, a trait or technique close. |
     | 20 | **Two good things.** Roll twice on 15-19 (reroll a repeat), or the DM picks two that fit. |
@@ -324,9 +324,7 @@ What stays on:
 - **Hidden DCs, told saves, no option menus.** All unchanged.
 
 **HP: hit points (set by the player, Ash on Ostrava day 54: 'I like HP points... just do it').** Health is now counted
-in **HP**: **an ordinary person has 50.** **Everything older is still right if you read it ×10: a "step" is 10 HP, a "half
-step" is 5, "N.0 health" is N×10 HP** (a zealot's 6.0 is 60; a mastiff's 3.0 is 30). Nothing written in steps needs
-rewriting; it converts.
+in **HP**: **an ordinary person has 50**, and more with CON (below).
 
 | HP | State | Meaning | Effect |
 | --- | --- | --- | --- |
@@ -336,6 +334,11 @@ rewriting; it converts.
 | **11-20** | Badly hurt | One more bad exchange from going down | **-2 on rolls, no sprint** |
 | **1-10** | Down | Out of the fight (as below); **enemies roll the survival d6 after the fight** | out |
 | **0 or less** | Dead (enemies) | **The Light never go below 1 from a hit:** they stop at 1, Down, and die only if finished off | dead |
+
+**CON makes you tougher (the player, Ash on Ostrava day 60): +5 HP for every full 10 of CON, on top of the 50.** CON 15 is 55,
+CON 25 is 60, CON 30 is 65. For the Light and anybody whose CON is written down; enemies off the roller keep their role's HP.
+The states above don't move: a man with 65 is Fine down to 41, Grazed at 31-40, and so on. When CON crosses a ten, his HP go up
+by 5 at once.
 
 **How injuries show in the story (the player, Ash on Ostrava day 54; DRAFT).** What a scene can say about someone, by their
 state, and how long it lasts. **Colour, not extra penalties:** the only penalties are the state's and the limb wounds'.
@@ -351,13 +354,13 @@ state, and how long it lasts. **Colour, not extra penalties:** the only penaltie
 | **Training strain** | A strained shoulder, back or wrist: careful, sore, rubbing at it | An hour's rest (house rule 7, hard training) |
 | **Scars** | Once healed, a scar can stay as part of who they are | For good, if it's a good story |
 
-**Damage: every hit that gets through rolls its weapon's damage** (instead of a flat step). Armour still decides
+**Damage: every hit that gets through rolls its weapon's damage.** Armour still decides
 whether it gets through at all (Part 8, Armour: shrugs, solid hits, Too weak to matter); the damage roll is only for
 hits that get through.
 
 | Weapon family | Damage |
 | --- | --- |
-| **Weak** (the half-step weapons: bare hands, scrap arrows, the tin-can bomb, a weak gun past its range) | **d6 + 2** (3-8) |
+| **Weak** ( bare hands, scrap arrows, the tin-can bomb, a weak gun past its range) | **d6 + 2** (3-8) |
 | **Pistols and light guns** (laspistols, stub pistols and revolvers, autopistols, needle pistols, SMGs and machine pistols) | **2d6 + 2** (4-14) |
 | **Rifles** (lasguns, lascarbines, autoguns, stub rifles, shotguns past close range, bows with metal or steel arrows, frags in the blast) | **2d6 + 3** (5-15) |
 | **Hard hitters** (hellguns and hellpistols, hot-shot, heavy stub, heavy auto, heavy belt stubbers, multi-lasers, flamers) | **2d6 + 5** (7-17) |
@@ -370,64 +373,40 @@ hits that get through.
 | **Chain weapons** | their class **+ 2** |
 | **Power weapons** | **3d6 + 4** + STR bonus |
 
-- **"An extra step" in any entry (a crit, a shotgun's close blast, heavy bolts, a guaranteed-crit takedown) is +10 on the
-  damage.** **"Two steps" (a battle cannon, the 50 kg bomb) is +10 too, on top of the roll.** **A crit against armour that
-  would have shrugged the hit does 10 flat** (one step), as before. **Half a step: half the roll, rounded up.**
-- **Older text on Down and death:** "stopped at exactly 1.0" reads **Down (1-10 HP)**, so every Down enemy rolls the
-  survival d6 after the fight; "below 1.0" reads **0 or less**.
+- **More on top:** a crit, a shotgun's close blast, heavy bolts, a melta up close, a guaranteed-crit takedown: **+10 on the damage**
+  each ('does 10 more HP' in an entry). **A crit against armour that would have shrugged the hit does 10 flat.** **Half damage:
+  half the roll, rounded up.**
 - **A gun's accuracy (the player, Ash on Ostrava day 60):** HP on or off every hit that gets through (Part 8, Gear rules, Gun
   stats): it goes on the damage roll before armour halves it.
 - **Wear-down:** every 6 shrugged hits (8, 10 for the heavy tiers) **take 10 HP.** **Non-lethal** hits (bare hands, sleep
   darts, limb shots meant to take alive) **stop at 1: Down.**
 - **Patches give back 10 HP** (a near-miss patch 5); **a Down patient comes back at 30 (Hurt)**; never above their full HP.
-  **Healing: each 10 HP missing (rounded up) takes a d4 of days**, as each step did.
+  **Healing: each 10 HP missing (rounded up) takes a d4 of days.**
 - **Who rolls damage:** **the DM, openly, on the roll line, for everyone, Tamsin included** (the player, day 54: 'you do the
   d6, I'll do the d20'). The player still rolls Tamsin's d20s.
-- **Bigger tracks** (×10): Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
+- **More HP than most:** Zealot and Skitarius **60**; brutes, mutant chargers, Ogryns and human bosses **70**; monster
   bosses **90**. **Orks 60, their Nobs 70, gretchin 20** (bestiary orks.md, day 55). **Tyranids 10-70 by the bug, their monsters 80-110, no state penalties, and they fight to 0: no Down** (bestiary tyranids.md, day 55). **T'au and Kroot 50, their suits 60-130, drones 20** (bestiary tau.md, day 55). **Necrons 80-140, scarab swarms 20, no state penalties, no Down, 20 HP back a beat, and the fallen can stand up again** (bestiary necrons.md, day 55). **Eldar 50, an Exarch or Autarch 70, their dead in wraithbone 90-200 with no state penalties** (bestiary eldar.md, day 55). **Dark Eldar 50, their made things 60-180 with no state penalties and no Down** (bestiary drukhari.md, day 55). **Genestealer cults 50, Purestrains 30 and Aberrants 90 with no state penalties and no Down** (bestiary genestealers.md, day 55). **The Kin (Votann) 60, their scouts 50, their heavies 70-90; Beserks and Ironkin have no state penalties and no Down** (bestiary votann.md, day 55). Short tracks: a 2-step mastiff **30**, a poxwalker **20** (no state penalties, as before).
 
-**The old health number (kept for the record; read it ×10):**
+**Down, crits, patches and bleeding, in HP (rewritten day 60, when 'steps' went: the player, 'yeah do that').** An old line somewhere that still says 'a step' means 10 HP; 'half a step', 5; '3.0', 30; 'an armour step', 2 AP.
 
-**Health: a number that names a state** (states and penalties set by the player, Ash on Ostrava session 10; **the numbers
-and half steps set by the player, day 48**):
-
-| Health | State | Meaning | Effect |
-| --- | --- | --- | --- |
-| **5.0** (and 4.5) | Fine | Untouched or scratched | none |
-| **4.0** (and 3.5) | Grazed | Nicked, bruised, breathing hard; nothing slowed yet (**the extra state everyone got on day 48**, so fights last longer) | none |
-| **3.0** (and 2.5) | Hurt | Bleeding, slowed, still dangerous | **-1 on rolls** |
-| **2.0** (and 1.5) | Badly hurt | One more bad exchange from going down | **-2 on rolls, no sprint** (a short move only) |
-| **1.0** | Down | Out of the fight unless a medic patches them back to Hurt. **Enemies:** d6 after the fight, 1-3 dead. **The Light:** alive; dies only if finished off or hit again while Down (Part 6, Breaking and Down) | out |
-
-- **Everyone got one more state on day 48 (the player: 'people just die fast and it's not even a fight'):** a person now
-  starts at **5.0**, with **Grazed** between Fine and Hurt. Short tracks (beasts, mastiffs, poxwalkers) did not change.
-- **A step is 1.0.** Everything written in steps works as it always has: a hit drops **1.0**, a crit one more, "an extra
-  step" is 1.0 more, "two steps" is 2.0.
-- **A half step is 0.5** (the player, day 48): for weak weapons, half effects and anything an entry calls half a step.
-  **The state only changes at the whole number:** 4.5 is still Fine, 3.5 still Grazed, 2.5 still Hurt, 1.5 still Badly hurt.
-- **Written as the number, then the state:** `Tamsin 5.0 (Fine)`, `Coat guy (gunslinger) 2.5 (Hurt)`, on the sheet, in the
-  DM notes and on the 'Still up' board.
-- **Below 1.0 an enemy is dead (the player, day 48).** A hit that takes an enemy **below 1.0** (a crit or a heavy hit on
-  someone already Badly hurt), or **any hit on an enemy who is already Down** (one their armour doesn't shrug, half steps
-  included), **finishes him: no survival d6.** Only an enemy who stops at exactly 1.0 and isn't hit again rolls it.
-  **Non-lethal hits stop at 1.0** (unarmed blows, limb shots, sleep darts: Rulings, Unarmed knockouts). **The Light stop
-  at 1.0:** they never die from the hit that drops them, only if finished off or hit again while Down (Breaking and Down).
-- **A crit adds 1.0 to whatever the hit does** (a half-step hit becomes 1.5), except against armour that would have
-  shrugged it, where a crit is **1.0 flat**, and against armour the weapon is Too weak to matter for (Part 8, Armour).
-- **Patches give back 1.0, rounding a half up** (bestiary roles, Medic): Badly hurt (2.0 or 1.5) to **3.0**, Hurt (3.0 or
-  2.5) to **4.0** (Grazed: the penalty is gone), Grazed (4.0 or 3.5) to **5.0**; **a Down patient comes back at 3.0 (Hurt)**. Never above their full number. **Topping up a lone half
-  step** (4.5 to 5.0) comes free with any successful patch roll and doesn't use the medic's once-per-person. **A near-miss
-  patch** (the roll misses by 1-2) gives back **0.5** (DM's defaults, day 48).
+- **An enemy at 0 or less is dead.** One left at **1-10 is Down** and rolls the survival d6 after the fight (1-3 dead); **any hit on
+  him while he's Down that gets through his armour finishes him: no d6** (the player, day 48). **Non-lethal hits stop at 1** (unarmed
+  blows, limb shots, sleep darts: Rulings, Unarmed knockouts). **The Light stop at 1:** they never die from the hit that drops
+  them, only if finished off or hit again while Down (Breaking and Down).
+- **A crit does 10 more HP**, except against armour that would have shrugged it, where a crit is **10 flat**, and against armour the
+  weapon is Too weak to matter for: nothing (Part 8, Armour).
+- **Patches give back 10 HP** (bestiary roles, Medic), never above their full number; **a Down patient comes back at 30 (Hurt)**. **Topping
+  up a lone 5** (45 to 50) comes free with any successful patch roll and doesn't use the medic's once-per-person. **A near-miss
+  patch** (the roll misses by 1-2) gives back **5** (DM's defaults, day 48).
 - **Bleeding (the Light only; set by the player, day 48, 'only do bleeding for the Light so it's not even more you
-  have to do').** **Dropping to Badly hurt (2.0): roll a d4; on a 1 he's bleeding. Going Down (1.0): he's always
+  have to do').** **Dropping to Badly hurt: roll a d4; on a 1 he's bleeding. Going Down: he's always
   bleeding.** **Anyone stops it, a regular person included** (the beat's main thing, a field dressing, no roll: as Tamsin
   dressed his people in the field), and so does a medic's patch or a Haemostat stim (catalogue drugs.md). **Stopping it
   gives no health back: only a medic heals someone back up from Badly hurt or Down** (**or a trauma pack**, once a day per person: catalogue kit.md; the player, day 56) (Rulings, a non-medic patching;
   the player, day 48). **Left 3 beats with no help:** **his recovery after the fight takes a day
   longer** (Healing between fights, below). Bleeding costs no health in the fight. Enemies don't bleed (bookkeeping).
 - **Healing between fights (settled by the player, day 48; it is how the Light's wounds have been played):** what a field
-  patch doesn't give back comes back with rest. **Each 1.0 of health takes a d4 of days of rest** (roll one d4 for each
-  step still missing and add them; **a half step takes half its roll, rounded up**). **A medic's care roll** (d20 + WIS + 4
+  patch doesn't give back comes back with rest. **Each 10 HP missing takes a d4 of days of rest** (roll one d4 for each 10 and add them; **a last 5 takes half its roll, rounded up**). **A medic's care roll** (d20 + WIS + 4
   against 15, once per patient; **+2 aboard with a cook**) **takes a day off**, never below one day. **The ship's surgeon
   halves the time** (rounded up). **Fast healer: a day less; Slow healer: a day more** (never below one day). **Starving:
   no healing.** A patch in the field still works at once (above).
@@ -436,25 +415,20 @@ and half steps set by the player, day 48**):
   roll**, and **each 10 HP missing takes a d2 of days, not a d4**; with the care day and the surgeon's halving it can drop
   under a day, down to **half a day**. Someone hurt both ways: the bruises heal by this rule, the wounds by the old one.
   Broken bones, blades, bullets, burns and poison are wounds.
-- **What does half a step now** (the last eight picked by the DM at the player's call, day 48; each is in its own entry):
-  a near-miss "half effect" where the full effect is a step (Hollis's grenades, a mortar's near-miss); laspistol-punch
+- **What does a flat 5 HP** (the last eight picked by the DM at the player's call, day 48; each is in its own entry):
+  a near-miss "half effect" where a hit would do its damage (Hollis's grenades, a mortar's near-miss); laspistol-punch
   guns against flak (las.md); **bare hands** (a fist, a kick, a shoulder: knuckles, a pommel or anything in the hand make
-  it a full step); **the tin-can bomb**; **scrap arrows**; **a flak shell's near miss**; and **the worst guns past their
+  it 10 HP); **the tin-can bomb**; **scrap arrows**; **a flak shell's near miss**; and **the worst guns past their
   range: the pipe pistol and the 'Ironside Cutpurse' holdout past ~10 m, the 'Ironside Trinity' pocket revolver past ~20 m, the rivet gun
-  past ~15 m, the nailer past ~5 m and the junk shotgun past ~8 m.** (The
-  plasma charge's "half an armour step" in plasma.md is armour punch, not health.)
+  past ~15 m, the nailer past ~5 m and the junk shotgun past ~8 m.**
 
 **Some roles and gear add more, so check them** (each in its own entry):
-- **Bigger tracks start higher** (the old "extra health stages": each is +1.0 above everyone's 5.0): **Zealot 6.0**, **Skitarius
-  6.0**, **Brute / mutant 7.0**, **Mutant charger 7.0**, **Ogryn 7.0** (a regular Ogryn: two extra stages; settled by the player, day 48), **human bosses 7.0**, **monster bosses 9.0**. All in `wh40k_gear/bestiary/roles.md` and
-  `bosses.md`. **Anything at 5.0 or above is Fine; 4.0 is Grazed; neither has a penalty.** The old names for a big track's upper
-  numbers (Bruised, Wounded) are flavour: write `6.0 (Fine)`. **Monster bosses** keep their own stage names
-  (bosses.md) and **take no state penalties** unless their entry says so (DM's default, day 48).
-- **"Stages" and "steps":** a boss's "N health stages" count Fine and Down, so it **starts at N.0** (9 stages: 9.0);
-  a small creature's "N health steps" (or "states") are **steps to Down**, so it **starts at N + 1.0**.
-- **Short tracks** (beasts, cyber-mastiffs, poxwalkers): a 2-step mastiff starts at 3.0, a poxwalker at 2.0. They
-  **take no state penalties** (they fight at full until Down) and are **written as the number only** (`Mastiff 3.0`),
-  since the standard state names don't fit them (DM's default, day 48).
+- **More HP than most:** **Zealot 60**, **Skitarius 60**, **Brute, mutant, mutant charger and Ogryn 70** (settled by the player, day 48),
+  **human bosses 70**, **monster bosses 90**. All in `wh40k_gear/bestiary/roles.md` and `bosses.md`. **At 41 and up anybody's Fine,
+  31-40 Grazed; neither has a penalty.** **Monster bosses** keep their own stage names (bosses.md) and **take no state
+  penalties** unless their entry says so (DM's default, day 48).
+- **Fewer HP** (beasts, cyber-mastiffs, poxwalkers): a mastiff 30, a poxwalker 20. They **take no state penalties** (they fight at
+  full until Down) and are **written as the number only** (`Mastiff 30`) (DM's default, day 48).
 - **Ignoring the penalties:** a **stimm** ignores Hurt while it lasts; a **concentrated stimm** makes Badly hurt fight as
   Hurt; **rot-stimm** ignores Hurt and Badly hurt; **berserker** and **chem-doctor** doses ignore Hurt (`drugs.md`;
   roles.md, Berserker and Chem-doctor).
@@ -462,8 +436,8 @@ and half steps set by the player, day 48**):
   (`heretic.md`, Blessed cultists; roles.md, Berserker).
 - **Soaking hits:** **Nurgle-blessed**, the first hit does nothing; **Tzeentch-blessed**, one hit a fight misses
   (`heretic.md`); **Tamsin's Defense style**, some hits that would make him Hurt only shake him (campaign sheet).
-- **Extra steps on a hit:** some weapons drop the target one extra step (their catalogue entries); a **crit** does too,
-  except against armour that would have shrugged the hit (Part 6, Shots and hits; Part 8, Armour).
+- **More on a hit:** some weapons do 10 more HP (their catalogue entries); a **crit** does too, except against armour that would have
+  shrugged the hit (Part 6, Shots and hits; Part 8, Armour).
 
 The honest trade-off, stated so it isn't a surprise later: when dice stop
 deciding every exchange, the DM decides more. Some tension becomes theatrical.
@@ -615,7 +589,7 @@ scores and Part 8's once-per-stay training.
     move); *Quick swap* (switching weapons in hand is free).
   - **STR:** *Iron grip* (can't be disarmed; fires a heavy weapon one-handed); *Bull* (a kicked door or forced lock opens, no
     roll); *Pack mule* (carries a downed ally at full run-and-gun distance).
-  - **CON:** *Second wind* (once a fight, a hit that would drop him a step bounces off); *Hard to kill* (+1 on the survival d6;
+  - **CON:** *Second wind* (once a fight, a hit that would hurt him bounces off); *Hard to kill* (**+10 HP**; day 60: it was a survival d6 the Light never roll;
     dropping to Badly hurt never makes him bleed); *Battle hardened* (every healing roll's recovery time is 2 days shorter; the player, day 48, replacing Iron gut).
   - **INT:** *Field fix* (clearing a jam costs only the short move); *Quick study* (books and manuals in half the time);
     *Read the kit* (once a fight, the DM tells one true fact about an enemy's gear).
@@ -632,7 +606,7 @@ day's end, from the training plan and from what happened in play.
 | --- | --- |
 | STR | Working out (lifting, bodywork, anything mostly muscle), sparring and mat matches, melee drills (chain axe on the post, sword forms), hauling heavy kit or crates, carrying a wounded man, climbing, breaching by hand; **a successful STR roll** in play (e.g. breaking the frozen clamp); **a melee kill** |
 | DEX | Range work, quick-draw drills, throwing knives or grenades at marks, stealth and crawlway practice, flying (pilots), lift-pack hops, fine handwork (lockpicking, trigger work); **a successful DEX roll** in play (a dodge, a dive, a clean draw); **a shot or thrown kill** (gun, thrown knife, grenade) |
-| CON | Runs and heavy-kit marches, cold, void and gas drills, holding a post through a long watch in bad conditions; **a successful CON roll** in play (beating poison, plague, gas, cold); **taking a hit and staying up**: a hit that only shakes you (it bounces off) or drops you a step or less (not two, not Down) |
+| CON | Runs and heavy-kit marches, cold, void and gas drills, holding a post through a long watch in bad conditions; **a successful CON roll** in play (beating poison, plague, gas, cold); **taking a hit and staying up**: a hit that only shakes you (it bounces off) or costs them 10 HP or less (not two, not Down) |
 | INT | Reading manuals, cipher and vox work, repairs and crafting, studying plans and maps, reading slates and ledgers for intel; **a successful INT roll** in play; **DM's call: a clever play** (the player thinks of something genuinely smart that works: a trick, a plan, a deduction, a use of the ground; no roll needed). The DM marks it in the scene as *(clever play: INT rep)* |
 | WIS | Coaching others, **commanding** (+0.1 per order given in play; anyone who gives orders: the player, Kell, Varga), treating the sick and wounded, tracking, standing a real watch, reading people in an interrogation, prayer and vigil; **a successful WIS roll** in play (Perception, Insight, resisting fear or the warp) |
 | CHA | Briefings and speeches, bargaining and trading, interrogation talk, leading a drill, recruiting, **a deep talk** (a real heart-to-heart, not small talk); **a successful CHA roll** in play (a bluff, a threat, a persuade); **DM's call: earned respect** (someone shows real respect for what the player said or did; marked *(respect: CHA rep)*) |
@@ -647,7 +621,7 @@ day's end, from the training plan and from what happened in play.
   **+0.2 an hour** in the stat (instead of +0.1). **Tamsin or Kell must be there the whole
   time**; nobody hard-trains alone. **After each hour, roll a d20 for each trainee** (the DM
   rolls openly; the trainee's stacked penalty applies to it):
-  - **1-3: hurt (a training knock: no health step).** A strain, a burn, a pulled shoulder: off the line, **resting for an hour**.
+  - **1-3: hurt (a training knock: no HP lost).** A strain, a burn, a pulled shoulder: off the line, **resting for an hour**.
   - **4-10: tired.** **-1 on all their rolls**, the next hourly d20 included. **Penalties stack**
     each time (-1, -2, -3...) **until they rest**.
   - **11-20: a little tired, no penalty.**
@@ -857,7 +831,7 @@ game-breaking.
 | 28 | Field medic | +1 on their own patch rolls (a medic's patch, or anyone's patch on someone Hurt or Grazed) |
 | 29 | Quick reflexes | +1 to act first when it matters who moves first (an ambush going off, a shootout) |
 | 30 | Scrounger | **+1 on search rolls for loot** (place loot's search roll, a body search; the player, day 54), and when they're part of the search, the looting d20 finds a stashed rare on a **17-20**, not just a natural 20 (Part 8, Loot; changed by the player, Ash on Ostrava day 37; was 19-20) |
-| 31 | Defender | Better in cover: **cover on them counts one step more** (light +2, half +3, heavy +5) (added by the player, Ash on Ostrava day 37) |
+| 31 | Defender | Better in cover: **cover on them counts one level more** (light +2, half +3, heavy +5) (added by the player, Ash on Ostrava day 37) |
 | 32 | Brawler | **+1 on melee rolls**, attacking and defending in the exchange (added by the player, Ash on Ostrava day 37; name the DM's) |
 | 33 | Raider Hater | **+1 on attacks against raiders** (shots and melee) (added by the player, Ash on Ostrava day 37) |
 | 34 | Cultist Eradicator | **+1 on attacks against cultists** (added by the player, day 37) |
@@ -912,7 +886,7 @@ game-breaking.
 | 28 | Sickly | -1 on saves against disease and plague |
 | 29 | Slow reflexes | -1 to act first when it matters who moves first |
 | 30 | Warp-sick | -1 on all rolls for about an hour after a warp jump or a rough landing |
-| 31 | Exposed | Bad in cover: **cover on them counts one step less** (light gives nothing, half +1, heavy +3) (added by the player, Ash on Ostrava day 37) |
+| 31 | Exposed | Bad in cover: **cover on them counts one level less** (light gives nothing, half +1, heavy +3) (added by the player, Ash on Ostrava day 37) |
 | 32 | Hesitant | **-1 on melee rolls**, attacking and defending in the exchange (added by the player, Ash on Ostrava day 37; name the DM's) |
 | 33 | Retired Raider | **-1 on attacks against raiders** (old crew; they still look like friends) (added by the player, Ash on Ostrava day 37) |
 | 34 | Cultist Rememberer | **-1 on attacks against cultists** (some part of them remembers the chant) (added by the player, day 37) |
@@ -1008,9 +982,8 @@ heavier -4, -2 with the joints wrapped; light armour nothing**: catalogue kit.md
 4. **The attack (d20): the takedown itself.** The strike, rolled as usual: a shot against the range number (Shots and
    hits), a throw, or a melee swing (the exchange; **a surprised target makes no defence roll: the swing is rolled
    against 10**). All the usual bonuses (the assassin's +2 with knives and pistols, the order, the +2 for surprise).
-   **Against a surprised target (step 3 passed), a hit is a guaranteed crit** (the player, day 54): **it drops one extra
-   step** (Shots and hits, Crit; against armour that would have shrugged it, 1.0 flat; Too weak to matter still
-   applies), with the weapon's own crit effects. **Not surprised (step 3 failed): a normal hit** (a step), and the fight is on.
+   **Against a surprised target (step 3 passed), a hit is a guaranteed crit** (the player, day 54): **it loses 10 more HP** (Shots and hits, Crit; against armour that would have shrugged it, 10 flat; Too weak to matter still
+   applies), with the weapon's own crit effects. **Not surprised (step 3 failed): a normal hit**, and the fight is on.
    - **Down, dead or alive** by the normal rules (house rule 4; Breaking and Down): below 1.0 an enemy is dead, at exactly
      1.0 they roll the survival d6 after; bare hands and sleep darts stop at 1.0. **One of the Light is never killed by
      it**: they stop at 1.0, Down (finishing them is another beat).
@@ -1039,8 +1012,8 @@ in the math (`14 + 4 DEX + 2 aimed rifle + 3 eye + 2 order + 2 surprise - 1 airb
 
 1. **Base:** d20 + stat bonus (+1 per full 10 levels; **melee: STR, or the better of STR/DEX
    with a finesse weapon such as a knife; house rule 5, "Which stat"**). **Melee or thrown and STR 50+? Strength
-   behind the blow: the weapon goes one armour step further (power: two steps a hit) (Part 8, Armour).** **Tamsin** adds proficiency
-   (+5 at level 13: attacks and his trained skills) and Remarkable Athlete where it applies. **The Light's allies
+   behind the blow: the weapon gets +2 AP (power: 10 more HP a hit) (Part 8, Armour).** **Tamsin** adds proficiency
+  (+5 at level 13: attacks and his trained skills) and Remarkable Athlete where it applies. **The Light's allies
    don't add proficiency:** d20 + stat + specialty + role or gear (campaign sheet, "How the Light rolls").
 2. **Specialty** (+2, or its drilled level) if the roll is its kind (the sheet's Specialty table; e.g.
    Varga aimed rifle shots, Isk long aimed shots past ~30 m, Tey's pistol focus).
@@ -1062,7 +1035,7 @@ in the math (`14 + 4 DEX + 2 aimed rifle + 3 eye + 2 order + 2 surprise - 1 airb
    cover (free), **peek and duck (the first shot of the string -1; Cover)**.
 8. **Standing bonuses:** **traits** (house rule 9), finished books (e.g. +1 will checks), crafting manuals, armour
    (heavy carapace front, Defense style), fields (refractor, conversion).
-9. **Conditions:** health state (3.0 or 2.5 Hurt: -1; 2.0 or 1.5 Badly hurt: -2; short tracks and monster bosses: none; house rule 4), **food state**, fatigue / no sleep, Hurt shoulder-type
+9. **Conditions:** health state (21-30 Hurt: -1; 11-20 Badly hurt: -2; beasts, walkers and monster bosses: none; house rule 4), **food state**, fatigue / no sleep, Hurt shoulder-type
    limits, sickened, blinded / dazzled (spec flash), **cover on the target (Cover table: +1 / +2 / +4 / full)**,
    darkness / smoke (a low-light optic or lumen cancels darkness), Neglected or Dirty guns (jam range).
 10. **Saves:** purity seals (advantage vs warp/plague/madness), rebreathers (advantage vs gas), Indomitable.
@@ -1150,18 +1123,16 @@ What the DM has always done, written down so anyone can run it.
     it bursts on landing (and a natural 1-2 goes off in his hand). A tin-can bomb has a fuse, not a pin: its own d6
     for timing (catalogue explosives.md).
   - **A crit (his normal crit range: a natural 20 for most; Tamsin 19-20):** it lands perfectly: **the one it lands on
-    drops one extra step** (shrapnel in the face, a fragment through a gap); against armour that would shrug it, 1.0
-    flat (as any crit). **Each grenade has a ceiling, its Too weak to matter line** (Part 8, Armour): **a frag's crit
+  loses 10 more HP** (shrapnel in the face, a fragment through a gap); against armour that would shrug it, 10 flat (as any crit). **Each grenade has a ceiling, its Too weak to matter line** (Part 8, Armour): **a frag's crit
     reaches up to ceramite (tier 6) and never ceramite-forged or heavier** (no gap in power armour or the plate just
-    below it); **a tin-can bomb's up to reinforced flak**; **a krak already gets through everything** (its crit is the
-    extra step). Everyone else in the blast takes the normal effect.
-- **Damage:** a hit drops the target **one health step, 1.0** (5.0 Fine → 4.0 Grazed → 3.0 Hurt → 2.0 Badly hurt → 1.0 Down; house rule 4),
-  **unless their armour stops that kind of weapon** (Part 8, Armour: "shrugs off" means no step for that hit, but **shrugged hits wear them down**: every 6 drop a step, 8 for heavy adamantium, 10 for the two power armours; day 47, tiers day 48).
-  Bigger tracks (zealots, Skitarii, Ogryns, brutes, bosses) start above 5.0; a half step is 0.5 (house rule 4).
-- **Crit:** drops **one extra step: it adds 1.0 to whatever the hit does** (a half-step hit becomes 1.5; against armour that would have shrugged it, 1.0 flat: Part 8, Armour) (crit ranges: a natural 20 for most; Tamsin 19-20; Vigil 17-20 with heat; **a settled sniper's first shot 18-20**: roles.md, Sniper, Settled in; day 56).
+    below it); **a tin-can bomb's up to reinforced flak**; **a krak already gets through everything** (its crit is the extra 10 HP). Everyone else in the blast takes the normal effect.
+- **Damage:** a hit rolls its weapon's damage (house rule 4, HP),
+  **unless their armour stops that kind of weapon** (Part 8, Armour: "shrugs off" means no damage for that hit, but **shrugged hits wear them down**: every 6 cost 10 HP, 8 for heavy adamantium, 10 for the two power armours; day 47, tiers day 48).
+  Zealots, Skitarii, Ogryns, brutes and bosses have more than 50 HP (house rule 4).
+- **Crit:** **10 more HP on whatever the hit does** (against armour that would have shrugged it, 10 flat; against armour it's Too weak to matter for, nothing: Part 8, Armour) (crit ranges: a natural 20 for most; Tamsin 19-20; Vigil 17-20 with heat; **a settled sniper's first shot 18-20**: roles.md, Sniper, Settled in; day 56).
 - **"Solid hit"** (wording some gear uses): the total **beats the hidden number by 3 or more**.
 - **Example:** a cultist behind crates (+2) at mid range, 31-60 m (15): target 17. Tamsin rolls 12 + 8 DEX + 4 proficiency = 24:
-  a hit and a solid hit; flak doesn't stop Vigil, so the cultist drops a step (5.0 to 4.0, Grazed).
+  a hit and a solid hit; flak doesn't stop Vigil, so Vigil's damage goes on him: 2d6 + 6, say 13: 50 to 37, Grazed.
 
 ### Breaking and Down (set by the player, Ash on Ostrava session 10)
 
@@ -1177,12 +1148,12 @@ What the DM has always done, written down so anyone can run it.
   wider at each end (1-9 surrender, 10-17 fight on, 18-20 run; a cultist 1-4 and 5-17), so he can stand when the rest
   give up or run. A **Jumpy** member reads it **one closer to breaking**: one narrower at each end (1-11 surrender, 12-15
   fight on, 16-20 run), so he can break when the rest hold.
-- **Down enemies, after the fight:** d6 each, **1-3 dead, 4-6 alive but out** (prisoners, questioning). **Only those who stopped at exactly 1.0:** an enemy taken below 1.0, or hit again while Down, is already dead (house rule 4; the player, day 48).
+- **Down enemies, after the fight:** d6 each, **1-3 dead, 4-6 alive but out** (prisoners, questioning). **Only those left at 1-10 HP:** an enemy taken to 0 or less, or hit again while Down, is already dead (house rule 4; the player, day 48).
 - **The Light (Tamsin and his people) never die from going Down.** A Light-bringer who goes Down is **out of
-  the fight**, and **dies only if finished off or hit once more while Down** (any hit their armour doesn't shrug, half steps included; the Light's health never goes below 1.0). **A medic can bring them back:**
+  the fight**, and **dies only if finished off or hit once more while Down** (any hit their armour doesn't shrug, a flat 5 included; the Light's HP never go below 1). **A medic can bring them back:**
   a successful patch (Down → Hurt, one stimm; bestiary roles, Medic) puts them **back in the fight at Hurt** (set
   by the player, session 10, so the medic can save a fight). Unpatched, they sit out the rest of it. Afterwards
-  they're out for **the time it takes to heal** (house rule 4, Healing between fights: a d4 of days for each 1.0; the medic's
+  they're out for **the time it takes to heal** (house rule 4, Healing between fights: a d4 of days for each 10 HP; the medic's
   care roll and the surgeon shorten it).
 - **Reps:** putting an enemy Down counts as a kill (house rule 7).
 
@@ -1212,13 +1183,13 @@ and Down), cover (Cover), conditions (Roll checklist, line 9) and leveling (by X
 | Looting bodies | Loot follows the fiction: enemies carry what they plausibly would. When looting a group, the DM rolls one d20 in the open; on a natural 20, one of them had something rare **stashed on them that they didn't use** (this is roll 2; see Part 8, Loot). It always has a story, may be damaged or low on ammo, and someone may want it back | Ash on Ostrava, session 2 |
 | Bright white armour (general ruling; the Light wears grey plate with white trim, which carries no penalty) | -2 to stealth and hiding in ordinary places (dark, grey, industrial) for anyone in white plate; covering it with a cloak, hood or dirt removes the penalty. +2 in snow, ice or bright white settings. Enemies spot the Light sooner at range, told in the fiction. No blanket penalty to fighting, and no free bonus to talking; any reputation the white earns comes through the story | Ash on Ostrava, session 7 |
 | Non-lethal (limb) shots | Aiming for an arm or leg to take someone alive: **+1 to the hidden number** (a smaller target; was +2, changed by the player with the range bands, day 47). A hit does its damage as normal, against the AL of whatever covers that limb; a solid hit on a gun arm also disarms. **A called limb shot stops at Down, never dead.** **Wounded limb (the player, day 54): every hit that does damage to an arm or a leg (a called limb shot, or a shot for the gaps that lands on one) gives -1 on everything, and each one stacks (two limb wounds, -2); on top of the HP state's penalty; until a medic patches it (a patch clears one) or it heals with rest.** **The survival d6 after the fight: +2 if they took any limb hit** (the player, day 54: was 'only by limb shots'; dead only on a 1) | Ash on Ostrava, session 10; limb wounds and the survival change, the player, day 54 |
-| Headshots (the player, day 54) | Aiming for the head: **+5 to the hidden number** (small, and it moves). **A hit does its damage + 10** (an extra step), **against the helmet's AL** (an open-faced helmet leaves the face bare: AL 0; a full helm covers it). **Bad if you want them alive: the survival d6 after the fight takes -2 if they took a headshot**, **and a headshot overrules the limb hits' +2** (the player, day 54: both, it's -2). A crit when shooting for the gaps can still land in the face, as before (Part 8, Armour) | Ash on Ostrava, day 54 |
+| Headshots (the player, day 54) | Aiming for the head: **+5 to the hidden number** (small, and it moves). **A hit does its damage + 10** (10 more HP), **against the helmet's AL** (an open-faced helmet leaves the face bare: AL 0; a full helm covers it). **Bad if you want them alive: the survival d6 after the fight takes -2 if they took a headshot**, **and a headshot overrules the limb hits' +2** (the player, day 54: both, it's -2). A crit when shooting for the gaps can still land in the face, as before (Part 8, Armour) | Ash on Ostrava, day 54 |
 | Man-portable multi-laser (rare loot) | → catalogue: heavy.md, Man-portable multi-laser | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | Mining charges and bomb-runner blasts | → catalogue: explosives.md, Mining charges | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | Ship and vehicle autocannons on people | → catalogue: heavy.md, Ship and vehicle autocannons on people | Ash on Ostrava, day 34 (DM default; the player may change it) |
-| A non-medic patching | Anyone can patch **someone Hurt or Grazed** (+1.0: 3.0 or 2.5 back to 4.0, 4.0 or 3.5 back to 5.0; it also tops up a 4.5) at **d20 + WIS** (no medic +4) against the normal 15; **only a medic patches Badly hurt (2.0 or 1.5) or brings someone back from Down** (or a trauma pack, once a day per person: catalogue kit.md; day 56) | Ash on Ostrava, day 34 (DM default; the player may change it) |
+| A non-medic patching | Anyone can patch **someone Hurt or Grazed** (+10 HP, never above their full number) at **d20 + WIS** (no medic +4) against the normal 15; **only a medic patches Badly hurt or brings someone back from Down** (or a trauma pack, once a day per person: catalogue kit.md; day 56) | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | A failed medic patch | Can be tried again next beat; the medic's 'once per person' counts only the patches that work | Ash on Ostrava, day 34 (DM default; the player may change it) |
-| Unarmed knockouts | **A bare-handed blow is half a step (0.5)** (day 48; knuckles, a pommel or anything in the hand make it a full step). **Knocking someone out (the player, day 52, after the needle dart):** a blow to the head of someone **helpless or caught unaware** (down on the floor, held, from behind) does its step and the target makes a **CON save against 15** (like the needle dart): **fail and they're out cold**: unconscious and alive, **no Down needed and no survival d6**, out for d6 x 10 minutes; pass and they're dazed, and the next blow calls another save. Against someone fighting back, the normal steps apply. A fist, shoulder or kick that puts someone Down counts as **non-lethal, like a limb shot**: **+2 on the survival d6** (dead only on a 1) when every step came from limb shots or unarmed blows | Ash on Ostrava, day 34 (DM default; the player may change it) |
+| Unarmed knockouts | **A bare-handed blow is 5 HP** (day 48; knuckles, a pommel or anything in the hand make it 10 HP). **Knocking someone out (the player, day 52, after the needle dart):** a blow to the head of someone **helpless or caught unaware** (down on the floor, held, from behind) does its damage and the target makes a **CON save against 15** (like the needle dart): **fail and they're out cold**: unconscious and alive, **no Down needed and no survival d6**, out for d6 x 10 minutes; pass and they're dazed, and the next blow calls another save. Against someone fighting back, the normal steps apply. A fist, shoulder or kick that puts someone Down counts as **non-lethal, like a limb shot**: **+2 on the survival d6** (dead only on a 1) when every step came from limb shots or unarmed blows | Ash on Ostrava, day 34 (DM default; the player may change it) |
 | Selling loot to a trader | The trader pays **half the catalogue TV for sound items, a quarter for Dirty, Neglected or damaged, a tenth for scrap** (shot-up flak, stripped parts); the quartermaster's haggle adds its % on top | Ash on Ostrava, day 36 (DM's call, Vashti's Rock; the player may overrule) |
 | Fan throw (three throwing knives at once) | → catalogue: melee.md, Fan throw (three throwing knives) | Ash on Ostrava, day 36 (the player's design, judged fair) |
 | Mono-knife | → catalogue: melee.md, Mono-knife | Ash on Ostrava, day 34 (DM default; the player may change it) |
@@ -1433,7 +1404,7 @@ load has an Armour Piercing level (AP).** Compare the hit's AP with the AL of wh
   flat**; an ignored hit **stays ignored** (Too weak to matter still holds).
 - **Stub and autogun loads** change their calibre's AP (catalogue stub.md, AP by load: HP +1d6 on the soft and shrugged by
   anything heavier; HV +1; AP +2; CAP +3; flat-tip doubles its wear-down).
-- **"One armour step further" is +2 AP** (the scale is spread: one tier is about 2 AL): STR 50+ in melee and throws
+- **An old line's 'one armour step further' is +2 AP** (the scale is spread: one tier is about 2 AL): STR 50+ in melee and throws
   (Strength behind the blow), the compound bow, special loads, a Heavy Attack, a mod.
 - **Gaps and part-armour as before:** the hit meets the AL of whatever covers that spot (a chest plate doesn't cover the
   legs). **Armour class (skin armour)** takes the AL of its tier (an Ogryn's reinforced flak is 3).
@@ -1484,7 +1455,7 @@ ladder a hit moves you.
   body:** 'a plague ogryn has an armour class of carapace inplate, so it doesn't have a fat plate on it but it does
   have some armour.' **Its body counts as that tier** and reads off the table above like worn armour (crits, wear-down
   and Too weak to matter included), with three differences: **it can't be looted or stripped; it has no gaps to shoot
-  for; fire and blasts always count against it** (a flamer or a blast in reach takes its step whatever the class).
+  for; fire and blasts always count against it** (a flamer or a blast in reach does its damage whatever the class).
   **Skin armour under worn armour (the player, day 48:** 'a base armor like a skin armor then armor over that: even
   if a shot hits an unarmored spot it has to check the skin itself'**):** a creature with a class **can wear armour
   over it**. **A normal hit meets the higher of the two; a shot for the gaps lands on the skin and still has to get
@@ -1497,24 +1468,23 @@ ladder a hit moves you.
   names its class.
 
 - **Strength behind the blow (STR 50+; set by the player, Ash on Ostrava day 47).** Anyone with **STR 50 or more**
-  drives their **melee or thrown** weapon (knives, axes, spears; not grenades or guns) **one armour step further** than it normally goes (**the ladder is the 11 tiers above, one rung at a time**, day 48: flak, reinforced flak, carapace inplate, carapace / plasteel, heavy
+  drives their **melee or thrown** weapon (knives, axes, spears; not grenades or guns) **+2 AP** than it normally goes (**the ladder is the 11 tiers above, one rung at a time**, day 48: flak, reinforced flak, carapace inplate, carapace / plasteel, heavy
   carapace / heavy plasteel, ceramite, ceramite-forged, adamantium plate, heavy adamantium, semi power armour, Space Marine armour): a machete that stops at carapace gets through carapace; chain
   that needs a solid hit against heavy carapace gets through it on any hit (and needs the solid hit from ceramite to adamantium plate, a crit from heavy adamantium up). **Power weapons, which already go
-  through everything, instead hit one health step harder: each hit that lands drops the target two steps.**
+  through everything, instead **do 10 more HP on every hit that lands.**
   **Melee and thrown** (widened by the player the same day: a strong arm drives a thrown knife deeper); grenades
   and guns don't count. Who has it: in the Light, **Morcant** (STR 51); among enemies,
-  **every Ogryn** (STR 60-80: the Crusher's power maul drops two steps a hit) and the strongest brutes. (Paper
+  **every Ogryn** (STR 60-80: the Crusher's power maul does 10 more HP) and the strongest brutes. (Paper
   trail: listed in `wh40k_gear/catalogue/abilities.md`, Not gear, and on the bestiary's Ogryn.)
 - **Pieces, helmets and prices** (day 47): catalogue `wh40k_gear/catalogue/kit.md`, **Armour** (chest pieces vs sets;
   open helmets leave the face; a full helmet covers it, -1 Perception without a lens or auspex).
 - **Part-armour:** a plate that only covers one side counts only from that side (Tamsin's heavy front: shots
   from the side or back hit plain carapace). **A carapace chest plate, with or without flak under it, reads as carapace inplate** on a normal hit (day 48); a shot for the gaps still hits what covers that spot.
-- **Crits always get through** (except **Too weak to matter**, below). Against armour that would have shrugged the hit, a crit drops just one step (1.0 flat, no extra, whatever the weapon).
-- **Wear-down: shrugged hits still hurt.** Armour stops a hit from dropping a step, not from mattering. **Every 6
-  shrugged hits on the same person in one fight drop them one step** (**heavy adamantium: every 8; semi power armour and Space Marine armour: every 10**) (**6, not 3: the
+- **Crits always get through** (except **Too weak to matter**, below). Against armour that would have shrugged the hit, a crit does 10 HP (10 flat, no extra, whatever the weapon).
+- **Wear-down: shrugged hits still hurt.** Armour can stop a hit's damage, not the hit from mattering. **Every 6
+  shrugged hits on the same person in one fight costs them 10 HP** (**heavy adamantium: every 8; semi power armour and Space Marine armour: every 10**) (**6, not 3: the
   player, Ash on Ostrava day 47**, '3 is kinda weak'; the 8 and the 10s are the DM's defaults, day 48).
-- **Half-step weapons (the player's half steps, day 48).** A weapon whose entry gives it a half step (laspistol punch
-  against flak: catalogue las.md) does **0.5** where it gets through; **where the armour shrugs it, the hit counts half
+- **Flat 5 HP weapons (the player, day 48).** A weapon whose entry gives it a flat 5 HP does **5** where it gets through; **where the armour shrugs it, the hit counts half
   toward wear-down** (two of them make one of the 6, the 8 or the 10). Its crit is as any crit (house rule 4).
 - **Too weak to matter (set by the player, Ash on Ostrava day 47).** Some weapons **can't touch** some armour at all:
   **no wear-down, and even their crits are shrugged.** A Space Marine shrugs a thousand las bolts.
@@ -1530,9 +1500,9 @@ ladder a hit moves you.
   wear down ceramite-forged and adamantium plate, nothing heavier. **Stub's own loads (day 49):** AP follows its own line (through carapace on a solid hit inside ~15 m); **flat-tip still wears down heavy carapace and ceramite** (its whole point), and nothing heavier; HP and HV are standard stub here. Bolters, plasma, melta, power weapons and kraks already get through.
 - **Shotguns: close blast (set by the player, Ash on Ostrava day 48:** shotguns were 'regular guns but worse'**).** Every
   shotgun (scrap, pump, combat, the shotlas, the Kasr Hailstorm, the Kasr Flicker pistol and the Breach Magistrate revolver (to ~10 m), the Breach Longshot and the Breach Breakwater (to ~20 m), the hell shotgun, Ogryn ripper guns): **inside ~15 m, against armour it
-  gets through cleanly (on any hit: no solid hit or crit needed), a hit drops one extra step (2 in all).** Where it
-  only gets through on a solid hit or a crit, no extra step. **The spread forgives: inside ~10 m, a shot that misses
-  by 1-2 still clips the target for half a step (0.5)**, where the armour doesn't shrug it (DM's draft, kept). **A
+  gets through cleanly (on any hit: no solid hit or crit needed), a hit does 10 more HP.** Where it
+  only gets through on a solid hit or a crit, no extra damage. **The spread forgives: inside ~10 m, a shot that misses
+  by 1-2 still clips the target for 5 HP**, where the armour doesn't shrug it (DM's draft, kept). **A
   slug (man-stopper) has no spread:** no close blast, no clip. **A gun whose hits go weak past its own range** (the
   junk shotgun past ~8 m, the nailer past ~5 m) **has no close blast past it.** Standard shells get through no
   armour, flak, reinforced flak and carapace inplate up close; carapace only on a solid hit. **Range** (day 60, Gun stats):
@@ -1541,7 +1511,7 @@ ladder a hit moves you.
   flak and reinforced flak at any range, carapace inplate on a hit; carapace shrugs them but each shrugged hit counts 2
   toward wear-down** (catalogue stub.md, Heavy auto rounds).
 - **Heavy stub rounds (set by the player, Ash on Ostrava day 47):** a thicker stub calibre (hand cannons, the Orlock,
-  the Macragge): **through flak at any range, reinforced flak inside ~15 m, carapace only on a crit** (catalogue
+  the Macragge): **through flak at any range, half through reinforced flak (all of it on a solid hit), nothing on carapace, crits included** (AP 2: the AP table, day 54, replaced 'carapace only on a crit') (catalogue
   stub.md, Heavy stub rounds).
 - **Shooting for the gaps (set by the player, Ash on Ostrava day 47).** **Enemies who know their guns can't get through
   someone's armour aim for what isn't covered:** legs, arms, gaps between plates, an unarmoured spot. (They know it
@@ -1555,7 +1525,7 @@ Armour takes damage and the DM says when it is failing.
 
 ### Weapons
 
-No weapon rolls damage: **a hit is a step (1.0)**; a few weak weapons do **half a step (0.5)** and a few heavy ones two (their entries; house rule 4). Better weapons drop a target in fewer hits and
+**Every hit rolls its weapon's damage** (house rule 4, HP, the table); a few weak ones do a flat 5 HP. Better weapons drop a target in fewer hits and
 get through better armour. Ammunition is the real cost: hot-shot packs, bolt
 rounds and plasma are scarce, las packs recharge from any ship's coupling.
 
@@ -1699,7 +1669,7 @@ each stash), by how deep they were in it; on the band it's **tainted**, otherwis
 
 **Special teams and the bestiary (set by the player, session 8).** Before a fight,
 2d20 added: 31-40 makes the group a named special team of its league (+5 STR and DEX levels, +1 on other
-rolls, armour one step better, +3 to the better-armed d20, favoured weapons). The
+rolls, armour one tier better, +3 to the better-armed d20, favoured weapons). The
 teams' lore, look, weapons and tactics are in
 [`wh40k_gear/bestiary/README.md`](wh40k_gear/bestiary/README.md) (a table of
 contents; open only the team that shows up). The roller does the 2d20.
@@ -1730,14 +1700,14 @@ faction (`roll_enemy.py TYPE COUNT WEALTH`). **Cultists, raiders, pirates, orks:
 | Poor | 80 / 20 / 0 | Lots of scrap guns (over half the main guns); found items never rare |
 | Steady | 70 / 25 / 5 | Some scrap guns |
 | Good | 55 / 35 / 10 | No scrap; real issue gear |
-| Rich | 40 / 45 / 15 | Armour one step better; **2% each carries an epic item** |
-| Wealthy | 25 / 50 / 25 | Armour one step better; **5% each carries an epic item**; leaders carry something exotic-looking |
+| Rich | 40 / 45 / 15 | Armour one tier better; **2% each carries an epic item** |
+| Wealthy | 25 / 50 / 25 | Armour one tier better; **5% each carries an epic item**; leaders carry something exotic-looking |
 
 **The guns made from real ones are on almost every list (the player, Ash on Ostrava day 56: 'almost everybody can use them; cultists should definitely').** The Solids, Magnums, Rampart battle rifles, Breach shotguns, the Kasr lasguns and the Ironside and Orlock SMGs, **and the second batch of 53 (day 56: catalogue stub.md, Real-world guns, the second batch) and the player's game guns (Destiny 2, Apex, Halo, Fortnite: Guns from the player's games):** **cultists, raiders, pirates, traitors and traitor elites all roll them** (elites only the uncommon and rare ones; hellguns, Rampart battle rifles, the Magnum Utility and the Breach Bulwark are their everyday guns). **Kept back:** the commissar's and lieutenant's guns (their roles), the hellguns, bolt, plasma and Halberd (traitor elites), the big sniper and marksman rifles (traitors and up). Commoners and orks keep their own lists. Rarity still decides how often: a longer list is more variety, not more rares. **The aim (the player): so many guns that nobody can guess what somebody carries, each with its own style.** New guns go on these lists the day they're written. **No gun gets a bullet of its own (the player, day 56): the bullet does the job, not the gun, and every gun fires its family's ordinary rounds.** If one gun does something special, a custom attachment in one of its slots does it, and that part goes on the attachment list and in the roller for everybody (catalogue attachments.md, The odd guns' parts). **On the gun it came with, that part is permanent:** it fills its slot and never comes off. **Before writing a new part, check the list: if one already does it, the gun gets that one.** **Every bonus on a gun has a physical reason, and the description says it** (better rifling: +1 aimed; the weight between his hands: Handling +1; the player, day 56). **If the gun couldn't really do it, it doesn't. Only a bare gun gets a perk** (the Patriot). **Regular = a simple part a shop would carry; custom = a new mechanism, a new way of firing, or heretical** (the player, day 56). **Heretic guns and parts each belong to a god, and they whisper** (catalogue attachments.md).
 
 **Armour by league (set with the player, Ash on Ostrava day 48).** **The league sets which armours can show up at
 all; wealth sets how often the better ones do** (the Common / Uncommon / Rare weights above; Rich and Wealthy factions
-and special teams roll only from the Uncommon and Rare rows: 'armour one step better'). The roller holds the lists
+and special teams roll only from the Uncommon and Rare rows: 'armour one tier better'). The roller holds the lists
 (`wh40k_gear/enemies.json`, each league's `armour`).
 
 | League | Usual (common) | Better-off (uncommon) | Best they can roll (rare) |
@@ -1755,7 +1725,7 @@ and special teams roll only from the Uncommon and Rare rows: 'armour one step be
   league's best** (a cultist in full carapace, a traitor elite in ceramite-forged) and **stops at heavy adamantium**:
   semi power armour and Space Marine armour are story only. A Poor faction never rolls its rare row, so it never
   gets a leader roll. The roller does it (`** LEADER ROLL`).
-- **A boss's honour guard** is still one step better than his men (bestiary, human boss template).
+- **A boss's honour guard** is still one tier better than his men (bestiary, human boss template).
 
 An **elite team** (natural 19-20 on the group d20) is **one level richer** than its
 faction. Epic items are drawn from the exotic tier (Astartes trophies, xenos guns, archeotech;
@@ -1778,7 +1748,7 @@ who is better armed with something they found or made, and uses it against you:
 | 15-16 | 4 |
 | 17-18 | 5 |
 | 19+ | 6 (never more than the group) |
-| natural 19-20 | **Elite team:** the whole group rolls one rarity step better, and each carries a found-or-made item. **Only on the natural die (19 or 20)**: bonuses (special team) can raise the count, never make an elite team |
+| natural 19-20 | **Elite team:** the whole group rolls one rarity better, and each carries a found-or-made item. **Only on the natural die (19 or 20)**: bonuses (special team) can raise the count, never make an elite team |
 
 A natural 20 on this d20 is rare roll 1 above (rare gear in use). Found-or-made items are homemade or
 scavenged pieces only enemies carry, some with quirks (a jury-rigged autogun that
@@ -2143,7 +2113,7 @@ the entry that comes up in play.
 #### Hot-shot conversion
 
 **Hot-shot conversion** (set session 8; **changed by the player, day 47, audit C14**). Any las weapon that isn't
-already hot-shot can take a hot-shot conversion kit: **it becomes a hellgun-type gun.** It **hits one step harder**
+already hot-shot can take a hot-shot conversion kit: **it becomes a hellgun-type gun.** It **hits for 10 more HP**
 (a lasgun hits like a hellgun) and **takes only hot-shot packs, used at the normal rate** (30 shots; 40 extended):
 the smaller pack is the cost, so there's **no double drain and no extra heat** (dropped day 47). A smith fits it or
 takes it out in an hour (catalogue las.md, Hot-shot conversion kit). **A converted gun is a hellgun for every part after
@@ -2183,7 +2153,7 @@ above. Holstered and sheathed weapons stay put.
 
 **Plasma heat.** Plasma weapons build heat: **standard plasma, 1 heat per 2 shots
 fired in a fight.** At **3 heat** the weapon must vent for one beat. Firing
-anyway at 3 heat: d20, on 1-5 it **overheats** (the bearer is burned and drops a step, 1.0, and
+anyway at 3 heat: d20, on 1-5 it **overheats** (the bearer is burned and loses 10 HP, and
 the weapon is out of the fight). Heat clears after venting or when the fight
 ends.
 
@@ -2239,7 +2209,9 @@ open slots, come under them. The whole list: `wh40k_gear/catalogue/guns.md`; one
 the enemy roller prints them. **They win over an older entry's own words** about range, Handling or the gun's own aim bonus.
 - **AP and damage** are the **base round's** (house rule 4, HP; Part 8, Armour), and a gun can add or take away with a reason.
   Special loads change them from there.
-- **Accuracy** is **HP on every hit** (or off it), -2 to +3, not a bonus to hit: an accurate shot is a deadly one. It goes on
+- **Accuracy** is **HP on every hit** (or off it), -2 to +3, not a bonus to hit: an accurate shot is a deadly one. **A rifle
+  that fires one shot every beat has far more, +6 to +10** (the player, day 60: 'I would just buff the accuracy'): enough that
+  two hits put an ordinary man Down. Not the ones that fire every other beat (their damage is in the round), and not scrap. It goes on
   the damage roll, once a hit (a burst that rolls its damage twice still gets it once), before armour halves it. **A shot
   the armour shrugs or ignores gets nothing, and no hit drops under 1.** Blasts, gouts and flat 5 HP hits don't use it.
   A gun's own '+1 on aimed shots' became this; scopes, lasers, barrels and the shooter keep their bonuses to hit.
@@ -2247,7 +2219,7 @@ the enemy roller prints them. **They win over an older entry's own words** about
   100 m gun is -2 at 101 m and -4 at 150; a 30 m pistol -2 at 31, -4 at 45, -6 at 60. On top of the distance's own number
   (Shots and hits). **'Nothing past X m'** or 'no further' is a hard stop. Usual: holdout 10-20, pistol 30, laspistol 40,
   shotgun 20, SMG 50, carbine 60-80, autogun and lasgun 100, battle rifle 120, marksman 200, sniper 300, anti-materiel 400.
-  **A part's 'range doubled', 'halved' or 'half as far again'** changes the number, and the steps with it. An ork's own
+  **A part's 'range doubled', 'halved' or 'half as far again'** changes the number, and where the -2s fall with it. An ork's own
   -2 past ~20 m is the ork's, and comes on top.
 - **Handling, recoil, shots, magazine:** as above and below. **An alien gun with no line in guns.md** keeps the distance in its
   own entry, with accuracy 0 and Handling 0.
@@ -2288,7 +2260,7 @@ never jams; a natural 1 is just a miss. **Dirty** (**about 30 shots since its la
 changed by the player, session 10; or ~3 days of use): **a natural 1 jams it**; clearing takes a beat.
 **Neglected** (a week or more uncleaned, or exposed to mud, grit, vacuum or a gale):
 **jams on 1-3; a natural 1 seizes it**, out of the fight until a smith fixes it. **Las
-guns count one step cleaner.** Never-jam guns (the 'Ironside Frontier') ignore all this,
+guns count one level cleaner.** Never-jam guns (the 'Ironside Frontier') ignore all this,
 and the smith crew post ignores the first jam each fight. **Cleaning:** ~30 minutes a
 gun (DEX training, +0.1 an hour). **Enemies:** cultists and raiders roll **Dirty or
 Neglected** (even chance); pirates and orks **Dirty**; traitors and traitor elites **Clean**; commoners **Clean** (they barely fire them); **a veteran's guns are always Clean** (bestiary roles, Veteran).
@@ -2575,8 +2547,8 @@ militants, saints-in-waiting. **Anyone else seen wearing one will be asked, very
 **Doses: stimms and combat drugs.** When you take a dose, roll a d6: **1-3 it
 lasts 3 beats, 4-6 it lasts 4 beats.** When those beats are over you can take
 another dose to keep it going (roll again). **One beat after the last dose ends,
-you crash: your health drops to 2.0 (Badly hurt)** if it was higher (already at 2.0 or lower: no change). Chain **3 or more doses** in a row and the crash
-puts you **straight to Down (1.0)** instead. A combat drug that rolls 18-20 on its
+you crash: your health drops to 20 (Badly hurt)** if it was higher (already at 2.0 or lower: no change). Chain **3 or more doses** in a row and the crash
+puts you **straight to Down (1 HP)** instead. A combat drug that rolls 18-20 on its
 backfire doesn't crash.
 
 ### Perils of the Warp
@@ -2591,12 +2563,12 @@ psyker 1-6).
 | d20 | What happens |
 | --- | --- |
 | 1 | **Daemon breach.** The psyker is torn apart and a random warp daemon takes their place |
-| 2-4 | **Warp blast.** The psyker goes Down; everyone within ~3 m drops a health step |
-| 5-8 | **Backlash.** The power fails and a force blast throws the psyker away, into or out of the fight: they drop a health step and lose their next beat |
-| 9-12 | **Burn.** The power fails; the psyker drops a health step |
+| 2-4 | **Warp blast.** The psyker goes Down; everyone within ~3 m loses 10 HP |
+| 5-8 | **Backlash.** The power fails and a force blast throws the psyker away, into or out of the fight: they lose 10 HP and lose their next beat |
+| 9-12 | **Burn.** The power fails; the psyker loses 10 HP |
 | 13-16 | **Misfire.** The power hits a random target nearby, friend or enemy; the psyker takes -2 next beat |
 | 17-19 | **Nosebleed.** The power fails; no powers next beat |
-| 20 | **Overload.** The power fires at double strength; the psyker drops a health step |
+| 20 | **Overload.** The power fires at double strength; the psyker loses 10 HP |
 
 ### Psyker powers
 
@@ -2615,7 +2587,7 @@ get into cover first if they can** (set by the player, day 45): they know a char
 | 5 | 2 beats | **Telekinesis** | Rips a weapon from a hand, or pulls one person 4 m (out of cover, off a ledge) |
 | 6 | 2 beats | **Warp-fire** | Hits like a flamer and sets the target alight |
 | 7 | 3 beats | **Soulblaze ball** | Launches a fiery ball that drifts slowly to where it's sent, stops, then explodes: everything within 10 m catches fire |
-| 8 | 3 beats | **Power force charge** | Moves cover, objects and people away from or towards the psyker. Throwing someone into a wall drops them a health step; can rip weapons apart |
+| 8 | 3 beats | **Power force charge** | Moves cover, objects and people away from or towards the psyker. Throwing someone into a wall costs them 10 HP; can rip weapons apart |
 | 9 | 2 beats | **Great warp shield** | A bigger warp ward that covers 2-3 people close by. Each beat it's up, roll the Perils trigger, and its range grows by 1 (1-4, then 1-5, then 1-6...) |
 
 #### Quick powers (no Perils)
@@ -2625,17 +2597,16 @@ and no Perils trigger.** **Every psyker knows the first three**, on top of their
 **d20 + WIS** against the DM's hidden number for the target (as a shot).
 - **Head Taker.** The psyker reaches through the warp into one target's head (~30 m, line of sight) and
   strikes. **If the power roll lands, roll a d20:** **1-5** nothing happens; **6-10** the target is
-  **disoriented: -3 on all rolls for 2 beats**; **11-15** the target **drops a health step**; **16-20** the
-  target **drops a step and is disoriented.**
+  **disoriented: -3 on all rolls for 2 beats**; **11-15** the target **loses 10 HP**; **16-20** the
+  target **loses 10 HP and is disoriented.**
 - **Assail.** The psyker makes a shard of warp-crystal and hurls it like a throwing spike (~20 m; chains of up
   to 3 a beat: the power's own number, not the knife string's 2; kept by the player, day 48). A hit lands like a throwing knife, and then the target makes a **CON
   save against 13 or the crystal burns them: -1 on all rolls for the rest of the fight.** **Already burned
-  and burned again:** they **drop an extra health step** instead (the -1 doesn't stack).
+  and burned again:** they **lose 10 more HP** instead (the -1 doesn't stack).
 - **Warp Push.** A shove of raw warp force at one target (~15 m, line of sight). **If the power roll lands,
   roll a d20:** **1-8** a push: they're shoved back a few metres (up to ~10 m), off balance but on their
-  feet; **9-13** they're **sent flying and land flat on their back**, and make a **CON save against 13 or drop
-  a health step**; **14-20** they're **sent flying and slammed into something** (the ground, a wall, the
-  ceiling): they **drop a health step and lose their next beat.**
+  feet; **9-13** they're **sent flying and land flat on their back**, and make a **CON save against 13 or lose 10 HP**; **14-20** they're **sent flying and slammed into something** (the ground, a wall, the
+  ceiling): they **lose 10 HP and lose their next beat.**
 - **Warp Slash** (only with a psyker melee weapon: a force sword, force staff or force blade). In one swing
   the psyker draws warp-fire along the blade and **throws the slash**: a flat crescent of warp energy ~2 m wide
   at waist height, out to ~30 m. **No charge.** Power roll as usual to aim it. **It hits everyone along that
@@ -2725,13 +2696,13 @@ wishes to help you"), and presses the seal onto the gear that earned it. Then th
 
 | Seal | Tally | While it stands | Burn it |
 | --- | --- | --- | --- |
-| **Purger's seal** (black wax) | **30 heretic kills** (cultists, traitors, heretics, the Sixth) | **+1 to hit heretics** with this weapon | A hit on a heretic **drops two extra steps** |
+| **Purger's seal** (black wax) | **30 heretic kills** (cultists, traitors, heretics, the Sixth) | **+1 to hit heretics** with this weapon | A hit on a heretic **does 20 more HP** |
 | **Seal of the charge** (red and gold) | **20 melee kills** | **+1 to shove, grapple or knock down** | **+3 on every swing of the first chain after a charge**, no fear or suppression that beat, and the target is **knocked flat** |
 | **Bulwark seal** (grey) | **10 hits taken for someone else** (stepping in, shielding, covering) | **+1 on defence while an ally is within reach** | **Take a hit meant for an ally within reach, and the seal takes it: nobody is hurt** |
 | **Steady-hand seal** (blue) | **50 kills at range** | **+1 on aimed shots past ~30 m** with this weapon | **One shot lands as a solid hit**, no roll |
 | **Shepherd's seal** (white) | **25 innocents saved** (civilians, prisoners, the helpless) | **+2 to persuade or order civilians** | **Every ally in sight passes one failed fear, break or warp save** this beat |
-| **Seal of mercy** (green) | **15 wounded patched under fire** | **+1 on treating the wounded** | **A patch heals the patient fully: back to their full number** (5.0 for most; from any state, Down included; settled by the player, day 48: it was 'two steps, from Down to Hurt', which any patch already did) |
-| **Unbroken seal** (iron) | **10 times stayed up when Badly hurt**, or **10 warp or fear saves passed** | **+1 on saves against fear** | When a hit would take you Down (to 1.0), **that hit does nothing: your number stays where it was** (settled by the player, day 48) |
+| **Seal of mercy** (green) | **15 wounded patched under fire** | **+1 on treating the wounded** | **A patch heals the patient fully: back to their full number** (5.0 for most; from any state, Down included; settled by the player, day 48: it was '20 HP, from Down to Hurt', which any patch already did) |
+| **Unbroken seal** (iron) | **10 times stayed up when Badly hurt**, or **10 warp or fear saves passed** | **+1 on saves against fear** | When a hit would take you Down, **that hit does nothing: your number stays where it was** (settled by the player, day 48) |
 | **Shadow seal** (ash grey) | **20 silent takedowns** | **+1 on stealth** | **One move is unseen and unheard, no roll**: a crossing, an approach, or a takedown that makes no sound |
 
 The player may propose more seals: a tally that takes real time to fill, and an effect about this strong.

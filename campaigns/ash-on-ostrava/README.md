@@ -60,7 +60,7 @@ once and write the ruling into the roster** before rolling. Then:
 - [`../../wh40k_gear/bestiary/README.md`](../../wh40k_gear/bestiary/README.md), top paragraph: a special team's bonuses
   (+5 STR/DEX levels, +1 other rolls, armour one step better). Then the team's own entry (look, tactics: play them that way).
 - [`../../wh40k_gear/bestiary/roles.md`](../../wh40k_gear/bestiary/roles.md): every enemy role in the fight (leader, duelist, jumper, herder...). **Dress them by the role's Look (roles.md, top: the DM's choice; the player, day 54): a full build (a few Look details kept or flipped, then the roll's gear, traits, league, wealth, story and whether they know Tamsin) for leaders, specialists, the named and anyone who gets away; one detail per grunt, until Tamsin talks to them, deals with them or watches them from stealth.**
-- Codex house rule 4, Health (the number and its state; a step 1.0, a half step 0.5) and "Some roles and gear add more": bigger and short tracks, stimms, blessings.
+- Codex house rule 4, Health (HP and the state; more with CON, day 60) and "Some roles and gear add more": bigger and short tracks, stimms, blessings.
 - **Who never surrenders:** **every special team (the named teams of any league: Red Corsair reavers and the like; no break checks at all; the player, day 55)**, cultist duelists and cultist demolitions, the Moebian 6th, poxwalkers (mindless), Arbitrators, Sisters Novitiate, the Unburied and the Broken Badge (traitor-elite teams); enforcers stop breaks.
 - **Who can call for help (day 47):** any vox man or vox-caster: he spends his beat calling when the fight turns; once the call is out, each beat a d6 5-6 brings a quarter of the starting force (codex Part 8, Enemy numbers and tactics; bestiary roles, Vox). **Track it every beat.** **Cap (the player, day 47): when the call goes out, roll a d10 once: that's the most reinforcement groups that can come for this fight** (each arrival counts one; at the cap, no more).
 
@@ -106,7 +106,7 @@ Then roll.
   step against armour that would have shrugged it; wear-down). Refractor field rolls.
 - **Melee:** codex house rule 5, **the exchange** (opposed rolls, block 1-2 higher, parry 3+, a raw 17+ can't be stopped), **melee chains** (resolve a chain swing by swing; **a parry ENDS the chain**, a block lets it carry on), which stat, two weapons, shields.
 - **Knife bouts on the mat** (codex Part 6, Matches, bouts and knife bouts): **d20 + DEX each, no specialties** (Tamsin adds his proficiency: +15, 10 DEX + 5; from day 57); **vital (2 hits) only on a raw 17+ or a win by 5+, otherwise minor (1)**: no location rolls; first to 2 hits takes the round, first to 5 rounds the bout. (Added day 36 after Kell's bout was first run at +6 STR and specialty.)
-- Health numbers and steps (5.0 Fine, 4.0 Grazed, 3.0 Hurt, 2.0 Badly hurt, 1.0 Down; halves), bigger tracks, Down (codex house rule 4; Part 6, Breaking and Down).
+- Health numbers and steps (50 Fine, 40 Grazed, 30 Hurt, 20 Badly hurt, 10 Down; halves), bigger tracks, Down (codex house rule 4; Part 6, Breaking and Down).
 
 **9. After the beat, then the reply** (fight card §8-§9).
 - **Count, for each person, in their Full kit row** (counts; the history goes to `inventory.md`, Ammo and condition log): ammo (packs: hot-shot 30, las 45), Vigil's heat (vent at 3), every
@@ -123,7 +123,7 @@ Then roll.
   out of character saying what it is. Day log lines go in **time order**.
 
 **10. When the fight ends.**
-- **Down enemies:** d6 each (1-3 dead, 4-6 alive; +2 for limb-shot-only Downs), **only for those who stopped at exactly 1.0**: an enemy taken below 1.0 or hit again while Down is already dead (day 48). Codex Part 6, Breaking and Down; house rule 4.
+- **Down enemies:** d6 each (1-3 dead, 4-6 alive; +2 for limb-shot-only Downs), **only for those left at 1-10 HP**: an enemy taken to 0 or less, or hit again while Down, is already dead (day 48). Codex Part 6, Breaking and Down; house rule 4.
 - **Loot every body, the full count:** every gun, blade, armour piece, grenade and charge, coin, and anything odd (codex
   Part 8, Loot: the two rare rolls). **Food too (the random item's 11-12, in a pocket): a cultist's is untested; roll its taint d6 hidden into `dm-notes.md` (codex Part 8, Loot, Food on a body; day 54).** The player wants the whole haul listed, not a short pick. Loot lines go on the sheet.
 - **Reps** into the day log (kills, hits, orders, successful rolls). **Full kit and the crate** updated.

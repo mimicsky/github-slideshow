@@ -2,7 +2,7 @@
 
 Item rules for this category. General rules (heat, hot-shot, drop-prone, going Down, ammo crates) are in DND_CODEX Part 8, **Gear rules**.
 
-**Strength behind the blow:** anyone with **STR 50+** drives a melee or thrown weapon from this file **one armour step further** than its entry says (power weapons: **two steps a hit**) (DND_CODEX Part 8, Armour). **Every weapon in this file has [Heavy Attack](abilities.md#heavy-attack)** (the defender +3 to parry, no block, and a hit goes one armour step further and drops two steps). **Every power weapon in this file has [Field Burst](abilities.md#field-burst)** (one swing: +1 step, knocks him back, then the field is off a beat; day 47). **Every light blade in this file (knives, shanks, hatchets, hand axes) has [Throw](abilities.md#throw)** (out to ~10 m at -2; then it's on the floor; day 47). **Every chain weapon in this file has [Saw Lock](abilities.md#saw-lock)** (on a block, a STR contest: rip his weapon away, or jam your chain; day 47). Other gear abilities (Wide Slash and the rest): each entry's **Abilities:** line, and `abilities.md`.
+**Strength behind the blow:** anyone with **STR 50+** drives a melee or thrown weapon from this file **+2 AP** than its entry says (power weapons: **10 more HP a hit**) (DND_CODEX Part 8, Armour). **Every weapon in this file has [Heavy Attack](abilities.md#heavy-attack)** (the defender +3 to parry, no block, and a hit gets +2 AP and does 10 more HP). **Every power weapon in this file has [Field Burst](abilities.md#field-burst)** (one swing: +10 HP, knocks him back, then the field is off a beat; day 47). **Every light blade in this file (knives, shanks, hatchets, hand axes) has [Throw](abilities.md#throw)** (out to ~10 m at -2; then it's on the floor; day 47). **Every chain weapon in this file has [Saw Lock](abilities.md#saw-lock)** (on a block, a STR contest: rip his weapon away, or jam your chain; day 47). Other gear abilities (Wide Slash and the rest): each entry's **Abilities:** line, and `abilities.md`.
 
 ## Hive shank
 
@@ -55,7 +55,7 @@ chem-doctors** (cultists, raiders, pirates).
 - **Stab only, can't block or parry at all.** **Long: +1 to strike first.** Melee chains of up to 2.
 - **The needle:** **through flak on a solid hit; carapace on a raw 19-20** (it finds a gap).
 - **Injection:** any hit that gets through **drives in one dose** of whatever is loaded, and it does
-  what it does: a toxin (CON save or drop a step), a paralytic (CON save or lose the next beat), a combat
+  what it does: a toxin (CON save or lose 10 HP), a paralytic (CON save or lose the next beat), a combat
   drug or cult drug forced into an enemy (its effect and its backfire), or a stimm into an ally. **The
   barrel holds 3 doses**; refilling it takes a beat.
 - **Glass barrel:** on a natural 1 it cracks, and **the wielder gets a dose** of what's in it.
@@ -83,7 +83,7 @@ cut from rail plate, with rivet heads for spikes. A light weapon: melee chains o
 
 **Saw-cleaver** (common, 0.5 TV; black market; player design, Ash on Ostrava day 44). A crate-cutter's
 circular saw blade bolted to a handle, unpowered and toothed. One hand; melee chains of up to 2.
-- **Nasty on flesh:** a hit on someone in flak or less **drops one extra step**; through flak on a solid hit.
+- **Nasty on flesh:** a hit on someone in flak or less **does 10 more HP**; through flak on a solid hit.
 - **Stuck:** a hit on carapace or heavier doesn't get through, and the teeth bite into the plate: **you lose
   your next swing** pulling it free (or let it go).
 - **Slow:** defenders get +1 to block or parry it.
@@ -118,7 +118,7 @@ anyone big and poor.
 - **Through flak on any hit; through carapace on a raw 18+.**
 - **Top-heavy:** defenders get **+1** to block or parry it.
 - **Scrap:** on a **natural 1** the weld cracks and the head **flies off ~3 m** in the direction of the swing
-  (anyone there makes a dive or drops a step); what's left is a heavy pipe.
+  (anyone there makes a dive or loses 10 HP); what's left is a heavy pipe.
 
 **Abilities:** [Wide Slash](abilities.md#wide-slash).
 
@@ -134,7 +134,7 @@ flak, weak against carapace. A knife breaks on a natural 1.
 forged plasteel, wavy blade, thrown ~10 m. Easily through flak; through carapace
 on a solid hit (beats the target's roll by 3+). The wavy wound is hard to close:
 treating it is at -2, and if it is untreated by the end of the fight the target
-drops one health step. A knife is lost (dropped, not broken) only on a natural 1.
+loses 10 HP. A knife is lost (dropped, not broken) only on a natural 1.
 **Forging:** 1 plasteel ingot makes 6 in a day at a forge, with the smith's roll:
 success 6; near miss 4; fail, the ingot is wasted; natural 20, 6 masterwork
 (+1 to throw).
@@ -207,7 +207,7 @@ from the base to the point, fed by a screw-in vial in the pommel (1 dose). The
 hilt is a skeleton throwing-knife frame wrapped in olive-green cord, so it is
 easily made. The thin blade finds gaps: through flak easily, through carapace on a
 solid hit. **Injection:** any hit that wounds delivers the vial, and the liquid
-does what it does: a toxin (CON save or drop a health step), a paralytic (CON
+does what it does: a toxin (CON save or lose 10 HP), a paralytic (CON
 save or can't move or act next beat), or a stimm or antitoxin into an ally. Swapping
 the vial takes a beat. Throwable, about 8 m; it still injects on a hit, but a
 natural 1 on the throw cracks the vial. Vials: toxin 1 TV, paralytic 1.5 TV
@@ -224,7 +224,7 @@ monomolecular edge beats the injector stiletto's thin blade; re-tuned with the p
 
 **Toxin needle-blade** (rare, 8 TV; black market; Ash on Ostrava, day 34, DM default; the player may change it).
 A **light** blade (chains 3). A hit that gets through armour also forces a **CON save against 15, or the toxin
-drops them one more step**. A medic can refill it with something else (a sedative: fail and they go Down,
+loses 10 more HP**. A medic can refill it with something else (a sedative: fail and they go Down,
 asleep, alive). Nessa's (campaign sheet).
 
 ## Combat axe
@@ -245,7 +245,7 @@ of Khorne's Berzerkers, who love them; Imperial forges make them too.
 - **Two-handed and heavy:** melee chains of up to **2**. **STR 30+,** or -2 on every swing.
 - **Teeth:** **through heavy carapace on any hit; ceramite on a solid hit; power armour on a raw 18+** (it
   chews through).
-- **Gore:** a hit on someone in flak or less **drops one extra step.**
+- **Gore:** a hit on someone in flak or less **does 10 more HP.**
 - **Heavy:** defenders get **+1** to block or parry it. **Loud:** everyone nearby hears it running.
 - **Natural 1:** the chain throws a tooth and stalls; **a beat to rev it back up.**
 
@@ -300,7 +300,7 @@ stud on the haft, and the blade **punches forward** into whatever it's already i
 - **Two-handed and heavy:** melee chains of up to **2**. **STR 30+**, or -2 on every swing.
 - **Head:** through flak on any hit; through carapace on a solid hit.
 - **Punch** (after a hit, **once a beat**: the ram re-pressurises): the hit **gets through one armour tier more**
-  (carapace on any hit, heavy carapace on a solid hit) **and drops one extra step.** **6 punches a pressure
+  (carapace on any hit, heavy carapace on a solid hit) **and does 10 more HP.** **6 punches a pressure
   canister** (~0.5 TV; swapping one takes a beat).
 - **Breaching:** a punched blow wrecks locks and hinges: **+2 on STR rolls to force doors and hatches.**
 - **Natural 1 on a punched swing:** the ram jams; no punch until it's cleared (a beat).
@@ -312,7 +312,7 @@ stud on the haft, and the blade **punches forward** into whatever it's already i
 
 **Thunder hammer, intact** (rare, 50 TV): two-handed, devastating. Every hit
 goes through power armour and staggers. **Thunderclap (session 9): every hit
-discharges the field: the target drops two health steps and is knocked flat, with
+discharges the field: the target loses 20 HP and is knocked flat, with
 anyone right next to them.** Slow: defenders get +2 to block or parry it.
 
 **Abilities:** [Wide Slash](abilities.md#wide-slash).
@@ -322,9 +322,9 @@ anyone right next to them.** Slow: defenders get +2 to block or parry it.
 **Thunder hammer, one-handed officer's pattern** (player design, Ash on Ostrava
 session 9; rare, 45 TV; Munitorum (Commissariat issue), Mechanicus, Ecclesiarchy).
 Made for commissars, Interrogators, Inquisitors and their like; pairs with a pistol
-or a storm shield. **Every hit goes through power armour, drops the target one step
+or a storm shield. **Every hit goes through power armour, costs them 10 HP
 and staggers them (-2 on their next roll).** **Thunderclap, once a fight:** the
-wielder releases the full field on a hit: **two steps, and knocked flat.** Lighter
+wielder releases the full field on a hit: **10 more HP, and knocked flat.** Lighter
 than the two-handed hammer: defenders get only **+1** to block or parry. Carrying one
 marks the bearer as someone important.
 
@@ -350,8 +350,7 @@ Sororitas**; anyone else holding one will be asked how they came by it.
 - **Uncharged:** a heavy edge: **through flak on any hit, through carapace on a solid hit.**
 - **Ceramite blade:** never breaks; can block a chainsword or a power weapon without being cut.
 - **Charge:** spend a beat charging the field (you can still defend that beat, but not strike).
-  **For the next 3 swings it hits as a power weapon** (through power armour) **and a hit drops one
-  extra step.** Then the field vents, and it needs another beat to charge again. Charged swings come off its cell
+  **For the next 3 swings it hits as a power weapon** (through power armour) **and a hit does 10 more HP.** Then the field vents, and it needs another beat to charge again. Charged swings come off its cell
   (**30 a cell**, codex, Power cells).
 - **Heavy:** defenders get **+1** to block or parry it.
 
@@ -369,8 +368,7 @@ grip that wakes the power field.** Carried by **high authority** (Inquisitors, l
 - **Unpowered:** a superb edge: through flak on any hit, **through carapace on a solid hit.**
 - **Field on (the stud, no beat to wake it):** it hits as a **power weapon** (through power armour). **30
   swings in power mode per cell** (codex, Power cells); recharge at a coupling.
-- **Shred:** a hit that gets through armour forces a **CON save against 13, or the target drops one more
-  step** as the teeth tear.
+- **Shred:** a hit that gets through armour forces a **CON save against 13, or the target loses 10 more HP** as the teeth tear.
 - **Ceramite blade:** never breaks; can block a chainsword or a power weapon without being cut.
 
 **Abilities:** [Wide Slash](abilities.md#wide-slash) (when swung two-handed).
@@ -383,7 +381,7 @@ skull-in-cog of the Machine God at its heart. It is a key and a tool as much as 
 - **Two hands** (a tech-priest with a servo-arm can hold it in one); melee chains of up to **2**.
 - **Power field:** with the field on, it **hits as a power weapon** (through power armour). Power cells as usual
   (**30 power-mode swings a cell**; codex, Power cells).
-- **Machine-breaker:** a hit on a **servitor, machine or vehicle drops one extra step.**
+- **Machine-breaker:** a hit on a **servitor, machine or vehicle does 10 more HP.**
 - **Key and tool:** the haft carries a data-spike and interface ports. **In a tech-priest's hands, +2 on rolls to
   repair, override, open or command machines** (doors, cogitators, servitors) it can touch.
 - Carrying one without the Mechanicus's blessing is theft from the Machine God; tech-priests take it personally.
@@ -393,7 +391,7 @@ skull-in-cog of the Machine God at its heart. It is a key and a tool as much as 
 ## Paired transonic blades
 
 **Paired transonic blades** (rare, 30 TV): two weapons (dual-wielding: +1 swing and +1 on attacks; codex house rule 5).
-Resonance: after the first hit on a target, its armour counts one step lighter
+Resonance: after the first hit on a target, its armor counts 2 lower
 against them.
 
 ## Blaze force sword / greatsword
@@ -435,7 +433,7 @@ cracks, and it's only a knife until a new one is wired in. Poor cult and raider 
 sword hammered out of scrap, Catachan-style (it **hits like a short sword**, through flak on any hit and
 carapace on a solid hit, but **draws and works like a knife**), with a psychic crystal set into the guard. In a
 psyker's hands it's a focus: **it counts as a psyker melee weapon** (Warp Slash) and it **burns warp-things**
-(a hit on a daemon drops one extra step). **Unstable crystal: +1 to the Perils trigger range** on charged
+(a hit on a daemon does 10 more HP). **Unstable crystal: +1 to the Perils trigger range** on charged
 powers. **Natural 1:** the crystal cracks; it's just a short sword until it's re-set.
 
 ## Psykana force stave (issue)
@@ -562,7 +560,7 @@ knuckles like claws, each sheathed in a power field. Fast for a power weapon: no
 +2 for defenders, and the claws go **through power armour on a solid hit**,
 carapace on any hit. **Charge and expel:** the bearer can spend a beat charging
 the claws (they hum and glow); the next stab that lands **expels the stored
-power into the target**, who drops **one extra health step**. One charge held at
+power into the target**, who loses **10 more HP**. One charge held at
 a time; it fades at the end of the fight. Charging in the open is a beat not spent
 fighting, and the glow gives the bearer away in the dark.
 
@@ -570,8 +568,7 @@ fighting, and the glow gives the bearer away in the dark.
 
 **Shock maul** (uncommon, 7 TV; Munitorum, black market, Free Traders; Arbites and Guard provost issue). A
 heavy club with a shock field in the head. Melee uses **STR** (house rule 5). **A hit that lands also stuns
-for 1 beat** (no block, parry or shot), **even if armour stops the blow**; a hit that gets through armour
-drops a step as usual. **Machines** (Skitarii, servitors) take it **one step harder** (bestiary, Skitarius).
+for 1 beat** (no block, parry or shot), **even if armour stops the blow**; a hit that gets through armour does its normal damage. **Machines** (Skitarii, servitors) take it **for 10 more HP** (bestiary, Skitarius).
 
 ## Shock baton (Arbites)
 
@@ -600,7 +597,7 @@ round the outside of the fist.
 - **Punches hit like a chain weapon.** It's worn: **it can't be disarmed.** **A grab with it chews:** a grapple hit
   counts as a chain hit. **That hand can't hold anything else.**
 - **It runs hot, and any fault bites the wearer:** a **raw 1 on a swing**, roll a **d4**: **3-4 it burns him, 2 it cuts
-  him** (both drop him a step; he fights on); **1 it cuts him and the glove comes off** (a step, and a beat to strap it
+  him** (both cost him 10 HP; he fights on); **1 it cuts him and the glove comes off** (10 HP, and a beat to strap it
   back on).
 
 ## Scrap saw-axe
@@ -608,7 +605,7 @@ round the outside of the fist.
 **Scrap saw-axe** (common, 1.5 TV; black market; player design, Ash on Ostrava day 48; numbers the DM's call). A
 salvaged circular saw bolted onto a length of pipe: a work tool turned weapon. **A button runs it off a las pack** in
 the haft (charged like any las pack). Medium: **chains of 2.**
-- **Running** (the button is free): **good on meat:** against **no armour or flak, a hit drops an extra step.** **Bad on
+- **Running** (the button is free): **good on meat:** against **no armour or flak, a hit does 10 more HP.** **Bad on
   armour:** the blade skates off plate, so **carapace and heavier shrug it, even on a solid hit, and it doesn't count
   toward wear-down** (the player, day 48).
 - **A las pack runs it ~10 beats.** Flat, it's a **pipe club** with a blade on it (hits like a club).
@@ -644,7 +641,7 @@ The blunt list was the thinnest in the enemy rolls (6 weapons). Drafted by the D
 
 ## Cosh, 'Quiet Night' pattern
 
-**Cosh, 'Quiet Night' pattern** (common, 0.25 TV; black market; day 48). A leather sap weighted with shot. **+3 to keep it hidden.** **From behind, on someone unaware** (they can't act or defend against him): **one blow knocks them out, no roll: Down at 1.0, alive.** In an open fight it's a poor weapon: **a hit is half a step (0.5)** (DM default, day 48); flak shrugs it. *Who carries it: cultist, pirate, raider.*
+**Cosh, 'Quiet Night' pattern** (common, 0.25 TV; black market; day 48). A leather sap weighted with shot. **+3 to keep it hidden.** **From behind, on someone unaware** (they can't act or defend against him): **one blow knocks them out, no roll: Down at 1.0, alive.** In an open fight it's a poor weapon: **a hit is 5 HP** (DM default, day 48); flak shrugs it. *Who carries it: cultist, pirate, raider.*
 
 ## War hammer, 'Forge Anvil' pattern
 
@@ -668,15 +665,15 @@ it** unless the hit is solid. *Who carries it: commoner, cultist, pirate, raider
 
 ## Scrap thunder hammer
 
-**Scrap thunder hammer** (uncommon, 6 TV; black market; the player's pick, day 48). A two-handed sledge with a jury-rigged power field, wired to **a station power cell** (the salvage part) strapped to the haft. **Two hands, STR 30+; slow: -1 to strike first.** It hits as a sledgehammer (through flak; carapace on a solid hit), and **on every hit, a d6: 4-6 the field fires: through carapace on any hit, and the target is knocked flat.** **10 field hits per cell.** **Scrap quirk: a natural 1 on a swing shorts it: the wielder takes half a step (0.5) and the field is dead for the fight.** *Who carries it: cultist, raider.*
+**Scrap thunder hammer** (uncommon, 6 TV; black market; the player's pick, day 48). A two-handed sledge with a jury-rigged power field, wired to **a station power cell** (the salvage part) strapped to the haft. **Two hands, STR 30+; slow: -1 to strike first.** It hits as a sledgehammer (through flak; carapace on a solid hit), and **on every hit, a d6: 4-6 the field fires: through carapace on any hit, and the target is knocked flat.** **10 field hits per cell.** **Scrap quirk: a natural 1 on a swing shorts it: the wielder takes 5 HP and the field is dead for the fight.** *Who carries it: cultist, raider.*
 
 ## Flanged mace (scrap)
 
-**Flanged mace (scrap)** (common, 0.25 TV; black market; the player's pick from his picture, day 48). A rebar haft with flanges cut from a hatch plate and welded on. **A solid hit goes one armour step further** than a club would. **Scrap quirk: when a hit lands on carapace or heavier, a d6: on a 1 a flange tears off, and it's a plain club for the rest of the fight.** *Who carries it: cultist, pirate, raider.*
+**Flanged mace (scrap)** (common, 0.25 TV; black market; the player's pick from his picture, day 48). A rebar haft with flanges cut from a hatch plate and welded on. **A solid hit gets +2 AP** than a club would. **Scrap quirk: when a hit lands on carapace or heavier, a d6: on a 1 a flange tears off, and it's a plain club for the rest of the fight.** *Who carries it: cultist, pirate, raider.*
 
 ## Spiked club (scrap)
 
-**Spiked club (scrap)** (common, 0.1 TV; black market; the player's pick from his picture, day 48). A table leg or a length of pipe driven full of rusty nails and bound with wire. **Against no armour, a hit drops an extra step.** **Rusty: anyone it hits makes a CON save vs 13 or the wound festers: sickened, -1 on all rolls until treated (an antitoxin or a medic's care)** (the player, day 48). **Scrap quirk: on a hit, a d6: on a 1 it sticks in them, and it takes a beat to wrench it free.** *Who carries it: commoner, cultist, raider.*
+**Spiked club (scrap)** (common, 0.1 TV; black market; the player's pick from his picture, day 48). A table leg or a length of pipe driven full of rusty nails and bound with wire. **Against no armour, a hit does 10 more HP.** **Rusty: anyone it hits makes a CON save vs 13 or the wound festers: sickened, -1 on all rolls until treated (an antitoxin or a medic's care)** (the player, day 48). **Scrap quirk: on a hit, a d6: on a 1 it sticks in them, and it takes a beat to wrench it free.** *Who carries it: commoner, cultist, raider.*
 
 ## Ball mace (scrap)
 
@@ -684,15 +681,15 @@ it** unless the hit is solid. *Who carries it: commoner, cultist, pirate, raider
 
 ## War maul, Militarum pattern (two-handed)
 
-**War maul, Militarum pattern (two-handed)** (uncommon, 4 TV; Munitorum, black market, Free Traders; Militarum standard, the player's pick from his picture, day 48). Guard issue for assault and penal troops: a great square-headed hammer on an iron haft. **Two hands, STR 30+** (under it, -2 on swings). **Through flak, and through carapace on a solid hit; a solid hit drops an extra step** (2 in all). **Slow: -1 to strike first.** *Who carries it: traitor, traitor_elite.*
+**War maul, Militarum pattern (two-handed)** (uncommon, 4 TV; Munitorum, black market, Free Traders; Militarum standard, the player's pick from his picture, day 48). Guard issue for assault and penal troops: a great square-headed hammer on an iron haft. **Two hands, STR 30+** (under it, -2 on swings). **Through flak, and through carapace on a solid hit; a solid hit does 10 more HP**. **Slow: -1 to strike first.** *Who carries it: traitor, traitor_elite.*
 
 ## Morning star, Militarum pattern
 
-**Morning star, Militarum pattern** (common, 1.5 TV; Munitorum, black market; Militarum standard, the player's pick from his picture, day 48). Guard issue: a spiked iron ball on a steel haft, one-handed. **Against no armour or flak, a hit drops an extra step.** **A solid hit staggers: -1 on their next roll.** Carapace shrugs it (wear-down). *Who carries it: pirate, traitor.*
+**Morning star, Militarum pattern** (common, 1.5 TV; Munitorum, black market; Militarum standard, the player's pick from his picture, day 48). Guard issue: a spiked iron ball on a steel haft, one-handed. **Against no armour or flak, a hit does 10 more HP.** **A solid hit staggers: -1 on their next roll.** Carapace shrugs it (wear-down). *Who carries it: pirate, traitor.*
 
 ## Officer's pernach (winged mace with a rank banner), Militarum pattern
 
-**Officer's pernach (winged mace with a rank banner), Militarum pattern** (uncommon, 4 TV; Munitorum: issued to sergeants and officers; Militarum standard, the player's design from his picture, day 48). A winged flanged mace, a mark of rank, one-handed. **A solid hit goes one armour step further** (the flanges). **Built in** (its slots are taken):
+**Officer's pernach (winged mace with a rank banner), Militarum pattern** (uncommon, 4 TV; Munitorum: issued to sergeants and officers; Militarum standard, the player's design from his picture, day 48). A winged flanged mace, a mark of rank, one-handed. **A solid hit gets +2 AP** (the flanges). **Built in** (its slots are taken):
 - **Light and balanced: it chains up to 3 swings a beat**, as a light weapon (the player, day 48; 3, not his first 4).
 - **Ergo grip:** never slips; **-2 to disarm him.**
 - **A cloth banner** on a short staff fixed at the butt. **While he's up, his group reads its break check one closer to fighting on** (as Brave for the whole group: surrender 1-9, fight on 10-17, run 18-20; it doesn't stack with Brave). **No bonus to orders** (the player, day 48: 'that's a lil op').
@@ -709,15 +706,15 @@ Real blades done as Forge patterns. **Weight sets Handling and chains** (codex G
 
 ## Knuckle knife, 'Forge Trench' pattern
 
-**Knuckle knife, 'Forge Trench' pattern** (uncommon, 1 TV; based on the trench knife with a knuckle guard; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **Fist-tight:** it **can't be knocked from his hand.** **A knuckle punch at the end of every chain** (as the spike guard: a hit drops no step, it staggers, -1 on their next roll; one end-of-chain strike a chain).
+**Knuckle knife, 'Forge Trench' pattern** (uncommon, 1 TV; based on the trench knife with a knuckle guard; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **Fist-tight:** it **can't be knocked from his hand.** **A knuckle punch at the end of every chain** (as the spike guard: a hit does no damage, it staggers, -1 on their next roll; one end-of-chain strike a chain).
 
 ## Dirk, 'Forge Thistle' pattern
 
-**Dirk, 'Forge Thistle' pattern** (common, 1 TV; based on the dirk; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **A thrusting blade:** **a solid hit finds a gap: one armour step further** than it would otherwise get.
+**Dirk, 'Forge Thistle' pattern** (common, 1 TV; based on the dirk; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **A thrusting blade:** **a solid hit finds a gap: +2 AP**.
 
 ## Tiger claws, 'Forge Tigris' pattern
 
-**Tiger claws, 'Forge Tigris' pattern** (uncommon, 1.5 TV; based on the bagh nakh; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **Worn on the hand:** they **can't be disarmed;** **+3 to keep them hidden.** **Against no armour a hit drops an extra step;** flak and anything heavier shrugs them.
+**Tiger claws, 'Forge Tigris' pattern** (uncommon, 1.5 TV; based on the bagh nakh; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **Worn on the hand:** they **can't be disarmed;** **+3 to keep them hidden.** **Against no armour a hit does 10 more HP;** flak and anything heavier shrugs them.
 
 ## Kukri, 'Forge Bend' pattern
 
@@ -757,7 +754,7 @@ Real blades done as Forge patterns. **Weight sets Handling and chains** (codex G
 
 ## Scimitar, 'Forge Crescent' pattern
 
-**Scimitar, 'Forge Crescent' pattern** (common, 1.5 TV; based on the scimitar; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **The curved slash:** **against no armour or flak a hit drops an extra step;** but **it gets through one armour step less** than it would otherwise.
+**Scimitar, 'Forge Crescent' pattern** (common, 1.5 TV; based on the scimitar; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **The curved slash:** **against no armour or flak a hit does 10 more HP;** but **it gets -2 AP**.
 
 ## Claymore greatsword, 'Forge Cairn' pattern
 
@@ -773,7 +770,7 @@ The player's second list, day 48: the same weight rules as the Forge blades abov
 
 ## Butcher's cleaver (scrap)
 
-**Butcher's cleaver (scrap)** (common, 0.1 TV; based on a butcher's cleaver; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **A kitchen chopper:** **against no armour a hit drops an extra step;** flak and heavier shrug it. **Can be thrown once** (~5 m; then it's on the floor).
+**Butcher's cleaver (scrap)** (common, 0.1 TV; based on a butcher's cleaver; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **A kitchen chopper:** **against no armour a hit does 10 more HP;** flak and heavier shrug it. **Can be thrown once** (~5 m; then it's on the floor).
 
 ## Billhook (scrap)
 
@@ -841,7 +838,7 @@ The player's second list, day 48: the same weight rules as the Forge blades abov
 
 ## Danish axe, 'Forge Jarl' pattern
 
-**Danish axe, 'Forge Jarl' pattern** (uncommon, 3 TV; based on the Danish long axe; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Heavy (two-handed):** Handling -2, chains of 2, STR. **Long haft, big bit:** **+1 to strike first;** **a Heavy Attack goes one armour step further.**
+**Danish axe, 'Forge Jarl' pattern** (uncommon, 3 TV; based on the Danish long axe; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Heavy (two-handed):** Handling -2, chains of 2, STR. **Long haft, big bit:** **+1 to strike first;** **a Heavy Attack gets +2 AP.**
 
 ## Mechanicus quarterstaff, 'Forge Rod' pattern
 

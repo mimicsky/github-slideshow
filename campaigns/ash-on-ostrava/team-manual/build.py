@@ -5,7 +5,7 @@ bench.json = every weapon in weapons.json, its slots, and every part that fits (
 import json, re, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); C = os.path.dirname(H); R = os.path.dirname(os.path.dirname(C))
 sys.path[:0] = [H, R + '/wh40k_gear']
-import attachments as AT, crew, story
+import attachments as AT, crew, story, moves
 norm = lambda s: re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
 STATS = ['STR', 'DEX', 'CON', 'INT', 'WIS', 'CHA']
 # ---------- crew
@@ -17,7 +17,7 @@ for l in sheet[sheet.index('| | STR | DEX |'):].split('\n')[2:]:
 tr = re.search(r'\| Stats \(levels 1-100\) \| (.+)', sheet).group(1)
 rows['Tamsin'] = ([float(re.search(s + r' \*\*([\d.]+)\*\*', tr).group(1)) for s in STATS], re.search(r'\| Health \| (.+)', sheet).group(1))
 for n in ('Joren', 'Dannel'):
-    m = re.search(n + r' STR ([\d.]+) / DEX ([\d.]+)', sheet); rows[n] = ([float(m.group(1)), float(m.group(2)), None, None, None, None], '50 HP (Fine)')
+    m = re.search(n + r' STR ([\d.]+) / DEX ([\d.]+)', sheet); rows[n] = ([float(m.group(1)), float(m.group(2)), None, None, None, None], '55/55 HP (Fine)')      # CON not tested: taken as 10 to 19
 day, tal = max(((int(m.group(1)), m.group(0)) for m in re.finditer(r'\*\*Day (\d+) tally.+', arch)), key=lambda x: x[0])
 def grew(name):
     if name == 'Tamsin': s = tal[tal.index('**Tamsin:**'):tal.index('**Crossings')]; s = re.sub(r'\([^()]*\)', '', s)
@@ -62,6 +62,7 @@ for it in WE['items']:
     if w: guns.append(dict(n=it['n'], k=it.get('k', ''), c=it['c'], r=it['r'], p=it['p'], s=it['s'], d=it['d'], **w))
 by = {g['n']: i for i, g in enumerate(guns)}
 own = []
+KIT = {p['id']: [g[1] + ' ' + (g[5]['Kind'] if len(g) > 5 and g[5].get('Kind') else guns[by[g[1]]]['k'] if g[1] in by else '') for g in p['guns']] + [g[1] + ' ' + (guns[by[g[1]]]['k'] if g[1] in by else '') for g in p['melee']] + [str(x) for x in p['armor'] + p['carry']] for p in crew.P}     # for their moves
 for p in crew.P:
     for L in (p['guns'], p['melee']):
         for g in L:
@@ -82,8 +83,9 @@ LASONLY = sorted(a[0] for a in AT.A if a[4] and a[4] & {'lp', 'lr'} and a[5] and
 json.dump(dict(parts=parts, fits=fits, hot=hots, guns=guns, own=own, order=order, main=main, names={s: (lambda x: x[0].upper() + x[1:])(NAMES.get(s, s)) for s in order}, ch=WE['ch'],
      blocks={k: sorted(v) for k, v in AT.BLOCKS.items()}, excl={k: sorted(set(AT.EXCLUDES.get(k, ())) | (set(LASONLY) if k == 'a_hotshot' else set()) | ({x for x in AT.GODS if AT.GODS[k] != AT.GODS[x]} if k in AT.GODS else set())) for k in {**AT.EXCLUDES, **AT.GODS, 'a_hotshot': 0}}, opens={k: list(v) for k, v in AT.OPENS.items()}, scopes=['tele', 'c_lrscope']), open(H + '/bench.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for p in crew.P:
-    st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/50)? HP \((\w[\w ]*)', hp)
-    p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(2); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
+    st, hp = rows[p['name'].split('-')[0] if p['name'] != 'Ferro-Ashe' else 'Ferro-Ashe']; m = re.search(r'(\d+)(?:/(\d+))? HP \((\w[\w ]*)', hp); p['mx'] = int(m.group(2) or 50)
+    p['life'], p['want'] = story.LIFE[p['id']]; p['st'] = st; p['hp'] = int(m.group(1)); p['hs'] = m.group(3); p['grew'] = grew(p['name']); p['traits'] = [[t, crew.TRAITS[t], int(t in crew.BAD)] for t in p['traits']]
+for p in crew.P: p['moves'] = [[n, d[0].upper() + d[1:] + '.', w[0].upper() + w[1:] + '.'] for n, d, w in moves.have(' | '.join(KIT[p['id']]), p['st'][1] or 0, p['st'][0] or 0)]      # the player, day 60
 import feel
 for p in crew.P: p['feel'] = feel.feel(p['id'], [q['id'] for q in crew.P])      # how they feel about the team
 json.dump(dict(asof=crew.AS_OF, where=crew.WHERE, day=day, new=story.NEW, bar=story.BAR, close=story.CLOSE, crew=crew.P), open(H + '/crew.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

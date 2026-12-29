@@ -122,7 +122,7 @@ The vehicle d6, as any league ([vehicles.md](vehicles.md)). **A Sagitaur or a La
 | **HYLas rotary cannon** | 6 | 2d6 + 5 | 6 | suppresses |
 | **Ion beamer** | 9 | 2d6 + 5 | 1 | a straight line, as the plasma beamer; nothing past ~40 m |
 | **Magna-rail rifle** | 15 | 4d6 + 8 | 1 | goes through you and into whoever's behind; 3 hull points |
-| **Magna-coil rifle** | 12 | 3d6 + 4 | 1 | the distance counts one step nearer; cover doesn't count |
+| **Magna-coil rifle** | 12 | 3d6 + 4 | 1 | the distance counts one band nearer; cover doesn't count |
 | **Missile launcher** | 4 | 2d6 + 3 | 1 | a frag, everyone within ~4 m; at a vehicle a krak, AP 13, 4d6 + 8, 2 hull points |
 | **APM launcher** | 5 | 2d6 + 5 | 1 | everyone within ~4 m; or smoke, or a hole in a wall |
 | **Bolt cannon** | 10 | 3d6 + 6 | 3 | suppresses; 1 hull point a hit |
@@ -256,5 +256,5 @@ The bigger fights, and the vehicles (80-150 fights a line). **The whole Light** 
 - **The grudge is what hurts:** with it, twice as many of ours went Down.
 - **Who starts it matters more than anything.** So talk, even if you mean to fight.
 - **Where the seven didn't beat a vehicle, they mostly had to leave:** nobody there could hurt it. Bring Tavi.
-- **In the first tries** three Hearthguard couldn't be hurt by most of our guns, and won every time. They've lost a step of armour. And 24 scouts beat the whole Light three times in four, so **scouts always come at x1.**
+- **In the first tries** three Hearthguard couldn't be hurt by most of our guns, and won every time. They've lost a tier of armor. And 24 scouts beat the whole Light three times in four, so **scouts always come at x1.**
 - **Left out of the script:** the talking, our own medic past Sallow, buying them off, the ship's turret and the Valk, picking the ground, which League it is.

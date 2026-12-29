@@ -12,7 +12,7 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 **Heavy bolter, Guard pattern** (rare, 40 TV with one belt; belts 10 TV; Munitorum, black market, Free Traders;
 crew-served; rules written with the player, Ash on Ostrava day 47, audit C14). The Imperial Guard's heavy bolter, a
 human weapon (the Astartes one is a legendary trophy: bolt.md).
-- **Bolts:** through everything up to power armour (as any bolter); **heavy bolts (.998: [bolt.md](bolt.md#heavy-bolt-rounds-998)): a hit drops one extra step.**
+- **Bolts:** through everything up to power armour (as any bolter); **heavy bolts (.998: [bolt.md](bolt.md#heavy-bolt-rounds-998)): a hit does 10 more HP.**
 - **Strings up to 6, no hit bonuses in the string** (misses still -1).
 - **Braced or on its tripod only:** setting the tripod up or folding it is a main thing; he can't move while firing.
   **Recoil 2 braced, 0 on the tripod.**
@@ -81,16 +81,16 @@ vent): **with the spare barrel it carries, a beat; with no spare, it has to cool
 special belt beside a standard one and switch with the lever.) A standard belt is common, ~1 TV.
 - **Hollow point stubber belt** (uncommon, 2 TV; Munitorum, black market, Free Traders; **renamed by the player, day 47: was
   the 'man-stopper belt'**, so 'man-stopper' can keep its 40k meaning on shotgun shells): expanding rounds.
-  Against **flak or less**, a **solid hit drops one extra step**. They flatten on hard plate:
+  Against **flak or less**, a **solid hit does 10 more HP**. They flatten on hard plate:
   **carapace and heavier shrug them** (worse than a standard belt against armour).
 - **Inferno belt** (uncommon, 3 TV; Munitorum, Mechanicus, Free Traders): incendiary rounds, the
   Kasr Nocturne Ember's ignite: **a hit on a raw 17+ sets the target alight** (next beat they spend it
-  putting the fire out or drop a step; anything flammable nearby can catch). Armour as a standard belt.
+  putting the fire out or lose 10 HP; anything flammable nearby can catch). Armour as a standard belt.
 - **Tungsten-core belt** (rare, 6 TV; Munitorum, Mechanicus, Free Traders): armour-piercing.
   **Gets through heavy carapace at any range** (the standard belt's weakness); ceramite-forged and
   power armour still shrug it (wear-down applies).
 - **Hellfire belt** (rare, 10 TV; Mechanicus, Free Traders): bio-acid rounds, the Hellfire rule:
-  **a hit that gets through also forces a CON save against 10, or the target drops one more step** (10, not 15: the
+  **a hit that gets through also forces a CON save against 10, or the target loses 10 more HP** (10, not 15: the
   player, day 47, so a string doesn't kill outright; the same as hellfire shells).
   Armour as a standard belt.
 
@@ -132,10 +132,10 @@ Free Traders; **Hellstrike missiles ~8 TV each**; a Valkyrie rocket pod, 20 TV, 
 shoulder tube the size of a man, built for an Ogryn, that fires **the Valkyrie's own Hellstrike missiles**. **Its own numbers (day 60; they win over the words above):** Handling -4, range 100 m.
 - **Brutes only: STR 50+.** Anyone weaker can only fire it from a mount (a vehicle, a sandbagged tripod), at -3.
 - **One missile, one shot;** reloading the tube takes a beat. No strings.
-- **Hellstrike:** the target is hit **through power armour and light vehicles and drops two steps.** The
-  blast catches everyone else within **~4 m**: a **dive (DEX) or drop a step.**
-- **Arming distance ~10 m:** closer than that the warhead doesn't arm; it's a hard hit, one step, no blast.
-- **Backblast:** anyone **~3 m behind the tube** drops a step. **Loud:** the whole area hears it.
+- **Hellstrike:** the target is hit **through power armour and light vehicles and lose 10 more HP.** The
+  blast catches everyone else within **~4 m**: a **dive (DEX) or lose 10 HP.**
+- **Arming distance ~10 m:** closer than that the warhead doesn't arm; it's a hard hit, plain damage, no blast.
+- **Backblast:** anyone **~3 m behind the tube** loses 10 HP. **Loud:** the whole area hears it.
 
 ## Man-portable multi-laser
 
@@ -162,7 +162,7 @@ braced only, **a pack holds 12 shots**. On the [attachment sheet](attachments.md
 Valkyrie can carry): 6 rockets. Each bursts over its target into a spray of
 bolt rounds: everyone within ~6 m is hit through carapace. Fire 1-2 a pass.
 - **Aiming (DM default, day 47):** the pilot rolls **d20 + DEX** against the hidden number for the spot, like a
-  grenade throw; **miss by 1-2 and it still bursts close, at half effect (half a step, 0.5).**
+  grenade throw; **miss by 1-2 and it still bursts close, at half effect (5 HP, 0.5).**
 - **Reload:** **6 rockets, 12 TV** (rare; Munitorum, Free Traders); reloading takes a landing and ~10 minutes.
 
 ## Valkyrie weapons (day 54)
@@ -192,8 +192,8 @@ instead of its 30-round twin box. **A bolt's punch:** through everything up to s
 (uncommon, 8 TV each; Munitorum, Navy chandlers.) **Hung on a hardpoint, two to a hardpoint; dropped on a pass** over a
 spot the crew can see or has been called (a spotter, a vox). **The drop:** the pilot rolls **d20 + DEX against the hidden
 number for the spot** (like a rocket pod: a grenade's spot numbers, the height counted as the distance).
-- **On the spot (a hit):** **everyone within ~10 m drops two steps; ~10-20 m one step.** Cover that doesn't close over
-  them is gone in the blast; **roofed cover** halves it (one step, then none). **A vehicle on the spot takes 3 hull
+- **On the spot (a hit):** **everyone within ~10 m loses 20 HP; ~10-20 m 10 HP.** Cover that doesn't close over
+  them is gone in the blast; **roofed cover** halves it (10 HP, then none). **A vehicle on the spot takes 3 hull
   points** (an APC or a tank from above); within ~10 m, 1.
 - **Miss by 1-2:** it lands close: **half effect** (one step within ~10 m, half a step out to ~20 m).
 - **Miss by 3+:** off the spot; the DM places it (**it can land on friends**).
@@ -221,8 +221,7 @@ isn't worse than the man-portable one). A lascannon on a heavy tripod. Set up in
 with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -4, range 300 m.
 - **Strings up to 3** (heavy, slow-firing shells). **Braced or on its tripod only:** he can't move while firing.
   **Recoil 2 braced, 0 on the tripod.**
-- **On people:** through everything up to ceramite-forged on any hit, **power armour on a solid hit**; **a hit drops
-  two steps** (heavy explosive shells: [below](#ship-and-vehicle-autocannons-on-people)).
+- **On people:** through everything up to ceramite-forged on any hit, **power armour on a solid hit**; **a hit does 10 more HP** (heavy explosive shells: [below](#ship-and-vehicle-autocannons-on-people)).
 - **Vehicles:** through **light vehicles and APCs**: 1 hull point; tanks shrug it unless it's loaded with penetrator
   shells (side or rear) ([vehicles.md](../bestiary/vehicles.md)).
 - **A 20-shell belt** (about 7 strings). **A loader** makes a belt change the beat's move, not a beat. Special shells
@@ -232,17 +231,16 @@ with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; t
 
 ## Autocannon shells (special loads)
 
-(Written with the player, Ash on Ostrava day 47. For the [autocannon](#autocannon): a hit on a person drops one extra
-step; it gets through APC armour. A standard belt of 20 shells: 4 TV. Fits autocannons, man-portable or mounted. On the [attachment sheet](attachments.md#the-rollable-list).)
+(Written with the player, Ash on Ostrava day 47. For the [autocannon](#autocannon): a hit on a person does 10 more HP; it gets through APC armour. A standard belt of 20 shells: 4 TV. Fits autocannons, man-portable or mounted. On the [attachment sheet](attachments.md#the-rollable-list).)
 
 - **Flak shells** (uncommon, 4 TV a belt, DM's price; Munitorum, Free Traders). Airburst rounds for fliers and
-  jumpers: **shots at an airborne target ignore the -3**, and **a miss by 1-3 still clips him for half a step (0.5)** (bursting near) (half steps: the DM's pick at the player's call, day 48).
+  jumpers: **shots at an airborne target ignore the -3**, and **a miss by 1-3 still clips him for 5 HP** (bursting near) .
   Against ground targets they're weaker: **no extra step on a hit.**
 - **Penetrator shells** (rare, 8 TV a belt, DM's price; Munitorum, Mechanicus, Free Traders; **rare in the enemy
   roll**). Armour-piercing: **through a tank's armour from the side or rear** (as kraks and plasma; the front still
-  shrugs it). On people it keeps the extra step. Dense rounds: **+1 recoil.**
+  shrugs it). On people it keeps the extra 10 HP. Dense rounds: **+1 recoil.**
 - **Incendiary HE shells** (uncommon, 5 TV a belt, DM's price; Munitorum, black market, Free Traders). **Splash:** anyone
-  within ~2 m of a hit makes a **DEX dodge against the shooter's roll or drops a step** (the target takes his hit as
+  within ~2 m of a hit makes a **DEX dodge against the shooter's roll or loses 10 HP** (the target takes his hit as
   normal). **A hit on a raw 17+ sets the target alight.** All filler: **no extra step on the target**, and **APCs
   shrug it.**
 
@@ -252,11 +250,11 @@ step; it gets through APC armour. A standard belt of 20 shells: 4 TV. Fits autoc
 black market, Free Traders; rules written with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** Handling -3, range 150 m.
 - **Shoulder-fired, one missile a beat;** he can't move that beat. **Reloading takes a beat** (a loader: the beat's
   move). **Rolled like a shot**, out to **~150 m**.
-- **Frag missile:** a **~5 m blast:** everyone in it drops a step; a **dive roll** (DEX) gets them clear (the frag
+- **Frag missile:** a **~5 m blast:** everyone in it loses 10 HP; a **dive roll** (DEX) gets them clear (the frag
   grenade's rule, at range).
-- **Krak missile:** one target: **through power armour**; **a hit on a person drops two steps.** Vehicles: through
+- **Krak missile:** one target: **through power armour**; **a hit on a person does 10 more HP.** Vehicles: through
   **APCs**, and **tanks from the side or rear**: 1 hull point ([vehicles.md](../bestiary/vehicles.md)).
-- **Backblast:** anyone within **~3 m behind him drops a step;** fired from inside a small room, it hits him too.
+- **Backblast:** anyone within **~3 m behind him loses 10 HP;** fired from inside a small room, it hits him too.
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun; one missile a beat, so it gains nothing).
 
@@ -264,7 +262,7 @@ black market, Free Traders; rules written with the player, Ash on Ostrava day 47
 
 **Lascannon, man-portable** (rare, 45 TV; a standard pack 6 shots, 5 TV; Munitorum, black market, Free Traders;
 usually a two-man team; rules written with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling -4, range 400 m.
-- **Through anything a person wears; on a person, a hit drops two steps** (an anti-tank beam).
+- **Through anything a person wears; on a person, a hit does 10 more HP** (an anti-tank beam).
 - **Vehicles:** through **APCs**, and **tanks from the front**; a hit takes **1 hull point** (a Mechanicus pack: 2)
   ([vehicles.md](../bestiary/vehicles.md)).
 - **One beam a beat.** **Braced or on its tripod only:** he can't move while firing; **no recoil.**
@@ -293,6 +291,6 @@ emplacements. On the [attachment sheet](attachments.md#the-rollable-list).)
 ## Ship and vehicle autocannons on people
 
 **Ship and vehicle autocannons on people** (a rule, not an item: the autocannon itself is in pools.json; Ash on
-Ostrava, day 34, DM default; the player may change it). A hit **drops one extra step** (heavy explosive rounds).
+Ostrava, day 34, DM default; the player may change it). A hit **does 10 more HP** (heavy explosive rounds).
 A ship's point-defence turret firing at ground targets: **-2** (not built for it); turret-mounted guns have **no
 recoil**.

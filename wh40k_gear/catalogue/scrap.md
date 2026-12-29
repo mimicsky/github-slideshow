@@ -17,8 +17,8 @@ teams (codex Part 8, Faction wealth).
 **Pipe pistol** (common, 0.25 TV; black market; anyone with a workbench builds one in
 an hour). Water pipe, a spring and a nail for a firing pin, wrapped in tape. **One stub
 round, loaded by hand: one shot, then a beat to reload.** Stub-pistol punch (good on
-flesh, poor on flak). **-2 past ~10 m, and a hit out there is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**.** **Scrap quirk:** on a natural 1 it jams, and a
-d6 of 1 means it **bursts in the shooter's hand** (they drop a health step). Carried by
+flesh, poor on flak). **-2 past ~10 m, and a hit out there is 5 HP** **.** **Scrap quirk:** on a natural 1 it jams, and a
+d6 of 1 means it **bursts in the shooter's hand** (they lose 10 HP). Carried by
 poor cultists, gang kids and prisoners: the thing in the boot. **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling 0, range 10 m.
 
 ## Nailer (scrap scattergun)
@@ -27,7 +27,7 @@ poor cultists, gang kids and prisoners: the thing in the boot. **Its own numbers
 muzzle is stuffed with nails, bolts, glass and gravel, and a spark fires it. **One
 blast, then a beat to repack.** **Wide spread:** within ~5 m it hits **up to 2 people
 standing together**, vicious on flesh; **useless against carapace, and flak stops most
-of it. Past ~5 m a hit is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**; -3 past ~10 m.** **Scrap quirk:** on a natural 1 the canister leaks, and a d6 of
+of it. Past ~5 m a hit is 5 HP** **; -3 past ~10 m.** **Scrap quirk:** on a natural 1 the canister leaks, and a d6 of
 1 sets it alight on the shooter. **Ammo is junk, so the carrier always has it:** a
 looted nailer-user **always carries a bag of scrap** (nails, bolts, gravel, a spare gas
 canister), which counts as scrap salvage. Carried by gangers, sump scum and cultist
@@ -39,7 +39,7 @@ mobs that rush in close. **Its own numbers (day 60; they win over the words abov
 safety ripped out, fed by a hose from a pressure tank on the back; punches hot steel
 rivets. **Semi-auto, chains of up to 3, 20 rivets in a hopper.** **Within ~15 m it hits
 like a heavy stub round:** through flak on any hit, through carapace on a solid hit;
-**past ~15 m, -3 and a weak hit: half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**.** **Scrap quirk:** a hit on the carrier, on a d6 of 1,
+**past ~15 m, -3 and a weak hit: 5 HP** **.** **Scrap quirk:** a hit on the carrier, on a d6 of 1,
 cuts the hose or bursts the tank, and the gun is dead for the fight. **Loud and
 hissing:** no stealth. Carried by ex-manufactorum workers, gang breachers and raider
 heavies; everywhere on a hive world.
@@ -50,8 +50,8 @@ heavies; everywhere on a hive world.
 player, Ash on Ostrava day 47, audit C14). The full flamer: the hand flamer's big brother, fed from a backpack tank. **Its own numbers (day 60; they win over the words above):** Handling -1, range 13 m, a gout, no roll.
 - **A ~13 m gout, ~5 m wide at the far end** (the player's numbers). **No roll to hit:** everyone in it is caught;
   **a DEX dodge (13) throws you clear** if there's somewhere to go.
-- **Caught: drop a step, and you're alight** (next beat, put it out or drop another).
-- **Ignores cover that doesn't close over you.** **Armour up to carapace doesn't help;** heavier armour shrugs the step
+- **Caught: you lose 10 HP, and you're alight** (next beat, put it out or drop another).
+- **Ignores cover that doesn't close over you.** **Armour up to carapace doesn't help;** heavier armour shrugs the burn
   but still catches fire.
 - **A backpack tank: 6 bursts.** The tank is a target and can burst ([Flamer role](../bestiary/roles.md#flamer)).
   Fuels and the big tank: [below](#flamer-tanks-and-fuels-special-loads).
@@ -64,9 +64,9 @@ player, Ash on Ostrava day 47, audit C14). The full flamer: the hand flamer's bi
 Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the words above):** Handling -3, range 20 m, a gout, no roll.
 - **A ~20 m gout** (the player's number), **~7 m wide at the far end.** **No roll to hit;** **a DEX dodge (15)** throws
   you clear if there's somewhere to go.
-- **Caught: drop a step, and you're alight. Inside ~6 m (the hot core): drop two steps.**
+- **Caught: you lose 10 HP, and you're alight. Inside ~6 m (the hot core): loses 20 HP.**
 - **Ignores cover that doesn't close over you.** **Armour up to heavy carapace doesn't help;** ceramite-forged and power
-  armour shrug the step but still catch fire.
+  armour shrugs the burn but still catch fire.
 - **Heavy: STR 30+ to fire it on the move;** below that he braces. **-1 on dodges** while he carries it.
 - **A big backpack tank: 8 bursts.** The tank is a target ([Flamer role](../bestiary/roles.md#flamer)), and **a 1-4 burst
   also catches anyone within ~3 m.** Fuels: [below](#flamer-tanks-and-fuels-special-loads).
@@ -76,7 +76,7 @@ Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; they win over the 
 ## Hand flamer
 
 **Hand flamer** (uncommon, 6 TV; Munitorum, black market, Ecclesiarchy, Free Traders). A one-handed promethium thrower: **Its own numbers (day 60; they win over the words above):** Handling 0, range 6 m, a gout, no roll.
-**a ~6 m gout in a narrow line; targets catch fire** (they drop a step next beat unless they spend it putting themselves out);
+**a ~6 m gout in a narrow line; targets catch fire** (they lose 10 HP next beat unless they spend it putting themselves out);
 **ignores cover that doesn't close over the target**; **4 bursts a canister** (promethium canister, 1 TV). Not a scrap gun, but it
 lives beside the torch-thrower so the two flamers sit together. (DM default, Ash on Ostrava, Hollis's Munitorum-issue one from
 Ottrick's trade; moved here from his kit row in the day-36 cleanup. His rebuild is schematic 2 on the campaign's `schematics.md`.)
@@ -115,16 +115,16 @@ throwers. On the [attachment sheet](attachments.md#the-rollable-list).)
   putting himself out; 5-6 the weapon goes up and he loses his next beat); **with the big tank a 1-4 burst also
   catches anyone within ~3 m.**
 - **Sulphur fuel** (uncommon, 2 TV a can, DM's price; black market, Free Traders). Sulphur-laced promethium that burns
-  hotter: **everyone the gout hits drops one extra step.** **Stinking yellow fumes:** for the next beat, anyone in the
+  hotter: **everyone the gout hits loses 10 more HP.** **Stinking yellow fumes:** for the next beat, anyone in the
   burned area without a rebreather or mask takes **-1 on their next roll** (both sides, the flamer too if he walks
   into it). Armour as normal fuel.
 - **Thermite fuel** (rare, 5 TV a can, DM's price; Mechanicus, black market, Free Traders; **rare in the enemy roll**).
-  Thermite gel that burns through metal: **everyone hit drops one extra step**, and it gets **through carapace, heavy
+  Thermite gel that burns through metal: **everyone hit loses 10 more HP**, and it gets **through carapace, heavy
   carapace and ceramite-forged on any hit, power armour on a solid hit.** **It burns through cover:** light cover it
   touches is gone. The gel is heavy: **the gout reaches half as far** (a hand flamer ~3 m).
 - **Cut phosphex** (rare, **20 TV a can** (the player's price); black market only; **rare in the enemy roll**). A
   nerfed phosphex: the forbidden green-white fire, cut down. **It can't be beaten or rolled out:** anyone hit burns
-  for **2 beats, dropping a step each beat**, unless smothered (sand, foam, a coat) or plunged into water. **It
+  for **2 beats, losing 10 HP each beat**, unless smothered (sand, foam, a coat) or plunged into water. **It
   lingers:** the burned ground stays alight **2 beats**, and anyone who enters it catches fire. The nerf: it **doesn't
   creep toward the living**, it **burns out after 2 beats**, and armour treats it as normal fuel. **A natural 1
   splashes the flamer himself.** Carrying it is a crime the Inquisition notices.
@@ -133,7 +133,7 @@ throwers. On the [attachment sheet](attachments.md#the-rollable-list).)
 
 **Torch-thrower** (common, 1 TV; black market). A welder's torch, a fuel line and a
 promethium can strapped to the back: the underhive's flamer. **A short gout, ~5 m,
-hitting everyone in a narrow line; targets catch fire** (they drop a step next beat
+hitting everyone in a narrow line; targets catch fire** (they lose 10 HP next beat
 unless they spend it putting themselves out). **4 bursts a can.** **Scrap quirk:** a
 hit on the carrier, on a d6 of **1-2, ruptures the can**: the carrier goes up, and
 anyone within ~2 m. Carried by cultist purgers, sump gangs and anyone clearing a room
@@ -148,7 +148,7 @@ rewind and re-cock.** **Silent:** no flash, no bang. **It hurts:** a hit goes th
 flak. **Only a hit that goes through the target pins them:** the shooter can yank them
 a few metres (out of cover, off a ledge) or anchor them in place. **Getting free:**
 the target or an ally **cuts the cable** (a beat; frees them, no extra harm); tearing
-the spear out instead drops them a step. **Scrap quirk:** on a natural 1 the spring
+the spear out instead costs them 10 HP. **Scrap quirk:** on a natural 1 the spring
 fails and the spear **drops out and sticks in the deck at the shooter's feet**; they
 spend the next beat in the open wrenching it free and reattaching it (attacks on them
 that beat get +2). Carried by sump hunters, gang trappers and raiders taking hostages. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -2, range 30 m.
@@ -159,8 +159,7 @@ that beat get +2). Carried by sump hunters, gang trappers and raiders taking hos
 out, cabled to a vehicle battery in a backpack: crude, and it hits far harder than it
 should. **Hits like a hellgun; one shot a beat; 15 shots a battery.** **Heat:** each
 shot adds 1; at 3 it vents for a beat. **Scrap quirk:** on a natural 1 the wiring arcs
-and **shocks the shooter** (they drop a step and lose their next beat). Counts one step
-cleaner for jams (las), but never better than Dirty. Carried by gang tech-heads,
+and **shocks the shooter** (they lose 10 HP and lose their next beat). Counts one level cleaner for jams (las), but never better than Dirty. Carried by gang tech-heads,
 cultist "prophets" and anyone who can't afford a real hellgun.
 
 ## Pipe-bomb mortar ("tube lobber")
@@ -211,7 +210,7 @@ ducks. Carried by gang runners, cult mobs and raider boarding grunts. **Its own 
 with its own nail-striker, and a shared pull-string trigger. **Two barrels:** fire one,
 or **both at once** (one shot that lands as two hits up close); then **a beat to reload
 both.** Loose stub shot: **brutal within ~8 m**, good on flesh, flak stops most of it; **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling 0, range 10 m.
-**past ~8 m a hit is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**; -3 past ~15 m.** **Scrap quirk:** on a natural 1 **both barrels fire together** (even
+**past ~8 m a hit is 5 HP** **; -3 past ~15 m.** **Scrap quirk:** on a natural 1 **both barrels fire together** (even
 if one was meant) and the kick knocks the shooter flat; they spend the next beat
 getting up. Carried by door guards, gang enforcers and cultists holding a chokepoint.
 
@@ -288,14 +287,14 @@ matters).
 
 | Round | Rarity | Price | Effect |
 | --- | --- | --- | --- |
-| **Frag** | standard | 2 TV for 6 | everyone within ~5 m drops a step; only cover overhead helps (bestiary roles, Mortar team) |
+| **Frag** | standard | 2 TV for 6 | everyone within ~5 m loses 10 HP; only cover overhead helps (bestiary roles, Mortar team) |
 | **Smoke** | common | 2 TV for 6 | as a smoke grenade where it lands |
 | **Flare** | common | 1.5 TV for 6 | lights ~50 m for 3 beats: no darkness penalty for anyone in it |
 | **Incendiary** | uncommon | 4 TV for 6 | everyone within ~5 m catches fire; the ground burns 2 beats |
 | **Choke gas** | uncommon | 3.5 TV for 6 | an ~8 m cloud for 3 beats: -2 without a mask or rebreather |
 | **Airburst** | uncommon | 4 TV for 6 | bursts overhead over ~8 m: a step, and canvas, tarps or foliage overhead don't help (only a solid roof does). **Duds on a d6 of 1** |
 | **Krak** | rare | 4 TV for 3 | one target or vehicle, hits like a krak grenade; **-2 to land it** |
-| **Cluster** | rare | 6 TV for 3 | bomblets over ~15 m: everyone in it rolls a d6, **4-6 drops a step**. **Duds on a d6 of 1** |
+| **Cluster** | rare | 6 TV for 3 | bomblets over ~15 m: everyone in it rolls a d6, **4-6 loses 10 HP**. **Duds on a d6 of 1** |
 
 **Prices (set by the DM at the player's call, day 48: 'you make the price when I make the item'):** light-mortar rounds are sold by the box (Munitorum stores; the special ones also from Free Traders); **a scrap load is the thrown item itself dropped down the tube, so it costs what that item costs** (0.1 TV each, black market).
 
@@ -305,5 +304,5 @@ matters).
 | --- | --- | --- | --- |
 | **Pipe-bomb** | standard | 0.1 TV | a frag hit within ~3 m; a natural 1 sticks fizzing in the tube (Pipe-bomb mortar). **Duds on a d6 of 1** |
 | **Fire bottle** | common | 0.1 TV | a ~2 m pool of fire where it lands. **Duds on a d6 of 1** |
-| **Tin-can bomb** | common | 0.1 TV | as a thrown tin-can bomb (~3 m; half a step, 0.5; flak and heavier shrug it: explosives.md). **Duds on a d6 of 1** |
+| **Tin-can bomb** | common | 0.1 TV | as a thrown tin-can bomb (~3 m; 5 HP, 0.5; flak and heavier shrug it: explosives.md). **Duds on a d6 of 1** |
 | **Cracker bundle** | common | 0.1 TV | a flashbang: -2 within ~4 m. **Duds on a d6 of 1-2** |

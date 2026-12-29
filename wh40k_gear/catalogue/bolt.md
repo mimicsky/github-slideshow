@@ -33,7 +33,7 @@ as the boltgun. **An 8-round magazine.** **Who carries it:** Sisters Novitiate, 
 
 **Heavy bolt rounds (.998)** (the player's ask, Ash on Ostrava day 48; numbers the DM's). **Standard bolt rounds are the
 .75** (they fit any bolt weapon). **The .998 is the bigger heavy bolt and fits only heavy bolters** (the Guard heavy
-bolter, the Astartes heavy bolter): **a hit drops two steps**, one more than a .75; armour as any bolt (through
+bolter, the Astartes heavy bolter): **a hit does 10 more HP**, 10 more than a .75; armour as any bolt (through
 everything up to semi power armour; Space Marine armour on a solid hit). **Sold as the heavy bolter belt** (10 TV).
 **The special bolt loads come in .998 too** (Kraken, Vengeance and the rest), as special stub loads come in heavy stub.
 
@@ -48,7 +48,7 @@ bolt pistols, boltguns and heavy bolters. A magazine holds one load at a time.
 **Off-brand bolt rounds** (**common, 2.5 TV for 25 rounds** (the player's price; standard bolts are 8 TV for 10);
 black market, hive gunsmiths, Free Traders; **common in the enemy roll**; the player's idea, day 47). Cheap,
 badly-made bolts: **less pen:** through carapace, but **heavy carapace and ceramite-forged only on a solid hit**, and
-**power armour shrugs them** (it can still be worn down by them); **less damage:** **a crit drops just one step** (no
+**power armour shrugs them** (it can still be worn down by them); **less damage:** **a crit does 10 HP** (no
 extra). Fits any bolt weapon.
 
 **Meltacore bolt rounds** (rare, 25 TV for 10, DM's price; Mechanicus, black market, Free Traders; **rare in the
@@ -65,9 +65,8 @@ wears it down; Too weak to matter applies, codex Armour). More hits, less punch:
 weapon.
 
 **Vengeance bolt rounds** (rare, **30 TV for 5** (the player's price); Deathwatch-pattern, black market, Free Traders;
-**rare in the enemy roll**; the player's idea, day 47: super armour-piercing). **Through Space Marine armour on any hit** (plain bolts need a solid hit against it: the 11 tiers, day 48; DM default). **Against power armour (either kind) a hit drops one
-extra step** (2 in all); against lighter armour, a normal bolt. **Gets through an APC's armour** (as Kraken; tanks shrug
-it). **Unstable: on a natural 1 the round cooks off in the chamber:** the bearer drops a step and the gun is out for
+**rare in the enemy roll**; the player's idea, day 47: super armour-piercing). **Through Space Marine armour on any hit** (plain bolts need a solid hit against it: the 11 tiers, day 48; DM default). **Against power armour (either kind) a hit does 10 more HP**; against lighter armour, a normal bolt. **Gets through an APC's armour** (as Kraken; tanks shrug
+it). **Unstable: on a natural 1 the round cooks off in the chamber:** the bearer loses 10 HP and the gun is out for
 the fight. Fits any bolt weapon.
 
 ## Boltgun, Godwyn pattern
@@ -76,7 +75,7 @@ the fight. Fits any bolt weapon.
 boltgun.** In the lore the Godwyn is the Space Marines' pattern; **ours is a human-sized copy** made for Guard officers
 and the Commissariat (the player, day 48: kept human-sized), heavier than the Sisters' Godwyn-De'az. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 100 m.
 - **Strings of 3, recoil 2,** [Trigger Finger](abilities.md#trigger-finger).
-- **Bolt punch:** each hit a step, through everything up to semi power armour; Space Marine armour only on a solid hit.
+- **Bolt punch:** every hit goes through everything up to semi power armour; Space Marine armour only on a solid hit.
 - **STR 30.**
 - **A 15-round box magazine** (a spare is 0.2 TV; codex Gear rules, Magazines). Takes any .75 bolt load.
 - **Owned in Ash on Ostrava:** the stolen one, with 18 bolt rounds, kept back from the haul sale by Ollin (day 36; in
@@ -102,7 +101,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 after Commissar Yarrick's storm bolter; **Throne** is the maker name for human bolt guns, day 48; numbers the DM's). Two
 bolters built side by side as one gun, firing together. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 100 m.
 - **Strings of 6** (twice a boltgun's). **Recoil 2.** [Trigger Finger](abilities.md#trigger-finger), as any boltgun.
-- **A bolt's punch:** each hit a step, through everything up to semi power armour; Space Marine armour only on a solid
+- **A bolt's punch:** every hit goes through everything up to semi power armour; Space Marine armour only on a solid
   hit (codex Part 8, Armour).
 - **STR 30 with two hands; Yarrick's grip: STR 40+ fires it one-handed** (the other hand free: a sword, a klaw, a fist).
 - **Heavy: Handling -1.**
@@ -132,7 +131,7 @@ boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilit
 **Condemnor boltgun, 'Throne Inquest' pattern** (rare, 55 TV; Inquisition, Ecclesiarchy, Free Traders; the lore's
 witch-hunter's gun, drafted with the player, day 48). **A boltgun with a stake crossbow on top.** As a boltgun, **STR
 30.** **One stake loaded: firing it is the main thing; loading the next is the short move.** **The stake is the
-[Condemnor's](bows.md#stake-crossbow-hunter-condemnor-pattern):** a hit on a psyker drops an extra step and stops his powers
+[Condemnor's](bows.md#stake-crossbow-hunter-condemnor-pattern):** a hit on a psyker does 10 more HP and stops his powers
 next beat; a solid hit near a wall pins him. **Who carries it:** zealots and leaders (witch-hunters; rare). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 100 m.
 
 ## Officer's bolt carbine, 'Throne Patrician' pattern

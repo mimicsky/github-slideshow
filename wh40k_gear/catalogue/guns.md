@@ -228,13 +228,13 @@
 
 | Gun | AP | Damage | Accuracy | Handling | Range | Recoil | Shots | Magazine |
 |---|---|---|---|---|---|---|---|---|
-| Siege Breaker | 6 | 2d6 + 5 | +3 HP | -3 | 400 m | 4 | 1 | 5 Heavy belt |
+| Siege Breaker | 6 | 2d6 + 5 | +10 HP | -3 | 400 m | 4 | 1 | 5 Heavy belt |
 | Headhunter autogun, Agripaa pattern | 4 | 2d6 + 3 | +2 HP | 0 | 200 m | 3 | 2 | 15 Auto |
 | Vraks-pattern sniper autorifle | 4 | 2d6 + 3 | +2 HP | -1 | 200 m | 3 | 3 | 10 Auto |
 | Solid Stag | 4 | 2d6 + 3 | +2 HP | 0 | 150 m | 3 | 2 | 5 Auto |
 | Siege Longreach | 6 | 2d6 + 5 | +2 HP | -3 | 400 m | 4 | 2 | 10 Heavy belt |
 | Siege Bulldog | 6 | 2d6 + 5 | 0 | 0 | 60 m | 3 | 3 | 20 Heavy belt |
-| Siege Hinge | 6 | 2d6 + 5 | +2 HP | 0 | 150 m | 4 | 1 | 1 Heavy belt |
+| Siege Hinge | 6 | 2d6 + 5 | +10 HP | 0 | 150 m | 4 | 1 | 1 Heavy belt |
 | Rampart Spear | 5 | 2d6 + 5 | +1 HP | 0 | 150 m | 3 | 3 | 20 Heavy auto |
 | Rampart Scarab | 5 | 2d6 + 5 | +2 HP | 0 | 120 m | 3 | 3 | 20 Heavy auto |
 | Rampart Sergeant | 5 | 2d6 + 5 | 0 | 0 | 120 m | 4 | 4 | 20 Heavy auto |
@@ -249,7 +249,7 @@
 | Rampart Ballista | 5 | 2d6 + 5 | +3 HP | -2 | 400 m | 3 | 2 | 8 Heavy auto |
 | Rampart Falcon | 5 | 2d6 + 5 | +3 HP | 0 | 300 m | 3 | 2 | 10 Heavy auto |
 | Rampart Arctic | 5 | 2d6 + 5 | +3 HP | -2 | 300 m | 3 | 2 | 10 Heavy auto |
-| Siege Burden | 6 | 2d6 + 5, up to + 15 | +2 HP | -2 | 300 m | none | 1 | 4 Heavy belt |
+| Siege Burden | 6 | 2d6 + 5, up to + 15 | +10 HP | -2 | 300 m | none | 1 | 4 Heavy belt |
 | Rampart Orphan | 5 | 2d6 + 5 | +3 HP | -1 | 300 m | 3 | 2 | 5 Heavy auto |
 | Rampart Redhand | 5 | 2d6 + 5 | 0 | 0 | 120 m | 2 | 3 | 27 Heavy auto |
 | Rampart Wake | 5 | 2d6 + 5 | +1 HP | +2 | 150 m | 3 | 3 | 14 Heavy auto |
@@ -260,7 +260,7 @@
 | Rampart Courier | 5 | 2d6 + 5 | +1 HP | 0 | 150 m | 2 | 3 | 14 Heavy auto |
 | Rampart Moonhare | 5 | 2d6 + 5 | +1 HP | 0 | 200 m | 3 | 3 | 15 Heavy auto |
 | Rampart Gravedigger | 5 | 2d6 + 5 | +1 HP | -1 | 200 m | 3 | 2 | 12 Heavy auto |
-| Siege Murmur | 6 | 2d6 + 5 | +3 HP | -2 | 300 m | none | 1 | 3 Heavy belt |
+| Siege Murmur | 6 | 2d6 + 5 | +10 HP | -2 | 300 m | none | 1 | 3 Heavy belt |
 | Rampart Rapier | 5 | 2d6 + 5 | +1 HP | 0 | 120 m | 3 | 4 | 24 Heavy auto |
 | Rampart Flatiron | 5 | 2d6 + 5 | 0 | 0 | 120 m | 4 | 5 | 20 Heavy auto |
 | Siege Judgement | 6 | 2d6 + 15, + 20 on a headshot | +3 HP | -3 | 400 m | none | 1 every other beat | 4 Heavy belt |
@@ -274,7 +274,7 @@
 | Rampart Angel | 5 | 2d6 + 5 | 0 | 0 | 120 m | 3 | 4 | 20 Heavy auto |
 | Rampart Scout | 5 | 2d6 + 5 | +1 HP | +1 | 150 m | 3 | 2 | 10 Heavy auto |
 | Rampart Huntsman | 5 | 2d6 + 5 | +2 HP | 0 | 150 m | 3 | 2 | 5 Heavy auto |
-| Rampart Farsight | 5 | 2d6 + 5 | +3 HP | -2 | 300 m | none | 1 | 7 Heavy auto |
+| Rampart Farsight | 5 | 2d6 + 5 | +10 HP | -2 | 300 m | none | 1 | 7 Heavy auto |
 | Rampart Walker | 5 | 2d6 + 5 | 0 | -1 | 120 m | 3 | 4 | 20 Heavy auto |
 | Siege Ursa | 6 | 2d6 + 5 | 0 | -1 | 100 m | 4 | 3 | 10 Heavy belt |
 | Siege Elephant | 6 | 2d6 + 5 | +1 HP | -1 | 80 m | none | 2 | 2 Heavy belt |
@@ -489,9 +489,9 @@
 | Pulse carbine |  |  | 0 | 0 | 60 m |  |  |  |
 | Pulse blaster |  |  | 0 | 0 | 30 m |  |  |  |
 | Pulse pistol |  |  | 0 | 0 | 30 m |  |  |  |
-| Rail rifle |  |  | +2 HP | -1 | 300 m |  |  |  |
+| Rail rifle |  |  | +6 HP | -1 | 300 m |  |  |  |
 | Ion rifle |  |  | 0 | 0 | 100 m |  |  |  |
-| Longshot pulse rifle |  |  | +3 HP | -1 | 300 m |  |  |  |
+| Longshot pulse rifle |  |  | +8 HP | -1 | 300 m |  |  |  |
 | Neutron blaster |  |  | 0 | 0 | 60 m |  |  |  |
 | Scout's pulse pistol |  |  | 0 | 0 | 30 m |  |  |  |
 | Boarding pulse pistol |  |  | 0 | 0 | 30 m |  |  |  |
@@ -517,12 +517,12 @@
 | Kroot carbine |  |  | 0 | 0 | 60 m |  |  |  |
 | Tanglebomb launcher |  |  | a blast | 0 | 60 m |  |  |  |
 | Farstalker firearm |  |  | +1 HP | 0 | 100 m |  |  |  |
-| Kroot hunting rifle |  |  | +2 HP | 0 | 200 m |  |  |  |
+| Kroot hunting rifle |  |  | +10 HP | 0 | 200 m |  |  |  |
 | Kroot scattergun |  |  | 0 | 0 | 30 m |  |  |  |
 | Dvorgite skinner |  |  | none | -1 | 15 m, no further |  |  |  |
 | Londaxi tribalest |  |  | +1 HP | -1 | 150 m |  |  |  |
 | Repeater cannon |  |  | -1 HP | -3 | 100 m |  |  |  |
-| Kroot long gun |  |  | +3 HP | -2 | 300 m |  |  |  |
+| Kroot long gun |  |  | +8 HP | -2 | 300 m |  |  |  |
 | Light Shoota |  |  | -1 HP | 0 | 40 m |  |  |  |
 | Slugga |  |  | -1 HP | 0 | 30 m |  |  |  |
 | Six Shoota |  |  | -2 HP | 0 | 30 m |  |  |  |
@@ -549,7 +549,7 @@
 | Lobba (mortar) |  |  | a blast | on a mount | by the crew |  |  |  |
 | Stikka (throwing spear) |  |  | 0 | 0 | 20 m |  |  |  |
 | Needle pistol |  |  | 0 | 0 | 25 m |  |  |  |
-| Exitus rifle |  |  | +3 HP | -2 | any |  |  |  |
+| Exitus rifle |  |  | +8 HP | -2 | any |  |  |  |
 | Exitus pistol |  |  | +1 HP | 0 | 40 m |  |  |  |
 | Needlespine blaster |  |  | +3 HP | 0 | 200 m |  |  |  |
 | Hunting stub rifle |  |  | +1 HP | 0 | 100 m |  |  |  |

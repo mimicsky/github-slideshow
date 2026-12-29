@@ -24,7 +24,7 @@ as a sight base, brass ejection deflector, heat-blued barrel. Full auto only, ch
 of up to 8. Braced on cover or its bipod it suppresses (the target takes -2 on its
 shots; stacks with a heavy's suppression); from the hip, -2. Heat: each chain of 6+
 adds 1; at 3 it must vent a beat; firing anyway at 3, d20 1-5 jams it (a beat to
-clear). Autogun punch, but **against carapace every third hit in one chain gets through (a full step)**; the others are
+clear). Autogun punch, but **against carapace every third hit in one chain gets through (10 HP)**; the others are
 shrugged (the old '3 hits count as one solid hit'; reworded in the day-48 audit). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 100 m.
 
 ## Vigilante autogun, 'Solid Warden' pattern
@@ -50,7 +50,7 @@ Autogun punch. **Its own numbers (day 60; they win over the words above):** accu
 **Shredder autopistol, Ius pattern** (Darktide; uncommon, 1.5 TV; Munitorum, black
 market, Free Traders). A compact full-auto pistol with a 30-round magazine.
 Shot chains of up to 8 with no hit bonuses (misses still -1). Autopistol punch:
-good on flesh, poor on flak; carapace shrugs it (a crit gets through; AP and CAP loads do better). **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling 0, range 30 m.
+good on flesh, poor on flak; carapace shrugs it (a crit does 10 HP; AP and CAP loads do better). **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling 0, range 30 m.
 
 ## Twin-barrel autopistol, 'Ironside Hydra' pattern
 
@@ -59,10 +59,10 @@ market, Free Traders). Two stub barrels stacked under one slide, fed from a **40
 firing **twice as fast as an autopistol**, with an **ergonomic moulded grip**. Both barrels eject through **one
 port**, which is its weak point. **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling 0, range 30 m.
 - **Twice the rate:** strings of up to **16**, no hit bonuses in the string (misses still -1); **recoil 1.**
-- **Stub rounds:** good on flesh; **through flak on a solid hit**; carapace stops them (a crit still gets through); **heavy carapace and up: too weak to matter, crits included** (codex, Armour, day 49).
+- **Stub rounds:** good on flesh; **through flak on a solid hit**; **carapace and up: too weak to matter, crits included** (codex, Armour: the AP table, day 54).
 - **Ergonomic grip:** **+1 on the quick-draw.**
 - **Runs hot:** **heat 1 per 8 shots** in a fight. At **3 heat** it must cool for a beat; firing anyway, d20 **1-5**
-  the slide seizes and the grip scalds (the shooter drops a step, the pistol is out of the fight). Heat clears
+  the slide seizes and the grip scalds (the shooter loses 10 HP, the pistol is out of the fight). Heat clears
   after cooling or when the fight ends.
 - **One ejection port:** any shot die of **1-2** is a **jam** instead of the shot (a beat to clear).
 - **40 rounds in the magazine; every shot uses one** (two full strings of 16 = 32, then 8 left); a magazine swap mid-fight is **the beat's main thing** (codex, Pack sizes, day 48). **Count the rounds** (codex Gear rules, Pack sizes).
@@ -92,7 +92,7 @@ where-it-goes d20 once for every 10 rounds left (at least once). **Its own numbe
 **Submachine gun, 'Ironside Locust' pattern** (player design, Ash on Ostrava day 45; uncommon, ~3 TV; Munitorum,
 black market, Free Traders). The Hornet's bigger sister (named for a swarm): a compact stub SMG with a **30-round curved
 magazine**, a **select-fire switch**, a front grip and a **folding stock**. Stub rounds: good on flesh,
-**through flak on a solid hit**, carapace stops them (a crit still gets through); **heavy carapace and up: too weak to matter, crits included** (codex, Armour, day 49). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 50 m.
+**through flak on a solid hit**, **carapace and up: too weak to matter, crits included** (codex, Armour: the AP table, day 54). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 50 m.
 - **Full auto:** strings of up to **8**, no hit bonuses in the string (misses still -1); **recoil 1.**
 - **Burst:** strings of up to **4 bursts**; each burst that hits **lands as two rounds** (through flak on any
   hit, carapace on a solid hit); recoil 1.
@@ -111,7 +111,7 @@ a **skeletal grip** that looks like scaffolding with the panels left off. It loo
 your hands, and it does, on purpose. **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling 0, range 40 m.
 - **Safe and auto, nothing else:** strings of up to **8**, no hit bonuses in the string (misses still -1);
   **recoil 1.** No aimed single shots (a single short pull is just a string of one).
-- **Stub rounds:** good on flesh; **through flak on a solid hit**; carapace stops them (a crit still gets through); **heavy carapace and up: too weak to matter, crits included** (codex, Armour, day 49).
+- **Stub rounds:** good on flesh; **through flak on a solid hit**; **carapace and up: too weak to matter, crits included** (codex, Armour: the AP table, day 54).
 - **Wire stock:** folded, it draws like a big pistol (-1 quick-draw) and takes **-1 past ~15 m**; out, it
   shoulders fine.
 - **Threaded muzzle:** takes any muzzle attachment (a silencer, a flash hider).
@@ -206,7 +206,7 @@ the brass thrown out of a **port on top**, and a **45-round straight magazine** 
 **Ammo: [heavy stub rounds](#heavy-stub-rounds)**, the thick big-bore slug a hand cannon takes (cheap and everywhere:
 a crate of a few hundred is ~1 TV). **The bullet does the job, not the gun** (the player, day 47). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 50 m.
 - Strings of up to **8**, no hit bonuses in the string (misses still -1); **recoil 1.**
-- **[Heavy stub rounds](#heavy-stub-rounds):** good on flesh; **through flak at any range**; **carapace only on a crit.**
+- **[Heavy stub rounds](#heavy-stub-rounds):** good on flesh; **through flak at any range**; **nothing on carapace** (AP 2: the AP table, day 54).
 - **Never jams:** like the Ironside Frontier, it ignores gun condition.
 - **No attachment slots at all:** it is what it is.
 - **Heavy and steady:** the wooden stock makes single aimed shots **+1** when it's shouldered.
@@ -221,7 +221,7 @@ aspirants who reach the Fortress of Hera in their trials, so it is **human-sized
 golden Ultramarines sigil on the body** and a stamped service number beneath it.
 Exposed hammer, slide serrations front and rear, a **fixed laser and light module**
 under the barrel, and a **compensator** on the muzzle. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 30 m.
-- **[Heavy stub rounds](#heavy-stub-rounds):** **through flak at any range; carapace only on a crit.** What sets this
+- **[Heavy stub rounds](#heavy-stub-rounds):** **through flak at any range; nothing on carapace** (AP 2). What sets this
   pistol apart is its make and its look, not its punch.
   **12-round magazine.** Effective to about **60 m**.
 - **Semi-auto:** chains of up to 4 single shots, normal hit bonuses.
@@ -235,7 +235,7 @@ under the barrel, and a **compensator** on the muzzle. **Its own numbers (day 60
 
 **Auto-revolver, 'Solid Hammerfall' pattern** (player design, uncommon; stub 2 TV, long
 2.5 TV). Full-metal frame, built-in iron sights, an 8-round cylinder of autogun
-rounds (autogun punch: carapace shrugs it; a crit gets through). Holding the trigger
+rounds (autogun punch: carapace shrugs it; a crit does 10 HP). Holding the trigger
 hammers the cylinder: a shot chain of up to 8. Recoil: in that rapid chain, hits
 give no +2/+1 to the next shot; misses still give -1. Single aimed shots work as
 normal. Stub barrel: +1 within 10 m, -2 past 20 m, easy to hide. Long barrel: +1 on
@@ -251,7 +251,7 @@ Mechanicus sigils on the frame. Each shot is a spitting white-green bolt of burn
 - **Phosphor:** **through flak on any hit; through carapace on a solid hit.**
 - **Lit up:** a hit leaves the target **glowing with phosphor** until the end of their next beat: **+1 to every
   shot at them**, and darkness and smoke don't hide them.
-- **Burns:** a **solid hit sets them alight** (they spend their next beat putting it out, or drop a step).
+- **Burns:** a **solid hit sets them alight** (they spend their next beat putting it out, or lose 10 HP).
 - **Bright:** every shot lights up the shooter too; they can't stay hidden after firing.
 - **Reload:** a fresh cylinder takes a beat. **Phosphor cylinders ~0.5 TV each** (Mechanicus).
 
@@ -289,7 +289,7 @@ special auto rounds load. **Full attachment slots.** **Its own numbers (day 60; 
 **Holdout stub pistol, 'Ironside Cutpurse' pattern** (common, 0.25 TV, DM's price; pawn-stalls, black market; the player's
 design, Ash on Ostrava day 47: a derringer). Palm-sized: **super easy to smuggle (+3 to hide it).** **One round:** it
 loads one and fires one; **reloading is the beat's move** (spare rounds carried loose on him). Big-bore: **hits like a
-stub revolver**; **-2 past ~10 m, and a hit out there is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48)**.** **No attachment slots** (a taped flashlight aside; special stub rounds load). **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling +1, range 10 m.
+stub revolver**; **-2 past ~10 m, and a hit out there is 5 HP** **.** **No attachment slots** (a taped flashlight aside; special stub rounds load). **Its own numbers (day 60; they win over the words above):** accuracy -2 HP, Handling +1, range 10 m.
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun).
 
@@ -299,7 +299,7 @@ stub revolver**; **-2 past ~10 m, and a hit out there is half a step (0.5)** (ha
 market; the player's idea, Ash on Ostrava day 47: a bolt-action autoround hunting rifle). **Bolt action on autogun
 rounds:** a **5-round internal magazine** (a stripper clip loads it in half a beat). **Strings of 2** (working the bolt); **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 150 m.
 **recoil 1.** A long, true hunting barrel: **+1 on aimed shots past ~30 m.** Autogun punch (good on flesh, poor on flak
-at range; carapace shrugs it, a crit gets through); special auto rounds load (HP, AP, HV, CAP). **A full rifle's attachment
+at range; carapace shrugs it, a crit does 10 HP); special auto rounds load (HP, AP, HV, CAP). **A full rifle's attachment
 slots** (a scope is the usual fit). Commoners and hunters carry it.
 
 **Abilities:** [Precision Sacrifice](abilities.md#precision-sacrifice) (every gun). No Trigger Finger (a manual action).
@@ -308,7 +308,7 @@ slots** (a scope is the usual fit). Commoners and hunters carry it.
 
 **Pocket revolver, 'Ironside Trinity' pattern** ('the three-shooter'; common, 0.4 TV, DM's price; hive traders, pawn-stalls, black market; the player's design,
 Ash on Ostrava day 47). A small **double-action-only revolver** with a **triangular 3-round cylinder** and a stubby
-barrel: **very hideable (+2 to hide it)**. Stub revolver punch; the stub nose: **+1 within ~10 m, -2 past ~20 m, and a hit past ~20 m is half a step (0.5)** (half steps: the DM's pick at the player's call, day 48).
+barrel: **very hideable (+2 to hide it)**. Stub revolver punch; the stub nose: **+1 within ~10 m, -2 past ~20 m, and a hit past ~20 m is 5 HP** .
 Reloading 3 loose rounds takes a beat. **Too small for any attachment slot** (special stub rounds still load).
 **Double-action only, the hammer shrouded: no [Fan the Hammer](abilities.md#fan-the-hammer)** (DM default). Carried by
 commoners for the walk home, and by anyone who wants a gun nobody finds. **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling +1, range 20 m.
@@ -371,7 +371,7 @@ between them**, a long-throw pump and a **Monte Carlo stock**. **Its own numbers
 - **The long-throw pump chambers both barrels in one stroke. Strings of 3** (the player, day 48): two barrels, pump,
   one barrel; **the shot right after the pump is -1** (the long stroke throws the aim). [Slam](abilities.md#slam-push-pull),
   as any pump.
-- **Both barrels at once** (once a string): one roll, two shells; **a hit drops one extra step** (with the close blast
+- **Both barrels at once** (once a string): one roll, two shells; **a hit does 10 more HP** (with the close blast
   on flak up close: 3 steps).
 - **More range** (the player, day 48): the long paired barrels hold the spread: **the -2 starts past ~25 m**, not ~15.
 - **Monte Carlo stock:** the raised comb lines the eye up with the optic: **+1 on aimed shots with an optic fitted.**
@@ -519,15 +519,14 @@ a beat's work). 4 shots a canister; spare canisters uncommon, 1 TV. **Its own nu
 **Needle rifle** (rare, 18 TV; black market, Free Traders). Silent. Fires toxin
 darts, 8 to a magazine. The needle pistol's punch with a rifle's reach: **effective to ~150 m**
 (the pistol: ~25 m). **Long barrel and a fixed scope: +2 on aimed shots, and +1 more past ~30 m.**
-A hit drops one step as normal, **plus the dart's toxin** (the save number is on the dart, not the gun:
+A hit does its normal damage, **plus the dart's toxin** (the save number is on the dart, not the gun:
 the standard dart is **CON 15 or Down**; see Needle darts, below). Against carapace, only a solid hit
 (beats the target's roll by 3+) finds a gap. Spare darts uncommon, 2 TV for 8. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling -1, range 150 m.
 
 ## Needle pistol (Kesh's pattern)
 
 **Needle pistol, Kesh's pattern** (Nessa's; not in the shop pools; Ash on Ostrava, session 10, DM default from
-Nessa's 'one dart, done'; the player may change it). Silent, about 25 m, one dart a beat. A hit drops one step as
-normal, plus the dart's toxin (the standard dart: **CON save against 15 or the target goes Down**, paralysed, alive;
+Nessa's 'one dart, done'; the player may change it). Silent, about 25 m, one dart a beat. A hit does its normal damage, plus the dart's toxin (the standard dart: **CON save against 15 or the target goes Down**, paralysed, alive;
 wears off after the fight). Takes the special darts below. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 25 m.
 
 ## Needle pistol, 'Asp Doc' pattern
@@ -560,7 +559,7 @@ magazine holds one load at a time.
 | **Widow** | rare, 5 TV for 10 | Lethal: **a failed save means dead**, no survival roll. Quiet kills |
 | **Panic** | uncommon, 3 TV for 10 | A hallucinogen: **CON save vs 15 or the target drops what's in their hands and runs or hides for 2 beats** |
 | **Truth** | rare, 5 TV for 5 | A truth serum: **CON save vs 15 or ~10 minutes of loose tongue: +4 on interrogating them** |
-| **Temple venom** (Assassinorum) | legendary, by arrangement only (~20 TV for 5) | The Officio's own toxin: **CON save vs 18 or Down** (paralysed, alive), and **a target who passes still drops a step**. What a Needlespine blaster usually carries (day 47) |
+| **Temple venom** (Assassinorum) | legendary, by arrangement only (~20 TV for 5) | The Officio's own toxin: **CON save vs 18 or Down** (paralysed, alive), and **a target who passes still loses 10 HP**. What a Needlespine blaster usually carries (day 47) |
 | **Tracker** | uncommon, 3 TV for 5 | No toxin: a pinger in the tip. **Feels like a bug bite (WIS 15 to notice).** An auspex rig follows it out to **~1 km for a day** |
 
 ## Heavy stub rounds
@@ -569,7 +568,7 @@ magazine holds one load at a time.
 Ash on Ostrava day 47: **a thicker, harder-hitting round than standard stub, as a .45 is to a 9 mm**). Their own
 calibre: they fit **hand cannons, the Orlock heavy SMG and the 'Magnum Macragge' service pistol**, not standard stub guns (stub
 revolvers, stub automatics). **The bullet does the job, not the gun:** whatever fires them, **through flak at any
-range** (standard stub: flak shrugs it at range), **reinforced flak inside ~15 m**, and **carapace only on a crit**
+range** (standard stub: flak shrugs it at range), **half through reinforced flak** (all of it on a solid hit), and **nothing on carapace or heavier, crits included** (AP 2: the player's AP table, day 54, over his day-47 ruling)
 (codex, Armour; audit A2 and C1). Heavier armour shrugs them; too weak to matter against ceramite-forged and power
 armour. The special stub loads below come in heavy stub too (HP, AP, HV, flat-tip).
 
@@ -719,7 +718,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 Ash on Ostrava day 48: **a heavier autogun calibre, as a 7.62 is to a 5.56**, 'something that can touch carapace but
 not go through it'). Their own calibre: they fit only the guns built for them (the **Rampart** family), not standard
 autoguns. **The bullet does the job:** **through flak and reinforced flak at any range; through carapace inplate on a
-hit; carapace shrugs them, but every shrugged hit counts 2 toward wear-down** (a crit still lands 1 step, as any
+hit; carapace shrugs them, but every shrugged hit counts 2 toward wear-down** (a crit still does 10 HP, as any
 crit); heavy carapace and heavier shrug them with normal wear-down. The special autogun loads come in heavy auto too.
 
 ## Rampart heavy auto rifles (day 48)
@@ -803,11 +802,11 @@ This table replaces the armour wording in the load rows below (which shrugs what
 
 | Load | Calibre | Rarity, price | Effect |
 | --- | --- | --- | --- |
-| **HP** (hollow point) | stub, auto | uncommon, 1 TV a box | Opens up in flesh. **Flak doesn't shrug it, even at range; against no armour or flak, a solid hit drops two steps.** Reinforced flak and heavier shrug it |
-| **AP** (armour-piercing) | stub, auto | uncommon, 1.5 TV a box | Hardened steel core. **Flak and reinforced flak don't shrug it; through carapace on a solid hit inside ~15 m.** Heavy carapace and heavier shrug it (changed with the player, day 36 cleanup). Punches straight through flesh: **against no armour, a crit drops just one step** (no extra) |
+| **HP** (hollow point) | stub, auto | uncommon, 1 TV a box | Opens up in flesh. **Flak doesn't shrug it, even at range; against no armour or flak, a solid hit does 10 more HP.** Reinforced flak and heavier shrug it |
+| **AP** (armour-piercing) | stub, auto | uncommon, 1.5 TV a box | Hardened steel core. **Flak and reinforced flak don't shrug it; through carapace on a solid hit inside ~15 m.** Heavy carapace and heavier shrug it (changed with the player, day 36 cleanup). Punches straight through flesh: **against no armour, a crit does 10 HP** (no extra) |
 | **HV** (high velocity) | stub, auto | uncommon, 1 TV a box | Hot load, light bullet. **+1 on aimed shots past 30 m; flak doesn't shrug it at range.** The hot powder fouls the gun: **each HV shot counts as 2 toward Dirty**; in a never-jam gun (the Ironside Frontier) **the string takes -1 after 20 HV rounds until the gun is cleaned** (changed with the player, day 36 cleanup) |
-| **Flat-tip** (the player's design) | stub | uncommon, 0.75 TV a box | A regular round, except against armour it can't get through: **a shrugged flat-tip hit counts as 2 shrugged hits toward wear-down** (Armour, wear-down: every 6 drop a step). **It still wears down heavy carapace and ceramite**, where plain stub can't touch (day 49). **Ceramite-forged and power armour: no wear-down at all** (codex, Armour) |
-| **CAP** (ceramite-tipped armour-piercing) | auto | uncommon, 2 TV a box | A ceramite tip on a steel core (changed by the player, day 36: tipped, not cored, so it's cheap enough to use; a hot-shot pack does the same for free). **Flak and reinforced flak don't shrug it; through carapace on a solid hit at any range.** Heavy carapace and heavier shrug it (changed with the player, day 36 cleanup). Punches through flesh like AP (**against no armour, a crit drops just one step**) |
+| **Flat-tip** (the player's design) | stub | uncommon, 0.75 TV a box | A regular round, except against armour it can't get through: **a shrugged flat-tip hit counts as 2 shrugged hits toward wear-down** (Armour, wear-down: every 6 cost 10 HP). **It still wears down heavy carapace and ceramite**, where plain stub can't touch (day 49). **Ceramite-forged and power armour: no wear-down at all** (codex, Armour) |
+| **CAP** (ceramite-tipped armour-piercing) | auto | uncommon, 2 TV a box | A ceramite tip on a steel core (changed by the player, day 36: tipped, not cored, so it's cheap enough to use; a hot-shot pack does the same for free). **Flak and reinforced flak don't shrug it; through carapace on a solid hit at any range.** Heavy carapace and heavier shrug it (changed with the player, day 36 cleanup). Punches through flesh like AP (**against no armour, a crit does 10 HP**) |
 
 ## Breach shotguns (day 48)
 
@@ -923,7 +922,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Sniper rifle, 'Rampart Farsight' pattern
 
-**Sniper rifle, 'Rampart Farsight' pattern** (rare, 28 TV; based on the CheyTac M200 Intervention; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It does the sums for him.** Handling -2. One shot a beat; 7 rounds. **Built in, for good:** **Ballistic cogitator** (optic): range doubled, and wind, rain and haze cost him nothing; Handling -1, and -1 on quick-draws. **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling -2, range 300 m.
+**Sniper rifle, 'Rampart Farsight' pattern** (rare, 28 TV; based on the CheyTac M200 Intervention; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **It does the sums for him.** Handling -2. One shot a beat; 7 rounds. **Built in, for good:** **Ballistic cogitator** (optic): range doubled, and wind, rain and haze cost him nothing; Handling -1, and -1 on quick-draws. **Its own numbers (day 60; they win over the words above):** accuracy +10 HP, Handling -2, range 300 m.
 
 ### Light machine gun, 'Rampart Tractor' pattern
 
@@ -1015,7 +1014,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Heavy stub pistol, 'Magnum Sandhawk' pattern
 
-**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 14 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A hand-breaker.** Ordinary heavy stub out of a barrel as thick as his wrist. Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1. **Built in, for good:** **Shot accelerator** (barrel): one armour step further (gets through and dents); range half as far again; inside ~15 m a shrugged hit counts 2 toward wear-down and a hit that gets through drops an extra step; +1 heat every 6 shots, vent at 3. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 40 m.
+**Heavy stub pistol, 'Magnum Sandhawk' pattern** (rare, 14 TV; based on the Desert Eagle .50; added at the player's word, Ash on Ostrava day 56, redone the same day; numbers the DM's). **A hand-breaker.** Ordinary heavy stub out of a barrel as thick as his wrist. Recoil 4; under STR 35, -2 on every shot. Strings of 2; 7 rounds. Handling -1. **Built in, for good:** **Shot accelerator** (barrel): +2 AP (gets through and dents); range half as far again; inside ~15 m a shrugged hit counts 2 toward wear-down and a hit that gets through does 10 more HP; +1 heat every 6 shots, vent at 3. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 40 m.
 
 ### Heavy stub revolver, 'Magnum Constrictor' pattern
 
@@ -1109,7 +1108,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Sniper rifle, 'Siege Murmur' pattern
 
-**Sniper rifle, 'Siege Murmur' pattern** (rare, 35 TV; after the Whisper of the Worm in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A sniper rifle platform, black all over and covered in small spines, like something that lives at the bottom of the sea. The barrel turns to pale crystal halfway down, and the end of it's a burst of white spikes that never quite goes out. **It never runs dry on somebody who never misses.** .50; +2 on aimed shots past ~60 m; Handling -2; STR 40. Strings of 1; 3 rounds. Tzeentch's gun. The Inquisition burns it, and whoever's holding it. **Built in, for good:** **Whispering bolt** (action): heretical, Tzeentch's; every hit puts its round back in the magazine; a miss uses it up; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps). **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling -2, range 300 m.
+**Sniper rifle, 'Siege Murmur' pattern** (rare, 35 TV; after the Whisper of the Worm in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A sniper rifle platform, black all over and covered in small spines, like something that lives at the bottom of the sea. The barrel turns to pale crystal halfway down, and the end of it's a burst of white spikes that never quite goes out. **It never runs dry on somebody who never misses.** .50; +2 on aimed shots past ~60 m; Handling -2; STR 40. Strings of 1; 3 rounds. Tzeentch's gun. The Inquisition burns it, and whoever's holding it. **Built in, for good:** **Whispering bolt** (action): heretical, Tzeentch's; every hit puts its round back in the magazine; a miss uses it up; it whispers in its god's voice: a WIS save against 12 each night, or -1 the next day (a purity seal helps). **Its own numbers (day 60; they win over the words above):** accuracy +10 HP, Handling -2, range 300 m.
 
 ### Battle rifle, 'Rampart Rapier' burst pattern
 
@@ -1143,7 +1142,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Combat shotgun, 'Breach Hound' pattern
 
-**Combat shotgun, 'Breach Hound' pattern** (rare, 8 TV; after the Mastiff in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A combat shotgun platform turned into something long and solid, plain black: a thick barrel with a second tube under it, a rail down the whole of the top, a heavy handguard, and a stock with a hole cut through it for his hand. A wide, flat spread of heavy balls. He loads the shells two at a time. Shots 2, recoil 3; 5 Shells. **Built in, for good:** **Duckbill spreader** (muzzle): inside ~10 m a hit also clips one man within ~1 m of the target for half a step (0.5), where his armor doesn't shrug it; range halved. **Shotgun shell sleeve** (side of the stock): holds 7 shells; every top-up from it loads 2 more (4 a half beat becomes 6). **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60) **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 20 m.
+**Combat shotgun, 'Breach Hound' pattern** (rare, 8 TV; after the Mastiff in Apex Legends; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A combat shotgun platform turned into something long and solid, plain black: a thick barrel with a second tube under it, a rail down the whole of the top, a heavy handguard, and a stock with a hole cut through it for his hand. A wide, flat spread of heavy balls. He loads the shells two at a time. Shots 2, recoil 3; 5 Shells. **Built in, for good:** **Duckbill spreader** (muzzle): inside ~10 m a hit also clips one man within ~1 m of the target for 5 HP, where his armor doesn't shrug it; range halved. **Shotgun shell sleeve** (side of the stock): holds 7 shells; every top-up from it loads 2 more (4 a half beat becomes 6). **One-piece stock** (stock): part of the body: nothing else fits there. **One-piece grip** (grip): cut from the same piece as the body: nothing else fits there. (look and parts off the player's picture, day 60) **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 20 m.
 
 ### Anti-materiel rifle, 'Siege Judgement' pattern
 
@@ -1245,7 +1244,7 @@ His second list: Destiny 2, Rainbow Six Siege, Cyberpunk 2077 and Call of Duty. 
 
 ### Sniper rifle, 'Siege Burden' pattern
 
-**Sniper rifle, 'Siege Burden' pattern** (rare, 38 TV; after the Izanagi's Burden in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A sniper rifle platform with a barrel like a sword in its case: a long, flat steel slab, cut to a point at the end, and a ring like a sword guard where it meets the gun. **Four rounds, or one very big one.** .50. A long, thick barrel that hardly flexes, so it holds true: no -2 until past ~100 m. All that steel is heavy: Handling -2; STR 40. The bolt's worked by hand, so it's one shot a beat. The barrel unscrews: in two pieces it fits in a backpack, and it takes a minute to put together. Strings of 1; 4 rounds. **Built in, for good:** **Stacking breech** (breech): for the beat's main thing he loads the rest of the magazine nose to tail and fires it all at once: + 5 damage for each round past the first (+ 15 at the most); four charges push it faster, so there's no penalty for distance; and the kick costs him his next short move. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling -2, range 300 m.
+**Sniper rifle, 'Siege Burden' pattern** (rare, 38 TV; after the Izanagi's Burden in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A sniper rifle platform with a barrel like a sword in its case: a long, flat steel slab, cut to a point at the end, and a ring like a sword guard where it meets the gun. **Four rounds, or one very big one.** .50. A long, thick barrel that hardly flexes, so it holds true: no -2 until past ~100 m. All that steel is heavy: Handling -2; STR 40. The bolt's worked by hand, so it's one shot a beat. The barrel unscrews: in two pieces it fits in a backpack, and it takes a minute to put together. Strings of 1; 4 rounds. **Built in, for good:** **Stacking breech** (breech): for the beat's main thing he loads the rest of the magazine nose to tail and fires it all at once: + 5 damage for each round past the first (+ 15 at the most); four charges push it faster, so there's no penalty for distance; and the kick costs him his next short move. **Its own numbers (day 60; they win over the words above):** accuracy +10 HP, Handling -2, range 300 m.
 
 ### Sniper rifle, 'Rampart Orphan' pattern
 
@@ -1398,14 +1397,14 @@ One at a time with him: a draft on the armory book's card, his changes, then in.
 **Shotgun shells, special loads** (rules written with the player, Ash on Ostrava day 47; the shops already sold
 them). Each load comes in its own box and fits any shotgun. **Standard shells** are full of pellets that spread:
 brutal on flesh and flak up close, weak at range and against carapace (**the close blast**, codex Part 8 Armour, day 48:
-inside ~15 m a clean hit drops 2 steps; inside ~10 m a miss by 1-2 clips for 0.5). A magazine or tube holds one load at a time
+inside ~15 m a clean hit does 10 more HP; inside ~10 m a miss by 1-2 clips for 0.5). A magazine or tube holds one load at a time
 (a tube-fed gun can be topped up with another load: the shells fire in the order they went in).
 
 | Load | Rarity, price | Effect |
 | --- | --- | --- |
 | **Man-stopper** (armour-piercing slug) | uncommon, 1 TV a box (**rare in the enemy roll**) | One heavy slug instead of shot: **one target, no spread** (no close blast, no clip). **Flak and reinforced flak don't shrug it; through carapace on a solid hit inside ~15 m** (as AP rounds). The 40k meaning of 'man-stopper' (the stubber belt that had the name is now the hollow point stubber belt, heavy.md) |
-| **Dragon's breath** (incendiary) | uncommon, 2 TV a box | Incendiary pellets that light up like a flare. **Shot at, the target is flashed: -1 on his next shot** (like suppression, hit or miss); **hit, the burns throw him off: -2 on his next shot instead.** **A hit on a raw 17+ sets him alight** (next beat he spends putting the fire out or drops a step; anything flammable nearby can catch). Armour as standard shells (the player's name and flash rule, day 47; sold before as 'inferno shells') |
-| **Hellfire** (bio-acid) | rare, 4 TV a box | Pellets coated in bio-acid. **A hit that gets through also forces a CON save against 10, or the target drops one more step** (10: the player, day 47, so a string doesn't kill outright; the hellfire belt too). Armour as standard shells |
+| **Dragon's breath** (incendiary) | uncommon, 2 TV a box | Incendiary pellets that light up like a flare. **Shot at, the target is flashed: -1 on his next shot** (like suppression, hit or miss); **hit, the burns throw him off: -2 on his next shot instead.** **A hit on a raw 17+ sets him alight** (next beat he spends putting the fire out or lose 10 HP; anything flammable nearby can catch). Armour as standard shells (the player's name and flash rule, day 47; sold before as 'inferno shells') |
+| **Hellfire** (bio-acid) | rare, 4 TV a box | Pellets coated in bio-acid. **A hit that gets through also forces a CON save against 10, or the target loses 10 more HP** (10: the player, day 47, so a string doesn't kill outright; the hellfire belt too). Armour as standard shells |
 
 ## Long shotgun barrel
 
@@ -1456,7 +1455,7 @@ it goes Dirty after ~60 shots, not ~30.** **Semi-auto, strings of 3; -2 past ~60
 **Heavy pipe rifle (scrap)** (uncommon, scrap, 1 TV; black market; the player's design, day 48). A pipe for a barrel,
 a pull-out chamber the round is pushed into, a trigger, a crude scope and a wire stock: **a .50 for the poor.** **One
 round; reloading is the beat's main thing.** **The crude scope: +1 on aimed shots past ~30 m.** **Scrap quirk: on a
-natural 1 the chamber blows out: he drops a step and the gun is gone.** **Under STR 40, the kick knocks him flat.** **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -2, range 80 m.
+natural 1 the chamber blows out: he loses 10 HP and the gun is gone.** **Under STR 40, the kick knocks him flat.** **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -2, range 80 m.
 
 ## Heavy belt stubber pistol, 'Siege Ping' pattern
 
@@ -1470,7 +1469,7 @@ when it runs dry the empty clip pings out, and **anyone within ~20 m hears that 
 
 **Break-action rifle, 'Siege Hinge' pattern** (uncommon, 6 TV; Munitorum; the player's design, day 48: a Militarum .50
 break-action, like a pellet gun made for .50). **One round: break it, load it, close it: the beat's main thing.** **Its
-thing: it never jams, even Dirty** (no scrap quirk). **The long barrel: +1 on aimed shots.** **A padded stock: STR 35.** **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 150 m.
+thing: it never jams, even Dirty** (no scrap quirk). **The long barrel: +1 on aimed shots.** **A padded stock: STR 35.** **Its own numbers (day 60; they win over the words above):** accuracy +10 HP, Handling 0, range 150 m.
 **Slots: optic** (its sling is carry gear now, not a slot: the player, day 52; DND_CODEX Part 8, Gear rules, Carry).
 
 ## Siege marksman rifle (day 48)
@@ -1486,9 +1485,9 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 **Anti-materiel rifle, 'Siege Breaker' pattern** (player design, Ash on Ostrava session
 9; rare, 15 TV; Munitorum, black market, Free Traders). Fires **heavy belt stubber rounds**
 one at a time from a **5-round box**; the rounds do the hurting (heavy belt stubber punch; **the player, day 48: the
-ammo does the hurting, not the gun:** its old 'two steps a hit' and 'through cover' are gone). **Its thing is
+ammo does the hurting, not the gun:** its old '10 more HP a hit' and 'through cover' are gone). **Its thing is
 precision:** a bolt action and a long, heavy barrel: **+1 on aimed shots, and no -2 until past ~150 m.** **Must be
-braced** on its bipod or on cover (unbraced: -3). One shot a beat. **Loud:** everyone in the area hears it. **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling -3, range 400 m.
+braced** on its bipod or on cover (unbraced: -3). One shot a beat. **Loud:** everyone in the area hears it. **Its own numbers (day 60; they win over the words above):** accuracy +10 HP, Handling -3, range 400 m.
 
 ## Lever-action stub rifle, 'Ironside Frontier' pattern
 

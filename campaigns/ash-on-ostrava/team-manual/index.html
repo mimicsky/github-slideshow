@@ -180,7 +180,7 @@ const plate=b=>`<path d="M5 53Q2 11 34 7 66 11 63 53 34 63 5 53Z" fill="#fff"/><
 const lines=n=>n===.5?ln('M34 20V34',5):n?Array.from({length:n},(_,i)=>ln(`M${34+(i-(n-1)/2)*11} 20V47`,5)).join(''):'';
 const plates=p=>`<svg class="pl" viewBox="0 0 136 66" aria-hidden="true">${plate(lines(p.lines))}<g transform="translate(68 0)">${plate(SYM[p.sym]||'')}</g></svg>`;
 /* ---- people */
-const hp=p=>`<span class="hp${p.hp<50?' hurt':''}"><i style="--w:${p.hp*2}%"></i>${p.hp} ${E(p.hs)}</span>`;
+const hp=p=>`<span class="hp${p.hp<p.mx?' hurt':''}"><i style="--w:${Math.round(p.hp/p.mx*100)}%"></i>${p.hp}/${p.mx} ${E(p.hs)}</span>`;
 const up=p=>p.grew.length?`<span class="up">${p.grew.map(g=>`<span>${g[0]} +${g[1]}</span>`).join('')}</span>`:'';
 function board(){
  const gs=[...new Set(D.crew.map(p=>p.group))];
@@ -207,10 +207,10 @@ function person(id){
  $('v-one').innerHTML=`<div class="who">${plates(p)}<div><h2>${E(p.name)}</h2><p>${p.full!==p.name?E(p.full)+'. ':''}${E(p.rank)}. ${E(p.role)}.</p><p class="sm">${E(fact)}</p>${p.title?`<p class="sm">${E(p.title)}</p>`:''}</div></div>
  <div class="now"><b>Right now</b>${E(p.now)}</div>
  <div class="cols"><div>
- <div class="sec"><h3>Health</h3>${hp(p).replace('</i>','</i>').replace(' '+E(p.hs),' of 50. '+E(p.hs))}</div>
+ <div class="sec"><h3>Health</h3>${hp(p).replace('</i>','</i>').replace('/'+p.mx+' ',' of '+p.mx+'. ')}</div>
  <div class="sec"><h3>Stats</h3>${ST.map((s,k)=>p.st[k]==null?`<div class="st"><b>${s}</b><i style="--w:0%"></i><span class="sm">not tested</span></div>`:`<div class="st"><b>${s}</b><i style="--w:${p.st[k]/1.1}%"></i><span>${p.st[k]}</span><em>+${Math.floor(p.st[k]/10)}</em><small>${grew[s]?'▲ '+grew[s]:''}</small></div>`).join('')}<p class="sm" style="margin-top:6px">The bonus is what goes on the roll. ▲ is what the last tally added, day ${D.day}.</p></div>
  <div class="sec"><h3>Traits</h3><dl>${p.traits.map(t=>`<div class="tr${t[2]?' bad':''}"><dt>${E(t[0])}</dt><dd>${E(t[1])}</dd></div>`).join('')}</dl></div>
- ${sec('Good at',p.spec)}${feels(p)}${sec('Training',p.train)}${sec('Background',p.bg)}${sec('What they\'re like',p.per)}${sec(p.id==='tamsin'?'Your life right now':'Their life right now',p.life)}${sec(p.id==='tamsin'?'What you want':'What they want',p.want)}${sec('How they talk',p.talk)}
+ ${sec('Good at',p.spec)}${p.moves.length?`<div class="sec"><h3>Moves</h3><p class="sm">From what ${p.id==='tamsin'?'you\'re':'they\'re'} carrying. One a beat, and each one's back after 3 beats.</p><dl>${p.moves.map(m=>`<div class="tr"><dt>${E(m[0])}</dt><dd>${E(m[1])} <span class="sm">Good when: ${E(m[2][0].toLowerCase()+m[2].slice(1))}</span></dd></div>`).join('')}</dl></div>`:''}${feels(p)}${sec('Training',p.train)}${sec('Background',p.bg)}${sec('What they\'re like',p.per)}${sec(p.id==='tamsin'?'Your life right now':'Their life right now',p.life)}${sec(p.id==='tamsin'?'What you want':'What they want',p.want)}${sec('How they talk',p.talk)}
  </div><div class="kc"><div class="kit"><h3>What ${E(p.name)} carries</h3>
  ${p.guns.length?`<div><h4>Guns</h4>${p.guns.map(g=>item(p,g)).join('')}</div>`:''}${p.melee.length?`<div><h4>Blades and melee</h4>${p.melee.map(g=>item(p,g)).join('')}</div>`:''}
  ${p.armor.length?`<div><h4>Armor</h4><ul class="pl2">${p.armor.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}${p.carry.length?`<div><h4>On them</h4><ul class="pl2">${p.carry.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`:''}

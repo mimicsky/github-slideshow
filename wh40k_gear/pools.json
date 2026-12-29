@@ -511,7 +511,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Anti-materiel rifle, 'Siege Breaker' pattern (heavy belt stubber rounds, 5-round box, bolt action; braced; accuracy +3 HP, Handling -3, range 400 m)",
+  "name": "Anti-materiel rifle, 'Siege Breaker' pattern (heavy belt stubber rounds, 5-round box, bolt action; braced; accuracy +10 HP, Handling -3, range 400 m)",
   "tv": 15,
   "cat": "stub",
   "rarity": "R",
@@ -1001,7 +1001,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Neural shredder (Callidus; 10 m cone, CON save or two health steps)",
+  "name": "Neural shredder (Callidus; 10 m cone, CON save or 20 HP)",
   "tv": 180,
   "cat": "stub",
   "rarity": "L",
@@ -1036,14 +1036,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Neuro gauntlet (Eversor; stun + CON save or two health steps)",
+  "name": "Neuro gauntlet (Eversor; stun + CON save or 20 HP)",
   "tv": 160,
   "cat": "melee",
   "rarity": "L",
   "sellers": "BF"
  },
  {
-  "name": "Nemesii blade (Adamus; +2 strike first and parry; power edge, solid hit two steps; can't be disarmed)",
+  "name": "Nemesii blade (Adamus; +2 strike first and parry; power edge, solid hit 10 more HP; can't be disarmed)",
   "tv": 150,
   "cat": "melee",
   "rarity": "L",
@@ -1148,7 +1148,7 @@
   "sellers": "MAFE"
  },
  {
-  "name": "Inferno pistol (Sororitas; meltagun hit within 8 m, two steps; 6 shots a canister; heat vents at 2)",
+  "name": "Inferno pistol (Sororitas; meltagun hit within 8 m, 20 HP; 6 shots a canister; heat vents at 2)",
   "tv": 40,
   "cat": "melta",
   "rarity": "R",
@@ -1169,7 +1169,7 @@
   "sellers": "AF"
  },
  {
-  "name": "Mining melta-cutter (a ~3 m cutting beam: through any armour, one step; cuts a door or lock in a beat; 6 cuts a melta charge)",
+  "name": "Mining melta-cutter (a ~3 m cutting beam: through any armor, plain damage; cuts a door or lock in a beat; 6 cuts a melta charge)",
   "tv": 6,
   "cat": "melta",
   "rarity": "U",
@@ -1344,7 +1344,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Heavy bolter belt (.998 heavy bolts: heavy bolters only; a hit drops two steps)",
+  "name": "Heavy bolter belt (.998 heavy bolts: heavy bolters only; a hit does 10 more HP)",
   "tv": 10,
   "cat": "ammo",
   "rarity": "R",
@@ -1442,7 +1442,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Heavy bolter, Guard pattern, 1 belt (crew-served; strings of 6; a hit +1 step; braced or tripod)",
+  "name": "Heavy bolter, Guard pattern, 1 belt (crew-served; strings of 6; a hit +10 HP; braced or tripod)",
   "tv": 40,
   "cat": "heavy",
   "rarity": "R",
@@ -1533,7 +1533,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Demolition satchel (~4 m blast, two steps; dive halves)",
+  "name": "Demolition satchel (~4 m blast, 20 HP; dive halves)",
   "tv": 4,
   "cat": "explosive",
   "rarity": "U",
@@ -1764,7 +1764,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Hellfire shells (box; bio-acid: a hit that gets through, CON vs 10 or one more step)",
+  "name": "Hellfire shells (box; bio-acid: a hit that gets through, CON vs 10 or 10 more HP)",
   "tv": 4,
   "cat": "ammo",
   "rarity": "R",
@@ -1792,7 +1792,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Heavy belt stubber belt, hellfire (bio-acid: a hit that gets through, CON vs 10 or one more step)",
+  "name": "Heavy belt stubber belt, hellfire (bio-acid: a hit that gets through, CON vs 10 or 10 more HP)",
   "tv": 10,
   "cat": "ammo",
   "rarity": "R",
@@ -1960,7 +1960,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Injector vial: toxin (1 dose; CON save or drop a health step)",
+  "name": "Injector vial: toxin (1 dose; CON save or lose 10 HP)",
   "tv": 1,
   "cat": "gear",
   "rarity": "U",
@@ -2156,7 +2156,7 @@
   "sellers": "B"
  },
  {
-  "name": "Saw-cleaver (scrap; +1 step on flesh and flak; sticks in carapace)",
+  "name": "Saw-cleaver (scrap; +10 HP on flesh and flak; sticks in carapace)",
   "tv": 0.5,
   "cat": "melee",
   "rarity": "C",
@@ -2212,14 +2212,14 @@
   "sellers": "B"
  },
  {
-  "name": "Sticky warp-shock grenade (Mechanicus; 3 s fuse; can't be thrown back; ~10 m warp shockwave: blown back and knocked flat, ~3 m also a step; daemons two steps)",
+  "name": "Sticky warp-shock grenade (Mechanicus; 3 s fuse; can't be thrown back; ~10 m warp shockwave: blown back and knocked flat, ~3 m also 10 HP; daemons 20 HP)",
   "tv": 25,
   "cat": "explosive",
   "rarity": "R",
   "sellers": "AF"
  },
  {
-  "name": "Thunder hammer, Crucis pattern (intact; heavy, slow; thunderclap: two steps and knocked flat)",
+  "name": "Thunder hammer, Crucis pattern (intact; heavy, slow; thunderclap: 10 more HP, and knocked flat)",
   "tv": 50,
   "cat": "melee",
   "rarity": "R",
@@ -2247,7 +2247,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Relic blade, 'Thorian' pattern (two-handed ceramite greatblade; charge a beat: 3 swings as a power weapon, +1 step a hit; zealot champions and the Sororitas)",
+  "name": "Relic blade, 'Thorian' pattern (two-handed ceramite greatblade; charge a beat: 3 swings as a power weapon, +10 HP a hit; zealot champions and the Sororitas)",
   "tv": 40,
   "cat": "melee",
   "rarity": "R",
@@ -2261,7 +2261,7 @@
   "sellers": "A"
  },
  {
-  "name": "Hydraulic push axe, 'Forge Ram' pattern (two-handed; after a hit, punch: one armour tier more and +1 step, once a beat, 6 a canister; STR 30+)",
+  "name": "Hydraulic push axe, 'Forge Ram' pattern (two-handed; after a hit, punch: one armour tier more and +10 HP, once a beat, 6 a canister; STR 30+)",
   "tv": 12,
   "cat": "melee",
   "rarity": "R",
@@ -2303,7 +2303,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Power odachi, 'Eversor' pattern (light curved ceramite blade, shredding teeth; power stud; one or two hands; CON 13 or a step more)",
+  "name": "Power odachi, 'Eversor' pattern (light curved ceramite blade, shredding teeth; power stud; one or two hands; CON 13 or 10 HP more)",
   "tv": 50,
   "cat": "melee",
   "rarity": "R",
@@ -3304,7 +3304,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Morphia (dose; painkiller, one health step better)",
+  "name": "Morphia (dose; painkiller, 10 HP better)",
   "tv": 1,
   "cat": "gear",
   "rarity": "U",
@@ -3346,7 +3346,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "SCIHU stim (knockout: coma 2-4 days; unwilling target needs a melee hit, CON 15+ resists; wake one health step better; lasting injuries heal in half the time)",
+  "name": "SCIHU stim (knockout: coma 2-4 days; unwilling target needs a melee hit, CON 15+ resists; wake 10 HP better; lasting injuries heal in half the time)",
   "tv": 4,
   "cat": "gear",
   "rarity": "R",
@@ -4137,7 +4137,7 @@
   "sellers": "AF"
  },
  {
-  "name": "Ancient plasma cell (through power armour on any hit, +1 step; 1 heat a shot; can't be refilled)",
+  "name": "Ancient plasma cell (through power armour on any hit, +10 HP; 1 heat a shot; can't be refilled)",
   "tv": 25,
   "cat": "ammo",
   "rarity": "R",
@@ -4158,7 +4158,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Thermite fuel (a can; flamers: +1 step, through ceramite, power armour on a solid hit; half reach)",
+  "name": "Thermite fuel (a can; flamers: +10 HP, through ceramite, power armour on a solid hit; half reach)",
   "tv": 5,
   "cat": "ammo",
   "rarity": "R",
@@ -4186,21 +4186,21 @@
   "sellers": "MAF"
  },
  {
-  "name": "Mechanicus melta canister (3 steps inside ~8 m; -1 on the next melta shot; 4 shots)",
+  "name": "Mechanicus melta canister (20 more HP inside ~8 m; -1 on the next melta shot; 4 shots)",
   "tv": 12,
   "cat": "ammo",
   "rarity": "R",
   "sellers": "BAF"
  },
  {
-  "name": "Incinerator canister (3 steps inside ~8 m, 2 hull points, sets alight; a crit: straight to Down; -2 next shot; 3 shots)",
+  "name": "Incinerator canister (20 more HP inside ~8 m, 2 hull points, sets alight; a crit: straight to Down; -2 next shot; 3 shots)",
   "tv": 25,
   "cat": "ammo",
   "rarity": "R",
   "sellers": "BAF"
  },
  {
-  "name": "Off-brand bolt rounds (25; less pen: power armour shrugs them, a crit just one step)",
+  "name": "Off-brand bolt rounds (25; less pen: power armour shrugs them, a crit just 10 HP)",
   "tv": 2.5,
   "cat": "ammo",
   "rarity": "C",
@@ -4221,7 +4221,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Vengeance bolt rounds (5; +1 step against power armour; through APC armour; a natural 1 cooks off)",
+  "name": "Vengeance bolt rounds (5; +10 HP against power armour; through APC armour; a natural 1 cooks off)",
   "tv": 30,
   "cat": "ammo",
   "rarity": "R",
@@ -4277,7 +4277,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Autocannon incendiary HE shells (belt; ~2 m splash, raw 17+ sets alight; no extra step)",
+  "name": "Autocannon incendiary HE shells (belt; ~2 m splash, raw 17+ sets alight; no extra damage)",
   "tv": 5,
   "cat": "ammo",
   "rarity": "U",
@@ -4354,14 +4354,14 @@
   "sellers": "BF"
  },
  {
-  "name": "Stake crossbow, 'Hunter Condemnor' pattern (silver-cored stakes: a hit on a psyker +1 step and no powers next beat; a solid hit near a wall pins; 6 stakes; silent)",
+  "name": "Stake crossbow, 'Hunter Condemnor' pattern (silver-cored stakes: a hit on a psyker +10 HP and no powers next beat; a solid hit near a wall pins; 6 stakes; silent)",
   "tv": 10,
   "cat": "bow",
   "rarity": "R",
   "sellers": "EF"
  },
  {
-  "name": "Crossbow, 'Hunter Windlass' pattern (silent; re-span is the short move; bolts are arrows, one armour step further; no slots; accuracy +1 HP, Handling 0, range 60 m)",
+  "name": "Crossbow, 'Hunter Windlass' pattern (silent; re-span is the short move; bolts are arrows, +2 AP; no slots; accuracy +1 HP, Handling 0, range 60 m)",
   "tv": 2.5,
   "cat": "bow",
   "rarity": "U",
@@ -4522,7 +4522,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Break-action rifle, 'Siege Hinge' pattern (.50; one round; never jams; STR 35; accuracy +2 HP, Handling 0, range 150 m)",
+  "name": "Break-action rifle, 'Siege Hinge' pattern (.50; one round; never jams; STR 35; accuracy +10 HP, Handling 0, range 150 m)",
   "tv": 6,
   "cat": "stub",
   "rarity": "U",
@@ -5103,21 +5103,21 @@
   "sellers": "MBF"
  },
  {
-  "name": "Serrated edge (blades: +1 step against no armour; -2 on the survival d6)",
+  "name": "Serrated edge (blades: +10 HP against no armour; -2 on the survival d6)",
   "tv": 2,
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "10-degree edge (blades: +1 step against no armour; on armour it can dull or break)",
+  "name": "10-degree edge (blades: +10 HP against no armour; on armour it can dull or break)",
   "tv": 1,
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Flanged head (blunt: a solid hit goes one armour step further)",
+  "name": "Flanged head (blunt: a solid hit gets +2 AP)",
   "tv": 2,
   "cat": "mod",
   "rarity": "U",
@@ -5243,21 +5243,21 @@
   "sellers": "MAF"
  },
  {
-  "name": "Chain teeth, long spike (set; +1 step on flesh and flak; one armour step less)",
+  "name": "Chain teeth, long spike (set; +10 HP on flesh and flak; -2 AP)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Chain teeth, flat (set; one armour step further; flesh only on a solid hit)",
+  "name": "Chain teeth, flat (set; +2 AP; flesh only on a solid hit)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
  },
  {
-  "name": "Double chain band (a hit drops one more step; -2 on swings)",
+  "name": "Double chain band (a hit does 10 more HP; -2 on swings)",
   "tv": 3,
   "cat": "mod",
   "rarity": "U",
@@ -5474,7 +5474,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Analgesia stim (one step better for the dose and 0.5 back; one healing stim a day; drowsy after)",
+  "name": "Analgesia stim (10 HP better for the dose and 0.5 back; one healing stim a day; drowsy after)",
   "tv": 1.5,
   "cat": "gear",
   "rarity": "U",
@@ -5747,7 +5747,7 @@
   "sellers": "B"
  },
  {
-  "name": "Flanged mace (scrap; rebar haft, hatch-plate flanges: a solid hit one armour step further; a flange can tear off)",
+  "name": "Flanged mace (scrap; rebar haft, hatch-plate flanges: a solid hit +2 AP; a flange can tear off)",
   "tv": 0.25,
   "cat": "melee",
   "rarity": "C",
@@ -5768,7 +5768,7 @@
   "sellers": "B"
  },
  {
-  "name": "War maul, Militarum pattern (two-handed great hammer, STR 30+; through carapace on a solid hit, a solid hit drops an extra step; -1 strike first)",
+  "name": "War maul, Militarum pattern (two-handed great hammer, STR 30+; through carapace on a solid hit, a solid hit does 10 more HP; -1 strike first)",
   "tv": 4,
   "cat": "melee",
   "rarity": "U",
@@ -5782,7 +5782,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Officer's pernach, Militarum pattern (winged mace: chains 3; a solid hit one armour step further; ergo grip; banner: his group reads break checks one closer to fighting on)",
+  "name": "Officer's pernach, Militarum pattern (winged mace: chains 3; a solid hit +2 AP; ergo grip; banner: his group reads break checks one closer to fighting on)",
   "tv": 4,
   "cat": "melee",
   "rarity": "U",
@@ -6825,7 +6825,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no weather penalty; one shot a beat; accuracy +3 HP, Handling -2, range 300 m)",
+  "name": "Sniper rifle, 'Rampart Farsight' pattern (CheyTac M200 Intervention; no weather penalty; one shot a beat; accuracy +10 HP, Handling -2, range 300 m)",
   "tv": 28,
   "cat": "stub",
   "rarity": "R",
@@ -7084,7 +7084,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Dirk, 'Forge Thistle' pattern (light; a solid hit goes one armour step further)",
+  "name": "Dirk, 'Forge Thistle' pattern (light; a solid hit gets +2 AP)",
   "tv": 1,
   "cat": "melee",
   "rarity": "C",
@@ -7161,7 +7161,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Scimitar, 'Forge Crescent' pattern (medium; extra step on no armour or flak; one armour step less)",
+  "name": "Scimitar, 'Forge Crescent' pattern (medium; extra 10 HP on no armour or flak; -2 AP)",
   "tv": 1.5,
   "cat": "melee",
   "rarity": "C",
@@ -7301,7 +7301,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Danish axe, 'Forge Jarl' pattern (heavy; +1 to strike first; Heavy Attack one armour step further)",
+  "name": "Danish axe, 'Forge Jarl' pattern (heavy; +1 to strike first; Heavy Attack +2 AP)",
   "tv": 3,
   "cat": "melee",
   "rarity": "U",
@@ -7567,7 +7567,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Trench spike (a spear thrust in melee as the bayonet chains 2; Bayonet Charge, but no +1 to strike first; a thrust that lands gets one armour step further)",
+  "name": "Trench spike (a spear thrust in melee as the bayonet chains 2; Bayonet Charge, but no +1 to strike first; a thrust that lands gets +2 AP)",
   "tv": 0.5,
   "cat": "mod",
   "rarity": "C",
@@ -7756,7 +7756,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Mono-ground edge (a hit gets through one armour step further; a natural 1-2 on a parry with it chips the edge: no bonus until a smith regrinds it a day)",
+  "name": "Mono-ground edge (a hit gets +2 AP; a natural 1-2 on a parry with it chips the edge: no bonus until a smith regrinds it a day)",
   "tv": 8,
   "cat": "mod",
   "rarity": "R",

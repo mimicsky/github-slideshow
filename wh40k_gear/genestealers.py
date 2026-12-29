@@ -29,7 +29,7 @@ GUNS = {
     "Mining laser": (13, "4d6 + 8", 1, "cuts rock: 2 hull points; range 60 m"),
     "Demolition charge": (13, "4d6 + 8", 1, "thrown ~15 m, everyone within ~4 m; 3 hull points; he has one"),
     "Three stub pistols": (5, "2d6 + 5", 6, "three arms, three guns, two people at once; nothing past ~40 m"),
-    "Silent rifle": (8, "3d6 + 4", 1, "no sound, no flash; the distance counts two steps nearer; a solid hit finds a gap, armour doesn't count"),
+    "Silent rifle": (8, "3d6 + 4", 1, "no sound, no flash; the distance counts two bands nearer; a solid hit finds a gap, armour doesn't count"),
     "Needle pistol": (2, "2d6 + 2", 2, "POISON: CON vs 13 each beat, or 5 more; nothing past ~30 m"),
     "Heavy mining laser": (14, "4d6 + 8", 1, "3 hull points"),
     "Twin autocannon": (9, "3d6 + 6", 3, "1 hull point a hit"),

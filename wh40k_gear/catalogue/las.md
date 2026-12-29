@@ -17,7 +17,7 @@ Item rules for this category. General rules (heat, hot-shot, drop-prone, going D
 
 **Las-SMG, 'Kasr Sterl' pattern** (player design, uncommon, 3 TV). Side-mounted pack.
 Shot chains up to 6; low recoil: a miss doesn't give -1 to the next shot. Small
-punch (laspistol punch): against flak a hit is half a step (0.5); against carapace it's shrugged and counts half toward wear-down
+punch (laspistol punch): against flak a hit is 5 HP; against carapace it's shrugged and counts half toward wear-down
 (the old '2 hits count as one lasgun hit'); useless against power armour. **Takes a regular las pack: 45 shots** (about 7 strings of 6; audit C8, day 47). **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 50 m.
 
 ## Las-box, 'Kasr Barr' pattern light las-LMG
@@ -34,8 +34,7 @@ firing anyway at 3: d20, 1-5 cracks the coil. Heavy: -2 from the hip, none brace
 Traders, Mechanicus). A heavy laspistol with a longer barrel and a side-loading
 pack, focused through a crystal forged from a gem of Nocturne. Heavy laspistol
 punch (through carapace on a solid hit). **Ignite:** a hit on a raw 17+ sets the
-target alight; next beat they spend it putting the fire out or drop a health
-step, and anything flammable nearby can catch. Long barrel: +1 on single aimed
+target alight; next beat they spend it putting the fire out or lose 10 HP, and anything flammable nearby can catch. Long barrel: +1 on single aimed
 shots past 15 m. **Heavy trigger:** -1 to quick-draw and to the first shot of a
 fight, shot chains of 3 at most, and it never fires by accident. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 50 m.
 
@@ -71,7 +70,7 @@ stock and is the magazine**; a sliding **vent cover** over the focusing chamber.
 **Charge-up:** each beat the shooter holds aim and charges, it climbs a level, to 3.
 **Level 1** (no charge): a normal long-las shot. **Level 2** (one beat charging): hits
 like a hellgun. **Level 3** (two beats charging): **through carapace on any hit, and
-the target drops one extra health step.** **Pack drain:** 12 charge a pack; level 1
+the target loses 10 more HP.** **Pack drain:** 12 charge a pack; level 1
 costs 1, level 2 costs 2, level 3 costs 4. **Vent:** after a level-3 shot the cover
 pops open and the next beat is spent venting (no firing). **Charging means staying
 put:** moving or being knocked while charging bleeds it back to level 1. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling -1, range 300 m.
@@ -83,7 +82,7 @@ uncommon, 3 TV; Munitorum, black market, Free Traders). A boxy, rectangular body
 holding cell and crystal, a long barrel, no stock; **the pack goes in the bottom of
 the grip** like a magazine (30 shots). One-handed, made to pair with a melee weapon
 (jumpers). **Full-auto chains of up to 10; -1 on every shot in the chain, no hit
-bonuses** (misses still -1). **Hits like a laspistol: against flak a hit is half a step (0.5); against carapace it's shrugged and
+bonuses** (misses still -1). **Hits like a laspistol: against flak a hit is 5 HP; against carapace it's shrugged and
 counts half toward wear-down** (the old '2 hits count as 1'; numbers: day 48). **Its own numbers (day 60; they win over the words above):** accuracy -1 HP, Handling 0, range 40 m.
 
 ## Las-LMG, 'Kasr Rain' suppression pattern
@@ -177,7 +176,7 @@ reinforced flak, which every lasgun is now), and 3 charges a shot:
 past ~30 m.** **Integrated bayonet**, always fixed: in melee it hits like a short
 spear, and a charge with it gets +1. **Stock magazine slot:** a spare pack rides in
 the stock, so the first reload each fight costs no time. **Never seizes** (and counts
-one step cleaner, like all las). **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 150 m.
+one level cleaner, like all las). **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 150 m.
 
 ## Lasgun, Ryza Mechanicus cable pattern
 
@@ -196,7 +195,7 @@ Mechanicus, Free Traders). A heavy power cell worn on the back, cabled to the gu
 **powers any cable-fed las weapon** (backpack-fed hellguns too). **120 shots a
 charge;** recharge ~2 hours on a station. **It takes the heat:** a chain of 5 adds 1
 pack heat; at 3 it vents for a beat. **Weak spot:** when the wearer is hit while pack
-heat is 2 or more, roll a d6: **1, it ruptures** (the wearer drops a step and the pack
+heat is 2 or more, roll a d6: **1, it ruptures** (the wearer loses 10 HP and the pack
 is destroyed); **2-6, it's damaged beyond use** (the pack is finished; the wearer is
 unhurt).
 
@@ -217,7 +216,7 @@ The player's picks, day 48: real rifles done in their ammo families. **The round
 
 ### Lasgun, 'Kasr Prophet' burst pattern
 
-**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Three-round burst with its tower grip** (switch): a string is 2 bursts, each one roll of 3 bolts: a hit drops a step, one armour tier harder, 3 hits toward wear-down; 3 pack a burst. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 100 m.
+**Lasgun, 'Kasr Prophet' burst pattern** (rare, 9 TV; based on the HK G11; added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Three beams away before the gun has moved.** Strings of 2 pulls, 3 charge each. Full of clockwork: Dirty, it jams on a natural 1-3. **Built in, for good:** **Three-round burst with its tower grip** (switch): a string is 2 bursts, each one roll of 3 bolts: a hit does its damage, one armour tier harder, 3 hits toward wear-down; 3 pack a burst. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 100 m.
 
 ### Lasgun, 'Kasr Plotter' marksman pattern
 
@@ -286,7 +285,7 @@ behind the pistol grip**, and the stock runs on further down. **Each pull throws
 everywhere.** **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 10 m.
 **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing.
 - **A shotgun with las punch:** the close blast (codex Part 8, Armour): **inside ~15 m, a clean hit on no armour or
-  flak drops 2 steps**; las against armour as any las (reinforced flak shrugs a glancing hit; carapace inplate only on
+  flak does 10 more HP**; las against armour as any las (reinforced flak shrugs a glancing hit; carapace inplate only on
   a solid hit; carapace shrugs it).
 - **Scatters everywhere:** **-2 past ~10 m**; **inside ~10 m a miss by 1-3 still clips for 0.5** (other shotguns: 1-2).
 - **A regular las pack (45),** one shot of pack a pull (as the shotlas); it recharges on the ship's coupling.
@@ -304,7 +303,7 @@ vertical grip, a long trigger guard at a right angle, the pack magwell right in 
 array for a barrel. Small. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 10 m.
 - **Quick:** small and easy to pull: **+2 on quick-draws.**
 - **~6 las pellets a pull: a pistol shotgun with las punch.** Fewer pellets, shorter reach: **the close blast only
-  inside ~10 m** (a clean hit on no armour or flak drops 2 steps; codex Part 8, Armour); **-2 past ~10 m**; no clip on
+  inside ~10 m** (a clean hit on no armour or flak does 10 more HP; codex Part 8, Armour); **-2 past ~10 m**; no clip on
   a miss (too few pellets). Las against armour as any las (carapace shrugs it).
 - **Strings of 3,** no recoil (las); [Trigger Finger](abilities.md#trigger-finger).
 - **A regular las pack (45),** one shot of pack a pull; it recharges on the ship's coupling. Slots as any laspistol.
@@ -329,7 +328,7 @@ poor factions roll it most).
 
 **Hot-shot conversion kit** (rare, 5 TV; Munitorum, Mechanicus, Free Traders; entry written with the player, Ash on
 Ostrava day 47, audit C14). For any las gun that isn't already hot-shot: **it becomes a hellgun-type gun.** It **hits
-one step harder** (a lasgun hits like a hellgun) and **takes only hot-shot packs** (standard 30 or Mechanicus),
+for 10 more HP** (a lasgun hits like a hellgun) and **takes only hot-shot packs** (standard 30 or Mechanicus),
 **used at the normal rate;** regular las packs no longer fit. **No extra heat.** A smith fits it in an hour; taking it
 out (back to las packs) is another hour. Rule: codex Part 8, Gear rules, Hot-shot conversion.
 
@@ -373,7 +372,7 @@ A longer hot-shot pack: **40 shots instead of 30**, same punch. Fits anything th
 
 Designed by the player, Ash on Ostrava day 48, because laspistols were the Sixth's sidearm and we had only six.
 Rarity, price and pattern names: the DM's call. **A standard laspistol is the baseline:** regular las pack (45 shots),
-laspistol punch (against flak a hit is half a step, 0.5; against carapace it's shrugged and counts half toward wear-down).
+laspistol punch (against flak a hit is 5 HP, 0.5; against carapace it's shrugged and counts half toward wear-down).
 
 ### Auto laspistol, 'Kasr Swarm' pattern
 
@@ -384,7 +383,7 @@ punch; a regular pack. **Its own numbers (day 60; they win over the words above)
 ### Marksman laspistol, 'Kasr Longeye' pattern
 
 **Marksman laspistol, 'Kasr Longeye' pattern** (uncommon, 3 TV; Munitorum, black market, Free Traders). A longer
-barrel and a harder crystal: **+1 on shots** (the barrel), and it **gets through reinforced flak: a full step (1.0)
+barrel and a harder crystal: **+1 on shots** (the barrel), and it **gets through reinforced flak: 10 HP
 against flak and reinforced flak, not a plain laspistol's half** (settled by the player, day 48). It drinks the pack: **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 50 m.
 **a regular pack gives 30 shots, not 45.**
 
@@ -398,7 +397,7 @@ attachment slot is open.** **+1 shot a string.** **A laser sight built in** (its
 
 **Commissar's laspistol, 'Kasr Exemplar' pattern** (rare, 10 TV; Munitorum (Commissariat issue), Free Traders). Ornate:
 gilded furniture, the Commissariat's skull on the grip, made to be seen. **Built in:** a **round-counter screen** on the
-back (he always knows his shots and is never caught empty), a **better crystal** (it **gets through reinforced flak: a full step, 1.0, against flak and reinforced flak**; the player, day 48),
+back (he always knows his shots and is never caught empty), a **better crystal** (it **gets through reinforced flak: 10 HP, 1.0, against flak and reinforced flak**; the player, day 48),
 and a **3x scope** (**+2 on aimed shots past ~15 m; -1 on hip shots inside ~10 m**). Its optic and counter slots are
 filled. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 40 m.
 
@@ -413,7 +412,7 @@ trigger** (+1 on the first shot of every string; drop-prone), **ghost-ring sight
 ### Charge-hold trigger (custom)
 
 **Charge-hold trigger** (custom, uncommon; las pistols; selector slot). **He holds the trigger through one shot of a
-string** (that shot doesn't fire): **the next shot gets through one more armour step, up to carapace, and does a full step (1.0)** where a plain
+string** (that shot doesn't fire): **the next shot gets +2 AP, up to carapace, and does 10 HP** where a plain
 laspistol shot would do half (the player, day 48). It can be done once a string.
 
 ## New hellpistols (day 48)
@@ -453,7 +452,7 @@ Ostrava day 48; name, price and numbers the DM's). A double-barrelled hellgun: t
 hot-shot pack plugs into the side, and a focusing coil sits at the muzzle. **Each shot is a tight group of 5-6
 beams.** **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling 0, range 30 m.
 - **Punch: a hellgun's** (through flak and carapace; heavy carapace inside ~15 m), **and it's a shotgun: the close
-  blast** (codex Part 8, Armour): **inside ~15 m, a hit on armour it gets through cleanly drops 2 steps** (so carapace,
+  blast** (codex Part 8, Armour): **inside ~15 m, a hit on armour it gets through cleanly does 10 more HP** (so carapace,
   and heavy carapace inside ~15 m); inside ~10 m a miss by 1-2 clips for 0.5.
 - **Tight group:** no -2 until past ~30 m (pellets spread past ~15 m).
 - **Double barrel: strings of 2.** No recoil (las).

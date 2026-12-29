@@ -28,7 +28,7 @@ Do one gun at a time, in this order. Scripts are in `scripts/`; a filled-in spec
 
 ## 3. Does it make sense as a machine?
 - **The eight numbers** (the player, day 60; codex Part 8, Gear rules, Gun stats): **AP, Damage, Accuracy, Handling, Range, Recoil, Shots, Magazine**, every one on every gun, for the bare gun with nothing on it. Start from the plain gun of its kind in `catalogue/guns.md` and move off it only for a reason you can point at.
-  - **Accuracy** is HP a hit, -2 to +3: fast guns -1 or -2 (it counts on every hit), pistols and autoguns 0, lasguns and battle rifles +1, marksman rifles +1 or +2, snipers +2 or +3. It's the gun's own; a scope or a laser is still a bonus to hit.
+  - **Accuracy** is HP a hit, -2 to +3: fast guns -1 or -2 (it counts on every hit), pistols and autoguns 0, lasguns and battle rifles +1, marksman rifles +1 or +2, snipers +2 or +3; **a rifle that fires one shot every beat, +10** (2d6 + 5; +8 on 3d6 + 4), so two hits put a man Down. It's the gun's own; a scope or a laser is still a bonus to hit.
   - **Range**, usual: holdout 10-20, pistol 30, laspistol 40, shotgun 20, SMG 50, carbine 60-80, autogun and lasgun 100, battle rifle 120, marksman 200, sniper 300, anti-materiel 400. A short barrel takes some off, a long one adds. -2 past it, and -2 more every half of it.
   - `gun.py add` puts them in `wh40k_gear/gunstats.json`, and writes `guns.md` again.
 - What did somebody start from? "A hellpistol platform turned into...", and it has to be the nearest thing: nobody saws up a rifle to get a pistol they could have modded.

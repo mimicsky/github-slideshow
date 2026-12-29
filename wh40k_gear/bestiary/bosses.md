@@ -32,7 +32,7 @@ A bar that fills over the campaign, so a boss can turn up in any fight, not only
 
 ## Monster boss template
 
-- **9 health stages: it starts at 9.0** (one more than before, as everyone: day 48): 9.0 Fine, 8.0 Skimmed, 7.0 Grazed, 6.0 Bruised, 5.0 Hurt, 4.0 Wounded, 3.0 Badly hurt, 2.0 Broken, 1.0 Down. (The stage names are a monster's own flavour; it takes no state penalties unless its entry says so: codex house rule 4.)
+- **9 health stages: it starts at 90** (one more than before, as everyone: day 48): 90 Fine, 80 Skimmed, 70 Grazed, 60 Bruised, 50 Hurt, 40 Wounded, 30 Badly hurt, 20 Broken, 10 Down. (The stage names are a monster's own flavour; it takes no state penalties unless its entry says so: codex house rule 4.)
 - **Armour class (set by the player, day 48; it replaces 'hide, bloat or daemon flesh: only solid hits count').**
   **Its body counts as an armour tier** (codex Part 8, Armour: the 11 tiers): no plate on it, but hide, bloat, chitin
   or daemon flesh that stops what that tier stops. **Each entry names its class.** It reads off the armour table like
@@ -41,7 +41,7 @@ A bar that fills over the campaign, so a boss can turn up in any fight, not only
   normal hit meets the higher of the two; **a shot for the gaps lands on the skin and still has to get through its class.** (Each entry can
   name its own exceptions: blessed and force weapons against daemons.) **Shots at a big one get +2** (it's a big target).
 - **STR +6 to +10** (d5 + 5). Its blows are **heavy hits** (through carapace; the refractor field takes one on a
-  d6 5-6); a crit drops two steps.
+  d6 5-6); a crit loses 20 HP.
 - **2 actions a beat:** move and attack, two attacks, or an attack and its special.
 - **A ranged threat**, so high ground isn't safe: each entry names it (a spray, a throw, a roar, a lash).
 - **Phase 2 at half (Wounded):** it changes: enrages (+2 on its attacks), or gains the trick its entry names.
@@ -51,12 +51,12 @@ A bar that fills over the campaign, so a boss can turn up in any fight, not only
 
 A named special character: a Major, a cult leader, a pirate captain, a renegade Inquisitor.
 
-- **An honour guard of 4-6** of his best (bodyguards and specialists), **armour one step better** than the rest
+- **An honour guard of 4-6** of his best (bodyguards and specialists), **armour one tier better** than the rest
   of his force.
 - **He takes the best of everything rolled for his team**: the best gun, the best armour, the best blade,
   **plus one signature piece** (a rare: `python3 wh40k_gear/dice.py rare weapons`, or a relic with a story).
 - **STR and DEX +6 to +10 each** (d5 + 5 each, rolled separately).
-- **+2 health stages: he starts at 7.0** (Fine down to 5.0, Grazed at 4.0, then Hurt, Badly hurt and Down as anyone) and **Hard to kill** (+1 on his survival d6).
+- **+2 health stages: he starts at 70** (Fine down to 50, Grazed at 40, then Hurt, Badly hurt and Down as anyone) and **Hard to kill** (+1 on his survival d6).
 - **2 orders a beat** to his people (each +2, acting first).
 - **Only a Bodyguard takes a hit for him** (the role, bestiary roles.md: once a beat, no roll). The rest of his honour
   guard fight beside him but don't soak his hits (settled by the player, day 48: 'only a bodyguard since it's their
@@ -70,7 +70,7 @@ A named special character: a Major, a cult leader, a pirate captain, a renegade 
 ### Nurgle (the Moebian 6th and other plague cults)
 
 - **Plague Ogryn** (met at Fourteen, day 47). A renegade Ogryn swollen with the rot, chained and starved, set
-  loose. **Monster template: it starts at 9.0** (settled by the player, day 48). **Armour class: carapace inplate** (the player's own example: no plate on it, but the bloat and slab muscle stop
+  loose. **Monster template: it starts at 90** (settled by the player, day 48). **Armour class: carapace inplate** (the player's own example: no plate on it, but the bloat and slab muscle stop
   what inplate stops: las only on a solid hit). **Charge** (once a fight: knocks the target flat and anyone right behind; a DEX dodge to get clear).
   **Ranged threat:** tears up and **throws rubble or a body** (~15 m; a hit knocks flat). **Phase 2:** its belly
   splits: **bile spray** (~5 m cone, CON save vs 13 or the rot). **Down:** it bursts (everyone within ~3 m, CON
@@ -79,7 +79,7 @@ A named special character: a Major, a cult leader, a pirate captain, a renegade 
   eyes. **Armour class: reinforced flak.** **Roll a d6 mutation when it shows** (1 acid blood: a hit on it in melee splashes the attacker, CON vs 13;
   2 extra maws: +1 attack a beat; 3 hide like plate: **armour class heavy carapace** until phase 2; 4 tentacles:
   reach ~6 m and drag; 5 regrows a stage each beat it isn't hit by fire; 6 roll twice). **Ranged threat:** lashing
-  tentacles (~6 m, drag the target in). **Phase 2:** it splits off a **spawnling** (a spawn of its own with 2 health steps: it starts at 3.0; DM's default, day 48).
+  tentacles (~6 m, drag the target in). **Phase 2:** it splits off a **spawnling** (a spawn of its own with 30 HP; DM's default, day 48).
   With: whatever made it (a cult, a sorcerer).
 - **Beast of Nurgle.** A daemon: a huge, slug-bodied, idiotically affectionate thing that wants to play, and its
   play kills. **Armour class: carapace** (daemon flesh): **blessed and force weapons ignore it** and count every hit.
@@ -108,8 +108,8 @@ lone Marine gets no champion bonus. They come with what fits their warband (cult
 one is a real boss fight: las can't touch him, and hellguns only hurt on a crit or by wearing him down.
 
 **Astartes stats (set by the player, day 48; every Space Marine, traitor or loyal):**
-- **Health 10.0:** 10.0 Fine, 9.0 Skimmed, 8.0 Grazed, 7.0 Bruised, 6.0 Hurt, 5.0 Wounded, 4.0 Bleeding, 3.0 Badly hurt,
-  2.0 Broken, 1.0 Down. **No state penalties until Badly hurt (-1); Broken -2.** A champion: +2.0 (12.0).
+- **Health 100:** 100 Fine, 90 Skimmed, 80 Grazed, 70 Bruised, 60 Hurt, 50 Wounded, 40 Bleeding, 30 Badly hurt,
+  20 Broken, 10 Down. **No state penalties until Badly hurt (-1); Broken -2.** A champion: +2.0 (12.0).
 - **STR and DEX each 50-100**, rolled separately (+5 to +10): **every Marine has Strength behind the blow.**
 - **Space Marine armour** (tier 11; codex Part 8, Armour). **2 actions a beat.** **His suit covers everything: a shot
   for the gaps meets the same armour** (only a bare head, helmet off, is open).
@@ -155,7 +155,7 @@ one is a real boss fight: las can't touch him, and hellguns only hurt on a crit 
 ### Traitor elites
 
 - **Traitor storm trooper captain** (a human boss). The best of the best: hot-shot and plasma, a Tempestus
-  honour guard, carapace a step better (**heavy carapace**; he himself in **ceramite**: day 48).
+  honour guard, carapace one tier better (**heavy carapace**; he himself in **ceramite**: day 48).
 - **Renegade Inquisitor** (a human boss) **with a Daemonhost**: the classic pair; the second boss comes with him
   whether the d6 says so or not.
 - **Renegade Astartes, the apex.** A Chaos Space Marine (any god): as the Plague Marine, with his god's gift.
@@ -180,7 +180,7 @@ monster on that page can be the boss** (Exocrine, Haruspex, Trygon, Mawloc, Male
 - **Hive Tyrant.** The swarm's general. Monster template; **armour class ceramite**; boneswords (AP 13) and **ranged threat:** a heavy venom
   cannon. **2 orders a beat, as a commander.** Comes with **2-3 Tyrant Guard** (60 HP, AL 7) who take hits
   for it, one each a beat. **Phase 2:** it opens its wings and fights from the air.
-- **Broodlord.** The first Genestealer, and the cleverest. Monster template at **7.0 health; armour class carapace**; rending claws, 4 attacks.
+- **Broodlord.** The first Genestealer, and the cleverest. Monster template at **70 health; armour class carapace**; rending claws, 4 attacks.
   **Ranged threat:** its stare (~20 m, WIS vs 13 or lose the beat). Comes with 6-10 Genestealers and starts hidden. **Phase 2:** it leaves,
   and comes back for whoever is alone.
 

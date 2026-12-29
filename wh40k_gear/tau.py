@@ -94,7 +94,7 @@ DRONES = {
 SPECIAL_DRONES = {  # a Pathfinder team's second drone (the player asked how drones work, day 55)
     "Pulse accelerator drone": ("C", 1, 20, 4, (0, 0), (20, 20), [("No weapon", "C")], "its team's pulse guns count the distance one band nearer still, and carbines shoot twice as far (range 120 m)"),
     "Grav-inhibitor drone": ("C", 1, 20, 4, (0, 0), (20, 20), [("No weapon", "C")], "pushes back anyone who comes at its team: nobody can sprint within ~15 m of it, and -2 in melee against its team"),
-    "Recon drone": ("U", 1, 30, 4, (0, 0), (20, 20), [("Burst cannon", "C")], "shoots at -2; finds anyone hidden within ~30 m; cover counts one step lighter against its team"),
+    "Recon drone": ("U", 1, 30, 4, (0, 0), (20, 20), [("Burst cannon", "C")], "shoots at -2; finds anyone hidden within ~30 m; cover counts one level lighter against its team"),
     "Guardian drone": ("U", 1, 20, 4, (0, 0), (20, 20), [("No weapon", "C")], "a thin field over its team: a d6 for each hit on one of them, a 6 stops it"),
 }
 SNIPER = {"Sniper drone": ("-", 1, 20, 4, (0, 0), (30, 30), [("Longshot pulse rifle", "C")], "one of a Firesight Marksman's three; hidden till it fires; -4 once he's Down")}

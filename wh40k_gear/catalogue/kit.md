@@ -9,8 +9,8 @@ the tiers table, crits, wear-down, Too weak to matter, Shooting for the gaps). T
 - **Pieces:** a **chest piece** (vest or plate) covers only the torso; a **set** covers chest, back, arms and legs. A
   piece counts only where it covers: **a shot for the gaps** (legs, arms) hits whatever's underneath.
 - **Helmets:** an **open helmet** gives the head its tier, but **the face stays open:** a crit headshot hits bare skin
-  (two steps, as any crit). A **full helmet** covers the face too: a crit headshot meets the armour, so where that tier
-  would have shrugged the round, **the crit drops just one step**; too-weak rounds can't touch ceramite-forged at all.
+  (20 HP, as any crit). A **full helmet** covers the face too: a crit headshot meets the armour, so where that tier
+  would have shrugged the round, **the crit does 10 HP**; too-weak rounds can't touch ceramite-forged at all.
   **A full helmet: -1 on Perception** (the visor narrows sight and sound) unless it has a pict lens or an auspex built
   in (the [Tempestus Scion helmet](#tempestus-scion-helmet) is a full carapace helmet with both).
 
@@ -111,7 +111,7 @@ Conversion field.
 day 47, audit C14). Dressings, sutures, splints, antiseptic. **10 uses** (restocking: 0.25 TV a use).
 - **In a fight:** a patch is the beat's main thing and uses one. **A medic's Down → Hurt patch also costs a stimm**
   (codex Part 8, Going Down; bestiary roles, Medic).
-- **Outside a fight:** one use gives an ally back **1.0** (Hurt to Grazed, Grazed to Fine; day 48: it was 'Hurt to Fine').
+- **Outside a fight:** one use gives an ally back **10 HP** (Hurt to Grazed, Grazed to Fine; day 48: it was 'Hurt to Fine').
 - **Infection:** a wound treated with it gives **+2 on plague, rot or fester saves.**
 - **Without a med-kit,** patching with only a field dressing is at **-2**.
 
@@ -189,7 +189,7 @@ wearer goes still and it draws in, **the panels lock edge to edge** into one smo
   beat**, his hands free for a pistol (the -2 on the rope still applies).
 - **Rappel harness** (uncommon, 1 TV, DM's price; the player's design): **fits over any armour.** **Fast rappelling:
   down ~10 m a beat, with no penalty on his shots** (going down a rope, not climbing it).
-- **A cut rope drops him; a fall of more than ~5 m costs a step.**
+- **A cut rope drops him; a fall of more than ~5 m costs 10 HP.**
 
 ## Boarding shield
 
@@ -318,7 +318,7 @@ Block goes on the defender's roll in melee; cover is from the front only (codex 
 
 ## Target shield (targe)
 
-**Target shield (targe)** (common, 1.5 TV; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Block +1; cover: light.** **A spiked boss:** a shield bash **staggers** (-1 on their next roll; no step).
+**Target shield (targe)** (common, 1.5 TV; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Block +1; cover: light.** **A spiked boss:** a shield bash **staggers** (-1 on their next roll; no damage).
 
 ## Round shield
 
@@ -334,7 +334,7 @@ Block goes on the defender's roll in melee; cover is from the front only (codex 
 
 ## Celtic shield
 
-**Celtic shield** (common, 2 TV; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Block +2; cover: half.** **The boss:** a shield bash **staggers** (-1 on their next roll; no step).
+**Celtic shield** (common, 2 TV; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Block +2; cover: half.** **The boss:** a shield bash **staggers** (-1 on their next roll; no damage).
 
 ## Heater shield
 
@@ -517,7 +517,7 @@ thunder hammer or heavy belt stubber). 6 charges a fight, recharged at a couplin
 Traders.) A small reliquary on a chain holding a strip of parchment blessed and
 charged by the Emperor's psykers: an Astra Telepathica choir, a sanctioned
 primaris psyker, or a Space Marine Librarian. A little psychic power sleeps in the
-writing. **The first time a hit would drop the wearer a health step, the parchment
+writing. **The first time a hit would hurt the wearer, the parchment
 burns and a shimmering shield takes the hit instead.** It works against anything,
 a raw 17+ included, and against warp powers. Then it's ash. **Re-charging it** takes
 a sanctioned psyker's blessing (Mother Oculine could) and the Ordo's favour. It
@@ -605,11 +605,10 @@ shot chain doesn't cost the -1** (house rule 6).
 **Flash protection:** never blinded by flash grenades, muzzle flare, las glare or
 sudden light. **Infrared:** body heat in total darkness and smoke, ~50 m (not through
 walls). **Basic HUD:** **+1 on shots.** **Tactical scan:** once a beat (free), read
-one person in sight: **weak points** (the next hit on them lands **one health step
-harder**, once per target per fight); **vitals** (exact health step, and whether
+one person in sight: **weak points** (the next hit on them lands **for 10 more HP**, once per target per fight); **vitals** (exact HP, and whether
 they're faking); **fear** (**+2 on Intimidation** against them; in interrogation,
 reads Will as a 20+ Perception would, within 1-2%, house rule 8). **Data sync:** scan
-results go out over the vox; allies on the channel know the target's health step,
+results go out over the vox; allies on the channel know the target's HP,
 and an ally may spend the weak point instead (still once per target per fight).
 **Tell:** plainly Commissariat work; a non-commissar wearing one gets asked questions.
 
@@ -656,8 +655,7 @@ like a knife. Doubles as a machete and tool; never breaks.
 
 **Catachan shotgun** (rare, 6 TV; Munitorum, Free Traders). A semi-auto **16-gauge**:
 shells load through the breech into an **8-round tube**; it fires as fast as the trigger
-can be pulled. **Semi-auto chains of up to 4;** a hit drops one health step like any
-shotgun; -2 past ~20 m. **Mercury shells** (0.5 TV a box of 10; rare outside
+can be pulled. **Semi-auto chains of up to 4;** a hit does what any shotgun's does; -2 past ~20 m. **Mercury shells** (0.5 TV a box of 10; rare outside
 Catachan): **a hit that goes into flesh** (not stopped by carapace) **poisons the
 target: weakened (-2 on all rolls) for the next 2 beats; on the 3rd beat roll a d6:
 1-2 still weakened (roll again next beat), 3-6 Down.** One poisoning per target at a
@@ -677,7 +675,7 @@ INT or WIS, +2**. It gives a **threat level**: **Safe** (nothing harmful), **Cau
 (mild toxin, low disease, unstable tech), **Hazard** (real poison or plague,
 explosives, a damaged power cell), **Lethal** (kills on contact or exposure: masks on,
 burn team called), **Warp-tainted** (psychic or daemonic residue; it can't say what
-kind; that needs a psyker or a priest). **On people:** exact health step, poisons in
+kind; that needs a psyker or a priest). **On people:** exact HP, poisons in
 the blood, sickness, augmetics, hidden implants. **15+:** detail ("plague toxin,
 airborne when the seal breaks"). **Under 10:** a fuzzy reading; re-scan next beat.
 
@@ -687,7 +685,7 @@ airborne when the seal breaks"). **Under 10:** a fuzzy reading; re-scan next bea
 hunter's tool. **A one-beat sweep finds living things within ~30 m**, through thin
 walls and cover (not thick bulkheads): how many and roughly where. **Roll d20 + INT or
 WIS, +2: 15+** also tells size (human, beast, Ogryn-big) and whether they're hurt.
-**Up close (~1 m)** it reads a patient's health step and vital signs: **+2 on a medic's
+**Up close (~1 m)** it reads a patient's HP and vital signs: **+2 on a medic's
 treatment roll.** It doesn't see servitors, machines or daemons; Skitarii read faint
 and strange.
 
@@ -928,10 +926,9 @@ list): one per slot.
 - **Leather-wrap grip** (common, 0.25 TV; any melee except worn weapons such as gloves, fists and knuckles; melee grip slot, `mgrip`): never slips in wet or bloody hands; **disarms against him -2**.
 - **Wrist pommel strap** (common, 0.25 TV; blades, blunt, power; strap): knocked from his hand, **it's back in it next beat, free**.
 - **Basket hilt** (uncommon, 1.5 TV; swords, sabres, cutlasses; guard): **+1 to parry**.
-- **Serrated edge** (uncommon, 2 TV; blades only; edge): **against no armour, a hit drops an extra health step**; anyone it
+- **Serrated edge** (uncommon, 2 TV; blades only; edge): **against no armour, a hit does 10 more HP**; anyone it
   takes Down is **-2 on the survival d6** after the fight.
-- **Flanged head** (uncommon, 2 TV; blunt; head): **on a solid hit, it gets through one armour step further** than it
-  normally could.
+- **Flanged head** (uncommon, 2 TV; blunt; head): **on a solid hit, it gets +2 AP**.
 - **Sharpened rim** (uncommon, 1 TV; shields; rim): **a shield bash counts as a blade hit.**
 - **Shield extender** (uncommon, 3 TV; shields; extender; the player, day 48): bolt-on side wings and a foot skirt.
   **The shield gives one more level of cover from the front:** light becomes half (+2), half becomes heavy (+4),
@@ -939,8 +936,7 @@ list): one per slot.
   and through-cover guns still reach him: codex, Cover). A slab shield with one is full cover for its Ogryn too.
 - **Throwing balance** (uncommon, 1 TV; knives, machetes, hatchets, one-handed axes; its own slot, `throwbal`): can be **thrown once like a throwing
   knife (~10 m)**.
-- **10-degree edge** (uncommon, 1 TV; blades; edge slot, so never with a serrated edge: back on edge, the player, day 48): **against no armour, a hit cuts deep and
-  drops an extra health step.** But **a hit on armour, d6: 5 the edge dulls** (no bonus until it's re-sharpened),
+- **10-degree edge** (uncommon, 1 TV; blades; edge slot, so never with a serrated edge: back on edge, the player, day 48): **against no armour, a hit cuts deep and does 10 more HP.** But **a hit on armour, d6: 5 the edge dulls** (no bonus until it's re-sharpened),
   **6 the blade breaks.**
 - **Ceramite-capped head** (rare, 5 TV; blunt; head, so not with a flanged head): **a hit the armour shrugs still counts 2
   toward wear-down.**
@@ -956,7 +952,7 @@ list): one per slot.
 - **Wide hilt** (common, 0.75 TV; swords and power swords; guard, so not with a basket hilt): **+1 to parry, -1 on the first
   swing of a chain.**
 - **Spiked pommel** (uncommon, 1.5 TV; anything one-handed with a pommel; pommel, so not with a chain-linked cord):
-  **one more swing at the end of every chain: a pommel strike.** A hit **drops no health step** (the player, day 48):
+  **one more swing at the end of every chain: a pommel strike.** A hit **does no damage** (the player, day 48):
   it only **staggers (-1 on their next roll)** and **counts 2 toward armour wear-down.**
 - **Staff regulator** (rare, 12 TV; psyker staffs and staves; regulator): a damper on the staff's crystal: **every charged
   power takes 1 more beat to charge, but no Perils roll while it's fitted.**
@@ -982,7 +978,7 @@ list): one per slot.
   -1 on swings while lit** (the flame and the weight; DM's call on the player's 'maybe'), **and a hit sets the target alight on a d6 5-6.**
   **Each lit beat uses 1 charge; a can holds 6** (DM's default), refilled from a fire bottle or a flamer canister.
 - **Blaze force enhancer** (rare; force weapons: force swords, witch-knives, psyker staffs; enhancer): wired into the
-  focus crystal. **Imbued (in a psyker's hands), a hit drops one extra health step (1.0).** But **a raw 1-3 on an imbued
+  focus crystal. **Imbued (in a psyker's hands), a hit does 10 more HP (1.0).** But **a raw 1-3 on an imbued
   swing** and the force is too much: **the warp flings the weapon out of his hands** (~d6 m away; a beat to fetch it).
 
 ### Melee Handling and handling parts (the player, day 48)
@@ -1018,17 +1014,16 @@ Designed by the player, Ash on Ostrava day 48 (numbers and rarity filled by the 
   power armour on a solid hit.**
 
 **Tooth shape** (shape slot; without one, the teeth are jagged)
-- **Long spike teeth** (uncommon, 1.5 TV): **better on flesh:** against no armour or flak, **a hit drops an extra step.** **Worse on
-  armour:** it gets through **one armour step less** than it otherwise would.
-- **Flat teeth** (uncommon, 1.5 TV): **better on armour:** it gets through **one armour step further** than it otherwise would.
-  **Worse on flesh:** against no armour or flak, **only a solid hit drops a step.**
+- **Long spike teeth** (uncommon, 1.5 TV): **better on flesh:** against no armour or flak, **a hit does 10 more HP.** **Worse on
+  armour:** it gets through **-2 AP**.
+- **Flat teeth** (uncommon, 1.5 TV): **better on armour:** it gets through **+2 AP**.
+  **Worse on flesh:** against no armour or flak, **only a solid hit does its damage.**
 
 **Band** (band slot)
-- **Double band** (uncommon, 3 TV): a second chain band: **a hit drops one more health step**, but less control: **-2 on swings.**
+- **Double band** (uncommon, 3 TV): a second chain band: **a hit does 10 more HP**, but less control: **-2 on swings.**
 
 **Guard** (the chain-guard slot, `chguard`, so not with a chain guard; the hilt slot `guard` is the basket and wide hilts')
-- **Spike guard** (uncommon, 1.5 TV): spikes on the guard: **one more swing at the end of every chain, a guard punch.** A hit
-  **drops no health step**; it **staggers (-1 on their next roll).** **One end-of-chain strike a chain:** a weapon with a
+- **Spike guard** (uncommon, 1.5 TV): spikes on the guard: **one more swing at the end of every chain, a guard punch.** A hit **does no damage**; it **staggers (-1 on their next roll).** **One end-of-chain strike a chain:** a weapon with a
   spiked pommel too still gets only one.
 
 ## Wrist guns (gear; day 48)
@@ -1046,7 +1041,7 @@ main thing. **A small tank: 3 bursts a canister.**
 
 **Wrist stub gun, 'Ironside Sleeve' pattern** (uncommon, 2 TV; black market; the player's design, day 48). A tiny stub gun strapped under the sleeve.
 **+5 to keep it hidden.** **A 3-round magazine** (codex Gear rules, Magazines: a spare is 0.1 TV), fired as a string
-of up to 3. **Weak: past ~10 m a hit is half a step (0.5)**; standard stub against armour. **Reloading the strapped gun
+of up to 3. **Weak: past ~10 m a hit is 5 HP**; standard stub against armour. **Reloading the strapped gun
 takes the whole beat.**
 
 ## Trip beam, 'Tattletale' pattern
@@ -1128,11 +1123,11 @@ Designed by the player, Ash on Ostrava day 48 (placed and numbered by the DM).
   suppressor or another barrel part); **bullet guns only**: stub, auto, heavy stub, heavy auto, heavy belt stubber and shotguns; **not bolt, las or
   plasma**). A heater and a pressure chamber on the barrel: **seconds after the trigger it drives hot, compressed air
   in behind the round, throwing it farther and harder.**
-  - **One armour step further:** what the round gets through moves one rung (through flak becomes through reinforced
+  - **+2 AP:** what the round gets through moves one rung (through flak becomes through reinforced
     flak), and **what it dents moves one rung too.**
   - **More range:** the gun's long-range penalties start half as far again.
-  - **Inside ~15 m: a shrugged hit counts 2 toward wear-down, and a hit that gets through drops one extra step (1.0
-    more).** (A gun-side damage bonus with a physical reason: the round leaves faster; the player's design.)
+  - **Inside ~15 m: a shrugged hit counts 2 toward wear-down, and a hit that gets through does 10 more HP (1.0
+  more).** (A gun-side damage bonus with a physical reason: the round leaves faster; the player's design.)
   - **Heat: +1 every 6 shots; at 3 it must vent a beat** (heat clears after venting or at the fight's end).
 
 ### Optics, lasers, grips and sleeves (the player, day 48)

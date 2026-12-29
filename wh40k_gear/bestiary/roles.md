@@ -136,7 +136,7 @@ they throw even when it puts their own team in danger, and they throw several
 grenades into the same spot.*
 
 *Side note: the Light's grenadier (Hollis): **a grenade or launcher shot that misses
-by 1-2 still does half effect: half a step (0.5) where the full hit drops a step** (the role's rule; his specialty stays +2 on launcher
+by 1-2 still does half effect: 5 HP where the full hit does its damage** (the role's rule; his specialty stays +2 on launcher
 shots) (changed with the player, day 36 cleanup).*
 
 ## Heavy gunner
@@ -246,8 +246,8 @@ run into you and blow themselves up.*
 **Look:** A red rag or a cross tied on the arm so their side knows who to call; blood to the wrists, sleeves pushed up. Moves crouched from body to body.
 
 Stays behind the line and drags the wounded back. **Patches one ally a beat: gives
-them back one health step (+1.0), once per person** (Badly hurt to Hurt, Hurt to Grazed, Grazed to Fine; **a Down
-patient comes back at 3.0, Hurt**; never above their full number; numbers: day 48); **can't
+them back 10 HP, once per person** (Badly hurt to Hurt, Hurt to Grazed, Grazed to Fine; **a Down
+patient comes back at 30, Hurt**; never above their full number; numbers: day 48); **can't
 bring back the dead.** **The patch roll (set by the player, Ash on Ostrava session 10): d20 + WIS + 4
 against a normal target, the same every time: no penalty for worse wounds or for being under fire;
 it's their job and they're used to it. The near-miss rule applies. A patch on anyone above Down costs only bandages;
@@ -275,7 +275,7 @@ shooting; the cult drugs). **Which drug: rolled among the combat drugs his kit n
 drugs' or 'a drug satchel' rolls a d6: 1 Frenzon, 2 Slaught, 3 Quicksilver, 4 Dead Shot, 5 Adrenaline, 6 Onslaught.**
 The roller rolls his first three doses and prints them on his line. **His dose is a dose like any
 other** (codex Gear rules, Doses): **3 or 4 beats** (the d6), and **one beat after it
-ends the ally crashes to 2.0 (Badly hurt)** unless he is dosed again; three doses in a row and the crash is to Down.
+ends the ally crashes to 20 (Badly hurt)** unless he is dosed again; three doses in a row and the crash is to Down.
 **He pushes forward with the one he dosed** (the player, day 48: 'so they can keep them up'): he stays within reach
 of that ally, moves when he moves, and **doses him again as the last one runs out** (his main thing that beat), for
 as long as he has doses. **Kill or pin the chem-doctor and the men he dosed crash a few beats later.**
@@ -565,7 +565,7 @@ showing off; the Light's gunslinger, Tey, uses CHA).
 **Look:** Huge, in clothes that don't fit, torn at the seams or barely there; mutations or old scars. Breathes loud and moves like bad weather. Doesn't speak well; usually dumb, or charges first and asks questions later.
 
 Huge: a mutant, a renegade Ogryn, a penal monster. **Takes 2 more hits than a
-normal person before going Down** (two extra health steps: **starts at 7.0**). **Skin armour: flak** (an armour
+normal person before going Down** (20 more: **70 HP**). **Skin armour: flak** (an armour
 class under whatever it wears: codex Part 8, Armour class; the player, day 48; a gap shot still meets the skin; **not
 a commoner's big farmhand**, who is only a big man). Slow-witted and
 straightforward: goes at the nearest enemy and hits them, **coming in hot** (15 m a beat, a door held in front: Mauler, Coming
@@ -579,7 +579,7 @@ sometimes ignores orders.
 
 **Look:** Bite scars on the forearms, a whistle on a cord, leashes and a pouch of meat on the belt; smells of animal. Talks to the beasts more than to people.
 
-Comes with **2-3 beasts, 2 health steps each (they start at 3.0; no state penalties)** (hounds, mutant dogs,
+Comes with **2-3 beasts, 30 HP each (a hit or two; no state penalties)** (hounds, mutant dogs,
 cyber-mastiffs, warp-hounds) that fight on their own. **Skin armour (the player, day 48): cyber-mastiffs (plated
 frames) and warp-hounds (warp-flesh) have armour class flak; ordinary hounds and mutant dogs have none.** Sends them first to run the
 party down and pin the wounded.
@@ -591,7 +591,7 @@ party down and pin the wounded.
   throws the beast off.**
 
 *Side note: cultist and raider handlers bring **4 beasts with 1 health step
-each (they start at 2.0)**. When the handler dies, they always go wild. **The Moebian 6th's pox hounds are the exception: packs of 3-6 with 2 steps each (bestiary cultists.md); they still go wild** (the player, day 48).*
+each (they start at 20)**. When the handler dies, they always go wild. **The Moebian 6th's pox hounds are the exception: packs of 3-6 with 30 HP each (bestiary cultists.md); they still go wild** (the player, day 48).*
 
 *Side note: pirate beasts are far more savage: **+3 to melee and pinning.**
 Killing the handler has no effect on them.*
@@ -634,8 +634,7 @@ fighting a beat after going Down.**
 
 A cultist who wants to die well. Runs straight at the party (or a vehicle, or a
 door) with explosives strapped on. **If they reach their target, they go off.**
-**If shot, roll a d20: 1-7 they explode where they stand; 8-20 they drop a health
-step.**
+**If shot, roll a d20: 1-7 they explode where they stand; 8-20 they lose 10 HP.**
 
 **Their extra is always explosives: at least 3 (the roller gives 3-5), all
 strapped on.** When they go off, every one goes off together and the blast mixes
@@ -774,8 +773,8 @@ Navigator crew post.)
 Air-to-ground and gunship work.
 
 At home in anything with an engine. **In a vehicle:** a **strafing run** (1 beat) hits
-a group in the open hard (a mob drops a step and is suppressed, **or** a squad takes it
-man by man: roll a d6, that many of them are hit and drop a step); **evasive flying**:
+a group in the open hard (a mob loses 10 HP and is suppressed, **or** a squad takes it
+man by man: roll a d6, that many of them are hit and lose 10 HP); **evasive flying**:
 shots at the vehicle take -2 that beat; can pull an extraction under fire. **On
 foot:** can drive or fly any vehicle they find, and **steal one** with a roll (1 beat).
 
@@ -866,7 +865,7 @@ Burns with faith, for the Emperor or for a dark god. Fights in front and never
 stops shouting. **Their side gets +1 on nerve, and while the zealot stands their
 grunts won't flee.** **Once a fight, a great shout: every enemy who hears it makes a
 WIS save or takes -1 on their next roll** (a purity seal gives advantage). **Faith
-keeps them up: they have an extra health stage** (**they start at 6.0**; no penalty above 3.0:
+keeps them up: they have an extra health stage** (**they start at 60**; no penalty above 30:
 codex house rule 4). **Divine intervention: whenever a hit is about to land on them, roll a d20; on
 a natural 20 they get out of the way, as if something moved them.**
 
@@ -896,7 +895,7 @@ human, obeying their Tech-Priests through data-links. Corrupted ones serve heret
   target).
 - **Stats:** STR 30-45, DEX 35-50. **Built-in augmetic eyes:** +1 on shots, can't be
   blinded.
-- **Machine body:** one extra health stage: **it starts at 6.0** (no penalty above 3.0: codex house rule 4).
+- **Machine body:** one extra health stage: **it starts at 60** (no penalty above 30: codex house rule 4).
   No bleeding, no fear, immune to gas.
 - **Fully armoured in heavy plasteel (set by the player, day 48:** 'the armor and arms are heavy plasteel since
   they are like fully armored'**).** Its war plate **and its augmetic arms and legs** are heavy plasteel: **the heavy
@@ -906,8 +905,7 @@ human, obeying their Tech-Priests through data-links. Corrupted ones serve heret
   by this. (The player, day 48: 'Heavy is fine'; the tier is named heavy carapace / heavy plasteel.)
 - **Data-link:** if their Tech-Priest or heretek is in the fight, they act **first**
   every beat.
-- **Weakness:** shock weapons (shock mauls, shock coils) hit them **one health step
-  harder**.
+- **Weakness:** shock weapons (shock mauls, shock coils) hit them **for 10 more HP**.
 - **Salvage:** their parts can't just be grabbed. Someone skilled (Dace, Ferro-Ashe,
   Sallow) **cuts them apart: about an hour and a roll.** Success: augmetic parts (an
   eye, a limb, a machine-core) and their weapon. Fail: the parts are ruined.
@@ -931,7 +929,7 @@ orders people to kneel, takes prisoners for confession and kills the ones who wo
 - **Shield:** a **suppression shield (+2 to block or parry, three-quarters cover from
   the front)** and a shock maul; **a maul hit staggers the target: -2 on their next
   roll.** Advances behind the shield and holds doorways.
-- **Hound:** an Arbites combat shotgun and a **cyber-mastiff (2 health steps: it starts at 3.0, no state penalties)** that
+- **Hound:** an Arbites combat shotgun and a **cyber-mastiff (30 HP: a hit or two, no state penalties)** that
   runs ahead and **pins like a beast handler's beasts** (pinned: melee, can only
   defend; a raw 20 throws it off). If the arbitrator goes Down, the mastiff stands
   over him and attacks whoever comes closest.
@@ -1033,7 +1031,7 @@ PDF troopers; **traitor_elite**: storm troopers, Scions, Ordo teams), read the s
 5. An **enforcer** roll (player-set, Ash on Ostrava day 48) makes them a **loyal commissar**: the
    Enforcer role's kit and rules, on our side (front line, the rousing-speech streak).
 6. **Sisters Novitiate** (player-set, Ash on Ostrava day 48) are met in the story (a convent, a mission, the
-   Schola), and **rolled through these same steps as friendlies**, with the Sister Novitiate role's rules on top.
+  Schola), and **rolled through these same steps as friendlies**, with the Sister Novitiate role's rules on top.
 7. **Icon and finishes** (the player, Ash on Ostrava day 52; codex Part 8, Gear rules, Icon weapons and Finish), with the
    kit: an open d100 on the **main weapon** (1-2, rich 1-3, wealthy 1-4, special teams +2) makes it an **Icon**: rerolled
    from the same list, 4 to 7 attachments (d4 + 3), always a finish, and **the DM gives it a name and a story**. Every gun or blade
@@ -1057,7 +1055,7 @@ A giant abhuman, about 3 m tall: dumb, loyal, and it hits like a truck.
 - **Skin armour: reinforced flak** (set with the player, day 48: an armour class under whatever it wears; codex
   Part 8, Armour class). Its hide stops stub, autogun and glancing las by itself. **A normal hit meets the higher of
   skin and worn armour; a shot for a gap in its plates still has to get through the skin.**
-- **Size:** **two extra health stages: a regular Ogryn starts at 7.0** (no penalty above 3.0: codex house rule 4;
+- **Size:** **two extra health stages: a regular Ogryn starts at 70** (no penalty above 30: codex house rule 4;
   settled by the player, day 48: the old text said 'three' but named two, and Fourteen's was played with two).
   **Big target: shots at an Ogryn get +2.**
 - **Kit (by type):** slab shield and a maul, a ripper gun, or a grenadier gauntlet
@@ -1074,18 +1072,18 @@ fight for anything that feeds them.*
 
 **An Astartes bolter in an Ogryn's hands** (settled by the player, day 48): unbraced at -2; Dirty after its first fight, jams on a natural 1-3 until someone else cleans it; no special loads (catalogue bolt.md, Astartes bolters).
 
-**Strength behind the blow:** every Ogryn (STR 60-80) has it (codex Part 8, Armour): its melee goes one armour step further, and **a power weapon in an Ogryn's hands drops two steps a hit.**
+**Strength behind the blow:** every Ogryn (STR 60-80) has it (codex Part 8, Armour): its melee gets +2 AP, and **a power weapon in an Ogryn's hands does 10 more HP.**
 
 ### Ogryn variants: the Crusher, the Bulwark, the Reaper
 
 **Added by the player, Ash on Ostrava day 47, from Darktide (the Moebian 6th's Ogryns).** Each is an Ogryn (the stats,
-the 7.0 health track, shots at it +2, the once-a-fight charge, loyal and dumb, as above), plus:
+the 70 HP, shots at it +2, the once-a-fight charge, loyal and dumb, as above), plus:
 
 - **Crusher.** Sealed in **full heavy carapace** (only heavy hits get through: hellguns and heavy belt stubbers only
   inside ~15 m; bolters, chain on a solid hit, power, plasma, melta, krak always). A **two-handed power maul**:
   its blows go **through any armour** and **a hit knocks the target flat**. **The overhead slam:** every other
   beat, instead of its swings, it brings the maul down on **everyone in a ~3 m arc in front of it**: each makes a
-  **DEX dodge against its STR roll** or is **knocked flat and drops two steps**. **Slow:** it walks (~10 m a
+  **DEX dodge against its STR roll** or is **knocked flat and loses 10 more HP**. **Slow:** it walks (~10 m a
   beat), never sprints. Kill it at range, with heavy weapons, or from behind. **Abilities:** [Wide Slash](../catalogue/abilities.md#wide-slash) (the power maul).
 - **Bulwark.** A **huge slab shield**: from the front it's **full cover against anything but heavy weapons**
   (krak, melta, plasma and heavy weapons treat it as heavy cover, +4), and **anyone right behind it gets heavy
@@ -1121,7 +1119,7 @@ solid hit or an Ogryn's blow shatters one).
 **Look:** An executioner: a hood or a mask (leather, iron, or a sack with eyeholes), bare scarred arms, an apron stained dark. Never says a word; breathes slow and heavy; drags the axe head along the floor.
 
 An executioner in heavy plates with a two-handed axe (a scrap great-axe, a headsman's axe, a chain axe, a
-power axe). **Armour one step better than its group.** **Its blows are heavy:** a chain or power axe goes
+power axe). **Armour one tier better than its group.** **Its blows are heavy:** a chain or power axe goes
 through carapace; a scrap or headsman's axe goes through flak, and through carapace on a solid hit. **Cleave:**
 a blow that lands solid carries on into a second target in reach. It never fires a gun: it comes on **hot** (below; it used
 to walk). Best stopped before it arrives. **Abilities:** [Wide Slash](../catalogue/abilities.md#wide-slash) (its two-handed axe).
@@ -1146,9 +1144,9 @@ they rush like hell').** They were shot on the way in every time, so now they ru
 
 A long-limbed, twisted mutant that hunts one target at a time. **Charge (any beat it isn't holding someone):**
 it sprints ~30 m and grabs: the target makes a **DEX dodge against its STR roll**; a fail and it's **grabbed**:
-the charger drags them ~10 m away from their friends, toward its own side, slams them down (a step) and holds
+the charger drags them ~10 m away from their friends, toward its own side, slams them down (10 HP) and holds
 them. **Grabbed:** can't act except to break free (STR against its STR) until the charger goes Down or takes a
-solid hit. **Two extra health steps** (like a brute: **it starts at 7.0**). **Skin armour: flak** (as a brute; the
+solid hit. **20 more HP** (like a brute: **it starts at 70**). **Skin armour: flak** (as a brute; the
 player, day 48). No guns. **Never surrenders or runs** (half its brain is gone: the player, day 49); it fights to the death.
 
 ## Mortar team
@@ -1161,7 +1159,7 @@ day 47.)
 A **two-man team** (gunner and loader) with a light mortar, **set up out of sight** (behind a wall, a building,
 a ridge) and fed targets by a spotter, a vox or its own eyes. **Indirect fire:** one round a beat onto any spot
 it knows of within ~300 m (d20 + DEX against the DM's hidden number for the spot; the near-miss lands close at
-half effect, as Hollis's grenades: half a step, 0.5). **Frag rounds:** everyone within ~5 m drops a step, and **only cover
+half effect, as Hollis's grenades: 5 HP, 0.5). **Frag rounds:** everyone within ~5 m takes 2d6 + 3, and **only cover
 overhead helps** (a roof, not a wall or a parapet). **Frag is the only standard round** (settled by the player, day 48: 'frag as default then special list'). **Walking it in:** the
 first round at a new spot is -2; after a hit, the next on the same spot +2. **Special rounds** (smoke, flare, incendiary, choke, airburst, krak, cluster; scrap loads; they come off the load roll): catalogue scrap.md, Mortar rounds (day 48). **Killing it:** find it (Perception,
 the cough of the tube, a spotter's sightline), flank it, or answer it (Six Bells, the ship).

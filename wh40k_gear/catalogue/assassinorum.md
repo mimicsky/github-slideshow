@@ -20,7 +20,7 @@ repeated here: the power sword (Eversor) and the melta bomb.
 micro-sensors that correct for heat, air pressure and gravity. **+3 on aimed
 shots, and no penalty for range, wind or weather.** One shot a beat; each hits
 like a boltgun. On a **raw 18+ aimed shot, a human target goes Down.** Takes
-Exitus rounds (below) and its own standard rounds. **Its own numbers (day 60; they win over the words above):** accuracy +3 HP, Handling -2, any range.
+Exitus rounds (below) and its own standard rounds. **Its own numbers (day 60; they win over the words above):** accuracy +8 HP, Handling -2, any range.
 
 ## Vindicare Temple: Exitus pistol
 
@@ -37,8 +37,7 @@ replaces one shot:
   wards; the field or ward overloads and is down for the beat.
 - **Turbo-penetrator:** goes through carapace and through half or three-quarters
   cover as if it weren't there.
-- **Hellfire:** bio-acid toxin. On a hit the target also makes a CON save or drops
-  one more health step.
+- **Hellfire:** bio-acid toxin. On a hit the target also makes a CON save or loses 10 more HP.
 
 ## Callidus Temple: Phase sword
 
@@ -51,26 +50,26 @@ it openly is a heretic in most eyes.
 
 **Poison blades** (epic, 50 TV): concealed blades coated with fast-acting toxin.
 **Hidden on a search** unless the searcher wins a Perception check. Any hit also
-forces a CON save or the target drops a health step.
+forces a CON save or the target loses 10 HP.
 
 ## Callidus Temple: Neural shredder
 
 **Neural shredder** (legendary, 180 TV): a short-range energy weapon that fries the
 nervous system. A cone about 10 m long; **ignores armour.** Everyone in it makes
-a CON save or **drops two health steps**. Does nothing to servitors, machines or
+a CON save or **loses 20 HP**. Does nothing to servitors, machines or
 daemons.
 
 ## Eversor Temple: Executioner pistol
 
 **Executioner pistol** (legendary, 150 TV): a bolt pistol and a neuro-toxin needler
 in one. Each beat fire the **bolt** (hits like a bolt pistol), the **needle**
-(silent; CON save or drop a health step), or **both at -2**.
+(silent; CON save or lose 10 HP), or **both at -2**.
 
 ## Eversor Temple: Neuro gauntlet
 
 **Neuro gauntlet** (legendary, 160 TV): a close-combat shock gauntlet that injects
 neurotoxins and burns the target from the inside. A hit **stuns for a beat** and
-forces a CON save or the target **drops two health steps**.
+forces a CON save or the target **loses 20 HP**.
 
 ## Culexus Temple: Animus speculum
 
@@ -96,7 +95,7 @@ legendary has to beat an 18 TV needle rifle). **Its own numbers (day 60; they wi
   power armour on a crit** (an exception to Too weak to matter: it finds the seam).
 - **The toxin is the dart's, not the gun's** (the player, day 47, as A13): it fires any needle dart (stub.md, Needle
   darts), and it usually comes loaded with **[Temple venom darts](stub.md#needle-darts-special-loads)** (CON 18 or Down,
-  a pass still drops a step).
+  a pass still loses 10 HP).
 
 ## Adamus Temple: Nemesii blade
 
@@ -104,7 +103,7 @@ legendary has to beat an 18 TV needle rifle). **Its own numbers (day 60; they wi
 (buffed with the player, day 47: a legendary blade has to beat a 28 TV falchion).
 - **+2 to strike first and to parry.** A light blade: **melee chains of up to 4.**
 - **Power edge:** goes through everything a power weapon does (power armour on any hit), and **a solid
-  hit drops two steps.**
+  hit does 10 more HP.**
 - **Adamus balance:** it **can't be disarmed**, and **a parry that beats the attack by 5+ gives a free
   riposte** (one swing, no chain).
 
@@ -115,14 +114,14 @@ moved here and repriced with the player day 47, audit C3). The needle pistol's b
 cycles **toxin darts** from a **20-dart magazine**.
 - Strings of up to **4**; **no recoil; silent.**
 - **The toxin is the dart's, not the gun's** (as A13): standard darts **CON 15 or Down**; any special dart works
-  (stub.md, Needle darts), and it's often loaded with **Temple venom** (CON 18 or Down, a pass still drops a step).
+  (stub.md, Needle darts), and it's often loaded with **Temple venom** (CON 18 or Down, a pass still loses 10 HP).
 - Against carapace, only a solid hit finds a gap; heavier armour stops it.
 - Owning one is a question the Officio Assassinorum will want answered.
 
 ## Venenum Temple: Toxin injectors and poison globes
 
 **Venenum toxin kit** (legendary, 120 TV): injectors and poison globes.
-**Injector:** in melee, a hit delivers a dose: CON save or drop a health step.
+**Injector:** in melee, a hit delivers a dose: CON save or lose 10 HP.
 **Poison globes:** thrown, slipped into food or water, or broken into the air; slow
-and hard to trace. The target makes a CON save each hour or drops a health step,
+and hard to trace. The target makes a CON save each hour or loses 10 HP,
 until treated with concentrated antitoxin.

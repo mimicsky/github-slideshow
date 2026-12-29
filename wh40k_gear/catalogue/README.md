@@ -330,7 +330,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Recurve bow, 'Hunter Reedhawk' pattern](bows.md#recurve-bow-hunter-reedhawk-pattern) (silent, strings of 2)
 - [Compound bow, 'Hunter Kestrel' pattern](bows.md#compound-bow-hunter-kestrel-pattern) (STR 30+; strings of 1; a step further)
 - [Stake crossbow, 'Hunter Condemnor' pattern](bows.md#stake-crossbow-hunter-condemnor-pattern) (silent; witch-killer; pins)
-- [Crossbow, 'Hunter Windlass' pattern](bows.md#crossbow-hunter-windlass-pattern) (silent; bolts as arrows, one step further)
+- [Crossbow, 'Hunter Windlass' pattern](bows.md#crossbow-hunter-windlass-pattern) (silent; bolts as arrows, +2 AP)
 - [Bow parts](bows.md#bow-parts-day-48) (heavy bowstring, bow sight, arc tracker)
 - [Explosive arrows](bows.md#explosive-arrows-day-48) (Mechanicus seeker arrow; scrap explosive arrow)
 - [Quiver](bows.md#quiver) (20 arrows)
@@ -386,7 +386,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Astartes bolters](bolt.md#astartes-bolters) (epic and legendary)
 - [Sororitas boltgun (Godwyn-De'az pattern)](bolt.md#sororitas-boltgun-godwyn-deaz-pattern) (STR 25; blessed)
 - [Sororitas bolt pistol (Godwyn-De'az pattern)](bolt.md#sororitas-bolt-pistol-godwyn-deaz-pattern) (STR 15; blessed)
-- [Heavy bolt rounds (.998)](bolt.md#heavy-bolt-rounds-998) (heavy bolters only; two steps a hit)
+- [Heavy bolt rounds (.998)](bolt.md#heavy-bolt-rounds-998) (heavy bolters only; 10 more HP a hit)
 - [Bolt rounds, special](bolt.md#bolt-rounds-special-loads) (Kraken, off-brand, meltacore, storm, vengeance)
 
 ## [Plasma weapons and cells](plasma.md)
@@ -398,7 +398,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Plasma blaster, twin-cell 'Sol Lumen' pattern](plasma.md#plasma-blaster-twin-cell-sol-lumen-pattern)
 - [Plasma SMG, 'Sol Spark' pattern](plasma.md#plasma-smg-sol-spark-pattern) (low-yield, strings of 8, 30 shots a cell)
 - [Plasma repeater, 'Sol Furnace' break-action lever pattern](plasma.md#plasma-repeater-sol-furnace-break-action-lever-pattern)
-- [Meltagun](plasma.md#meltagun) (two steps inside ~15 m; any vehicle; heat)
+- [Meltagun](plasma.md#meltagun) (10 more HP inside ~15 m; any vehicle; heat)
 - [Multi-melta](plasma.md#multi-melta) (heavy; two-man team or braced; ~25 m)
 - [Mining melta-cutter](plasma.md#mining-melta-cutter) (a ~3 m cutting beam; through doors)
 - [Improvised melta, 'pot-cooker' (scrap)](plasma.md#improvised-melta-pot-cooker-scrap) (blows up on a natural 1-10)
@@ -687,7 +687,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 
 ## [Heavy and vehicle weapons](heavy.md)
 
-- [Heavy bolter, Guard pattern](heavy.md#heavy-bolter-guard-pattern) (crew-served; strings of 6; heavy bolts +1 step)
+- [Heavy bolter, Guard pattern](heavy.md#heavy-bolter-guard-pattern) (crew-served; strings of 6; heavy bolts +10 HP)
 - [Heavy belt stubber](heavy.md#heavy-belt-stubber)
 - [Autocannon](heavy.md#autocannon) (strings of 3; two steps on a person; APCs)
 - [Autocannon shells, special](heavy.md#autocannon-shells-special-loads) (flak, penetrator, incendiary HE)
