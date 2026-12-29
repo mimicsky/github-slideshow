@@ -159,7 +159,7 @@ add("sorel", "Sorel", "Sorel", "Light-bringer", 1, "recon", "Tracker", "he/him",
     melee=[("Shock baton", "Shock baton", "A landed hit stuns a beat.")], armor=[CARA, "Helm with a blacklight visor: +2 tracking and traces"], carry=["Gas mask"], builds=[(14, "Thaw", "Done, day 56")], group="Light-bringers")
 
 add("tey", "Tey", "Corran Tey", "Light-bringer", 1, "arrows", "Gunslinger", "he/him", "20", "Day 14. A Light-bringer since day 34",
-    "Pistols: +3, and +3 more from his role with any one-handed gun.", "Pistol drill (3 h), weights (3 h). In the warp: stealth with Nessa", "Got Last Wish today, and named it. Next point of pistol focus at drill day 40.",
+    "Pistols: +5, the most there is, and +3 more from his role with any one-handed gun.", "Pistol drill (3 h), weights (3 h). In the warp: stealth with Nessa", "Got Last Wish today, and named it. Next point of pistol focus at drill day 40.",
     "A watchman under Merrick on Ustrennos who signed the pass that let the poisoner past her door. He begged for a chance to make it right, and asked for \"the worst job on your ship\".",
     "Looks up to you and follows you into the fire. Eager and earnest. Wants to be the man who goes toward trouble. Can't watch an execution. Flustered easily, jumpy around Kell and Varga. Talks to his hellpistol.",
     "\"Sir\", sometimes \"boss\". Quick, breathless, eager. A little cheeky once he's comfortable.",

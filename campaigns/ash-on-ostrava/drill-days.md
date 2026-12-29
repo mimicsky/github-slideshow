@@ -21,6 +21,6 @@
 | Teo | 3 | +2 | flying drills (none since: the warp, then missions) | 15, 34-35 |
 | Dace | 0 | +2 | no shield drills: he has been at the forge | none |
 | Sorel | 14 | +3 | tracking with Nessa (his specialty since day 60; it was hive clearance, never drilled) | 15, 34-40, 43-44, 51-52, 58-59 |
-| Tey | 36 | +3 | pistol drill | 30 by day 45 (counted as they went), then 51-53, 57-59 |
+| Tey | 36 | +5 | pistol drill (+2 as a Light-bringer, +3 drilled) | 30 by day 45 (counted as they went), then 51-53, 57-59 |
 | Arlo | 3 | +0 | the mat (a focus from +0) | 57-59 |
 | Tamsin | 0 | +2 | rifles (from day 60) | none |
