@@ -1,4380 +1,4522 @@
 [
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "isk",
-  "victim": "the stubber man in the choir-house arch",
-  "how": "his gun (which one is not written)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "book-season-2.md:44839"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "isk",
-  "victim": "the choir-house man with the power sword",
-  "how": "his gun (which one is not written)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "book-season-2.md:44840-44841"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "kell",
-  "victim": "the berserker at Quay 4",
-  "how": "chain axe",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "book-season-2.md:44859-44860"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "hollis",
-  "victim": "the sniper at Quay 4",
-  "how": "his gun (which one is not written)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "book-season-2.md:44860"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "dace",
-  "victim": "Hollis",
-  "how": "took the grenadier's frag on his side at Quay 4, shielding him (Hurt)",
-  "type": "hit_taken",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "book-season-2.md:44861 / dm-notes.md:773"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "isk",
-  "victim": "five astropaths in the choir loft",
-  "how": "one of the three who took the choir-house",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 5,
-  "source": "dm-notes.md:774"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "sallow",
-  "victim": "five astropaths in the choir loft",
-  "how": "one of the three who took the choir-house, and saw to them",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 5,
-  "source": "dm-notes.md:774"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "ferro",
-  "victim": "five astropaths in the choir loft",
-  "how": "one of the three who took the choir-house",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 5,
-  "source": "dm-notes.md:774"
- },
- {
-  "day": 47,
-  "fight": "The round-up at Hearthgate (~0200)",
-  "who": "tamsin",
-  "victim": "five astropaths in the choir loft",
-  "how": "his order; he wasn't there",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 5,
-  "source": "dm-notes.md:769,774"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tey",
-  "victim": "Pit A stubber gunner (#8)",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:787"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "nessa",
-  "victim": "Gate group #2 (plasma pistol)",
-  "how": "black-tip needle, paralysed",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:794"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "Gate group #3 (chainsword man)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:796"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "Gate group #5 (trench-shovel man)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:796"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "hollis",
-  "victim": "Pit A shotgun man (#6)",
-  "how": "Six Bells frag",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:797"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tavi",
-  "victim": "Pit B enginseer (#7)",
-  "how": "lasgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:797"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "corvane",
-  "victim": "Gate group #1 (jumper)",
-  "how": "power sword",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:801"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "Pit A machete man (#4)",
-  "how": "Mercy, from the air",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:802"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "searchlight crewman 1",
-  "how": "Mercy, from the air",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:802"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "Pit B plasma-pistol man (#10)",
-  "how": "Last Word",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:803"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "Pit B krak man (#9)",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:804"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "mira",
-  "victim": "searchlight crewman 2",
-  "how": "the Valk's nose gun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:804"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "hollis",
-  "victim": "walkers at the burning hauler (7 knocked down, 1 got back up)",
-  "how": "last rocket",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 6,
-  "source": "dm-notes.md:808,827"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "Office lasgun man",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:809,825"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "Bell man A (herder)",
-  "how": "Kasr Frontier",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:839"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "Office machete man",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:840"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tavi",
-  "victim": "Office autogun man",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:843"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "Office shotgun man",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:845"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "Office frag man",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:845"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "mira",
-  "victim": "herded walkers in the yard",
-  "how": "the Valk's guns, strafing run",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "vehicle",
-   "walker"
-  ],
-  "n": 9,
-  "source": "dm-notes.md:861"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "three walkers in Odile's silo",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:869"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "nessa",
-  "victim": "Office tracker",
-  "how": "power knife, struck unseen from the back door",
-  "type": "melee",
-  "heretic": true,
-  "silent": true,
-  "marks": [
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:853,870"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tey",
-  "victim": "Office power-knife man",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:872"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "Office knife man",
-  "how": "gun, on the run",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:874"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "Office trooper-plate man",
-  "how": "gun, on the run",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:874"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "Bell man B (herder)",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:874"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "Commissar Vosk (then the herders' enforcer)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:874"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "a loose walker at the ramps",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:874"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "ferro",
-  "victim": "dormant walkers",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:875"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "stirring walkers",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:880"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "dace",
-  "victim": "stirring walkers",
-  "how": "Promise Holder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:883"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "ferro",
-  "victim": "dormant walkers",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:884,899"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "corvane",
-  "victim": "Office bayonet man",
-  "how": "revolver",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:891"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "stirring walkers",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:893"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "dace",
-  "victim": "stirring walkers",
-  "how": "Promise Holder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:894"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the Preacher (zealot)",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:896"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "walkers in Odile's silo (one at Ferro's back, three dormant)",
-  "how": "Last Word",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 4,
-  "source": "dm-notes.md:902"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "dace",
-  "victim": "dormant walkers",
-  "how": "Promise Holder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:905"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "the herd",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the herd",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tavi",
-  "victim": "the herd",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "the herd",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "isk",
-  "victim": "the herd",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "brenner",
-  "victim": "the herd",
-  "how": "hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "the herd",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:911"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "walkers in Odile's silo",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:913"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "dace",
-  "victim": "the last two stirring walkers",
-  "how": "Promise Holder",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:916"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "the herd",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the herd",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tavi",
-  "victim": "the herd",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "the herd",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "isk",
-  "victim": "the herd",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "brenner",
-  "victim": "the herd",
-  "how": "hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "the herd",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "hollis",
-  "victim": "the herd",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tey",
-  "victim": "the herd",
-  "how": "hellpistols",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:917"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "three sleepers in Odile's silo and one of the herd",
-  "how": "Kasr Frontier",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 4,
-  "source": "dm-notes.md:919"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "isk",
-  "victim": "the last 8 of the herd (hits in the order written: Isk 2, Varga 3, Kell 2, Morcant 1)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:919"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "the last 8 of the herd",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:919"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "the last 8 of the herd",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:919"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the last 8 of the herd",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:919"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "the 8 loose walkers",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:921"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "isk",
-  "victim": "the 8 loose walkers",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:921"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "the 8 loose walkers",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:921"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the 8 loose walkers (note gives Morcant 2, but 3+3+1+2 is 9 and there were 8: one counted)",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:921"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "the nine captives in Odile's silo",
-  "how": "went in for them and cleared the walkers round them",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 9,
-  "source": "dm-notes.md:869,880,893,906,915"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "dace",
-  "victim": "the nine captives in Odile's silo",
-  "how": "fought beside Tamsin round them",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 9,
-  "source": "dm-notes.md:883,894,905,915"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "ferro",
-  "victim": "the nine captives in Odile's silo",
-  "how": "cut every one of them loose",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 9,
-  "source": "dm-notes.md:895,906"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "mira",
-  "victim": "the nine captives in Odile's silo",
-  "how": "landed at the door and flew them out",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 9,
-  "source": "dm-notes.md:907,915"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "morcant",
-  "victim": "the three captives in the third north silo",
-  "how": "dropped the Preacher at its door before he could light it",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 3,
-  "source": "dm-notes.md:896,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "kell",
-  "victim": "the three captives in the third north silo",
-  "how": "led the team to them and took the man with the fuel",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 3,
-  "source": "dm-notes.md:903,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "sorel",
-  "victim": "the three captives in the third north silo",
-  "how": "shot the man with the fuel in the leg",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:903"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tavi",
-  "victim": "the three captives in the third north silo",
-  "how": "on Kell's team there",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:896,903,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "isk",
-  "victim": "the three captives in the third north silo",
-  "how": "on Kell's team there",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:896,903,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "brenner",
-  "victim": "the three captives in the third north silo",
-  "how": "on Kell's team there",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:896,903,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "tamsin",
-  "victim": "the three captives in the third north silo",
-  "how": "his order; Kell's team did it",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:901,903,923"
- },
- {
-  "day": 47,
-  "fight": "Complex IX (the assault, ~0340-0357)",
-  "who": "varga",
-  "victim": "Commissar Vosk, an enemy she'd shot",
-  "how": "bound his wound mid-fight",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:898"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "isk",
-  "victim": "Lieutenant Drayle",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:944"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "kell",
-  "victim": "Flamer man",
-  "how": "Agripinaa autogun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:946"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "nessa",
-  "victim": "Hound man",
-  "how": "black-tip needle, paralysed",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:948"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "sorel",
-  "victim": "Carbine man",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:949"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "corvane",
-  "victim": "Autogun man",
-  "how": "autogun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:950"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "corvane",
-  "victim": "cyber-mastiff",
-  "how": "the commissar's chainsword",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "beast"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:950"
- },
- {
-  "day": 47,
-  "fight": "The hauler ambush at the windbreak rise (~0802)",
-  "who": "corvane",
-  "victim": "cyber-mastiff (the wild one)",
-  "how": "the commissar's chainsword",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "beast"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:953"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "Major Ulric Mordane",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:988"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "kell",
-  "victim": "the plague-priest",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:989"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "nessa",
-  "victim": "Sergeant Kreel",
-  "how": "power knife",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:990"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "sorel",
-  "victim": "Guard B",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:991"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "morcant",
-  "victim": "Shovel man A",
-  "how": "Doorknocker",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:992"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "isk",
-  "victim": "roof stubber crewman",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:994"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "corvane",
-  "victim": "Machete man",
-  "how": "power sword",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:997"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "Guard A (plasma gun)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:999"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "Shovel man B",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:999"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "kell",
-  "victim": "Autogun man A",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1000"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "sorel",
-  "victim": "yard Lasgun man",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1000"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "teo",
-  "victim": "dormitory man 1",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1001"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "the Gate-sergeant",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1008"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "teo",
-  "victim": "dormitory men 2, 3, 4",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1010"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "isk",
-  "victim": "Wall man C (plasma gunner)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1018"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "nessa",
-  "victim": "Autogun man B",
-  "how": "power knife",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1021"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tey",
-  "victim": "the roof gunner",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1024"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "ferro",
-  "victim": "a dormitory man",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1024"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "teo",
-  "victim": "two dormitory men",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1025"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "varga",
-  "victim": "Dorm man C (plasma gunner)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1031"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "Wall man B (pilot)",
-  "how": "Stinger",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1034"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "Wall man D",
-  "how": "Stinger",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1034"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "the gate Lasgun man",
-  "how": "Stinger",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1035"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "the Tower man",
-  "how": "Stinger",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1035"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "hollis",
-  "victim": "Dorm man A",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1037"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "hollis",
-  "victim": "Dorm man B (commander)",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1037"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, the yard (~1110-1115)",
-  "who": "tamsin",
-  "victim": "the duelist (Wall man A)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1041"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "kell",
-  "victim": "middle vault, first wave",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "middle vault, first wave",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "hollis",
-  "victim": "middle vault, first wave",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tey",
-  "victim": "middle vault, first wave",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "ferro",
-  "victim": "middle vault, first wave",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "isk",
-  "victim": "middle vault, first wave and threshold",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1077,1081"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "sorel",
-  "victim": "middle vault, threshold",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1077,1081"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "corvane",
-  "victim": "middle vault, threshold",
-  "how": "revolver",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "varga",
-  "victim": "middle vault, threshold",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1077"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tavi",
-  "victim": "middle vault, threshold (his second one got back up)",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1077,1081"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "hollis",
-  "victim": "middle vault, packed inside",
-  "how": "Six Bells frag",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 8,
-  "source": "dm-notes.md:1082"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "teo",
-  "victim": "middle vault, burning ones",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "vehicle",
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1083"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tamsin",
-  "victim": "middle vault, burning ones",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 4,
-  "source": "dm-notes.md:1084"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "kell",
-  "victim": "middle vault, a burning one",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "middle vault, burning ones",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tey",
-  "victim": "middle vault",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "ferro",
-  "victim": "middle vault",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "isk",
-  "victim": "middle vault",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "corvane",
-  "victim": "middle vault",
-  "how": "revolver",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "varga",
-  "victim": "middle vault",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1086"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tavi",
-  "victim": "left vault, the wave of 11",
-  "how": "his trip-mine ring",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 11,
-  "source": "dm-notes.md:1093"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tamsin",
-  "victim": "left vault, third wave",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 4,
-  "source": "dm-notes.md:1095"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "hollis",
-  "victim": "left vault, third wave",
-  "how": "Six Bells frag",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "mira",
-  "victim": "left vault, third wave",
-  "how": "the Valk's door guns",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "vehicle",
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "left vault, third wave",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tey",
-  "victim": "left vault, third wave",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "ferro",
-  "victim": "left vault, threshold",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "isk",
-  "victim": "left vault, threshold",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "corvane",
-  "victim": "left vault, threshold",
-  "how": "revolver",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "varga",
-  "victim": "left vault, threshold",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tavi",
-  "victim": "left vault, threshold",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1096"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tavi",
-  "victim": "left vault, the wave of 10",
-  "how": "his trip-mine ring",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 6,
-  "source": "dm-notes.md:1093,1097"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tamsin",
-  "victim": "left vault, the one that got back up (Sorel's first hit, by the order of the dice)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker",
-   "split-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1096,1099"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "kell",
-  "victim": "left vault, past the rings",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1099"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "left vault, past the rings",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1099"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "teo",
-  "victim": "the Plague Ogryn, Bramble (Down, and Varga finished it)",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1106,1114"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "hollis",
-  "victim": "right vault, beside the Ogryn",
-  "how": "Six Bells frag",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1106"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "mira",
-  "victim": "right vault",
-  "how": "the Valk's door guns",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "vehicle",
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "kell",
-  "victim": "right vault",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "right vault",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tey",
-  "victim": "right vault",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "ferro",
-  "victim": "right vault",
-  "how": "Kantrael lasgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "isk",
-  "victim": "right vault",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "sorel",
-  "victim": "right vault",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "varga",
-  "victim": "right vault",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tavi",
-  "victim": "right vault",
-  "how": "Tiny",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1107"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "kell",
-  "victim": "right vault, the last five",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1112"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "morcant",
-  "victim": "right vault, the last five",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1112"
- },
- {
-  "day": 47,
-  "fight": "The three vaults at Fourteen (~1234-1249)",
-  "who": "tey",
-  "victim": "right vault, the last five",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "walker"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1112"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, after the vaults",
-  "who": "tamsin",
-  "victim": "",
-  "how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
-  "type": "save_passed",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1116"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, after the vaults",
-  "who": "kell",
-  "victim": "",
-  "how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
-  "type": "save_passed",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1116"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, after the vaults",
-  "who": "sorel",
-  "victim": "",
-  "how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
-  "type": "save_passed",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1116"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, after the vaults",
-  "who": "morcant",
-  "victim": "",
-  "how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
-  "type": "save_passed",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1116"
- },
- {
-  "day": 47,
-  "fight": "Fourteen, after the vaults",
-  "who": "corvane",
-  "victim": "",
-  "how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
-  "type": "save_passed",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1116"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "the autogun man at the kitchen table",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1200"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "nessa",
-  "victim": "the revolver man at the kitchen table",
-  "how": "needle-blade",
-  "type": "melee",
-  "heretic": true,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1200"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "Corran",
-  "how": "knife",
-  "type": "melee",
-  "heretic": true,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1207"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "house 3's man",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1212"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "house 3's wife (a villager, not one of the 35)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": null,
-  "silent": true,
-  "marks": [
-   "heretic-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1215,1333"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "the bell-tower lookout",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1224"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "nessa",
-  "victim": "Dunn's daughter-in-law (held by Tamsin, not a fighter)",
-  "how": "standard dart, asleep",
-  "type": "range",
-  "heretic": null,
-  "silent": true,
-  "marks": [
-   "darted",
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1236"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "the minder on the porch (heard by the landing, shrugged off)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1239,1333"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "nessa",
-  "victim": "old Dunn (asleep, and Tamsin knifed him later)",
-  "how": "standard dart",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [
-   "darted",
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1240,1325"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "nessa",
-  "victim": "Runner 1 (asleep, and Tamsin shot him where he lay)",
-  "how": "standard dart",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [
-   "darted",
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1248,1249"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the quiet part (~1818-1901)",
-  "who": "tamsin",
-  "victim": "Runner 2, Tobin (seen to fall, shooter not seen)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": true,
-  "marks": [
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1249,1333"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the bell-tower",
-  "who": "tamsin",
-  "victim": "Nessa",
-  "how": "bound her shoulder in the middle of the enemy village, but nobody shooting",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1228,1230"
- },
- {
-  "day": 47,
-  "fight": "The other cells, ~1900 (off screen)",
-  "who": "isk",
-  "victim": "the Lowmere man who got the vox call out",
-  "how": "gun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1334"
- },
- {
-  "day": 47,
-  "fight": "The other cells, ~1900 (off screen)",
-  "who": "kell",
-  "victim": "Hesk, at Saltbend",
-  "how": "not written",
-  "type": null,
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "how-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1358,1593"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the tracker (#23)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1290"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the shock-prod lad (#26)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1292"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "flamer two (#21)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1296"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "nessa",
-  "victim": "flamer one (#10): she cut his fuel line, he stumbled into the fire bottle's pool",
-  "how": "thrown knives",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1295,1296"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the breaching-axe man (#19)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1300"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the headman, Haskin (#3)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1300"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the grox-prod man with the sawn-off (#25)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1302"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "the axe man by the table (#20)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1302"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "tamsin",
-  "victim": "Nessa",
-  "how": "came to the door's edge 'to cover her'; seven hits on him there, all stopped by the field and plate",
-  "type": "hit_taken",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 7,
-  "source": "dm-notes.md:1295"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the village fight (~1902-1910)",
-  "who": "nessa",
-  "victim": "Dunn's granddaughter, about six",
-  "how": "pulled her out of the smoke and out of the burning house (the fire came from the Light's own fight)",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1321,1326"
- },
- {
-  "day": 47,
-  "fight": "The willows (~1931-1937)",
-  "who": "tamsin",
-  "victim": "two hounds",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "beast"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:1341"
- },
- {
-  "day": 47,
-  "fight": "The willows (~1931-1937)",
-  "who": "tamsin",
-  "victim": "the axe man (R1)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1342"
- },
- {
-  "day": 47,
-  "fight": "The willows (~1931-1937)",
-  "who": "tamsin",
-  "victim": "the rifleman (R2)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1343"
- },
- {
-  "day": 47,
-  "fight": "The willows (~1931-1937)",
-  "who": "tamsin",
-  "victim": "the revolver man (R8)",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1346"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "isk",
-  "victim": "loader A",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1369"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "loader B",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1369"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "drivers A and B",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 2,
-  "source": "dm-notes.md:1370"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "corvane",
-  "victim": "driver C (Tamsin's crit had him Badly hurt)",
-  "how": "revolver",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1371"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "loader C",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1372"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "the bridge sentry",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1373"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "loader D",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1373"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "isk",
-  "victim": "bridge man 1",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1374"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "poleman A",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1376"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "the shield trooper (R9)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1377"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "bridge man 2",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1377"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "shield-group men 3 and 4",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 2,
-  "source": "dm-notes.md:1378"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "isk",
-  "victim": "hauler B",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1381"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "landing men E and F",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 2,
-  "source": "dm-notes.md:1382"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "isk",
-  "victim": "hauler A",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1383"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "ditch man 1",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1384"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "nessa",
-  "victim": "rusher 3",
-  "how": "the Frontier rifle (Kettle Ford)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1384"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "Brother Aske, the preacher",
-  "how": "rebored bolt pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1385"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "mira",
-  "victim": "straggler 1",
-  "how": "the Valk's nose gun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1386"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "runner 4",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1386"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "runner 3 and straggler 2",
-  "how": "silenced pistol",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 2,
-  "source": "dm-notes.md:1387"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "mira",
-  "victim": "window man 1",
-  "how": "the Valk's nose gun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1388"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "window man 2",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1389"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "isk",
-  "victim": "hauler C",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1393"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "varga",
-  "victim": "lane man L1",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1393"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "tamsin",
-  "victim": "Mott's front man 2",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1393,1400"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "corvane",
-  "victim": "",
-  "how": "a crit through his carapace: Badly hurt, never went Down",
-  "type": "stayed_up",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1388,1396"
- },
- {
-  "day": 47,
-  "fight": "Kettle Ford, the causeway fight (~2011-2026)",
-  "who": "nessa",
-  "victim": "Corvane",
-  "how": "held his wound shut under fire; no patch roll, no health back",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1389,1396"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tey",
-  "victim": "the lamp man on the landing (C29)",
-  "how": "hellpistols",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1870 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "sorel",
-  "victim": "the weigh-guard on the landing (G2, hired)",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1870 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "isk",
-  "victim": "the mortar gunner (C1a)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1870 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "isk",
-  "victim": "the mortar loader (C1b)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1873,1874 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "varga",
-  "victim": "three farm hounds",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "beast"
-  ],
-  "n": 3,
-  "source": "dm-notes.md:1873 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the Row's commander (C15)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1875 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "morcant",
-  "victim": "the burner (C4)",
-  "how": "Doorknocker",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1877 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the shield man (C9)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1878 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the saw-axe man (C7)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1878 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "varga",
-  "victim": "the jumper on the gantry (C28)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1878 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "isk",
-  "victim": "a yard man (C14)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1878 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "mira",
-  "victim": "a yard man (C16)",
-  "how": "the Valk's nose gun",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1878 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "isk",
-  "victim": "a yard man (C12)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1879 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the hammer man (C10)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1880 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the spike man (C2)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1880 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "kell",
-  "victim": "the veteran (C20)",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1880 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "varga",
-  "victim": "the demolitions man (C26)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1883 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "teo",
-  "victim": "a mutant charger (C11)",
-  "how": "the ship's turret",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1884 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "hollis",
-  "victim": "the burning mutant charger (C18)",
-  "how": "hand flamer",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1884,1885 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "tamsin",
-  "victim": "the brute, Brask (G4, a hired weigh-guard)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1885 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "brenner",
-  "victim": "",
-  "how": "two SMG crits: Badly hurt and bleeding, never went Down",
-  "type": "stayed_up",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1878,1882 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "varga",
-  "victim": "Brenner",
-  "how": "stopped his bleeding in the lane under fire; no health back",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1880,1882"
- },
- {
-  "day": 49,
-  "fight": "The weigh-house (~0207-0215)",
-  "who": "sallow",
-  "victim": "Brenner",
-  "how": "patched him in the lane, Badly hurt to Hurt",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1886 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tamsin",
-  "victim": "the watchman in the water-gate yard (W2)",
-  "how": "knife",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1933 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tamsin",
-  "victim": "the grenadier in the yard (W3)",
-  "how": "knife",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1935,1937 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tamsin",
-  "victim": "the cart's heavy gunner (S1, the widow's hired man)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1948 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "sorel",
-  "victim": "the heavy-pistol man (W4)",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1948 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "isk",
-  "victim": "the cart horse",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "beast"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1949 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tey",
-  "victim": "the watch leader (W6)",
-  "how": "hellpistols",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1950 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tey",
-  "victim": "the roof rifleman (W8)",
-  "how": "hellpistols",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1950 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "tamsin",
-  "victim": "Master Baker Hemmet, knocked out",
-  "how": "fists",
-  "type": "melee",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unarmed",
-   "heretic-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:1959 / archive.md:149"
- },
- {
-  "day": 49,
-  "fight": "The oven halls (~0250-0301)",
-  "who": "isk",
-  "victim": "the silo rifleman (R2)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:1959 / archive.md:149"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "nessa",
-  "victim": "hounds A and B in the cart yard",
-  "how": "black-tip needles, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "darted",
-   "beast"
-  ],
-  "n": 2,
-  "source": "dm-notes.md:2121 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "nessa",
-  "victim": "hound C (it barked twice, nobody roused)",
-  "how": "black-tip needles, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "darted",
-   "beast"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2121 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "nessa",
-  "victim": "the yard man (Sorel held him down)",
-  "how": "black-tip needles, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2122 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "tamsin",
-  "victim": "the landing man, Garr",
-  "how": "kukri",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:2128 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "tamsin",
-  "victim": "the awake man at the street door (H4)",
-  "how": "kukri",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:2131 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "nessa",
-  "victim": "the vox man (H5)",
-  "how": "shard dart, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2132 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "tamsin",
-  "victim": "the stair man (H2)",
-  "how": "kukri",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:2134 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "No. 7, the Quay of Weights (~0250-0308)",
-  "who": "nessa",
-  "victim": "Brannoch",
-  "how": "shard dart, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2136 / archive.md:145"
- },
- {
-  "day": 51,
-  "fight": "The barn at Fourteen (~0733)",
-  "who": "tamsin",
-  "victim": "the escaped trooper of the Sixth",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:2235 / archive.md:145"
- },
- {
-  "day": 52,
-  "fight": "The capsule search at Fourteen",
-  "who": "sallow",
-  "victim": "Major Mordane, a prisoner",
-  "how": "antitoxin and a purge after he bit his capsule",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2477"
- },
- {
-  "day": 52,
-  "fight": "Brother Wend's lean-to (~2308)",
-  "who": "tamsin",
-  "victim": "Brother Wend, knocked out on his own floor (unarmed, not bound, not resisting)",
-  "how": "Last Word's butt",
-  "type": "melee",
-  "heretic": true,
-  "silent": false,
-  "marks": [
-   "knockout"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:2686 / archive.md:143"
- },
- {
-  "day": 53,
-  "fight": "Mire Cross (~2231)",
-  "who": "tamsin",
-  "victim": "Brother Amsel, shot in the legs",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": true,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:2962-2963 / archive.md:141"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "tamsin",
-  "victim": "the Tender's master (R3)",
-  "how": "Magnum Centurion, Deadeye",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3302 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "tamsin",
-  "victim": "the crewman with the boltgun (R2)",
-  "how": "Magnum Centurion, Deadeye",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3302 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "tey",
-  "victim": "the notched-hellgun man (R9)",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3307 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "dace",
-  "victim": "the master's bodyguard (R1)",
-  "how": "autopistol",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3308 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "sorel",
-  "victim": "R11, heavy plate",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3311 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "sorel",
-  "victim": "R10, in the hatch",
-  "how": "Cadian hellgun",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3311 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "tamsin",
-  "victim": "the mace porter (R12)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3323 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "nessa",
-  "victim": "the crewman beside the ramp (R13)",
-  "how": "pump shotgun",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3328 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "morcant",
-  "victim": "the crewman in the hatch with the field (R7)",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3330 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "isk",
-  "victim": "the cosh man (R4)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3331 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "corvane",
-  "victim": "the truncheon man (R5)",
-  "how": "power sword",
-  "type": "melee",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3339 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "tamsin",
-  "victim": "the turret gunner (R6)",
-  "how": "Shameholder",
-  "type": "melee",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3352 / archive.md:137"
- },
- {
-  "day": 55,
-  "fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
-  "who": "varga",
-  "victim": "the pilot, Brix (R8)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "heretic-unclear",
-   "corsair"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3353 / archive.md:137"
- },
- {
-  "day": 56,
-  "fight": "Under the Lamps, Dray's pier (~0010 day 56)",
-  "who": "nessa",
-  "victim": "the man with the hunting rifle (#5)",
-  "how": "standard dart, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3547 / archive.md:137"
- },
- {
-  "day": 56,
-  "fight": "Under the Lamps, Dray's pier (~0010 day 56)",
-  "who": "nessa",
-  "victim": "the man with the pry-bar (#8)",
-  "how": "standard dart, paralysed",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "darted"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3554 / archive.md:137"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "mira",
-  "victim": "the flyer's pilot (#1), shot down",
-  "how": "the Valk's nose gun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [
-   "vehicle"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3720 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "varga",
-  "victim": "the jammer man (#5)",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3724 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "tamsin",
-  "victim": "Mate Ordway (#7)",
-  "how": "Vigil",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3725 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "v",
-  "victim": "the raider with the melta bomb (#8)",
-  "how": "hellgun",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3726 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "tey",
-  "victim": "raider #9",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3726 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "morcant",
-  "victim": "raider #2",
-  "how": "heavy stubber",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3726 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "varga",
-  "victim": "raider #6, off the flyer",
-  "how": "Mercy",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3732 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "kell",
-  "victim": "the shield man (#3)",
-  "how": "hellgun (Officer)",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3732 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "tey",
-  "victim": "the other shield man (#4)",
-  "how": "hellpistol",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3732 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "isk",
-  "victim": "the battle-axe man (#11)",
-  "how": "Patience",
-  "type": "range",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3736 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "tamsin",
-  "victim": "Wick, the marksman, knocked out from behind",
-  "how": "Vigil's butt",
-  "type": "melee",
-  "heretic": false,
-  "silent": true,
-  "marks": [
-   "knockout",
-   "silent-unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3746,3747 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "corvane",
-  "victim": "the cutter's pilot",
-  "how": "the flat of his power sword",
-  "type": "melee",
-  "heretic": false,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3749 / archive.md:135"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "dace",
-  "victim": "V",
-  "how": "stepped in front of him; the marksman's shot (Hurt)",
-  "type": "hit_taken",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3719,4039"
- },
- {
-  "day": 56,
-  "fight": "The raid on Fourteen (~1044-1118)",
-  "who": "sallow",
-  "victim": "Dace",
-  "how": "patched him in the yard as the raid was ending",
-  "type": "patch",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "unclear"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3741,3754"
- },
- {
-  "day": 56,
-  "fight": "The medicae",
-  "who": "sallow",
-  "victim": "ten of the sick from the ridge and the fens",
-  "how": "three doses each; clear and sent home",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 10,
-  "source": "dm-notes.md:3759,3829"
- },
- {
-  "day": 58,
-  "fight": "The medicae",
-  "who": "sallow",
-  "victim": "the three sick from the north gate",
-  "how": "three doses each; clear",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 3,
-  "source": "dm-notes.md:3943"
- },
- {
-  "day": 58,
-  "fight": "The medicae",
-  "who": "sallow",
-  "victim": "Hal Wellan",
-  "how": "five doses; clear",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3956,3958"
- },
- {
-  "day": 58,
-  "fight": "The medicae",
-  "who": "ferro",
-  "victim": "the fourteen sick",
-  "how": "made the medicine with the Magos",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 14,
-  "source": "dm-notes.md:3171-3173,3958"
- },
- {
-  "day": 58,
-  "fight": "The medicae",
-  "who": "tamsin",
-  "victim": "the fourteen sick",
-  "how": "fetched the ridge and fen ones himself on day 53, sent the three in on day 56",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 14,
-  "source": "dm-notes.md:2892-2931,2993,3655,3958"
- },
- {
-  "day": 58,
-  "fight": "The galley fire",
-  "who": "tamsin",
-  "victim": "Ilse Sallis",
-  "how": "ran through the fire and brought her out",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [],
-  "n": 1,
-  "source": "dm-notes.md:3956"
- },
- {
-  "day": 58,
-  "fight": "The galley fire",
-  "who": "orrel",
-  "victim": "Ilse Sallis",
-  "how": "put the stove out before the bottle went",
-  "type": "saved",
-  "heretic": null,
-  "silent": false,
-  "marks": [
-   "generous"
-  ],
-  "n": 1,
-  "source": "dm-notes.md:3956"
- }
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "isk",
+"victim": "the stubber man in the choir-house arch",
+"how": "his gun (which one is not written)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "book-season-2.md:44839"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "isk",
+"victim": "the choir-house man with the power sword",
+"how": "his gun (which one is not written)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "book-season-2.md:44840-44841"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "kell",
+"victim": "the berserker at Quay 4",
+"how": "chain axe",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "book-season-2.md:44859-44860"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "hollis",
+"victim": "the sniper at Quay 4",
+"how": "his gun (which one is not written)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "book-season-2.md:44860"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "dace",
+"victim": "Hollis",
+"how": "took the grenadier's frag on his side at Quay 4, shielding him (Hurt)",
+"type": "hit_taken",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "book-season-2.md:44861 / dm-notes.md:773"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "isk",
+"victim": "five astropaths in the choir loft",
+"how": "one of the three who took the choir-house",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 5,
+"source": "dm-notes.md:774"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "sallow",
+"victim": "five astropaths in the choir loft",
+"how": "one of the three who took the choir-house, and saw to them",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 5,
+"source": "dm-notes.md:774"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "ferro",
+"victim": "five astropaths in the choir loft",
+"how": "one of the three who took the choir-house",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 5,
+"source": "dm-notes.md:774"
+},
+{
+"day": 47,
+"fight": "The round-up at Hearthgate (~0200)",
+"who": "tamsin",
+"victim": "five astropaths in the choir loft",
+"how": "his order; he wasn't there",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 5,
+"source": "dm-notes.md:769,774"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tey",
+"victim": "Pit A stubber gunner (#8)",
+"how": "hellpistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:787"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "nessa",
+"victim": "Gate group #2 (plasma pistol)",
+"how": "black-tip needle, paralysed",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:794"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "Gate group #3 (chainsword man)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:796"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "Gate group #5 (trench-shovel man)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:796"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "hollis",
+"victim": "Pit A shotgun man (#6)",
+"how": "Six Bells frag",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:797"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tavi",
+"victim": "Pit B enginseer (#7)",
+"how": "lasgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:797"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "corvane",
+"victim": "Gate group #1 (jumper)",
+"how": "power sword",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:801"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "Pit A machete man (#4)",
+"how": "Mercy, from the air",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:802"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "searchlight crewman 1",
+"how": "Mercy, from the air",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:802"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "Pit B plasma-pistol man (#10)",
+"how": "Last Word",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:803"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "Pit B krak man (#9)",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:804"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "mira",
+"victim": "searchlight crewman 2",
+"how": "the Valk's nose gun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:804"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "hollis",
+"victim": "walkers at the burning hauler (7 knocked down, 1 got back up)",
+"how": "last rocket",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 6,
+"source": "dm-notes.md:808,827"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "Office lasgun man",
+"how": "Mercy",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:809,825"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "Bell man A (herder)",
+"how": "Kasr Frontier",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:839"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "Office machete man",
+"how": "heavy stubber",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:840"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tavi",
+"victim": "Office autogun man",
+"how": "Tiny",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:843"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "Office shotgun man",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:845"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "Office frag man",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:845"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "mira",
+"victim": "herded walkers in the yard",
+"how": "the Valk's guns, strafing run",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"walker"
+],
+"n": 9,
+"source": "dm-notes.md:861"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "three walkers in Odile's silo",
+"how": "Shameholder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:869"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "nessa",
+"victim": "Office tracker",
+"how": "power knife, struck unseen from the back door",
+"type": "melee",
+"heretic": true,
+"silent": true,
+"marks": [
+"silent-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:853,870"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tey",
+"victim": "Office power-knife man",
+"how": "hellpistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:872"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "Office knife man",
+"how": "gun, on the run",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:874"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "Office trooper-plate man",
+"how": "gun, on the run",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:874"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "Bell man B (herder)",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:874"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "Commissar Vosk (then the herders' enforcer)",
+"how": "Mercy",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:874"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "a loose walker at the ramps",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:874"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "ferro",
+"victim": "dormant walkers",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:875"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "stirring walkers",
+"how": "Shameholder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:880"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "dace",
+"victim": "stirring walkers",
+"how": "Promise Holder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:883"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "ferro",
+"victim": "dormant walkers",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:884,899"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "corvane",
+"victim": "Office bayonet man",
+"how": "revolver",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:891"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "stirring walkers",
+"how": "Shameholder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:893"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "dace",
+"victim": "stirring walkers",
+"how": "Promise Holder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:894"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the Preacher (zealot)",
+"how": "heavy stubber",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:896"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "walkers in Odile's silo (one at Ferro's back, three dormant)",
+"how": "Last Word",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 4,
+"source": "dm-notes.md:902"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "dace",
+"victim": "dormant walkers",
+"how": "Promise Holder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:905"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "the herd",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the herd",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tavi",
+"victim": "the herd",
+"how": "Tiny",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "the herd",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "isk",
+"victim": "the herd",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "brenner",
+"victim": "the herd",
+"how": "hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "the herd",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:911"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "walkers in Odile's silo",
+"how": "Shameholder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:913"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "dace",
+"victim": "the last two stirring walkers",
+"how": "Promise Holder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:916"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "the herd",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the herd",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tavi",
+"victim": "the herd",
+"how": "Tiny",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "the herd",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "isk",
+"victim": "the herd",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "brenner",
+"victim": "the herd",
+"how": "hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "the herd",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "hollis",
+"victim": "the herd",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tey",
+"victim": "the herd",
+"how": "hellpistols",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:917"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "three sleepers in Odile's silo and one of the herd",
+"how": "Kasr Frontier",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 4,
+"source": "dm-notes.md:919"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "isk",
+"victim": "the last 8 of the herd (hits in the order written: Isk 2, Varga 3, Kell 2, Morcant 1)",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 2,
+"source": "dm-notes.md:919"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "the last 8 of the herd",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 3,
+"source": "dm-notes.md:919"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "the last 8 of the herd",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 2,
+"source": "dm-notes.md:919"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the last 8 of the herd",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:919"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "the 8 loose walkers",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:921"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "isk",
+"victim": "the 8 loose walkers",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:921"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "the 8 loose walkers",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:921"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the 8 loose walkers (note gives Morcant 2, but 3+3+1+2 is 9 and there were 8: one counted)",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:921"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "the nine captives in Odile's silo",
+"how": "went in for them and cleared the walkers round them",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 9,
+"source": "dm-notes.md:869,880,893,906,915"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "dace",
+"victim": "the nine captives in Odile's silo",
+"how": "fought beside Tamsin round them",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 9,
+"source": "dm-notes.md:883,894,905,915"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "ferro",
+"victim": "the nine captives in Odile's silo",
+"how": "cut every one of them loose",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 9,
+"source": "dm-notes.md:895,906"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "mira",
+"victim": "the nine captives in Odile's silo",
+"how": "landed at the door and flew them out",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 9,
+"source": "dm-notes.md:907,915"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "morcant",
+"victim": "the three captives in the third north silo",
+"how": "dropped the Preacher at its door before he could light it",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 3,
+"source": "dm-notes.md:896,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "kell",
+"victim": "the three captives in the third north silo",
+"how": "led the team to them and took the man with the fuel",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 3,
+"source": "dm-notes.md:903,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "sorel",
+"victim": "the three captives in the third north silo",
+"how": "shot the man with the fuel in the leg",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 3,
+"source": "dm-notes.md:903"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tavi",
+"victim": "the three captives in the third north silo",
+"how": "on Kell's team there",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 3,
+"source": "dm-notes.md:896,903,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "isk",
+"victim": "the three captives in the third north silo",
+"how": "on Kell's team there",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 3,
+"source": "dm-notes.md:896,903,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "brenner",
+"victim": "the three captives in the third north silo",
+"how": "on Kell's team there",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 3,
+"source": "dm-notes.md:896,903,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "tamsin",
+"victim": "the three captives in the third north silo",
+"how": "his order; Kell's team did it",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 3,
+"source": "dm-notes.md:901,903,923"
+},
+{
+"day": 47,
+"fight": "Complex IX (the assault, ~0340-0357)",
+"who": "varga",
+"victim": "Commissar Vosk, an enemy she'd shot",
+"how": "bound his wound mid-fight",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:898"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "isk",
+"victim": "Lieutenant Drayle",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:944"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "kell",
+"victim": "Flamer man",
+"how": "Agripinaa autogun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:946"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "nessa",
+"victim": "Hound man",
+"how": "black-tip needle, paralysed",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:948"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "sorel",
+"victim": "Carbine man",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:949"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "corvane",
+"victim": "Autogun man",
+"how": "autogun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:950"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "corvane",
+"victim": "cyber-mastiff",
+"how": "the commissar's chainsword",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"beast"
+],
+"n": 1,
+"source": "dm-notes.md:950"
+},
+{
+"day": 47,
+"fight": "The hauler ambush at the windbreak rise (~0802)",
+"who": "corvane",
+"victim": "cyber-mastiff (the wild one)",
+"how": "the commissar's chainsword",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"beast"
+],
+"n": 1,
+"source": "dm-notes.md:953"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "Major Ulric Mordane",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:988"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "kell",
+"victim": "the plague-priest",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:989"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "nessa",
+"victim": "Sergeant Kreel",
+"how": "power knife",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:990"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "sorel",
+"victim": "Guard B",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:991"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "morcant",
+"victim": "Shovel man A",
+"how": "Doorknocker",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:992"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "isk",
+"victim": "roof stubber crewman",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:994"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "corvane",
+"victim": "Machete man",
+"how": "power sword",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:997"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "Guard A (plasma gun)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:999"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "Shovel man B",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:999"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "kell",
+"victim": "Autogun man A",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1000"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "sorel",
+"victim": "yard Lasgun man",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1000"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "teo",
+"victim": "dormitory man 1",
+"how": "the ship's turret",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:1001"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "the Gate-sergeant",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1008"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "teo",
+"victim": "dormitory men 2, 3, 4",
+"how": "the ship's turret",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 3,
+"source": "dm-notes.md:1010"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "isk",
+"victim": "Wall man C (plasma gunner)",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1018"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "nessa",
+"victim": "Autogun man B",
+"how": "power knife",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1021"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tey",
+"victim": "the roof gunner",
+"how": "hellpistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1024"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "ferro",
+"victim": "a dormitory man",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1024"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "teo",
+"victim": "two dormitory men",
+"how": "the ship's turret",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 2,
+"source": "dm-notes.md:1025"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "varga",
+"victim": "Dorm man C (plasma gunner)",
+"how": "Mercy",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1031"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "Wall man B (pilot)",
+"how": "Stinger",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1034"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "Wall man D",
+"how": "Stinger",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1034"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "the gate Lasgun man",
+"how": "Stinger",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1035"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "the Tower man",
+"how": "Stinger",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1035"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "hollis",
+"victim": "Dorm man A",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1037"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "hollis",
+"victim": "Dorm man B (commander)",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1037"
+},
+{
+"day": 47,
+"fight": "Fourteen, the yard (~1110-1115)",
+"who": "tamsin",
+"victim": "the duelist (Wall man A)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1041"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "kell",
+"victim": "middle vault, first wave",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "middle vault, first wave",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "hollis",
+"victim": "middle vault, first wave",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tey",
+"victim": "middle vault, first wave",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "ferro",
+"victim": "middle vault, first wave",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "isk",
+"victim": "middle vault, first wave and threshold",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1077,1081"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "sorel",
+"victim": "middle vault, threshold",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1077,1081"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "corvane",
+"victim": "middle vault, threshold",
+"how": "revolver",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "varga",
+"victim": "middle vault, threshold",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1077"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tavi",
+"victim": "middle vault, threshold (his second one got back up)",
+"how": "Tiny",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1077,1081"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "hollis",
+"victim": "middle vault, packed inside",
+"how": "Six Bells frag",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 8,
+"source": "dm-notes.md:1082"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "teo",
+"victim": "middle vault, burning ones",
+"how": "the ship's turret",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1083"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tamsin",
+"victim": "middle vault, burning ones",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 4,
+"source": "dm-notes.md:1084"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "kell",
+"victim": "middle vault, a burning one",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "middle vault, burning ones",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tey",
+"victim": "middle vault",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "ferro",
+"victim": "middle vault",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "isk",
+"victim": "middle vault",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "corvane",
+"victim": "middle vault",
+"how": "revolver",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "varga",
+"victim": "middle vault",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1086"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tavi",
+"victim": "left vault, the wave of 11",
+"how": "his trip-mine ring",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 11,
+"source": "dm-notes.md:1093"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tamsin",
+"victim": "left vault, third wave",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 4,
+"source": "dm-notes.md:1095"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "hollis",
+"victim": "left vault, third wave",
+"how": "Six Bells frag",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "mira",
+"victim": "left vault, third wave",
+"how": "the Valk's door guns",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "left vault, third wave",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tey",
+"victim": "left vault, third wave",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "ferro",
+"victim": "left vault, threshold",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "isk",
+"victim": "left vault, threshold",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "corvane",
+"victim": "left vault, threshold",
+"how": "revolver",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "varga",
+"victim": "left vault, threshold",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tavi",
+"victim": "left vault, threshold",
+"how": "Tiny",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1096"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tavi",
+"victim": "left vault, the wave of 10",
+"how": "his trip-mine ring",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 6,
+"source": "dm-notes.md:1093,1097"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tamsin",
+"victim": "left vault, the one that got back up (Sorel's first hit, by the order of the dice)",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker",
+"split-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1096,1099"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "kell",
+"victim": "left vault, past the rings",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1099"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "left vault, past the rings",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1099"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "teo",
+"victim": "the Plague Ogryn, Bramble (Down, and Varga finished it)",
+"how": "the ship's turret",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:1106,1114"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "hollis",
+"victim": "right vault, beside the Ogryn",
+"how": "Six Bells frag",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1106"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "mira",
+"victim": "right vault",
+"how": "the Valk's door guns",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "kell",
+"victim": "right vault",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "right vault",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tey",
+"victim": "right vault",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "ferro",
+"victim": "right vault",
+"how": "Kantrael lasgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "isk",
+"victim": "right vault",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "sorel",
+"victim": "right vault",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "varga",
+"victim": "right vault",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tavi",
+"victim": "right vault",
+"how": "Tiny",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 3,
+"source": "dm-notes.md:1107"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "kell",
+"victim": "right vault, the last five",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1112"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "morcant",
+"victim": "right vault, the last five",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 1,
+"source": "dm-notes.md:1112"
+},
+{
+"day": 47,
+"fight": "The three vaults at Fourteen (~1234-1249)",
+"who": "tey",
+"victim": "right vault, the last five",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"walker"
+],
+"n": 2,
+"source": "dm-notes.md:1112"
+},
+{
+"day": 47,
+"fight": "Fourteen, after the vaults",
+"who": "tamsin",
+"victim": "",
+"how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
+"type": "save_passed",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1116"
+},
+{
+"day": 47,
+"fight": "Fourteen, after the vaults",
+"who": "kell",
+"victim": "",
+"how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
+"type": "save_passed",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1116"
+},
+{
+"day": 47,
+"fight": "Fourteen, after the vaults",
+"who": "sorel",
+"victim": "",
+"how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
+"type": "save_passed",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1116"
+},
+{
+"day": 47,
+"fight": "Fourteen, after the vaults",
+"who": "morcant",
+"victim": "",
+"how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
+"type": "save_passed",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1116"
+},
+{
+"day": 47,
+"fight": "Fourteen, after the vaults",
+"who": "corvane",
+"victim": "",
+"how": "CON save against the rot in the Sixth's coat (plague, not warp or fear)",
+"type": "save_passed",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1116"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "the autogun man at the kitchen table",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1200",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "nessa",
+"victim": "the revolver man at the kitchen table",
+"how": "needle-blade",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1200",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "Corran",
+"how": "knife",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1207",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "house 3's man",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1212",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "house 3's wife (a villager, not one of the 35)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1215,1333",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "the bell-tower lookout",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1224",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "nessa",
+"victim": "Dunn's daughter-in-law (held by Tamsin, not a fighter)",
+"how": "standard dart, asleep",
+"type": "range",
+"heretic": null,
+"silent": true,
+"marks": [
+"darted",
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1236"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "the minder on the porch (heard by the landing, shrugged off)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"silent-unclear",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1239,1333",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "nessa",
+"victim": "old Dunn (asleep, and Tamsin knifed him later)",
+"how": "standard dart",
+"type": "range",
+"heretic": true,
+"silent": true,
+"marks": [
+"darted",
+"silent-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1240,1325",
+"why": "old Dunn, who ran the cell"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "nessa",
+"victim": "Runner 1 (asleep, and Tamsin shot him where he lay)",
+"how": "standard dart",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted",
+"silent-unclear",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1248,1249",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the quiet part (~1818-1901)",
+"who": "tamsin",
+"victim": "Runner 2, Tobin (seen to fall, shooter not seen)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"silent-unclear",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1249,1333",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the bell-tower",
+"who": "tamsin",
+"victim": "Nessa",
+"how": "bound her shoulder in the middle of the enemy village, but nobody shooting",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1228,1230"
+},
+{
+"day": 47,
+"fight": "The other cells, ~1900 (off screen)",
+"who": "isk",
+"victim": "the Lowmere man who got the vox call out",
+"how": "gun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1334",
+"why": "one of a night crew at Lowmere; nothing shows he believed"
+},
+{
+"day": 47,
+"fight": "The other cells, ~1900 (off screen)",
+"who": "kell",
+"victim": "Hesk, at Saltbend",
+"how": "not written",
+"type": null,
+"heretic": true,
+"silent": false,
+"marks": [
+"how-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1358,1593"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the tracker (#23)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1290",
+"why": "Odo Brack, the herder (the men's nights)"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the shock-prod lad (#26)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1292",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "flamer two (#21)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1296",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "nessa",
+"victim": "flamer one (#10): she cut his fuel line, he stumbled into the fire bottle's pool",
+"how": "thrown knives",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"unclear",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1295,1296",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the breaching-axe man (#19)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1300",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the headman, Haskin (#3)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1300",
+"why": "old Haskin, the headman (the men's nights)"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the grox-prod man with the sawn-off (#25)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1302",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "the axe man by the table (#20)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1302",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "tamsin",
+"victim": "Nessa",
+"how": "came to the door's edge 'to cover her'; seven hits on him there, all stopped by the field and plate",
+"type": "hit_taken",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 7,
+"source": "dm-notes.md:1295"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the village fight (~1902-1910)",
+"who": "nessa",
+"victim": "Dunn's granddaughter, about six",
+"how": "pulled her out of the smoke and out of the burning house (the fire came from the Light's own fight)",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 1,
+"source": "dm-notes.md:1321,1326"
+},
+{
+"day": 47,
+"fight": "The willows (~1931-1937)",
+"who": "tamsin",
+"victim": "two hounds",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"beast"
+],
+"n": 2,
+"source": "dm-notes.md:1341"
+},
+{
+"day": 47,
+"fight": "The willows (~1931-1937)",
+"who": "tamsin",
+"victim": "the axe man (R1)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1342",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "The willows (~1931-1937)",
+"who": "tamsin",
+"victim": "the rifleman (R2)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1343",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "The willows (~1931-1937)",
+"who": "tamsin",
+"victim": "the revolver man (R8)",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1346",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "isk",
+"victim": "loader A",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1369",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "loader B",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1369",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "drivers A and B",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 2,
+"source": "dm-notes.md:1370",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "corvane",
+"victim": "driver C (Tamsin's crit had him Badly hurt)",
+"how": "revolver",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1371",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "loader C",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1372",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "the bridge sentry",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1373",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "loader D",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1373",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "isk",
+"victim": "bridge man 1",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1374",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "poleman A",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1376",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "the shield trooper (R9)",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1377",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "bridge man 2",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1377",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "shield-group men 3 and 4",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 2,
+"source": "dm-notes.md:1378",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "isk",
+"victim": "hauler B",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1381",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "landing men E and F",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 2,
+"source": "dm-notes.md:1382",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "isk",
+"victim": "hauler A",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1383",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "ditch man 1",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1384",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "nessa",
+"victim": "rusher 3",
+"how": "the Frontier rifle (Kettle Ford)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1384",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "Brother Aske, the preacher",
+"how": "rebored bolt pistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1385",
+"why": "Brother Aske, who ran the men's nights"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "mira",
+"victim": "straggler 1",
+"how": "the Valk's nose gun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1386",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "runner 4",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1386",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "runner 3 and straggler 2",
+"how": "silenced pistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 2,
+"source": "dm-notes.md:1387",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "mira",
+"victim": "window man 1",
+"how": "the Valk's nose gun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1388",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "window man 2",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1389",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "isk",
+"victim": "hauler C",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1393",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "varga",
+"victim": "lane man L1",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1393",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "tamsin",
+"victim": "Mott's front man 2",
+"how": "Shameholder",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1393,1400",
+"why": "fought for the village; nothing shows he knew"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "corvane",
+"victim": "",
+"how": "a crit through his carapace: Badly hurt, never went Down",
+"type": "stayed_up",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1388,1396"
+},
+{
+"day": 47,
+"fight": "Kettle Ford, the causeway fight (~2011-2026)",
+"who": "nessa",
+"victim": "Corvane",
+"how": "held his wound shut under fire; no patch roll, no health back",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1389,1396"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tey",
+"victim": "the lamp man on the landing (C29)",
+"how": "hellpistols",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1870 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "sorel",
+"victim": "the weigh-guard on the landing (G2, hired)",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1870 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "isk",
+"victim": "the mortar gunner (C1a)",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1870 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "isk",
+"victim": "the mortar loader (C1b)",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1873,1874 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "varga",
+"victim": "three farm hounds",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"beast"
+],
+"n": 3,
+"source": "dm-notes.md:1873 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the Row's commander (C15)",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1875 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "morcant",
+"victim": "the burner (C4)",
+"how": "Doorknocker",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1877 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the shield man (C9)",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1878 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the saw-axe man (C7)",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1878 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "varga",
+"victim": "the jumper on the gantry (C28)",
+"how": "Mercy",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1878 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "isk",
+"victim": "a yard man (C14)",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1878 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "mira",
+"victim": "a yard man (C16)",
+"how": "the Valk's nose gun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:1878 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "isk",
+"victim": "a yard man (C12)",
+"how": "Patience",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1879 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the hammer man (C10)",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1880 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the spike man (C2)",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1880 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "kell",
+"victim": "the veteran (C20)",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1880 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "varga",
+"victim": "the demolitions man (C26)",
+"how": "Mercy",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1883 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "teo",
+"victim": "a mutant charger (C11)",
+"how": "the ship's turret",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:1884 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "hollis",
+"victim": "the burning mutant charger (C18)",
+"how": "hand flamer",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1884,1885 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "tamsin",
+"victim": "the brute, Brask (G4, a hired weigh-guard)",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1885 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "brenner",
+"victim": "",
+"how": "two SMG crits: Badly hurt and bleeding, never went Down",
+"type": "stayed_up",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1878,1882 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "varga",
+"victim": "Brenner",
+"how": "stopped his bleeding in the lane under fire; no health back",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:1880,1882"
+},
+{
+"day": 49,
+"fight": "The weigh-house (~0207-0215)",
+"who": "sallow",
+"victim": "Brenner",
+"how": "patched him in the lane, Badly hurt to Hurt",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1886 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tamsin",
+"victim": "the watchman in the water-gate yard (W2)",
+"how": "knife",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1933 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tamsin",
+"victim": "the grenadier in the yard (W3)",
+"how": "knife",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1935,1937 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tamsin",
+"victim": "the cart's heavy gunner (S1, the widow's hired man)",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1948 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "sorel",
+"victim": "the heavy-pistol man (W4)",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1948 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "isk",
+"victim": "the cart horse",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"beast"
+],
+"n": 1,
+"source": "dm-notes.md:1949 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tey",
+"victim": "the watch leader (W6)",
+"how": "hellpistols",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1950 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tey",
+"victim": "the roof rifleman (W8)",
+"how": "hellpistols",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1950 / archive.md:149"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "tamsin",
+"victim": "Master Baker Hemmet, knocked out",
+"how": "fists",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"unarmed",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:1959 / archive.md:149",
+"why": "never knew"
+},
+{
+"day": 49,
+"fight": "The oven halls (~0250-0301)",
+"who": "isk",
+"victim": "the silo rifleman (R2)",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:1959 / archive.md:149"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "nessa",
+"victim": "hounds A and B in the cart yard",
+"how": "black-tip needles, paralysed",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted",
+"beast"
+],
+"n": 2,
+"source": "dm-notes.md:2121 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "nessa",
+"victim": "hound C (it barked twice, nobody roused)",
+"how": "black-tip needles, paralysed",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted",
+"beast"
+],
+"n": 1,
+"source": "dm-notes.md:2121 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "nessa",
+"victim": "the yard man (Sorel held him down)",
+"how": "black-tip needles, paralysed",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:2122 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "tamsin",
+"victim": "the landing man, Garr",
+"how": "kukri",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:2128 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "tamsin",
+"victim": "the awake man at the street door (H4)",
+"how": "kukri",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:2131 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "nessa",
+"victim": "the vox man (H5)",
+"how": "shard dart, paralysed",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:2132 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "tamsin",
+"victim": "the stair man (H2)",
+"how": "kukri",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:2134 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "No. 7, the Quay of Weights (~0250-0308)",
+"who": "nessa",
+"victim": "Brannoch",
+"how": "shard dart, paralysed",
+"type": "range",
+"heretic": false,
+"silent": true,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:2136 / archive.md:145"
+},
+{
+"day": 51,
+"fight": "The barn at Fourteen (~0733)",
+"who": "tamsin",
+"victim": "the escaped trooper of the Sixth",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:2235 / archive.md:145"
+},
+{
+"day": 52,
+"fight": "The capsule search at Fourteen",
+"who": "sallow",
+"victim": "Major Mordane, a prisoner",
+"how": "antitoxin and a purge after he bit his capsule",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 1,
+"source": "dm-notes.md:2477"
+},
+{
+"day": 52,
+"fight": "Brother Wend's lean-to (~2308)",
+"who": "tamsin",
+"victim": "Brother Wend, knocked out on his own floor (unarmed, not bound, not resisting)",
+"how": "Last Word's butt",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [
+"knockout"
+],
+"n": 1,
+"source": "dm-notes.md:2686 / archive.md:143"
+},
+{
+"day": 53,
+"fight": "Mire Cross (~2231)",
+"who": "tamsin",
+"victim": "Brother Amsel, shot in the legs",
+"how": "Vigil",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:2962-2963 / archive.md:141"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "tamsin",
+"victim": "the Tender's master (R3)",
+"how": "Magnum Centurion, Deadeye",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3302 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "tamsin",
+"victim": "the crewman with the boltgun (R2)",
+"how": "Magnum Centurion, Deadeye",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3302 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "tey",
+"victim": "the notched-hellgun man (R9)",
+"how": "hellpistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3307 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "dace",
+"victim": "the master's bodyguard (R1)",
+"how": "autopistol",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3308 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "sorel",
+"victim": "R11, heavy plate",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3311 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "sorel",
+"victim": "R10, in the hatch",
+"how": "Cadian hellgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3311 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "tamsin",
+"victim": "the mace porter (R12)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3323 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "nessa",
+"victim": "the crewman beside the ramp (R13)",
+"how": "pump shotgun",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3328 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "morcant",
+"victim": "the crewman in the hatch with the field (R7)",
+"how": "heavy stubber",
+"type": "range",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3330 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "isk",
+"victim": "the cosh man (R4)",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3331 / archive.md:137",
+"why": "Maddox Stroud, a dock lad they took"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "corvane",
+"victim": "the truncheon man (R5)",
+"how": "power sword",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3339 / archive.md:137",
+"why": "Lew Stroud, a dock lad they took"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "tamsin",
+"victim": "the turret gunner (R6)",
+"how": "Shameholder",
+"type": "melee",
+"heretic": true,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3352 / archive.md:137",
+"why": "a Red Corsair, sworn to traitor Marines, and he carried children for the cult"
+},
+{
+"day": 55,
+"fight": "The Hesk Tender in Fourteen's yard (~0322-0325)",
+"who": "varga",
+"victim": "the pilot, Brix (R8)",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"corsair",
+"ruled"
+],
+"n": 1,
+"source": "dm-notes.md:3353 / archive.md:137",
+"why": "Brix: the Hand took his ship and kept him"
+},
+{
+"day": 56,
+"fight": "Under the Lamps, Dray's pier (~0010 day 56)",
+"who": "nessa",
+"victim": "the man with the hunting rifle (#5)",
+"how": "standard dart, paralysed",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:3547 / archive.md:137"
+},
+{
+"day": 56,
+"fight": "Under the Lamps, Dray's pier (~0010 day 56)",
+"who": "nessa",
+"victim": "the man with the pry-bar (#8)",
+"how": "standard dart, paralysed",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"darted"
+],
+"n": 1,
+"source": "dm-notes.md:3554 / archive.md:137"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "mira",
+"victim": "the flyer's pilot (#1), shot down",
+"how": "the Valk's nose gun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [
+"vehicle"
+],
+"n": 1,
+"source": "dm-notes.md:3720 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "varga",
+"victim": "the jammer man (#5)",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3724 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "tamsin",
+"victim": "Mate Ordway (#7)",
+"how": "Vigil",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3725 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "v",
+"victim": "the raider with the melta bomb (#8)",
+"how": "hellgun",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3726 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "tey",
+"victim": "raider #9",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3726 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "morcant",
+"victim": "raider #2",
+"how": "heavy stubber",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3726 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "varga",
+"victim": "raider #6, off the flyer",
+"how": "Mercy",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3732 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "kell",
+"victim": "the shield man (#3)",
+"how": "hellgun (Officer)",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3732 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "tey",
+"victim": "the other shield man (#4)",
+"how": "hellpistol",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3732 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "isk",
+"victim": "the battle-axe man (#11)",
+"how": "Patience",
+"type": "range",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3736 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "tamsin",
+"victim": "Wick, the marksman, knocked out from behind",
+"how": "Vigil's butt",
+"type": "melee",
+"heretic": false,
+"silent": true,
+"marks": [
+"knockout",
+"silent-unclear"
+],
+"n": 1,
+"source": "dm-notes.md:3746,3747 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "corvane",
+"victim": "the cutter's pilot",
+"how": "the flat of his power sword",
+"type": "melee",
+"heretic": false,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3749 / archive.md:135"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "dace",
+"victim": "V",
+"how": "stepped in front of him; the marksman's shot (Hurt)",
+"type": "hit_taken",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3719,4039"
+},
+{
+"day": 56,
+"fight": "The raid on Fourteen (~1044-1118)",
+"who": "sallow",
+"victim": "Dace",
+"how": "patched him in the yard as the raid was ending",
+"type": "patch",
+"heretic": null,
+"silent": false,
+"marks": [
+"unclear"
+],
+"n": 1,
+"source": "dm-notes.md:3741,3754"
+},
+{
+"day": 56,
+"fight": "The medicae",
+"who": "sallow",
+"victim": "ten of the sick from the ridge and the fens",
+"how": "three doses each; clear and sent home",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 10,
+"source": "dm-notes.md:3759,3829"
+},
+{
+"day": 58,
+"fight": "The medicae",
+"who": "sallow",
+"victim": "the three sick from the north gate",
+"how": "three doses each; clear",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 3,
+"source": "dm-notes.md:3943"
+},
+{
+"day": 58,
+"fight": "The medicae",
+"who": "sallow",
+"victim": "Hal Wellan",
+"how": "five doses; clear",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3956,3958"
+},
+{
+"day": 58,
+"fight": "The medicae",
+"who": "ferro",
+"victim": "the fourteen sick",
+"how": "made the medicine with the Magos",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 14,
+"source": "dm-notes.md:3171-3173,3958"
+},
+{
+"day": 58,
+"fight": "The medicae",
+"who": "tamsin",
+"victim": "the fourteen sick",
+"how": "fetched the ridge and fen ones himself on day 53, sent the three in on day 56",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 14,
+"source": "dm-notes.md:2892-2931,2993,3655,3958"
+},
+{
+"day": 58,
+"fight": "The galley fire",
+"who": "tamsin",
+"victim": "Ilse Sallis",
+"how": "ran through the fire and brought her out",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [],
+"n": 1,
+"source": "dm-notes.md:3956"
+},
+{
+"day": 58,
+"fight": "The galley fire",
+"who": "orrel",
+"victim": "Ilse Sallis",
+"how": "put the stove out before the bottle went",
+"type": "saved",
+"heretic": null,
+"silent": false,
+"marks": [
+"generous"
+],
+"n": 1,
+"source": "dm-notes.md:3956"
+}
 ]

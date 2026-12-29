@@ -1,3 +1,5 @@
+> **RULED since (day 60): the numbers that stand are on the campaign sheet and in `events.json`.** The player: only the ones who were really heretics. Kettle Ford: Dunn, Haskin, Brack (the tracker) and Aske only. The *Tender*'s crew count (Red Corsairs), but not Brix, Lew or Maddox, who were taken by the Hand. Not Hemmet, not the Lowmere man. Poxwalkers count as kills; what's over carries on. Shepherd and Bulwark: the cautious numbers. Below is the agent's count as it came in, before that.
+
 # Deed seals: the count from day 45 to day 60, ~1045
 
 All numbers are added up from `events.json` by a script. A number on its own is what the records show. **(+n?)** is what the records leave open: it is NOT in the number, and it waits for your ruling. Shepherd and Bulwark read "cautious to generous". Line numbers point into `archive.md`, `dm-notes.md` and `book-season-2.md`.
