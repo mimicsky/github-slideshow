@@ -164,7 +164,7 @@ The player: 'most of these Warhammer las guns are no different, just a different
 
 ### Duelling laspistol, noble-house pattern
 
-**Duelling laspistol, noble-house pattern** (rare, 8 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A noble's laspistol, balanced for one perfect shot at twenty paces. Usually sold as half of a pair. **How it shoots:** +3 if it's the only shot he fires that beat. damage 2d6 + 2, punch 2, shots 3, kick 1, rounds 45 Las a pack. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 40 m.
+**Duelling laspistol, noble-house pattern** (rare, 8 TV; numbers the DM's, Ash on Ostrava day 60, the las rework). A noble's laspistol, balanced for one perfect shot at twenty paces. Usually sold as half of a pair. **How it shoots:** +3 if it's the only shot he fires that beat (Precision Sacrifice doesn't add to it). damage 2d6 + 2, punch 2, shots 3, kick 1, rounds 45 Las a pack. **Its own numbers (day 60; they win over the words above):** accuracy +2 HP, Handling 0, range 40 m.
 
 ## Lasgun, Krieg pattern (Mars-built)
 

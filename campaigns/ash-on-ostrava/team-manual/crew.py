@@ -13,7 +13,7 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
                   traits=list(traits), title=title, guns=[list(g) for g in guns], melee=[list(m) for m in melee], armor=list(armor), carry=list(carry), builds=[list(b) for b in builds], group=group))
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
-    "Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
+    "Rifles and hellguns: +2. Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
     "Up on the turret all night with Ferro. It turns. The wire's next.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
@@ -30,7 +30,7 @@ add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "
     builds=[(17, "Ironside Frontier, rebuilt", "Waiting"), (18, "Columnus, rebuilt", "Waiting")], group="Command")
 
 add("kell", "Kell", "Kell", "Lieutenant, Light-bringer", 3, "flag", "Leader", "he/him", "41", "Founder",
-    "Close assault with his axe and plasma pistol, and rallying the Light: +2. When he's there giving orders, everyone gets +1.", "Chain axe and shield arm",
+    "Close assault with his axe and plasma pistol, and rallying the Light: +4. When he's there giving orders, everyone gets +1.", "Chain axe and shield arm",
     "Has Lew, Wick and Dag's days in hand. Your morning rundown.",
     "A lifetime soldier, Schola-raised from boyhood. Ex-Tempestus Scion, nine years with the Ordos. Won the chain axe at rock-paper-scissors.",
     "Calm, steady, professional: the Light's anchor. Tells you plainly when an order is bad, then carries it out. In battle he's the one people rally to. Modest about himself, protective of everyone else. Dry, deadpan, and fights a grin rather than laugh.",
@@ -44,7 +44,7 @@ add("kell", "Kell", "Kell", "Lieutenant, Light-bringer", 3, "flag", "Leader", "h
     builds=[(5, "Chain axe, rebuilt", "Motor and bite switch done. Dace's half to do: teeth and grip"), (8, "Officer, rebuilt", "Waiting")], group="Command")
 
 add("varga", "Varga", "Varga", "Sergeant, Light-bringer", 2, "x", "Jumper", "she/her", "32", "Founder",
-    "Aimed rifle shots: +2.", "Rifle and flying (3 h), weights (3 h)", "All healed up. Held the mitts for you, and won money on you.",
+    "Aimed rifle shots: +3.", "Rifle and flying (3 h), weights (3 h)", "All healed up. Held the mitts for you, and won money on you.",
     "A Schola orphan. Showing feelings got you punished there, so she learned to keep them behind a dry face. The drill-sergeants tried to train the left hand out of her and failed. Tempestus storm trooper, nine years in Kell's squad: the first real family she had. One of the first three. She chalked THE LIGHT on the range wall.",
     "The Light's best shot and its angel from above. An opinion about most things, and she lets you know. Cares deeply and rarely shows it. Tough about wounds, hates sitting out. A hard, honest coach. Don't touch Mercy.",
     "\"Boss\". Few words, flat and deadpan. Calls distances, a little smug. Care comes out rough.",
@@ -66,7 +66,7 @@ add("dace", "Dace", "Halvic Teodor", "Sergeant, Light-bringer", 2, "shield", "Bo
     builds=[(1, "Autopistol, rebuilt", "Waiting")], group="Command")
 
 add("sallow", "Sallow", "Sallow", "Sergeant, Light-bringer", 2, "cross", "Medic", "she/her", "38", "Season One",
-    "Treating wounds and sickness: +2. She patches in a fight with no penalty.", "Field surgery (4 h), light range work (2 h)", "Has Nessa and Morcant in her cots. A better shield is waiting for her in the cage. Nobody's told her about warp hell week.",
+    "Treating wounds and sickness: +5, the most there is. She patches in a fight with no penalty.", "Field surgery (4 h), light range work (2 h)", "Has Nessa and Morcant in her cots. A better shield is waiting for her in the cage. Nobody's told her about warp hell week.",
     "Schola-raised and trained on the medicae wards. Seven years patching Kell's squad made her the one nobody argues with. She taught you field dressing.",
     "The Light's mom, most of all to you, Kell and Varga. No-nonsense and strict with patients. Goes dead serious the moment someone's hurt. Ruthless about plague and rot. Remembers civilians by name.",
     "\"Boss\", or \"sir\" when she's reporting. Flat, dry, to the point. Hard news very quietly.",
@@ -76,7 +76,7 @@ add("sallow", "Sallow", "Sallow", "Sergeant, Light-bringer", 2, "cross", "Medic"
     armor=[CARA, HELM], carry=["The Bag: 8 antitoxin, 8 stimms, morphia, 5 plague-ward filters, the SCIHU stim", "Chest rig with the drag harness", "Belt pouch, rebreather"], builds=[(10, "Nurse", "Done, day 50")], group="Command")
 
 add("corvane", "Corvane", "Lucan Corvane", "Light-bringer", 1, "swords", "Duelist", "he/him", "26", "Season One, a day after Kell's six",
-    "Point man: first through a door, first to spot them, boarding melee: +2.", "Sword work on the mat, and duels with you", "Teaching Brenner close-quarters work. First lesson today.",
+    "Point man: first through a door, first to spot them, boarding melee: +4.", "Sword work on the mat, and duels with you", "Teaching Brenner close-quarters work. First lesson today.",
     "From Kasr Tyrok, a boarding officer on the Steadfast Ninth. Followed Drachen, was stripped of his rank, collared, and sent in first. He earned it back.",
     "Calm, quiet, disciplined, still an officer at heart. Won't take the rank back. A one-on-one is earning his honor back. Likes it when you cheer him on in a fight and won't show it. Rueful, dry humor.",
     "\"Boss\". Formal and measured, full sentences. Short and crisp on the bead. Very soft when something touches him.",
@@ -88,7 +88,7 @@ add("corvane", "Corvane", "Lucan Corvane", "Light-bringer", 1, "swords", "Duelis
     builds=[(11, "Shotlas, rebuilt", "Charge trigger done, and it holds a charge one beat longer. Dace's half to do: grip cover and holster")], group="Light-bringers")
 
 add("hollis", "Hollis", "Hollis", "Light-bringer", 1, "burst", "Grenadier", "he/him", "42", "Season One",
-    "Grenade throws and launcher shots: +2. A near miss still does half.", "Drum launcher, arcs and ranges", "Training. He's been promised a strike team.",
+    "Grenade throws and launcher shots: +4. A near miss still does half.", "Drum launcher, arcs and ranges", "Training. He's been promised a strike team.",
     "Kell's second in the old storm trooper squad, twenty years in it. Schola-raised, and its steady older hand.",
     "The grown-up in the room. The Light's hype man and scorekeeper, loudest when someone does something good. Sarcastic, and starts the jokes sometimes. A patient mentor to the young ones. Running rivalry with Tavi.",
     "\"Boss\", and \"lad\" to the young ones. Mild and even. Loud and delighted calling scores.",
@@ -98,7 +98,7 @@ add("hollis", "Hollis", "Hollis", "Light-bringer", 1, "burst", "Grenadier", "he/
     armor=[CARA, "Helm with pict lens"], carry=["3 frags", "Rebreather"], builds=[(2, "Hand flamer, rebuilt", "Waiting"), (16, "Six Bells, rebuilt", "Waiting")], group="Light-bringers")
 
 add("brenner", "Brenner", "Brenner", "Light-bringer", 1, "rings", "Vox and auspex", "he/him", "30", "Season One",
-    "Vox and tech work: +2.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Named his gun today. Had his first close-quarters lesson with Corvane, and a bruise off it. Writing up all of Gallowmere for you to take to Kesh.",
+    "Vox and tech work: +4.", "Ciphers and tech (3 h), close-quarters work with Corvane (3 h)", "Named his gun today. Had his first close-quarters lesson with Corvane, and a bruise off it. Writing up all of Gallowmere for you to take to Kesh.",
     "The vox and hailer man in Kell's old squad. Schola-raised, and always the one who read the manual nobody else would.",
     "The Light's ears and its techie. Factual, a book nerd, very personal about his gear. Always a step ahead and offering it. Says he's useless up close, slightly. He had the best time in the room-clearing drill.",
     "\"Boss\", \"sir\" on duty, \"Sarge\" for Kell. Crisp vox talk. Dry and polite.",
@@ -109,7 +109,7 @@ add("brenner", "Brenner", "Brenner", "Light-bringer", 1, "rings", "Vox and auspe
     builds=[(12, "First Entry", "Done, day 58")], group="Light-bringers")
 
 add("isk", "Isk", "Isk", "Light-bringer", 1, "crosshair", "Sniper", "he/him", "34", "Season One",
-    "Long aimed shots past ~30 m: +2. No bonus up close.", "Long shots, high ground, grav-chute drops", "Shot level with Varga at two hundred. They've shaken on it.",
+    "Long aimed shots past ~30 m: +4. No bonus up close.", "Long shots, high ground, grav-chute drops", "Shot level with Varga at two hundred. They've shaken on it.",
     "The marksman in Kell's old squad. Found his faith in the Schola chapel and has worn the prayer token at his collar ever since. His grey cloak is made from his old kit.",
     "Quiet, calm and devout. A long-gun purist, by the book. Glasses everything and calls out what he sees. Hard on himself. Very jealous of Varga. A quiet dreamer.",
     "\"Boss\" or \"sir\". Low and calm on the bead: what's there, where, how far. Loud only when Varga gets something he wanted.",
@@ -119,7 +119,7 @@ add("isk", "Isk", "Isk", "Light-bringer", 1, "crosshair", "Sniper", "he/him", "3
     builds=[(7, "Patience, rebuilt", "Range-finder on. The rest is waiting")], group="Light-bringers")
 
 add("tavi", "Tavi", "Tavi", "Light-bringer", 1, "burst0", "Demolitions", "he/him", "23", "Season One",
-    "Demolitions, and reading doors and structures: +2.", "Shooting (3 h), the mat with his Rashad axe (3 h)", "Training.",
+    "Demolitions, and reading doors and structures: +4.", "Shooting (3 h), the mat with his Rashad axe (3 h)", "Training.",
     "The youngest of Kell's six. Joined the squad young and has been its kid brother ever since.",
     "Excitable and chatty, loves explosions. A plan B for everything, usually a bang. The Light's teaser and nickname-maker. Beats himself up when something goes wrong on him. Under the noise, he notices things.",
     "\"Boss\". Fast and eager. Swears by the Throne. Quick comebacks.",
@@ -139,7 +139,7 @@ add("morcant", "Morcant", "Morcant", "Light-bringer", 1, "bullet", "Heavy gunner
     melee=[("Shock maul", "Shock maul", "")], armor=["Heavy carapace, Wren's", HELM], carry=["Rebreather"], builds=[(3, "Heavy belt stubber, rebuilt", "Waiting")], group="Light-bringers")
 
 add("nessa", "Nessa", "Nessa", "Light-bringer", 1, "dagger", "Infiltrator", "she/her", "29", "Day 1. A Light-bringer since day 13",
-    "Crawlways, stealth and locks: +2. And +2 on everything she does with her DEX.", "Stealth and silent movement (3 h), weights (3 h)", "Paid you the mat she owed. Bruised: fine by breakfast. Wants more close-in work with you: \"Again.\"",
+    "Crawlways, stealth and locks: +4. And +2 on everything she does with her DEX.", "Stealth and silent movement (3 h), weights (3 h)", "Paid you the mat she owed. Bruised: fine by breakfast. Wants more close-in work with you: \"Again.\"",
     "Void-born on a smuggler's hauler. Ran guns through dock rings for nine years, the last two for Thask, and carries that as shame. The Arbites took her, Kesh took her from them, and you took the collar off.",
     "Cool, dry, sarcastic, almost bored mid-job. Knows how docks and customs really work. The Light is her first real family, and she gets mad if anyone brings it up. Loves coaching and makes people do it again.",
     "\"Boss\". Flat and sardonic. \"Lovely.\" Blunt refusals. \"ROOK!\" when you've made her mad.",
@@ -184,7 +184,7 @@ add("teo", "Teo", "Teo Brack", "Light-pilot", 1, "pilot", "Fighter pilot", "he/h
     guns=[("Laspistol", LP, [], "45 a pack", "")], armor=["Flight jacket over a pilot's flak vest", HELM, "Navy void-suit, torn: Dace patches it first"], carry=["Flies the Bright Light, and the Valkyrie", "3 spoof-tags for the ship", "Rebreather"], group="Pilots and ship")
 
 add("ferro", "Ferro-Ashe", "Ferro-Ashe", "Light-tech-priest", 1, "cog", "Tech-adept", "he/him", "42", "Day 1",
-    "Repairs, rites and communing: +2.", "Schematic and bench work, a little range work", "On the turret with you. The gun's straight, the ring turns, and the wire's next.",
+    "Repairs, rites and communing: +4.", "Schematic and bench work, a little range work", "On the turret with you. The gun's straight, the ring turns, and the wire's next.",
     "Cast out of the Mechanicus for asking how when he was told to recite why. Kesh took him when they wouldn't.",
     "Quiet and perceptive. Precise, literal, works in numbers. Sees the machine in everything. An odd kindness that comes out sideways. Tireless at the bench, and learning to feel.",
     "\"Interrogator\". Formal and exact. \"Query.\" \"Affirmative.\" \"Correction.\"",

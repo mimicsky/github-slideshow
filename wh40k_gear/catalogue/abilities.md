@@ -128,6 +128,7 @@ first shot of the string, so no recoil, no chain.
 - **Capped at a flat +3** (confirmed by the player, day 47, over a 20%-of-the-string cap or a cap by gun class: simple and the same for everyone), so a machine pistol's string of 10 doesn't turn into +9.
 - Everything else still applies: range, cover, moving, run and gun, the gun's crit range.
 - Cooldown: 3 beats, like every ability.
+- **It doesn't add to a duelling laspistol's own +3** (Last Word; the player, day 60): that's the same trick, already in the gun, every beat.
 
 **Items with it:** **every gun** in [las.md](las.md), [stub.md](stub.md), [heavy.md](heavy.md), [bolt.md](bolt.md),
 [plasma.md](plasma.md), [scrap.md](scrap.md) and the guns in [assassinorum.md](assassinorum.md) (said once at the top

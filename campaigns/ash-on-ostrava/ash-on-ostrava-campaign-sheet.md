@@ -226,24 +226,28 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 | Teo | Fighter pilot |
 | Sorel | Tracker (added to this table day 36; his tag already said it) |
 
-| Who | Specialty (+2) |
+| Who | Specialty |
 | --- | --- |
-| Kell | Close assault (chain axe, plasma pistol) and rallying the Light |
-| Varga | Aimed rifle shots |
-| Hollis | Grenade throws and launcher shots (the near-miss half effect on a miss by 1-2 is the Grenadier role rule now, not the specialty: moved with the player, day 36 cleanup) |
-| Brenner | Vox and tech work: splicing, door and booth controls, cogitators |
-| Isk | Long aimed shots (past ~30 m); no bonus up close |
-| Tavi | Demolitions; reading doors and structures (knows the charge needed before he sets it) |
-| Morcant | Braced fire: +2 on shots when braced or on the tripod (changed with the player, day 36 cleanup; was 'Suppression: -2', which is the heavy gunner role's and the stubber's own -2) |
-| Sallow | Treating wounds and sickness (**patching in a fight: d20 + WIS + 4, no penalties**; bestiary roles, Medic) |
-| Dace | Shield work: blocks and shield pushes |
-| Corvane | Point: first through a door, spotting at first contact, boarding melee |
-| Nessa | Infiltration: crawlways, stealth, locks (when given the job) |
-| Mira | Precise flying, approaches under fire |
-| Teo | Fast flying, evasion |
-| Ferro-Ashe | Repairs, rites and communing (by data) |
-| Tey | Pistol focus: **+3** on pistol shots (his grunt focus, trained from +0: +1 per 10 drill days to +5; **+3 at drill day 30, day 45**: audit campaign C6, confirmed by the player) |
-| Sorel | Hive clearance: +2 in hives (added to this table day 36 cleanup) |
+| Kell | **+4** · Close assault (chain axe, plasma pistol) and rallying the Light · *26 of 30 drill days* |
+| Varga | **+3** · Aimed rifle shots · *10 of 20 drill days* |
+| Hollis | **+4** · Grenade throws and launcher shots (the near-miss half effect on a miss by 1-2 is the Grenadier role rule now, not the specialty: moved with the player, day 36 cleanup) · *25 of 30 drill days* |
+| Brenner | **+4** · Vox and tech work: splicing, door and booth controls, cogitators · *28 of 30 drill days* |
+| Isk | **+4** · Long aimed shots (past ~30 m); no bonus up close · *28 of 30 drill days* |
+| Tavi | **+4** · Demolitions; reading doors and structures (knows the charge needed before he sets it) · *22 of 30 drill days* |
+| Morcant | **+2** · Braced fire: +2 on shots when braced or on the tripod (changed with the player, day 36 cleanup; was 'Suppression: -2', which is the heavy gunner role's and the stubber's own -2) · *8 of 10 drill days* |
+| Sallow | **+5** · Treating wounds and sickness (**patching in a fight: d20 + WIS + 4, no penalties**; bestiary roles, Medic) · *the most there is* |
+| Dace | **+2** · Shield work: blocks and shield pushes · *0 of 10 drill days* |
+| Corvane | **+4** · Point: first through a door, spotting at first contact, boarding melee · *26 of 30 drill days* |
+| Nessa | **+4** · Infiltration: crawlways, stealth, locks (when given the job) · *23 of 30 drill days* |
+| Mira | **+2** · Precise flying, approaches under fire · *3 of 10 drill days* |
+| Teo | **+2** · Fast flying, evasion · *3 of 10 drill days* |
+| Ferro-Ashe | **+4** · Repairs, rites and communing (by data) · *22 of 30 drill days* |
+| Tey | **+3** · Pistol focus: pistol shots (his grunt focus, trained from +0; +3 at drill day 30, day 45) · *36 of 40 drill days* |
+| Arlo | **+0** · Melee focus (from +0, day 56) · *3 of 10 drill days* |
+| **Tamsin** | **+2** · **Rifles: any rifle or hellgun** (the player, day 60; the fighting style he never picked at level 1). Vigil d20 + 17 · *0 of 10 drill days (counted from day 60)* |
+| Sorel | **+2** · Hive clearance: +2 in hives (added to this table day 36 cleanup) · *0 of 10 drill days* |
+
+**Counted back to day 15 on day 60 (only Tey's ever had been); which days, for each: `drill-days.md`.** A drill day is 3 hours or more on that exact specialty. **Sallow's +4 on patches and care rolls has her first +2 in it: her +3 of growth goes on top, so d20 + WIS + 7.** No specialty yet: Pim, V, Orrel, Dag, Wick, Lew.
 
 **The Light's traits (codex house rule 9; rolled day 35; important characters: 3 rolls at 75/25; check them on every roll they touch):**
 
@@ -335,11 +339,11 @@ Moved to `world.md` (day 36 cleanup), under the same heading.
 Remarkable Athlete (+2 untrained STR/DEX/CON); proficiency +5 (level 13, day 56; Perception, Athletics, Survival, Intimidation); **+1 will
 checks** (provost's manual); **Commander: two orders a beat to specialists** (+2, act first); Defense style; heavy
 carapace from the front (carapace from the side and back); refractor field (auto-stops light hits, 3 a beat; heavy hits 5-6); Last Word hair trigger
-(drop-prone); Indomitable (reroll a failed save, once per long rest); purity seals on Last Word, the knife, Shameholder **and Vigil again** (Vigil's went to the Geller node day 43; **Ferro gave it back day 51 while the ship is out of the warp: 'Dread it. Run from it. Destiny arrives all the same.'**); **Knife bouts: Tamsin +15 (10 DEX + 5 prof; from day 57)** (codex, Knife bouts; confirmed with the player, day 36 cleanup; DEX +8 from the day 38 tally). **Last Word: d20 + 15** (DEX 10, prof 5; +1 for the laser on hip shots within ~20 m), **d20 + 18 if it's his only shot that beat** (a duelling laspistol, the las rework, day 60). **Any gun of his: d20 + 15** before its parts.
+(drop-prone); Indomitable (reroll a failed save, once per long rest); purity seals on Last Word, the knife, Shameholder **and Vigil again** (Vigil's went to the Geller node day 43; **Ferro gave it back day 51 while the ship is out of the warp: 'Dread it. Run from it. Destiny arrives all the same.'**); **Knife bouts: Tamsin +15 (10 DEX + 5 prof; from day 57)** (codex, Knife bouts; confirmed with the player, day 36 cleanup; DEX +8 from the day 38 tally). **Last Word: d20 + 15** (DEX 10, prof 5; +1 for the laser on hip shots within ~20 m), **d20 + 18 if it's his only shot that beat** (a duelling laspistol, the las rework, day 60); **Precision Sacrifice doesn't add to that** (the player, day 60: the same trick twice). **Any gun of his: d20 + 15** before its parts; **any rifle or hellgun d20 + 17** (his specialty, day 60; Vigil with Precision Sacrifice + 20).
 **Fixed shooting lines (day 47 audit; add Kell's +1 when he's present, +2 for an order, and the gun's own chain, recoil and range rules):**
-- **Isk, Patience, aimed:** d20 + 5 DEX + 1 long barrel + 1 lens + 1 elite sniper (+1 Scion helmet) = **+9 inside ~30 m**; past ~30 m add the range-finder +2 and his long-shot specialty +2: **+13**.
-- **Varga, Mercy:** aimed inside ~30 m: 5 DEX + 2 aimed specialty + 3 targeter + 2 reflex sight = **+12**; aimed past ~30 m: 5 + 2 + 3 - 1 reflex + 2 rangefinder = **+11**; not aimed inside ~30 m **+5**, past ~30 m **+6**. Airborne -1 (jumper, traitor-elite side note).
-**The Light's standing modifiers:** **Nessa (infiltrator): +2 on every DEX roll** (stealth, shooting, throws, dodges; roles.md, Infiltrator, day 54; the stealth steps: codex Part 6, Stealth); specialties (+2), roles (bestiary), traitor-elite side notes, finished books, Morcant's
+- **Isk, Patience, aimed:** d20 + 6 DEX + 1 long barrel + 1 lens + 1 elite sniper (+1 Scion helmet) = **+10 inside ~30 m**; past ~30 m add the range-finder +2 and his long-shot specialty +4: **+16** (day 60).
+- **Varga, Mercy:** aimed inside ~30 m: 5 DEX + 3 aimed specialty + 3 targeter + 2 reflex sight = **+13**; aimed past ~30 m: 5 + 3 + 3 - 1 reflex + 2 rangefinder = **+12** (day 60); not aimed inside ~30 m **+5**, past ~30 m **+6**. Airborne -1 (jumper, traitor-elite side note).
+**The Light's standing modifiers:** **Nessa (infiltrator): +2 on every DEX roll** (stealth, shooting, throws, dodges; roles.md, Infiltrator, day 54; the stealth steps: codex Part 6, Stealth); specialties (+2 to +5: their table), roles (bestiary), traitor-elite side notes, finished books, Morcant's
 suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss by 1-2: Grenadier role rule), Corvane's revolver (+1 inside
 15 m, 3-shot chains), **Tey's Gunslinger role (+3 with one-handed guns only)**, Varga's shooting eye (rangefinder, targeter, gun-link).
 
@@ -368,7 +372,7 @@ suppression (-2 to targets), Hollis's near-miss grenades (half effect on a miss 
 | Ferro-Ashe | 174 | 19 / 70 / 50 (Kantrael lasgun, rolled day 33) / 20 (flak-weave robes) / 15 (thermal optics) |
 | Ollin | 20 | 15 / 0 / 0 / 5 / 0 |
 
-**How the Light rolls (set session 9):** d20 + stat bonus (+1 per full 10 levels) + specialty (+2, only on its kind of roll) + role or gear bonuses. Earlier ally rolls used rough bonuses and stand.
+**How the Light rolls (set session 9):** d20 + stat bonus (+1 per full 10 levels) + specialty (+2 to +5, only on its kind of roll) + role or gear bonuses. Earlier ally rolls used rough bonuses and stand.
 
 | | STR | DEX | CON | INT | WIS | CHA | Health (number and state; codex house rule 4) and notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
