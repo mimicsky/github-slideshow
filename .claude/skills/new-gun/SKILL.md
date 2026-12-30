@@ -98,6 +98,7 @@ One rule answers "can this part go on this gun": `fits()` in `attachments.py`. T
 ## Slips so far
 He's said to keep this list going: when something goes wrong with a gun, add a line here (what happened, then what to do), and put it in `gun.py check` if a script could've caught it.
 - **Made up parts we had** (a front grip, a barrel, a knife): `parts.py` first.
+- **The book's search was dead for days** ("knife", "belt": nothing came up), because only the chapters got tested after the cards changed shape. After any change to the page, search it too: a common word, a name, a word that's only in a rule. `x.h` is a list; search `x.t` and `x.f`.
 - **Pitched a part one of our weapons already had as its own rule** (the reverse switch: the Forge Gate war axe comes back at +1 after a block): `parts.py` only knows parts. Read the weapons' own entries in the catalogue for the same thing too.
 - **Said a rule was "the same on all of them" without checking all of them:** look, then say it.
 - **Said Brenner's gun would change off the word "Accatran":** there are three of them. Read the person's row before naming their gun.

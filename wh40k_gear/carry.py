@@ -42,6 +42,14 @@ GEAR = {
  "Shoulder rig": (0, 1, 2, None),
  "Blade frog / sheath": (0, 1, 0, "blade"),  # a light or medium blade
  "Back scabbard": (1, 0, 0, "blade"),        # a blade of any size; a heavy blade there counts as its primary
+ "Tear-off med pouch": (0, 0, 4, "med"),  # day 60 (kit.md)
+ "Lining pocket": (0, 0, 1, None),  # day 60 (kit.md)
+ "Pin strap": (0, 0, 2, "grenade"),  # day 60 (kit.md)
+ "Slate cuff": (0, 1, 0, "slate"),  # day 60 (kit.md)
+ "Sealed pouch": (0, 0, 2, None),  # day 60 (kit.md)
+ "Small-of-back holster": (0, 1, 0, "gun"),  # day 60 (kit.md)
+ "Stimm cuff": (0, 0, 2, "med"),  # day 60 (kit.md)
+ "Heater pouch": (0, 0, 1, "food"),  # day 60 (kit.md)
  "Trigger scabbard": (0, 1, 0, "blade"),     # one-handed swords; the first swing out of it +2, +5 HP (kit.md, day 60)
  "Charging scabbard": (0, 1, 0, "blade"),    # a power sword or knife: fills its cell (kit.md, day 60)
  "Bandolier": (0, 0, 6, None),
@@ -74,8 +82,9 @@ ORK_ITEM = {1: "SHINY JUNK", 2: "TROPHY (off someone he killed)", 3: "BITZ (scra
 # Food on a body (the player, Ash on Ostrava day 54): the random item's 11-12, in a pocket like any random item. A
 # cultist's food is UNTESTED: the DM rolls the taint d6 hidden at looting, by how deep he is (codex Part 8, Loot, Food on a body).
 BELIEVER = re.compile(r"blessed|bomb zealot|zealot|leader|commander|icon bearer|psyker")
-ONE_EACH = {"Belt", "Rig", "Shoulder rig", "Sling pouch", "Armour rig", "Helmet band"}  # one to a body: a second is rolled again (DM default, day 52)
+ONE_EACH = {"Tear-off med pouch", "Lining pocket", "Pin strap", "Slate cuff", "Small-of-back holster", "Stimm cuff", "Belt", "Rig", "Shoulder rig", "Sling pouch", "Armour rig", "Helmet band"}  # one to a body: a second is rolled again (DM default, day 52)
 SMALL_KIND = {1: "Arm pouch", 2: "Forearm band", 3: "Calf wrap", 4: "Helmet band"}  # a pouch d6 of 4 rolls a d4: a small one
+ODD_POUCH = {1: "Tear-off med pouch", 2: "Lining pocket", 3: "Pin strap", 4: "Slate cuff", 5: "Sealed pouch", 6: "Small-of-back holster", 7: "Stimm cuff", 8: "Heater pouch"}  # a pouch d6 of 1 on anybody not poor rolls a d8 (day 60)
 POUCH_KIND = {1: "Pouch", 2: "Pouch", 3: "Fanny pouch", 4: "Arm pouch", 5: "Thigh belt", 6: "Sling pouch"}  # the d6 (day 56)
 TWO_EACH = {"Fanny pouch", "Arm pouch", "Forearm band", "Calf wrap", "Thigh belt"}  # front and back, one an arm, one a leg
 CHEST = {"Rig", "Armour rig"}                # one rig on the chest, either kind (day 56)
@@ -208,7 +217,8 @@ def kit_item(frag):
             k = count_of(low, plural_ok)
             text = clean(frag)
             text = text[:1].lower() + text[1:]  # gear in lower case, weapons capitalised
-            tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set())
+            tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set()) | ({"slate"} if re.search(r"auspex|scanner|slate", low) else set()) | \
+                ({"med"} if re.search(r"stimm|dressing|bandage|tourniquet|morphia|antitox|synthskin|salve|trauma|\bdoses?\b", low) else set()) | ({"food"} if re.search(r"ration|tin of", low) else set())
             one = singular(text) if k > 1 else text
             return [item(size, one, *tg, plural=text if k > 1 else None) for _ in range(k)]
     return []
@@ -323,7 +333,7 @@ def fits(it, slot):
 PACKS_P = [("Backpack", "P"), ("Big backpack", "P")]
 LATE_P = PACKS_P  # a sling or primary holster holds only a primary (a gun, a heavy blade, bulky kit)
 HAND = [("in hand", "P")]  # any one weapon; the hand goes last, to whatever weapon has no other place
-MINIS = [(c, "M") for c in ("pockets", "Pouch", "Arm pouch", "Forearm band", "Fanny pouch", "Thigh belt", "Calf wrap", "Helmet band", "Sling pouch", "Belt", "Rig", "Armour rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
+MINIS = [(c, "M") for c in ("Pin strap", "Stimm cuff", "Tear-off med pouch", "Heater pouch", "Lining pocket", "Sealed pouch", "pockets", "Pouch", "Arm pouch", "Forearm band", "Fanny pouch", "Thigh belt", "Calf wrap", "Helmet band", "Sling pouch", "Belt", "Rig", "Armour rig", "Shoulder rig", "Bandolier", "Satchel", "Backpack", "Big backpack")] + \
         [(c, "S") for c in ("Belt", "Rig", "Armour rig", "Shoulder rig")] + LATE_P
 
 
@@ -340,14 +350,14 @@ def order(it):
     if z == "P":
         return PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
     if z == "S" and "gun" in tg:
-        return [("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S")] + LATE_P + HAND
+        return [("Holster", "S"), ("Small-of-back holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S")] + LATE_P + HAND
     if z == "S" and "blade" in tg:
         return [("Trigger scabbard", "S"), ("Charging scabbard", "S"), ("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"),
                 ("Back scabbard", "P"), ("Holster", "S")] + LATE_P + HAND
     if z == "S" and "weapon" in tg:
         return [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P + HAND
     if z == "S":
-        return [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S")] + LATE_P
+        return ([("Slate cuff", "S")] if "slate" in tg else []) + [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S")] + LATE_P
     first = ([("Heavy harness", "M")] if "feed" in tg else []) + ([("Grenade harness", "M")] if "grenade" in tg else []) + \
             ([("Shell belt", "M")] if "loose" in tg else [])
     return first + MINIS
@@ -490,7 +500,11 @@ def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
                 k = random.randint(1, 6)
                 p = POUCH_KIND[k]
                 d = f"{d}, pouch d6 {k}"
-                if k == 4:
+                if k == 1 and level != "poor" and league != "ork":
+                    k = random.randint(1, 8)
+                    p = ODD_POUCH[k]
+                    d += f", d8 {k}"
+                elif k == 4:
                     k = random.randint(1, 4)
                     p = SMALL_KIND[k]
                     d += f", d4 {k}"

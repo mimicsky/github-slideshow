@@ -2660,6 +2660,62 @@
   "sellers": "MBF"
  },
  {
+  "name": "Tear-off med pouch (4 minis, medicine only; it comes off in one pull; tossing it to a friend ~10 m away is the short move, and he can use what's in it)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Lining pocket (1 mini; whatever's in it is +5 to keep hidden from a search)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pin strap (2 grenades; once a fight he throws one of them with the short move; if he's knocked flat, a d6: on a 1 one comes loose, live)",
+  "tv": 3,
+  "cat": "kit",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Slate cuff (a slate, a hand scanner or an auspex; both hands stay free, and reading it is only the short move, for anybody)",
+  "tv": 1.5,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sealed pouch (2 minis; airtight: no plague, gas, water or vacuum gets in, or out)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Small-of-back holster (1 pistol; +3 to keep it hidden under a coat or a pack; -1 on the first shot out of it)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stimm cuff (2 injectors; a flick of the wrist puts one in him for free, once a beat, even if he's stunned or held)",
+  "tv": 3,
+  "cat": "kit",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Heater pouch (1 ration; it comes out hot: a proper hot meal (Well fed); a heat tablet each time, 10 Thrones)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
   "name": "Arm pouch (tied round the bicep: 1 mini; one an arm)",
   "tv": 0.1,
   "cat": "kit",
@@ -8286,6 +8342,62 @@
   "cat": "mod",
   "rarity": "U",
   "sellers": "MBF"
+ },
+ {
+  "name": "Knife ring (he can hold and fire any gun, a two-handed one too, with the knife still in that hand; it can't cut while it hangs there, and flipping it back into his fist is free, so he can still stab or parry without putting the gun away)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ash cap (once a fight, for the short move, he throws ash in the eyes of somebody in front of him: they save on DEX against 13 to turn away, or they're -2 on their next roll; a visor, goggles or a gas mask stops it; refilled after the fight)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ballistic spring (it fires the blade ~5 m: +2 to hit and +5 HP, and it makes no noise; after that it's an empty handle till he gets the blade back and pushes it in (his main thing))",
+  "tv": 5,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Harpoon line (thrown ~15 m, it's back in his hand for the short move; if it got through armour he can drag them ~5 m toward him instead (his STR against theirs))",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Plate splitter (a hit that gets through leaves the plate open: the next hit on them, by anybody, gets +2 AP)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Blasting cap (the next solid hit sets it off: +4 AP and 10 more HP; one cap at a time, and screwing on a new one (50 Thrones) is the main thing; on a natural 1 it goes off by his hands: 10 HP)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Quick-change bar (he carries a second set of teeth on a second bar: swapping them in a fight is only the main thing, not a job for a bench)",
+  "tv": 2,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Riposte field (once a beat, when he parries with it, the field jumps up their weapon: 10 HP, no roll, whatever they're wearing; it costs 5 swings of the cell)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
  },
  {
   "name": "Carbine notch (an SMG or a short carbine one-handed over the shield, at -2)",

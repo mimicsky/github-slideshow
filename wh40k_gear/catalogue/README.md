@@ -610,6 +610,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Diamantine whetstone](kit.md#diamantine-whetstone)
 - [Melee attachments (day 48)](kit.md#melee-attachments-day-48) (26 parts. Regular: shield extender, leather grip, pommel strap, basket hilt, wide hilt, serrated edge, 10-degree edge, flanged head, capped head, scrap spikes, sharpened rim, tri-stand, throwing balance, skeleton grip (melee), tsuka grip, spiked pommel, longer grip or blade, staff regulator. Custom: chain-linked cord, balanced blade, hidden wrist-sheath, chain guard, triangle point, tuned field, promethium blade line, blaze force enhancer)
 - [Melee and shield parts (day 60)](attachments.md#melee-and-shield-parts-day-60) (howling slots, horsehair tassel, snap tip, coupling hilts, butt spike, stop bar, dead-blow head, second capacitor, finger lock, catching rim, ground spikes, magazine clamp, smoke rack)
+- [Pouches and melee parts, the third batch (day 60)](attachments.md#pouches-and-melee-parts-the-third-batch-day-60) (knife ring, ash cap, ballistic spring, harpoon line, plate splitter, blasting cap, quick-change bar, riposte field; heretical: skull chain, fly hive, kissing edge, watching stone)
 - [Chain weapon parts (day 48)](kit.md#chain-weapon-parts-day-48) (teeth material: plasteel, ceramite, adamantium; long spike and flat teeth; double band; spike guard)
 - [Bayonet](kit.md#bayonet)
 - [Underslung chain-bayonet](kit.md#underslung-chain-bayonet)

@@ -1,3 +1,5 @@
+**GONE THROUGH by the player and MERGED (kit.md, attachments.md, attachments.py, carry.py, pools.json), day 60, with his questions answered in the rules (dm-calls.md). Kept for the record**
+
 # DRAFT for the player's review (day 60, the third batch): 8 pouches, 8 melee parts and 4 heretical melee parts
 
 **Nothing here is in the game until he approves it.** Pouches are carry gear (codex Part 8, Carry; carry.py; kit.md). Parts: attachments.md,

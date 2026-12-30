@@ -2354,6 +2354,14 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Shoulder rig | 1 sidearm + 2 minis |
 | Blade frog / sheath | 1 light or medium blade |
 | Back scabbard | 1 blade of any size (a heavy blade there counts as its primary) |
+| **Tear-off med pouch** (day 60; uncommon) | 4 minis, medicine only: comes off in one pull; the short move tosses it ~10 m to a friend |
+| **Lining pocket** (day 60; common) | 1 mini, inside a coat or behind the chest plate, +5 to keep it hidden; one |
+| **Pin strap** (day 60; rare) | 2 grenades with the pins wired to it: once a fight one's thrown with the short move; knocked flat, a d6, 1 one comes loose, live; one |
+| **Slate cuff** (day 60; uncommon) | a slate, a hand scanner or an auspex on the forearm: hands free, and reading it's the short move for anybody; one |
+| **Sealed pouch** (day 60; uncommon) | 2 minis, airtight: no plague, gas, water or vacuum in or out |
+| **Small-of-back holster** (day 60; uncommon) | 1 pistol, +3 to keep it hidden under a coat or a pack, -1 on the first shot out of it; one |
+| **Stimm cuff** (day 60; rare) | 2 injectors on the wrist: one goes in for free, once a beat, stunned or held too; one |
+| **Heater pouch** (day 60; common) | 1 ration, and it comes out hot: a proper hot meal (Well fed); a 10-Throne heat tablet each time |
 | **Trigger scabbard** (day 60; rare) | 1 one-handed sword; the first swing out of it +2 and +5 HP (catalogue kit.md) |
 | **Charging scabbard** (day 60; rare) | 1 power sword or power knife; it fills the cell (catalogue kit.md) |
 | Bandolier | 6 minis |
@@ -2363,7 +2371,7 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Heavy harness | 1 heavy weapon (both primary slots) + 4 minis for its feed |
 | Shield strap | 1 shield on the arm, or slung across the back (blocks a backpack while it's on the back) |
 
-**Loaded up (day 56, the DM's limit): more than 6 pieces of carry gear on one person rattles: -2 on Stealth.** The one-mini pieces (arm pouch, forearm band, calf wrap, helmet band) don't count.
+**Loaded up (day 56, the DM's limit): more than 6 pieces of carry gear on one person rattles: -2 on Stealth.** The one-mini pieces (arm pouch, forearm band, calf wrap, helmet band, lining pocket) don't count.
 
 **The body, part by part (the player, Ash on Ostrava day 56: 'anywhere I can really put mags').**
 
@@ -2371,10 +2379,10 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | --- | --- |
 | **Head** | a helmet band |
 | **Upper arms** | an arm pouch each |
-| **Forearms** | a forearm band each (or a shield, or a wrist gun) |
-| **Chest** | a rig or an armour rig · a shoulder rig · a sling pouch · a bandolier or a grenade harness |
+| **Forearms** | a forearm band each (or a slate cuff, a stimm cuff, a shield, or a wrist gun) |
+| **Chest** | a rig or an armour rig · a shoulder rig · a sling pouch · a bandolier or a grenade harness · a pin strap · a lining pocket behind the plate |
 | **Back** | one pack · or a primary holster or back scabbard (one pack and one of these fit together) · a sling |
-| **Waist** | a belt and its pouches · fanny pouches front and back · a dump pouch · hip holsters · a shell belt · a blade frog (or a trigger or charging scabbard) |
+| **Waist** | a belt and its pouches · fanny pouches front and back · a dump pouch · hip holsters · a shell belt · a blade frog (or a trigger or charging scabbard) · a small-of-back holster |
 | **Thighs** | a thigh belt or a holster each |
 | **Calves** | a calf wrap each |
 
@@ -2395,7 +2403,7 @@ harness).
 | d20 | Carry gear |
 | --- | --- |
 | 1-2 | Belt |
-| 3-4 | Pouch: a d6 for its kind (day 56): 1-2 pouch, 3 fanny pouch, 4 a small one (a d4: arm pouch, forearm band, calf wrap, helmet band), 5 thigh belt, 6 sling pouch |
+| 3-4 | Pouch: a d6 for its kind (day 56): 1-2 pouch (**a 1 on anybody who isn't poor is a d8, day 60:** 1 tear-off med pouch, 2 lining pocket, 3 pin strap, 4 slate cuff, 5 sealed pouch, 6 small-of-back holster, 7 stimm cuff, 8 heater pouch), 3 fanny pouch, 4 a small one (a d4: arm pouch, forearm band, calf wrap, helmet band), 5 thigh belt, 6 sling pouch |
 | 5-6 | Holster (hip or thigh) |
 | 7-8 | Sling |
 | 9 | Rig |
