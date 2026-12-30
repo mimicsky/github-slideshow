@@ -20,7 +20,7 @@ zealot's grunts don't flee while he stands, even brittle commoners with their pr
 
 **Looks (the player, day 54):** each role has a **Look**: clothes, headwear, marks and manner only. **Armour and
 weapons are rolled, so a look never names them.** **Each Look is an example, not a uniform. The DM's choice (the player, day 54): take a couple or more of
-the Look's details or how they act, use them exactly or flip them entirely, then add the DM's own design on top,**
+the Look's details or how they act, use them exactly or flip them entirely, then add the DM's own design on top** (**the roller flips the coins, day 60:** three details for a specialist, one for a grunt, `looks.py`; the DM's own goes on after),
 by the story and everything around it: **their league, their wealth, the team they're in, the storyline, the gear,
 the random rolls and **the traits** they came out with (codex house rule 9: Jumpy, Greedy, Brave...), whether they know
 Tamsin or not, and any rivalry** (a Poor cultist and a

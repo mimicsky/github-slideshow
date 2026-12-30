@@ -100,7 +100,7 @@ def soldiers(kind, count, wealth, join):
     if kind in ("cultist", "raider", "pirate"):
         print(f"(note: '{kind}' is an enemy type; allies use commoner, traitor or traitor_elite)")
     args = [sys.executable, os.path.join(here, "roll_enemy.py"), kind, str(count)] + ([wealth] if wealth else [])
-    out = subprocess.run(args, capture_output=True, text=True, cwd=here).stdout
+    out = subprocess.run(args, capture_output=True, text=True, cwd=here, env={**os.environ, "ROLL_ALLY": "1"}).stdout
     print(f"ALLIES, rolled as friendlies (roll_ally.py; read as loyal): {kind} x{count}" + (" | joining the Light" if join else ""))
     pending = []  # a person's traits wait until his carry, ammo, random item and fit lines are out (roll order, day 52)
     for line in out.splitlines():

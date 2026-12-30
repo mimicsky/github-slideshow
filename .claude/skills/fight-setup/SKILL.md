@@ -75,15 +75,15 @@ For each enemy, write in the roster:
 - the leader d20 from the roller's line
 - role
 - gun condition
-- traits: `python3 -c "import sys; sys.path.insert(0,'wh40k_gear'); from roll_ally import show_traits; show_traits(N, False, False)"`, with N = 1 for a grunt, 2 for a specialist, 3 for a named enemy
+- traits: the roller prints them (TRAITS); somebody placed by hand: `python3 -c "import sys; sys.path.insert(0,'wh40k_gear'); from roll_ally import show_traits; show_traits(N, False, False)"`, with N = 1 for a grunt, 2 for a specialist, 3 for a named enemy
 
 Check the bestiary README for special-team bonuses. **A special team never breaks or surrenders.**
 
 ## Step 4: dress them
 
 Open `wh40k_gear/bestiary/roles.md` for every role in the fight.
-- **Full build** for leaders, specialists, the named, and anyone Tamsin talks to or who gets away: a few Look details kept or flipped, the roll's gear, traits, league, wealth, a line of story, and whether they know Tamsin.
-- **One detail** for each grunt.
+- **Full build** for leaders, specialists, the named, and anyone Tamsin talks to or who gets away: the roller's LOOK line (a coin for each detail: KEEP it or FLIP it; by hand `python3 -B wh40k_gear/looks.py "ROLE" 3`), then your own on top off the traits, gear, league, wealth, a line of story, and whether they know Tamsin. **Each specialist gets their own, written in the block: 'the rest: greatcoats and mismatched flak' is the slip this line is here for** (the raid on Fourteen; the player asked, day 60).
+- **One detail** for each grunt (the roller's LOOK line has it).
 - Read the team's own entry for its tactics, and play them that way.
 
 ## Step 5: surprise, positions, the Light

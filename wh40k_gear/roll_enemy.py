@@ -209,7 +209,7 @@ P = E[kind]
 sys.path.insert(0, here)
 from factions import F
 import attachments
-import gunstats, moves
+import gunstats, moves, looks
 from attachments import describe as attach, CHANCE as ATT_CHANCE, ICON_CHANCE, FINISH_CHANCE, icon_roll, icon_note, weapons_in, finishes
 from carry import roll as carry_roll
 team_roll = random.randint(1, 20) + random.randint(1, 20)
@@ -558,3 +558,10 @@ for n in range(count):
                          who=head + (" blessed" if blessed else ""),
                          armoured=not re.search(r"no armour|padded|mesh|gas mask|boarding shield|cogitator shield", str(armour), re.I)):  # league/who: cult food (day 54); armoured: an armour rig needs armour under it (day 56)
         print(cl)
+    boss = role is not None and head.startswith("SPECIALIST")
+    if not os.environ.get("ROLL_ALLY"):  # an ally's traits come from roll_ally.py
+        from roll_ally import show_traits
+        show_traits(2 if boss else 1, False, False)
+    lk = looks.line(role if boss else "grunt (melee)" if head.startswith("grunt, melee") else "grunt (ranged)", 3 if boss else 1) if mk != "ork" else ""
+    if lk:  # the player, days 54 and 60: a coin for each detail, then the DM's own on top
+        print(f"   ++ LOOK (roles.md; a coin each: keep it, or flip it): {lk} | then the DM's own on top, off the traits, league, wealth, gear and story" + ("" if boss else " (enough for a grunt until Tamsin deals with him)"))
