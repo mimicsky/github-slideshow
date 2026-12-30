@@ -14,8 +14,7 @@ roll. Breaks on a natural 1.
 **Kitchen steak knife** (common, 0.05 TV; any market, any kitchen; the player's design, Ash on Ostrava day 47).
 Someone grabbed it from a drawer: a good knife, a light blade (**chains of 3**), no penalty, but **it can't get
 through any armour** (flak and up shrug it). **It bends:** a hit on armour, d6 1-2, it bends: **-1 on its attacks**
-until it's straightened (a minute out of a fight). **It dulls:** after **5 hits** (armour or flesh) it only drops a
-step on a **solid hit** until it's sharpened (a whetstone, or a few minutes on a step). A kitchen knife.
+until it's straightened (a minute out of a fight). **It dulls:** after **5 hits** (armour or flesh) it only does damage on a **solid hit** until it's sharpened (a whetstone, or a few minutes on a step). A kitchen knife.
 
 **Abilities:** [Heavy Attack](abilities.md#heavy-attack), [Throw](abilities.md#throw) (light blade).
 
@@ -399,7 +398,7 @@ against them.
 **Blaze force sword / greatsword** (rare, 45 / 60 TV): psyker weapons. The sword is **medium**, the greatsword
 **two-handed and heavy**; both **chains of 2**. In a sanctioned psyker's hands they burn with warp-fire (audit C8,
 day 47): they **hit as a power weapon**, **a hit on a raw 17+ sets the target alight**, and **against daemons every
-hit counts** (daemon flesh normally only loses a step to solid hits, crits, fire and blasts: bestiary bosses.md).
+hit counts** (daemon flesh is normally only hurt by solid hits, crits, fire and blasts: bestiary bosses.md).
 Anyone else wields a plain sword.
 
 **Abilities:** [Wide Slash](abilities.md#wide-slash).

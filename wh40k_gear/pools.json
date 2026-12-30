@@ -1141,7 +1141,7 @@
   "sellers": "AF"
  },
  {
-  "name": "Meltagun (two steps through any armour inside ~15 m; any vehicle; 6 shots a canister)",
+  "name": "Meltagun (10 more HP, through any armour inside ~15 m; any vehicle; 6 shots a canister)",
   "tv": 35,
   "cat": "melta",
   "rarity": "R",
@@ -1162,7 +1162,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Multi-melta (heavy: two-man team or braced; two steps through any armour inside ~25 m; 2 hull points; 3 shots a canister)",
+  "name": "Multi-melta (heavy: two-man team or braced; 10 more HP, through any armour inside ~25 m; 2 hull points; 3 shots a canister)",
   "tv": 60,
   "cat": "melta",
   "rarity": "R",
@@ -1176,7 +1176,7 @@
   "sellers": "AB"
  },
  {
-  "name": "Improvised melta, 'pot-cooker' (scrap; blows up on a natural 1-10, else two steps through any armour inside ~10 m; vents after every shot; 3 shots)",
+  "name": "Improvised melta, 'pot-cooker' (scrap; blows up on a natural 1-10, else 10 more HP, through any armour inside ~10 m; vents after every shot; 3 shots)",
   "tv": 3,
   "cat": "melta",
   "rarity": "U",
@@ -1211,7 +1211,7 @@
   "sellers": "MBEF"
  },
  {
-  "name": "Heavy flamer (~20 m gout; two steps in the ~6 m core; 8 bursts; STR 30+ to move)",
+  "name": "Heavy flamer (~20 m gout; 20 HP in the ~6 m core; 8 bursts; STR 30+ to move)",
   "tv": 20,
   "cat": "flame",
   "rarity": "R",
@@ -1302,7 +1302,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Hellstrike launcher, 'Bone'ead' pattern (Ogryn; brutes only, STR 50+; one Valkyrie Hellstrike a shot, reload a beat; two steps through power armour, ~4 m blast; backblast)",
+  "name": "Hellstrike launcher, 'Bone'ead' pattern (Ogryn; brutes only, STR 50+; one Valkyrie Hellstrike a shot, reload a beat; 10 more HP, through power armour, ~4 m blast; backblast)",
   "tv": 30,
   "cat": "heavy",
   "rarity": "R",
@@ -1456,14 +1456,14 @@
   "sellers": "MF"
  },
  {
-  "name": "Autocannon (strings of 3; two steps on a person, power armour on a solid hit; APCs; braced or tripod)",
+  "name": "Autocannon (strings of 3; 10 more HP on a person, power armour on a solid hit; APCs; braced or tripod)",
   "tv": 35,
   "cat": "heavy",
   "rarity": "R",
   "sellers": "MF"
  },
  {
-  "name": "Lascannon, man-portable (two steps on a person; 1 hull point; braced or tripod; 6-shot packs)",
+  "name": "Lascannon, man-portable (10 more HP on a person; 1 hull point; braced or tripod; 6-shot packs)",
   "tv": 45,
   "cat": "heavy",
   "rarity": "R",
@@ -1519,7 +1519,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Breaching charge (door blown in; ~2 m behind: a step and -2)",
+  "name": "Breaching charge (door blown in; ~2 m behind: 10 HP and -2)",
   "tv": 2,
   "cat": "explosive",
   "rarity": "U",
@@ -2254,7 +2254,7 @@
   "sellers": "AEF"
  },
  {
-  "name": "Omnissian axe (Mechanicus power axe; cog head; +1 step on machines; +2 tech rolls for a tech-priest)",
+  "name": "Omnissian axe (Mechanicus power axe; cog head; +10 HP on machines; +2 tech rolls for a tech-priest)",
   "tv": 38,
   "cat": "melee",
   "rarity": "R",
@@ -2296,7 +2296,7 @@
   "sellers": "MF"
  },
  {
-  "name": "Great chain axe, 'Butcher' pattern (two-handed; through heavy carapace, power armour on 18+; +1 step on flesh; STR 30+)",
+  "name": "Great chain axe, 'Butcher' pattern (two-handed; through heavy carapace, power armour on 18+; +10 HP on flesh; STR 30+)",
   "tv": 18,
   "cat": "melee",
   "rarity": "R",
@@ -4151,7 +4151,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Sulphur fuel (a can; flamers: +1 step on a hit; choking fumes)",
+  "name": "Sulphur fuel (a can; flamers: +10 HP on a hit; choking fumes)",
   "tv": 2,
   "cat": "ammo",
   "rarity": "U",
@@ -4263,7 +4263,7 @@
   "sellers": "MAF"
  },
  {
-  "name": "Autocannon flak shells (belt; airborne: ignore -3, near misses clip; no extra step on the ground)",
+  "name": "Autocannon flak shells (belt; airborne: ignore -3, near misses clip; no extra HP on the ground)",
   "tv": 4,
   "cat": "ammo",
   "rarity": "U",
@@ -4347,7 +4347,7 @@
   "sellers": "BF"
  },
  {
-  "name": "Compound bow, 'Hunter Kestrel' pattern (STR 30+; strings of 1; arrows a step further; accuracy +1 HP, Handling 0, range 60 m)",
+  "name": "Compound bow, 'Hunter Kestrel' pattern (STR 30+; strings of 1; arrows +2 AP; accuracy +1 HP, Handling 0, range 60 m)",
   "tv": 2,
   "cat": "bow",
   "rarity": "U",
@@ -4914,7 +4914,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Seeker arrow, Mechanicus pattern (heat-seeking explosive: +3 on warm targets; cover light and half ignored; bursts: 2 steps through carapace)",
+  "name": "Seeker arrow, Mechanicus pattern (heat-seeking explosive: +3 on warm targets; cover light and half ignored; bursts: 20 HP through carapace)",
   "tv": 5,
   "cat": "ammo",
   "rarity": "R",
@@ -5663,7 +5663,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Scrap saw-axe (buzz-saw on a pipe, runs off a las pack: +1 step on flesh; carapace shrugs it, no wear; flat, a club)",
+  "name": "Scrap saw-axe (buzz-saw on a pipe, runs off a las pack: +10 HP on flesh; carapace shrugs it, no wear; flat, a club)",
   "tv": 1.5,
   "cat": "melee",
   "rarity": "C",
@@ -5754,7 +5754,7 @@
   "sellers": "B"
  },
  {
-  "name": "Spiked club (scrap; rusty nails and wire: +1 step on no armour; a hit means a CON save vs 13 or sickened; sticks on a d6 of 1)",
+  "name": "Spiked club (scrap; rusty nails and wire: +10 HP on no armour; a hit means a CON save vs 13 or sickened; sticks on a d6 of 1)",
   "tv": 0.1,
   "cat": "melee",
   "rarity": "C",
@@ -5775,7 +5775,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Morning star, Militarum pattern (spiked ball mace: +1 step on no armour or flak; a solid hit staggers)",
+  "name": "Morning star, Militarum pattern (spiked ball mace: +10 HP on no armour or flak; a solid hit staggers)",
   "tv": 1.5,
   "cat": "melee",
   "rarity": "C",
@@ -7091,7 +7091,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Tiger claws, 'Forge Tigris' pattern (light; worn: can't be disarmed, +3 hidden; extra step on no armour, flak shrugs them)",
+  "name": "Tiger claws, 'Forge Tigris' pattern (light; worn: can't be disarmed, +3 hidden; +10 HP on no armour, flak shrugs them)",
   "tv": 1.5,
   "cat": "melee",
   "rarity": "U",
@@ -7182,7 +7182,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Butcher's cleaver (scrap) (light; extra step on no armour, flak shrugs it; throw once ~5 m)",
+  "name": "Butcher's cleaver (scrap) (light; +10 HP on no armour, flak shrugs it; throw once ~5 m)",
   "tv": 0.1,
   "cat": "melee",
   "rarity": "C",
@@ -7588,7 +7588,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Duckbill spreader (inside ~10 m a hit also clips one man within ~1 m of the target for half a step 0.5, where his armour doesn't shrug it; range halved)",
+  "name": "Duckbill spreader (inside ~10 m a hit also clips one man within ~1 m of the target for 5 HP, where his armour doesn't shrug it; range halved)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -7630,7 +7630,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Ash-weave grip wrap (an overheat burns him for half a step 0.5, not a full one the gun's still out of the fight)",
+  "name": "Ash-weave grip wrap (an overheat burns him for 5 HP, not a full burn; the gun's still out of the fight)",
   "tv": 1,
   "cat": "mod",
   "rarity": "U",

@@ -328,7 +328,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 ## [Bows, quivers and arrows](bows.md)
 
 - [Recurve bow, 'Hunter Reedhawk' pattern](bows.md#recurve-bow-hunter-reedhawk-pattern) (silent, strings of 2)
-- [Compound bow, 'Hunter Kestrel' pattern](bows.md#compound-bow-hunter-kestrel-pattern) (STR 30+; strings of 1; a step further)
+- [Compound bow, 'Hunter Kestrel' pattern](bows.md#compound-bow-hunter-kestrel-pattern) (STR 30+; strings of 1; +2 AP)
 - [Stake crossbow, 'Hunter Condemnor' pattern](bows.md#stake-crossbow-hunter-condemnor-pattern) (silent; witch-killer; pins)
 - [Crossbow, 'Hunter Windlass' pattern](bows.md#crossbow-hunter-windlass-pattern) (silent; bolts as arrows, +2 AP)
 - [Bow parts](bows.md#bow-parts-day-48) (heavy bowstring, bow sight, arc tracker)
@@ -370,7 +370,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Lever-action autogun, 'Solid Deserter' pattern (scrap)](scrap.md#lever-action-autogun-solid-deserter-pattern-scrap) (Renegade, ARC Raiders)
 - [Hand cannon, 'Magnum Blacksmith' pattern (scrap)](scrap.md#hand-cannon-magnum-blacksmith-pattern-scrap) (Anvil, ARC Raiders)
 - [Flamer, Ryza pattern](scrap.md#flamer-ryza-pattern) (~13 m gout, ~5 m wide; no roll; 6 bursts)
-- [Heavy flamer](scrap.md#heavy-flamer) (~20 m gout; two steps in the core; 8 bursts)
+- [Heavy flamer](scrap.md#heavy-flamer) (~20 m gout; 20 HP in the core; 8 bursts)
 - [Flamer tanks and fuels, special](scrap.md#flamer-tanks-and-fuels-special-loads) (big tank, sulphur, thermite, cut phosphex)
 
 ## [Bolt weapons](bolt.md)
@@ -689,11 +689,11 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 
 - [Heavy bolter, Guard pattern](heavy.md#heavy-bolter-guard-pattern) (crew-served; strings of 6; heavy bolts +10 HP)
 - [Heavy belt stubber](heavy.md#heavy-belt-stubber)
-- [Autocannon](heavy.md#autocannon) (strings of 3; two steps on a person; APCs)
+- [Autocannon](heavy.md#autocannon) (strings of 3; 10 more HP on a person; APCs)
 - [Autocannon shells, special](heavy.md#autocannon-shells-special-loads) (flak, penetrator, incendiary HE)
 - [Multi-laser packs, special](heavy.md#multi-laser-packs-special-loads) (overcharged, extended)
 - [Missile launcher](heavy.md#missile-launcher) (frag ~5 m blast; krak through power armour; backblast)
-- [Lascannon, man-portable](heavy.md#lascannon-man-portable) (two steps on a person; 1 hull point; braced)
+- [Lascannon, man-portable](heavy.md#lascannon-man-portable) (10 more HP on a person; 1 hull point; braced)
 - [Lascannon packs, special](heavy.md#lascannon-packs-special-loads) (Mechanicus, extended, battery)
 - [Heavy belt stubber, 'Siege Junker' pattern (scrap)](heavy.md#heavy-belt-stubber-siege-junker-pattern-scrap)
 - [Heavy belt stubber, 'Siege Rattler' light pattern](heavy.md#heavy-belt-stubber-siege-rattler-light-pattern) (one man, on the move)

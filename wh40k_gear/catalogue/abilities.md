@@ -24,8 +24,7 @@ in a beat (a Plant and a Pinned Fire can't both happen in the same beat; a Field
 ## Not gear, but connected
 
 **Strength behind the blow (STR 50+)** (set by the player, day 47): a body ability, not gear, written in the codex
-(Part 8, Armour). Anyone with STR 50+ drives their **melee or thrown** weapon +2 AP; **power weapons** instead
-**loses 20 HP a hit.** Who has it: Morcant (STR 51); every Ogryn; the strongest brutes.
+(Part 8, Armour). Anyone with STR 50+ drives their **melee or thrown** weapon +2 AP; **power weapons** instead do **10 more HP a hit.** Who has it: Morcant (STR 51); every Ogryn; the strongest brutes.
 
 ## Plant
 
@@ -228,7 +227,7 @@ and every other knife on the campaign sheet.
 ## Field Burst
 
 **Power weapons** (set by the player, day 47). He dumps the whole field into one swing.
-- **If it lands, it drops one extra step**, and the flash **knocks the target back a step and costs him his next
+- **If it lands, it does 10 more HP**, and the flash **knocks the target back a step and costs him his next
   swing.**
 - **It ends the chain** (and, like every ability, it's his one ability that beat: no Heavy Attack on the same swing).
 - **Then the field is off for the next beat:** the weapon cuts like a plain blade (through flak only) until it comes

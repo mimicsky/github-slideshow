@@ -121,7 +121,7 @@ boltgun: strings of 3, recoil 2, bolt punch, **STR 30**, [Trigger Finger](abilit
 | Variant | The special | Price |
 | --- | --- | --- |
 | **Combi-flamer** | **one flamer gout** (a ~10 m line; targets catch fire) | 35 TV |
-| **Combi-melta** | **one meltagun shot** (two steps through any armour inside ~15 m; 1 hull point) | 50 TV |
+| **Combi-melta** | **one meltagun shot** (10 more HP, through any armour inside ~15 m; 1 hull point) | 50 TV |
 | **Combi-plasma** | **two plasma shots** (plasma punch; plasma heat: fired hot, it can overheat) | 50 TV |
 
 **Who carries it:** commissars, veterans, leaders and commanders (rare).

@@ -1064,7 +1064,8 @@ A **beat** is one moment of a fight, a few seconds. Everyone acts every beat: **
   against it** (an open d20 + their WIS, plus any reason to doubt), not the player.
 - **Run and gun (set by the player, Ash on Ostrava session 10; 15 m, not a sprint's 25, day 48):** a run is still the whole move, but **a gun can still fire a
   shot string during it** (pushing up and shooting), at **-2 on those shots**, the same as firing from the air. A melee swing
-  at the end of a sprint still needs Action Surge.
+  at the end of a sprint still needs Action Surge. **The run can go out and back** (the 15 m is all of it), with the shots fired
+  anywhere along it; he's out of cover for the whole beat, and a runner (+2 to hit) (day 60).
 - **Top up from the string (set by the player, Ash on Ostrava day 47):** with **any gun loaded round by round** (loose rounds thumbed in: revolvers, lever-actions like the Ironside Frontier, tube-fed shotguns, break-actions, internal-magazine rifles), the shots of a string the shooter doesn't fire can be spent loading rounds: **one round per unused shot**, the same beat. Not for detachable magazines, las and hot-shot packs, drums or belts (those swap whole). Widened by the player the same day.
 - **Run and reload (DM ruling, Ash on Ostrava day 47, at the player's call):** a sprint can carry a reload instead of a string
   (thumbing rounds into a tube, swapping a pack or a drum on the move): no roll, no penalty. Reloading and shooting in one beat still needs Action Surge.

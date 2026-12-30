@@ -533,7 +533,7 @@ hop of ~10-15 m up or across, or a few seconds' hover; about 6 a charge. Still w
 as a grav-chute (safe drops) when empty. **Recharge:** ~2 hours on a charging
 station. Loud and bright while lifting: no stealth during a burst. Uses the
 **Airborne** rules (codex Part 8, Gear rules). **A natural 1 on a hop:** the field
-stutters and the user drops one health step on landing. Approved kit: no heresy to
+stutters and the user loses 10 HP on landing. Approved kit: no heresy to
 carry one.
 
 **Abilities:** [Dive](abilities.md#dive).

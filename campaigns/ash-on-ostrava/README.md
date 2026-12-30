@@ -58,7 +58,7 @@ the still-up board.
 role, gun condition (Dirty or Neglected guns jam), **traits** (codex house rule 9; roll them with the group if they aren't set). **Anything unclear (an armour step-up, a weapon's reach): rule it
 once and write the ruling into the roster** before rolling. Then:
 - [`../../wh40k_gear/bestiary/README.md`](../../wh40k_gear/bestiary/README.md), top paragraph: a special team's bonuses
-  (+5 STR/DEX levels, +1 other rolls, armour one step better). Then the team's own entry (look, tactics: play them that way).
+  (+5 STR/DEX levels, +1 other rolls, armour one tier better). Then the team's own entry (look, tactics: play them that way).
 - [`../../wh40k_gear/bestiary/roles.md`](../../wh40k_gear/bestiary/roles.md): every enemy role in the fight (leader, duelist, jumper, herder...). **Dress them by the role's Look (roles.md, top: the DM's choice; the player, day 54): a full build (a few Look details kept or flipped, then the roll's gear, traits, league, wealth, story and whether they know Tamsin) for leaders, specialists, the named and anyone who gets away; one detail per grunt, until Tamsin talks to them, deals with them or watches them from stealth.**
 - Codex house rule 4, Health (HP and the state; more with CON, day 60) and "Some roles and gear add more": bigger and short tracks, stimms, blessings.
 - **Who never surrenders:** **every special team (the named teams of any league: Red Corsair reavers and the like; no break checks at all; the player, day 55)**, cultist duelists and cultist demolitions, the Moebian 6th, poxwalkers (mindless), Arbitrators, Sisters Novitiate, the Unburied and the Broken Badge (traitor-elite teams); enforcers stop breaks.
@@ -102,8 +102,7 @@ Then roll.
 **8. Every hit and every swing** (fight card §2, §4-§7, §10).
 - **Shots:** codex Part 6, **Shots and hits** (hidden number by range band: 7 / 10 / 15 / 17 / 20 / 25, + **Cover**, moving-target and small-shot modifiers), solid hit (beat it by 3+),
   crits (a natural 20; Tamsin 19-20; Vigil 17-20 with heat). **Write each hidden number in the beat's notes.**
-- **Armour:** codex Part 8, **Armour** (shrugs or gets through; part-armour; crits always get through, but only one
-  step against armour that would have shrugged it; wear-down). Refractor field rolls.
+- **Armour:** codex Part 8, **Armour** (shrugs or gets through; part-armour; a crit does 10 flat on armour that would have shrugged it, nothing on armour the gun's too weak for; wear-down). Refractor field rolls.
 - **Melee:** codex house rule 5, **the exchange** (opposed rolls, block 1-2 higher, parry 3+, a raw 17+ can't be stopped), **melee chains** (resolve a chain swing by swing; **a parry ENDS the chain**, a block lets it carry on), which stat, two weapons, shields.
 - **Knife bouts on the mat** (codex Part 6, Matches, bouts and knife bouts): **d20 + DEX each, no specialties** (Tamsin adds his proficiency: +15, 10 DEX + 5; from day 57); **vital (2 hits) only on a raw 17+ or a win by 5+, otherwise minor (1)**: no location rolls; first to 2 hits takes the round, first to 5 rounds the bout. (Added day 36 after Kell's bout was first run at +6 STR and specialty.)
 - Health numbers and steps (50 Fine, 40 Grazed, 30 Hurt, 20 Badly hurt, 10 Down; halves), bigger tracks, Down (codex house rule 4; Part 6, Breaking and Down).
@@ -111,7 +110,7 @@ Then roll.
 **9. After the beat, then the reply** (fight card §8-§9).
 - **Count, for each person, in their Full kit row** (counts; the history goes to `inventory.md`, Ammo and condition log): ammo (packs: hot-shot 30, las 45), Vigil's heat (vent at 3), every
   grenade, charge, stimm and antitoxin used (Sallow's Bag too), shots since cleaning (~30 = Dirty; Stinger's bolt jams past
-  25 straight rounds), wear-down (shrugged hits, every 6 = a step; day 47), stimm beats and crashes.
+  25 straight rounds), wear-down (shrugged hits, every 6 = 10 HP; day 47), stimm beats and crashes.
 - **Break check** (codex Part 6, Breaking and Down): when half are Down or the leader falls. **The player wants the Mart's
   factions to keep fighting:** no easy folding; when they don't surrender they fall back to better ground and counterattack.
 - **Save:** `dm-notes.md` (the beat's line with every roll, then "After beat N"), the sheet ("Where we stopped",

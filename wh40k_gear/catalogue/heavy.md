@@ -195,7 +195,7 @@ number for the spot** (like a rocket pod: a grenade's spot numbers, the height c
 - **On the spot (a hit):** **everyone within ~10 m loses 20 HP; ~10-20 m 10 HP.** Cover that doesn't close over
   them is gone in the blast; **roofed cover** halves it (10 HP, then none). **A vehicle on the spot takes 3 hull
   points** (an APC or a tank from above); within ~10 m, 1.
-- **Miss by 1-2:** it lands close: **half effect** (one step within ~10 m, half a step out to ~20 m).
+- **Miss by 1-2:** it lands close: **half effect** (10 HP within ~10 m, 5 out to ~20 m).
 - **Miss by 3+:** off the spot; the DM places it (**it can land on friends**).
 - **The bombing run** takes the aircraft low and straight: **that beat, shots at it lose half the airborne -3** (-1 only).
 
@@ -234,14 +234,14 @@ with the player, Ash on Ostrava day 47, audit C14). **Its own numbers (day 60; t
 (Written with the player, Ash on Ostrava day 47. For the [autocannon](#autocannon): a hit on a person does 10 more HP; it gets through APC armour. A standard belt of 20 shells: 4 TV. Fits autocannons, man-portable or mounted. On the [attachment sheet](attachments.md#the-rollable-list).)
 
 - **Flak shells** (uncommon, 4 TV a belt, DM's price; Munitorum, Free Traders). Airburst rounds for fliers and
-  jumpers: **shots at an airborne target ignore the -3**, and **a miss by 1-3 still clips him for 5 HP** (bursting near) .
-  Against ground targets they're weaker: **no extra step on a hit.**
+  jumpers: **shots at an airborne target ignore the -3**, and **a miss by 1-3 still clips him for 5 HP** (bursting near).
+  Against ground targets they're weaker: **no extra HP on a hit.**
 - **Penetrator shells** (rare, 8 TV a belt, DM's price; Munitorum, Mechanicus, Free Traders; **rare in the enemy
   roll**). Armour-piercing: **through a tank's armour from the side or rear** (as kraks and plasma; the front still
   shrugs it). On people it keeps the extra 10 HP. Dense rounds: **+1 recoil.**
 - **Incendiary HE shells** (uncommon, 5 TV a belt, DM's price; Munitorum, black market, Free Traders). **Splash:** anyone
   within ~2 m of a hit makes a **DEX dodge against the shooter's roll or loses 10 HP** (the target takes his hit as
-  normal). **A hit on a raw 17+ sets the target alight.** All filler: **no extra step on the target**, and **APCs
+  normal). **A hit on a raw 17+ sets the target alight.** All filler: **no extra HP on the target**, and **APCs
   shrug it.**
 
 ## Missile launcher

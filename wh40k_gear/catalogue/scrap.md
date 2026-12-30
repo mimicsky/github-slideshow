@@ -181,8 +181,7 @@ raiders hitting a fortified door.
 market). A thick pipe sized for **one scavenged bolt round**, with a door-hinge hammer.
 **One shot; hits like a boltgun;** reloading takes a full beat, if there's another
 round. **Brutal recoil: -2 on the shot**, and a shooter with STR under 20 drops it.
-**Scrap quirk:** on a natural 1 the pipe **splits**: the shot goes wild and the shooter
-drops a step from the shrapnel. Carried by gang bosses showing off and desperate
+**Scrap quirk:** on a natural 1 the pipe **splits**: the shot goes wild and the shooter loses 10 HP to the shrapnel. Carried by gang bosses showing off and desperate
 cultists saving it for "the one who matters".
 
 ## Pipe rifle
@@ -292,7 +291,7 @@ matters).
 | **Flare** | common | 1.5 TV for 6 | lights ~50 m for 3 beats: no darkness penalty for anyone in it |
 | **Incendiary** | uncommon | 4 TV for 6 | everyone within ~5 m catches fire; the ground burns 2 beats |
 | **Choke gas** | uncommon | 3.5 TV for 6 | an ~8 m cloud for 3 beats: -2 without a mask or rebreather |
-| **Airburst** | uncommon | 4 TV for 6 | bursts overhead over ~8 m: a step, and canvas, tarps or foliage overhead don't help (only a solid roof does). **Duds on a d6 of 1** |
+| **Airburst** | uncommon | 4 TV for 6 | bursts overhead over ~8 m: 10 HP, and canvas, tarps or foliage overhead don't help (only a solid roof does). **Duds on a d6 of 1** |
 | **Krak** | rare | 4 TV for 3 | one target or vehicle, hits like a krak grenade; **-2 to land it** |
 | **Cluster** | rare | 6 TV for 3 | bomblets over ~15 m: everyone in it rolls a d6, **4-6 loses 10 HP**. **Duds on a d6 of 1** |
 

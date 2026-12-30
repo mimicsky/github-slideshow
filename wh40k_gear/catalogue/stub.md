@@ -371,8 +371,7 @@ between them**, a long-throw pump and a **Monte Carlo stock**. **Its own numbers
 - **The long-throw pump chambers both barrels in one stroke. Strings of 3** (the player, day 48): two barrels, pump,
   one barrel; **the shot right after the pump is -1** (the long stroke throws the aim). [Slam](abilities.md#slam-push-pull),
   as any pump.
-- **Both barrels at once** (once a string): one roll, two shells; **a hit does 10 more HP** (with the close blast
-  on flak up close: 3 steps).
+- **Both barrels at once** (once a string): one roll, two shells; **a hit does 10 more HP** (and the close blast's 10 on top, on flak up close).
 - **More range** (the player, day 48): the long paired barrels hold the spread: **the -2 starts past ~25 m**, not ~15.
 - **Monte Carlo stock:** the raised comb lines the eye up with the optic: **+1 on aimed shots with an optic fitted.**
 - **Slots: one optic, and a muzzle on each barrel** (each affects only its own barrel's shots; the enemy roller fills
