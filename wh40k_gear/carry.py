@@ -42,6 +42,8 @@ GEAR = {
  "Shoulder rig": (0, 1, 2, None),
  "Blade frog / sheath": (0, 1, 0, "blade"),  # a light or medium blade
  "Back scabbard": (1, 0, 0, "blade"),        # a blade of any size; a heavy blade there counts as its primary
+ "Trigger scabbard": (0, 1, 0, "blade"),     # one-handed swords; the first swing out of it +2, +5 HP (kit.md, day 60)
+ "Charging scabbard": (0, 1, 0, "blade"),    # a power sword or knife: fills its cell (kit.md, day 60)
  "Bandolier": (0, 0, 6, None),
  "Grenade harness": (0, 0, 4, "grenade"),
  "Shell belt": (0, 0, 1, "loose"),           # loose rounds: 30 shells = 1 mini's worth
@@ -184,7 +186,7 @@ def _weapon(frag, piece):
         return item("X", label, "shield"), None, n
     if melee:
         heavy = bool(HEAVY_MELEE.search(low)) and "one-handed" not in piece.lower()
-        blade = melee in ("bl", "ch") or (melee == "pw" and not BLUNT.search(low))
+        blade = melee in ("bl", "ch", "pl") or (melee == "pw" and not BLUNT.search(low))
         tags = ("weapon", "melee") + (("blade",) if blade else ())
         return item("P" if heavy else "S", label, *tags), None, n
     if HEAVY_GUN.search(low) or t in ("hv", "mo") or (t == "hs" and "pistol" not in low):
@@ -340,7 +342,7 @@ def order(it):
     if z == "S" and "gun" in tg:
         return [("Holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S")] + LATE_P + HAND
     if z == "S" and "blade" in tg:
-        return [("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"),
+        return [("Trigger scabbard", "S"), ("Charging scabbard", "S"), ("Blade frog / sheath", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"),
                 ("Back scabbard", "P"), ("Holster", "S")] + LATE_P + HAND
     if z == "S" and "weapon" in tg:
         return [("Belt", "S"), ("Rig", "S"), ("Armour rig", "S"), ("Shoulder rig", "S"), ("Holster", "S")] + LATE_P + HAND
@@ -492,6 +494,14 @@ def roll(kit, gear, level, two_man=False, league=None, who="", armoured=True):
                     k = random.randint(1, 4)
                     p = SMALL_KIND[k]
                     d += f", d4 {k}"
+            if p == "Blade frog / sheath" and level != "poor" and league != "ork" and not {"Trigger scabbard", "Charging scabbard"} & set(pieces):
+                hip = [w["label"].lower() for w, t, k in weapons if w["size"] == "S" and "blade" in w["tags"]]  # a one-handed blade (day 60)
+                rare = "Charging scabbard" if any(re.search(r"power (sword|knife|blade)", x) for x in hip) else \
+                    "Trigger scabbard" if any(re.search(r"(?<!chain)sword|sabre|cutlass|falchion|scimitar|gladius|katana|wakizashi|ninjato", x) for x in hip) else None
+                if rare:
+                    k = random.randint(1, 6)
+                    d = f"{d}, scabbard d6 {k}"
+                    p = rare if k == 6 else p
             if p == "Armour rig" and not armoured:
                 p = "Rig"  # nothing to wear it over
             if (p in ONE_EACH and p in pieces) or (p in PACKS and PACKS & set(pieces)) or (p in CHEST and CHEST & set(pieces)) \

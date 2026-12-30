@@ -423,6 +423,18 @@ the same beat).
 **Melee sheath / scabbard** (common, 0.25 TV): sized to one weapon; drawing it
 is part of the move.
 
+## Trigger scabbard
+
+**Trigger scabbard** (rare, 9 TV; black market, Free Traders; the player's yes, Ash on Ostrava day 60; numbers the DM's; after Jetstream Sam's in
+Metal Gear Rising). **Carry gear, worn on the belt: 1 one-handed sword** (light or medium). A blank shotgun shell in the throat kicks the
+blade out into his swing: **a swing straight out of the sheath is +2 to hit and +5 HP; one blank shotgun shell, and reloading it is the beat's main thing; loud.**
+
+## Charging scabbard
+
+**Charging scabbard** (rare, 6 TV; Mechanicus, black market, Free Traders; the player's yes, Ash on Ostrava day 60: he made it a rare, 'kinda op
+no?'; numbers the DM's). **Carry gear, worn on the belt: 1 power sword or power knife.** Contacts in the throat and a las pack along
+the back: **the power cell of the blade in it fills itself: empty to full in ~10 minutes; a las pack in the sheath fills it 3 times.**
+
 ## Belt side-pouch
 
 **Belt side-pouch** (common, 0.25 TV): two grenades or small kit, ready to grab.

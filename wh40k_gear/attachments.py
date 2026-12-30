@@ -49,14 +49,14 @@ RECOIL = {"sp", "smg", "sr", "sg", "bp", "br", "hs"}
 HAND = SIGHT  # guns a hand holds and a grip sleeve fits
 # Melee (day 47): ch chain, pw power, bl edged blade, bt blunt, sh shield.
 MELEE = {"ch", "pw", "bl", "bt", "st"}  # st: psyker staffs and staves (day 48)
-NOGLOVE = r"^(?!.*(glove|fist|knuckle|claws)).*"  # worn weapons take no grip, strap, pommel or length parts (day 48 audit)
+NOGLOVE = r"^(?!.*(glove|fist|knuckle|claws|power claw)).*"  # worn weapons take no grip, strap, pommel or length parts (day 48 audit)
 STUBCAL = r"(?<!auto-)revolver|stub pistol|stub automatic|hand cannon|lever|hunting stub|stub rifle|boarding pistol"
 AUTOCAL = r"autogun|autopistol|autorifle|auto-revolver|hammerfall|submachine|rattler|machine pistol|chain-fed|solid stag|burst pistol"
 NAMES = {"lp": "las pistols", "lr": "las rifles", "sp": "stub pistols", "smg": "SMGs", "sr": "autoguns and stub rifles",
          "sg": "shotguns", "bp": "bolt pistols", "br": "boltguns", "pp": "plasma pistols", "pg": "plasma guns",
          "np": "needle pistols", "nr": "needle rifles", "hf": "hand flamers", "fl": "flamers", "hs": "heavy belt stubbers",
          "hv": "heavy weapons", "gl": "grenade launchers", "mo": "mortars", "mg": "meltaguns",
-         "bw": "bows", "ch": "chain weapons", "pw": "power weapons", "bl": "blades", "bt": "blunt weapons", "sh": "shields", "st": "psyker staffs"}
+         "bw": "bows", "ch": "chain weapons", "pw": "power weapons", "bl": "blades", "bt": "blunt weapons", "sh": "shields", "st": "psyker staffs", "pl": "spears"}
 
 K = "kit.md#"
 MORE = K + "more-attachments-player-picks-ash-on-ostrava-session-10"
@@ -182,7 +182,7 @@ A = [
  ("quillons", "Catching quillons", "U", "guard", {"bl", "pw"}, r"sword|sabre|cutlass|rapier|jian", None, 0, "a parry with it by 5 or more traps their weapon and twists it away (it lands ~2 m off); Handling -1", "attachments.md#new-parts-the-player-day-52"),
  ("monoedge", "Mono-ground edge", "R", "edge", {"bl"}, None, None, 0, "a hit gets +2 AP; a natural 1-2 on a parry with it chips the edge: no bonus until a smith regrinds it (a day)", "attachments.md#new-parts-the-player-day-52"),
  ("hookbeak", "Hooked beak", "U", "head", {"bt"}, r"hammer|mace|pick\b|morning star", None, 0, "the swing after any block (his or theirs) ignores the defender's shield bonus; Handling -1", "attachments.md#new-parts-the-player-day-52"),
- ("hollowpommel", "Hollow pommel", "C", "pommel", {"bl", "bt", "pw"}, r"^(?!.*(two-handed|great|eviscerator|shovel|glaive|sledge|headsman|glove|fist|knuckle|claws)).*", None, 0, "a screw-cap cache for a stimm, one dose or anything that size: +2 to keep it hidden in a search; a stimm from it needs no bag", "attachments.md#new-parts-the-player-day-52"),
+ ("hollowpommel", "Hollow pommel", "C", "pommel", {"bl", "bt", "pw"}, r"^(?!.*(two-handed|great|eviscerator|shovel|glaive|sledge|headsman|glove|fist|knuckle|claws|power claw)).*", None, 0, "a screw-cap cache for a stimm, one dose or anything that size: +2 to keep it hidden in a search; a stimm from it needs no bag", "attachments.md#new-parts-the-player-day-52"),
  ("hexwire", "Hexagrammic wire-wrap", "R", "regulator", {"st"}, None, None, 0, "the staff's Perils trigger is one smaller (1-3 becomes 1-2); every quick power -1 (the wire chokes those too)", "attachments.md#new-parts-the-player-day-52"),
  # flamers and mortars, more (the player, day 48): full entries in scrap.md, Flamer and mortar parts (day 48)
  ("sglong", "Long shotgun barrel", "U", "barrel", {"sg", "lr"}, r"^(?!.*(sawn-off|pipe|junk|nailer)).*(shotgun|scattergun|shotlas|ripper)", None, 0, "the close blast reaches ~20 m, not ~15; range half as far again; -1 on quick-draws", "stub.md#long-shotgun-barrel"),
@@ -458,6 +458,20 @@ A = [
  ("c_thruster", "Thruster", "R", "thruster", {"bl", "bt", "pw"}, r"sledge|thunder hammer|great ?(hammer|maul)|two-handed.*(hammer|maul)|(hammer|maul).*two-handed|great ?axe|two-handed.*axe|axe.*two-handed", None, 1, "lit: one swing that beat, and a block doesn't stop it, only a parry; then -2 on his next defence; 3 burns a can", C + "melee-and-shield-parts-day-57"),
  ("c_arcprongs", "Arc prongs", "R", "prongs", {"pw"}, None, None, 1, "a hit that lands also does half its damage to one more enemy within ~2 m; each time costs 3 swings of the cell", C + "melee-and-shield-parts-day-57"),
  ("c_palmlock", "Palm lock", "R", "palmlock", {"bl", "bt", "pw", "ch"}, NOGLOVE, None, 1, "anybody else who grips it: CON 13, or he drops it and loses his next beat", C + "melee-and-shield-parts-day-57"),
+ # day 60 (the player's yes, one by one): 9 melee parts and 4 shield parts (attachments.md, Melee and shield parts, day 60)
+ ("howlslots", "Howling slots", "U", "fuller", {"bl", "pw"}, r"^(?!.*\bork\b).*(sword|sabre|cutlass|falchion|scimitar|machete|axe)", None, 0, "everybody he puts Down with it moves that group's next break check one closer to breaking, 2 at the most; it can't be swung quietly", C + "melee-and-shield-parts-day-60"),
+ ("tassel", "Horsehair tassel", "C", "tassel", {"bl", "pl", "pw"}, r"^(?!.*\bork\b).*(spear|trident|glaive|sword|sabre|cutlass|falchion|scimitar|katana)", None, 0, "+1 on his first swing at anybody who hasn't fought it yet that fight", C + "melee-and-shield-parts-day-60"),
+ ("snaptip", "Snap tip", "U", "point", {"bl"}, r"^(?!.*\bork\b)(?!.*(throwing|mono-|needle|syringe|knuckle)).*(knife|dagger|dirk|stiletto|tanto)", None, 0, "when a hit gets through he can break the tip off in the wound: 5 HP at the end of every beat till they pull it out (their short move); the knife's AP is 2 less till a new tip's on (a minute, out of a fight); comes with 3 tips", C + "melee-and-shield-parts-day-60"),
+ ("couplehilts", "Coupling hilts", "R", "link", {"bl", "pw"}, r"^(?!.*\bork\b).*(\bpair\b|\bpaired\b)", None, 0, "locked end to end he can answer 3 attackers a beat, not 2, and he's +1 to parry, but he loses the pair's extra swing; locking or splitting them is free, once a beat; the two blades have to match", C + "melee-and-shield-parts-day-60"),
+ ("buttspike", "Butt spike", "C", "butt", {"pl", "bl", "bt", "ch", "st"}, r"^(?!.*\bork\b)(?!.*forge gate).*(spear|trident|glaive|bardiche|quarterstaff|\bstaff\b|\bstave\b|(danish|long|great|two-handed)[^,+]*\baxe|\baxe\b[^,+]*two-handed)", None, 0, "the first time he switches target in a chain it costs nothing: no -1, and no minus Handling", C + "melee-and-shield-parts-day-60"),
+ ("stopbar", "Stop bar", "U", "lugs", {"pl", "bl"}, r"^(?!.*\bork\b).*(spear|trident|glaive)", None, 0, "a hit that gets through armour holds them on the end of it: no short move and no sprint next beat", C + "melee-and-shield-parts-day-60"),
+ ("deadblow", "Dead-blow head", "U", "head", {"bt"}, r"^(?!.*\bork\b)(?!.*(shock|thunder|pernach|power)).*(hammer|mace|maul|sledge)", None, 0, "a block doesn't save them from the weight: they're -1 on their next roll", C + "melee-and-shield-parts-day-60"),
+ ("shockcap", "Second capacitor", "R", "capacitor", {"bt"}, r"shock (maul|baton)", None, 0, "once a fight, called before the swing: a hit stuns for 2 beats, not 1, whatever armour's in the way; hit or miss, it doesn't stun at all the next beat", C + "melee-and-shield-parts-day-60"),
+ ("fingerlock", "Finger lock", "R", "fingers", {"pw", "ch"}, r"^(?!.*\bork\b).*(power fist|power claw|chain glove)", None, 0, "a solid hit grabs them: they can't move away and they're -2 on everything till they beat him on STR (their main thing); his hand's full till he lets go", C + "melee-and-shield-parts-day-60"),
+ ("catchrim", "Catching rim", "U", "rim", {"sh"}, r"^(?!.*(power shield|praesidium)).*shield", None, 0, "after he blocks with it, their next swing is -2", C + "melee-and-shield-parts-day-60"),
+ ("groundspikes", "Ground spikes", "C", "stand", {"sh"}, r"^(?!.*(power shield|praesidium)).*shield", None, 0, "while it's planted nothing knocks him down or shoves him back: charges, blasts, thunder hammers, Ogryns", C + "melee-and-shield-parts-day-60"),
+ ("magclamp", "Magazine clamp", "U", "rack", {"sh"}, r"^(?!.*(power shield|praesidium)).*shield", None, 0, "reloading a magazine-fed pistol behind it is only the short move, and he keeps the old magazine and its rounds", C + "melee-and-shield-parts-day-60"),
+ ("smokerack", "Smoke rack", "U", "face", {"sh"}, r"^(?!.*(power shield|praesidium)).*shield", None, 0, "2 smoke pots, each the short move: a cloud ~8 m wide in front of him for 2 beats, as a smoke grenade; a new pot's 50 Thrones", C + "melee-and-shield-parts-day-60"),
 ]
 # Simple parts any shop would carry (the player, day 56: 'a trigger, a stock, a grip, most of that stuff you would be able to find in a store'). They
 # began as somebody's build; a plain one is a regular part now. Custom = a new mechanism, a new way of firing, or something heretical.
@@ -542,9 +556,10 @@ TYPES = [("bw", r"\b(recurve|compound|long|short|hunting)?\s?bow\b|crossbow"), (
          ("sg", r"shotgun|sawn-off|scattergun|nailer|ripper gun"),
          ("lr", r"lasgun|lascarbine|hellgun|long-las|las-box|las-lmg|volley gun|battery las"),
          ("sr", r"autogun|autorifle|stub rifle|lever-action|pipe rifle|hunting rifle|anti-materiel|battle rifle|break-action rifle|commissar's carbine|lieutenant's carbine|semi-auto carbine|bullpup autogun|marksman rifle(?!.*twinshot)|light machine gun|sniper rifle|heavy carbine")]
-MTYPES = [("sh", r"shield"), ("pw", r"power (sword|axe|maul|knife|fist|mace|blade|odachi)|(?<!scrap )thunder hammer|relic blade"),
+MTYPES = [("sh", r"shield"), ("pw", r"power (sword|axe|maul|knife|fist|mace|blade|odachi|claw)|(?<!scrap )thunder hammer|relic blade"),
           ("ch", r"chainsword|chain axe|chain-axe|chain knife|chain glaive|chain blade|eviscerator|chain glove|chain short-sword"),
           ("bl", r"knife|machete|cutlass|sabre|sword|cleaver|axe|shank|blade|stiletto|shovel|dagger|dirk|kukri|karambit|gladius|ninjato|falchion|scimitar|tiger claws|billhook|sickle|\bkama\b|\bsai\b|tanto|katana|wakizashi|bardiche|glaive|zweihander"),
+          ("pl", r"\bspear\b(?!-gun)|(?<!solid )\btrident\b"),  # spears (day 60): only the parts that name them
           ("bt", r"club|maul|mace|hammer|flail|baton|prod|knuckle|girder|pick\b|pry-bar|crowbar|truncheon|cosh|morning star|pernach|\bbat\b|quarterstaff|claw-pole"),
           ("st", r"^(?!.*goad).*(\bstaff\b|\bstave\b)")]
 BUILTIN = [("mag", r"cable pattern|kasr tether"), ("muzzle", r"cable pattern"), ("mount", r"range-finder"), ("optic", r"scope|sprinter|kasr lance|exemplar|cognis|kasr sentinel|kasr augur|hell complete|rampart longwatch"), ("mag", r"drum|100-shot box|kasr luger|hell revolver"),
@@ -754,7 +769,7 @@ PERMANENT = {
 BARE = {"combi-flamer", "combi-melta", "combi-plasma", "silenced stub pistol", "lasgun, krieg pattern", "lasgun, accatran mk xiv", "lasgun, ryza mechanicus cable pattern", "recon lascarbine, folding stock", "lasgun, mezoa 'lucius' long-barrel", "lasgun, mars pattern", "long-las, mezoa"}  # names with no 'Pattern' in quotes
 SLOTNAME = {"optic": "optic", "mount": "second sight", "laser": "laser", "muzzle": "muzzle", "barrel": "barrel", "under": "under-barrel", "bayonet": "bayonet",
             "stock": "stock", "stockmag": "stock", "grip": "grip", "sleeve": "grip wrap", "mag": "magazine", "trigger": "trigger", "limiter": "trigger group", "counter": "breech",
-            "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "cord": "lanyard", "lug": "bayonet lug", "saddle": "side of the stock", "handguard": "handguard", "housing": "motor", "pins": "takedown pins", "gas": "gas system", "heatguard": "motor guard", "mselector": "second trigger", "generator": "inside the gun", "holster": "holster", "saddle": "side of the stock", "arc": "sight dial", "cheek": "cheek rest", "hiltgun": "hilt", "spine": "back of the blade", "ricasso": "above the guard", "face": "shield face", "palmlock": "grip"}
+            "siderail": "side rail", "action": "action", "selector": "switch", "bolt": "bolt", "slide": "slide", "coil": "coil", "feeder": "feed", "string": "string", "bowsight": "sight", "tracker": "tracker", "cord": "lanyard", "lug": "bayonet lug", "saddle": "side of the stock", "handguard": "handguard", "housing": "motor", "pins": "takedown pins", "gas": "gas system", "heatguard": "motor guard", "mselector": "second trigger", "generator": "inside the gun", "holster": "holster", "saddle": "side of the stock", "arc": "sight dial", "cheek": "cheek rest", "hiltgun": "hilt", "spine": "back of the blade", "ricasso": "above the guard", "face": "shield face", "palmlock": "grip", "fuller": "cut in the blade", "tassel": "behind the blade", "link": "pommels", "butt": "butt", "lugs": "behind the head", "capacitor": "inside the head", "fingers": "fingers", "rack": "inside the shield", "stand": "bottom edge", "point": "point", "rim": "rim", "head": "head"}
 MAIN_SLOTS = ("optic", "mount", "laser", "muzzle", "barrel", "under", "bayonet", "stock", "grip", "mag", "trigger", "string", "bowsight", "tracker")  # the ones a gun's stats list
 ROW = {a[0]: a for a in A}
 
@@ -782,6 +797,7 @@ HOW = {k: re.compile(v) for k, v in {
     "shellpistol": r"boarding pistol|shot-revolver|breach magistrate",
     "nails": r"nailer",
     "corded": r"cable pattern|kasr tether|hell tinker|backpack",
+    "worn": r"power claw",
 }.items()}
 SHELL_LOADS = {"a_manstopper", "a_dragon", "a_hellshell"}
 BULLET_LOADS = {"a_hp", "a_ap", "a_hv", "a_flat", "a_cap"}
@@ -805,6 +821,7 @@ NEVER = [  # (the parts, how the gun works, why not)
     (SHELL_LOADS, {"nails"}, "it fires nails"),
     ({"c_twintray", "feedchute", "c_openbolt"}, {"boxbelt"}, "the belt's shut up in a box"),
     ({"a_hotshot", "a_eco", "a_mechpack", "c_stockmag", "c_cellcradle"}, {"corded"}, "it runs off a cord, not a pack"),
+    ({"spikepommel", "c_cord", "fuller"}, {"worn"}, "it's worn on the hand: no pommel, and no one blade to cut a groove in"),
 ]
 
 

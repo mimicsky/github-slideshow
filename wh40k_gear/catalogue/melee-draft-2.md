@@ -1,3 +1,5 @@
+**GONE THROUGH by the player and MERGED (kit.md, attachments.md, attachments.py, carry.py, pools.json), day 60, with his changes (dm-calls.md); 11 was dropped. Kept for the record**
+
 # DRAFT for the player's review (day 60): 12 melee parts and 4 shield parts
 
 **Nothing here is in the game until he approves it.** Then: entries in kit.md and attachments.md, attachments.py, pools.json and the

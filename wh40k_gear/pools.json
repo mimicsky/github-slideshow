@@ -2583,6 +2583,20 @@
   "sellers": "MBF"
  },
  {
+  "name": "Trigger scabbard (1 one-handed sword; a swing straight out of the sheath is +2 to hit and +5 HP; one blank shotgun shell, and reloading it is the beat's main thing; loud)",
+  "tv": 9,
+  "cat": "kit",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Charging scabbard (1 power sword or power knife; the power cell of the blade in it fills itself: empty to full in ~10 minutes; a las pack in the sheath fills it 3 times)",
+  "tv": 6,
+  "cat": "kit",
+  "rarity": "R",
+  "sellers": "ABF"
+ },
+ {
   "name": "Melee sheath / scabbard (fits the weapon)",
   "tv": 0.25,
   "cat": "gear",
@@ -8139,6 +8153,97 @@
   "cat": "mod",
   "rarity": "R",
   "sellers": "MAF"
+ },
+ {
+  "name": "Howling slots (everybody he puts Down with it moves that group's next break check one closer to breaking, 2 at the most; it can't be swung quietly)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Horsehair tassel (+1 on his first swing at anybody who hasn't fought it yet that fight)",
+  "tv": 0.25,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Snap tip (when a hit gets through he can break the tip off in the wound: 5 HP at the end of every beat till they pull it out (their short move); the knife's AP is 2 less till a new tip's on (a minute, out of a fight); comes with 3 tips)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Coupling hilts (locked end to end he can answer 3 attackers a beat, not 2, and he's +1 to parry, but he loses the pair's extra swing; locking or splitting them is free, once a beat; the two blades have to match)",
+  "tv": 6,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Butt spike (the first time he switches target in a chain it costs nothing: no -1, and no minus Handling)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Stop bar (a hit that gets through armour holds them on the end of it: no short move and no sprint next beat)",
+  "tv": 1,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Dead-blow head (a block doesn't save them from the weight: they're -1 on their next roll)",
+  "tv": 2.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Second capacitor (once a fight, called before the swing: a hit stuns for 2 beats, not 1, whatever armour's in the way; hit or miss, it doesn't stun at all the next beat)",
+  "tv": 7,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Finger lock (a solid hit grabs them: they can't move away and they're -2 on everything till they beat him on STR (their main thing); his hand's full till he lets go)",
+  "tv": 8,
+  "cat": "mod",
+  "rarity": "R",
+  "sellers": "BF"
+ },
+ {
+  "name": "Catching rim (after he blocks with it, their next swing is -2)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Ground spikes (while it's planted nothing knocks him down or shoves him back: charges, blasts, thunder hammers, Ogryns)",
+  "tv": 0.5,
+  "cat": "mod",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Magazine clamp (reloading a magazine-fed pistol behind it is only the short move, and he keeps the old magazine and its rounds)",
+  "tv": 1.5,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Smoke rack (2 smoke pots, each the short move: a cloud ~8 m wide in front of him for 2 beats, as a smoke grenade; a new pot's 50 Thrones)",
+  "tv": 3,
+  "cat": "mod",
+  "rarity": "U",
+  "sellers": "MBF"
  },
  {
   "name": "Carbine notch (an SMG or a short carbine one-handed over the shield, at -2)",

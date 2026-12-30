@@ -421,8 +421,10 @@ for n in range(count):
             bd2 = random.randint(1, 2)
             if bd2 == 1:
                 pair = [r for r in usable if weight(r[0]) != "heavy"] or usable
-                w1, w2 = pick(pair), pick(pair)
-                kit = f"PRESET: BLADEMASTER (d2 1: DUAL-WIELDS): {w1} ({weight(w1)}) + {w2} ({weight(w2)}), one in each hand"
+                w1, w2, same = pick(pair), pick(pair), random.randint(1, 6)
+                if same == 6:  # a matched pair (day 60): the only two loose blades Coupling hilts fit
+                    w2 = w1
+                kit = f"PRESET: BLADEMASTER (d2 1: DUAL-WIELDS; match d6 {same}): {w1} ({weight(w1)}) + {w2} ({weight(w2)}), one in each hand" + (" (a matched pair)" if w1 == w2 else "")
             else:
                 w1 = pick(usable)
                 kit = f"PRESET: BLADEMASTER (d2 2: ONE WEAPON): {w1} ({weight(w1)})"

@@ -2335,6 +2335,8 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | Shoulder rig | 1 sidearm + 2 minis |
 | Blade frog / sheath | 1 light or medium blade |
 | Back scabbard | 1 blade of any size (a heavy blade there counts as its primary) |
+| **Trigger scabbard** (day 60; rare) | 1 one-handed sword; the first swing out of it +2 and +5 HP (catalogue kit.md) |
+| **Charging scabbard** (day 60; rare) | 1 power sword or power knife; it fills the cell (catalogue kit.md) |
 | Bandolier | 6 minis |
 | Grenade harness | 4 minis, grenades only |
 | Shell belt | loose rounds: 30 shells = 1 mini's worth |
@@ -2353,7 +2355,7 @@ dropped.** The rollers do it for anyone new (`roll_enemy.py`, `roll_ally.py`; th
 | **Forearms** | a forearm band each (or a shield, or a wrist gun) |
 | **Chest** | a rig or an armour rig · a shoulder rig · a sling pouch · a bandolier or a grenade harness |
 | **Back** | one pack · or a primary holster or back scabbard (one pack and one of these fit together) · a sling |
-| **Waist** | a belt and its pouches · fanny pouches front and back · a dump pouch · hip holsters · a shell belt · a blade frog |
+| **Waist** | a belt and its pouches · fanny pouches front and back · a dump pouch · hip holsters · a shell belt · a blade frog (or a trigger or charging scabbard) |
 | **Thighs** | a thigh belt or a holster each |
 | **Calves** | a calf wrap each |
 
@@ -2382,7 +2384,7 @@ harness).
 | 11 | Shoulder rig |
 | 12 | Bandolier |
 | 13 | Satchel |
-| 14 | Blade frog / sheath |
+| 14 | Blade frog / sheath (with a sword or a power blade in his kit, and not poor: a d6, 6 a trigger scabbard, or a charging one if it's a power blade; day 60) |
 | 15 | Shell belt |
 | 16 | Grenade harness |
 | 17 | Primary holster |
