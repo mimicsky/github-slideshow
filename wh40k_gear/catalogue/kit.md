@@ -413,8 +413,8 @@ chest-only plate it covers everything the plate doesn't.
 
 ## Mag belt / bandolier
 
-**Mag belt / bandolier** (common, 0.5 TV): four more packs or mags on hand;
-reloading from it never costs the beat. **Grenade bandolier** (common, 0.5 TV; Ash on Ostrava day 35): grenade loops across the
+**Mag belt / bandolier** (common, 0.5 TV): six minis (codex Part 8, Carry): packs, mags or
+grenades on hand. A reload from it is an ordinary one (the two kinds of reload, day 54; the old line said it never cost the beat). **Grenade bandolier** (common, 0.5 TV; Ash on Ostrava day 35): grenade loops across the
 chest, **six more grenades on hand**; reloading a drum launcher from it takes **half a beat** (reload and fire one shot
 the same beat).
 

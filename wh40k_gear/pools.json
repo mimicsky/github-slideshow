@@ -2576,7 +2576,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Mag belt / bandolier (+4 packs or mags ready)",
+  "name": "Bandolier (6 minis: packs, mags or grenades)",
   "tv": 0.5,
   "cat": "gear",
   "rarity": "C",
@@ -2607,6 +2607,55 @@
   "name": "Belt side-pouch (2 grenades or small kit)",
   "tv": 0.25,
   "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Belt (1 sidearm + 2 minis)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Pouch (2 minis)",
+  "tv": 0.1,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shoulder rig (1 sidearm + 2 minis)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Sling (1 long gun)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Back scabbard (1 blade of any size)",
+  "tv": 0.5,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shell belt (30 loose shells)",
+  "tv": 0.25,
+  "cat": "kit",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Shield strap (1 shield, on the arm or the back)",
+  "tv": 0.1,
+  "cat": "kit",
   "rarity": "C",
   "sellers": "MBF"
  },
@@ -3208,13 +3257,6 @@
  {
   "name": "Demolitions kit / bag",
   "tv": 1.5,
-  "cat": "gear",
-  "rarity": "U",
-  "sellers": "MBF"
- },
- {
-  "name": "Large field pack",
-  "tv": 1,
   "cat": "gear",
   "rarity": "U",
   "sellers": "MBF"

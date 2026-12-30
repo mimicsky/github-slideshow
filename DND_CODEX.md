@@ -1963,6 +1963,25 @@ made from [`wh40k_gear/food.py`](wh40k_gear/food.py), which rolls everything bel
 4. **Selling food:** as any loot (Rulings, Selling loot to a trader); **imported food sells best where it isn't grown.**
 5. **Food on people** (the random item's 11-12) and **cult food** (untested): Loot, Food on a body.
 
+### Trade goods (the player, Ash on Ostrava day 60: 'fix trade and goods'; the numbers are the DM's)
+
+They did nothing but sell at half. Now a hold full of them is worth something, if it goes to the right world:
+
+| Goods | Made on: half price there | Wanted on: sells at full price there |
+| --- | --- | --- |
+| **Amasec** | agri and feudal worlds | hives, forges, stations and any garrison |
+| **Recaff** | agri worlds | forges, stations and any garrison |
+| **Spire wine** | hives | agri, feudal and civilised worlds |
+| **Off-world spice** | frontier and feudal worlds | hives, civilised worlds and stations |
+| **Silk bolt** | agri and feudal worlds | hives and civilised worlds |
+| **Grox-hide leather** | agri and frontier worlds | hives, forges and any garrison |
+
+- **Anywhere else they sell at half,** like any loot (Rulings, Selling loot to a trader). **A port takes d4 of each kind a visit.**
+- **Gemstones** sell at full price on any world. **A noble's signet:** half from a fence, full from the family. **An ancient coin
+  hoard:** half from a trader, full from a collector or a tech-priest.
+- What the shops have is still the stock roll (`roll.py`); the 'made on' price is for when it turns up where it's made. Haggling
+  goes on top. World types as in food.py (agri, feudal, civilised, frontier, hive, forge, station).
+
 ### The Void Exchange
 
 A wider, dearer market beside the quartermaster, added at the player's request
