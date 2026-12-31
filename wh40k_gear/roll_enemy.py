@@ -190,7 +190,7 @@ STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirat
 STR_ROLES = {"brute", "berserker", "breacher", "bodyguard", "enforcer", "duelist", "zealot", "bomb zealot", "arbitrator",
              "shield trooper", "mauler", "mutant charger", "catcher"}
 DEX_ROLES = {"sniper", "grenadier", "assassin", "flamer", "demolitions", "jumper", "spotter", "tracker", "fighter pilot",
-             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master"}
+             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master", "commando"}
 def stats(role, skitarius=False, ogryn=False):
     if ogryn: role = "ogryn"  # an Ogryn kit under any role (a brute's 'Renegade Ogryn') gets Ogryn stats (day 47 fix)
     (s0, s1), (d0, d1) = ((30, 45), (35, 50)) if skitarius else ((60, 80), (10, 20)) if role == "ogryn" else STATS[stat_kind]
@@ -543,6 +543,9 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
+    if role == "commando":  # day 60: what's in all those pouches, whatever kit they rolled
+        print("   ++ POUCHES (always, on top of the fit): 6 magazines for whatever their side shoots, 2 frag grenades, 2 throwing knives; one thing thrown free each beat" +
+              (" | GOES LIGHT: they're in carapace, not that" if re.search(r"heavy|ceramite|adamant|power armour", str(armour), re.I) else ""))
     if role == "skull-master":  # the player, day 60: roll how many first, then each one, then its gun or burner
         d6 = lambda: random.randint(1, 6)
         c = d6(); mod = -1 if level == "poor" else 1 if level in ("rich", "wealthy") else 0

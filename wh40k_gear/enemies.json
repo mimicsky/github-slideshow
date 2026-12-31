@@ -3075,6 +3075,16 @@
      "Lascarbine + stub revolver, skull cradles on the back",
      "C"
     ]
+   ],
+   "commando": [
+    [
+     "Stamped submachine gun, 'Ironside Munitorum Mk I' pattern",
+     "C"
+    ],
+    [
+     "Combat shotgun, semi-auto",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -4614,6 +4624,16 @@
     [
      "Lascarbine + autopistol, skull cradles on the back",
      "C"
+    ]
+   ],
+   "commando": [
+    [
+     "Lascarbine",
+     "C"
+    ],
+    [
+     "Boarding SMG, Navy 'Ironside Gyre' pattern",
+     "U"
     ]
    ]
   },
@@ -6221,6 +6241,12 @@
     [
      "Combat shotgun, pump + a cheap barricade + a hard barricade, a cutting torch and a tool pack",
      "U"
+    ]
+   ],
+   "commando": [
+    [
+     "Lascarbine + demo charge",
+     "C"
     ]
    ]
   },
@@ -8253,6 +8279,16 @@
     [
      "Hellgun + hellpistol, skull cradles on the back",
      "U"
+    ]
+   ],
+   "commando": [
+    [
+     "Lascarbine",
+     "C"
+    ],
+    [
+     "Hellgun, Accatran",
+     "R"
     ]
    ]
   },

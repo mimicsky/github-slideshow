@@ -107,6 +107,7 @@ ROLE_WEAPONS = {
  "catcher": [("Two throwing nets and a shock baton", "C"), ("Two throwing nets and an enforcer's truncheon", "C"), ("Throwing net and a grox-prod", "U"), ("Throwing net and a needle pistol with sleep darts", "U"), ("Throwing net and a web pistol, Arbites pattern", "R"), ("Throwing net and a shock maul", "R")],
  "combat engineer": [("Combat shotgun, pump, and 2 cheap barricades", "C"), ("Lascarbine and a cutting torch", "C"), ("Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade", "U"), ("Hand flamer and a cutting torch", "U"), ("Auto-sentry, 'Siege Sentry' pattern", "R")],
  "skull-master": [("Lascarbine", "C"), ("Autogun", "C"), ("Laspistol and a repair kit", "C"), ("Autopistol and a vox-caster", "U"), ("Recon lascarbine, folding stock", "U"), ("Hellpistol and a repair kit", "R")],
+ "commando": [("Lascarbine", "C"), ("Stamped submachine gun, 'Ironside Munitorum Mk I' pattern", "C"), ("Combat shotgun, semi-auto", "U"), ("Boarding SMG, Navy 'Ironside Gyre' pattern", "U"), ("Hellgun, Accatran", "R")],
 }
 
 

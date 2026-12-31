@@ -28,29 +28,33 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 5. Skull-master: DONE, in roles.md (day 60)
 
-## 6. Commando (it was the Runner; written up; waiting on his yes)
+## 6. Commando: DONE, in roles.md (day 60)
 
-**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (Catachans, Guard commandos).
+## 7. Zoner (it was the Skirmisher; written up; waiting on his yes)
 
-**Look:** Face paint, sleeves hacked off, a headband or a beret, and pouches on everything, all of them full. Knees always bent, like they're about to go. Chews on something. Counts
-other people's shots under their breath, and has the magazine out before they ask.
+**Who has it:** commoners, cultists, raiders, pirates, traitor elites, and allies.
 
-Never stops moving, and nobody near them runs dry.
+**Look:** Long arms, rolled sleeves, chalk on the fingers, taped thumbs. Flicks a bottle cap the whole time and never drops it. Always has a wall behind them and the door in front. Counts paces
+under their breath, and scratches lines in the dirt with a boot.
 
-- **On the run:** **no -2 for run and gun, and they run 20 m, not 15.** While they're moving they're +3 to hit, not +2.
-- **Here, catch:** **once a beat, free, they toss somebody within ~10 m a loaded magazine: that reload costs nothing.** They carry six, for whatever their side shoots.
-- **Can't be pinned:** suppression and Pinned Fire do nothing to them.
-- **The weakness:** **they can't sit still: -1 on their shots in any beat they haven't moved.** And they go light: nothing heavier than carapace.
+Picks a piece of ground, and it's theirs.
 
-*Side note: raider commandos grab a dead man's gun on the way past, and never go back for their own.*
+- **The zone:** **the short move: they pick a spot ~5 m across, within ~20 m** (a doorway, a gap, the ground round a friend). **Till their next turn, anybody who moves into it or through it gets a free throw at them,** two
+  people a beat at the most.
+- **Good arm:** **3 throws a string, not 2; everything they throw goes ~20 m, not ~10; no penalty for throwing on the move.** Knives, axes, spears: anything with a point.
+- **Stay back:** **once a beat, when somebody gets within ~3 m, they step back 5 m for free,** if there's anywhere to step.
+- **Theirs again:** walking past something they've thrown, they pick it up for nothing.
+- **The weakness:** **caught up close they're -2 to block or parry,** and thrown things don't go through cover. They carry eight; after that it's a pistol.
 
-*Side note: pirate commandos come in on ropes: their first run of the fight can start from above.*
+*Side note: commoner zoners hunt for a living: +1 at anybody who's running.*
 
-*Side note: traitor soldier commandos carry a demo charge: they run it up to you, drop it and keep going.*
+*Side note: cultist zoners don't clean their blades: a hit that gets through, CON 12, or -1 on everything till a medic sees to it.*
 
-*Side note: traitor elite commandos stick with the heavy gunner. While they're near, the big gun never stops to reload.*
+*Side note: raider zoners throw a tin-can bomb into the zone if three or more of you are in it.*
 
-*Side note: the Light's (an ally's) will run anything to anybody: a stimm, a key, a wounded man's gun, anywhere on the field in one beat.*
+*Side note: pirate zoners throw at hands: a solid hit and whatever was in it's on the floor.*
 
-**Role weapons:** Lascarbine (common); stamped SMG, 'Ironside Munitorum Mk I' (common); combat shotgun, semi-auto (uncommon); boarding SMG, Navy 'Ironside Gyre' (uncommon);
-hellgun, Accatran (rare).
+*Side note: traitor elite zoners (and the Light's) hold two zones at once.*
+
+**Role weapons:** Scrap throwing knives, two sets (common); hunting spears (common); plasteel throwing knives, 'Callidus' (uncommon here); hand axes, 'Fenris' (uncommon); seeker
+shurikens (rare); collapsing spears (rare). Always with a pistol.

@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -1019,6 +1019,29 @@ Turns the skulls loose, then fights like anybody else.
 
 **As loot:** the skulls are bound to them and fly for nobody else until a tech-adept rebinds one (a day each; a cultist's never).
 
+## Commando
+
+**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (Catachans, Guard commandos). (The player's yes and his name, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** Face paint, sleeves hacked off, a headband or a beret, and pouches on everything, all of them full. Knees always bent, like they're about to go. Chews on something. Counts other people's
+shots under their breath, and has the magazine out before they ask.
+
+Never stops moving, and nobody near them runs dry.
+
+- **On the run:** **no -2 for run and gun, and they run 20 m, not 15.** While they're moving they're +3 to hit, not +2.
+- **Here, catch (the player: anything, one a beat):** **once a beat, free, on top of everything else, they throw one thing, whatever it is:** a loaded magazine to somebody on their side within ~10 m (that reload costs
+  nothing), a grenade, a knife, an axe, a friend's dropped gun. A throw at an enemy is rolled like any throw. **They carry six magazines for whatever their side shoots, two grenades and two throwing knives;** when it's gone, it's gone.
+- **Can't be pinned:** **suppression and Pinned Fire do nothing to them.**
+- **The weakness:** **they can't sit still: -1 on their shots in any beat they haven't moved.** And they go light: nothing heavier than carapace (rolled heavier, they're in carapace).
+
+*Side note: raider commandos grab a dead man's gun on the way past, and never go back for their own.*
+
+*Side note: pirate commandos come in on ropes: **their first run of the fight can start from above.***
+
+*Side note: traitor soldier commandos carry a demo charge: **they run it up to you, drop it and keep going.***
+
+*Side note: traitor elite commandos are smart (the player): **they know when to stay still, so there's no -1 for not moving.** The Light's count as traitor elites, as with every class.*
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1355,3 +1378,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **catcher:** Two throwing nets and a shock baton (common); Two throwing nets and an enforcer's truncheon (common); Throwing net and a grox-prod (uncommon); Throwing net and a needle pistol with sleep darts (uncommon); Throwing net and a web pistol, Arbites pattern (rare); Throwing net and a shock maul (rare)
 - **combat engineer:** Combat shotgun, pump, and 2 cheap barricades (common); Lascarbine and a cutting torch (common); Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade (uncommon); Hand flamer and a cutting torch (uncommon); Auto-sentry, 'Siege Sentry' pattern (rare)
 - **skull-master:** Lascarbine (common); Autogun (common); Laspistol and a repair kit (common); Autopistol and a vox-caster (uncommon); Recon lascarbine, folding stock (uncommon); Hellpistol and a repair kit (rare)
+- **commando:** Lascarbine (common); Stamped submachine gun, 'Ironside Munitorum Mk I' pattern (common); Combat shotgun, semi-auto (uncommon); Boarding SMG, Navy 'Ironside Gyre' pattern (uncommon); Hellgun, Accatran (rare)
