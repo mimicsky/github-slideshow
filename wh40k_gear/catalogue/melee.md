@@ -821,6 +821,12 @@ The player's second list, day 48: the same weight rules as the Forge blades abov
 Handling 0, chains of 2, damage 2d6 + 3 + STR, AP 4 (through flak). **Long: +1 to strike first. Balanced to throw: ~10 m, no -2, its own damage;** it lies where it landed till somebody picks it up.
 A spear takes a tassel, a butt spike, a stop bar and a harpoon line (attachments.md).
 
+## Hunting lance
+
+**Hunting lance** (uncommon, 2 TV; Munitorum, black market, Free Traders; with the Rider, Ash on Ostrava day 60; numbers the DM's). A long spear with a charge packed in the tip, for one good hit from the saddle.
+**The first hit off a charge (riding, or a sprint) sets it off: 4d6 + 8, AP 14.** Then the tip's gone and it's a spear: medium, chains of 2, +1 to strike first, 2d6 + 3 + STR, AP 4. A new tip's 50 Thrones and a minute's work.
+On foot it's clumsy: -1 on swings.
+
 ## Trident, 'Forge Tine' pattern
 
 **Trident, 'Forge Tine' pattern** (uncommon, 2 TV; based on a trident; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **Three tines catch blades:** **+1 on disarm attempts.** **Can be thrown once** (~10 m).

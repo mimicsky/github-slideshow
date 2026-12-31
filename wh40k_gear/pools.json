@@ -3948,6 +3948,20 @@
   "sellers": "MF"
  },
  {
+  "name": "Bike (~60 m a beat; hull 2; seats 2)",
+  "tv": 20,
+  "cat": "vehicle",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Horse (~40 m a beat; 40 HP)",
+  "tv": 5,
+  "cat": "vehicle",
+  "rarity": "C",
+  "sellers": "BF"
+ },
+ {
   "name": "Chimera spare track section",
   "tv": 3,
   "cat": "vehicle",
@@ -7425,6 +7439,13 @@
   "cat": "melee",
   "rarity": "U",
   "sellers": "BF"
+ },
+ {
+  "name": "Hunting lance (a charge in the tip: the first hit off a charge 4d6 + 8, AP 14; then a spear)",
+  "tv": 2,
+  "cat": "melee",
+  "rarity": "U",
+  "sellers": "MBF"
  },
  {
   "name": "Hunting spear (medium; +1 to strike first; made to throw, ~10 m)",

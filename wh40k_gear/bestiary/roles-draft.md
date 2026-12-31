@@ -34,39 +34,34 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 8. Decoy: DONE, in roles.md (day 60)
 
-## 9. Rider (written up; waiting on his yes; 'bike, horse, vehicle')
+## 9. Rider: DONE, in roles.md (day 60)
 
-**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites, and allies.
+## 10. Executioner (written up; waiting on his yes)
 
-**Look:** Dust up to the eyebrows and clean circles where the goggles were, a scarf, a long coat split up the back, bow legs. Walks badly. Talks to the thing they ride more than to people, and pats it
-when it's done well. Smells of fuel, or of horse.
+**The DM's slip: the Mauler is already an executioner** (a hood, a big axe, never says a word), and the first pitch was too close to it. So this one's the other kind: tidy, and after the ones who are already Down.
 
-- **What they're on, a d6** (the story can say instead):
+**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites.
 
-| d6 | Mount | How fast | What it takes |
-| --- | --- | --- | --- |
-| 1-3 | **A bike** | ~60 m a beat | hull 2, as a light vehicle; or shoot the rider off it |
-| 4-5 | **A horse** (a cultist's isn't one any more) | ~40 m a beat, and it jumps walls | 40 HP, no armour |
-| 6 | **A buggy** with a heavy gun and somebody on it | ~60 m a beat | hull 3; the fight's light vehicle (vehicles.md) |
+**Look:** Clean. That's what's wrong with them: a pressed black coat, white gloves, polished boots, combed hair, a little book with names in it. Says the same few quiet words every time. Wipes
+the blade after, and folds the cloth.
 
-- **Fast:** **+3 harder to hit while they're moving,** as anything that fast is.
-- **In the saddle:** **no penalty for shooting on the move,** one-handed guns only (or the buggy's own).
-- **Ride them down:** the main thing, somebody in their way: **a DEX dodge against the rider's d20 + DEX + 2, or 10 HP and flat on their back. With a blade out, its own damage on top.** They're past and gone the same beat: nobody gets a swing back.
-- **The weakness:** **any hit that takes 10 HP or more off the rider: DEX 12, or they're off it,** flat, and 5 HP down. On foot they're nobody special. **Stairs, doors, trenches and razor wire stop them dead.**
+Everybody else leaves the Down ones for later. This one came for them.
 
-*Side note: a commoner rider knows every ditch round here: their first charge comes from where nobody was looking.*
+- **Goes for the Down:** if somebody on the other side's Down and they can get there, that's where they're going.
+- **The raise and the drop:** **the main thing, standing over somebody Down: the blade goes up. On their next turn it comes down, and that person's dead. No roll, no save, the Light too** (finished off: codex, Breaking and Down). **You've got one beat.**
+  Any hit that hurts them, a parry, a shove, or dragging the Down one away stops it, and they have to start again.
+- **Everybody saw that:** when it drops, or when they put somebody Down with a swing, everybody on the other side who saw it: **WIS 13, or -1 on everything next beat;** a group that can break checks for it on the spot. Once a fight.
+- **A heavy hand:** a swing with the two-hander does 5 more HP.
+- **The weakness:** slow. **+2 to dodge or parry them,** they walk everywhere, and they never shoot.
 
-*Side note: a cultist's horse isn't one any more: 60 HP, and it bites whoever's next to it every beat, 2d6 + 3.*
+*Side note: a commoner one's the village hangman, and hates the job: +3 to talk them out of it.*
 
-*Side note: raiders ride two to a bike: the one on the back's got their own gun.*
+*Side note: a cultist one takes heads for their god: if one drops, the whole cult's +1 for the rest of the fight.*
 
-*Side note: pirate riders throw a hook on a chain: STR 13, or you're dragged 20 m behind them.*
+*Side note: raider and pirate ones use it to bargain: the blade goes up, and somebody shouts for you to put your guns down.*
 
-*Side note: traitor soldier riders are cavalry, with hunting lances. The first charge is the one to worry about.*
+*Side note: a traitor soldier one starts with their own: anybody on their side who runs goes first, so nobody does.*
 
-*Side note: traitor elite riders never come straight at you: the first shot of every string is from a side with no cover.*
+*Side note: a traitor elite one doesn't waste time: +5 m on the short move, and a pistol does the job from there if they can't reach.*
 
-**New gear with it:** hunting lance (uncommon, 200 Thrones): a long spear with a charge in the tip. One hit from a charge sets it off: 4d6 + 8, AP 14. After that it's a spear. A bike (uncommon, 2,000). A horse
-(common, 500).
-
-**Role weapons:** Sawn-off shotgun (common); autopistol and a cutlass (common); stub revolver and a sabre (common); hunting lance and a laspistol (uncommon); machine pistol (uncommon); hellpistol and a power sword (rare).
+**Role weapons:** Dadao, 'Forge Broadback' (common); claymore, 'Forge Cairn' (uncommon); bastard sword, 'Forge Warden' (uncommon); two-handed chainsword, 'Requiem' (rare); power odachi, 'Eversor' (rare).

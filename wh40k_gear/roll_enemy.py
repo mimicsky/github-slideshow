@@ -190,7 +190,7 @@ STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirat
 STR_ROLES = {"brute", "berserker", "breacher", "bodyguard", "enforcer", "duelist", "zealot", "bomb zealot", "arbitrator",
              "shield trooper", "mauler", "mutant charger", "catcher"}
 DEX_ROLES = {"sniper", "grenadier", "assassin", "flamer", "demolitions", "jumper", "spotter", "tracker", "fighter pilot",
-             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master", "zoner", "commando"}
+             "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master", "rider", "zoner", "commando"}
 def stats(role, skitarius=False, ogryn=False):
     if ogryn: role = "ogryn"  # an Ogryn kit under any role (a brute's 'Renegade Ogryn') gets Ogryn stats (day 47 fix)
     (s0, s1), (d0, d1) = ((30, 45), (35, 50)) if skitarius else ((60, 80), (10, 20)) if role == "ogryn" else STATS[stat_kind]
@@ -543,6 +543,12 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
+    if role == "rider":  # day 60: what they're on
+        m6 = random.randint(1, 6)
+        ride = "A BIKE (~60 m a beat, hull 2, light armour)" + (", two up: a second raider behind with a gun of their own" if mk == "raider" else "") if m6 <= 3 else \
+            ("SOMETHING THAT WAS A HORSE (~40 m a beat, 60 HP, bites whoever's next to it every beat, 2d6 + 3)" if mk == "cultist" else "A HORSE (~40 m a beat, jumps walls, 40 HP)") if m6 <= 5 else \
+            "A BUGGY (~60 m a beat, hull 3, a heavy gun and a gunner; the fight's light vehicle, vehicles.md)"
+        print(f"   ++ RIDING (d6 {m6}; the story can say instead): {ride}")
     if role == "decoy":  # the player, day 60: weak weapons or melee only
         print("   ++ PUSHED OUT: that one weapon and nothing else: no armour, no finds, no attachments, whatever's rolled here; most never chose it")
     if role == "zoner":  # day 60: the blades are always theirs, whatever kit they rolled

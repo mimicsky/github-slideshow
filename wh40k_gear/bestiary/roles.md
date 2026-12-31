@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Zoner](#zoner) · [Decoy](#decoy) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Zoner](#zoner) · [Decoy](#decoy) · [Rider](#rider) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -1102,6 +1102,41 @@ have to be pretty dumb), or somebody does what they said with their short move.*
 
 **What they carry (the player: weak weapons or melee only):** the weapon off their list and nothing else, whatever their side's got: no armour, no finds, no grenades.
 
+## Rider
+
+**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites, and allies. (The player's yes, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** Dust up to the eyebrows and clean circles where the goggles were, a scarf, a long coat split up the back, bow legs. Walks badly. Talks to the thing they ride more than to people, and pats it
+when it's done well. Smells of fuel, or of horse.
+
+- **What they're on, a d6** (the story can say instead):
+
+| d6 | Mount | How fast | What it takes |
+| --- | --- | --- | --- |
+| 1-3 | **A bike** | ~60 m a beat | hull 2, as a light vehicle; or shoot the rider off it |
+| 4-5 | **A horse** (a cultist's isn't one any more) | ~40 m a beat, and it jumps walls | 40 HP, no armour |
+| 6 | **A buggy** with a heavy gun and somebody on it | ~60 m a beat | hull 3; the fight's light vehicle (vehicles.md) |
+
+- **Fast:** **+3 harder to hit while they're riding** (the player: only then), as anything that fast is.
+- **In the saddle:** **no penalty for shooting on the move,** one-handed guns only (or the buggy's own).
+- **Ride them down:** the main thing, somebody in their way: **a DEX dodge against the rider's d20 + DEX + 2, or 10 HP and flat on their back. With a blade out, its own damage on top.** They're past and gone the same beat: nobody gets a swing back.
+- **Off a horse you can stop them (the player):** **against a horse it can be blocked or parried like a swing,** not only dodged. **Parry it and they're knocked off.** (A bike or a buggy: only the dodge.)
+- **The weakness:** **any hit that takes 10 HP or more off the rider: DEX 12, or they're off it,** flat, and 5 HP down. On foot they're nobody special. **Stairs, doors, trenches and razor wire stop them dead.**
+
+*Side note: a commoner rider knows every ditch round here: their first charge comes from where nobody was looking.*
+
+*Side note: a cultist's horse isn't one any more: 60 HP, and it bites whoever's next to it every beat, 2d6 + 3.*
+
+*Side note: raiders ride two to a bike: the one on the back's got their own gun.*
+
+*Side note: pirate riders throw a hook on a chain: STR 13, or you're dragged 20 m behind them.*
+
+*Side note: traitor soldier riders are cavalry, with hunting lances. The first charge is the one to worry about.*
+
+*Side note: traitor elite riders never come straight at you: the first shot of every string is from a side with no cover.*
+
+**Their gear:** Hunting lance (catalogue melee.md); a bike or a horse (vehicles.md, Bikes and horses).
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1441,3 +1476,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **commando:** Lascarbine (common); Stamped submachine gun, 'Ironside Munitorum Mk I' pattern (common); Combat shotgun, semi-auto (uncommon); Boarding SMG, Navy 'Ironside Gyre' pattern (uncommon); Hellgun, Accatran (rare)
 - **zoner:** Scrap throwing knives (set of 8) (common); Hunting spears (set of 4) (common); Plasteel throwing knives, 'Callidus' pattern (set of 8) (uncommon); Tactical hand axes, 'Fenris' pattern (set of 6) (uncommon); Seeker shurikens, Mechanicus pattern (set of 6) (rare); Collapsing spears, 'Ordo Sicarius' pattern (set of 3) (rare)
 - **decoy:** Stub pistol (common); Pipe pistol (scrap) (common); Trench club (common); Hive shank (scrap knife) (common); Scrap axe (common); Hunting spear (uncommon); Laspistol (old, half a pack) (uncommon)
+- **rider:** Sawn-off shotgun (common); Autopistol and a cutlass (common); Stub revolver and an officer's sabre (common); Hunting lance and a laspistol (uncommon); Machine pistol, 'Solid Hornet' pattern (uncommon); Hellpistol and a power sword (rare)

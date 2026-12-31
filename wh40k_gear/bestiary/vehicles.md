@@ -36,6 +36,18 @@ tactics), unless the story already puts one there (a truck in a yard, a patrol b
 A vehicle comes with its crew (a driver and gunners); **an APC carries a squad of up to 10, who count in the
 force's numbers.**
 
+## Bikes and horses (day 60)
+
+What a rider's on (roles.md, Rider; numbers the DM's), and anybody can buy one.
+
+| Mount | Price | Speed | What it takes | Room |
+| --- | --- | --- | --- | --- |
+| **Bike** | uncommon, 20 TV | ~60 m a beat | hull 2, armour as a light vehicle; the rider can be shot off it | 1, and 1 behind |
+| **Horse** | common, 5 TV | ~40 m a beat, jumps a wall | 40 HP, no armour | 1 |
+
+**On either: +3 harder to hit while it's moving; one-handed guns only, with no penalty for the move.** Stairs, doors, trenches and razor wire stop them. Somebody who isn't a rider shoots at -2 from the saddle, and comes off on
+any hit that hurts. A bike drinks a can of promethium a day; a horse wants feeding (6 lb of fodder a day) and hates explosions (a blast within ~10 m: d20 + DEX against 12 to stay on).
+
 ## The three classes
 
 | Class | Hull | Armour (what gets through) | Weapons | Speed |

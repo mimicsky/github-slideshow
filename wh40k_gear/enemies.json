@@ -1500,6 +1500,12 @@
      "Laspistol (old, half a pack)",
      "U"
     ]
+   ],
+   "rider": [
+    [
+     "Autopistol + cutlass",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -3169,6 +3175,12 @@
      "Laspistol (old, half a pack)",
      "U"
     ]
+   ],
+   "rider": [
+    [
+     "Autopistol + sawn-off shotgun",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -4758,6 +4770,12 @@
     [
      "Laspistol (old, half a pack)",
      "U"
+    ]
+   ],
+   "rider": [
+    [
+     "Autopistol + cutlass, a hook on a chain",
+     "C"
     ]
    ]
   },
@@ -6372,6 +6390,12 @@
      "Lascarbine + demo charge",
      "C"
     ]
+   ],
+   "rider": [
+    [
+     "Hunting lance + laspistol + officer's sabre",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -7089,6 +7113,12 @@
     [
      "Laspistol (old, half a pack)",
      "U"
+    ]
+   ],
+   "rider": [
+    [
+     "Hunting spear + sawn-off shotgun",
+     "C"
     ]
    ]
   }
@@ -8493,6 +8523,16 @@
     [
      "Laspistol (old, half a pack)",
      "U"
+    ]
+   ],
+   "rider": [
+    [
+     "Hunting lance + hellpistol",
+     "U"
+    ],
+    [
+     "Hellpistol + power sword",
+     "R"
     ]
    ]
   },

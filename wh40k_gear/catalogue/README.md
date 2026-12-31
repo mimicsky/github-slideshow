@@ -504,6 +504,7 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Raider axe](melee.md#raider-axe)
 - [Katana, 'Forge Dusk' pattern](melee.md#katana-forge-dusk-pattern)
 - [Wakizashi, 'Forge Dawn' pattern](melee.md#wakizashi-forge-dawn-pattern)
+- [Hunting lance](melee.md#hunting-lance) (a charge in the tip: one hit, 4d6 + 8, AP 14; day 60)
 - [Hunting spear](melee.md#hunting-spear) (+1 to strike first; thrown ~10 m; day 60)
 - [Trident, 'Forge Tine' pattern](melee.md#trident-forge-tine-pattern)
 - [Whip-sword, 'Forge Coil' pattern](melee.md#whip-sword-forge-coil-pattern)
