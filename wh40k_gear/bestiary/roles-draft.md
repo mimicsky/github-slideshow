@@ -33,25 +33,32 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 **Look:** One eye's a glass lens, the other's always half shut. Wires run from the temple down into a metal collar, and there's a row of little cradles on
 the back where the skulls sit. The head tilts when the skulls turn. Never looks right at you. Calls every skull by name, and says sorry to them.
 
-Fights with their skulls and stays out of the way.
+Turns the skulls loose, then fights like anybody else.
 
-- **Two at once:** **two servo-skulls up at the same time, each doing its own job every beat, for free** (everybody else can only run one). A d6 for each: 1-2 spotter
-  (marks somebody: +1 for the whole side), 3-4 gun (a shot a beat, d20 + 3), 5 burner (a small flamer, 4 bursts), 6 medicae (patches somebody, d20 + 4, once a beat).
-- **Take the reins (the main thing):** they fly one themselves: **it goes twice that beat, at +2.**
+- **How many (the player: roll it first):** **a d6: 1-2 one skull, 3-4 two, 5 three, 6 four** (poor: 1 off the die; rich or wealthy: 1 on it). **Two fly at once; the rest are spares,**
+  and each one's rolled, spares too. When one's shot down the next is up with the short move.
+- **What each one is, a d6:** **1-2 spotter** (marks somebody each beat: +1 for the whole side) · **3-4 gun** · **5 burner** · **6 medicae** (patches somebody each beat, d20 + 4).
+- **What gun (the player: roll it), a d6:** 1-2 laspistol (AP 2, 2d6 + 2) · 3-4 stub pistol (AP 1, 2d6 + 2) · 5 autopistol (AP 4, 2d6 + 2) · 6 hellpistol (AP 6, 2d6 + 5).
+  One shot a beat, d20 + 3.
+- **What burner (the player: roll it), a d6:** 1-3 torch-pistol (~4 m, 3 bursts) · 4-5 hand flamer (~6 m, 4 bursts), both AP 6, 2d6 + 5 and alight · 6 melta-cutter (~3 m, AP 14,
+  4d6 + 8, 2 cuts).
+- **They act on their own (the player):** every beat, for free, each at whoever's closest to it. **The skull-master doesn't fly them and can't tell them who to go for;** they
+  shoot their own gun like anybody.
 - **Eyes everywhere:** they see what the skulls see, out to ~100 m. **Nobody on their side gets surprised while one's up.**
-- **A spare:** one more on the back. When a skull's shot down, the next one's up with the short move.
-- **The weakness:** **every skull that dies hurts: -1 next beat.** While they've got the reins they can't move or dodge. **A vox jammer drops all of them.**
+- **The weakness:** **every skull that dies hurts: -1 next beat. A vox jammer drops all of them.** A skull's small (+1 to hit it), and one hit that'd get through flak drops it.
 
 *Side note: a cultist's skulls talk, in the voices of people they used to be. The first time one gets close: WIS 12, or -1 on your next roll.*
 
 *Side note: a raider's are junk with a frag wired in. Shoot one inside ~3 m of you and it goes off.*
 
-*Side note: a pirate's steal: once a fight one grabs something small off somebody (a key, a grenade, a spare mag) and flies off with it.*
+*Side note: one of a pirate's has a little mecha-arm bolted under it (the player). It has to come right up to somebody, arm's length: then d20 + 3 against their d20 + DEX, and it's got something small off
+them (a key, a grenade, a spare mag) and it's leaving. They get a swing at it on the way in.*
 
-*Side note: traitor elites always have a spotter and a gun, and the gun shoots whoever the spotter's marked.*
+*Side note: a traitor elite's first two are always a spotter and a gun, and the gun goes for whoever's marked, not whoever's closest.*
 
 *Side note: the Light's (an ally's) leaves one on watch all night. Nobody gets near what it's watching without them waking up.*
 
 **As loot:** the skulls are bound to them and fly for nobody else until a tech-adept rebinds one (a day each; a cultist's never).
 
-**Role weapons:** always the two skulls and a spare, with a laspistol (common), an autopistol (common), a carbine (uncommon) or a hellpistol (rare).
+**Role weapons (the player: regular guns, what a tech or a vox man would carry; the skulls are rolled apart):** Lascarbine (common); autogun (common); laspistol and a repair kit (common); autopistol and a
+vox-caster (uncommon); recon lascarbine, folding stock (uncommon); hellpistol and a repair kit (rare).
