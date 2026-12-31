@@ -51,3 +51,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1056 'Sit, V.' 'You holding up all right?' Breakfast every day, and a heel of bread under his pillow.
 - ~1057-1058 The same talk, to V: harder, and what it does to your mind. V: 'I stop. Can you practise that?'
 - ~1059-1100 'It comes with veterancy.' The ring on the fork man. 'Does it not bother you?' 'The only people I care about is my own.' V: 'I wasn't yours, though. Not then.'
+- ~1100-1104 'You're one of us now. So you count too.' V goes to be Dace's other hand; Arlo comes in, and leaves the shovel outside.
