@@ -46,3 +46,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1045-1048 In his chair, on his own. 'Pim, come to my office.' Pim, with crumbs on him: 'We weren't laughing at you, sir.'
 - ~1049 'You holding out well?' Pim on Dag: it was easier when he was just horrible.
 - ~1050-1051 'A real one.' What's coming up next is going to be hard. Pim: every time there's been a fight, he's been with the bread. 'What sort of things, sir?'
+- ~1052-1053 The Angel on the chapel wall. 'Heretic Astartes.' 'Are you ready for that?' 'No, sir. But I'm not getting off.'
