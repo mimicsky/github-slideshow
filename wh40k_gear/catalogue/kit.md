@@ -446,6 +446,22 @@ the main thing: a blade in hand cuts it, or STR 15. It doesn't hold anything Ogr
 **Cuffs** (common, 0.1 TV; Munitorum, black market, Free Traders; day 60). Plasteel, with a key. **Somebody Down, netted or held is cuffed with the short move, and there's no getting out
 of them alone (the player):** the key, or a chain or power blade in somebody else's hands, as their main thing. A mini. They don't fit an Ogryn.
 
+## Barricades
+
+**Barricades (the player's design, Ash on Ostrava day 60; numbers the DM's; Munitorum, black market, Free Traders).** Folded, one rides on the back: a primary's place. **Setting one down
+is the whole beat** (a combat engineer's main thing: roles.md); picking it up again is the same. A **heavy hit** is a hellgun or better, a shotgun inside ~15 m, or a frag that lands on it. **A krak or a
+charge takes any of them out in one, but the Thick.** From the front only.
+
+| Barricade | Made of | Price | Cover | Who fits | Breaks after | What's different |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Cheap** | scrap metal and wood, folded up and tied with rope, ready to set down | common, 0.5 TV | half (+2) | 2 side by side | 2 heavy hits | it burns: a flamer takes it in one |
+| **Hard, Whole** | sheet metal and plasteel, properly made | uncommon, 3 TV | heavy (+4) | 2 side by side | 5 heavy hits | the plain one |
+| **Hard, Tower** | the same | uncommon, 3 TV | heavy (+4) | 1, or 2 in a line | 5 heavy hits | taller than a man: no thrown or lobbed grenade goes over it |
+| **Hard, Thick** | the same, doubled | uncommon, 3 TV | half (+2) | 2 side by side | 10 heavy hits | a krak or a charge only counts as 5 |
+| **Hard, Hole** | the same, with a slot cut in it | uncommon, 3 TV | half (+2) | 1 at the hole | 5 heavy hits | the gun rests in the slot: recoil 1 less, and a heavy gun counts as braced |
+
+**Making one** (a combat engineer): a cheap one from a crate of scrap in an hour; a hard one from a crate of scrap and a plasteel ingot in half a day.
+
 ## Belt side-pouch
 
 **Belt side-pouch** (common, 0.25 TV): two grenades or small kit, ready to grab.

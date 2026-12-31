@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -961,6 +961,31 @@ can be got back.**
 
 *Side note: the Light's (an ally's) searches people properly: **nobody they bring in has a blade left, or poison in a tooth.***
 
+## Combat engineer
+
+**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (the Guard's engineers). (The player's yes, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** A big square backpack, goggles, thick gloves (the player), a welding mask pushed up on the forehead, burn holes in both sleeves, knee pads, chalk behind the ear, a tool belt that
+clanks. Knocks on a wall before leaning on it. Talks about a building like it's a person who's let them down.
+
+Demolitions takes cover away. This one puts it up.
+
+- **Cover:** **sets down a barricade as the main thing** (anybody else needs their whole beat for it; catalogue kit.md, Barricades). They turn up with two cheap ones, or a cheap one and a hard one if
+  their side's got money. **Nothing left? Two beats and whatever's lying about makes a cheap one.**
+- **Makes them too (the player):** between fights, with the metal for it: **a cheap one in an hour, a hard one in half a day,** whichever kind they want.
+- **Doors (the main thing):** **welded shut** (a torch and two beats, a charge or a melta opens it), **or a locked one cut open.**
+- **Wire (the main thing):** **~5 m of razor wire** across a gap. Crossing it is somebody's whole move, and 5 HP if they're in a hurry.
+- **Quick hands:** an auto-sentry, a tripod gun or a turret goes up with **the short move,** not the main thing.
+- **The weakness:** both hands are full: **no shooting in a beat they build, and the thing doesn't cover them till it's done.**
+
+*Side note: traitor soldier and elite engineers dig in, **if they're the ones defending: you came to them** (the player). Then **their side starts behind hard barricades, with wire in front.***
+
+*Side note: raider engineers only ever have cheap ones, and **there's a frag under it for whoever takes it off them.***
+
+*Side note: pirate engineers **weld the door behind you, not in front of you:** they split a boarding party in two.*
+
+*Side note: the Light's (an ally's) works on the ship between fights: **hull, doors and turret jobs take half as long.***
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1295,3 +1320,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **witch hunter:** Stub revolver and a longsword (common); Torch-pistol (scrap hand flamer) (common); Hunting stub rifle with an old scope (common); Lever-action stub rifle, 'Ironside Frontier' pattern (uncommon); Hand flamer (uncommon); Crossbow, 'Hunter Windlass' pattern (uncommon); Stake crossbow, 'Hunter Condemnor' pattern (rare); Condemnor boltgun, 'Throne Inquest' pattern (rare)
 - **battle priest:** Laspistol and a chainsword (common); Combat shotgun, pump (common); Steel mace, Munitorum pattern (common); Morning star, Militarum pattern (uncommon); Ecclesiarchy 'cleansing' flamer (uncommon); Eviscerator (rare); Blessed power maul (rare)
 - **catcher:** Two throwing nets and a shock baton (common); Two throwing nets and an enforcer's truncheon (common); Throwing net and a grox-prod (uncommon); Throwing net and a needle pistol with sleep darts (uncommon); Throwing net and a web pistol, Arbites pattern (rare); Throwing net and a shock maul (rare)
+- **combat engineer:** Combat shotgun, pump, and 2 cheap barricades (common); Lascarbine and a cutting torch (common); Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade (uncommon); Hand flamer and a cutting torch (uncommon); Auto-sentry, 'Siege Sentry' pattern (rare)

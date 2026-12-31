@@ -937,7 +937,7 @@ side it blocks. Shots from behind or above it ignore it.
   - **Then they're in full cover: safe from shots for the rest of that beat** (except what full cover never
     stops: through-cover guns, grenades round it, flamers).
   - Shooting from light, half or heavy cover is unchanged: free, and they keep that cover.
-- **Light cover breaks**: two or three heavy hits (or a shotgun at close range) and it's gone.
+- **Light cover breaks**: two or three heavy hits (or a shotgun at close range) and it's gone. **Barricades somebody sets down** have their own numbers (catalogue kit.md, Barricades; day 60).
 - **Grenades** and flames ignore cover that doesn't close over the target.
 - **Suppressed** targets stay down in their cover (Morcant's -2 applies to their shots).
 

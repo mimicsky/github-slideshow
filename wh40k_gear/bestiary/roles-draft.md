@@ -24,41 +24,32 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 3. Catcher: DONE, in roles.md (day 60)
 
-## 4. Combat engineer (written up; waiting on his yes)
+## 4. Combat engineer: DONE, in roles.md (day 60)
 
-**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (the Guard's engineers).
+## 5. Skull-master (written up; waiting on his yes)
 
-**Look:** A big square backpack, goggles, thick gloves (the player), a welding mask pushed up on the forehead, burn holes in both sleeves, knee pads, chalk behind the ear, a tool belt that clanks. Knocks on a wall
-before leaning on it. Talks about a building like it's a person who's let them down.
+**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Mechanicus, an Inquisitor's people).
 
-Demolitions takes cover away. This one puts it up. Everything here is their main thing.
+**Look:** One eye's a glass lens, the other's always half shut. Wires run from the temple down into a metal collar, and there's a row of little cradles on
+the back where the skulls sit. The head tilts when the skulls turn. Never looks right at you. Calls every skull by name, and says sorry to them.
 
-- **Cover:** **sets down a barricade as the main thing** (anybody else needs their whole beat for it). They turn up with two cheap ones, or a cheap one and a hard one if their side's got money.
-  **Nothing left? Two beats and whatever's lying about makes a cheap one.**
-- **Makes them too (the player):** between fights, with the metal for it: a cheap one in an hour, a hard one in half a day, whichever kind they want.
-- **Doors:** **welded shut** (a torch and two beats, a charge or a melta opens it), **or a locked one cut open.**
-- **Wire:** **~5 m of razor wire** across a gap. Crossing it is somebody's whole move, and 5 HP if they're in a hurry.
-- **Quick hands:** an auto-sentry, a tripod gun or a turret goes up with **the short move,** not the main thing.
-- **The weakness:** both hands are full: **no shooting in a beat they build, and the thing doesn't cover them till it's done.**
+Fights with their skulls and stays out of the way.
 
-*Side note: traitor soldier and elite engineers dig in, **if they're the ones defending: you came to them** (the player). Then their side starts behind hard barricades, with wire in front.*
+- **Two at once:** **two servo-skulls up at the same time, each doing its own job every beat, for free** (everybody else can only run one). A d6 for each: 1-2 spotter
+  (marks somebody: +1 for the whole side), 3-4 gun (a shot a beat, d20 + 3), 5 burner (a small flamer, 4 bursts), 6 medicae (patches somebody, d20 + 4, once a beat).
+- **Take the reins (the main thing):** they fly one themselves: **it goes twice that beat, at +2.**
+- **Eyes everywhere:** they see what the skulls see, out to ~100 m. **Nobody on their side gets surprised while one's up.**
+- **A spare:** one more on the back. When a skull's shot down, the next one's up with the short move.
+- **The weakness:** **every skull that dies hurts: -1 next beat.** While they've got the reins they can't move or dodge. **A vox jammer drops all of them.**
 
-*Side note: raider engineers only ever have cheap ones, and there's a frag under it for whoever takes it off them.*
+*Side note: a cultist's skulls talk, in the voices of people they used to be. The first time one gets close: WIS 12, or -1 on your next roll.*
 
-*Side note: pirate engineers weld the door behind you, not in front of you: they split a boarding party in two.*
+*Side note: a raider's are junk with a frag wired in. Shoot one inside ~3 m of you and it goes off.*
 
-*Side note: the Light's (an ally's) works on the ship between fights: hull, doors and turret jobs take half as long.*
+*Side note: a pirate's steal: once a fight one grabs something small off somebody (a key, a grenade, a spare mag) and flies off with it.*
 
-**New gear with it: barricades (the player's design, day 60; numbers the DM's).** Folded, one rides on the back (a primary's place). A *heavy hit* is a hellgun or better, a shotgun inside
-~15 m, or a frag. A krak or a charge takes any of them out in one, but the Thick.
+*Side note: traitor elites always have a spotter and a gun, and the gun shoots whoever the spotter's marked.*
 
-| Barricade | Made of | Price | Cover | Who fits | Breaks after | What's different |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Cheap** | scrap metal and wood, folded up and tied with rope | common, 50 | half (+2) | 2 side by side | 2 heavy hits | it burns |
-| **Hard, Whole** | sheet metal and plasteel | uncommon, 300 | heavy (+4) | 2 side by side | 5 heavy hits | the plain one |
-| **Hard, Tower** | the same | uncommon, 300 | heavy (+4) | 1, or 2 in a line | 5 heavy hits | taller than a man: no grenade goes over it |
-| **Hard, Thick** | the same, doubled | uncommon, 300 | half (+2) | 2 side by side | 10 heavy hits | a krak or a charge only takes 5 off it |
-| **Hard, Hole** | the same, with a slot cut in it | uncommon, 300 | half (+2) | 1 at the hole | 5 heavy hits | the gun rests in the slot: recoil 1 less, and a heavy gun counts as braced |
+*Side note: the Light's (an ally's) leaves one on watch all night. Nobody gets near what it's watching without them waking up.*
 
-**Role weapons:** Combat shotgun and 2 cheap barricades (common); a carbine and a cutting torch (common); breaching axe, 'Forge Sapper', and a hard barricade (uncommon); hand
-flamer and a cutting torch (uncommon); auto-sentry, 'Siege Sentry' (rare).
+**Role weapons:** always the two skulls and a spare, with a laspistol (common), an autopistol (common), a carbine (uncommon) or a hellpistol (rare).

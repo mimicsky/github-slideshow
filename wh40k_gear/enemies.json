@@ -3057,6 +3057,12 @@
      "Throwing net + grox-prod, cuffs",
      "U"
     ]
+   ],
+   "combat engineer": [
+    [
+     "Combat shotgun, pump + 2 cheap barricades, a cutting torch and a tool pack",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -4579,6 +4585,16 @@
     ],
     [
      "Throwing net + needle pistol with sleep darts, cuffs",
+     "U"
+    ]
+   ],
+   "combat engineer": [
+    [
+     "Lascarbine + 2 cheap barricades, a cutting torch and a tool pack",
+     "C"
+    ],
+    [
+     "Tactical breaching axe, 'Forge Sapper' pattern + a hard barricade, a cutting torch and a tool pack",
      "U"
     ]
    ]
@@ -6176,6 +6192,16 @@
     ],
     [
      "Regiment's priest: combat shotgun, pump + steel mace, Munitorum pattern",
+     "U"
+    ]
+   ],
+   "combat engineer": [
+    [
+     "Lasgun + 2 cheap barricades, a cutting torch and a tool pack",
+     "C"
+    ],
+    [
+     "Combat shotgun, pump + a cheap barricade + a hard barricade, a cutting torch and a tool pack",
      "U"
     ]
    ]
@@ -8189,6 +8215,16 @@
     [
      "Throwing net + needle pistol with sleep darts, cuffs",
      "U"
+    ]
+   ],
+   "combat engineer": [
+    [
+     "Hellgun + a cheap barricade + a hard barricade, a cutting torch and a tool pack",
+     "U"
+    ],
+    [
+     "Hand flamer + a hard barricade + auto-sentry, 'Siege Sentry' pattern",
+     "R"
     ]
    ]
   },

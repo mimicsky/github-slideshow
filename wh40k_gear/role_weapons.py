@@ -105,6 +105,7 @@ ROLE_WEAPONS = {
  "witch hunter": [("Stub revolver and a longsword", "C"), ("Torch-pistol (scrap hand flamer)", "C"), ("Hunting stub rifle with an old scope", "C"), ("Lever-action stub rifle, 'Ironside Frontier' pattern", "U"), ("Hand flamer", "U"), ("Crossbow, 'Hunter Windlass' pattern", "U"), ("Stake crossbow, 'Hunter Condemnor' pattern", "R"), ("Condemnor boltgun, 'Throne Inquest' pattern", "R")],
  "battle priest": [("Laspistol and a chainsword", "C"), ("Combat shotgun, pump", "C"), ("Steel mace, Munitorum pattern", "C"), ("Morning star, Militarum pattern", "U"), ("Ecclesiarchy 'cleansing' flamer", "U"), ("Eviscerator", "R"), ("Blessed power maul", "R")],
  "catcher": [("Two throwing nets and a shock baton", "C"), ("Two throwing nets and an enforcer's truncheon", "C"), ("Throwing net and a grox-prod", "U"), ("Throwing net and a needle pistol with sleep darts", "U"), ("Throwing net and a web pistol, Arbites pattern", "R"), ("Throwing net and a shock maul", "R")],
+ "combat engineer": [("Combat shotgun, pump, and 2 cheap barricades", "C"), ("Lascarbine and a cutting torch", "C"), ("Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade", "U"), ("Hand flamer and a cutting torch", "U"), ("Auto-sentry, 'Siege Sentry' pattern", "R")],
 }
 
 

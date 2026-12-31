@@ -57,6 +57,7 @@ GEAR = {
  "Shell belt": (0, 0, 1, "loose"),           # loose rounds: 30 shells = 1 mini's worth
  "Satchel": (0, 0, 6, None),
  "Heavy harness": (0, 0, 4, "feed"),         # + one heavy weapon (both primary slots); the 4 minis are its feed
+ "Barricade straps": (1, 0, 0, "barricade"),  # what a folded barricade rides on; comes with it (day 60)
  "Shield strap": (0, 0, 0, None),            # one shield, on the arm or across the back
 }
 # The d20 carry table: belt, pouch, holster and sling two faces each, the rest one, smallest to biggest. A pouch (3-4) rolls a d6 for
@@ -110,7 +111,7 @@ WORN = re.compile(r"throwing nets?\b|strapped|lashed|chained to|vest of|wired wi
                   r"\bplates?\b|flak|armour|\brags\b|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
                   r"mastiff|beasts?|\brats\b|leash|\bcap\b")
 STRAPPED = re.compile(r"strapped|lashed|chained to|vest of|wired with")
-BULKY = re.compile(r"vox-caster|vox caster|command vox|turret|sentry|banner|standard|colours|\bflag\b|on a pole|backpack cell")
+BULKY = re.compile(r"\bbarricades?\b|vox-caster|vox caster|command vox|turret|sentry|banner|standard|colours|\bflag\b|on a pole|backpack cell")
 BIG = re.compile(r"med-?kit|medicae kit|auspex|scanner|demo (?:charge|satchel)|demo satchels|breaching charges?|mining charges?|"
                  r"krak charge|vox[- ]?jammer(?! grenade)|cutting torch|repair kit|map-slate|door-locker|lock-breaker|"
                  r"magnoculars|\bicon\b|trauma packs?|interceptor ward|stummer|bear trap|jaw trap|melta trap")
@@ -211,13 +212,13 @@ def kit_item(frag):
     low = frag.lower()
     if not low or low == "nothing" or WORN.search(low):
         return []
-    for rx, size, tags, plural_ok in ((BULKY, "P", ("kit",), False), (BIG, "S", ("kit",), True), (AMMO, "M", ("ammo",), True),
+    for rx, size, tags, plural_ok in ((BULKY, "P", ("kit",), "barricade" in low), (BIG, "S", ("kit",), True), (AMMO, "M", ("ammo",), True),
                                       (GRENADE, "M", ("grenade",), True), (MINI, "M", ("kit",), True)):
         if rx.search(low):
             k = count_of(low, plural_ok)
             text = clean(frag)
             text = text[:1].lower() + text[1:]  # gear in lower case, weapons capitalised
-            tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set()) | ({"slate"} if re.search(r"auspex|scanner|slate", low) else set()) | \
+            tg = set(tags) | ({"grenade"} if re.search(r"\bfrag|\bkrak", low) else set()) | ({"loose"} if "shells" in low else set()) | ({"barricade"} if "barricade" in low else set()) | ({"slate"} if re.search(r"auspex|scanner|slate", low) else set()) | \
                 ({"med"} if re.search(r"stimm|dressing|bandage|tourniquet|morphia|antitox|synthskin|salve|trauma|\bdoses?\b", low) else set()) | ({"food"} if re.search(r"ration|tin of", low) else set())
             one = singular(text) if k > 1 else text
             return [item(size, one, *tg, plural=text if k > 1 else None) for _ in range(k)]
@@ -236,6 +237,11 @@ def kit_carriers(piece):
         found.append("Satchel")
     if "chest rig" in low:
         found.append("Rig")
+    if "tool pack" in low:  # an engineer's (day 60)
+        found.append("Backpack")
+    m = re.search(r"(\d+|\ba) (?:cheap |hard )?barricades?\b", low)
+    if m:
+        found += ["Barricade straps"] * (1 if m.group(1) == "a" else int(m.group(1)))
     return found
 
 
@@ -348,7 +354,7 @@ def order(it):
     if z == "P" and "weapon" in tg:
         return ([("Back scabbard", "P")] if "blade" in tg else []) + [("Sling", "P"), ("Primary holster", "P")] + PACKS_P + HAND
     if z == "P":
-        return PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
+        return ([("Barricade straps", "P")] if "barricade" in tg else []) + PACKS_P + [("Primary holster", "P"), ("Sling", "P")]
     if z == "S" and "gun" in tg:
         return [("Holster", "S"), ("Small-of-back holster", "S"), ("Shoulder rig", "S"), ("Belt", "S"), ("Rig", "S"), ("Armour rig", "S")] + LATE_P + HAND
     if z == "S" and "blade" in tg:

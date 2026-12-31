@@ -2730,6 +2730,41 @@
   "sellers": "MBF"
  },
  {
+  "name": "Cheap barricade (scrap and wood, tied with rope; half cover for 2; 2 heavy hits, and it burns)",
+  "tv": 0.5,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hard barricade, whole (heavy cover for 2; 5 heavy hits)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hard barricade, tower (heavy cover for 1, 2 in a line; no grenade goes over it; 5 heavy hits)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hard barricade, thick (half cover for 2; 10 heavy hits, and a krak only counts as 5)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Hard barricade, hole (half cover for 1; the gun rests in the slot: recoil 1 less, heavy guns count as braced; 5 heavy hits)",
+  "tv": 3,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
   "name": "Arm pouch (tied round the bicep: 1 mini; one an arm)",
   "tv": 0.1,
   "cat": "kit",
