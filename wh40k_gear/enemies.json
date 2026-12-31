@@ -894,6 +894,10 @@
    [
     "Two-handed chainsword, 'Requiem' pattern",
     "R"
+   ],
+   [
+    "Hunting spear",
+    "C"
    ]
   ],
   "armour": [
@@ -1458,6 +1462,12 @@
    "skull-master": [
     [
      "Autogun + autopistol, skull cradles on the back",
+     "C"
+    ]
+   ],
+   "zoner": [
+    [
+     "Scrap throwing knives (set of 8) + stub pistol",
      "C"
     ]
    ]
@@ -2516,6 +2526,10 @@
    [
     "Two-handed chainsword, 'Requiem' pattern",
     "R"
+   ],
+   [
+    "Hunting spear",
+    "C"
    ]
   ],
   "armour": [
@@ -3083,6 +3097,16 @@
     ],
     [
      "Combat shotgun, semi-auto",
+     "U"
+    ]
+   ],
+   "zoner": [
+    [
+     "Scrap throwing knives (set of 8) + autopistol + 2 tin-can bombs",
+     "C"
+    ],
+    [
+     "Tactical hand axes, 'Fenris' pattern (set of 6) + autopistol + 2 tin-can bombs",
      "U"
     ]
    ]
@@ -4634,6 +4658,16 @@
     [
      "Boarding SMG, Navy 'Ironside Gyre' pattern",
      "U"
+    ]
+   ],
+   "zoner": [
+    [
+     "Plasteel throwing knives, 'Callidus' pattern (set of 8) + laspistol",
+     "U"
+    ],
+    [
+     "Scrap throwing knives (set of 8) + laspistol",
+     "C"
     ]
    ]
   },
@@ -6696,6 +6730,10 @@
    [
     "Scrumball bat",
     "C"
+   ],
+   [
+    "Hunting spear",
+    "C"
    ]
   ],
   "armour": [
@@ -6924,6 +6962,12 @@
    "battle priest": [
     [
      "Village priest: steel mace, Munitorum pattern + stub pistol, a prayer book on a chain",
+     "C"
+    ]
+   ],
+   "zoner": [
+    [
+     "Hunting spears (set of 4) + stub pistol",
      "C"
     ]
    ]
@@ -8288,6 +8332,16 @@
     ],
     [
      "Hellgun, Accatran",
+     "R"
+    ]
+   ],
+   "zoner": [
+    [
+     "Plasteel throwing knives, 'Callidus' pattern (set of 8) + hellpistol",
+     "U"
+    ],
+    [
+     "Seeker shurikens, Mechanicus pattern (set of 6) + hellpistol",
      "R"
     ]
    ]

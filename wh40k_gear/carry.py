@@ -106,7 +106,7 @@ OTHER_GUN = re.compile(r"rifle|carbine|\bgun\b|shotgun|launcher|blaster|incinera
 NOT_CARRIED = re.compile(r"turret|sentry|gauntlet|wrist|bayonet|servo|^'|claws|limbs|\bcart\b")  # mounted, worn, or a body part
 BLUNT = re.compile(r"maul|mace|hammer|fist|glove|knuckle(?!.*(knife|blade))|club|baton|prod|flail|cosh|truncheon|bat\b|pry-bar|girder|morning star")
 LOOSE = re.compile(r"(?<!auto-)revolver|hand cannon|lever|break-action|bolt-action|hunting stub")
-WORN = re.compile(r"throwing nets?\b|strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
+WORN = re.compile(r"throwing nets?\b|\bset of [3-8]\b|strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
                   r"refractor|conversion field|\bward|amulet|charm|insignia|rosette|cloak|flight suit|greatcoat|carapace|"
                   r"\bplates?\b|flak|armour|\brags\b|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
                   r"mastiff|beasts?|\brats\b|leash|\bcap\b")

@@ -815,6 +815,12 @@ The player's second list, day 48: the same weight rules as the Forge blades abov
 
 **Wakizashi, 'Forge Dawn' pattern** (uncommon, 3 TV; based on the wakizashi; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **The companion blade:** **paired with a katana or a longsword, also +1 to parry** (on top of the two-weapon bonus).
 
+## Hunting spear
+
+**Hunting spear** (common, 0.5 TV; Munitorum, black market, Free Traders; with the Zoner, Ash on Ostrava day 60; numbers the DM's). An ash pole and a leaf of plain steel, made to be thrown at things that run. **Medium:**
+Handling 0, chains of 2, damage 2d6 + 3 + STR, AP 4 (through flak). **Long: +1 to strike first. Balanced to throw: ~10 m, no -2, its own damage;** it lies where it landed till somebody picks it up.
+A spear takes a tassel, a butt spike, a stop bar and a harpoon line (attachments.md).
+
 ## Trident, 'Forge Tine' pattern
 
 **Trident, 'Forge Tine' pattern** (uncommon, 2 TV; based on a trident; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **Three tines catch blades:** **+1 on disarm attempts.** **Can be thrown once** (~10 m).

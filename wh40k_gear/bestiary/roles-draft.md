@@ -30,35 +30,33 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 6. Commando: DONE, in roles.md (day 60)
 
-## 7. Zoner (it was the Skirmisher; written up; waiting on his yes)
+## 7. Zoner: DONE, in roles.md (day 60)
+
+## 8. Decoy (written up; waiting on his yes; 'so like a good or bad decoy?')
 
 **Who has it:** commoners, cultists, raiders, pirates, traitor elites, and allies.
 
-**Look:** Long arms, rolled sleeves, chalk on the fingers, taped thumbs, and pouches everywhere. There's always something in their hands (the player): a bottle cap, a coin, a knife walked across the knuckles, and
-they never drop it. Knows every knife trick there is. Always has a wall behind them and the door in front. Counts paces
-under their breath, and scratches lines in the dirt with a boot.
+**Look:** Something bright on them that nobody else would wear to a fight: a red scarf, a stolen officer's coat, a silly hat. A whistle on a string, pockets full of noise (crackers, a bell, a horn).
+Loud. A good one dances about and grins. A bad one's sweating, with last week's bandage still on.
 
-Picks a piece of ground, and it's theirs.
+Gets shot at for a living.
 
-- **The zone:** **the short move: they pick a spot ~5 m across, within ~20 m** (a doorway, a gap, the ground round a friend). **Till their next turn, anybody who moves into it or through it gets a free throw at them,** two
-  people a beat at the most.
-- **Good arm:** **+1 throw a string, +10 m on everything they throw, and no penalty for throwing on the move.** Knives, axes, spears: anything with a point.
-- **Stay back:** **once a beat, when somebody comes up to hit them, they step back 5 m for free, before the swing.** He's out of reach, so his swing's gone that beat, and the zoner's got room to throw. It doesn't work with
-  their back to a wall, held or netted, or on the second one who comes.
-- **Theirs again:** walking past something they've thrown, they pick it up for nothing.
-- **The weakness:** **caught up close they're -2 to block or parry,** and thrown things don't go through cover. They carry eight; after that it's whatever else they've got.
-- **If they roll a gun (the player asked):** the blades are always theirs, whatever the kit; a gun comes on top. **The zone and the good arm are for thrown things only.** The gun's for anybody too far to throw at, and for when
-  the blades run out.
+- **Good or bad, roll it first, a d6:** **1-3 a bad one, 4-6 a good one** (poor: 1 off the die; rich or wealthy: 1 on it).
+- **"Over here!" (the short move):** they stand up, no cover, and make a scene at one group. **Next beat that group shoots at the decoy and nobody else.**
+  - **A good one has to sell it: d20 + CHA + 3 against their WIS.** While they're at it **they're +2 harder to hit,** and a group that misses them with everything is -1 the beat after.
+  - **A bad one never has to roll: they're such an easy shot that nobody can resist it.** But shots at them are +2.
+- **The dummy (a good one only, once a fight):** a coat and a hat on a stick. The next string at them goes into it instead.
+- **The weakness:** no cover while they're doing it, and it does nothing to anybody who can't see or hear them.
 
-*Side note: commoner zoners hunt for a living: +1 at anybody who's running.*
+*Side note: when a commoner decoy goes Down their friends get mad: +1 on everything next beat.*
 
-*Side note: cultist zoners don't clean their blades: a hit that gets through, CON 12, or -1 on everything till a medic sees to it.*
+*Side note: a cultist decoy wants it: they don't drop till the end of the beat that kills them, and they laugh the whole time.*
 
-*Side note: raider zoners throw a tin-can bomb into the zone if three or more of you are in it.*
+*Side note: raider decoys stand behind their own trip wire. Go and get them and you find it.*
 
-*Side note: pirate zoners throw at hands: a solid hit and whatever was in it's on the floor.*
+*Side note: pirate decoys dress up as one of yours and shout orders on your vox: WIS 12, or somebody does what they said with their short move.*
 
-*Side note: traitor elite zoners (and the Light's) hold two zones at once.*
+*Side note: traitor elite decoys are always good ones, and they dress as the officer.*
 
-**Role weapons:** Scrap throwing knives, two sets (common); hunting spears (common); plasteel throwing knives, 'Callidus' (uncommon here); hand axes, 'Fenris' (uncommon); seeker
-shurikens (rare); collapsing spears (rare). A pistol with it, unless they rolled something better.
+**Role weapons:** Laspistol (common); autopistol (common); stub revolver (common); riot shield and a laspistol (uncommon); machine pistol (uncommon); hellpistol and a refractor
+field (rare). Always with crackers and a smoke grenade.

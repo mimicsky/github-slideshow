@@ -7427,6 +7427,13 @@
   "sellers": "BF"
  },
  {
+  "name": "Hunting spear (medium; +1 to strike first; made to throw, ~10 m)",
+  "tv": 0.5,
+  "cat": "melee",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
   "name": "Trident, 'Forge Tine' pattern (medium; +1 disarms; throw once ~10 m)",
   "tv": 2,
   "cat": "melee",

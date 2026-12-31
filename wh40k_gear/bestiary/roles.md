@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Zoner](#zoner) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -1042,6 +1042,36 @@ Never stops moving, and nobody near them runs dry.
 
 *Side note: traitor elite commandos are smart (the player): **they know when to stay still, so there's no -1 for not moving.** The Light's count as traitor elites, as with every class.*
 
+## Zoner
+
+**Who has it:** commoners, cultists, raiders, pirates, traitor elites, and allies. (The player's yes and his name, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** Long arms, rolled sleeves, chalk on the fingers, taped thumbs, and pouches everywhere. There's always something in their hands (the player): a bottle cap, a coin, a knife walked across the knuckles, and
+they never drop it. Knows every knife trick there is. Always has a wall behind them and the door in front. Counts paces
+under their breath, and scratches lines in the dirt with a boot.
+
+Picks a piece of ground, and it's theirs.
+
+- **The zone:** **the short move: they pick a spot ~5 m across, within ~20 m** (a doorway, a gap, the ground round a friend). **Till their next turn, anybody who moves into it or through it gets a free throw at them,** two
+  people a beat at the most.
+- **Good arm:** **+1 throw a string, +10 m on everything they throw, and no penalty for throwing on the move.** Knives, axes, spears: anything with a point.
+- **Stay back:** **once a beat, when somebody comes up to hit them, they step back 5 m for free, before the swing.** He's out of reach, so his swing's gone that beat, and the zoner's got room to throw. It doesn't work with
+  their back to a wall, held or netted, or on the second one who comes.
+- **Theirs again:** walking past something they've thrown, they pick it up for nothing.
+- **The weakness:** **caught up close they're -2 to block or parry,** and thrown things don't go through cover. They carry eight; after that it's whatever else they've got.
+- **If they roll a gun (the player asked):** the blades are always theirs, whatever the kit; a gun comes on top. **The zone and the good arm are for thrown things only.** The gun's for anybody too far to throw at, and for when
+  the blades run out.
+
+*Side note: commoner zoners hunt for a living: +1 at anybody who's running.*
+
+*Side note: cultist zoners don't clean their blades: a hit that gets through, CON 12, or -1 on everything till a medic sees to it.*
+
+*Side note: raider zoners throw a tin-can bomb into the zone if three or more of you are in it.*
+
+*Side note: pirate zoners throw at hands: a solid hit and whatever was in it's on the floor.*
+
+*Side note: traitor elite zoners hold two zones at once (the Light's count as traitor elites, as with every class).*
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1379,3 +1409,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **combat engineer:** Combat shotgun, pump, and 2 cheap barricades (common); Lascarbine and a cutting torch (common); Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade (uncommon); Hand flamer and a cutting torch (uncommon); Auto-sentry, 'Siege Sentry' pattern (rare)
 - **skull-master:** Lascarbine (common); Autogun (common); Laspistol and a repair kit (common); Autopistol and a vox-caster (uncommon); Recon lascarbine, folding stock (uncommon); Hellpistol and a repair kit (rare)
 - **commando:** Lascarbine (common); Stamped submachine gun, 'Ironside Munitorum Mk I' pattern (common); Combat shotgun, semi-auto (uncommon); Boarding SMG, Navy 'Ironside Gyre' pattern (uncommon); Hellgun, Accatran (rare)
+- **zoner:** Scrap throwing knives (set of 8) (common); Hunting spears (set of 4) (common); Plasteel throwing knives, 'Callidus' pattern (set of 8) (uncommon); Tactical hand axes, 'Fenris' pattern (set of 6) (uncommon); Seeker shurikens, Mechanicus pattern (set of 6) (rare); Collapsing spears, 'Ordo Sicarius' pattern (set of 3) (rare)
