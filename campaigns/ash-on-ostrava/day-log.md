@@ -58,3 +58,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1109-1110 Orrel, asleep on his feet. A desk to a rifle: 'If I got it wrong, somebody got the wrong boots.'
 - ~1110-1112 The rifle and the others: 'That's only two. I can do two.' None of us are ready. Orrel: 'So I'm not *behind*.' And he goes to sleep in the chair.
 - ~1113 'Dismissed.' Sallow's back, and she sends Orrel to bed.
+- ~1113-1315 Tamsin naps. The Valk's engine starts; Mira and Nessa off to Hearthgate with the keys. The claw's off the Tender. V and Wick lift a plate.
