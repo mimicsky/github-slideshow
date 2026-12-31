@@ -56,3 +56,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1106 'So, all three.' How do you tell the ones who are pretending? 'There are tells.' The captain, who never waited for the answer.
 - ~1107-1109 'An inconsiderate prick.' Arlo laughs, and goes off with a black hand on his face. Orrel, still guarding a door with nobody behind it.
 - ~1109-1110 Orrel, asleep on his feet. A desk to a rifle: 'If I got it wrong, somebody got the wrong boots.'
+- ~1110-1112 The rifle and the others: 'That's only two. I can do two.' None of us are ready. Orrel: 'So I'm not *behind*.' And he goes to sleep in the chair.
