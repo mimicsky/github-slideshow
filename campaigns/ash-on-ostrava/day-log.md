@@ -55,3 +55,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1104-1105 Arlo, standing, all over muck: two places, and you could see one from the other. 'I've fought one person, my lord. And I lost.' The same talk, to him: 'Which sort of dirty?'
 - ~1106 'So, all three.' How do you tell the ones who are pretending? 'There are tells.' The captain, who never waited for the answer.
 - ~1107-1109 'An inconsiderate prick.' Arlo laughs, and goes off with a black hand on his face. Orrel, still guarding a door with nobody behind it.
+- ~1109-1110 Orrel, asleep on his feet. A desk to a rifle: 'If I got it wrong, somebody got the wrong boots.'
