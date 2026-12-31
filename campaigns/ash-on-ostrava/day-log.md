@@ -49,3 +49,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1052-1053 The Angel on the chapel wall. 'Heretic Astartes.' 'Are you ready for that?' 'No, sir. But I'm not getting off.'
 - ~1054-1055 Cultists and heretics, for now; and shots on the target, not the wall. 'Bring me V. Then you're dismissed.' V, by the same chair.
 - ~1056 'Sit, V.' 'You holding up all right?' Breakfast every day, and a heel of bread under his pillow.
+- ~1057-1058 The same talk, to V: harder, and what it does to your mind. V: 'I stop. Can you practise that?'
