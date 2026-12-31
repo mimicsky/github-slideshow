@@ -726,7 +726,7 @@ they carry).
 - **Their chain: +1 swing** on whatever class they use (light 4, medium and heavy 3), **and +3 on every swing, parry,
   block and dodge.** Dual-wielding, this replaces the ordinary dual-wielding bonus (codex house rule 5, Dual-wielding: +1
   swing and +1 on attacks); it doesn't stack with it. A raw 17+ still can't be stopped.
-- **Fast on their feet:** **+15 m on a sprint** (40 m), and **the short move that goes with a swing is 10 m, not 5.**
+- **Fast on their feet:** **+15 m on a sprint** (40 m), and **+5 m on the short move that goes with a swing.**
 - **Swift Strike (the player, day 54):** **once a beat, a free dash of up to 5 m** on top of everything else: it costs
   none of their sprint or their swing's move. They cross it at a blur and land right on the target.
 - **Stats:** +5 levels to the better of STR and DEX (their blade arm).
@@ -1028,7 +1028,7 @@ shots under their breath, and has the magazine out before they ask.
 
 Never stops moving, and nobody near them runs dry.
 
-- **On the run:** **no -2 for run and gun, and they run 20 m, not 15.** While they're moving they're +3 to hit, not +2.
+- **On the run:** **no -2 for run and gun, and +5 m on it.** While they're moving they're 1 more to hit.
 - **Here, catch (the player: anything, one a beat):** **once a beat, free, on top of everything else, they throw one thing, whatever it is:** a loaded magazine to somebody on their side within ~10 m (that reload costs
   nothing), a grenade, a knife, an axe, a friend's dropped gun. A throw at an enemy is rolled like any throw. **They carry six magazines for whatever their side shoots, two grenades and two throwing knives;** when it's gone, it's gone.
 - **Can't be pinned:** **suppression and Pinned Fire do nothing to them.**

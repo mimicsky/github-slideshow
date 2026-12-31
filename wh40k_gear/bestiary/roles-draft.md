@@ -34,17 +34,21 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 **Who has it:** commoners, cultists, raiders, pirates, traitor elites, and allies.
 
-**Look:** Long arms, rolled sleeves, chalk on the fingers, taped thumbs. Flicks a bottle cap the whole time and never drops it. Always has a wall behind them and the door in front. Counts paces
+**Look:** Long arms, rolled sleeves, chalk on the fingers, taped thumbs, and pouches everywhere. There's always something in their hands (the player): a bottle cap, a coin, a knife walked across the knuckles, and
+they never drop it. Knows every knife trick there is. Always has a wall behind them and the door in front. Counts paces
 under their breath, and scratches lines in the dirt with a boot.
 
 Picks a piece of ground, and it's theirs.
 
 - **The zone:** **the short move: they pick a spot ~5 m across, within ~20 m** (a doorway, a gap, the ground round a friend). **Till their next turn, anybody who moves into it or through it gets a free throw at them,** two
   people a beat at the most.
-- **Good arm:** **3 throws a string, not 2; everything they throw goes ~20 m, not ~10; no penalty for throwing on the move.** Knives, axes, spears: anything with a point.
-- **Stay back:** **once a beat, when somebody gets within ~3 m, they step back 5 m for free,** if there's anywhere to step.
+- **Good arm:** **+1 throw a string, +10 m on everything they throw, and no penalty for throwing on the move.** Knives, axes, spears: anything with a point.
+- **Stay back:** **once a beat, when somebody comes up to hit them, they step back 5 m for free, before the swing.** He's out of reach, so his swing's gone that beat, and the zoner's got room to throw. It doesn't work with
+  their back to a wall, held or netted, or on the second one who comes.
 - **Theirs again:** walking past something they've thrown, they pick it up for nothing.
-- **The weakness:** **caught up close they're -2 to block or parry,** and thrown things don't go through cover. They carry eight; after that it's a pistol.
+- **The weakness:** **caught up close they're -2 to block or parry,** and thrown things don't go through cover. They carry eight; after that it's whatever else they've got.
+- **If they roll a gun (the player asked):** the blades are always theirs, whatever the kit; a gun comes on top. **The zone and the good arm are for thrown things only.** The gun's for anybody too far to throw at, and for when
+  the blades run out.
 
 *Side note: commoner zoners hunt for a living: +1 at anybody who's running.*
 
@@ -57,4 +61,4 @@ Picks a piece of ground, and it's theirs.
 *Side note: traitor elite zoners (and the Light's) hold two zones at once.*
 
 **Role weapons:** Scrap throwing knives, two sets (common); hunting spears (common); plasteel throwing knives, 'Callidus' (uncommon here); hand axes, 'Fenris' (uncommon); seeker
-shurikens (rare); collapsing spears (rare). Always with a pistol.
+shurikens (rare); collapsing spears (rare). A pistol with it, unless they rolled something better.

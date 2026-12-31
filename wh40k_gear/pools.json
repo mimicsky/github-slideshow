@@ -5453,7 +5453,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Long shotgun barrel (any shotgun: the close blast reaches ~20 m, not ~15; range half as far again; -1 quick-draw)",
+  "name": "Long shotgun barrel (any shotgun: the close blast reaches 5 m farther; range half as far again; -1 quick-draw)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -7861,7 +7861,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Aiming stakes and bubble level (the first round at a new spot is -1, not -2; resetting the stakes is a beat each time the mortar moves)",
+  "name": "Aiming stakes and bubble level (the first round at a new spot costs 1 less; resetting the stakes is a beat each time the mortar moves)",
   "tv": 0.5,
   "cat": "mod",
   "rarity": "C",
@@ -8141,7 +8141,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Walking cup (he can walk 10 m, not 5, and still fire his whole string, but from the hip: no aimed shots that beat)",
+  "name": "Walking cup (he can walk 5 m farther on the short move and still fire his whole string, but from the hip: no aimed shots that beat)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -8169,7 +8169,7 @@
   "sellers": "MB"
  },
  {
-  "name": "Dancer's grip (+1 on quick-draws, and after a run his first shot is -1, not -2)",
+  "name": "Dancer's grip (+1 on quick-draws, and after a run his first shot costs 1 less)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -8253,7 +8253,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Half-sword grip (choked up free to switch: 3 swings a beat, not 2, each 3 HP less)",
+  "name": "Half-sword grip (choked up free to switch: +1 swing a chain, and every swing does 3 HP less)",
   "tv": 1.5,
   "cat": "mod",
   "rarity": "U",
@@ -8323,7 +8323,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Coupling hilts (locked end to end he can answer 3 attackers a beat, not 2, and he's +1 to parry, but he loses the pair's extra swing; locking or splitting them is free, once a beat; the two blades have to match)",
+  "name": "Coupling hilts (locked end to end he can answer 1 more attacker a beat, and he's +1 to parry, but he loses the pair's extra swing; locking or splitting them is free, once a beat; the two blades have to match)",
   "tv": 6,
   "cat": "mod",
   "rarity": "R",
@@ -8351,7 +8351,7 @@
   "sellers": "MBF"
  },
  {
-  "name": "Second capacitor (once a fight, called before the swing: a hit stuns for 2 beats, not 1, whatever armour's in the way; hit or miss, it doesn't stun at all the next beat)",
+  "name": "Second capacitor (once a fight, called before the swing: a hit stuns for 1 more beat, whatever armour's in the way; hit or miss, it doesn't stun at all the next beat)",
   "tv": 7,
   "cat": "mod",
   "rarity": "R",

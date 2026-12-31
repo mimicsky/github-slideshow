@@ -937,7 +937,7 @@ Added at the player's word, Ash on Ostrava day 56 ('just start adding real world
 
 ### Battle rifle, 'Rampart Walker' pattern
 
-**Battle rifle, 'Rampart Walker' pattern** (uncommon, 7 TV; based on the BAR (Browning Automatic Rifle); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Walking fire.** Heavy: Handling -1. Strings of 4, recoil 3; 20 rounds. **Built in, for good:** **Walking cup** (stock): he can walk 10 m, not 5, and still fire his whole string, but from the hip: no aimed shots that beat. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 120 m.
+**Battle rifle, 'Rampart Walker' pattern** (uncommon, 7 TV; based on the BAR (Browning Automatic Rifle); added at the player's word, Ash on Ostrava day 56; numbers the DM's). **Walking fire.** Heavy: Handling -1. Strings of 4, recoil 3; 20 rounds. **Built in, for good:** **Walking cup** (stock): he can walk 5 m farther on the short move and still fire his whole string, but from the hip: no aimed shots that beat. **Its own numbers (day 60; they win over the words above):** accuracy 0 HP, Handling -1, range 120 m.
 
 **The Ironside ones: Stub rounds.**
 
@@ -1083,7 +1083,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Marksman rifle, 'Rampart Moonhare' pattern
 
-**Marksman rifle, 'Rampart Moonhare' pattern** (rare, 11 TV; after The Jade Rabbit in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A marksman rifle platform turned into a smooth, blocky gray bullpup, with the magazine behind the grip. Patience pays. Shots 3, recoil 3; 15 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Walk-up cam** (trigger group): after two body hits in a row on the same person, the next shot at his head costs +3, not +5. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 200 m.
+**Marksman rifle, 'Rampart Moonhare' pattern** (rare, 11 TV; after The Jade Rabbit in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A marksman rifle platform turned into a smooth, blocky gray bullpup, with the magazine behind the grip. Patience pays. Shots 3, recoil 3; 15 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Walk-up cam** (trigger group): after two body hits in a row on the same person, the next shot at his head costs 2 less. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 200 m.
 
 ### Stub pistol, 'Ironside Ratcatcher' gang pattern
 
@@ -1115,7 +1115,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Heavy stub revolver, 'Magnum Rosary' pattern
 
-**Heavy stub revolver, 'Magnum Rosary' pattern** (uncommon, 5 TV; after the Rose in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A revolver platform stripped down and kept clean: long, straight, plain gray steel, with narrow slots cut down the top of the barrel. **Light and quick on its feet.** Strings of 3, recoil 2; 6 rounds. **Built in, for good:** **Dancer's grip** (grip): +1 on quick-draws, and after a run his first shot is -1, not -2. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling +1, range 30 m.
+**Heavy stub revolver, 'Magnum Rosary' pattern** (uncommon, 5 TV; after the Rose in Destiny 2; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A revolver platform stripped down and kept clean: long, straight, plain gray steel, with narrow slots cut down the top of the barrel. **Light and quick on its feet.** Strings of 3, recoil 2; 6 rounds. **Built in, for good:** **Dancer's grip** (grip): +1 on quick-draws, and after a run his first shot costs 1 less. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling +1, range 30 m.
 
 ### Autogun, 'Solid Gilder' pattern
 
@@ -1219,7 +1219,7 @@ The player's own list, Ash on Ostrava day 56: guns he likes from Destiny 2, Apex
 
 ### Battle rifle, 'Rampart Triad' burst pattern
 
-**Battle rifle, 'Rampart Triad' burst pattern** (uncommon, 7 TV; after the BR55 in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A battle rifle platform turned into a long gray bullpup, with a row of triangles cut down the side, a big carry handle over the front, and the magazine right back in the stock. Three rounds that walk up a man. Shots 3, recoil 2; 36 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Walk-up cam** (trigger group): after two body hits in a row on the same person, the next shot at his head costs +3, not +5. **Combat scope (3.5x)** (optic): +1 on aimed shots past ~15 m; -1 on hip shots inside ~10 m. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 120 m.
+**Battle rifle, 'Rampart Triad' burst pattern** (uncommon, 7 TV; after the BR55 in Halo; the player's list, Ash on Ostrava day 56; numbers the DM's). **Look:** A battle rifle platform turned into a long gray bullpup, with a row of triangles cut down the side, a big carry handle over the front, and the magazine right back in the stock. Three rounds that walk up a man. Shots 3, recoil 2; 36 Heavy auto. **Built in, for good:** **Bullpup body** (stock): short and tight: Handling +1; a fresh magazine always takes the main thing. **Walk-up cam** (trigger group): after two body hits in a row on the same person, the next shot at his head costs 2 less. **Combat scope (3.5x)** (optic): +1 on aimed shots past ~15 m; -1 on hip shots inside ~10 m. **Its own numbers (day 60; they win over the words above):** accuracy +1 HP, Handling 0, range 120 m.
 
 **Fortnite**
 
@@ -1408,8 +1408,7 @@ inside ~15 m a clean hit does 10 more HP; inside ~10 m a miss by 1-2 clips for 0
 ## Long shotgun barrel
 
 **Long shotgun barrel** (uncommon, 1.5 TV; Munitorum, black market, Free Traders; barrel slot; the player's idea, Ash on
-Ostrava day 48, for the Hell Cluster first). A longer barrel for any shotgun (not a sawn-off or a scrap pipe gun): **the
-close blast reaches ~20 m, not ~15** (codex Part 8, Armour). Longer to bring up: **-1 on quick-draws.** Fits the
+Ostrava day 48, for the Hell Cluster first). A longer barrel for any shotgun (not a sawn-off or a scrap pipe gun): **the close blast reaches 5 m farther** (codex Part 8, Armour). Longer to bring up: **-1 on quick-draws.** Fits the
 [Hell Cluster](las.md#hell-shotgun-hell-cluster-pattern) and the shotlas too.
 
 ## Combi-pistol, 'Solid Trident' pattern

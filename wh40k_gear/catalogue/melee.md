@@ -717,7 +717,7 @@ Real blades done as Forge patterns. **Weight sets Handling and chains** (codex G
 
 ## Kukri, 'Forge Bend' pattern
 
-**Kukri, 'Forge Bend' pattern** (common, 1 TV; based on the kukri; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **The weighted tip:** **Strength behind the blow at STR 40+, not 50+.**
+**Kukri, 'Forge Bend' pattern** (common, 1 TV; based on the kukri; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Light:** Handling +2, chains of 3, STR or DEX. **The weighted tip:** **Strength behind the blow needs 10 less STR.**
 
 ## Karambit, 'Forge Talon' pattern
 
@@ -757,7 +757,7 @@ Real blades done as Forge patterns. **Weight sets Handling and chains** (codex G
 
 ## Claymore greatsword, 'Forge Cairn' pattern
 
-**Claymore greatsword, 'Forge Cairn' pattern** (uncommon, 4 TV; based on the claymore; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Heavy (two-handed):** Handling -2, chains of 2, STR. **Long reach:** **+1 to strike first,** and **up to 7 m between swings, not 5.**
+**Claymore greatsword, 'Forge Cairn' pattern** (uncommon, 4 TV; based on the claymore; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Heavy (two-handed):** Handling -2, chains of 2, STR. **Long reach:** **+1 to strike first,** and **+2 m between swings.**
 
 ## Dadao two-handed sabre, 'Forge Broadback' pattern
 
@@ -805,7 +805,7 @@ The player's second list, day 48: the same weight rules as the Forge blades abov
 
 ## Raider axe
 
-**Raider axe** (common, 0.5 TV; based on a raider-made axe; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **A heavy, crude head:** **Strength behind the blow at STR 40+, not 50+;** **a natural 1 throws the head off** (a beat to fix).
+**Raider axe** (common, 0.5 TV; based on a raider-made axe; the player's pick, Ash on Ostrava day 48; numbers the DM's). **Medium:** Handling 0, chains of 2. **A heavy, crude head:** **Strength behind the blow needs 10 less STR;** **a natural 1 throws the head off** (a beat to fix).
 
 ## Katana, 'Forge Dusk' pattern
 

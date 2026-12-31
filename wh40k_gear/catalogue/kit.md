@@ -1034,11 +1034,10 @@ switches only. With a gun and a blade both out, the one used that beat counts.
 - **Skeletonized haft** (regular, uncommon, 1.5 TV; axes, hammers, maces, mauls; haft slot): holes bored through the
   haft: **Handling +2.** **A natural 1 on a swing or parry cracks it:** Handling 0 and -1 on swings until it's fixed.
 - **Shortened haft** (regular, common, 0.5 TV; two-handed weapons; haft slot): cut down: **Handling +2;** less leverage:
-  **Strength behind the blow needs STR 60+, not 50+.**
+  **Strength behind the blow needs 10 more STR.**
 - **Counterweight pommel** (regular, common, 1 TV; blades and chainswords; pommel slot, so no spiked pommel or cord): moves
   the balance back to the hand: **Handling +1.**
-- **Weighted head** (regular, uncommon, 2 TV; blunt weapons; head slot): more mass: **Handling -2;** **Strength behind
-  the blow at STR 40+, not 50+.**
+- **Weighted head** (regular, uncommon, 2 TV; blunt weapons; head slot): more mass: **Handling -2;** **Strength behind the blow needs 10 less STR.**
 - **Lightened chain bar** (regular, uncommon, 2 TV; chain weapons; bar slot): a drilled bar and a lighter tooth carrier:
   **Handling +1; -1 on Saw Lock's STR contest.**
 
