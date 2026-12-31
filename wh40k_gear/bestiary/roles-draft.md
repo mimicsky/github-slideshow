@@ -32,31 +32,30 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 7. Zoner: DONE, in roles.md (day 60)
 
-## 8. Decoy (written up; waiting on his yes; 'so like a good or bad decoy?')
+## 8. Decoy (redone with his changes; waiting on his yes)
 
-**Who has it:** commoners, cultists, raiders, pirates, traitor elites, and allies.
+**Who has it:** commoners, cultists, raiders, pirates, traitor elites.
 
-**Look:** Something bright on them that nobody else would wear to a fight: a red scarf, a stolen officer's coat, a silly hat. A whistle on a string, pockets full of noise (crackers, a bell, a horn).
-Loud. A good one dances about and grins. A bad one's sweating, with last week's bandage still on.
+**Look:** Something bright tied on so you can't miss them: a red rag, a strip of hazard tape, an officer's coat three sizes too big. Bare feet or somebody else's boots, rope marks on the
+wrists. Keeps looking back over a shoulder at whoever sent them out. Lips moving the whole time.
 
-Gets shot at for a living.
+**Most of them never chose it (the player: 'like he's forced to do it, like the bomb zealots').** Prisoners, slaves, penitents and cowards, pushed out in front so somebody shoots at them.
 
-- **Good or bad, roll it first, a d6:** **1-3 a bad one, 4-6 a good one** (poor: 1 off the die; rich or wealthy: 1 on it).
-- **"Over here!" (the short move):** they stand up, no cover, and make a scene at one group. **Next beat that group shoots at the decoy and nobody else.**
-  - **A good one has to sell it: d20 + CHA + 3 against their WIS.** While they're at it **they're +2 harder to hit,** and a group that misses them with everything is -1 the beat after.
-  - **A bad one never has to roll: they're such an easy shot that nobody can resist it.** But shots at them are +2.
-- **The dummy (a good one only, once a fight):** a coat and a hat on a stick. The next string at them goes into it instead.
-- **The weakness:** no cover while they're doing it, and it does nothing to anybody who can't see or hear them.
+- **Pushed out (the short move):** out into the open, no cover, running about where everybody can see. **The nearest group rolls WIS against 13: a fail, and next beat they shoot at the decoy and nobody else.** Running
+  scared, they're +2 harder to hit.
+- **The helmet (the player):** **from full cover they stick a helmet out on a stick, for free. Whoever's watching that spot rolls WIS against 13: a fail, and their string goes into the helmet.** A group that's fallen for it once
+  doesn't fall for it again.
+- **They want out:** **+3 to talk one into lying down or giving up,** and when whoever's in charge of them goes Down they quit on the spot.
+- **The weakness:** no armour, no cover when they're out there, and nothing to fight with worth having.
+- **One that lives talks:** they've seen the camp, and they know who sent them.
 
-*Side note: when a commoner decoy goes Down their friends get mad: +1 on everything next beat.*
+*Side note: raider and pirate decoys are prisoners and slaves.* *Raiders string a trip wire between you and them.* *Pirates dress them up as one of yours and make them shout orders on your vox: **WIS 7** (the player: you'd have
+to be pretty dumb), or somebody does it with their short move.*
 
-*Side note: a cultist decoy wants it: they don't drop till the end of the beat that kills them, and they laugh the whole time.*
+*Side note: a commoner decoy drew the short straw. When they go Down their friends get mad: +1 on everything next beat.*
 
-*Side note: raider decoys stand behind their own trip wire. Go and get them and you find it.*
+*Side note: a cultist decoy is the only kind that wants it: there's no talking them down, and they don't drop till the end of the beat that kills them.*
 
-*Side note: pirate decoys dress up as one of yours and shout orders on your vox: WIS 12, or somebody does what they said with their short move.*
+*Side note: a traitor elite decoy is a condemned soldier who's been promised his life if he does it right: +2 on the WIS numbers.*
 
-*Side note: traitor elite decoys are always good ones, and they dress as the officer.*
-
-**Role weapons:** Laspistol (common); autopistol (common); stub revolver (common); riot shield and a laspistol (uncommon); machine pistol (uncommon); hellpistol and a refractor
-field (rare). Always with crackers and a smoke grenade.
+**Role weapons (the player: weak ones or melee only):** Stub pistol, pipe pistol, trench club, hive shank, scrap axe (all common); hunting spear, an old laspistol (uncommon). Never anything better, whatever their side's got.
