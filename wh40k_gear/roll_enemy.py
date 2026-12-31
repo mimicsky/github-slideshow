@@ -324,7 +324,7 @@ ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fi
 # weapon (the preset kit's first piece) and randomises the off weapon.
 ALLY_ONLY = {"battle priest": ("traitor_elite",)}  # on a league's list only for allies: roll_ally.py (day 60)
 ROLE_GOD = {"witch hunter": "khorne"}  # classes only one god's cultists have (day 60)
-ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger", "blademaster"}
+ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger", "blademaster", "decoy"}
 # Role weapons (the player, day 47): a random kit's guaranteed weapon comes from the role's list, by wealth.
 from role_weapons import ROLE_WEAPONS
 OGRYN_KIT = re.compile(r"^(Renegade )?Ogryn\b|^Ogryn |Bullgryn")
@@ -543,6 +543,8 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
+    if role == "decoy":  # the player, day 60: weak weapons or melee only
+        print("   ++ PUSHED OUT: that one weapon and nothing else: no armour, no finds, no attachments, whatever's rolled here; most never chose it")
     if role == "zoner":  # day 60: the blades are always theirs, whatever kit they rolled
         print("   ++ BLADES (always, on top of the fit): eight of what they throw (their role's weapon); the zone and the good arm are for these only, a gun's for too far or for when they're gone")
     if role == "commando":  # day 60: what's in all those pouches, whatever kit they rolled

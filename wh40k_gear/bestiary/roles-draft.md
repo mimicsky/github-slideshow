@@ -32,30 +32,41 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 7. Zoner: DONE, in roles.md (day 60)
 
-## 8. Decoy (redone with his changes; waiting on his yes)
+## 8. Decoy: DONE, in roles.md (day 60)
 
-**Who has it:** commoners, cultists, raiders, pirates, traitor elites.
+## 9. Rider (written up; waiting on his yes; 'bike, horse, vehicle')
 
-**Look:** Something bright tied on so you can't miss them: a red rag, a strip of hazard tape, an officer's coat three sizes too big. Bare feet or somebody else's boots, rope marks on the
-wrists. Keeps looking back over a shoulder at whoever sent them out. Lips moving the whole time.
+**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites, and allies.
 
-**Most of them never chose it (the player: 'like he's forced to do it, like the bomb zealots').** Prisoners, slaves, penitents and cowards, pushed out in front so somebody shoots at them.
+**Look:** Dust up to the eyebrows and clean circles where the goggles were, a scarf, a long coat split up the back, bow legs. Walks badly. Talks to the thing they ride more than to people, and pats it
+when it's done well. Smells of fuel, or of horse.
 
-- **Pushed out (the short move):** out into the open, no cover, running about where everybody can see. **The nearest group rolls WIS against 13: a fail, and next beat they shoot at the decoy and nobody else.** Running
-  scared, they're +2 harder to hit.
-- **The helmet (the player):** **from full cover they stick a helmet out on a stick, for free. Whoever's watching that spot rolls WIS against 13: a fail, and their string goes into the helmet.** A group that's fallen for it once
-  doesn't fall for it again.
-- **They want out:** **+3 to talk one into lying down or giving up,** and when whoever's in charge of them goes Down they quit on the spot.
-- **The weakness:** no armour, no cover when they're out there, and nothing to fight with worth having.
-- **One that lives talks:** they've seen the camp, and they know who sent them.
+- **What they're on, a d6** (the story can say instead):
 
-*Side note: raider and pirate decoys are prisoners and slaves.* *Raiders string a trip wire between you and them.* *Pirates dress them up as one of yours and make them shout orders on your vox: **WIS 7** (the player: you'd have
-to be pretty dumb), or somebody does it with their short move.*
+| d6 | Mount | How fast | What it takes |
+| --- | --- | --- | --- |
+| 1-3 | **A bike** | ~60 m a beat | hull 2, as a light vehicle; or shoot the rider off it |
+| 4-5 | **A horse** (a cultist's isn't one any more) | ~40 m a beat, and it jumps walls | 40 HP, no armour |
+| 6 | **A buggy** with a heavy gun and somebody on it | ~60 m a beat | hull 3; the fight's light vehicle (vehicles.md) |
 
-*Side note: a commoner decoy drew the short straw. When they go Down their friends get mad: +1 on everything next beat.*
+- **Fast:** **+3 harder to hit while they're moving,** as anything that fast is.
+- **In the saddle:** **no penalty for shooting on the move,** one-handed guns only (or the buggy's own).
+- **Ride them down:** the main thing, somebody in their way: **a DEX dodge against the rider's d20 + DEX + 2, or 10 HP and flat on their back. With a blade out, its own damage on top.** They're past and gone the same beat: nobody gets a swing back.
+- **The weakness:** **any hit that takes 10 HP or more off the rider: DEX 12, or they're off it,** flat, and 5 HP down. On foot they're nobody special. **Stairs, doors, trenches and razor wire stop them dead.**
 
-*Side note: a cultist decoy is the only kind that wants it: there's no talking them down, and they don't drop till the end of the beat that kills them.*
+*Side note: a commoner rider knows every ditch round here: their first charge comes from where nobody was looking.*
 
-*Side note: a traitor elite decoy is a condemned soldier who's been promised his life if he does it right: +2 on the WIS numbers.*
+*Side note: a cultist's horse isn't one any more: 60 HP, and it bites whoever's next to it every beat, 2d6 + 3.*
 
-**Role weapons (the player: weak ones or melee only):** Stub pistol, pipe pistol, trench club, hive shank, scrap axe (all common); hunting spear, an old laspistol (uncommon). Never anything better, whatever their side's got.
+*Side note: raiders ride two to a bike: the one on the back's got their own gun.*
+
+*Side note: pirate riders throw a hook on a chain: STR 13, or you're dragged 20 m behind them.*
+
+*Side note: traitor soldier riders are cavalry, with hunting lances. The first charge is the one to worry about.*
+
+*Side note: traitor elite riders never come straight at you: the first shot of every string is from a side with no cover.*
+
+**New gear with it:** hunting lance (uncommon, 200 Thrones): a long spear with a charge in the tip. One hit from a charge sets it off: 4d6 + 8, AP 14. After that it's a spear. A bike (uncommon, 2,000). A horse
+(common, 500).
+
+**Role weapons:** Sawn-off shotgun (common); autopistol and a cutlass (common); stub revolver and a sabre (common); hunting lance and a laspistol (uncommon); machine pistol (uncommon); hellpistol and a power sword (rare).

@@ -1470,6 +1470,36 @@
      "Scrap throwing knives (set of 8) + stub pistol",
      "C"
     ]
+   ],
+   "decoy": [
+    [
+     "Stub pistol",
+     "C"
+    ],
+    [
+     "Pipe pistol (scrap)",
+     "C"
+    ],
+    [
+     "Trench club",
+     "C"
+    ],
+    [
+     "Hive shank (scrap knife)",
+     "C"
+    ],
+    [
+     "Scrap axe",
+     "C"
+    ],
+    [
+     "Hunting spear",
+     "U"
+    ],
+    [
+     "Laspistol (old, half a pack)",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -3109,6 +3139,36 @@
      "Tactical hand axes, 'Fenris' pattern (set of 6) + autopistol + 2 tin-can bombs",
      "U"
     ]
+   ],
+   "decoy": [
+    [
+     "Stub pistol",
+     "C"
+    ],
+    [
+     "Pipe pistol (scrap)",
+     "C"
+    ],
+    [
+     "Trench club",
+     "C"
+    ],
+    [
+     "Hive shank (scrap knife)",
+     "C"
+    ],
+    [
+     "Scrap axe",
+     "C"
+    ],
+    [
+     "Hunting spear",
+     "U"
+    ],
+    [
+     "Laspistol (old, half a pack)",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -4668,6 +4728,36 @@
     [
      "Scrap throwing knives (set of 8) + laspistol",
      "C"
+    ]
+   ],
+   "decoy": [
+    [
+     "Stub pistol",
+     "C"
+    ],
+    [
+     "Pipe pistol (scrap)",
+     "C"
+    ],
+    [
+     "Trench club",
+     "C"
+    ],
+    [
+     "Hive shank (scrap knife)",
+     "C"
+    ],
+    [
+     "Scrap axe",
+     "C"
+    ],
+    [
+     "Hunting spear",
+     "U"
+    ],
+    [
+     "Laspistol (old, half a pack)",
+     "U"
     ]
    ]
   },
@@ -6970,6 +7060,36 @@
      "Hunting spears (set of 4) + stub pistol",
      "C"
     ]
+   ],
+   "decoy": [
+    [
+     "Stub pistol",
+     "C"
+    ],
+    [
+     "Pipe pistol (scrap)",
+     "C"
+    ],
+    [
+     "Trench club",
+     "C"
+    ],
+    [
+     "Hive shank (scrap knife)",
+     "C"
+    ],
+    [
+     "Scrap axe",
+     "C"
+    ],
+    [
+     "Hunting spear",
+     "U"
+    ],
+    [
+     "Laspistol (old, half a pack)",
+     "U"
+    ]
    ]
   }
  },
@@ -8343,6 +8463,36 @@
     [
      "Seeker shurikens, Mechanicus pattern (set of 6) + hellpistol",
      "R"
+    ]
+   ],
+   "decoy": [
+    [
+     "Stub pistol",
+     "C"
+    ],
+    [
+     "Pipe pistol (scrap)",
+     "C"
+    ],
+    [
+     "Trench club",
+     "C"
+    ],
+    [
+     "Hive shank (scrap knife)",
+     "C"
+    ],
+    [
+     "Scrap axe",
+     "C"
+    ],
+    [
+     "Hunting spear",
+     "U"
+    ],
+    [
+     "Laspistol (old, half a pack)",
+     "U"
     ]
    ]
   },

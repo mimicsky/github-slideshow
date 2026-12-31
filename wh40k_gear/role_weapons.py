@@ -109,6 +109,7 @@ ROLE_WEAPONS = {
  "skull-master": [("Lascarbine", "C"), ("Autogun", "C"), ("Laspistol and a repair kit", "C"), ("Autopistol and a vox-caster", "U"), ("Recon lascarbine, folding stock", "U"), ("Hellpistol and a repair kit", "R")],
  "commando": [("Lascarbine", "C"), ("Stamped submachine gun, 'Ironside Munitorum Mk I' pattern", "C"), ("Combat shotgun, semi-auto", "U"), ("Boarding SMG, Navy 'Ironside Gyre' pattern", "U"), ("Hellgun, Accatran", "R")],
  "zoner": [("Scrap throwing knives (set of 8)", "C"), ("Hunting spears (set of 4)", "C"), ("Plasteel throwing knives, 'Callidus' pattern (set of 8)", "U"), ("Tactical hand axes, 'Fenris' pattern (set of 6)", "U"), ("Seeker shurikens, Mechanicus pattern (set of 6)", "R"), ("Collapsing spears, 'Ordo Sicarius' pattern (set of 3)", "R")],
+ "decoy": [("Stub pistol", "C"), ("Pipe pistol (scrap)", "C"), ("Trench club", "C"), ("Hive shank (scrap knife)", "C"), ("Scrap axe", "C"), ("Hunting spear", "U"), ("Laspistol (old, half a pack)", "U")],
 }
 
 
