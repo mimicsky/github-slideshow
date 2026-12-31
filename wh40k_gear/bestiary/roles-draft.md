@@ -1,3 +1,5 @@
+**ALL TEN DONE, one by one with the player, day 60; in roles.md, enemies.json, role_weapons.py and the roller. Kept for the record**
+
 # DRAFT for the player's review (day 60): 10 new specialist classes
 
 **All ten have his yes as ideas (day 60); each gets written up and settled on its own, in order.**
@@ -36,32 +38,4 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 9. Rider: DONE, in roles.md (day 60)
 
-## 10. Executioner (written up; waiting on his yes)
-
-**The DM's slip: the Mauler is already an executioner** (a hood, a big axe, never says a word), and the first pitch was too close to it. So this one's the other kind: tidy, and after the ones who are already Down.
-
-**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites.
-
-**Look:** Clean. That's what's wrong with them: a pressed black coat, white gloves, polished boots, combed hair, a little book with names in it. Says the same few quiet words every time. Wipes
-the blade after, and folds the cloth.
-
-Everybody else leaves the Down ones for later. This one came for them.
-
-- **Goes for the Down:** if somebody on the other side's Down and they can get there, that's where they're going.
-- **The raise and the drop:** **the main thing, standing over somebody Down: the blade goes up. On their next turn it comes down, and that person's dead. No roll, no save, the Light too** (finished off: codex, Breaking and Down). **You've got one beat.**
-  Any hit that hurts them, a parry, a shove, or dragging the Down one away stops it, and they have to start again.
-- **Everybody saw that:** when it drops, or when they put somebody Down with a swing, everybody on the other side who saw it: **WIS 13, or -1 on everything next beat;** a group that can break checks for it on the spot. Once a fight.
-- **A heavy hand:** a swing with the two-hander does 5 more HP.
-- **The weakness:** slow. **+2 to dodge or parry them,** they walk everywhere, and they never shoot.
-
-*Side note: a commoner one's the village hangman, and hates the job: +3 to talk them out of it.*
-
-*Side note: a cultist one takes heads for their god: if one drops, the whole cult's +1 for the rest of the fight.*
-
-*Side note: raider and pirate ones use it to bargain: the blade goes up, and somebody shouts for you to put your guns down.*
-
-*Side note: a traitor soldier one starts with their own: anybody on their side who runs goes first, so nobody does.*
-
-*Side note: a traitor elite one doesn't waste time: +5 m on the short move, and a pistol does the job from there if they can't reach.*
-
-**Role weapons:** Dadao, 'Forge Broadback' (common); claymore, 'Forge Cairn' (uncommon); bastard sword, 'Forge Warden' (uncommon); two-handed chainsword, 'Requiem' (rare); power odachi, 'Eversor' (rare).
+## 10. Executioner: DONE, in roles.md (day 60)

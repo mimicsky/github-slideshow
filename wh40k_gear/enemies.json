@@ -1506,6 +1506,16 @@
      "Autopistol + cutlass",
      "C"
     ]
+   ],
+   "executioner": [
+    [
+     "Dadao two-handed sabre, 'Forge Broadback' pattern",
+     "C"
+    ],
+    [
+     "Claymore greatsword, 'Forge Cairn' pattern",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -3181,6 +3191,16 @@
      "Autopistol + sawn-off shotgun",
      "C"
     ]
+   ],
+   "executioner": [
+    [
+     "Dadao two-handed sabre, 'Forge Broadback' pattern",
+     "C"
+    ],
+    [
+     "Claymore greatsword, 'Forge Cairn' pattern",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -4776,6 +4796,16 @@
     [
      "Autopistol + cutlass, a hook on a chain",
      "C"
+    ]
+   ],
+   "executioner": [
+    [
+     "Dadao two-handed sabre, 'Forge Broadback' pattern",
+     "C"
+    ],
+    [
+     "Bastard sword, 'Forge Warden' pattern",
+     "U"
     ]
    ]
   },
@@ -6396,6 +6426,16 @@
      "Hunting lance + laspistol + officer's sabre",
      "C"
     ]
+   ],
+   "executioner": [
+    [
+     "Dadao two-handed sabre, 'Forge Broadback' pattern",
+     "C"
+    ],
+    [
+     "Bastard sword, 'Forge Warden' pattern",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -7118,6 +7158,12 @@
    "rider": [
     [
      "Hunting spear + sawn-off shotgun",
+     "C"
+    ]
+   ],
+   "executioner": [
+    [
+     "Dadao two-handed sabre, 'Forge Broadback' pattern",
      "C"
     ]
    ]
@@ -8532,6 +8578,16 @@
     ],
     [
      "Hellpistol + power sword",
+     "R"
+    ]
+   ],
+   "executioner": [
+    [
+     "Claymore greatsword, 'Forge Cairn' pattern + hellpistol",
+     "U"
+    ],
+    [
+     "Power odachi, 'Eversor' pattern + hellpistol",
      "R"
     ]
    ]

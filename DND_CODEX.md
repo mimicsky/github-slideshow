@@ -423,7 +423,7 @@ hits that get through.
   past ~15 m, the nailer past ~5 m and the junk shotgun past ~8 m.**
 
 **Some roles and gear add more, so check them** (each in its own entry):
-- **More HP than most:** **Zealot 60**, **Skitarius 60**, **Brute, mutant, mutant charger and Ogryn 70** (settled by the player, day 48),
+- **More HP than most:** **Zealot 60**, **Skitarius 60**, **Executioner 60**, **Brute, mutant, mutant charger and Ogryn 70** (settled by the player, day 48),
   **human bosses 70**, **monster bosses 90**. All in `wh40k_gear/bestiary/roles.md` and `bosses.md`. **At 41 and up anybody's Fine,
   31-40 Grazed; neither has a penalty.** **Monster bosses** keep their own stage names (bosses.md) and **take no state
   penalties** unless their entry says so (DM's default, day 48).

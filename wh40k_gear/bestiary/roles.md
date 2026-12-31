@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Zoner](#zoner) · [Decoy](#decoy) · [Rider](#rider) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Commando](#commando) · [Zoner](#zoner) · [Decoy](#decoy) · [Rider](#rider) · [Executioner](#executioner) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -1137,6 +1137,33 @@ when it's done well. Smells of fuel, or of horse.
 
 **Their gear:** Hunting lance (catalogue melee.md); a bike or a horse (vehicles.md, Bikes and horses).
 
+## Executioner
+
+**Who has it:** commoners, cultists, raiders, pirates, traitor soldiers, traitor elites. (The player's yes, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** Clean. That's what's wrong with them: a pressed black coat, white gloves, polished boots, combed hair, a little book with names in it. Says the same few quiet words every time. Wipes the blade
+after, and folds the cloth. The rest of them make room.
+
+**Second in command, or the main muscle of the group (the player).** Everybody else leaves the Down ones for later. This one came for them. (Not the Mauler: that's the hood and the axe, and it never says a word.)
+
+- **Goes for the Down:** somebody on the other side's Down and they can get there: that's where they're going, whoever else is shooting at them.
+- **One swing (the player: 'anyone can shoot them one more time to kill them, so if he's over them he can hit them, no beat to save them'):** **over somebody Down, one swing of the chain and they're dead: no roll, no save, no beat to stop it, the
+  Light too** (codex, Breaking and Down). **Armour doesn't help them:** it goes in at the neck. The swing that puts somebody Down and the one that kills them can be the same chain.
+- **Second in command:** **when the leader goes Down they take over, and the group doesn't check for a break over it.** No leader, and they're the one in charge.
+- **The muscle:** **+10 HP, and every swing does 5 more HP.**
+- **Everybody saw that:** once a fight, when they kill somebody or put them Down with a swing, everybody on the other side who saw it: **WIS 13, or -1 on everything next beat;** a group that can break checks for it on the spot.
+- **The weakness:** slow. **+2 to dodge or parry them,** they walk everywhere (no sprint), and they never shoot. Stop them on the way: that's the only time you get.
+
+*Side note: a commoner one's the village hangman, and hates the job: **+3 to talk them out of it.***
+
+*Side note: a cultist one takes heads for their god: **if one drops, the whole cult's +1 for the rest of the fight.***
+
+*Side note: raider and pirate ones would sooner bargain: **the blade's on somebody's neck, and a voice tells you to put your guns down.** You've got till their next turn.*
+
+*Side note: a traitor soldier one starts with their own: **anybody on their side who runs goes first, so nobody does.***
+
+*Side note: a traitor elite one doesn't waste time: **+5 m on the short move, and a pistol does the job if they can't reach.***
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1477,3 +1504,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **zoner:** Scrap throwing knives (set of 8) (common); Hunting spears (set of 4) (common); Plasteel throwing knives, 'Callidus' pattern (set of 8) (uncommon); Tactical hand axes, 'Fenris' pattern (set of 6) (uncommon); Seeker shurikens, Mechanicus pattern (set of 6) (rare); Collapsing spears, 'Ordo Sicarius' pattern (set of 3) (rare)
 - **decoy:** Stub pistol (common); Pipe pistol (scrap) (common); Trench club (common); Hive shank (scrap knife) (common); Scrap axe (common); Hunting spear (uncommon); Laspistol (old, half a pack) (uncommon)
 - **rider:** Sawn-off shotgun (common); Autopistol and a cutlass (common); Stub revolver and an officer's sabre (common); Hunting lance and a laspistol (uncommon); Machine pistol, 'Solid Hornet' pattern (uncommon); Hellpistol and a power sword (rare)
+- **executioner:** Dadao two-handed sabre, 'Forge Broadback' pattern (common); Claymore greatsword, 'Forge Cairn' pattern (uncommon); Bastard sword, 'Forge Warden' pattern (uncommon); Two-handed chainsword, 'Requiem' pattern (rare); Power odachi, 'Eversor' pattern (rare)
