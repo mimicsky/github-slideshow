@@ -52,4 +52,6 @@ Fights with their skulls and stays out of the way.
 
 *Side note: the Light's (an ally's) leaves one on watch all night. Nobody gets near what it's watching without them waking up.*
 
+**As loot:** the skulls are bound to them and fly for nobody else until a tech-adept rebinds one (a day each; a cultist's never).
+
 **Role weapons:** always the two skulls and a spare, with a laspistol (common), an autopistol (common), a carbine (uncommon) or a hellpistol (rare).
