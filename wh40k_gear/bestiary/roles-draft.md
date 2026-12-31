@@ -18,28 +18,32 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 | 9 | **Rider** | a bike, a horse or a vehicle (the player) | very fast (+3 to hit him), shoots on the move with no penalty, and a charge that lands knocks them flat |
 | 10 | **Executioner** | a big two-handed blade and an audience | once a fight, somebody he puts Down in front of their friends makes that group check for a break on the spot |
 
-## 1. Witch hunter (written up; waiting on his yes)
+## 1. Witch hunter: DONE, in roles.md (day 60)
 
-**Who has it:** commoners, traitor elites, Khorne's cultists (no other god's), and allies (the Ordo Hereticus, the Ecclesiarchy).
+## 2. Battle priest (written up; waiting on his yes)
 
-**Look:** A long dark coat with the collar up, a tall buckled hat gone soft with rain, strips of prayer pinned inside the coat, silver charms on
-a string, a pouch of salt on the belt. Smells of smoke. Asks your name, then asks it again an hour later. Never jokes about witches, and never looks away first.
+**Who has it:** commoners, cultists (a priest of their own god), traitor soldiers, and allies (the Ecclesiarchy, a regiment's priest).
 
-Finds witches and ends them. Patient about everything else.
+**Look:** Robes hitched up into the belt for running, a heavy book on a chain, a shaved head with a dirty bandage round it, candle wax on the
+sleeves and burnt fingertips. Sings out of tune and doesn't care. Blesses everything: guns, doors, soup. Kneels down by the dying even when it's stupid to.
 
-- **Witch first:** **+2 to hit psykers, daemons and the blessed; +1 on anybody else with a god's mark or heretical gear on them.**
-- **Warded:** **they and anybody within ~2 m get +2 on saves against a psyker's powers, and an aimed power needs 2 more to hit them.**
-- **No charge gets finished:** **any hit on a psyker breaks the power they're charging,** even one their armour or a warp ward stops.
-- **They can smell it:** a minute with somebody, **d20 + WIS + 2 against 13: a psyker, touched by the warp, or clean.** +2 to find anything tainted in a room.
-- **The weakness:** **with a witch in sight they go for the witch and nobody else.** An order can pull them off; they're -1 that beat.
+Not the one who shouts at the enemy (that's the zealot). This one looks after their own.
 
-*Side note: commoner witch hunters see witches everywhere. Once a fight they point at one of yours, and the whole crowd goes for that one next beat.*
+- **The prayer (the short move; it lasts till their next one):** out loud, for everybody on their side within ~15 m. They pick one:
+  **Courage:** +1 against fear and on break checks. **Shelter:** +1 on saves against the warp, plague and possession. **Wrath:** +1 on melee swings.
+- **Hold on:** **once a fight they call somebody's name, and that person rolls a failed save again.**
+- **Seals:** between fights a loyal one can bless a purity seal, two before a mission, for people they judge worthy; and when somebody's deed-seal
+  tally is full, they're the one who gives it.
+- **The weaknesses:** **no good on a quiet job** (they pray out loud, always), and **when somebody near them goes Down they go to them,** bullets or not.
+  Gas them, gag them or put them Down and the prayer stops.
 
-*Side note: traitor elite witch hunters used to serve the Ordo. They go for whoever's wearing the rosette, and they're +2 to resist an interrogation.*
+*Side note: a cultist one prays to their own god. When they go Down, everybody who was under the prayer is -1 next beat.*
 
-*Side note: Khorne's hate witches more than they hate you: they'll stop shooting at you to kill another god's psyker, their own side or not.*
+*Side note: a commoner one only fights to keep their flock alive: +2 to talk them into stopping.*
 
-*Side note: the Light's (an ally's) helps in the cells: +2 to catch a cultist or a psyker in a lie.*
+*Side note: a traitor one was a regiment's priest once, and knows the old prayers. Anybody loyal who hears them: WIS 12, or -1 on their next roll, once a fight.*
 
-**Role weapons:** Stub revolver and a longsword (common); Torch-pistol (common); Hunting stub rifle with an old scope (common); Lever-action 'Ironside Frontier'
-(uncommon); Hand flamer (uncommon); Crossbow, 'Hunter Windlass' (uncommon); Stake crossbow, 'Hunter Condemnor' (rare); Condemnor boltgun, 'Throne Inquest' (rare).
+*Side note: the Light's (an ally's) hears confessions aboard: once a day, somebody who's carrying something sheds it, or it comes out.*
+
+**Role weapons:** Laspistol and a chainsword (common); Combat shotgun, pump (common); Steel mace, Munitorum pattern (common); Morning star, Militarum
+pattern (uncommon); Ecclesiarchy 'cleansing' flamer (uncommon); Eviscerator (rare); Blessed power maul (rare).

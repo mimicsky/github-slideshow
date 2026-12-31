@@ -1428,6 +1428,16 @@
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
     ]
+   ],
+   "witch hunter": [
+    [
+     "Chain axe + torch-pistol (scrap hand flamer)",
+     "C"
+    ],
+    [
+     "Chainsword + hand flamer",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -6784,6 +6794,16 @@
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
     ]
+   ],
+   "witch hunter": [
+    [
+     "Witch-finder: torch-pistol (scrap hand flamer) + stub revolver, a pouch of salt",
+     "C"
+    ],
+    [
+     "Witch-finder: hunting stub rifle with an old scope + combat knife, a pouch of salt",
+     "C"
+    ]
    ]
   }
  },
@@ -8087,6 +8107,16 @@
     [
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
+    ]
+   ],
+   "witch hunter": [
+    [
+     "Hand flamer + officer's sabre",
+     "U"
+    ],
+    [
+     "Condemnor boltgun, 'Throne Inquest' pattern + combat knife",
+     "R"
     ]
    ]
   },

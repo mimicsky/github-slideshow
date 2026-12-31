@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -874,6 +874,32 @@ in melee, and they leave cover to charge.*
 *Side note: traitor elite zealots are disciplined fanatics: +1 in melee, and they
 hold any ground they're told to hold.*
 
+## Witch hunter
+
+**Who has it:** commoners, traitor elites, Khorne's cultists (no other god's), and allies (the Ordo Hereticus, the Ecclesiarchy). (The player's yes, Ash on
+Ostrava day 60; numbers the DM's.)
+
+**Look:** A long dark coat with the collar up, a tall buckled hat gone soft with rain, strips of prayer pinned inside the coat, silver charms on a string, a pouch
+of salt on the belt. Smells of smoke. Asks your name, then asks it again an hour later. Never jokes about witches, and never looks away first.
+
+Finds witches and ends them. Patient about everything else.
+
+- **Witch first:** **+2 to hit psykers, daemons and the blessed; +1 on anybody else with a god's mark or heretical gear on them.**
+- **Warded:** **they and anybody within ~2 m get +2 on saves against a psyker's powers, and an aimed power needs 2 more to hit them.**
+- **No charge gets finished:** **any hit on a psyker breaks the power they're charging,** even one their armour or a warp ward stops.
+- **They can smell it:** a minute with somebody, **d20 + WIS + 2 against 13: a psyker, touched by the warp, or clean.** One try a person. It finds the
+  warp, not lies: an ordinary cultist with nothing on him reads clean. **+2 to find anything tainted in a room.**
+- **The weakness:** **with a witch in sight they go for the witch and nobody else.** An order can pull them off; they're -1 that beat.
+
+*Side note: commoner witch hunters see witches everywhere. **Once a fight they point at one of yours, and the whole crowd goes for that one next beat.***
+
+*Side note: traitor elite witch hunters used to serve the Ordo. **They go for whoever's most in charge, at +1 to hit them** (the player, day 60: it was
+whoever wears the rosette), and they're +2 to resist an interrogation.*
+
+*Side note: Khorne's hate witches more than they hate you: **they'll stop shooting at you to kill another god's psyker,** their own side's or not.*
+
+*Side note: the Light's (an ally's) helps in the cells: **+2 to catch a cultist or a psyker in a lie.***
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1205,3 +1231,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **veteran:** Lasgun (common); Autogun (common); Combat shotgun, pump (common); Hunting rifle with an old scope (common); Lascarbine (uncommon); Hellgun (uncommon); Scoped autogun (uncommon); Hellgun with a holo sight (rare); Long-las with a scope (rare); Lucius-pattern 'Breach Ironclad' shotgun (rare); Catachan shotgun (rare); Lasgun, Agripinaa (uncommon); Lascarbine, Accatran Mk VI (uncommon); Lasgun, Krieg pattern (uncommon); Chainsword, Lucius heavy (rare); Las bullpup SMG, 'Kasr Volt' pattern (uncommon); Combi-plasma, 'Throne Twinfire' pattern (rare); Combi-flamer, 'Throne Twinfire' pattern (rare); Boltgun, Locke Mk IIb 'Spearhead' (rare); Battle rifle, 'Siege Bulldog' pattern (rare); Hellgun, 'Hell Modular' pattern (rare); Battle rifle, 'Rampart Spear' pattern (rare); Battle rifle, 'Rampart Halberd' pattern (rare)
 - **vox:** Vox-caster (common); Vox-caster and an auspex (uncommon); Vox-caster and a spoof-tag (uncommon); Vox jammer (rare); Vox-caster and a recon lascarbine, folding stock (uncommon)
 - **zealot:** Chainsword (common); Chain axe (common); Flamer-torch (uncommon); Crusher, two-handed mace (uncommon); Power maul (rare); Eviscerator (rare); Ecclesiarchy 'cleansing' flamer (uncommon); Incinerator (rare); Stake crossbow, 'Hunter Condemnor' pattern (rare); Condemnor boltgun, 'Throne Inquest' pattern (rare); Sororitas boltgun (rare)
+- **witch hunter:** Stub revolver and a longsword (common); Torch-pistol (scrap hand flamer) (common); Hunting stub rifle with an old scope (common); Lever-action stub rifle, 'Ironside Frontier' pattern (uncommon); Hand flamer (uncommon); Crossbow, 'Hunter Windlass' pattern (uncommon); Stake crossbow, 'Hunter Condemnor' pattern (rare); Condemnor boltgun, 'Throne Inquest' pattern (rare)

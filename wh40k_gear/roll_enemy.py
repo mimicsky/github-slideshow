@@ -322,6 +322,7 @@ backers = set(random.sample(range(count), max(count // 5, 1))) if count >= 3 els
 ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fight with guns
 # Specialist kits (day 47): roles that are their kit always take the preset; a random kit keeps the role's desired
 # weapon (the preset kit's first piece) and randomises the off weapon.
+ROLE_GOD = {"witch hunter": "khorne"}  # classes only one god's cultists have (day 60)
 ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger", "blademaster"}
 # Role weapons (the player, day 47): a random kit's guaranteed weapon comes from the role's list, by wealth.
 from role_weapons import ROLE_WEAPONS
@@ -360,7 +361,7 @@ for n in range(count):
     role = None
     blessed = False
     main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
-    roles = list(P["specialists"]) + (["blessed"] if mk == "cultist" else [])
+    roles = [r for r in P["specialists"] if mk != "cultist" or ROLE_GOD.get(r, god) == god] + (["blessed"] if mk == "cultist" else [])
     if forced_role:  # role=NAME (day 53): every member takes the forced role
         if forced_role[0] not in P["specialists"]:
             sys.exit(f"no role '{forced_role[0]}' for {mk}; roles: {', '.join(P['specialists'])}")
