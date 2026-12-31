@@ -105,7 +105,7 @@ OTHER_GUN = re.compile(r"rifle|carbine|\bgun\b|shotgun|launcher|blaster|incinera
 NOT_CARRIED = re.compile(r"turret|sentry|gauntlet|wrist|bayonet|servo|^'|claws|limbs|\bcart\b")  # mounted, worn, or a body part
 BLUNT = re.compile(r"maul|mace|hammer|fist|glove|knuckle(?!.*(knife|blade))|club|baton|prod|flail|cosh|truncheon|bat\b|pry-bar|girder|morning star")
 LOOSE = re.compile(r"(?<!auto-)revolver|hand cannon|lever|break-action|bolt-action|hunting stub")
-WORN = re.compile(r"strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
+WORN = re.compile(r"throwing nets?\b|strapped|lashed|chained to|vest of|wired with|tanks? harness|wrapped|jump pack|lift pack|grav-chute|"
                   r"refractor|conversion field|\bward|amulet|charm|insignia|rosette|cloak|flight suit|greatcoat|carapace|"
                   r"\bplates?\b|flak|armour|\brags\b|chameleoline|servo|augmetic|machine body|quiver|claws|limbs|hound|\bdogs?\b|"
                   r"mastiff|beasts?|\brats\b|leash|\bcap\b")
@@ -118,7 +118,7 @@ AMMO = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|
                   r"(?:\bx?\d+|spare|extra) [\w' -]*?\b(pack|cell|canister|belt|mag|magazine|box|drum|missile)\b|speedloader|cylinder")
 GRENADE = re.compile(r"grenade|\bfrags?\b|\bkraks?\b|smoke|fire bottles?|fire bomb|pipe-bombs?|tin-can|cracker|gas bottle|"
                      r"melta bombs?|haywire|\bmines?\b")
-MINI = re.compile(r"stimm|\bdoses?\b|\bdrugs?\b|slaught|frenzon|quicksilver|antitoxin|dressings?|bandage|tourniquet|morphia|"
+MINI = re.compile(r"\bcuffs\b|stimm|\bdoses?\b|\bdrugs?\b|slaught|frenzon|quicksilver|antitoxin|dressings?|bandage|tourniquet|morphia|"
                   r"detonator|lock-?picks?|multi-key|spoof-tags?|vox-bead|lho|amasec|ration|candles|prayer[- ]?book|grimoire|"
                   r"synthskin|salve|antitox|trip beam|wire kit|spice|id chits|\bseal\b|keys|gemstones|\bjar\b|cure-all|tonic|flare|dead-man's grip|garrotte|syringe spike")
 PLURAL_2 = re.compile(r"\b(rounds|shells|packs|cells|canisters|belts|mags|magazines|boxes|drums|missiles|darts|grenades|frags|kraks|"

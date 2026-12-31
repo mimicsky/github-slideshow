@@ -1448,6 +1448,12 @@
      "Priest of their god: spiked club (scrap) + hand flamer",
      "U"
     ]
+   ],
+   "catcher": [
+    [
+     "Two throwing nets + enforcer's truncheon, cuffs",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -3041,6 +3047,16 @@
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
     ]
+   ],
+   "catcher": [
+    [
+     "Two throwing nets + shock baton, cuffs",
+     "C"
+    ],
+    [
+     "Throwing net + grox-prod, cuffs",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -4554,6 +4570,16 @@
     [
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
+    ]
+   ],
+   "catcher": [
+    [
+     "Two throwing nets + shock baton, cuffs",
+     "C"
+    ],
+    [
+     "Throwing net + needle pistol with sleep darts, cuffs",
+     "U"
     ]
    ]
   },
@@ -8153,6 +8179,16 @@
     [
      "Priest: eviscerator + laspistol",
      "R"
+    ]
+   ],
+   "catcher": [
+    [
+     "Two throwing nets + shock maul, cuffs",
+     "U"
+    ],
+    [
+     "Throwing net + needle pistol with sleep darts, cuffs",
+     "U"
     ]
    ]
   },

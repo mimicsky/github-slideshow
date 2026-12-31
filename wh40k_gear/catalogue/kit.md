@@ -435,6 +435,17 @@ blade out into his swing: **a swing straight out of the sheath is +2 to hit and 
 no?'; numbers the DM's). **Carry gear, worn on the belt: 1 power sword or power knife.** Contacts in the throat and a las pack along
 the back: **the power cell of the blade in it fills itself: empty to full in ~10 minutes; a las pack in the sheath fills it 3 times.**
 
+## Throwing net
+
+**Throwing net** (uncommon, 1 TV; Munitorum, black market, Free Traders; with the Catcher, Ash on Ostrava day 60; numbers the DM's). Steel cord with lead weights round the edge, slung over a
+shoulder: it takes no carry room, two at most. **Thrown ~8 m as the main thing: d20 + DEX against the target's d20 + DEX. Caught: no moving, nothing two-handed, -2 on everything else.** Getting out is
+the main thing: a blade in hand cuts it, or STR 15. It doesn't hold anything Ogryn-sized, and a chain or power weapon goes through it for nothing. Picked up after, it's used again unless it was cut.
+
+## Cuffs
+
+**Cuffs** (common, 0.1 TV; Munitorum, black market, Free Traders; day 60). Plasteel, with a key. **Somebody Down, netted or held is cuffed with the short move, and there's no getting out
+of them alone (the player):** the key, or a chain or power blade in somebody else's hands, as their main thing. A mini. They don't fit an Ogryn.
+
 ## Belt side-pouch
 
 **Belt side-pouch** (common, 0.25 TV): two grenades or small kit, ready to grab.

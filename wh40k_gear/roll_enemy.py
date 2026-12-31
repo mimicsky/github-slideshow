@@ -188,7 +188,7 @@ STATS = {"cultist": ((10, 30), (10, 25)), "raider": ((15, 35), (15, 30)), "pirat
          "traitor": ((20, 35), (25, 40)), "traitor_elite": ((25, 45), (35, 50)),
          "commoner": ((10, 30), (10, 25)), "ork": ((35, 55), (10, 25))}  # orks: day 55
 STR_ROLES = {"brute", "berserker", "breacher", "bodyguard", "enforcer", "duelist", "zealot", "bomb zealot", "arbitrator",
-             "shield trooper", "mauler", "mutant charger"}
+             "shield trooper", "mauler", "mutant charger", "catcher"}
 DEX_ROLES = {"sniper", "grenadier", "assassin", "flamer", "demolitions", "jumper", "spotter", "tracker", "fighter pilot",
              "heavy gunner", "heavy team", "plasma gunner", "infiltrator", "gunslinger", "mortar team", "bow master"}
 def stats(role, skitarius=False, ogryn=False):

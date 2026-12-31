@@ -22,40 +22,33 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 2. Battle priest: DONE, in roles.md (day 60)
 
-## 3. Catcher (written up; waiting on his yes)
+## 3. Catcher: DONE, in roles.md (day 60)
 
-**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Arbites, bounty hunters).
+## 4. Combat engineer (written up; waiting on his yes)
 
-**Look:** Cuffs and coils of rope jingling on the belt, big scarred hands, a stained leather coat, a pocket full of cloth hoods. Talks softly, like you'd
-talk to a dog. Looks at people like they're guessing their weight.
+**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (the Guard's engineers).
 
-Wants everybody breathing. There's money in it, or a question, or something worse.
+**Look:** A welding mask pushed up on the forehead, burn holes in both sleeves, knee pads, chalk behind the ear, a tool belt that clanks. Knocks on a wall
+before leaning on it. Talks about a building like it's a person who's let them down.
 
-- **Alive (redone at the player's 'how? if they shoot somebody four times?'):** **it's the tools, not magic.** Nets, webs, batons, truncheons, sleep darts and bare hands stop at
-  Down, and nobody dies of those. **With a real gun they shoot legs:** the leg costs them nothing extra (anybody else is +1 to the number), it stops at Down as any
-  leg shot does, and they quit shooting when somebody drops. Shoot them in the chest four times and they're as dead as with anybody.
-- **The net:** **thrown ~8 m as their main thing, d20 + DEX + 2 against the target's d20 + DEX. Caught: no moving, nothing two-handed, -2 on everything else.** Out
-  of it: a main thing, with a blade in hand or on STR 15. They carry two. It doesn't hold anything Ogryn-sized.
-- **Good hands:** **+2 to grab, trip, throw or hold somebody.**
-- **Cuffs:** somebody Down, netted or held gets cuffed with **the short move. Once they're on, there's no getting out of them (the player):** no roll, no STR, no
-  picking it. Only somebody else gets them off: the key, or a chain or power blade, as their main thing.
-- **The drag:** **with somebody cuffed, they leave.** They haul them 10 m a beat, and if nobody stops them they're gone, and so's that person.
-- **The weakness:** **-1 with anything that's meant to kill,** and once they've got one they stop caring who wins.
+Demolitions takes cover away. This one puts it up. Everything here is their main thing.
 
-**Why they want somebody (the player asked, day 60: money, info, ransom?).** It says who they go for, and what happens to whoever's taken:
+- **Cover:** **half cover (+2) for two people, anywhere they're standing. A second beat on it makes it heavy (+4).** They carry two folding barricades; after that they need
+  something lying about to build with (crates, doors, a dead truck).
+- **Doors:** **welded shut** (a torch and two beats, a charge or a melta opens it), **or a locked one cut open.**
+- **Wire:** **~5 m of razor wire** across a gap. Crossing it is somebody's whole move, and 5 HP if they're in a hurry.
+- **Quick hands:** an auto-sentry, a tripod gun or a turret goes up with **the short move,** not the main thing.
+- **The weakness:** both hands are full: **no shooting in a beat they build, and the thing doesn't cover them till it's done.**
 
-| Who | Why | They go for | After |
-| --- | --- | --- | --- |
-| Raiders | **money:** people sell | whoever's on their own | sold on in d4 days |
-| Pirates | **ransom** | whoever looks like somebody'd pay for them | a price turns up in d3 days |
-| Traitor elites | **information,** or somebody wants that one | one person, by name; the DM picks who before the fight | questioned from the first night: their Will, as any prisoner's |
-| Cultists | **the altar** | the wounded | d3 days |
+*Side note: traitor soldier and elite engineers dig in first: if their side was there before you, it starts behind heavy cover with wire in front.*
 
-Alive till then, every time: whoever's taken can be got back.
+*Side note: raider engineers build with scrap (never better than half cover), and there's a frag under it for whoever takes it off them.*
 
-*Side note: the Light's (an ally's) searches them properly: nobody they bring in has a blade left, or poison in a tooth.*
+*Side note: pirate engineers weld the door behind you, not in front of you: they split a boarding party in two.*
 
-**New gear with it:** throwing net (uncommon, 100 Thrones); cuffs (common, 10 Thrones).
+*Side note: the Light's (an ally's) works on the ship between fights: hull, doors and turret jobs take half as long.*
 
-**Role weapons:** Two nets and a shock baton (common); two nets and an enforcer's truncheon (common); a net and a grox-prod (uncommon); a net and a needle pistol with sleep
-darts (uncommon); a net and a web pistol, Arbites pattern (rare); a net and a shock maul (rare).
+**New gear with it:** folding barricade (uncommon, 200 Thrones): two plasteel leaves on a hinge, carried on the back.
+
+**Role weapons:** Combat shotgun and 2 folding barricades (common); a carbine and a cutting torch (common); breaching axe, 'Forge Sapper', and 2 folding barricades (uncommon); hand
+flamer and a cutting torch (uncommon); auto-sentry, 'Siege Sentry' (rare).

@@ -104,6 +104,7 @@ ROLE_WEAPONS = {
  "fighter pilot": [("Flight suit and an autopistol", "C"), ("Flight suit and a laspistol", "C"), ("Flight suit and a hot-shot laspistol", "U"), ("Flight suit and a las machine pistol, 'Kasr Wasp' pattern", "U"), ("Flight suit and a boarding SMG, Navy 'Ironside Gyre' pattern", "U")],
  "witch hunter": [("Stub revolver and a longsword", "C"), ("Torch-pistol (scrap hand flamer)", "C"), ("Hunting stub rifle with an old scope", "C"), ("Lever-action stub rifle, 'Ironside Frontier' pattern", "U"), ("Hand flamer", "U"), ("Crossbow, 'Hunter Windlass' pattern", "U"), ("Stake crossbow, 'Hunter Condemnor' pattern", "R"), ("Condemnor boltgun, 'Throne Inquest' pattern", "R")],
  "battle priest": [("Laspistol and a chainsword", "C"), ("Combat shotgun, pump", "C"), ("Steel mace, Munitorum pattern", "C"), ("Morning star, Militarum pattern", "U"), ("Ecclesiarchy 'cleansing' flamer", "U"), ("Eviscerator", "R"), ("Blessed power maul", "R")],
+ "catcher": [("Two throwing nets and a shock baton", "C"), ("Two throwing nets and an enforcer's truncheon", "C"), ("Throwing net and a grox-prod", "U"), ("Throwing net and a needle pistol with sleep darts", "U"), ("Throwing net and a web pistol, Arbites pattern", "R"), ("Throwing net and a shock maul", "R")],
 }
 
 

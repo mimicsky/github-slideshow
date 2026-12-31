@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -929,6 +929,38 @@ Not the one who shouts at the enemy (that's the zealot). This one looks after th
 
 *Side note: the Light's (an ally's) hears confessions aboard: **once a day, somebody who's carrying something sheds it, or it comes out.***
 
+## Catcher
+
+**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Arbites, bounty hunters). (The player's yes, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** Cuffs and coils of rope jingling on the belt, big scarred hands, a stained leather coat, a pocket full of cloth hoods. Talks softly, like you'd talk to a dog.
+Looks at people like they're guessing their weight.
+
+Wants everybody breathing.
+
+- **Alive (the player: 'how? if they shoot somebody four times?'):** **it's the tools, not magic.** Nets, webs, batons, truncheons, sleep darts and bare hands stop at
+  Down, and nobody dies of those. **With a real gun they shoot legs:** the leg costs them nothing extra (anybody else is +1 to the number), it stops at Down as any leg
+  shot does, and they quit shooting when somebody drops. Shot in the chest four times, you're as dead as with anybody.
+- **The net** (catalogue kit.md, Throwing net): **their main thing, ~8 m, d20 + DEX + 2 against the target's d20 + DEX. Caught: no moving, nothing two-handed, -2 on
+  everything else.** They carry two.
+- **Good hands:** **+2 to grab, trip, throw or hold somebody.**
+- **Cuffs:** somebody Down, netted or held gets cuffed with **the short move. Once they're on, there's no getting out of them (the player):** no roll, no STR, no picking
+  it. Only somebody else gets them off: the key, or a chain or power blade, as their main thing.
+- **The drag:** **with somebody cuffed, they leave,** ~10 m a beat with them. If nobody stops them they're gone, and so's that person.
+- **The weakness:** **-1 with anything that's meant to kill,** and once they've got one they stop caring who wins.
+
+**Why they want somebody (the player asked: money, info, ransom?).** It says who they go for, and what happens to whoever's taken. **Alive till then, every time: whoever's taken
+can be got back.**
+
+| Who | Why | They go for | After |
+| --- | --- | --- | --- |
+| Raiders | **money:** people sell | whoever's on their own | sold on in d4 days |
+| Pirates | **ransom** | whoever looks like somebody'd pay for them | a price turns up in d3 days |
+| Traitor elites | **information,** or somebody wants that one | one person, by name; the DM picks who before the fight | questioned from the first night: their Will, as any prisoner's |
+| Cultists | **the altar** | the wounded | d3 days |
+
+*Side note: the Light's (an ally's) searches people properly: **nobody they bring in has a blade left, or poison in a tooth.***
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1262,3 +1294,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **zealot:** Chainsword (common); Chain axe (common); Flamer-torch (uncommon); Crusher, two-handed mace (uncommon); Power maul (rare); Eviscerator (rare); Ecclesiarchy 'cleansing' flamer (uncommon); Incinerator (rare); Stake crossbow, 'Hunter Condemnor' pattern (rare); Condemnor boltgun, 'Throne Inquest' pattern (rare); Sororitas boltgun (rare)
 - **witch hunter:** Stub revolver and a longsword (common); Torch-pistol (scrap hand flamer) (common); Hunting stub rifle with an old scope (common); Lever-action stub rifle, 'Ironside Frontier' pattern (uncommon); Hand flamer (uncommon); Crossbow, 'Hunter Windlass' pattern (uncommon); Stake crossbow, 'Hunter Condemnor' pattern (rare); Condemnor boltgun, 'Throne Inquest' pattern (rare)
 - **battle priest:** Laspistol and a chainsword (common); Combat shotgun, pump (common); Steel mace, Munitorum pattern (common); Morning star, Militarum pattern (uncommon); Ecclesiarchy 'cleansing' flamer (uncommon); Eviscerator (rare); Blessed power maul (rare)
+- **catcher:** Two throwing nets and a shock baton (common); Two throwing nets and an enforcer's truncheon (common); Throwing net and a grox-prod (uncommon); Throwing net and a needle pistol with sleep darts (uncommon); Throwing net and a web pistol, Arbites pattern (rare); Throwing net and a shock maul (rare)

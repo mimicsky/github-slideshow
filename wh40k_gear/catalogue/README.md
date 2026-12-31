@@ -600,6 +600,8 @@ drop-prone guns, going Down, ammo crates, carry: what fits on a person) are in D
 - [Melee sheath / scabbard](kit.md#melee-sheath--scabbard)
 - [Trigger scabbard](kit.md#trigger-scabbard) (the first swing out of it: +2, +5 HP; day 60)
 - [Charging scabbard](kit.md#charging-scabbard) (fills a power blade's cell; day 60)
+- [Throwing net](kit.md#throwing-net) (~8 m; caught, no moving; day 60)
+- [Cuffs](kit.md#cuffs) (no getting out alone; day 60)
 - [Belt side-pouch](kit.md#belt-side-pouch)
 - [Primary holster and heavy harness (carry gear)](kit.md#primary-holster-and-heavy-harness-carry-gear) (was the back gun-scabbard / heavy sling mount; the carry system: DND_CODEX Part 8, Gear rules, Carry)
 - [Pistol holster](kit.md#pistol-holster)

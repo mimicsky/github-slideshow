@@ -2716,6 +2716,20 @@
   "sellers": "MBF"
  },
  {
+  "name": "Throwing net (~8 m, dodged on DEX; caught, no moving and nothing two-handed; a blade or STR 15 to get out)",
+  "tv": 1,
+  "cat": "gear",
+  "rarity": "U",
+  "sellers": "MBF"
+ },
+ {
+  "name": "Cuffs (no getting out of them alone)",
+  "tv": 0.1,
+  "cat": "gear",
+  "rarity": "C",
+  "sellers": "MBF"
+ },
+ {
   "name": "Arm pouch (tied round the bicep: 1 mini; one an arm)",
   "tv": 0.1,
   "cat": "kit",
