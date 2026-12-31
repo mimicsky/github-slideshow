@@ -44,3 +44,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~0838-1020 'We're on track to leave.' Nessa to take Sculley the keys, when the Valk's left engine starts. The Tender, with Arlo and Dannel: the shovel's not to blame; nineteen names; 'Korren.' Dray's got a fever.
 - ~1020-1044 Dray's fever, and Sallow: 'I'd like you to pick.' Outside, off the chain. He sat there. 'I have no need for you.' The boots. Tamsin to his cabin.
 - ~1045-1048 In his chair, on his own. 'Pim, come to my office.' Pim, with crumbs on him: 'We weren't laughing at you, sir.'
+- ~1049 'You holding out well?' Pim on Dag: it was easier when he was just horrible.
