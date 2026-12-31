@@ -1454,6 +1454,12 @@
      "Two throwing nets + enforcer's truncheon, cuffs",
      "C"
     ]
+   ],
+   "skull-master": [
+    [
+     "Autogun + autopistol, skull cradles on the back",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -3063,6 +3069,12 @@
      "Combat shotgun, pump + 2 cheap barricades, a cutting torch and a tool pack",
      "C"
     ]
+   ],
+   "skull-master": [
+    [
+     "Lascarbine + stub revolver, skull cradles on the back",
+     "C"
+    ]
    ]
   },
   "sidearm": [
@@ -4596,6 +4608,12 @@
     [
      "Tactical breaching axe, 'Forge Sapper' pattern + a hard barricade, a cutting torch and a tool pack",
      "U"
+    ]
+   ],
+   "skull-master": [
+    [
+     "Lascarbine + autopistol, skull cradles on the back",
+     "C"
     ]
    ]
   },
@@ -8225,6 +8243,16 @@
     [
      "Hand flamer + a hard barricade + auto-sentry, 'Siege Sentry' pattern",
      "R"
+    ]
+   ],
+   "skull-master": [
+    [
+     "Lascarbine + laspistol, skull cradles on the back",
+     "C"
+    ],
+    [
+     "Hellgun + hellpistol, skull cradles on the back",
+     "U"
     ]
    ]
   },

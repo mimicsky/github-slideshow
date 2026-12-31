@@ -543,6 +543,20 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
+    if role == "skull-master":  # the player, day 60: roll how many first, then each one, then its gun or burner
+        d6 = lambda: random.randint(1, 6)
+        c = d6(); mod = -1 if level == "poor" else 1 if level in ("rich", "wealthy") else 0
+        n_sk = (1, 1, 1, 2, 2, 3, 4, 4)[max(0, min(7, c + mod))]
+        GUN = {1: "laspistol (AP 2, 2d6 + 2)", 2: "laspistol (AP 2, 2d6 + 2)", 3: "stub pistol (AP 1, 2d6 + 2)", 4: "stub pistol (AP 1, 2d6 + 2)", 5: "autopistol (AP 4, 2d6 + 2)", 6: "hellpistol (AP 6, 2d6 + 5)"}
+        BURN = {1: "torch-pistol (~4 m, 3 bursts)", 2: "torch-pistol (~4 m, 3 bursts)", 3: "torch-pistol (~4 m, 3 bursts)", 4: "hand flamer (~6 m, 4 bursts)", 5: "hand flamer (~6 m, 4 bursts)", 6: "melta-cutter (~3 m, AP 14, 4d6 + 8, 2 cuts)"}
+        sk = []
+        for k in range(n_sk):
+            d = d6() if not (mk == "traitor_elite" and k < 2) else (1, 3)[k]  # an elite's first two: a spotter, then a gun
+            s = "SPOTTER (+1 for the side on whoever it marks)" if d <= 2 else "GUN, " if d <= 4 else "BURNER, " if d == 5 else "MEDICAE (a patch a beat, d20 + 4)"
+            if d in (3, 4, 5):
+                g = d6(); s += f"d6 {g}: " + (GUN if d < 5 else BURN)[g] + (", one shot a beat, d20 + 3" if d < 5 else "")
+            sk.append(f"{'up' if k < 2 else 'spare'}: d6 {d} {s}" + (" + the mecha-arm" if mk == "pirate" and k == 0 else " + a frag wired in" if mk == "raider" else ""))
+        print(f"   ++ SKULLS (how many, d6 {c}{f' {mod:+d} {level}' if mod else ''} = {n_sk}; two up at once): " + " | ".join(sk))
     if role == "battle priest" and mk == "cultist":  # a cult's priest always has something of their god's on their weapon (the player, day 60)
         own = [(label, a) for gt, label, _, taken, src in attachments.guns_in(kit_text) if gt for a in attachments.A
                if a[0] in attachments.GODS and god in (attachments.GODS[a[0]], "undivided") and a[3] not in taken and attachments.fits(a, gt, src)]

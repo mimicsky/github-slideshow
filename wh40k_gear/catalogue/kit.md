@@ -667,7 +667,7 @@ session 9). A servo-skull with a small gun built in (laspistol or stub pistol); 
 at its owner's shoulder. **Once a beat it fires at the owner's target, d20+3**, without
 using the owner's action. **Eye feed:** scouts up to ~30 m ahead and shows what it
 sees on the owner's slate or bead. **Fragile:** one solid hit drops it. A tech-adept
-binds it to its owner; it recharges overnight.
+binds it to its owner; it recharges overnight. **Of any kind, one skull up at a time,** unless you're a skull-master (two: roles.md, day 60).
 
 ## Catachan weapons
 

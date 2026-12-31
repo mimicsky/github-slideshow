@@ -26,39 +26,31 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 4. Combat engineer: DONE, in roles.md (day 60)
 
-## 5. Skull-master (written up; waiting on his yes)
+## 5. Skull-master: DONE, in roles.md (day 60)
 
-**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Mechanicus, an Inquisitor's people).
+## 6. Commando (it was the Runner; written up; waiting on his yes)
 
-**Look:** One eye's a glass lens, the other's always half shut. Wires run from the temple down into a metal collar, and there's a row of little cradles on
-the back where the skulls sit. The head tilts when the skulls turn. Never looks right at you. Calls every skull by name, and says sorry to them.
+**Who has it:** raiders, pirates, traitor soldiers, traitor elites, and allies (Catachans, Guard commandos).
 
-Turns the skulls loose, then fights like anybody else.
+**Look:** Face paint, sleeves hacked off, a headband or a beret, and pouches on everything, all of them full. Knees always bent, like they're about to go. Chews on something. Counts
+other people's shots under their breath, and has the magazine out before they ask.
 
-- **How many (the player: roll it first):** **a d6: 1-2 one skull, 3-4 two, 5 three, 6 four** (poor: 1 off the die; rich or wealthy: 1 on it). **Two fly at once; the rest are spares,**
-  and each one's rolled, spares too. When one's shot down the next is up with the short move.
-- **What each one is, a d6:** **1-2 spotter** (marks somebody each beat: +1 for the whole side) · **3-4 gun** · **5 burner** · **6 medicae** (patches somebody each beat, d20 + 4).
-- **What gun (the player: roll it), a d6:** 1-2 laspistol (AP 2, 2d6 + 2) · 3-4 stub pistol (AP 1, 2d6 + 2) · 5 autopistol (AP 4, 2d6 + 2) · 6 hellpistol (AP 6, 2d6 + 5).
-  One shot a beat, d20 + 3.
-- **What burner (the player: roll it), a d6:** 1-3 torch-pistol (~4 m, 3 bursts) · 4-5 hand flamer (~6 m, 4 bursts), both AP 6, 2d6 + 5 and alight · 6 melta-cutter (~3 m, AP 14,
-  4d6 + 8, 2 cuts).
-- **They act on their own (the player):** every beat, for free, each at whoever's closest to it. **The skull-master doesn't fly them and can't tell them who to go for;** they
-  shoot their own gun like anybody.
-- **Eyes everywhere:** they see what the skulls see, out to ~100 m. **Nobody on their side gets surprised while one's up.**
-- **The weakness:** **every skull that dies hurts: -1 next beat. A vox jammer drops all of them.** A skull's small (+1 to hit it), and one hit that'd get through flak drops it.
+Never stops moving, and nobody near them runs dry.
 
-*Side note: a cultist's skulls talk, in the voices of people they used to be. The first time one gets close: WIS 12, or -1 on your next roll.*
+- **On the run:** **no -2 for run and gun, and they run 20 m, not 15.** While they're moving they're +3 to hit, not +2.
+- **Here, catch:** **once a beat, free, they toss somebody within ~10 m a loaded magazine: that reload costs nothing.** They carry six, for whatever their side shoots.
+- **Can't be pinned:** suppression and Pinned Fire do nothing to them.
+- **The weakness:** **they can't sit still: -1 on their shots in any beat they haven't moved.** And they go light: nothing heavier than carapace.
 
-*Side note: a raider's are junk with a frag wired in. Shoot one inside ~3 m of you and it goes off.*
+*Side note: raider commandos grab a dead man's gun on the way past, and never go back for their own.*
 
-*Side note: one of a pirate's has a little mecha-arm bolted under it (the player). It has to come right up to somebody, arm's length: then d20 + 3 against their d20 + DEX, and it's got something small off
-them (a key, a grenade, a spare mag) and it's leaving. They get a swing at it on the way in.*
+*Side note: pirate commandos come in on ropes: their first run of the fight can start from above.*
 
-*Side note: a traitor elite's first two are always a spotter and a gun, and the gun goes for whoever's marked, not whoever's closest.*
+*Side note: traitor soldier commandos carry a demo charge: they run it up to you, drop it and keep going.*
 
-*Side note: the Light's (an ally's) leaves one on watch all night. Nobody gets near what it's watching without them waking up.*
+*Side note: traitor elite commandos stick with the heavy gunner. While they're near, the big gun never stops to reload.*
 
-**As loot:** the skulls are bound to them and fly for nobody else until a tech-adept rebinds one (a day each; a cultist's never).
+*Side note: the Light's (an ally's) will run anything to anybody: a stimm, a key, a wounded man's gun, anywhere on the field in one beat.*
 
-**Role weapons (the player: regular guns, what a tech or a vox man would carry; the skulls are rolled apart):** Lascarbine (common); autogun (common); laspistol and a repair kit (common); autopistol and a
-vox-caster (uncommon); recon lascarbine, folding stock (uncommon); hellpistol and a repair kit (rare).
+**Role weapons:** Lascarbine (common); stamped SMG, 'Ironside Munitorum Mk I' (common); combat shotgun, semi-auto (uncommon); boarding SMG, Navy 'Ironside Gyre' (uncommon);
+hellgun, Accatran (rare).

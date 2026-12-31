@@ -32,7 +32,7 @@ gets the full build.** Take the time it takes: the player would rather wait a fe
 
 ## Index (open only the roles in the fight)
 
-[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
+[Grunt (ranged)](#grunt-ranged) · [Grunt (melee)](#grunt-melee) · [Sniper](#sniper) · [Grenadier](#grenadier) · [Heavy gunner](#heavy-gunner) · [Heavy team](#heavy-team) · [Plasma / melta gunner](#plasma--melta-gunner) · [Flamer](#flamer) · [Demolitions](#demolitions) · [Medic](#medic) · [Chem-doctor](#chem-doctor) · [Leader](#leader) · [Bodyguard](#bodyguard) · [Enforcer](#enforcer) · [Icon bearer](#icon-bearer) · [Rogue psyker](#rogue-psyker) · [Vox / auspex](#vox--auspex) · [Tech-adept / heretek](#tech-adept--heretek) · [Breacher](#breacher) · [Assassin](#assassin) · [Infiltrator](#infiltrator) · [Gunslinger](#gunslinger) · [Brute / mutant](#brute--mutant) · [Beast handler](#beast-handler) · [Herder](#herder) · [Berserker](#berserker) · [Bomb zealot](#bomb-zealot) · [Blessed](#blessed) · [Jumper](#jumper) · [Duelist](#duelist) · [Blademaster](#blademaster) · [Commander](#commander) · [Fighter pilot](#fighter-pilot) · [Spotter](#spotter) · [Tracker](#tracker) · [Bow master](#bow-master) · [Zealot](#zealot) · [Witch hunter](#witch-hunter) · [Battle priest](#battle-priest) · [Catcher](#catcher) · [Combat engineer](#combat-engineer) · [Skull-master](#skull-master) · [Skitarius](#skitarius) · [Arbitrator](#arbitrator) · [Veteran](#veteran) · [Sister Novitiate](#sister-novitiate) · [Rolling new people (recruits and NPCs)](#rolling-new-people-recruits-and-npcs) · [Ogryn](#ogryn) · [Shield trooper](#shield-trooper) · [Mauler](#mauler) · [Mutant charger](#mutant-charger) · [Mortar team](#mortar-team)
 
 ## Grunt (ranged)
 
@@ -986,6 +986,39 @@ Demolitions takes cover away. This one puts it up.
 
 *Side note: the Light's (an ally's) works on the ship between fights: **hull, doors and turret jobs take half as long.***
 
+## Skull-master
+
+**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Mechanicus, an Inquisitor's people). (The player's yes, Ash on Ostrava day 60; numbers the DM's.)
+
+**Look:** One eye's a glass lens, the other's always half shut. Wires run from the temple down into a metal collar, and there's a row of little cradles on
+the back where the skulls sit. The head tilts when the skulls turn. Never looks right at you. Calls every skull by name, and says sorry to them.
+
+Turns the skulls loose, then fights like anybody else.
+
+- **How many (the player: roll it first):** **a d6: 1-2 one skull, 3-4 two, 5 three, 6 four** (poor: 1 off the die; rich or wealthy: 1 on it). **Two fly at once; the rest are spares,**
+  and each one's rolled, spares too. When one's shot down the next is up with the short move.
+- **What each one is, a d6:** **1-2 spotter** (marks somebody each beat: +1 for the whole side) · **3-4 gun** · **5 burner** · **6 medicae** (patches somebody each beat, d20 + 4).
+- **What gun (the player: roll it), a d6:** 1-2 laspistol (AP 2, 2d6 + 2) · 3-4 stub pistol (AP 1, 2d6 + 2) · 5 autopistol (AP 4, 2d6 + 2) · 6 hellpistol (AP 6, 2d6 + 5).
+  One shot a beat, d20 + 3.
+- **What burner (the player: roll it), a d6:** 1-3 torch-pistol (~4 m, 3 bursts) · 4-5 hand flamer (~6 m, 4 bursts), both AP 6, 2d6 + 5 and alight · 6 melta-cutter (~3 m, AP 14,
+  4d6 + 8, 2 cuts).
+- **They think for themselves, and they do as they're told (the player):** every beat, for free, each does its job on whoever's closest to it, **unless the skull-master says something else: 'shoot that one', 'go
+  and look', 'get back here'.** Telling them is free, as many as they like, down the wires, over the vox or out loud. The skull-master shoots their own gun like anybody.
+- **Eyes everywhere:** they see what the skulls see, out to ~100 m. **Nobody on their side gets surprised while one's up.**
+- **The weakness:** **every skull that dies hurts: -1 next beat. A vox jammer cuts the link:** no orders, no eyes, and each skull's back to whoever's closest till it's off. A skull's small (+1 to hit it), and one hit that'd get through flak drops it.
+
+*Side note: a cultist's skulls talk, in the voices of people they used to be. The first time one gets close: WIS 12, or -1 on your next roll.*
+
+*Side note: a raider's are junk with a frag wired in. Shoot one inside ~3 m of you and it goes off.*
+
+*Side note: one of a pirate's has a little mecha-arm bolted under it (the player). It has to come right up to somebody, arm's length: then d20 + 3 against their d20 + DEX, and it's got something small off them (a key, a grenade, a spare mag) and it's leaving. They get a swing at it on the way in.*
+
+*Side note: a traitor elite's first two are always a spotter and a gun, and the gun gets told to go for whoever's marked.*
+
+*Side note: the Light's (an ally's) leaves one on watch all night. Nobody gets near what it's watching without them waking up.*
+
+**As loot:** the skulls are bound to them and fly for nobody else until a tech-adept rebinds one (a day each; a cultist's never).
+
 ## Skitarius
 
 **Who has it:** traitor soldiers and traitor elites, as **corrupted Skitarii**; anyone
@@ -1321,3 +1354,4 @@ psyker, beast handler, mutant charger) always take the preset. The lists live in
 - **battle priest:** Laspistol and a chainsword (common); Combat shotgun, pump (common); Steel mace, Munitorum pattern (common); Morning star, Militarum pattern (uncommon); Ecclesiarchy 'cleansing' flamer (uncommon); Eviscerator (rare); Blessed power maul (rare)
 - **catcher:** Two throwing nets and a shock baton (common); Two throwing nets and an enforcer's truncheon (common); Throwing net and a grox-prod (uncommon); Throwing net and a needle pistol with sleep darts (uncommon); Throwing net and a web pistol, Arbites pattern (rare); Throwing net and a shock maul (rare)
 - **combat engineer:** Combat shotgun, pump, and 2 cheap barricades (common); Lascarbine and a cutting torch (common); Tactical breaching axe, 'Forge Sapper' pattern, and a hard barricade (uncommon); Hand flamer and a cutting torch (uncommon); Auto-sentry, 'Siege Sentry' pattern (rare)
+- **skull-master:** Lascarbine (common); Autogun (common); Laspistol and a repair kit (common); Autopistol and a vox-caster (uncommon); Recon lascarbine, folding stock (uncommon); Hellpistol and a repair kit (rare)
