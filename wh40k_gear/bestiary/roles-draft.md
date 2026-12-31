@@ -31,19 +31,27 @@ talk to a dog. Looks at people like they're guessing their weight.
 
 Wants everybody breathing. There's money in it, or a question, or something worse.
 
-- **Alive:** **nobody they take Down dies of it:** every hit of theirs stops at Down, and there's no survival d6.
+- **Alive (redone at the player's 'how? if they shoot somebody four times?'):** **it's the tools, not magic.** Nets, webs, batons, truncheons, sleep darts and bare hands stop at
+  Down, and nobody dies of those. **With a real gun they shoot legs:** the leg costs them nothing extra (anybody else is +1 to the number), it stops at Down as any
+  leg shot does, and they quit shooting when somebody drops. Shoot them in the chest four times and they're as dead as with anybody.
 - **The net:** **thrown ~8 m as their main thing, d20 + DEX + 2 against the target's d20 + DEX. Caught: no moving, nothing two-handed, -2 on everything else.** Out
   of it: a main thing, with a blade in hand or on STR 15. They carry two. It doesn't hold anything Ogryn-sized.
 - **Good hands:** **+2 to grab, trip, throw or hold somebody.**
-- **Cuffs:** somebody Down, netted or held gets cuffed with **the short move.** Cuffed, they're out of the fight.
+- **Cuffs:** somebody Down, netted or held gets cuffed with **the short move. Once they're on, there's no getting out of them (the player):** no roll, no STR, no
+  picking it. Only somebody else gets them off: the key, or a chain or power blade, as their main thing.
 - **The drag:** **with somebody cuffed, they leave.** They haul them 10 m a beat, and if nobody stops them they're gone, and so's that person.
 - **The weakness:** **-1 with anything that's meant to kill,** and once they've got one they stop caring who wins.
 
-*Side note: raider and pirate catchers sell people. They go for whoever's on their own.*
+**Why they want somebody (the player asked, day 60: money, info, ransom?).** It says who they go for, and what happens to whoever's taken:
 
-*Side note: cultist catchers need somebody for the altar. They go for the wounded, and Down is easiest.*
+| Who | Why | They go for | After |
+| --- | --- | --- | --- |
+| Raiders | **money:** people sell | whoever's on their own | sold on in d4 days |
+| Pirates | **ransom** | whoever looks like somebody'd pay for them | a price turns up in d3 days |
+| Traitor elites | **information,** or somebody wants that one | one person, by name; the DM picks who before the fight | questioned from the first night: their Will, as any prisoner's |
+| Cultists | **the altar** | the wounded | d3 days |
 
-*Side note: traitor elite catchers came for one person, by name. The DM picks who before the fight.*
+Alive till then, every time: whoever's taken can be got back.
 
 *Side note: the Light's (an ally's) searches them properly: nobody they bring in has a blade left, or poison in a tooth.*
 
