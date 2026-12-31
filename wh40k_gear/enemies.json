@@ -1438,6 +1438,16 @@
      "Chainsword + hand flamer",
      "U"
     ]
+   ],
+   "battle priest": [
+    [
+     "Priest of their god: chainsword + stub pistol, an unholy book on a chain",
+     "C"
+    ],
+    [
+     "Priest of their god: spiked club (scrap) + hand flamer",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -6132,6 +6142,16 @@
      "Blademaster: a d2: 1 two weapons (light or medium), 2 one weapon (light, medium or heavy), from the league's melee list (the roller rolls them)",
      "C"
     ]
+   ],
+   "battle priest": [
+    [
+     "Regiment's priest: laspistol + chainsword, a book with the eagle scratched out",
+     "C"
+    ],
+    [
+     "Regiment's priest: combat shotgun, pump + steel mace, Munitorum pattern",
+     "U"
+    ]
    ]
   },
   "sidearm": [
@@ -6802,6 +6822,12 @@
     ],
     [
      "Witch-finder: hunting stub rifle with an old scope + combat knife, a pouch of salt",
+     "C"
+    ]
+   ],
+   "battle priest": [
+    [
+     "Village priest: steel mace, Munitorum pattern + stub pistol, a prayer book on a chain",
      "C"
     ]
    ]
@@ -8116,6 +8142,16 @@
     ],
     [
      "Condemnor boltgun, 'Throne Inquest' pattern + combat knife",
+     "R"
+    ]
+   ],
+   "battle priest": [
+    [
+     "Regiment's priest: laspistol + chainsword, a heavy book on a chain",
+     "C"
+    ],
+    [
+     "Priest: eviscerator + laspistol",
      "R"
     ]
    ]

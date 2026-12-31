@@ -20,30 +20,34 @@ specialist lists, roll_ally.py. Checked against all 44 roles: no doubles. Number
 
 ## 1. Witch hunter: DONE, in roles.md (day 60)
 
-## 2. Battle priest (written up; waiting on his yes)
+## 2. Battle priest: DONE, in roles.md (day 60)
 
-**Who has it:** commoners, cultists (a priest of their own god), traitor soldiers, and allies (the Ecclesiarchy, a regiment's priest).
+## 3. Catcher (written up; waiting on his yes)
 
-**Look:** Robes hitched up into the belt for running, a heavy book on a chain, a shaved head with a dirty bandage round it, candle wax on the
-sleeves and burnt fingertips. Sings out of tune and doesn't care. Blesses everything: guns, doors, soup. Kneels down by the dying even when it's stupid to.
+**Who has it:** cultists, raiders, pirates, traitor elites, and allies (the Arbites, bounty hunters).
 
-Not the one who shouts at the enemy (that's the zealot). This one looks after their own.
+**Look:** Cuffs and coils of rope jingling on the belt, big scarred hands, a stained leather coat, a pocket full of cloth hoods. Talks softly, like you'd
+talk to a dog. Looks at people like they're guessing their weight.
 
-- **The prayer (the short move; it lasts till their next one):** out loud, for everybody on their side within ~15 m. They pick one:
-  **Courage:** +1 against fear and on break checks. **Shelter:** +1 on saves against the warp, plague and possession. **Wrath:** +1 on melee swings.
-- **Hold on:** **once a fight they call somebody's name, and that person rolls a failed save again.**
-- **Seals:** between fights a loyal one can bless a purity seal, two before a mission, for people they judge worthy; and when somebody's deed-seal
-  tally is full, they're the one who gives it.
-- **The weaknesses:** **no good on a quiet job** (they pray out loud, always), and **when somebody near them goes Down they go to them,** bullets or not.
-  Gas them, gag them or put them Down and the prayer stops.
+Wants everybody breathing. There's money in it, or a question, or something worse.
 
-*Side note: a cultist one prays to their own god. When they go Down, everybody who was under the prayer is -1 next beat.*
+- **Alive:** **nobody they take Down dies of it:** every hit of theirs stops at Down, and there's no survival d6.
+- **The net:** **thrown ~8 m as their main thing, d20 + DEX + 2 against the target's d20 + DEX. Caught: no moving, nothing two-handed, -2 on everything else.** Out
+  of it: a main thing, with a blade in hand or on STR 15. They carry two. It doesn't hold anything Ogryn-sized.
+- **Good hands:** **+2 to grab, trip, throw or hold somebody.**
+- **Cuffs:** somebody Down, netted or held gets cuffed with **the short move.** Cuffed, they're out of the fight.
+- **The drag:** **with somebody cuffed, they leave.** They haul them 10 m a beat, and if nobody stops them they're gone, and so's that person.
+- **The weakness:** **-1 with anything that's meant to kill,** and once they've got one they stop caring who wins.
 
-*Side note: a commoner one only fights to keep their flock alive: +2 to talk them into stopping.*
+*Side note: raider and pirate catchers sell people. They go for whoever's on their own.*
 
-*Side note: a traitor one was a regiment's priest once, and knows the old prayers. Anybody loyal who hears them: WIS 12, or -1 on their next roll, once a fight.*
+*Side note: cultist catchers need somebody for the altar. They go for the wounded, and Down is easiest.*
 
-*Side note: the Light's (an ally's) hears confessions aboard: once a day, somebody who's carrying something sheds it, or it comes out.*
+*Side note: traitor elite catchers came for one person, by name. The DM picks who before the fight.*
 
-**Role weapons:** Laspistol and a chainsword (common); Combat shotgun, pump (common); Steel mace, Munitorum pattern (common); Morning star, Militarum
-pattern (uncommon); Ecclesiarchy 'cleansing' flamer (uncommon); Eviscerator (rare); Blessed power maul (rare).
+*Side note: the Light's (an ally's) searches them properly: nobody they bring in has a blade left, or poison in a tooth.*
+
+**New gear with it:** throwing net (uncommon, 100 Thrones); cuffs (common, 10 Thrones).
+
+**Role weapons:** Two nets and a shock baton (common); two nets and an enforcer's truncheon (common); a net and a grox-prod (uncommon); a net and a needle pistol with sleep
+darts (uncommon); a net and a web pistol, Arbites pattern (rare); a net and a shock maul (rare).

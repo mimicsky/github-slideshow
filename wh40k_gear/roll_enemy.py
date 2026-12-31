@@ -322,6 +322,7 @@ backers = set(random.sample(range(count), max(count // 5, 1))) if count >= 3 els
 ranged_share = 0.75 if kind.startswith("traitor") else 0.5  # soldiers mostly fight with guns
 # Specialist kits (day 47): roles that are their kit always take the preset; a random kit keeps the role's desired
 # weapon (the preset kit's first piece) and randomises the off weapon.
+ALLY_ONLY = {"battle priest": ("traitor_elite",)}  # on a league's list only for allies: roll_ally.py (day 60)
 ROLE_GOD = {"witch hunter": "khorne"}  # classes only one god's cultists have (day 60)
 ALWAYS_PRESET = {"ogryn", "herder", "heavy team", "mortar team", "bomb zealot", "psyker", "beast handler", "mutant charger", "blademaster"}
 # Role weapons (the player, day 47): a random kit's guaranteed weapon comes from the role's list, by wealth.
@@ -361,7 +362,7 @@ for n in range(count):
     role = None
     blessed = False
     main_pick = icon_d = icon = icon_was = None  # his main weapon (text, the list it came from) and the Icon check (day 52)
-    roles = [r for r in P["specialists"] if mk != "cultist" or ROLE_GOD.get(r, god) == god] + (["blessed"] if mk == "cultist" else [])
+    roles = [r for r in P["specialists"] if (mk != "cultist" or ROLE_GOD.get(r, god) == god) and (os.environ.get("ROLL_ALLY") or mk not in ALLY_ONLY.get(r, ()))] + (["blessed"] if mk == "cultist" else [])
     if forced_role:  # role=NAME (day 53): every member takes the forced role
         if forced_role[0] not in P["specialists"]:
             sys.exit(f"no role '{forced_role[0]}' for {mk}; roles: {', '.join(P['specialists'])}")
@@ -542,6 +543,12 @@ for n in range(count):
     att = attach(kit_text, level, team, w, icon=bool(icon))  # attachments and ammo on every weapon (day 47); an Icon gets 4 to 7 (day 56)
     if att:
         print(f"   ++ ATTACHMENTS ({ATT_CHANCE[level] + (10 if team else 0)}%{'; the Icon 4 to 7 parts' if icon else ''}): {att}")
+    if role == "battle priest" and mk == "cultist":  # a cult's priest always has something of their god's on their weapon (the player, day 60)
+        own = [(label, a) for gt, label, _, taken, src in attachments.guns_in(kit_text) if gt for a in attachments.A
+               if a[0] in attachments.GODS and god in (attachments.GODS[a[0]], "undivided") and a[3] not in taken and attachments.fits(a, gt, src)]
+        if own:
+            label, a = random.choice(own)
+            print(f"   ++ THEIR GOD'S ({god}; a cult's priest always has one): {label}: {a[1]} ({a[8]})")
     fixed = attachments.built_in(" | ".join(x for x in (kit_text, found, epic) if x))  # what his gun comes with for good (day 56)
     if fixed:
         print(f"   ++ BUILT IN (permanent, on top of what's rolled): {fixed}")
