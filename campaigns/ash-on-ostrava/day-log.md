@@ -81,3 +81,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1343-1344 Kell comes in with Last Word under his arm. 'It wasn't much, but I could feel it.' The day on the *Lantern*'s range.
 - ~1345-1346 'Of course we go.' The night the hum stopped, and Morcant shouting at a corner. Kell: 'You bled that night, too.'
 - ~1347-1348 They'll lift when Ferro says she's ready: about 1800, not 2300.
+- ~1348-1605 He sleeps in the medicae, and nothing comes. Mira and Nessa are back. The turret works, and it got Dace's arm.
