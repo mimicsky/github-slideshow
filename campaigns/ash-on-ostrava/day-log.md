@@ -99,3 +99,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1833 'You'll hear about this ship one day.' Dooley's his. Bird goes up to fetch him.
 - ~1834-1842 Shaken on. Into the galley out of the dark. Recaf, and toast for Moth.
 - ~1843 'So why are you here, exactly?' Judd Larkin, who taught her girls to swim. The wire goes across the table.
+- ~1845-1847 There's always a second wire. What Larkin looks like, and three jobs. Money in an envelope for her girls, posted at Torvane's Mart.
