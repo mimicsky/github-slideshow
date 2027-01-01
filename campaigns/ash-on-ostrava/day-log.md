@@ -65,3 +65,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1320 'Good. Now sit and eat.' Pim sits down in the gap between V and Wick.
 - ~1322 At dinner, in his head, very faint and low: 'You cannot beat us.' He's on his feet, and the whole galley's looking at him.
 - ~1323 It speaks again: 'You win this battle. But cannot win the war.' 'What?' Blood from his nose. Arlo runs for Sallow.
+- ~1323 On his knees on the galley floor: 'Get out of my head.' It lets go. Sallow. Seraphine at the door in her nightgown: 'What did it say to you?'
