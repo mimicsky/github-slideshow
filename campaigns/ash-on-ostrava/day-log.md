@@ -70,3 +70,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1326 'It said we will lose.' Arlo: 'Then why did it come and tell you? Is *that* one, my lord?'
 - ~1327 'If I'm on a god's radar, then I'm sure to be doing something right.' The galley breathes again.
 - ~1328 On his feet. 'What else could talk to me in my head?' Seraphine: three things; and it was warm.
+- ~1329 'Was it the Grandfather?' The drop at noon was a cup of it. This was the sea.
