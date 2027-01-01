@@ -74,3 +74,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1330 'He can come get me.' Dace: 'Us, boss.'
 - ~1331-1338 The medicae. Nothing wrong with him. Sallow: 'I was hoping there would be.'
 - ~1338 'Was that the first time?' 'No. It was not.'
+- ~1339 The *Lantern*: asleep, and then stood at a hatch. Then the chapel. Sallow was there: 'I shouted it with everybody else.'
