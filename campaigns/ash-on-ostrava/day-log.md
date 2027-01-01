@@ -84,3 +84,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1348-1605 He sleeps in the medicae, and nothing comes. Mira and Nessa are back. The turret works, and it got Dace's arm.
 - ~1606-1625 Tamsin holds the arm, and Sallow sews it. The fingers close. Dace: 'That's us even, then.'
 - ~1626-1628 'Suppose I'll be on the forge, then.' 'You need to rest first.' Dag with Last Word. Nessa in the passage: Sculley's got his keys.
+- ~1628-1631 Nessa: 'So I go out for one afternoon, and a god rings you up.' Down to Dace's forge.
