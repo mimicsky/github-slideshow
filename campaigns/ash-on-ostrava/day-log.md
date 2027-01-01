@@ -73,3 +73,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1329 'Was it the Grandfather?' The drop at noon was a cup of it. This was the sea.
 - ~1330 'He can come get me.' Dace: 'Us, boss.'
 - ~1331-1338 The medicae. Nothing wrong with him. Sallow: 'I was hoping there would be.'
+- ~1338 'Was that the first time?' 'No. It was not.'
