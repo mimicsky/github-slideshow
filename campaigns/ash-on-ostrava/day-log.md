@@ -101,3 +101,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1843 'So why are you here, exactly?' Judd Larkin, who taught her girls to swim. The wire goes across the table.
 - ~1845-1847 There's always a second wire. What Larkin looks like, and three jobs. Money in an envelope for her girls, posted at Torvane's Mart.
 - ~1848-1849 The ship's ready. 'We know the Mart. We took it.'
+- ~1850 'Governor Voke. Tell him Tamsin Rook sent you.'
