@@ -88,3 +88,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1632-1735 Corvane's holster, sewn twice over. Dace on his bucket, with nothing to say. Then Brenner: there's a ship.
 - ~1735-1738 The troop transport *Sainted Burden*: two thousand Catachans, and somewhere flat, please. 'This is Tamsin Rook.' Colonel Maddern: 'What have we done?'
 - ~1740-1741 'On an open frequency? Seriously?' She's coming down herself, about 1820. Look for a white and grey ship.
+- ~1743-1757 'Whichever is which.' Full kit, in Ollin's cage.
