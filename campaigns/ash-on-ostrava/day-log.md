@@ -105,4 +105,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1852 'Once you're done with your personal chase, get back in the fight.' She gives him her word.
 - ~1853-1854 'Be careful who you speak to,' to Moth. 'There are twenty-three of us. And three more that are coming soon.' The plates stop.
 - ~1855-1956 'Now I'll add one more.' Ferro's last words to the Tender, in the dark. Dooley comes down the ramp with his hands out.
-- ~1957-1958 'It isn't the wall, then.' 'What the fuck kind of name is Dooley?' It's meant to be Doyle.
+- ~1957-1958 'It isn't the wall, then.' 'What the fuck kind of name is Dooley?' It's a joke; it's the thing you put under a door. He's Gavin.
