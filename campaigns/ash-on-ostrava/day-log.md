@@ -104,3 +104,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1850 'Governor Voke. Tell him Tamsin Rook sent you.'
 - ~1852 'Once you're done with your personal chase, get back in the fight.' She gives him her word.
 - ~1853-1854 'Be careful who you speak to,' to Moth. 'There are twenty-three of us. And three more that are coming soon.' The plates stop.
+- ~1855-1956 'Now I'll add one more.' Ferro's last words to the Tender, in the dark. Dooley comes down the ramp with his hands out.
