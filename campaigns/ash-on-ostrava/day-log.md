@@ -62,3 +62,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1315-1316 To the galley. Ollin's had his kit in the cage since half eleven. Onions on the little ring; V and Wick on the same bench, with a place left between them.
 - ~1317 Onions, potatoes and the last of the ham. 'Can you smell it, Morcant?' He can't.
 - ~1318-1319 Dinner. Pim in off the range: 3 out of ten, at the far one.
+- ~1320 'Good. Now sit and eat.' Pim sits down in the gap between V and Wick.
