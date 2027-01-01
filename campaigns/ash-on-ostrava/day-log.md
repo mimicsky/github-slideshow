@@ -60,3 +60,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1113 'Dismissed.' Sallow's back, and she sends Orrel to bed.
 - ~1113-1315 Tamsin naps. The Valk's engine starts; Mira and Nessa off to Hearthgate with the keys. The claw's off the Tender. V and Wick lift a plate.
 - ~1315-1316 To the galley. Ollin's had his kit in the cage since half eleven. Onions on the little ring; V and Wick on the same bench, with a place left between them.
+- ~1317 Onions, potatoes and the last of the ham. 'Can you smell it, Morcant?' He can't.
