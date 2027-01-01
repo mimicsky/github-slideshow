@@ -68,3 +68,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1323 On his knees on the galley floor: 'Get out of my head.' It lets go. Sallow. Seraphine at the door in her nightgown: 'What did it say to you?'
 - ~1325 'I cannot remember.' Seraphine: 'We go into the warp tonight.'
 - ~1326 'It said we will lose.' Arlo: 'Then why did it come and tell you? Is *that* one, my lord?'
+- ~1327 'If I'm on a god's radar, then I'm sure to be doing something right.' The galley breathes again.
