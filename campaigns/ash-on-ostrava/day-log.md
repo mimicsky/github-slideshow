@@ -92,3 +92,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1757-1821 Waiting in the stubble. Maddern, in a terrible coat; Bird; Moth. 'You've been busy.'
 - ~1822 'Something, or someone?' 'Someone. A hundred and forty of them. They're *mine*.'
 - ~1823-1825 A bit of black wire with a knot in it. 'You know why I cannot speak.' 'I like you.' She drops it.
+- ~1826 He offers her Fourteen. Bird: 'Good.' Maddern: 'What's wrong with it?'
