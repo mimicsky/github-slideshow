@@ -59,3 +59,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1110-1112 The rifle and the others: 'That's only two. I can do two.' None of us are ready. Orrel: 'So I'm not *behind*.' And he goes to sleep in the chair.
 - ~1113 'Dismissed.' Sallow's back, and she sends Orrel to bed.
 - ~1113-1315 Tamsin naps. The Valk's engine starts; Mira and Nessa off to Hearthgate with the keys. The claw's off the Tender. V and Wick lift a plate.
+- ~1315-1316 To the galley. Ollin's had his kit in the cage since half eleven. Onions on the little ring; V and Wick on the same bench, with a place left between them.
