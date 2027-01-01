@@ -79,3 +79,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1342 'Varsaine asked me to keep it to myself. I am of taint.' Sallow: 'You're not.' And ten people heard him.
 - ~1343 'I don't know.' Sallow goes to tell the galley it stays aboard. Kell's outside the door.
 - ~1343-1344 Kell comes in with Last Word under his arm. 'It wasn't much, but I could feel it.' The day on the *Lantern*'s range.
+- ~1345-1346 'Of course we go.' The night the hum stopped, and Morcant shouting at a corner. Kell: 'You bled that night, too.'
