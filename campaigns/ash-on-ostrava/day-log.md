@@ -95,4 +95,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1826 He offers her Fourteen. Bird: 'Good.' Maddern: 'What's wrong with it?'
 - ~1827-1829 'It's all clean and ready to go.' 'I believe you.' And then: 'Now... you have two thousand Catachans?'
 - ~1830 Seven thousand pounds of grain, and no form. Maddern: 'What do you want?'
-- ~1831 'I just want one soldier. Your worst.' Maddern's got one: Cobb, in the brig.
+- ~1831 'I just want one soldier. Your worst.' Maddern's got one: Dooley, in the brig.
