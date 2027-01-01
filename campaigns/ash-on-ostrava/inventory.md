@@ -85,7 +85,7 @@ Gear detail: Tamsin's weapons and their history, the Light's containers, builds,
 
 ## Fourteen's stores: the vault prisoners' food (day 52)
 
-- **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
+- **Tithe grain from Fourteen's barns: 80 sacks x 100 lb = 8,000 lb; 5 sacks ruined by promethium (the escapee, day 51 ~0733): 75 sacks, 7,500 lb** (the player, day 51: 'a big number, enough to last them a decent while'; the amount the DM's pick). **GIVEN to COLONEL MADDERN's Catachans with the fort, day 60 ~1830: what's left, ~7,000 lb.** Boiled into gruel on the vault's water round (Joren's watch, Morcant's round).
 - **The player's ruling (day 51):** whether the grain is tainted or not, **it has no bad effect on the vault prisoners** (most are plague-touched already).
 - **Day 51 tally (subtracted ~0100 day 52): the vault held 87 (Halloran and Hemmet went to the Row, not the vault) x 1.0 = 87 lb: 7,500 - 87 = 7,413 lb. From day 52: 88 (BRANNOCH in ~0056) = 88 lb a day: ~84 days.**
 - **Day 52 tally (subtracted ~0535 day 53): the vault held 86 from midday** (88 at dawn; Mordane to the ship's medicae ~1130; Skell, Varn and Oske to the ship's Cell 2 and the widow and Price in from Cell 2, ~1151) **x 1.0 = 86 lb: 7,413 - 86 = 7,327 lb. From day 53: 87 (BROTHER WEND in ~0052 day 53, a ring apart) = 87 lb a day: ~84 days.** (All prisoners: 97 = the vault 87, the ship 8, the Row 2: Halloran, Hemmet.)
