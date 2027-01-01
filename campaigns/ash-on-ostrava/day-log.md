@@ -72,3 +72,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1328 On his feet. 'What else could talk to me in my head?' Seraphine: three things; and it was warm.
 - ~1329 'Was it the Grandfather?' The drop at noon was a cup of it. This was the sea.
 - ~1330 'He can come get me.' Dace: 'Us, boss.'
+- ~1331-1338 The medicae. Nothing wrong with him. Sallow: 'I was hoping there would be.'
