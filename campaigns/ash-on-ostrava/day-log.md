@@ -97,3 +97,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1830 Seven thousand pounds of grain, and no form. Maddern: 'What do you want?'
 - ~1831 'I just want one soldier. Your worst.' Maddern's got one: Dooley, in the brig.
 - ~1833 'You'll hear about this ship one day.' Dooley's his. Bird goes up to fetch him.
+- ~1834-1842 Shaken on. Into the galley out of the dark. Recaf, and toast for Moth.
