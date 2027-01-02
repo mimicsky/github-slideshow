@@ -87,6 +87,10 @@ FEEL = {
  "wick": {"like": {"dannel": "Gave him his blanket.", "joren": "Passed it on.", "dace": "Wick shot him, and Dace gave him bread anyway.", "v": "\"That's fair.\" He'd like V to stand next to him one day.", "lew": "Pulled him up.", "dag": "Knows how the beds go."},
    "neutral": {"tamsin": "Still waiting for you to hit him. You haven't.", "kell": "", "varga": "", "sallow": "", "corvane": "", "ferro": "Mended his shield."}, "rest": "unknown"},
 }
+FEEL["gavin"] = {"like": {"tamsin": "You asked him why. Nobody ever had. Then you made him something.", "ollin": "Wrote his name out, and spelled it right. They share a cabin.", "orrel": "Tried to give him his bunk."}, "neutral": {"kell": "Showed him round."}, "rest": "unknown"}
+MET = {"tamsin": ("neutral", ""), "ollin": ("like", "Cried a bit about the tin whistle."), "orrel": ("like", "There were sixteen bunks. He's still trying to make it come out."), "kell": ("neutral", "Showed him round. Told him to mind his elbows."), "hollis": ("neutral", ""), "pim": ("neutral", "Nodded to him in the passage.")}     # who's met GAVIN (day 60); everyone else doesn't know him yet. Move a name when it changes
+for _i in FEEL:
+    if _i != "gavin": _b, _w = MET.get(_i, ("unknown", "")); FEEL[_i].setdefault(_b, {})["gavin"] = _w
 def feel(i, ids):
     f = FEEL[i]; out = {k: dict(f.get(k, {})) for k in ORDER}; seen = [n for k in ORDER for n in out[k]]
     assert len(seen) == len(set(seen)) and i not in seen and set(seen) <= set(ids), (i, [n for n in seen if seen.count(n) > 1 or n not in ids or n == i])

@@ -23,8 +23,8 @@ SEALS = {
  ("nessa", "Black Widow"): [("Rite", "", "Ferro, day 58", "No bonus.")],
 }
 BAR = {"STR": 30, "DEX": 30}
-CLOSE = ["arlo", "wick", "lew", "v", "dannel", "pim", "orrel", "dag"]
-NEW = ["tey", "brenner", "nessa", "morcant", "sallow", "ferro", "v", "wick", "lew", "dag", "orrel"]
+CLOSE = ["gavin", "arlo", "wick", "lew", "v", "dannel", "pim", "orrel", "dag"]
+NEW = ["gavin", "dace", "orrel", "v", "arlo", "pim", "morcant", "ollin", "dag", "lew", "wick"]
 # id: (their life right now, what they want)
 LIFE = {
  "tamsin": ("You came to Gallowmere to root out a garden, and you did it. Now you're putting people back together: a river police on the quay, two new penitents on their knees, a pier master with Brannoch's pistol. You carry Cadia, and you don't talk about it much. The nights before you leave have gone on benches, mats and hulls.",
@@ -33,7 +33,7 @@ LIFE = {
    "To get everybody home. He thinks you should have ranks before you have ships. He worries about you more than he says, and he doesn't want you carrying it by yourself."),
  "varga": ("Healed up, and a sergeant. She gave her cabin to the astropaths and never mentioned it. She's got Arlo on the mat every morning, and she's fonder of him than she lets on. She's dead level with Isk at two hundred meters, and they've agreed not to talk about it.",
    "To be a rifle and nothing less. For a while she was scared the eye had taken that from her. And for you to come and find her when it gets bad, instead of picking a fight first."),
- "dace": ("Both arms back, and the galley stove's had him beaten for two days. He's the smith, the shield, and the one V follows about. He forgave Wick for shooting him, and told him to eat his breakfast. The two new collars are his work, and he filed the insides smooth because his own used to cut him.",
+ "dace": ("The turret came round on his arm the first time it worked, and he was so pleased that he hardly noticed. Nineteen stitches, and no hammer for two days. He had hold of you when the voice came. You had hold of him when the needle did.",
    "To melt those collars down one day, and make them into something good. He held a door for a man who broke his promise. Now he holds them for people who keep theirs: you, and the family."),
  "sallow": ("For the first time in weeks her beds were empty, and she didn't know what to do with herself. So she stripped them, scrubbed them, and made them up again. She's got Nessa, Morcant and Dray in there now. She never takes cover when she's working on somebody, and Ollin's noticed.",
    "Somebody to look after. For the people she's patched to stay patched. She'd never ask for it, but she likes being needed."),
@@ -67,14 +67,16 @@ LIFE = {
    "To see his mam. He says he's no soldier, and he means it: he wants a job, a bunk, and to do them right."),
  "dannel": ("He holds the vault doors at night, and he gave his blanket to Wick. He sleeps now, mostly, and people say good morning to him. Kesh has said yes to Pell: a place at the Rest, and a job.",
    "To be a Light-bringer, and to stand with them, like he did at the mast. He told you himself, shaking, and he doesn't want it handed to him."),
- "pim": ("Seventeen, home from the Row with everything he owns, which is mostly a spoon. He's writing Dag's letter for him, in big careful letters, though Dag once broke his uncle's fingers.",
+ "pim": ("Seventeen, and off the ground for the first time in his life. Nobody ever told him it was round. He told you to your face that he isn't ready, and that he isn't getting off. Then he went to the range by himself and put three out of ten in the far target.",
    "To hold a gun and be trusted with it. To be more than Kettle Ford made him. And to get his full line."),
- "v": ("He dreams about the flash off Wick's rifle. He told Wick to his face that he won't stand next to him yet, and he told him kindly. He's turned into somebody who says it, even when he's shaking. He's at the forge with Dace whenever he can be.",
+ "v": ("He told you that he stops. He'd like to still see it, and just not be stood in the road while he does. He shouted for Wick to grab the other end of a plate today, and then the two of them ate on the same bench.",
    "To make a difference, the way he asked you at the fire. A kit of his own, if he makes Light-bringer. And to stop seeing that flash."),
- "arlo": ("On Varga's mat every morning. He went down thirty-one times, and got up thirty-one times. He gave up slaught for good. He's quiet, he's polite, and the dead don't bother him.",
+ "arlo": ("He learned nineteen names off the bars of the Tender's cage, because those people never had a fire. You told him there are tells, and he found one the same day: it only came to say you'd lose because it wants you to stop.",
    "To learn how things are done, and to have it be him that did it, and not something he took."),
- "orrel": ("He was gone two minutes for water, and Dray broke his wrist. He wrote MY FAULT on his slate. You took the slate off him and told him to worry about what's in front of him, and he heard somebody breathing. He's on guard at the medicae.",
+ "orrel": ("He was gone two minutes for water, and Dray broke his wrist. He's nearly stopped telling himself it was his fault. You told him none of you are ready for what's out there, and it was the best news he'd had all week: he isn't behind. He fell asleep in your chair.",
    "To do something, for once, and not only write it down. He'd also quite like his slate back."),
+ "gavin": ("He thought he was being walked to the wall. He got his cuffs off, his own name back, a dead commissar's sword and a bunk with a shelf, all in the one evening. He's still got half a loaf in his top pocket.",
+   "To be wanted for something, and not only sent. And for somebody to come, if he goes in and gets stuck."),
  "dag": ("He went back to his brother's door after nine years and said all the names. Mattias said he'd have to think, and noticed his neck was bare. When he wants to hit somebody now, he puts his hand on the collar, and it stops him. He's looking after Lew and Wick, and he makes them do their beds again.",
    "To be free of the fist. To hear from Mattias. And to have the Tollys paid."),
  "lew": ("He buried his brother and nine more, and then he knelt. He asks where the mops are. He's got a chainsword that he hates the sound of, a set of plate that nobody's ever died in, and he's promised to clean it every night.",

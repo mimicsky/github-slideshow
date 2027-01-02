@@ -1,8 +1,8 @@
 """The team manual's profiles and kit boxes, one entry a person. Stats, health and last night's growth are NOT here:
 build.py reads them off the campaign sheet and archive.md. NO HIDDEN FACTS: this goes on a page the player reads.
 Gun: (name, base gun in the armory book, [(slot, part, what it does)], ammo, note). slot '' = done to the gun, takes no slot."""
-AS_OF = "Day 60, about 0600"
-WHERE = "The Bright Light, outside Fourteen, Gallowmere. The Light lifts on day 60."
+AS_OF = "Day 60, about 2155"
+WHERE = "The Bright Light, off Gallowmere at last. She jumps for the Rest at ten past ten tonight, four days."
 HG, LP = "Hellgun, Cadian", "Laspistol, Kantrael"
 LASER = "+1 on hip shots inside ~20 m, or +1 after a target swap inside ~30 m."
 HAIR = "+1 on the first shot of a string."
@@ -14,12 +14,12 @@ def add(id, name, full, rank, lines, sym, role, pron, age, joined, spec, train, 
 
 add("tamsin", "Tamsin", "Tamsin Rook", "Interrogator, Ordo Hereticus", 0, "I", "Commander", "he/him", "", "Founder",
     "Rifles and hellguns: +2. Level 13 champion. Crits on 19-20. One extra shot on every string, one extra swing on every chain. A reload costs only his short move. Trained in Perception, Athletics, Survival and Intimidation.", "Coaching and calling orders, then the range",
-    "Up on the turret all night with Ferro. It turns. The wire's next.",
+    "Lifted off Gallowmere just after eight. Swore Gavin in.",
     "Cadian, from the under decks of Kasr Holn. His ma and da worked day and night for a few Thrones, and debt men killed them for what they owed, with him there. He joined up and told himself he was going to be something: a corporal in the Cadian Shock Troops, and now an Interrogator of Lady Kesh's Ordo. An officer once told him he could make a change in the world, and he kept the words: \"Be something. Make an impact, stand for what's right, stand and become the Emperor's light.\"",
     "Leads the Light. Very unpredictable. Doesn't trust officers, and says so.", "",
     ["Night owl", "Brave", "Claustrophobic", "Handy"], "",
     guns=[("Vigil", HG, [("", "New coil", ""), ("", "Sling", "Draw a pistol and Vigil hangs on you.")], "30/30 in it, 2 spare packs", "His main gun. Takes the Kasr Holn knife as a bayonet."),
-          ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "40/45", "Venn's duelling laspistol. Right thigh. +3 if it's your only shot that beat."),
+          ("Last Word", "Duelling laspistol, noble-house pattern", [("laser", "Laser sight", LASER), ("trigger", "Hair trigger, as Venn set it", HAIR + " Goes off if it's dropped.")], "45/45", "Venn's duelling laspistol. Right thigh. +3 if it's your only shot that beat."),
           ("Stinger", "Solid Hornet", [("barrel", "Custom barrel", "+1 on aimed shots, +1 past 30 m."), ("bolt", "New bolt and heavy buffer spring", "Only jams past 25 straight rounds."), ("trigger", "Hair trigger with a pressure-pin safety", HAIR + " Safe if it's dropped."), ("", "New frame, rails top and bottom", "")], "2 sticks of 40", "Machine pistol. Off weapon."),
           ("Silenced stub pistol", "Silenced stub pistol", [], "6 AP in it, 3 magazines of 8 AP", "The quiet kit's gun."),
           ("Ironside Frontier", "Ironside Frontier", [], "Standard, HP or HV rounds", "Lever-action rifle. Off weapon."),
@@ -243,6 +243,15 @@ add("orrel", "Orrel", "Orrel Quillon", "Light Trainee", .5, "", "Grunt, a rifle 
     "Ink-stained, by the book, sharp. Good with numbers in a way that's nearly strange. Wanted to do one thing he didn't only write down.", "\"Sir\". Quick, squeaky when he's scared, numbers and forms.",
     ["Hard to kill", "Strong will", "Aura holder"], "",
     guns=[("Hellgun", HG, [], "2 packs", "")], melee=[("Combat knife", "Combat knife", "")], armor=[CARA, HELM], carry=["Glasses", "Data-slate and stylus: you let him keep them"], group="Trainees")
+
+add("gavin", "Gavin", "Gavin, 'Dooley' to his old regiment", "Light Trainee", .5, "", "Melee, by jump pack", "he/him", "26", "Day 60",
+    "None yet. He's past the Light-bringer stats already.", "Kell's tests are still to come", "Sworn in tonight. He's got a bunk in with Ollin, and a shelf.",
+    "A Catachan. There were five of them at home, and two grew up. Eight years in the 212th, most of it in B Company: first through the door, and then he stood in it while the rest went in under his arms. He broke his leg, and B Company walked off and left him. You asked Colonel Maddern for her worst soldier, and you paid for him with a fort and seven thousand pounds of grain.",
+    "Soft-spoken, honest and very patient. He's spent most of this year in the brig for fighting, and every one of those fights was over somebody smaller than him. He never told anyone why, because nobody asked till you did.", "\"Sir\". Slow and a bit hoarse. Few words, and he means them.",
+    ["Sure-footed", "Night owl", "Good arm"], "",
+    guns=[("Hellpistol", "Hellpistol, Kantrael", [("sleeve", "Ergo grip sleeve", "Never slips. Disarms against him -2.")], "3 packs", "")],
+    melee=[("Commissar's power sword", "Power sword", "It belonged to a commissar who wouldn't turn when the Sixth did.")],
+    armor=[CARA + ", being painted", HELM + ", being painted", "Refractor field, Aegis pattern. He won it at cards"], carry=["The back sheath you made him, double-stitched: +1 on quick-draws with the sword", "Belt, holster and grenade harness", "His grav-chute's on Ferro's bench, waiting for you to rebuild it", "A boy's tin whistle that he means to give back"], group="Trainees")
 
 add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt, ranged", "he/him", "About 45", "Day 49",
     "None yet.", "Training. Your deal: at DEX 30 and STR 20, you pay the Tollys", "Collar number 1. Covers the other two with his rifle.",
