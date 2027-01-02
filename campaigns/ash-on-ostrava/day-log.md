@@ -108,3 +108,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~1957-1958 'It isn't the wall, then.' 'What the fuck kind of name is Dooley?' It's a joke; it's the thing you put under a door. He's Gavin.
 - ~1959-2000 'Gavin. All right.' 'You were worth seven thousand pounds of grain.' 'That's too much, sir.'
 - ~2001 'What am I for?' 'I wanted you, for my team.' The last lot went without him.
+- ~2003 'You didn't have a choice.' Kell takes Gavin in. Half a loaf from Moth. Maddern salutes.
