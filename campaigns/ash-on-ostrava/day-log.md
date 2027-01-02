@@ -110,3 +110,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2001 'What am I for?' 'I wanted you, for my team.' The last lot went without him.
 - ~2003 'You didn't have a choice.' Kell takes Gavin in. Half a loaf from Moth. Maddern salutes.
 - ~2005 He salutes her back. The ramp comes up. They're waiting on his word.
+- ~2006 'Let's go.' Off Gallowmere. Pim at the window. Ferro wants Vigil's seal for the node.
