@@ -124,3 +124,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2154 Gavin sworn in, a Light Trainee. 'Is there a bit that I say?'
 - ~2157-2201 'Let me know when it's dry.' It isn't; there's a thumbprint. Up to the bridge, and the last buoy.
 - ~2202-2205 'Tell him Gavin's got it safe.' A boy's voice on the vox: 'Who's Gavin?' The shutters.
+- ~2210 The jump. The hum comes up, and nothing answers it.
