@@ -118,3 +118,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2036-2042 Everything on the counter. 'Tell me what you did.' He held the door.
 - ~2045 'You'll be my sword.' A dead commissar's, for Gavin. The chute and the scabbard are Tamsin's, to make a jump pack.
 - ~2053-2145 A sheath for Gavin's sword, sewn twice over. Gavin comes to say that he's settled in.
+- ~2146-2150 'Nobody's ever made me one of anything.' 'Everyone who steps on my ship says that.' To the cabin.
