@@ -262,7 +262,7 @@ add("dag", "Dag", "Dag Holloway", "Penitent", 0, "", "Grunt, ranged", "he/him", 
 
 add("lew", "Lew", "Lew Stroud", "Penitent", 0, "", "Grunt, melee", "he/him", "About 35", "Day 59",
     "The melee unit. Asked to go in first.", "The mat with his chainsword, every day", "Collar number 2. First day's training done. Sleeps in the hangar for now.",
-    "A dock lad off a rim station who crewed the Hesk Tender with his brother Maddox, a year younger. Every ship wanted one of them; the Hand said both. Maddox died on the ramp. Lew carried him to the fire himself, and the other nine after him, and knew all their names.",
+    "A dock lad off a rim station who crewed the Hesk Tender with his brother Maddox, a year younger. Every ship wanted one of them; the Hand said both. You killed Maddox on the Tender's ramp. Shameholder opened him up, and Isk's shots put him down. Lew remembers who it was: \"I know who it's with.\" He carried Maddox to the fire himself, and the other nine after him, and he knew all their names.",
     "Big, slow to speak, and honest about what he did. Doesn't ask for much. Asked to go in first, in front of everybody else.", "\"Interrogator\". Plain and slow.",
     ["Bad aim", "Knife master", "Superstitious"], "", melee=[("Chainsword", "Chainsword", "Leather-wrapped grip. Not named: you've forbidden it till he's earned it."), ("Combat knife", "Combat knife", "")], armor=[CARA, HELM], carry=["Collar, number 2 on your trigger", "Rebreather, belt and pouches"], group="Trainees")
 
