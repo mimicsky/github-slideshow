@@ -122,3 +122,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2150-2152 In the chair. What Catachan's like: everything's hungry. Five of them, and two grew up. Seven months of the moon.
 - ~2153 What Gavin's for: a jump pack and a sword, into the mud. 'A spot in the family.'
 - ~2154 Gavin sworn in, a Light Trainee. 'Is there a bit that I say?'
+- ~2157-2201 'Let me know when it's dry.' It isn't; there's a thumbprint. Up to the bridge, and the last buoy.
