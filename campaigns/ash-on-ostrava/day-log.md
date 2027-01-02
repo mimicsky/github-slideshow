@@ -126,3 +126,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2202-2205 'Tell him Gavin's got it safe.' A boy's voice on the vox: 'Who's Gavin?' The shutters.
 - ~2210 The jump. The hum comes up, and nothing answers it.
 - ~2212 'I figured it was going to make a move.' Ferro: there's a trace, off the back quarter. It's keeping up.
+- ~2213-2215 'Like last time?' This time, it was waiting. 'It won't get in.' The ship isn't told.
