@@ -114,3 +114,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2015-2022 Vigil's seal goes back on the node. Ferro: 'It is not a fault of the part.'
 - ~2026 Gavin on the floor of the bunk room, and Orrel with the sums.
 - ~2028-2030 Ollin's card: DOOLEY, crossed out; GAVIN. 'Give me everything off you.' A tin whistle that isn't his.
+- ~2031-2033 'What have you done that you thought you'd get the wall?' The purser, the laundry girl, the recruit on the floor. 'Nobody ever asked.'
