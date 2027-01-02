@@ -117,3 +117,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2031-2033 'What have you done that you thought you'd get the wall?' The purser, the laundry girl, the recruit on the floor. 'Nobody ever asked.'
 - ~2036-2042 Everything on the counter. 'Tell me what you did.' He held the door.
 - ~2045 'You'll be my sword.' A dead commissar's, for Gavin. The chute and the scabbard are Tamsin's, to make a jump pack.
+- ~2053-2145 A sheath for Gavin's sword, sewn twice over. Gavin comes to say that he's settled in.
