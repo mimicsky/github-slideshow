@@ -111,3 +111,4 @@ Written up as Chapters 254-266 (book-season-2.md); the tally's in archive.md. Cl
 - ~2003 'You didn't have a choice.' Kell takes Gavin in. Half a loaf from Moth. Maddern salutes.
 - ~2005 He salutes her back. The ramp comes up. They're waiting on his word.
 - ~2006 'Let's go.' Off Gallowmere. Pim at the window. Ferro wants Vigil's seal for the node.
+- ~2015-2022 Vigil's seal goes back on the node. Ferro: 'It is not a fault of the part.'
